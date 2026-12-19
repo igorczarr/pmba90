@@ -809,9 +809,9 @@
     },
     {
       "externalCode": "SIM-2019-PMBA-Q019",
-      "subjectSlug": "historia-do-brasil",
+      "subjectSlug": "matematica",
       "skillCodes": [
-        "HIST-IMP-01"
+        "MAT-PROB-01"
       ],
       "questionNumber": 19,
       "questionType": "historico_ibfc-ref",
@@ -853,9 +853,9 @@
     },
     {
       "externalCode": "SIM-2019-PMBA-Q020",
-      "subjectSlug": "historia-do-brasil",
+      "subjectSlug": "matematica",
       "skillCodes": [
-        "HIST-IMP-01"
+        "MAT-ALG-01"
       ],
       "questionNumber": 20,
       "questionType": "historico_ibfc-ref",
@@ -1117,9 +1117,9 @@
     },
     {
       "externalCode": "SIM-2019-PMBA-Q026",
-      "subjectSlug": "historia-do-brasil",
+      "subjectSlug": "geografia-do-brasil",
       "skillCodes": [
-        "HIST-IMP-01"
+        "GEO-FIS-01"
       ],
       "questionNumber": 26,
       "questionType": "historico_ibfc-ref",
@@ -1337,9 +1337,9 @@
     },
     {
       "externalCode": "SIM-2019-PMBA-Q031",
-      "subjectSlug": "geografia-do-brasil",
+      "subjectSlug": "atualidades",
       "skillCodes": [
-        "GEO-FIS-01"
+        "ATUAL-GLOB-01"
       ],
       "questionNumber": 31,
       "questionType": "historico_ibfc-ref",
@@ -1381,9 +1381,9 @@
     },
     {
       "externalCode": "SIM-2019-PMBA-Q032",
-      "subjectSlug": "geografia-do-brasil",
+      "subjectSlug": "atualidades",
       "skillCodes": [
-        "GEO-FIS-01"
+        "ATUAL-GLOB-01"
       ],
       "questionNumber": 32,
       "questionType": "historico_ibfc-ref",
@@ -1425,9 +1425,9 @@
     },
     {
       "externalCode": "SIM-2019-PMBA-Q033",
-      "subjectSlug": "geografia-do-brasil",
+      "subjectSlug": "atualidades",
       "skillCodes": [
-        "GEO-FIS-01"
+        "ATUAL-GLOB-01"
       ],
       "questionNumber": 33,
       "questionType": "historico_ibfc-ref",
@@ -1469,9 +1469,9 @@
     },
     {
       "externalCode": "SIM-2019-PMBA-Q034",
-      "subjectSlug": "geografia-do-brasil",
+      "subjectSlug": "atualidades",
       "skillCodes": [
-        "GEO-HUM-01"
+        "ATUAL-SOC-01"
       ],
       "questionNumber": 34,
       "questionType": "historico_ibfc-ref",
@@ -1777,9 +1777,9 @@
     },
     {
       "externalCode": "SIM-2019-PMBA-Q041",
-      "subjectSlug": "atualidades",
+      "subjectSlug": "informatica",
       "skillCodes": [
-        "ATUAL-GLOB-01"
+        "INFO-SEG-01"
       ],
       "questionNumber": 41,
       "questionType": "historico_ibfc-ref",
@@ -1821,9 +1821,9 @@
     },
     {
       "externalCode": "SIM-2019-PMBA-Q042",
-      "subjectSlug": "atualidades",
+      "subjectSlug": "informatica",
       "skillCodes": [
-        "ATUAL-GLOB-01"
+        "INFO-SEG-01"
       ],
       "questionNumber": 42,
       "questionType": "historico_ibfc-ref",

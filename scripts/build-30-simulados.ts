@@ -1,7 +1,8 @@
 import { config } from 'dotenv';
-import { and, asc, eq } from 'drizzle-orm';
+import { and, asc, eq, sql } from 'drizzle-orm';
 import { getDb } from '@/db';
 import {
+  attempts,
   competitionVersions,
   examinationItems,
   examinations,
@@ -400,7 +401,9 @@ async function main() {
     });
   }
 
+  const rebuildUntouched = process.argv.includes('--rebuild-untouched');
   let createdCount = 0;
+  let rebuiltCount = 0;
   let skippedCount = 0;
 
   for (const spec of specs) {
@@ -411,6 +414,44 @@ async function main() {
       .limit(1);
 
     if (existing.length > 0) {
+      const existingExam = existing[0]!;
+      if (rebuildUntouched && spec.number >= 3) {
+        const [attRow] = await db
+          .select({ count: sql<number>`count(*)::int` })
+          .from(attempts)
+          .where(eq(attempts.examinationId, existingExam.id));
+        const attemptsCount = attRow?.count ?? 0;
+
+        if (attemptsCount === 0) {
+          await db
+            .delete(examinationItems)
+            .where(eq(examinationItems.examinationId, existingExam.id));
+          if (spec.items.length > 0) {
+            await db.insert(examinationItems).values(
+              spec.items.map((item, idx) => ({
+                examinationId: existingExam.id,
+                questionId: item.questionId,
+                questionVersionId: item.versionId,
+                position: idx + 1,
+                weight:
+                  item.area === 'general'
+                    ? ruleset.pointsPerGeneral
+                    : ruleset.pointsPerSpecific,
+              }))
+            );
+          }
+          rebuiltCount += 1;
+          console.log(
+            `[rebuild] Simulado ${String(spec.number).padStart(2, '0')} — ${spec.title} (${spec.items.length} itens)`
+          );
+          continue;
+        }
+
+        console.log(
+          `[skip-immutable] Simulado ${String(spec.number).padStart(2, '0')} já possui ${attemptsCount} tentativa(s)`
+        );
+      }
+
       skippedCount += 1;
       continue;
     }
@@ -454,7 +495,9 @@ async function main() {
     console.log(`[simulado ${String(spec.number).padStart(2, '0')}] ${spec.title} (${spec.items.length} itens)`);
   }
 
-  console.log(`Concluído! Criados: ${createdCount} | Ignorados (já existentes): ${skippedCount}`);
+  console.log(
+    `Concluído! Criados: ${createdCount} | Reconstruídos: ${rebuiltCount} | Ignorados: ${skippedCount}`
+  );
 }
 
 main()

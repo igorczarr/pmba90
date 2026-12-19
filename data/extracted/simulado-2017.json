@@ -1687,9 +1687,9 @@
     },
     {
       "externalCode": "SIM-2017-PMBA-Q039",
-      "subjectSlug": "direitos-humanos",
+      "subjectSlug": "direito-constitucional",
       "skillCodes": [
-        "DHUM-TEO-01"
+        "DCON-DIRF-01"
       ],
       "questionNumber": 39,
       "questionType": "historico_ibfc-ref",
@@ -1731,9 +1731,9 @@
     },
     {
       "externalCode": "SIM-2017-PMBA-Q040",
-      "subjectSlug": "direitos-humanos",
+      "subjectSlug": "direito-constitucional",
       "skillCodes": [
-        "DHUM-TEO-01"
+        "DCON-DIRF-01"
       ],
       "questionNumber": 40,
       "questionType": "historico_ibfc-ref",
@@ -1951,9 +1951,9 @@
     },
     {
       "externalCode": "SIM-2017-PMBA-Q046",
-      "subjectSlug": "direitos-humanos",
+      "subjectSlug": "direito-administrativo",
       "skillCodes": [
-        "DHUM-TEO-01"
+        "DADM-POD-01"
       ],
       "questionNumber": 46,
       "questionType": "historico_ibfc-ref",
@@ -2655,9 +2655,9 @@
     },
     {
       "externalCode": "SIM-2017-PMBA-Q063",
-      "subjectSlug": "igualdade-racial-e-de-genero",
+      "subjectSlug": "direito-penal",
       "skillCodes": [
-        "IRG-RAC-01"
+        "DPEN-CRIM-01"
       ],
       "questionNumber": 63,
       "questionType": "historico_ibfc-ref",
@@ -2699,9 +2699,9 @@
     },
     {
       "externalCode": "SIM-2017-PMBA-Q064",
-      "subjectSlug": "igualdade-racial-e-de-genero",
+      "subjectSlug": "direito-penal",
       "skillCodes": [
-        "IRG-RAC-01"
+        "DPEN-CRIM-01"
       ],
       "questionNumber": 64,
       "questionType": "historico_ibfc-ref",
@@ -2743,9 +2743,9 @@
     },
     {
       "externalCode": "SIM-2017-PMBA-Q065",
-      "subjectSlug": "igualdade-racial-e-de-genero",
+      "subjectSlug": "direito-penal",
       "skillCodes": [
-        "IRG-RAC-01"
+        "DPEN-CRIM-01"
       ],
       "questionNumber": 65,
       "questionType": "historico_ibfc-ref",

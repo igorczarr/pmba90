@@ -1508,9 +1508,9 @@
     },
     {
       "externalCode": "PMBA-2009-FCC-Q036",
-      "subjectSlug": "historia-do-brasil",
+      "subjectSlug": "geografia-do-brasil",
       "skillCodes": [
-        "HIST-IMP-01"
+        "GEO-HUM-01"
       ],
       "questionNumber": 36,
       "questionType": "historico_fcc",
@@ -1728,9 +1728,9 @@
     },
     {
       "externalCode": "PMBA-2009-FCC-Q041",
-      "subjectSlug": "geografia-do-brasil",
+      "subjectSlug": "atualidades",
       "skillCodes": [
-        "GEO-FIS-01"
+        "ATUAL-GLOB-01"
       ],
       "questionNumber": 41,
       "questionType": "historico_fcc",
@@ -1772,9 +1772,9 @@
     },
     {
       "externalCode": "PMBA-2009-FCC-Q042",
-      "subjectSlug": "geografia-do-brasil",
+      "subjectSlug": "atualidades",
       "skillCodes": [
-        "GEO-FIS-01"
+        "ATUAL-GLOB-01"
       ],
       "questionNumber": 42,
       "questionType": "historico_fcc",
@@ -1948,9 +1948,9 @@
     },
     {
       "externalCode": "PMBA-2009-FCC-Q046",
-      "subjectSlug": "atualidades",
+      "subjectSlug": "direito-constitucional",
       "skillCodes": [
-        "ATUAL-SOC-01"
+        "DCON-DIRF-01"
       ],
       "questionNumber": 46,
       "questionType": "historico_fcc",
@@ -2124,9 +2124,9 @@
     },
     {
       "externalCode": "PMBA-2009-FCC-Q050",
-      "subjectSlug": "direito-constitucional",
+      "subjectSlug": "direitos-humanos",
       "skillCodes": [
-        "DCON-DIRF-01"
+        "DHUM-TRAT-01"
       ],
       "questionNumber": 50,
       "questionType": "historico_fcc",
@@ -2256,9 +2256,9 @@
     },
     {
       "externalCode": "PMBA-2009-FCC-Q053",
-      "subjectSlug": "direitos-humanos",
+      "subjectSlug": "direito-administrativo",
       "skillCodes": [
-        "DHUM-TEO-01"
+        "DADM-ATO-01"
       ],
       "questionNumber": 53,
       "questionType": "historico_fcc",

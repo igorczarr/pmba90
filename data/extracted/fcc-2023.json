@@ -462,9 +462,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q011",
-      "subjectSlug": "lingua-portuguesa",
+      "subjectSlug": "matematica",
       "skillCodes": [
-        "PORT-INT-01"
+        "MAT-ALG-01"
       ],
       "questionNumber": 11,
       "questionType": "historico_fcc",
@@ -506,9 +506,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q012",
-      "subjectSlug": "lingua-portuguesa",
+      "subjectSlug": "matematica",
       "skillCodes": [
-        "PORT-INT-01"
+        "MAT-ALG-01"
       ],
       "questionNumber": 12,
       "questionType": "historico_fcc",
@@ -550,9 +550,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q013",
-      "subjectSlug": "lingua-portuguesa",
+      "subjectSlug": "matematica",
       "skillCodes": [
-        "PORT-INT-01"
+        "MAT-ALG-01"
       ],
       "questionNumber": 13,
       "questionType": "historico_fcc",
@@ -594,9 +594,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q014",
-      "subjectSlug": "lingua-portuguesa",
+      "subjectSlug": "matematica",
       "skillCodes": [
-        "PORT-INT-01"
+        "MAT-ALG-01"
       ],
       "questionNumber": 14,
       "questionType": "historico_fcc",
@@ -638,9 +638,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q015",
-      "subjectSlug": "lingua-portuguesa",
+      "subjectSlug": "matematica",
       "skillCodes": [
-        "PORT-INT-01"
+        "MAT-ALG-01"
       ],
       "questionNumber": 15,
       "questionType": "historico_fcc",
@@ -682,9 +682,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q016",
-      "subjectSlug": "lingua-portuguesa",
+      "subjectSlug": "matematica",
       "skillCodes": [
-        "PORT-INT-01"
+        "MAT-ALG-01"
       ],
       "questionNumber": 16,
       "questionType": "historico_fcc",
@@ -814,9 +814,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q019",
-      "subjectSlug": "matematica",
+      "subjectSlug": "historia-do-brasil",
       "skillCodes": [
-        "MAT-ALG-01"
+        "HIST-IMP-01"
       ],
       "questionNumber": 19,
       "questionType": "historico_fcc",
@@ -858,9 +858,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q020",
-      "subjectSlug": "matematica",
+      "subjectSlug": "historia-do-brasil",
       "skillCodes": [
-        "MAT-ALG-01"
+        "HIST-IMP-01"
       ],
       "questionNumber": 20,
       "questionType": "historico_fcc",
@@ -902,9 +902,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q021",
-      "subjectSlug": "matematica",
+      "subjectSlug": "historia-do-brasil",
       "skillCodes": [
-        "MAT-ALG-01"
+        "HIST-BA-01"
       ],
       "questionNumber": 21,
       "questionType": "historico_fcc",
@@ -946,9 +946,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q022",
-      "subjectSlug": "matematica",
+      "subjectSlug": "historia-do-brasil",
       "skillCodes": [
-        "MAT-ALG-01"
+        "HIST-REP-01"
       ],
       "questionNumber": 22,
       "questionType": "historico_fcc",
@@ -990,9 +990,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q023",
-      "subjectSlug": "matematica",
+      "subjectSlug": "historia-do-brasil",
       "skillCodes": [
-        "MAT-ALG-01"
+        "HIST-IMP-01"
       ],
       "questionNumber": 23,
       "questionType": "historico_fcc",
@@ -1034,9 +1034,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q024",
-      "subjectSlug": "matematica",
+      "subjectSlug": "historia-do-brasil",
       "skillCodes": [
-        "MAT-ALG-01"
+        "HIST-IMP-01"
       ],
       "questionNumber": 24,
       "questionType": "historico_fcc",
@@ -1166,9 +1166,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q027",
-      "subjectSlug": "historia-do-brasil",
+      "subjectSlug": "geografia-do-brasil",
       "skillCodes": [
-        "HIST-IMP-01"
+        "GEO-FIS-01"
       ],
       "questionNumber": 27,
       "questionType": "historico_fcc",
@@ -1210,9 +1210,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q028",
-      "subjectSlug": "historia-do-brasil",
+      "subjectSlug": "geografia-do-brasil",
       "skillCodes": [
-        "HIST-IMP-01"
+        "GEO-HUM-01"
       ],
       "questionNumber": 28,
       "questionType": "historico_fcc",
@@ -1254,9 +1254,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q029",
-      "subjectSlug": "historia-do-brasil",
+      "subjectSlug": "geografia-do-brasil",
       "skillCodes": [
-        "HIST-BA-01"
+        "GEO-FIS-01"
       ],
       "questionNumber": 29,
       "questionType": "historico_fcc",
@@ -1298,9 +1298,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q030",
-      "subjectSlug": "historia-do-brasil",
+      "subjectSlug": "geografia-do-brasil",
       "skillCodes": [
-        "HIST-BA-01"
+        "GEO-FIS-01"
       ],
       "questionNumber": 30,
       "questionType": "historico_fcc",
@@ -1342,9 +1342,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q031",
-      "subjectSlug": "historia-do-brasil",
+      "subjectSlug": "geografia-do-brasil",
       "skillCodes": [
-        "HIST-IMP-01"
+        "GEO-FIS-01"
       ],
       "questionNumber": 31,
       "questionType": "historico_fcc",
@@ -1518,9 +1518,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q035",
-      "subjectSlug": "geografia-do-brasil",
+      "subjectSlug": "atualidades",
       "skillCodes": [
-        "GEO-FIS-01"
+        "ATUAL-GLOB-01"
       ],
       "questionNumber": 35,
       "questionType": "historico_fcc",
@@ -1562,9 +1562,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q036",
-      "subjectSlug": "geografia-do-brasil",
+      "subjectSlug": "atualidades",
       "skillCodes": [
-        "GEO-FIS-01"
+        "ATUAL-SOC-01"
       ],
       "questionNumber": 36,
       "questionType": "historico_fcc",
@@ -1606,9 +1606,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q037",
-      "subjectSlug": "geografia-do-brasil",
+      "subjectSlug": "atualidades",
       "skillCodes": [
-        "GEO-FIS-01"
+        "ATUAL-GLOB-01"
       ],
       "questionNumber": 37,
       "questionType": "historico_fcc",
@@ -1870,9 +1870,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q043",
-      "subjectSlug": "atualidades",
+      "subjectSlug": "informatica",
       "skillCodes": [
-        "ATUAL-GLOB-01"
+        "INFO-SEG-01"
       ],
       "questionNumber": 43,
       "questionType": "historico_fcc",
@@ -2574,9 +2574,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q061",
-      "subjectSlug": "direitos-humanos",
+      "subjectSlug": "direito-administrativo",
       "skillCodes": [
-        "DHUM-TEO-01"
+        "DADM-POD-01"
       ],
       "questionNumber": 61,
       "questionType": "historico_fcc",
@@ -2794,9 +2794,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q066",
-      "subjectSlug": "direito-administrativo",
+      "subjectSlug": "direito-penal",
       "skillCodes": [
-        "DADM-POD-01"
+        "DPEN-ESP-01"
       ],
       "questionNumber": 66,
       "questionType": "historico_fcc",
@@ -2838,9 +2838,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q067",
-      "subjectSlug": "direito-administrativo",
+      "subjectSlug": "direito-penal",
       "skillCodes": [
-        "DADM-POD-01"
+        "DPEN-CRIM-01"
       ],
       "questionNumber": 67,
       "questionType": "historico_fcc",
@@ -3014,9 +3014,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q071",
-      "subjectSlug": "direito-penal",
+      "subjectSlug": "igualdade-racial-e-de-genero",
       "skillCodes": [
-        "DPEN-CRIM-01"
+        "IRG-RAC-01"
       ],
       "questionNumber": 71,
       "questionType": "historico_fcc",
@@ -3058,9 +3058,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q072",
-      "subjectSlug": "direito-penal",
+      "subjectSlug": "igualdade-racial-e-de-genero",
       "skillCodes": [
-        "DPEN-CRIM-01"
+        "IRG-GEN-01"
       ],
       "questionNumber": 72,
       "questionType": "historico_fcc",
@@ -3234,9 +3234,9 @@
     },
     {
       "externalCode": "PMBA-2023-FCC-Q076",
-      "subjectSlug": "igualdade-racial-e-de-genero",
+      "subjectSlug": "direito-penal-militar",
       "skillCodes": [
-        "IRG-RAC-01"
+        "DPM-CRMIL-01"
       ],
       "questionNumber": 76,
       "questionType": "historico_fcc",

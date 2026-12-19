@@ -1,7 +1,9 @@
 import unittest
 from scripts.pdf_extractor.extract_exam import parse_exam_pages
 from scripts.pdf_extractor.extract_storage_corpus import (
+    KNOWN_RANGES,
     build_bundle,
+    detect_subject,
     sanitize_context_text,
     split_options_from_block,
 )
@@ -107,6 +109,65 @@ Em relação ao art. 5º da CF/88:""",
             bundle["questions"][0].get("contextText"),
             "Texto-base de exemplo.",
         )
+
+    def test_known_ranges_are_contiguous_and_match_verified_boundaries(self) -> None:
+        for slug, ranges in KNOWN_RANGES.items():
+            expected_end = 60 if slug == "fcc-2009" else 80
+            cursor = 1
+            for start, end, _subj in ranges:
+                self.assertEqual(start, cursor, f"Gap/overlap em {slug}: esperado {cursor}, veio {start}")
+                self.assertLessEqual(start, end, f"Intervalo inválido em {slug}: {start}..{end}")
+                cursor = end + 1
+            self.assertEqual(cursor - 1, expected_end, f"Fim inesperado em {slug}: {cursor - 1}")
+
+        fcc_2023_checks = [
+            (10, "lingua-portuguesa"),
+            (11, "matematica"),
+            (18, "matematica"),
+            (19, "historia-do-brasil"),
+            (27, "geografia-do-brasil"),
+            (35, "atualidades"),
+            (43, "informatica"),
+            (51, "direito-constitucional"),
+            (56, "direitos-humanos"),
+            (61, "direito-administrativo"),
+            (66, "direito-penal"),
+            (71, "igualdade-racial-e-de-genero"),
+            (76, "direito-penal-militar"),
+        ]
+        for qn, expected in fcc_2023_checks:
+            self.assertEqual(detect_subject("fcc-2023", qn, None), expected, f"fcc-2023 Q{qn}")
+
+        for qn, expected in [
+            (40, "direito-constitucional"),
+            (41, "direitos-humanos"),
+            (46, "direito-administrativo"),
+            (56, "direito-penal"),
+            (66, "igualdade-racial-e-de-genero"),
+        ]:
+            self.assertEqual(detect_subject("simulado-2017", qn, None), expected, f"simulado-2017 Q{qn}")
+
+        for qn, expected in [
+            (19, "matematica"),
+            (20, "matematica"),
+            (21, "historia-do-brasil"),
+            (26, "geografia-do-brasil"),
+            (31, "atualidades"),
+            (41, "informatica"),
+            (42, "informatica"),
+        ]:
+            self.assertEqual(detect_subject("simulado-2019", qn, None), expected, f"simulado-2019 Q{qn}")
+
+        for qn, expected in [
+            (35, "historia-do-brasil"),
+            (36, "geografia-do-brasil"),
+            (41, "atualidades"),
+            (46, "direito-constitucional"),
+            (50, "direitos-humanos"),
+            (53, "direito-administrativo"),
+            (57, "direito-penal"),
+        ]:
+            self.assertEqual(detect_subject("fcc-2009", qn, None), expected, f"fcc-2009 Q{qn}")
 
 
 if __name__ == "__main__":
