@@ -13,6 +13,7 @@ import {
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
+import { ReportQuestionDialog } from '@/components/practice/report-question-dialog';
 import { ERROR_TAXONOMY, type ErrorCode } from '@/modules/learning-engine/error-classifier';
 import { cn } from '@/lib/utils';
 
@@ -501,13 +502,20 @@ export function QuestionRunner({
                 )}
               </div>
 
-              <div className="flex items-center gap-1.5 text-xs font-mono text-[var(--fg-muted)] shrink-0">
-                <Clock className="h-3.5 w-3.5" />
-                <span className="text-[var(--fg)]">
-                  {String(Math.floor(elapsedSeconds / 60)).padStart(2, '0')}:
-                  {String(elapsedSeconds % 60).padStart(2, '0')}
-                </span>
-                <span className="text-[11px]">/ {currentItem.expectedSeconds}s</span>
+              <div className="flex items-center gap-2 shrink-0">
+                <div className="flex items-center gap-1.5 text-xs font-mono text-[var(--fg-muted)]">
+                  <Clock className="h-3.5 w-3.5" />
+                  <span className="text-[var(--fg)]">
+                    {String(Math.floor(elapsedSeconds / 60)).padStart(2, '0')}:
+                    {String(elapsedSeconds % 60).padStart(2, '0')}
+                  </span>
+                  <span className="text-[11px]">/ {currentItem.expectedSeconds}s</span>
+                </div>
+                <ReportQuestionDialog
+                  questionId={currentItem.questionId}
+                  questionVersionId={currentItem.questionVersionId}
+                  externalCode={currentItem.externalCode}
+                />
               </div>
             </div>
 

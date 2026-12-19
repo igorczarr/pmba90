@@ -5,6 +5,7 @@ import { CheckCircle2, Clock, Flag, Send, XCircle } from 'lucide-react';
 import Link from 'next/link';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { ReportQuestionDialog } from '@/components/practice/report-question-dialog';
 import type { AttemptResultSnapshot } from '@/db/schema';
 import { cn } from '@/lib/utils';
 
@@ -379,26 +380,32 @@ export function ExamRunner({ initialAttemptId }: { initialAttemptId: string }) {
               <span>·</span>
               <span>{currentItem.subject.name}</span>
             </div>
-            <Button
-              type="button"
-              size="sm"
-              variant={
-                currentItem.savedResponse?.flaggedForReview
-                  ? 'default'
-                  : 'outline'
-              }
-              onClick={() =>
-                void saveAnswer(
-                  currentItem,
-                  currentItem.savedResponse?.selectedLetter ?? null,
-                  currentItem.savedResponse?.confidenceLevel ?? 3,
-                  !(currentItem.savedResponse?.flaggedForReview ?? false)
-                )
-              }
-            >
-              <Flag className="h-3.5 w-3.5" />
-              Marcar revisão
-            </Button>
+            <div className="flex items-center gap-2">
+              <ReportQuestionDialog
+                questionId={currentItem.questionId}
+                questionVersionId={currentItem.questionVersionId}
+              />
+              <Button
+                type="button"
+                size="sm"
+                variant={
+                  currentItem.savedResponse?.flaggedForReview
+                    ? 'default'
+                    : 'outline'
+                }
+                onClick={() =>
+                  void saveAnswer(
+                    currentItem,
+                    currentItem.savedResponse?.selectedLetter ?? null,
+                    currentItem.savedResponse?.confidenceLevel ?? 3,
+                    !(currentItem.savedResponse?.flaggedForReview ?? false)
+                  )
+                }
+              >
+                <Flag className="h-3.5 w-3.5" />
+                Marcar revisão
+              </Button>
+            </div>
           </div>
 
           {currentItem.contextText && (

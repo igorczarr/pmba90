@@ -424,6 +424,144 @@ def parse_simulado_2019_keys(doc: fitz.Document) -> dict[str, str]:
     return {str(int(k)): v for k, v in re.findall(r"\b(\d{2})\s+([A-E])\b", txt)}
 
 
+PUA_BLANK_RE = re.compile(r"(?:[\uf000-\uf8ff]\s*)+")
+
+
+def sanitize_context_text(text: str) -> str:
+    """Normaliza quebras de linha, hifenizações e glifos PUA de lacunas em textos-base."""
+    normalized = text.replace("\r\n", "\n").replace("\r", "\n")
+    # Substitui sequências de glifos privados (ex.: \uf04b) por lacuna visível
+    normalized = PUA_BLANK_RE.sub(" ____ ", normalized)
+    # Remove linhas de cabeçalho/rodapé de ruído
+    cleaned_lines: list[str] = []
+    for raw in normalized.split("\n"):
+        line = raw.strip()
+        if not line:
+            cleaned_lines.append("")
+            continue
+        if NOISE_LINE_RE.search(line):
+            continue
+        cleaned_lines.append(line)
+
+    # Reagrupa parágrafos mantendo quebras de parágrafo explícitas
+    joined = "\n".join(cleaned_lines)
+    # Remove hifenização quebrada entre linhas (ex.: "bem-\n-sucedida" ou "pala-\nvra")
+    joined = re.sub(r"-\s*\n\s*-", "-", joined)
+    joined = re.sub(r"([a-záéíóúâêôãõç])-\n([a-záéíóúâêôãõç])", r"\1\2", joined)
+    # Colapsa múltiplas linhas em branco
+    joined = re.sub(r"\n{3,}", "\n\n", joined)
+    # Colapsa espaços duplicados dentro de cada linha
+    final_lines = [re.sub(r"[ \t]{2,}", " ", ln).strip() for ln in joined.split("\n")]
+    return "\n".join(final_lines).strip()
+
+
+def _slice_between(text: str, start_pat: str, end_pat: str | None) -> str:
+    start_m = re.search(start_pat, text, re.IGNORECASE)
+    if not start_m:
+        return ""
+    sub = text[start_m.start() :]
+    if end_pat:
+        end_m = re.search(end_pat, sub, re.IGNORECASE | re.MULTILINE)
+        if end_m:
+            sub = sub[: end_m.start()]
+    return sanitize_context_text(sub)
+
+
+def extract_shared_contexts(doc: fitz.Document, slug: str) -> dict[int, str]:
+    """Extrai textos-base compartilhados de Língua Portuguesa mapeados por número de questão."""
+    contexts: dict[int, str] = {}
+
+    if slug == "fcc-2023":
+        p2 = doc[1].get_text("text")
+        t1 = _slice_between(
+            p2,
+            r"Aten[çc][ãa]o:\s*Para responder às quest[õo]es de n[úu]meros 1 a 8",
+            r"^\s*1\.\s*\n\s*Na cr[ôo]nica",
+        )
+        if t1:
+            # Limpa quebras isoladas entre número de parágrafo ("1.") e o texto
+            t1 = re.sub(r"\n(\d{1,2}\.)\s*\n\s*", r"\n\1 ", t1)
+            for qn in range(1, 9):
+                contexts[qn] = t1
+
+        p4 = doc[3].get_text("text")
+        t2 = _slice_between(
+            p4,
+            r"Aten[çc][ãa]o:\s*Leia o texto do economista Ignacy Sachs",
+            r"^\s*9\.\s*$",
+        )
+        if t2:
+            # Compacta linhas quebradas ao redor das lacunas ____ I, ____ II, ____ III
+            t2 = re.sub(r"\s*\n\s*", " ", t2)
+            t2 = re.sub(r"(____)\s*(I{1,3})\b", r"\1 (\2)", t2)
+            t2 = re.sub(r"\s{2,}", " ", t2).strip()
+            for qn in (9, 10):
+                contexts[qn] = t2
+
+    elif slug == "ibfc-2020":
+        p3 = extract_page_ordered(doc[2], True)
+        t1 = _slice_between(
+            p3,
+            r"Leia o texto abaixo para responder",
+            r"^\s*1\)\s*$",
+        )
+        if t1:
+            for qn in range(1, 8):
+                contexts[qn] = t1
+        contexts[10] = (
+            "[Recurso visual: esta questão baseia-se em uma charge presente no "
+            "caderno original IBFC 2020 (p. 4), não reproduzida em texto puro.]"
+        )
+
+    elif slug == "ibfc-2017":
+        p3 = extract_page_ordered(doc[2], True)
+        t1 = _slice_between(
+            p3,
+            r"^\s*Texto I\s*$",
+            r"^\s*1\)\s*",
+        )
+        if not t1:
+            t1 = _slice_between(p3, r"Texto I", r"^\s*1\)\s*")
+        if t1:
+            for qn in range(1, 7):
+                contexts[qn] = t1
+        visual_note = (
+            "[Recurso visual: esta questão refere-se ao Texto II (tirinha) do "
+            "caderno original IBFC 2017 (p. 3), não reproduzido em texto puro.]"
+        )
+        for qn in (7, 8, 9):
+            contexts[qn] = visual_note
+
+    elif slug == "simulado-2017":
+        p2 = extract_page_ordered(doc[1], True)
+        p3 = extract_page_ordered(doc[2], True)
+        combined = p2 + "\n" + p3
+        t1 = _slice_between(
+            combined,
+            r"Texto I\s*\(Quest[õo]es\s*8\s*a\s*10\)",
+            r"^\s*8\.\s+",
+        )
+        if t1:
+            # Junta linhas justificadas curtas do PDF em parágrafo contínuo legível
+            t1 = re.sub(r"(?<!\n)\n(?!\n)", " ", t1)
+            t1 = re.sub(r"\s{2,}", " ", t1).strip()
+            for qn in (8, 9, 10):
+                contexts[qn] = t1
+
+    elif slug == "simulado-2019":
+        p3 = extract_page_ordered(doc[2], False)
+        t1 = _slice_between(
+            p3,
+            r"Texto I\s*\(Quest[õo]es\s*0?6\s*a\s*10\)",
+            r"^\s*SimuladosBR\s*$",
+        )
+        if t1:
+            for qn in range(6, 11):
+                contexts[qn] = t1
+
+    return contexts
+
+
 def build_bundle(
     *,
     external_prefix: str,
@@ -437,6 +575,7 @@ def build_bundle(
     extracted_questions: list[dict[str, Any]],
     keys_map: dict[str, str] | None,
     license_notes: str,
+    contexts_map: dict[int, str] | None = None,
 ) -> dict[str, Any]:
     out_q: list[dict[str, Any]] = []
     for q in extracted_questions:
@@ -479,7 +618,7 @@ def build_bundle(
 
         q_status = default_status if (ak["status"] in ("definitive", "annulled_award_all") or default_status == "draft") else "draft"
 
-        out_q.append({
+        q_payload: dict[str, Any] = {
             "externalCode": f"{external_prefix}-Q{num:03d}",
             "subjectSlug": subj,
             "skillCodes": [skill],
@@ -495,7 +634,10 @@ def build_bundle(
             "objectiveExplanation": obj_exp,
             "options": q["options"],
             "answerKey": ak,
-        })
+        }
+        if contexts_map and num in contexts_map and contexts_map[num].strip():
+            q_payload["contextText"] = contexts_map[num].strip()
+        out_q.append(q_payload)
 
     return {
         "competitionVersionCode": "SAEB-02-2022",
@@ -553,6 +695,8 @@ def main() -> int:
         elif ksrc == "sim2019":
             keys_map = parse_simulado_2019_keys(doc)
 
+        contexts_map = extract_shared_contexts(doc, slug)
+
         bundle = build_bundle(
             external_prefix=prefix,
             title=title,
@@ -565,6 +709,7 @@ def main() -> int:
             extracted_questions=extracted,
             keys_map=keys_map,
             license_notes=notes,
+            contexts_map=contexts_map,
         )
 
         out_path = OUT_DIR / f"{slug}.json"
@@ -572,9 +717,10 @@ def main() -> int:
 
         pub = sum(1 for q in bundle["questions"] if q["status"] == "published")
         draft = sum(1 for q in bundle["questions"] if q["status"] == "draft")
+        with_ctx = sum(1 for q in bundle["questions"] if q.get("contextText"))
         found = {q["questionNumber"] for q in bundle["questions"]}
         missing = sorted(set(range(1, max_q + 1)) - found)
-        print(f"[{slug}] total={len(bundle['questions'])}/{max_q} | pub={pub} draft={draft} | missing={missing[:15]}" + ("..." if len(missing) > 15 else ""))
+        print(f"[{slug}] total={len(bundle['questions'])}/{max_q} | pub={pub} draft={draft} ctx={with_ctx} | missing={missing[:15]}" + ("..." if len(missing) > 15 else ""))
 
     return 0
 

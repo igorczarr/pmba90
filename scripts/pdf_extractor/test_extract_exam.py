@@ -1,6 +1,10 @@
 import unittest
 from scripts.pdf_extractor.extract_exam import parse_exam_pages
-from scripts.pdf_extractor.extract_storage_corpus import split_options_from_block
+from scripts.pdf_extractor.extract_storage_corpus import (
+    build_bundle,
+    sanitize_context_text,
+    split_options_from_block,
+)
 
 
 class ExtractExamTests(unittest.TestCase):
@@ -62,6 +66,47 @@ Em relação ao art. 5º da CF/88:""",
         self.assertEqual(q2["externalCode"], "PMBA-2023-FCC-Q002")
         self.assertEqual(q2["sourcePage"], 1)
         self.assertEqual(len(q2["options"]), 5)
+
+    def test_sanitize_context_text_replaces_pua_blanks_and_hyphenation(self) -> None:
+        raw = "Quase sessenta após\n\uf04b\n\uf04bI\npublicação, graças \uf04b II bem-\n-sucedida."
+        cleaned = sanitize_context_text(raw)
+        self.assertNotIn("\uf04b", cleaned)
+        self.assertIn("____", cleaned)
+        self.assertIn("bem-sucedida", cleaned)
+
+    def test_build_bundle_attaches_shared_context_text(self) -> None:
+        extracted = [
+            {
+                "number": 1,
+                "page": 2,
+                "subjectSlug": "lingua-portuguesa",
+                "stem": "Segundo o texto, assinale a correta.",
+                "options": [
+                    {"letter": "A", "text": "Opt A"},
+                    {"letter": "B", "text": "Opt B"},
+                    {"letter": "C", "text": "Opt C"},
+                    {"letter": "D", "text": "Opt D"},
+                ],
+            }
+        ]
+        bundle = build_bundle(
+            external_prefix="TEST-CTX",
+            title="Teste",
+            board="FCC",
+            year=2023,
+            origin_type="official",
+            validation_level="A",
+            default_status="published",
+            filename="t.pdf",
+            extracted_questions=extracted,
+            keys_map={"1": "A"},
+            license_notes="teste",
+            contexts_map={1: "Texto-base de exemplo."},
+        )
+        self.assertEqual(
+            bundle["questions"][0].get("contextText"),
+            "Texto-base de exemplo.",
+        )
 
 
 if __name__ == "__main__":

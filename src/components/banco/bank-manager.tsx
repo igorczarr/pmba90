@@ -5,6 +5,8 @@ import { CheckCircle2, FileUp, Scale, Search } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input, Textarea } from '@/components/ui/input';
+import { ReportsTriage } from '@/components/banco/reports-triage';
+import { cn } from '@/lib/utils';
 
 interface BankQuestionItem {
   id: string;
@@ -44,6 +46,8 @@ export function BankManager({
   const [items, setItems] = useState<BankQuestionItem[]>([]);
   const [subjectFilter, setSubjectFilter] = useState('');
   const [loading, setLoading] = useState(false);
+  const [activeTab, setActiveTab] = useState<'catalogo' | 'reportes' | 'importar'>('catalogo');
+  const [openReportsCount, setOpenReportsCount] = useState<number>(0);
 
   const [jsonText, setJsonText] = useState('');
   const [importResult, setImportResult] = useState<string | null>(null);
@@ -91,6 +95,22 @@ export function BankManager({
       cancelled = true;
     };
   }, [subjectFilter]);
+
+  useEffect(() => {
+    if (!isAdmin) return;
+    let cancelled = false;
+    fetch('/api/v1/reports?status=open')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!cancelled && d && typeof d.openCount === 'number') {
+          setOpenReportsCount(d.openCount);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [isAdmin]);
 
   async function handleFileUpload(e: ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0];
@@ -214,6 +234,65 @@ export function BankManager({
       </section>
 
       {isAdmin && (
+        <div
+          role="tablist"
+          aria-label="Seções do banco de questões"
+          className="flex flex-wrap gap-6 border-b border-[var(--border)]"
+        >
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === 'catalogo'}
+            onClick={() => setActiveTab('catalogo')}
+            className={cn(
+              'pb-2.5 text-sm font-medium border-b-2 -mb-px transition-colors cursor-pointer',
+              activeTab === 'catalogo'
+                ? 'border-[var(--accent)] text-[var(--fg)]'
+                : 'border-transparent text-[var(--fg-muted)] hover:text-[var(--fg)]'
+            )}
+          >
+            Catálogo & Gabaritos
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === 'reportes'}
+            onClick={() => setActiveTab('reportes')}
+            className={cn(
+              'inline-flex items-center gap-1.5 pb-2.5 text-sm font-medium border-b-2 -mb-px transition-colors cursor-pointer',
+              activeTab === 'reportes'
+                ? 'border-[var(--accent)] text-[var(--fg)]'
+                : 'border-transparent text-[var(--fg-muted)] hover:text-[var(--fg)]'
+            )}
+          >
+            <span>Triagem de Reportes</span>
+            <span
+              className={cn(
+                'font-mono text-xs',
+                openReportsCount > 0 ? 'text-[var(--warning)] font-semibold' : 'text-[var(--fg-muted)]'
+              )}
+            >
+              ({openReportsCount})
+            </span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === 'importar'}
+            onClick={() => setActiveTab('importar')}
+            className={cn(
+              'pb-2.5 text-sm font-medium border-b-2 -mb-px transition-colors cursor-pointer',
+              activeTab === 'importar'
+                ? 'border-[var(--accent)] text-[var(--fg)]'
+                : 'border-transparent text-[var(--fg-muted)] hover:text-[var(--fg)]'
+            )}
+          >
+            Importar Lote JSON
+          </button>
+        </div>
+      )}
+
+      {isAdmin && activeTab === 'importar' && (
         <section className="space-y-3 border-b border-[var(--border)] pb-6">
           <div className="space-y-1">
             <h2 className="flex items-center gap-2 text-sm font-semibold">
@@ -254,6 +333,16 @@ export function BankManager({
             {importing ? 'Importando...' : 'Validar e importar lote'}
           </Button>
         </section>
+      )}
+
+      {isAdmin && activeTab === 'reportes' && (
+        <ReportsTriage
+          onOpenCountChange={setOpenReportsCount}
+          onRectifyQuestion={(qId) => {
+            setRectifyQuestionId(qId);
+            setActiveTab('catalogo');
+          }}
+        />
       )}
 
       {rectifyMsg && (
@@ -324,6 +413,7 @@ export function BankManager({
         </section>
       )}
 
+      {(!isAdmin || activeTab === 'catalogo') && (
       <section className="space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--border)] pb-2.5">
           <h2 className="flex items-center gap-2 text-sm font-semibold">
@@ -401,6 +491,7 @@ export function BankManager({
           </ul>
         )}
       </section>
+      )}
     </div>
   );
 }

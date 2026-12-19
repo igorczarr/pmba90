@@ -4,3 +4,4 @@ export * from './syllabus';
 export * from './questions';
 export * from './practice';
 export * from './learning';
+export * from './reports';
