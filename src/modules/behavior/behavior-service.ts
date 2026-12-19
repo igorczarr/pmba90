@@ -1,4 +1,4 @@
-import { and, desc, eq, lte, sql } from 'drizzle-orm';
+import { and, desc, eq, lte, ne, or, sql } from 'drizzle-orm';
 import type { Database } from '@/db';
 import {
   achievementAwards,
@@ -45,7 +45,9 @@ import { PROFILE_PRESETS, type StudyProfileTier } from './profile-schema';
 import {
   type StreakSummary,
   computeStreakAndHeatmap,
+  countWeeklyNovelReliable,
   toBahiaDateKey,
+  toBahiaIsoWeekKey,
 } from './streak';
 
 export interface StudyProfileDTO {
@@ -130,6 +132,10 @@ export interface CoreUserBehaviorState {
     novelCorrectCount: number;
     reviewsCompletedCount: number;
     totalAnsweredToday: number;
+  };
+  weeklyStats: {
+    weekKey: string;
+    novelReliableCount: number;
   };
   reviewStateMap: Map<
     string,
@@ -471,6 +477,10 @@ export async function loadCoreBehaviorState(
       reviewsCompletedCount: todayReviews,
       totalAnsweredToday: todayTotal,
     },
+    weeklyStats: {
+      weekKey: toBahiaIsoWeekKey(now),
+      novelReliableCount: countWeeklyNovelReliable(respRows, now),
+    },
     reviewStateMap,
     expectedBySubjectMap,
     unseenAvailableBySkill,
@@ -502,7 +512,28 @@ export async function syncAchievementsAndMissions(
   }
 
   const todayKey = toBahiaDateKey(now);
-  const weekKey = `W-${todayKey.slice(0, 7)}-${Math.ceil(Number(todayKey.slice(8, 10)) / 7)}`;
+  const weekKey = state.weeklyStats.weekKey;
+
+  // Expire stale daily/weekly active missions from previous periods (including legacy W-YYYY-MM-* keys)
+  await db
+    .update(missionRecords)
+    .set({ status: 'expired' })
+    .where(
+      and(
+        eq(missionRecords.userId, userId),
+        eq(missionRecords.status, 'active'),
+        or(
+          and(
+            eq(missionRecords.scope, 'daily'),
+            ne(missionRecords.periodKey, todayKey)
+          ),
+          and(
+            eq(missionRecords.scope, 'weekly'),
+            ne(missionRecords.periodKey, weekKey)
+          )
+        )
+      )
+    );
 
   const [firstCriticalSkill] = state.heatmapSkills.filter(
     (s) => s.state === 'critica'
@@ -516,8 +547,8 @@ export async function syncAchievementsAndMissions(
       periodKey: todayKey,
       scope: 'daily' as const,
       missionType: 'daily_novel_warmup',
-      title: 'Aquecimento operacional',
-      description: `Resolver ${Math.min(10, state.profile.dailyQuestionsTarget)} questões inéditas confiáveis hoje (confiança ≥ 2).`,
+      title: 'Aquecimento diário',
+      description: `Resolver ${Math.min(10, state.profile.dailyQuestionsTarget)} questões inéditas com segurança hoje.`,
       targetCount: Math.min(10, state.profile.dailyQuestionsTarget),
       currentCount: state.todayStats.novelReliableCount,
       xpReward: 50,
@@ -526,13 +557,13 @@ export async function syncAchievementsAndMissions(
       periodKey: weekKey,
       scope: 'weekly' as const,
       missionType: 'weekly_precision_50',
-      title: 'Operação precisão semanal',
+      title: 'Meta semanal de precisão',
       description:
         weakestSubject
-          ? `Concluir 25 inéditas confiáveis na semana (foco sugerido: ${weakestSubject.subjectName}).`
-          : 'Concluir 25 inéditas confiáveis nesta semana com confiança ≥ 2.',
+          ? `Concluir 25 questões inéditas na semana, priorizando ${weakestSubject.subjectName}.`
+          : 'Concluir 25 questões inéditas com segurança nesta semana.',
       targetCount: 25,
-      currentCount: Math.min(25, state.snapshot.unseenReliableTotal),
+      currentCount: Math.min(25, state.weeklyStats.novelReliableCount),
       xpReward: 150,
     },
     {
@@ -540,11 +571,11 @@ export async function syncAchievementsAndMissions(
       scope: 'mastery' as const,
       missionType: 'mastery_consolidate_skill',
       title: firstCriticalSkill
-        ? `Recuperar ${firstCriticalSkill.skillCode}`
+        ? `Recuperar ${firstCriticalSkill.skillName}`
         : 'Consolidar primeira habilidade',
       description: firstCriticalSkill
-        ? `Atingir ≥ 80% com 20 inéditas confiáveis em ${firstCriticalSkill.skillName}.`
-        : 'Consolidar 1 habilidade do edital com ≥ 20 inéditas confiáveis em ≥ 3 sessões.',
+        ? `Atingir 80% em 20 inéditas de ${firstCriticalSkill.skillName}.`
+        : 'Consolidar 1 habilidade do edital com 20 inéditas em 3 sessões.',
       targetCount: firstCriticalSkill ? 20 : 1,
       currentCount: firstCriticalSkill
         ? firstCriticalSkill.sampleCurrent

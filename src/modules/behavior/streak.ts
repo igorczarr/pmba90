@@ -61,7 +61,7 @@ function weekdayFromKey(dateKey: string): number {
   return new Date(Date.UTC(y ?? 2026, (m ?? 1) - 1, d ?? 1)).getUTCDay();
 }
 
-function isoWeekKey(dateKey: string): string {
+export function isoWeekKey(dateKey: string): string {
   const [y, m, d] = dateKey.split('-').map(Number);
   const dt = new Date(Date.UTC(y ?? 2026, (m ?? 1) - 1, d ?? 1));
   const day = dt.getUTCDay() || 7;
@@ -69,6 +69,29 @@ function isoWeekKey(dateKey: string): string {
   const yearStart = new Date(Date.UTC(dt.getUTCFullYear(), 0, 1));
   const weekNo = Math.ceil(((dt.getTime() - yearStart.getTime()) / 86400000 + 1) / 7);
   return `${dt.getUTCFullYear()}-W${String(weekNo).padStart(2, '0')}`;
+}
+
+export function toBahiaIsoWeekKey(date: Date): string {
+  return isoWeekKey(toBahiaDateKey(date));
+}
+
+export function countWeeklyNovelReliable(
+  responses: Array<{
+    answeredAt: Date;
+    isFirstSeen: boolean;
+    confidenceLevel: number;
+  }>,
+  now = new Date()
+): number {
+  const currentWeekKey = toBahiaIsoWeekKey(now);
+  let count = 0;
+  for (const r of responses) {
+    if (!r.isFirstSeen || r.confidenceLevel < 2) continue;
+    if (toBahiaIsoWeekKey(r.answeredAt) === currentWeekKey) {
+      count += 1;
+    }
+  }
+  return count;
 }
 
 interface DayAgg {

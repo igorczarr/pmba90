@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { computeStreakAndHeatmap, type StreakResponseInput } from './streak';
+import {
+  computeStreakAndHeatmap,
+  countWeeklyNovelReliable,
+  toBahiaIsoWeekKey,
+  type StreakResponseInput,
+} from './streak';
 
 function makeQualified(isoDate: string, count: number): StreakResponseInput[] {
   return Array.from({ length: count }, () => ({
@@ -94,5 +99,63 @@ describe('computeStreakAndHeatmap', () => {
 
     expect(res.currentStreak).toBe(0);
     expect(res.longestStreak).toBe(2);
+  });
+});
+
+describe('countWeeklyNovelReliable', () => {
+  it('conta apenas inéditas confiáveis (>=2) dentro da semana ISO em America/Bahia', () => {
+    // 2026-12-19 é sábado (semana ISO 2026-W51: seg 14/12 a dom 20/12)
+    const now = new Date('2026-12-19T15:00:00Z');
+    const responses = [
+      // Conta: segunda da semana ISO atual
+      {
+        answeredAt: new Date('2026-12-14T12:00:00Z'),
+        isFirstSeen: true,
+        confidenceLevel: 2,
+      },
+      // Conta: sábado atual com confiança 3
+      {
+        answeredAt: new Date('2026-12-19T14:00:00Z'),
+        isFirstSeen: true,
+        confidenceLevel: 3,
+      },
+      // Ignora: chute (confiança 1)
+      {
+        answeredAt: new Date('2026-12-19T14:10:00Z'),
+        isFirstSeen: true,
+        confidenceLevel: 1,
+      },
+      // Ignora: questão repetida
+      {
+        answeredAt: new Date('2026-12-18T14:00:00Z'),
+        isFirstSeen: false,
+        confidenceLevel: 3,
+      },
+      // Ignora: semana ISO anterior (domingo 13/12)
+      {
+        answeredAt: new Date('2026-12-13T23:00:00Z'),
+        isFirstSeen: true,
+        confidenceLevel: 3,
+      },
+    ];
+
+    expect(toBahiaIsoWeekKey(now)).toBe('2026-W51');
+    expect(countWeeklyNovelReliable(responses, now)).toBe(2);
+  });
+
+  it('respeita virada exata de domingo 23:59 para segunda 00:01 em America/Bahia (UTC-3)', () => {
+    const sundayNightBahia = new Date('2026-12-21T02:59:00Z'); // 2026-12-20 23:59 BA
+    const mondayMorningBahia = new Date('2026-12-21T03:01:00Z'); // 2026-12-21 00:01 BA
+
+    expect(toBahiaIsoWeekKey(sundayNightBahia)).toBe('2026-W51');
+    expect(toBahiaIsoWeekKey(mondayMorningBahia)).toBe('2026-W52');
+
+    const responses = [
+      { answeredAt: sundayNightBahia, isFirstSeen: true, confidenceLevel: 3 },
+      { answeredAt: mondayMorningBahia, isFirstSeen: true, confidenceLevel: 3 },
+    ];
+
+    expect(countWeeklyNovelReliable(responses, sundayNightBahia)).toBe(1);
+    expect(countWeeklyNovelReliable(responses, mondayMorningBahia)).toBe(1);
   });
 });

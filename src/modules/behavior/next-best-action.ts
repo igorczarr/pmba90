@@ -146,8 +146,8 @@ export function scoreSkillCandidates(
         primaryKind = 'review';
         primaryReason =
           c.overdueDays > 0
-            ? `Revisão FSRS atrasada em ${c.overdueDays} dia(s) para evitar esquecimento.`
-            : 'Revisão FSRS vencida hoje para consolidar retenção.';
+            ? `Revisão atrasada há ${c.overdueDays} ${c.overdueDays === 1 ? 'dia' : 'dias'} para evitar esquecimento.`
+            : 'Revisão programada para hoje.';
       } else if (
         c.masteryStatus === 'prioridade_alta' ||
         (c.reliableAccuracy !== null && c.reliableAccuracy < 0.65)
@@ -211,10 +211,10 @@ function allocateBlocks(
 
     const kindLabel =
       p.primaryKind === 'review'
-        ? 'Revisão FSRS'
+        ? 'Revisão agendada'
         : p.primaryKind === 'weakness'
           ? 'Recuperação dirigida'
-          : 'Inéditas (exploração)';
+          : 'Questões inéditas';
 
     return {
       id: `${prefix}-${idx + 1}`,
@@ -270,7 +270,7 @@ export function buildNextBestAction(
 
   const rationaleParts: string[] = [];
   if (primaryPicks.some((p) => p.primaryKind === 'review')) {
-    rationaleParts.push('há revisões FSRS pendentes para proteger retenção');
+    rationaleParts.push('há revisões programadas para proteger o que você já domina');
   }
   if (primaryPicks.some((p) => p.primaryKind === 'weakness')) {
     rationaleParts.push('existem lacunas de precisão em habilidades relevantes do edital');

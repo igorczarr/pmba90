@@ -241,7 +241,7 @@ export function computeReadinessIndex(input: {
     },
     {
       key: 'mastery',
-      label: 'Domínio & retenção FSRS',
+      label: 'Domínio e retenção',
       weightPct: 25,
       valuePct: Math.round(masteryPct * 100),
       contribution: Number((masteryPct * 25).toFixed(1)),
@@ -256,7 +256,7 @@ export function computeReadinessIndex(input: {
     },
     {
       key: 'consistency',
-      label: 'Consistência (30 dias)',
+      label: 'Constância em 30 dias',
       weightPct: 10,
       valuePct: Math.round(consistencyPct * 100),
       contribution: Number((consistencyPct * 10).toFixed(1)),
@@ -274,7 +274,7 @@ export function computeReadinessIndex(input: {
         ? Math.round(input.weightedUnseenAccuracy * 100)
         : null,
     disclaimer:
-      'Indicador composto transparente de preparação (não representa probabilidade estatística de aprovação).',
+      'Mede seu nível atual de preparo pelo histórico real — não representa probabilidade de aprovação.',
     components,
     benchmarks: [
       {

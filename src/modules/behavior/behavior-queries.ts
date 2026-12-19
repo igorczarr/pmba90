@@ -6,7 +6,9 @@ import {
   loadCoreBehaviorState,
   syncAchievementsAndMissions,
 } from './behavior-service';
+import { buildDailyBriefing } from './daily-briefing';
 import { buildNextBestAction } from './next-best-action';
+import { toBahiaDateKey, toBahiaIsoWeekKey } from './streak';
 
 export async function getCommandCenterData(
   db: Database,
@@ -71,8 +73,20 @@ export async function getCommandCenterData(
     .sort((a, b) => (a.reliableAccuracy ?? 1) - (b.reliableAccuracy ?? 1))
     .slice(0, 5);
 
+  const todayKey = toBahiaDateKey(now);
+  const weekKey = toBahiaIsoWeekKey(now);
+  const dailyBriefing = buildDailyBriefing({
+    dateKey: todayKey,
+    overview: state.overview,
+    todayStats: state.todayStats,
+    heatmapSkills: state.heatmapSkills,
+    errorIntelligence: state.errorIntelligence,
+    expectedBySubjectMap: state.expectedBySubjectMap,
+  });
+
   return {
     profile: state.profile,
+    dailyBriefing,
     dailyIndicators: {
       study: {
         current: state.todayStats.studyMinutes,
@@ -142,7 +156,13 @@ export async function getCommandCenterData(
       alternative: nba.alternative,
     },
     activeMissions: missions
-      .filter((m) => m.status === 'active' || m.scope === 'daily')
+      .filter(
+        (m) =>
+          m.status !== 'expired' &&
+          (m.periodKey === todayKey ||
+            m.periodKey === weekKey ||
+            m.scope === 'mastery')
+      )
       .slice(0, 3)
       .map((m) => ({
         id: m.id,

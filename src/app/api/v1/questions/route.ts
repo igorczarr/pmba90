@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { and, asc, desc, eq, inArray } from 'drizzle-orm';
+import { and, asc, desc, eq, ilike, inArray, or } from 'drizzle-orm';
 import { getDb } from '@/db';
 import {
   attemptResponses,
@@ -28,6 +28,7 @@ export async function GET(req: NextRequest) {
     const onlyUnseen = params.get('onlyUnseen') === 'true';
     const hideAnswerKey = params.get('hideAnswerKey') === 'true';
     const includeAllStatuses = params.get('includeAllStatuses') === 'true';
+    const query = params.get('q')?.trim() ?? '';
     const limitParam = Number(params.get('limit') ?? '20');
     const limit = Number.isFinite(limitParam)
       ? Math.min(Math.max(limitParam, 1), 100)
@@ -77,6 +78,13 @@ export async function GET(req: NextRequest) {
           )
         : undefined,
       skillQuestionIds ? inArray(questions.id, skillQuestionIds) : undefined,
+      query.length > 0
+        ? or(
+            ilike(questions.externalCode, `%${query}%`),
+            ilike(questionVersions.stem, `%${query}%`),
+            ilike(subjects.name, `%${query}%`)
+          )
+        : undefined,
     ];
 
     const rows = await db

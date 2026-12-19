@@ -11,6 +11,7 @@ export interface AuthenticatedUser {
   id: string;
   name: string;
   email: string;
+  image: string | null;
   role: UserRole;
 }
 
@@ -42,6 +43,7 @@ export async function getSessionUser(): Promise<AuthenticatedUser | null> {
         id: users.id,
         name: users.name,
         email: users.email,
+        image: users.image,
         role: users.role,
       })
       .from(users)
@@ -56,6 +58,7 @@ export async function getSessionUser(): Promise<AuthenticatedUser | null> {
       id: dbUser.id,
       name: dbUser.name,
       email: dbUser.email,
+      image: dbUser.image ?? null,
       role: dbUser.role,
     };
   } catch {
