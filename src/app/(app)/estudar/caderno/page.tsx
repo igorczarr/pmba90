@@ -1,11 +1,18 @@
 import Link from 'next/link';
-import { FileText } from 'lucide-react';
+import { FileText, MessageSquare } from 'lucide-react';
+import {
+  ANNOTATION_KIND_LABELS,
+  COLOR_BADGE_VARIANT,
+} from '@/components/library/annotation-styles';
 import { SectionSubnav } from '@/components/shell/section-subnav';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { getDb } from '@/db';
 import { getSessionUser } from '@/lib/auth-guards';
-import { getNotebookData } from '@/modules/library/library-queries';
+import {
+  getNotebookAnnotations,
+  getNotebookData,
+} from '@/modules/library/library-queries';
 
 export const dynamic = 'force-dynamic';
 
@@ -14,7 +21,10 @@ export default async function EstudarCadernoPage() {
   if (!user) return null;
 
   const db = getDb();
-  const notes = await getNotebookData(db, user.id);
+  const [notes, annotations] = await Promise.all([
+    getNotebookData(db, user.id),
+    getNotebookAnnotations(db, user.id),
+  ]);
 
   return (
     <div className="space-y-6 animate-enter">
@@ -76,6 +86,56 @@ export default async function EstudarCadernoPage() {
           ))}
         </div>
       )}
+
+      {/* Annotations, pins and comments */}
+      <section className="space-y-3 border-t border-[var(--border)] pt-6">
+        <div className="space-y-1">
+          <h2 className="text-base font-semibold tracking-tight">
+            Marcações, pontos e comentários ({annotations.length})
+          </h2>
+          <p className="text-xs text-[var(--fg-muted)]">
+            Todos os trechos grifados, sublinhados, marcados e comentados nas aulas.
+          </p>
+        </div>
+
+        {annotations.length === 0 ? (
+          <p className="text-xs text-[var(--fg-muted)]">
+            Nenhuma marcação salva ainda. Abra qualquer aula e selecione um trecho
+            para grifar, sublinhar, marcar ponto ou comentar.
+          </p>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {annotations.map((ann) => (
+              <Link
+                key={ann.id}
+                href={`/estudar/${ann.unitSlug}`}
+                className="rounded-[6px] border border-[var(--border)] bg-[var(--surface)] surface-panel p-4 space-y-2 hover:border-[var(--accent)] transition-colors"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--fg-muted)]">
+                    {ann.subjectName} · {ann.unitCode}
+                  </span>
+                  <Badge
+                    variant={COLOR_BADGE_VARIANT[ann.color]}
+                    className="text-[10px]"
+                  >
+                    {ANNOTATION_KIND_LABELS[ann.kind]}
+                  </Badge>
+                </div>
+                <blockquote className="border-l-2 border-[var(--border-strong)] pl-2.5 text-xs text-[var(--fg)] line-clamp-3">
+                  “{ann.selectedText}”
+                </blockquote>
+                {ann.commentText && (
+                  <p className="flex items-start gap-1.5 text-xs text-[var(--fg-muted)]">
+                    <MessageSquare className="h-3.5 w-3.5 shrink-0 mt-0.5 text-[var(--accent)]" />
+                    <span className="line-clamp-3">{ann.commentText}</span>
+                  </p>
+                )}
+              </Link>
+            ))}
+          </div>
+        )}
+      </section>
     </div>
   );
 }

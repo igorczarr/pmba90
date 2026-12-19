@@ -2,6 +2,7 @@ import { and, eq } from 'drizzle-orm';
 import type { Database } from '@/db';
 import {
   studyUnits,
+  userStudyAnnotations,
   userStudyNotes,
   userStudyProgress,
   userVideoProgress,
@@ -383,4 +384,121 @@ export async function syncUnitValidationForSkill(
     await recomputeAndSaveUnitStatus(db, userId, u.id);
   }
   await getTodayStudyPlan(db, userId, { forceRecalculate: true });
+}
+
+export async function createStudyAnnotation(
+  db: Database,
+  userId: string,
+  params: {
+    studyUnitId: string;
+    blockId: string;
+    kind: 'highlight' | 'underline' | 'pin' | 'comment';
+    color: 'amber' | 'olive' | 'crimson';
+    startOffset: number;
+    endOffset: number;
+    selectedText: string;
+    commentText: string | null;
+  }
+) {
+  const [unit] = await db
+    .select({ id: studyUnits.id })
+    .from(studyUnits)
+    .where(eq(studyUnits.id, params.studyUnitId))
+    .limit(1);
+  if (!unit) return null;
+
+  const now = new Date();
+  const [created] = await db
+    .insert(userStudyAnnotations)
+    .values({
+      userId,
+      studyUnitId: params.studyUnitId,
+      blockId: params.blockId,
+      kind: params.kind,
+      color: params.color,
+      startOffset: params.startOffset,
+      endOffset: params.endOffset,
+      selectedText: params.selectedText.trim().slice(0, 2000),
+      commentText: params.commentText?.trim() || null,
+      createdAt: now,
+      updatedAt: now,
+    })
+    .returning();
+
+  if (!created) return null;
+  return {
+    id: created.id,
+    studyUnitId: created.studyUnitId,
+    blockId: created.blockId,
+    kind: created.kind,
+    color: created.color,
+    startOffset: created.startOffset,
+    endOffset: created.endOffset,
+    selectedText: created.selectedText,
+    commentText: created.commentText,
+    createdAt: created.createdAt.toISOString(),
+    updatedAt: created.updatedAt.toISOString(),
+  };
+}
+
+export async function updateStudyAnnotation(
+  db: Database,
+  userId: string,
+  annotationId: string,
+  patch: {
+    color?: 'amber' | 'olive' | 'crimson';
+    commentText?: string | null;
+    kind?: 'highlight' | 'underline' | 'pin' | 'comment';
+  }
+) {
+  const now = new Date();
+  const [updated] = await db
+    .update(userStudyAnnotations)
+    .set({
+      ...(patch.color ? { color: patch.color } : {}),
+      ...(patch.kind ? { kind: patch.kind } : {}),
+      ...(patch.commentText !== undefined
+        ? { commentText: patch.commentText?.trim() || null }
+        : {}),
+      updatedAt: now,
+    })
+    .where(
+      and(
+        eq(userStudyAnnotations.id, annotationId),
+        eq(userStudyAnnotations.userId, userId)
+      )
+    )
+    .returning();
+
+  if (!updated) return null;
+  return {
+    id: updated.id,
+    studyUnitId: updated.studyUnitId,
+    blockId: updated.blockId,
+    kind: updated.kind,
+    color: updated.color,
+    startOffset: updated.startOffset,
+    endOffset: updated.endOffset,
+    selectedText: updated.selectedText,
+    commentText: updated.commentText,
+    createdAt: updated.createdAt.toISOString(),
+    updatedAt: updated.updatedAt.toISOString(),
+  };
+}
+
+export async function deleteStudyAnnotation(
+  db: Database,
+  userId: string,
+  annotationId: string
+): Promise<boolean> {
+  const [deleted] = await db
+    .delete(userStudyAnnotations)
+    .where(
+      and(
+        eq(userStudyAnnotations.id, annotationId),
+        eq(userStudyAnnotations.userId, userId)
+      )
+    )
+    .returning({ id: userStudyAnnotations.id });
+  return Boolean(deleted);
 }

@@ -4,71 +4,16 @@ import { useState } from 'react';
 import { BookOpen, CheckCircle2, ExternalLink } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import type { StudyUnitFullDTO } from '@/modules/library/library-queries';
-
-function renderInlineEmphasis(text: string) {
-  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
-  return parts.map((part, idx) => {
-    if (part.startsWith('**') && part.endsWith('**')) {
-      return (
-        <strong key={idx} className="font-semibold text-[var(--fg)]">
-          {part.slice(2, -2)}
-        </strong>
-      );
-    }
-    if (part.startsWith('*') && part.endsWith('*')) {
-      return (
-        <em key={idx} className="italic">
-          {part.slice(1, -1)}
-        </em>
-      );
-    }
-    return <span key={idx}>{part}</span>;
-  });
-}
-
-function LessonMarkdownBlocks({ markdown }: { markdown: string }) {
-  const blocks = markdown.split(/\n{2,}/).filter(Boolean);
-  return (
-    <div className="space-y-3.5 text-sm leading-relaxed text-[var(--fg)]">
-      {blocks.map((rawBlock, idx) => {
-        const block = rawBlock.trim();
-        if (block.startsWith('## ')) {
-          return (
-            <h3
-              key={idx}
-              className="pt-2 text-base font-semibold tracking-tight text-[var(--fg)] border-b border-[var(--border)] pb-1"
-            >
-              {block.slice(3)}
-            </h3>
-          );
-        }
-        if (block.startsWith('### ')) {
-          return (
-            <h4 key={idx} className="text-sm font-semibold text-[var(--accent)]">
-              {block.slice(4)}
-            </h4>
-          );
-        }
-        const lines = block.split('\n');
-        if (lines.every((l) => l.trim().startsWith('- ') || /^\d+\.\s/.test(l.trim()))) {
-          return (
-            <ul key={idx} className="space-y-1.5 pl-4 list-disc text-[var(--fg)]">
-              {lines.map((line, lIdx) => (
-                <li key={lIdx}>
-                  {renderInlineEmphasis(
-                    line.trim().replace(/^-\s+/, '').replace(/^\d+\.\s+/, '')
-                  )}
-                </li>
-              ))}
-            </ul>
-          );
-        }
-        return <p key={idx}>{renderInlineEmphasis(block.replace(/\n/g, ' '))}</p>;
-      })}
-    </div>
-  );
-}
+import type {
+  StudyAnnotationDTO,
+  StudyUnitFullDTO,
+} from '@/modules/library/library-queries';
+import type {
+  AnnotationColor,
+  AnnotationKind,
+} from '@/modules/library/text-annotations';
+import { AnnotatedLessonBlocks } from './annotated-lesson-blocks';
+import { UnitAnnotationsPanel } from './unit-annotations-panel';
 
 export function StudyUnitReader({
   unit,
@@ -81,6 +26,75 @@ export function StudyUnitReader({
   const [readAt, setReadAt] = useState<string | null>(unit.progress.lessonReadAt);
   const [showAnswers, setShowAnswers] = useState<Record<number, boolean>>({});
   const [feedback, setFeedback] = useState<string | null>(null);
+  const [annotations, setAnnotations] = useState<StudyAnnotationDTO[]>(
+    unit.annotations ?? []
+  );
+  const [activeColor, setActiveColor] = useState<AnnotationColor>('amber');
+  const [activeAnnotationId, setActiveAnnotationId] = useState<string | null>(null);
+  const [focusedBlockId, setFocusedBlockId] = useState<string | null>(null);
+
+  function focusAnnotation(ann: StudyAnnotationDTO) {
+    setActiveAnnotationId(ann.id);
+    setFocusedBlockId(ann.blockId);
+    const el = document.getElementById(`annot-${ann.blockId}`);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    window.setTimeout(() => {
+      setFocusedBlockId((prev) => (prev === ann.blockId ? null : prev));
+    }, 1800);
+  }
+
+  async function handleCreateAnnotation(input: {
+    blockId: string;
+    kind: AnnotationKind;
+    color: AnnotationColor;
+    startOffset: number;
+    endOffset: number;
+    selectedText: string;
+    commentText?: string | null;
+  }) {
+    const res = await fetch('/api/v1/library/annotations', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        studyUnitId: unit.id,
+        ...input,
+      }),
+    });
+    if (!res.ok) {
+      setFeedback('Não foi possível salvar a marcação agora.');
+      return;
+    }
+    const data = (await res.json()) as { annotation: StudyAnnotationDTO };
+    setAnnotations((prev) => [...prev, data.annotation]);
+    setActiveAnnotationId(data.annotation.id);
+  }
+
+  async function handleUpdateAnnotation(
+    id: string,
+    patch: { commentText?: string | null }
+  ) {
+    const res = await fetch(`/api/v1/library/annotations/${id}`, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(patch),
+    });
+    if (!res.ok) return;
+    const data = (await res.json()) as { annotation: StudyAnnotationDTO };
+    setAnnotations((prev) =>
+      prev.map((a) => (a.id === id ? data.annotation : a))
+    );
+  }
+
+  async function handleDeleteAnnotation(id: string) {
+    const res = await fetch(`/api/v1/library/annotations/${id}`, {
+      method: 'DELETE',
+    });
+    if (!res.ok) return;
+    setAnnotations((prev) => prev.filter((a) => a.id !== id));
+    if (activeAnnotationId === id) setActiveAnnotationId(null);
+  }
 
   async function handleMarkRead() {
     setSaving(true);
@@ -113,18 +127,28 @@ export function StudyUnitReader({
 
   return (
     <div className="space-y-6">
-      {/* Main written lesson */}
-      <LessonMarkdownBlocks markdown={unit.lessonMarkdown} />
+      {/* Annotatable written lesson + summary schema */}
+      <AnnotatedLessonBlocks
+        markdown={unit.lessonMarkdown}
+        summarySchema={unit.summarySchema}
+        annotations={annotations}
+        activeColor={activeColor}
+        onChangeColor={setActiveColor}
+        focusedBlockId={focusedBlockId}
+        onCreateAnnotation={handleCreateAnnotation}
+        onSelectAnnotationId={(id) => {
+          const found = annotations.find((a) => a.id === id);
+          if (found) focusAnnotation(found);
+        }}
+      />
 
-      {/* Summary schema */}
-      <div className="rounded-[4px] border border-[var(--border-strong)] bg-[var(--surface-elevated)] p-3.5">
-        <p className="font-mono text-[10px] uppercase tracking-[0.08em] text-[var(--accent)] mb-1">
-          Síntese de bolso
-        </p>
-        <p className="text-xs font-medium leading-relaxed text-[var(--fg)]">
-          {unit.summarySchema}
-        </p>
-      </div>
+      <UnitAnnotationsPanel
+        annotations={annotations}
+        activeAnnotationId={activeAnnotationId}
+        onSelectAnnotation={focusAnnotation}
+        onUpdateAnnotation={handleUpdateAnnotation}
+        onDeleteAnnotation={handleDeleteAnnotation}
+      />
 
       {/* Concepts & Rules */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">

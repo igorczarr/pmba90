@@ -407,3 +407,44 @@ export const dailyStudyPlans = pgTable(
     ),
   ]
 );
+
+export const studyAnnotationKindEnum = pgEnum('study_annotation_kind', [
+  'highlight',
+  'underline',
+  'pin',
+  'comment',
+]);
+
+export const studyAnnotationColorEnum = pgEnum('study_annotation_color', [
+  'amber',
+  'olive',
+  'crimson',
+]);
+
+export const userStudyAnnotations = pgTable(
+  'user_study_annotations',
+  {
+    id: uuid('id').defaultRandom().primaryKey(),
+    userId: text('user_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    studyUnitId: uuid('study_unit_id')
+      .notNull()
+      .references(() => studyUnits.id, { onDelete: 'cascade' }),
+    blockId: text('block_id').notNull(),
+    kind: studyAnnotationKindEnum('kind').notNull(),
+    color: studyAnnotationColorEnum('color').notNull().default('amber'),
+    startOffset: integer('start_offset').notNull(),
+    endOffset: integer('end_offset').notNull(),
+    selectedText: text('selected_text').notNull(),
+    commentText: text('comment_text'),
+    createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+    updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [
+    index('user_study_annotations_user_unit_idx').on(
+      table.userId,
+      table.studyUnitId
+    ),
+  ]
+);

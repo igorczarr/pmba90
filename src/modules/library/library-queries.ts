@@ -22,6 +22,7 @@ import {
   skills,
   studyUnits,
   subjects,
+  userStudyAnnotations,
   userStudyNotes,
   userStudyProgress,
   userVideoProgress,
@@ -62,6 +63,20 @@ export interface VideoLessonDTO {
   notes: string | null;
   watchedSeconds: number;
   completed: boolean;
+}
+
+export interface StudyAnnotationDTO {
+  id: string;
+  studyUnitId: string;
+  blockId: string;
+  kind: 'highlight' | 'underline' | 'pin' | 'comment';
+  color: 'amber' | 'olive' | 'crimson';
+  startOffset: number;
+  endOffset: number;
+  selectedText: string;
+  commentText: string | null;
+  createdAt: string;
+  updatedAt: string;
 }
 
 export interface StudyNoteDTO {
@@ -120,6 +135,7 @@ export interface StudyUnitFullDTO {
     questionsValidatedAt: string | null;
   };
   note: StudyNoteDTO | null;
+  annotations: StudyAnnotationDTO[];
   videos: VideoLessonDTO[];
   skillStats: {
     unseenAvailable: number;
@@ -192,7 +208,7 @@ async function loadLibraryContext(db: Database, userId: string, now = new Date()
 
   const unitIds = unitRows.map((r) => r.unit.id);
 
-  const [progressRows, noteRows, videoRows, videoProgRows, recentErrorRows] =
+  const [progressRows, noteRows, annotationRows, videoRows, videoProgRows, recentErrorRows] =
     await Promise.all([
       unitIds.length
         ? db
@@ -215,6 +231,18 @@ async function loadLibraryContext(db: Database, userId: string, now = new Date()
                 inArray(userStudyNotes.studyUnitId, unitIds)
               )
             )
+        : Promise.resolve([]),
+      unitIds.length
+        ? db
+            .select()
+            .from(userStudyAnnotations)
+            .where(
+              and(
+                eq(userStudyAnnotations.userId, userId),
+                inArray(userStudyAnnotations.studyUnitId, unitIds)
+              )
+            )
+            .orderBy(asc(userStudyAnnotations.createdAt))
         : Promise.resolve([]),
       db
         .select({
@@ -254,6 +282,24 @@ async function loadLibraryContext(db: Database, userId: string, now = new Date()
 
   const progressMap = new Map(progressRows.map((p) => [p.studyUnitId, p]));
   const noteMap = new Map(noteRows.map((n) => [n.studyUnitId, n]));
+  const annotationsByUnit = new Map<string, StudyAnnotationDTO[]>();
+  for (const a of annotationRows) {
+    const list = annotationsByUnit.get(a.studyUnitId) ?? [];
+    list.push({
+      id: a.id,
+      studyUnitId: a.studyUnitId,
+      blockId: a.blockId,
+      kind: a.kind,
+      color: a.color,
+      startOffset: a.startOffset,
+      endOffset: a.endOffset,
+      selectedText: a.selectedText,
+      commentText: a.commentText,
+      createdAt: a.createdAt.toISOString(),
+      updatedAt: a.updatedAt.toISOString(),
+    });
+    annotationsByUnit.set(a.studyUnitId, list);
+  }
   const videoProgMap = new Map(videoProgRows.map((vp) => [vp.videoLessonId, vp]));
   const errorMap = new Map(recentErrorRows.map((r) => [r.skillId, r.errors]));
   const diagMap = new Map(state.skillDiagnostics.map((d) => [d.skillId, d]));
@@ -335,6 +381,7 @@ async function loadLibraryContext(db: Database, userId: string, now = new Date()
     unitRows,
     progressMap,
     noteMap,
+    annotationsByUnit,
     videosByUnit,
     diagMap,
     scheduleInputs,
@@ -406,6 +453,7 @@ function buildFullUnitDTO(
           updatedAt: n.updatedAt.toISOString(),
         }
       : null,
+    annotations: ctx.annotationsByUnit.get(unitId) ?? [],
     videos: ctx.videosByUnit.get(unitId) ?? [],
     skillStats: {
       unseenAvailable: row.unit.skillId
@@ -639,6 +687,36 @@ export async function getNotebookData(db: Database, userId: string) {
     wordCount: r.note.wordCount,
     recallAnswersCount: countFilledRecallAnswers(r.note.activeRecallAnswers),
     updatedAt: r.note.updatedAt.toISOString(),
+  }));
+}
+
+export async function getNotebookAnnotations(db: Database, userId: string) {
+  const rows = await db
+    .select({
+      annotation: userStudyAnnotations,
+      unitCode: studyUnits.code,
+      unitSlug: studyUnits.slug,
+      unitTitle: studyUnits.title,
+      subjectName: subjects.name,
+    })
+    .from(userStudyAnnotations)
+    .innerJoin(studyUnits, eq(userStudyAnnotations.studyUnitId, studyUnits.id))
+    .innerJoin(subjects, eq(studyUnits.subjectId, subjects.id))
+    .where(eq(userStudyAnnotations.userId, userId))
+    .orderBy(desc(userStudyAnnotations.updatedAt))
+    .limit(100);
+
+  return rows.map((r) => ({
+    id: r.annotation.id,
+    unitCode: r.unitCode,
+    unitSlug: r.unitSlug,
+    unitTitle: r.unitTitle,
+    subjectName: r.subjectName,
+    kind: r.annotation.kind,
+    color: r.annotation.color,
+    selectedText: r.annotation.selectedText,
+    commentText: r.annotation.commentText,
+    updatedAt: r.annotation.updatedAt.toISOString(),
   }));
 }
 

@@ -455,7 +455,59 @@ async function main() {
         );
       }
 
-      console.log('[smoke] 10/10 Library + Adaptive Study flow OK');
+      // Annotations CRUD (highlight/underline/pin/comment)
+      const annCreateRes = await req('/api/v1/library/annotations', {
+        method: 'POST',
+        body: JSON.stringify({
+          studyUnitId: unitId,
+          blockId: 'lesson-0',
+          kind: 'highlight',
+          color: 'amber',
+          startOffset: 0,
+          endOffset: 10,
+          selectedText: 'Por que es',
+          commentText: 'Ponto chave E2E',
+        }),
+      });
+      const annCreateBody = (await annCreateRes.json()) as {
+        annotation?: { id: string; commentText: string | null };
+      };
+      assert(
+        annCreateRes.status === 201 && Boolean(annCreateBody.annotation?.id),
+        `annotation POST status=${annCreateRes.status}`
+      );
+      const annId = annCreateBody.annotation!.id;
+
+      const annListRes = await req(
+        `/api/v1/library/annotations?studyUnitId=${encodeURIComponent(unitId)}`
+      );
+      const annListBody = (await annListRes.json()) as {
+        annotations?: Array<{ id: string }>;
+      };
+      assert(
+        annListRes.status === 200 &&
+          (annListBody.annotations?.some((a) => a.id === annId) ?? false),
+        'annotation GET não retornou marcação criada.'
+      );
+
+      const annPatchRes = await req(`/api/v1/library/annotations/${annId}`, {
+        method: 'PATCH',
+        body: JSON.stringify({ commentText: 'Comentário atualizado E2E', color: 'olive' }),
+      });
+      assert(
+        annPatchRes.status === 200,
+        `annotation PATCH status=${annPatchRes.status}`
+      );
+
+      const annDelRes = await req(`/api/v1/library/annotations/${annId}`, {
+        method: 'DELETE',
+      });
+      assert(
+        annDelRes.status === 200,
+        `annotation DELETE status=${annDelRes.status}`
+      );
+
+      console.log('[smoke] 10/10 Library + Adaptive Study + Annotations flow OK');
     }
 
     console.log('[smoke] SUCESSO TOTAL');
