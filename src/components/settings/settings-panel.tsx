@@ -15,7 +15,7 @@ import { useRouter } from 'next/navigation';
 import { type ChangeEvent, type FormEvent, useRef, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { authClient } from '@/lib/auth-client';
+import { useClerk } from '@clerk/nextjs';
 import { cn } from '@/lib/utils';
 import {
   PROFILE_PRESETS,
@@ -98,6 +98,7 @@ export function SettingsPanel({
   initialStudyProfile: StudyProfileState;
 }) {
   const router = useRouter();
+  const { signOut } = useClerk();
   const { setTheme } = useTheme();
   const fileInputRef = useRef<HTMLInputElement>(null);
 
@@ -197,9 +198,7 @@ export function SettingsPanel({
   }
 
   async function handleSignOut() {
-    await authClient.signOut();
-    router.push('/login');
-    router.refresh();
+    await signOut({ redirectUrl: '/login' });
   }
 
   const isStaff = user.role === 'admin' || user.role === 'reviewer';

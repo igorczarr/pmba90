@@ -6,6 +6,7 @@ import '@fontsource/ibm-plex-sans/700.css';
 import '@fontsource/ibm-plex-mono/400.css';
 import '@fontsource/ibm-plex-mono/500.css';
 import '@fontsource/ibm-plex-mono/600.css';
+import { ClerkAppProvider } from '@/components/auth/clerk-app-provider';
 import { ThemeProvider } from '@/components/theme-provider';
 import './globals.css';
 
@@ -23,7 +24,11 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" suppressHydrationWarning className="h-full antialiased">
       <body className="min-h-full bg-[var(--bg)] text-[var(--fg)]">
-        <ThemeProvider>{children}</ThemeProvider>
+        <ClerkAppProvider
+          publishableKey={process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY}
+        >
+          <ThemeProvider>{children}</ThemeProvider>
+        </ClerkAppProvider>
       </body>
     </html>
   );

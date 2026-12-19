@@ -1,9 +1,9 @@
-import { headers } from 'next/headers';
+import { auth, currentUser } from '@clerk/nextjs/server';
+import { eq, or } from 'drizzle-orm';
 import { NextResponse } from 'next/server';
-import { eq } from 'drizzle-orm';
 import { getDb } from '@/db';
 import { users } from '@/db/schema';
-import { getAuth } from './auth';
+import { upsertUserFromClerkProfile } from './clerk-user-sync';
 
 export type UserRole = 'candidate' | 'admin' | 'reviewer';
 
@@ -27,13 +27,16 @@ export class AuthError extends Error {
 }
 
 export async function getSessionUser(): Promise<AuthenticatedUser | null> {
-  try {
-    const auth = getAuth();
-    const session = await auth.api.getSession({
-      headers: await headers(),
-    });
+  if (
+    !process.env.CLERK_SECRET_KEY ||
+    !process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY
+  ) {
+    return null;
+  }
 
-    if (!session?.user?.id) {
+  try {
+    const { userId } = await auth();
+    if (!userId) {
       return null;
     }
 
@@ -47,20 +50,47 @@ export async function getSessionUser(): Promise<AuthenticatedUser | null> {
         role: users.role,
       })
       .from(users)
-      .where(eq(users.id, session.user.id))
+      .where(or(eq(users.clerkId, userId), eq(users.id, userId)))
       .limit(1);
 
-    if (!dbUser) {
+    if (dbUser) {
+      return {
+        id: dbUser.id,
+        name: dbUser.name,
+        email: dbUser.email,
+        image: dbUser.image ?? null,
+        role: dbUser.role,
+      };
+    }
+
+    // JIT fallback when a user logs in before the Clerk webhook arrives.
+    const clerkUser = await currentUser();
+    if (!clerkUser) {
       return null;
     }
 
-    return {
-      id: dbUser.id,
-      name: dbUser.name,
-      email: dbUser.email,
-      image: dbUser.image ?? null,
-      role: dbUser.role,
-    };
+    const primaryEmail =
+      clerkUser.emailAddresses.find(
+        (entry) => entry.id === clerkUser.primaryEmailAddressId
+      ) ?? clerkUser.emailAddresses[0];
+    const email = primaryEmail?.emailAddress ?? `${clerkUser.id}@clerk.local`;
+    const fullName = [clerkUser.firstName, clerkUser.lastName]
+      .map((part) => part?.trim() ?? '')
+      .filter(Boolean)
+      .join(' ');
+    const name =
+      fullName ||
+      clerkUser.username?.trim() ||
+      email.split('@')[0]?.trim() ||
+      'Candidato PMBA';
+
+    return await upsertUserFromClerkProfile(db, {
+      clerkId: clerkUser.id,
+      email,
+      emailVerified: primaryEmail?.verification?.status === 'verified',
+      name,
+      image: clerkUser.imageUrl ?? null,
+    });
   } catch {
     return null;
   }

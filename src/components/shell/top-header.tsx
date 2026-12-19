@@ -14,7 +14,7 @@ import { useTheme } from 'next-themes';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { type FormEvent, useEffect, useRef, useState } from 'react';
-import { authClient } from '@/lib/auth-client';
+import { useClerk } from '@clerk/nextjs';
 import { cn } from '@/lib/utils';
 import type { ShellNotification } from './nav-items';
 
@@ -40,6 +40,7 @@ export function TopHeader({
   notifications: ShellNotification[];
 }) {
   const router = useRouter();
+  const { signOut } = useClerk();
   const { theme, setTheme } = useTheme();
   const searchInputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState('');
@@ -73,9 +74,7 @@ export function TopHeader({
 
   async function handleSignOut() {
     setOpenMenu(null);
-    await authClient.signOut();
-    router.push('/login');
-    router.refresh();
+    await signOut({ redirectUrl: '/login' });
   }
 
   return (

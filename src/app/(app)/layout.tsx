@@ -29,7 +29,7 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-3 text-sm text-[var(--fg-muted)]">
-            <p>1. Copie `.env.example` para `.env.local` e preencha `DATABASE_URL` e `BETTER_AUTH_SECRET`.</p>
+            <p>1. Copie `.env.example` para `.env.local` e preencha `DATABASE_URL`, `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `CLERK_SECRET_KEY` e `CLERK_WEBHOOK_SIGNING_SECRET`.</p>
             <p>2. Execute `npm run db:push` para criar as 24 tabelas da Onda 1 no Neon.</p>
             <p>3. Execute `npm run db:seed` para carregar a matriz SAEB 02/2022 e as questões demonstrativas.</p>
           </CardContent>
