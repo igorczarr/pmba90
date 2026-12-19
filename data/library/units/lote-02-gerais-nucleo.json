@@ -1,0 +1,911 @@
+[
+  {
+    "code": "UNIT-PORT-02",
+    "slug": "portugues-inferencia-relacoes-coesivas-conectivos",
+    "subjectSlug": "lingua-portuguesa",
+    "skillCode": "PORT-INT-02",
+    "title": "Inferência Textual, Pressupostos, Subentendidos e Relações Coesivas",
+    "contentArea": "Compreensão e Interpretação de Textos",
+    "subcontent": "Deduções válidas, referenciação pronominal e valor semântico dos conectivos",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Leitura literal e tipologia textual básica (UNIT-PORT-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Gerais — Língua Portuguesa"
+      },
+      {
+        "sourceSlug": "educapes-letramento-portugues-2024",
+        "title": "Letramento e Ensino de Língua Portuguesa (2024)",
+        "chapter": "Inferência, coesão e progressão textual"
+      },
+      {
+        "sourceSlug": "educapes-portugues-contextos-vol2-2025",
+        "title": "Português em Contextos Vol. 2 (2025)",
+        "chapter": "Mecanismos coesivos e conectores"
+      }
+    ],
+    "lessonMarkdown": "## 1. Pressuposto × Subentendido\n\nNa prova da FCC, interpretar bem exige reconhecer camadas implícitas de sentido:\n- **Pressuposto:** ideia implícita **indiscutível**, disparada por uma **marca linguística** explícita no período (verbos de mudança de estado, advérbios temporais, adjetivos, conectivos). Exemplo: *'O batalhão **voltou** a treinar tiro'* → pressuposto obrigatório: o batalhão treinava antes e interrompeu.\n- **Subentendido:** insinuação pragmática dependente do **contexto comunicativo**, sem marca linguística obrigatória. Pode ser negado ou esclarecido pelo falante. Exemplo: *'Já são 23h'* pode subentender 'precisamos encerrar a reunião'.\n\n## 2. Coesão referencial: pronomes demonstrativos e relativos\n\nA FCC testa frequentemente **qual termo exato** um pronome retoma:\n- **Anáfora (retoma o que já foi dito):** *esse/essa/isso* (uso padrão para retomada recente), *ele/ela*, *o qual*, *cujo*, *onde*.\n- **Catáfora (antecipa o que será dito):** *este/esta/isto* → *'A meta é **esta**: reduzir a criminalidade.'*\n- **Oposição textual (dois termos citados antes):** **este** retoma o mais **próximo** (último citado); **aquele** retoma o mais **distante** (primeiro citado).\n- **Cujo:** estabelece relação de **posse** entre o termo anterior (possuidor) e o posterior (coisa possuída), concordando em gênero e número com o termo posterior e **nunca** admitindo artigo depois (*'o edital **cujas** regras mudaram'*).\n\n## 3. Coesão sequencial: valores semânticos dos conectivos\n\nMemorize os blocos de equivalência semântica mais cobrados:\n- **Adversativos (oposição, verbos no indicativo):** *mas, porém, contudo, entretanto, todavia, no entanto, não obstante*.\n- **Concessivos (ressalva/obstáculo, em regra subjuntivo):** *embora, ainda que, mesmo que, conquanto, posto que, se bem que, apesar de, a despeito de*.\n- **Causais (origem do fato):** *porque, já que, visto que, uma vez que, como (anteposto), porquanto, haja vista*.\n- **Conclusivos / Consecutivos:** *portanto, logo, por conseguinte, assim, destarte, de modo que, tão... que*.\n- **Proporcionais × Temporais:** *à medida que* (proporção) × *na medida em que* (causa!) — clássico de pegadinha FCC.\n- **Conformidade:** *conforme, segundo, consoante, como (no sentido de 'do mesmo modo que')*.\n\n## 4. Como resolver itens de substituição de conectivo\n\n1. Identifique a relação lógica **entre as duas orações** sem olhar as alternativas.\n2. Classifique o conectivo destacado (ex.: *posto que* = concessiva; *porquanto* = causal/explicativa).\n3. Teste a substituição **lendo o período inteiro** para checar se o modo verbal e a pontuação permanecem corretos.",
+    "concepts": [
+      {
+        "term": "Pressuposto",
+        "definition": "Informação implícita obrigatoriamente ancorada em marcas linguísticas do texto (ex.: 'ainda', 'deixou de', 'voltou a')."
+      },
+      {
+        "term": "Subentendido",
+        "definition": "Inferência pragmática sugerida pelo contexto da comunicação, sem garantia lexical rígida."
+      },
+      {
+        "term": "Anáfora e Catáfora",
+        "definition": "Anáfora retoma referente já mencionado no texto; catáfora anuncia referente que será apresentado logo adiante."
+      },
+      {
+        "term": "Polissemia dos conectivos",
+        "definition": "Capacidade de uma mesma palavra assumir sentidos distintos conforme o contexto (ex.: 'como' causal, conformativo ou comparativo; 'e' aditivo ou adversativo)."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Os demonstrativos 'este' e 'aquele', quando usados para retomar dois referentes anteriores, ligam-se respectivamente ao último e ao primeiro citado.",
+        "exception": "Em textos com um único referente ou função catafórica, 'este' também anuncia informação que virá em seguida."
+      },
+      {
+        "rule": "O conectivo 'à medida que' expressa exclusivamente proporção.",
+        "exception": "Já 'na medida em que' expressa causa (equivalente a 'porque' ou 'uma vez que') — não são intercambiáveis na norma culta."
+      },
+      {
+        "rule": "A conjunção 'posto que' na norma culta e na FCC tem valor concessivo (equivalente a 'embora').",
+        "exception": "Evite confundi-la com 'visto que', que tem valor causal."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Distinção 'à medida que' × 'na medida em que'",
+        "scenario": "Frase: 'A eficácia da ronda aumentou, na medida em que o planejamento passou a usar dados de mancha criminal.'",
+        "analysis": "'Na medida em que' indica CAUSA (pode ser trocado por 'uma vez que' ou 'porque'). Trocar por 'à medida que' alteraria a lógica para proporção simultânea."
+      },
+      {
+        "title": "Valor adversativo da conjunção 'e'",
+        "scenario": "Frase: 'Estudou o edital inteiro durante meses, e não revisou a legislação estadual.'",
+        "analysis": "Aqui a conjunção 'e' perde seu valor típico de adição e assume sentido **adversativo** (equivalente a 'mas' / 'porém')."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Trocar 'posto que' (concessiva) por 'já que' (causal) ou aceitar 'na medida em que' como proporcional.",
+        "howToAvoid": "Monte tabela fixa: posto que / conquanto = embora (concessiva); visto que / porquanto / na medida em que = porque (causal); à medida que = à proporção que."
+      },
+      {
+        "trap": "Inverter os referentes de 'este' e 'aquele' em períodos longos.",
+        "howToAvoid": "Desenhe a linha do texto: [1º termo ... 2º termo]. Mais perto da palavra = 'este'. Mais longe = 'aquele'."
+      }
+    ],
+    "summarySchema": "IMPLÍCITOS: Pressuposto (marca linguística fixa) × Subentendido (contexto) • RETOMADA: Este = próximo/antecipa | Aquele = distante • CONECTIVOS FCC: Concessivos (embora, conquanto, posto que) | Causais (visto que, porquanto, na medida em que) | Proporção (à medida que) | 'e' = pode ser 'mas'.",
+    "activeRecallPrompts": [
+      {
+        "id": "port2-ar-1",
+        "question": "Qual a diferença entre 'à medida que' e 'na medida em que' na prova da FCC?",
+        "expectedKeyPoints": "'À medida que' indica proporção (à proporção que); 'na medida em que' indica causa (porque/uma vez que)."
+      },
+      {
+        "id": "port2-ar-2",
+        "question": "Qual o valor semântico culto de 'posto que' e 'porquanto'?",
+        "expectedKeyPoints": "'Posto que' é concessiva (embora, ainda que); 'porquanto' é causal/explicativa (porque, já que)."
+      },
+      {
+        "id": "port2-ar-3",
+        "question": "Em 'O Código Penal e a Lei de Drogas diferem quanto ao rito; esta é especial e aquele é geral', a que se referem 'esta' e 'aquele'?",
+        "expectedKeyPoints": "'Esta' retoma 'a Lei de Drogas' (mais próxima); 'aquele' retoma 'O Código Penal' (mais distante)."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Em 'O servidor deixou de protocolar o relatório às sextas', qual é o pressuposto?",
+        "expectedAnswer": "Que anteriormente o servidor protocolava o relatório às sextas-feiras (marca: 'deixou de')."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Substitua 'conquanto' em 'Conquanto houvesse resistência, a norma foi aprovada' mantendo sentido e correção.",
+        "expectedAnswer": "'Embora (ou Ainda que / Posto que) houvesse resistência, a norma foi aprovada.'",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Qual o valor semântico da conjunção 'como' em 'Como não havia quórum, a sessão foi suspensa'?",
+        "expectedAnswer": "Valor CAUSAL (equivalente a 'já que', 'visto que', 'uma vez que'), típico quando a oração iniciada por 'como' aparece anteposta à principal.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar tabela de conectivos/referentes e acertar ≥75% em 5+ inéditas de inferência e coesão."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC) vs PMAL (Cebraspe)",
+        "difference": "A FCC cobra equivalência exata de conjunções raras ('conquanto', 'posto que', 'porquanto', 'destarte'); o Cebraspe testa principalmente paráfrases de sentido e coesão.",
+        "prevalentRule": "Dominar a tabela completa de conectivos da norma culta FCC."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em diretrizes abertas de Língua Portuguesa (eduCAPES / edital público).",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 19
+  },
+  {
+    "code": "UNIT-PORT-03",
+    "slug": "portugues-sujeito-concordancia-verbal-nominal",
+    "subjectSlug": "lingua-portuguesa",
+    "skillCode": "PORT-CONC-01",
+    "title": "Núcleo do Sujeito, Concordância Verbal e Concordância Nominal",
+    "contentArea": "Morfossintaxe, Concordância e Regência",
+    "subcontent": "Verbos impessoais, partícula 'se', sujeito composto/posposto e concordância nominal",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Classes de palavras, sujeito, verbo transitivo e preposição"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Gerais — Língua Portuguesa"
+      },
+      {
+        "sourceSlug": "manual-redacao-presidencia-republica",
+        "title": "Manual de Redação da Presidência da República (3ª ed.)",
+        "chapter": "Concordância verbal e nominal"
+      },
+      {
+        "sourceSlug": "educapes-lingua-portuguesa-717809",
+        "title": "Língua Portuguesa — eduCAPES",
+        "chapter": "Sintaxe de concordância"
+      }
+    ],
+    "lessonMarkdown": "## 1. Regra geral e armadilha do núcleo do sujeito\n\nO verbo concorda em número e pessoa com o **núcleo do sujeito** — **nunca** com termos preposicionados que o acompanham.\n- Exemplo: *'O **conjunto** de normas e instruções **foi** atualizado.'* (Núcleo: *conjunto*, singular; 'de normas e instruções' é adjunto adnominal preposicionado).\n- **Sujeito oracional:** sempre singular (*'**Revisar** as leis diariamente **garante** segurança na prova'*).\n\n## 2. Verbos impessoais (sempre na 3ª pessoa do singular)\n\nVerbos impessoais **não têm sujeito** e contaminam o verbo auxiliar em locuções verbais:\n- **Haver** no sentido de *existir*, *ocorrer* ou *tempo decorrido*: *'**Havia** muitos candidatos'* / *'**Deve haver** soluções'* (errado: *devem haver*!).\n- **Fazer** indicando *tempo decorrido* ou *clima*: *'**Faz** três meses'* / *'**Vai fazer** dois anos'*.\n- **Fenômenos da natureza** em sentido literal (*choveu, amanheceu*).\n- **Atenção ao verbo 'existir' / 'ocorrer' / 'restar':** esses são **pessoais** e concordam com o sujeito! *'**Existiam** muitos candidatos'* / *'**Devem existir** soluções'*.\n\n## 3. Partícula 'SE': a regra que mais cai na FCC\n\n- **VTD / VTDI + SE (Partícula Apassivadora — PA):** o verbo **concorda** com o sujeito paciente! Teste: passe para a voz passiva analítica (*'foram feitos'*).\n  - *'**Alugam-se** casas.'* (= Casas são alugadas → plural!)\n  - *'**Analisaram-se** os recursos.'* (= Os recursos foram analisados → plural!)\n- **VTI / VI / VL + SE (Índice de Indeterminação do Sujeito — IIS):** o verbo fica **obrigatoriamente no singular**.\n  - *'**Precisa-se** de voluntários.'* (VTI + prep. *de* → singular!)\n  - *'**Trata-se** de questões complexas.'* (VTI + prep. *de* → singular!)\n\n## 4. Sujeito composto, partitivo e porcentagem\n\n- **Sujeito composto anteposto:** verbo no plural.\n- **Sujeito composto posposto:** plural (gramatical) ou concordância com o núcleo mais próximo (atrativa).\n- **Expressões partitivas** (*a maioria de, grande parte de*) + plural: verbo no **singular ou plural** (*'A maioria dos alunos passou/passaram'*).\n- **Porcentagem:** concorda com o especificador ou com o número (*'1% dos candidatos **faltou/faltaram**'*).\n\n## 5. Concordância nominal (casos FCC)\n\n- **Anexo / incluso / obrigado / quite:** variáveis (*'Seguem **anexas** as cópias'*, mas *'**em anexo**'* é invariável).\n- **Bastante:** adjetivo (variável = *muitos*) × advérbio (invariável = *muito*). *'**Bastantes** provas'* × *'Estudou **bastante**'*.\n- **É proibido / é necessário / é bom:** invariáveis sem determinante; variáveis com artigo/pronome (*'É **proibido** entrada'* × *'É **proibida** **a** entrada'*).",
+    "concepts": [
+      {
+        "term": "Núcleo do sujeito",
+        "definition": "Palavra central (sem preposição) do sujeito com a qual o verbo deve obrigatoriamente concordar em número e pessoa."
+      },
+      {
+        "term": "Verbo impessoal",
+        "definition": "Verbo desprovido de sujeito (ex.: haver = existir, fazer = tempo decorrido) que permanece na 3ª pessoa do singular, inclusive em locuções verbais."
+      },
+      {
+        "term": "Partícula apassivadora (PA) × IIS",
+        "definition": "PA acompanha VTD/VTDI e leva o verbo a concordar com o sujeito paciente; IIS acompanha VTI/VI/VL e mantém o verbo sempre no singular."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "O verbo 'haver' com sentido de existir ou tempo decorrido é impessoal e fica na 3ª pessoa do singular.",
+        "exception": "Como verbo auxiliar (sinônimo de 'ter' em tempos compostos), 'haver' é pessoal e flexiona normalmente: 'Eles haviam estudado'."
+      },
+      {
+        "rule": "A expressão 'em anexo' permanece sempre invariável.",
+        "exception": "Já o adjetivo 'anexo' sem a preposição 'em' concorda em gênero e número com o substantivo: 'as certidões anexas'."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Locução verbal com 'haver' × 'existir'",
+        "scenario": "Compare: (I) 'Devem haver alternativas melhores.' vs (II) 'Devem existir alternativas melhores.'",
+        "analysis": "(I) está ERRADA porque 'haver' (= existir) é impessoal e torna o auxiliar singular: '*Deve haver* alternativas'. (II) está CORRETA porque 'existir' é pessoal e tem sujeito plural ('alternativas melhores')."
+      },
+      {
+        "title": "Partícula 'se' com VTD e VTI",
+        "scenario": "Compare: 'Identificou-se falhas no edital' vs 'Necessita-se de reforços'.",
+        "analysis": "A primeira está ERRADA: 'identificar' é VTD ('falhas' é sujeito paciente → '*Identificaram-se* falhas'). A segunda está CORRETA: 'necessitar' é VTI com preposição 'de' (IIS → singular obrigatório)."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Fazer o verbo concordar com um plural preposicionado imediatamente antes dele (erro de atração falsa).",
+        "howToAvoid": "Riscar tudo que vier entre preposição e verbo antes de escolher singular ou plural: 'A análise [dos dados recentes] confirmou...'."
+      },
+      {
+        "trap": "Pluralizar 'trata-se de' para 'tratam-se de' diante de substantivo plural.",
+        "howToAvoid": "'Tratar de' é VTI + preposição → IIS → SEMPRE 'Trata-se de...'"
+      }
+    ],
+    "summarySchema": "NÚCLEO (nunca preposicionado) • IMPESSOAIS (3ª sing.): Haver (= existir/tempo) | Fazer (tempo/clima) | Auxiliar acompanha! • EXISTIR = concorda • 'SE': VTD = concorda (PA) | VTI/VI/VL = singular (IIS) • NOMINAL: 'em anexo' (invariável) | 'anexas' (variável) | 'é proibida A entrada'.",
+    "activeRecallPrompts": [
+      {
+        "id": "port3-ar-1",
+        "question": "Qual a diferença de concordância entre 'Deve haver mudanças' e 'Devem existir mudanças'?",
+        "expectedKeyPoints": "'Haver' (= existir) é impessoal e mantém o auxiliar no singular ('Deve haver'); 'existir' é pessoal e leva o verbo e auxiliar ao plural ('Devem existir')."
+      },
+      {
+        "id": "port3-ar-2",
+        "question": "Quando a partícula 'se' exige verbo no plural e quando o trava no singular?",
+        "expectedKeyPoints": "Com VTD/VTDI (partícula apassivadora), o verbo concorda com o sujeito paciente (vai ao plural se ele estiver no plural). Com VTI/VI/VL (IIS), o verbo fica sempre no singular."
+      },
+      {
+        "id": "port3-ar-3",
+        "question": "Explique a diferença entre 'É necessário atenção' e 'É necessária a atenção'.",
+        "expectedKeyPoints": "Sem artigo/determinante, a expressão adjetiva fica invariável ('É necessário'); com determinante feminino ('a'), concorda no feminino ('É necessária')."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Corrija a frase se necessário: 'Fazem dois anos que não ocorrem concursos na região.'",
+        "expectedAnswer": "'Faz dois anos que não ocorrem concursos na região.' ('Fazer' de tempo decorrido é impessoal; 'ocorrer' é pessoal e concorda com 'concursos')."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Indique a forma verbal correta: '(Confia-se / Confiam-se) em novos métodos e (revisa-se / revisam-se) os protocolos antigos.'",
+        "expectedAnswer": "'Confia-se' (VTI + prep. 'em' → IIS, singular) e 'revisam-se' (VTD + 'os protocolos antigos' → PA, plural).",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Avalie: 'Haja vista os documentos apresentados, tornaram-se bastante claras as falhas do parecer.' A concordância está correta?",
+        "expectedAnswer": "Sim. 'Haja vista' é correto no singular; 'tornaram-se bastante claras' concorda com 'as falhas' (bastante = advérbio invariável modificando 'claras').",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de concordância e acertar ≥75% em 5+ inéditas de concordância verbal/nominal."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC)",
+        "difference": "A FCC é famosa por cobrar locuções verbais com verbos impessoais ('pode haver' × 'podem existir') e frases longas separando o núcleo do sujeito do verbo.",
+        "prevalentRule": "Sempre isolar sujeito real e classificar a transitividade antes do 'se'."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada na norma padrão e diretrizes abertas (eduCAPES / Manual de Redação da PR).",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 20
+  },
+  {
+    "code": "UNIT-PORT-04",
+    "slug": "portugues-regencia-verbal-nominal-crase",
+    "subjectSlug": "lingua-portuguesa",
+    "skillCode": "PORT-REG-01",
+    "title": "Regência Verbal, Regência Nominal e Emprego da Crase",
+    "contentArea": "Morfossintaxe, Concordância e Regência",
+    "subcontent": "Verbos clássicos de prova, pronomes relativos com preposição e regras da crase",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 40,
+    "prerequisites": ["Transitividade verbal (VTD/VTI) e artigos definidos"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Gerais — Língua Portuguesa"
+      },
+      {
+        "sourceSlug": "manual-redacao-presidencia-republica",
+        "title": "Manual de Redação da Presidência da República (3ª ed.)",
+        "chapter": "Regência verbal/nominal e emprego do sinal indicativo de crase"
+      },
+      {
+        "sourceSlug": "educapes-portugues-contextos-vol2-2025",
+        "title": "Português em Contextos Vol. 2 (2025)",
+        "chapter": "Regência e crase em contextos formais"
+      }
+    ],
+    "lessonMarkdown": "## 1. Verbos de regência mais cobrados pela FCC\n\n- **Assistir:** *ver/presenciar* = VTI + **a** (*'assistiu ao jogo'*); *ajudar* = VTD (*'o médico assistiu o paciente'*).\n- **Visar:** *objetivar/almejar* = VTI + **a** (*'visa à aprovação'*); *mirar/dar visto* = VTD (*'visou o passaporte'*).\n- **Aspirar:** *almejar* = VTI + **a** (*'aspira ao cargo'*); *inalar* = VTD (*'aspirou o ar'*).\n- **Obedecer / Desobedecer:** sempre VTI + **a** (*'obedeceu às ordens'*).\n- **Preferir:** VTDI (**a**, **nunca** 'do que' nem 'mais que'): *'Prefiro estudar **a** procrastinar.'*\n- **Implicar:** *acarretar/resultar* = VTD (**sem** preposição 'em'!) → *'A medida implica mudanças.'*\n- **Chegar / Ir:** regem preposição **a** (nunca 'em') para destino: *'Chegou **à** delegacia.'*\n- **Pagar / Perdoar:** VTD para *coisa* (*'pagou o boleto'*); VTI + **a** para *pessoa* (*'pagou ao fornecedor'*).\n- **Esquecer / Lembrar:** sem pronome = VTD (*'esqueci a senha'*); com pronome = VTI + **de** (*'esqueci-me **da** senha'*).\n\n## 2. Pronomes relativos e preposição\n\nQuando o verbo da oração adjetiva exigir preposição, ela migra para **antes do pronome relativo**:\n- *'A norma **a que** me refiro'* (referir-se **a**).\n- *'O edital **de que** preciso'* (precisar **de**).\n- *'O oficial **em cuja** conduta confio'* (confiar **em** + posse *cujo*, sem artigo após *cujo*).\n- *'O local **aonde** fui'* (ir **a** + lugar físico).\n\n## 3. Crase: fusão de `a` (preposição) + `a(s)` (artigo / pronome)\n\n**Teste prático da troca por masculino:** se *'a'* virar *'ao'*, há crase (*'Obedeceu à lei'* → *'Obedeceu ao código'*).\n\n**Crase OBRIGATÓRIA:**\n- Locuções adverbiais, prepositivas e conjuntivas femininas: *à noite, às vezes, à toa, à medida que, à proporção que, à espera de*.\n- Indicação de **hora exata**: *'Chegou **às** 14h'* (mas *'das 14h **às** 16h'* × *'de 14h **a** 16h'*).\n- *Àquele / àquela / àquilo* quando o termo anterior exigir preposição **a**.\n\n**Crase PROIBIDA:**\n- Antes de **verbo** (*'começou a estudar'*).\n- Antes de palavra **masculina** (*'a pé', 'a prazo'*, salvo 'à moda de' subentendido).\n- Antes de **pronomes pessoais, indefinidos e de tratamento** (*'a ela', 'a cada', 'a Vossa Senhoria'* — exceção: *senhora, senhorita, dona*).\n- Em **'a' singular diante de palavra no plural** (*'referiu-se **a** normas'* — falta o artigo *as*!).\n- Entre palavras repetidas (*'face a face', 'dia a dia'*).\n\n**Crase FACULTATIVA:**\n- Antes de **pronome possessivo feminino singular** (*'refiro-me a / à minha equipe'*).\n- Antes de **nome próprio feminino** (*'entreguei a / à Maria'*).\n- Após a preposição **até** (*'foi até a / à sede'*).",
+    "concepts": [
+      {
+        "term": "Crase",
+        "definition": "Fusão da preposição 'a' (exigida pelo termo regente) com o artigo definido feminino 'a(s)' ou com a vogal inicial dos demonstrativos 'aquele(s)/aquela(s)/aquilo'."
+      },
+      {
+        "term": "Regência verbal",
+        "definition": "Relação de subordinação entre um verbo e seus complementos, definindo se há ou não preposição obrigatória e qual preposição usar."
+      },
+      {
+        "term": "Preposição anteposta ao relativo",
+        "definition": "Deslocamento obrigatório da preposição exigida pelo verbo/nome da oração adjetiva para antes do pronome relativo ('a que', 'de cujo', 'em que')."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Não ocorre crase antes de nomes masculinos, verbos e substantivos femininos no plural precedidos apenas por 'a' no singular.",
+        "exception": "Antes de masculino admite-se crase quando subentendida a expressão 'à moda de' ou 'à maneira de' (ex.: 'gol à Pelé')."
+      },
+      {
+        "rule": "É facultativa a crase antes de pronome possessivo feminino adjetivo no singular.",
+        "exception": "Se o possessivo vier no plural ('suas regras') e o 'a' no singular ('a suas regras'), a crase é proibida; se estiver 'às suas regras', torna-se obrigatória."
+      },
+      {
+        "rule": "O verbo 'preferir' rejeita a construção comparativa 'do que' e o reforço 'mais'.",
+        "exception": "A construção culta exige exclusivamente a preposição 'a': 'Prefiro X a Y'."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Troca por masculino em locução com pronome relativo",
+        "scenario": "Complete: 'A operação ___ qual assistimos ocorreu ___ noite, e o policial fez referência ___ normas antigas.'",
+        "analysis": "'à qual' (assistir a + a qual → ao qual), 'à noite' (locução adverbial feminina) e 'a normas' (sem crase: 'a' singular diante de palavra no plural)."
+      },
+      {
+        "title": "Regência de 'implicar' e 'visar'",
+        "scenario": "Compare: 'A falta de estudo implica reprovação' vs 'A falta de estudo implica em reprovação'.",
+        "analysis": "A primeira está CORRETA na norma culta. No sentido de acarretar, 'implicar' é VTD e **dispensa** a preposição 'em'."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Usar crase em 'a partir de', 'a respeito de' ou antes de 'que'/'quais' sem artigo.",
+        "howToAvoid": "'Partir' é verbo → proibido! Antes de 'a qual' só cabe crase se o verbo posterior exigir preposição 'a'."
+      },
+      {
+        "trap": "Escrever 'O livro que eu mais gosto' omitindo a preposição exigida pelo verbo.",
+        "howToAvoid": "Verifique sempre o verbo lá no final da oração relativa: quem gosta, gosta **DE** → 'O livro **de que** mais gosto'."
+      }
+    ],
+    "summarySchema": "VERBOS FCC: Assistir/Visar/Aspirar (a) | Obedecer (a) | Preferir (X a Y) | Implicar (VTD, sem 'em') | Chegar/Ir (a) • CRASE: [a+a = ao!] • OBRIG.: locuções fem., horas, àquele • PROIB.: verbo, masc., repetidas, 'a + plural' • FACULT.: até / nome fem. / possessivo fem. sing.",
+    "activeRecallPrompts": [
+      {
+        "id": "port4-ar-1",
+        "question": "Qual a regência culta dos verbos 'implicar' (= acarretar), 'preferir' e 'obedecer'?",
+        "expectedKeyPoints": "'Implicar' é VTD (sem 'em'); 'preferir' é VTDI com 'a' (sem 'mais' ou 'do que'); 'obedecer' é VTI com 'a'."
+      },
+      {
+        "id": "port4-ar-2",
+        "question": "Cite os três casos clássicos de crase facultativa.",
+        "expectedKeyPoints": "Antes de pronome possessivo feminino singular, antes de nome próprio feminino e após a preposição 'até'."
+      },
+      {
+        "id": "port4-ar-3",
+        "question": "Por que 'Refiro-me à decisões antigas' está errado e como corrigir?",
+        "expectedKeyPoints": "Não há crase com 'a' no singular antes de palavra no plural. Correção: 'Refiro-me a decisões antigas' (geral) ou 'às decisões antigas' (específico)."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Justifique o uso ou não da crase em: 'Chegou à unidade às 8h para dar início a uma nova operação.'",
+        "expectedAnswer": "'à unidade' (chegar a + a), 'às 8h' (hora exata) e 'a uma' (sem crase antes de artigo indefinido)."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Reescreva com regência culta: 'O regulamento que ele obedeceu e a lei que ele se referiu estavam em vigor.'",
+        "expectedAnswer": "'O regulamento A QUE ele obedeceu e a lei A QUE ele se referiu estavam em vigor.'",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Em 'Prefiro mil vezes estudar direito do que assistir o jogo', aponte os três desvios de regência culta.",
+        "expectedAnswer": "1) 'mil vezes' (intensificador indevido com preferir); 2) 'do que' deve ser 'a'; 3) 'assistir' (ver) é VTI e exige 'ao jogo'. Correta: 'Prefiro estudar direito a assistir ao jogo.'",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de regência/crase e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC)",
+        "difference": "A FCC combina frequentemente pronome relativo + regência + crase em uma única alternativa (ex.: 'a que', 'à qual', 'cujo').",
+        "prevalentRule": "Checar sempre a regência do verbo da oração subordinada antes de julgar o pronome."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada na norma padrão e diretrizes abertas (eduCAPES / Manual de Redação da PR).",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 21
+  },
+  {
+    "code": "UNIT-PORT-05",
+    "slug": "portugues-pontuacao-equivalencia-semantica-reescrita",
+    "subjectSlug": "lingua-portuguesa",
+    "skillCode": "PORT-PONT-01",
+    "title": "Pontuação (Vírgula, Ponto e Vírgula, Dois-Pontos) e Reescrita FCC",
+    "contentArea": "Morfossintaxe, Concordância e Regência",
+    "subcontent": "Emprego sintático da vírgula, orações adjetivas e preservação de sentido na reescrita",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Ordem direta da oração (SVC) e noções de orações subordinadas"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Gerais — Língua Portuguesa"
+      },
+      {
+        "sourceSlug": "manual-redacao-presidencia-republica",
+        "title": "Manual de Redação da Presidência da República (3ª ed.)",
+        "chapter": "Pontuação e clareza na reescrita"
+      }
+    ],
+    "lessonMarkdown": "## 1. A regra de ouro da vírgula: nunca separar o essencial\n\nNa ordem direta **Sujeito → Verbo → Complemento**, **não** se usa vírgula:\n- **PROIBIDO** vírgula única entre **sujeito e verbo** (mesmo sujeito longo!).\n- **PROIBIDO** vírgula entre **verbo e objeto** (salvo se houver termo intercalado entre **duas** vírgulas!).\n\n## 2. Principais usos obrigatórios e facultativos da vírgula\n\n- **Isolar aposto explicativo, vocativo e expressões retificadoras/explicativas** (*isto é, ou seja, por exemplo*).\n- **Adjunto adverbial deslocado:** se for **longo** (3+ palavras), vírgula **obrigatória**; se for **curto** (1–2 palavras, ex.: *'Hoje estudei'*), vírgula **facultativa**.\n- **Oração subordinada adverbial anteposta** à principal (*'Quando chegou, a equipe iniciou o plano'* → obrigatória).\n- **Elipse (omissão) de verbo:** *'A PM atua nas ruas; a PC, nas investigações.'*\n- **Orações coordenadas:** vírgula antes de adversativas (*mas, porém*), conclusivas (*portanto*) e explicativas (*pois*). Antes do *'e'* só quando os sujeitos forem **diferentes** ou houver valor adversativo.\n\n## 3. Oração adjetiva RESTRITIVA × EXPLICATIVA (campeã da FCC!)\n\n- **SEM vírgulas (Restritiva):** limita o conjunto — **nem todos** possuem a característica.\n  - *'Os candidatos **que revisaram a lei** foram aprovados.'* (Somente os que revisaram!)\n- **COM vírgulas (Explicativa):** generaliza para **todos** os elementos do conjunto.\n  - *'Os candidatos**, que revisaram a lei,** foram aprovados.'* (Todos revisaram e todos foram aprovados!)\n\n**Regra FCC:** retirar ou acrescentar vírgulas em oração adjetiva **preserva a correção gramatical, mas ALTERA o sentido**!\n\n## 4. Ponto e vírgula, dois-pontos e travessões\n\n- **Ponto e vírgula (;):** separa itens de enumeração extensa, orações coordenadas que já contenham vírgulas internas e orações com conectivo deslocado (*'Estudou muito; não logrou, porém, aprovação imediata'*).\n- **Dois-pontos (:):** anunciam citação, enumeração, explicação ou conclusão.\n- **Duplo travessão / parênteses:** podem substituir o par de vírgulas de um termo intercalado (aposto ou oração explicativa), preservando sentido e correção.\n\n## 5. Método FCC para questões de reescrita\n\nUma reescrita só está correta quando cumpre **simultaneamente** dois requisitos:\n1. **Correção gramatical:** concordância, regência, crase, colocação pronominal e pontuação.\n2. **Equivalência semântica:** **mesmo sentido original** (cuidado com trocas de voz ativa/passiva, tempos verbais e conectivos!).",
+    "concepts": [
+      {
+        "term": "Oração adjetiva restritiva × explicativa",
+        "definition": "Restritiva (sem vírgulas) delimita uma parte do conjunto; explicativa (com vírgulas) acrescenta atributo aplicável ao conjunto inteiro."
+      },
+      {
+        "term": "Termo intercalado (dupla vírgula)",
+        "definition": "Expressão inserida entre sujeito e verbo ou entre verbo e complemento que exige pontuação em par (duas vírgulas, travessões ou parênteses)."
+      },
+      {
+        "term": "Zeugma / Elipse verbal",
+        "definition": "Omissão intencional de verbo já expresso na oração anterior, marcada obrigatoriamente por vírgula."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Não se separa sujeito de verbo nem verbo de objeto por uma única vírgula.",
+        "exception": "Permite-se o uso de DUAS vírgulas (ou travessões/parênteses) para isolar um termo intercalado entre eles."
+      },
+      {
+        "rule": "Orações subordinadas adverbiais antepostas à principal são separadas por vírgula.",
+        "exception": "Quando aparecem na ordem direta (após a principal), a vírgula torna-se em regra facultativa."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Vírgula alterando o sentido em oração adjetiva",
+        "scenario": "Compare: 'As viaturas que passaram por manutenção voltaram ao patrulhamento' × 'As viaturas, que passaram por manutenção, voltaram ao patrulhamento.'",
+        "analysis": "Sem vírgula: apenas parte das viaturas passou por manutenção e voltou (restritiva). Com vírgula: todas passaram por manutenção e voltaram (explicativa). Ambas corretas, mas com **sentidos diferentes**."
+      },
+      {
+        "title": "Substituição de vírgulas por travessões",
+        "scenario": "Frase: 'O edital, publicado em outubro, prevê duas etapas.'",
+        "analysis": "Substituir as vírgulas por travessões ou parênteses ('O edital — publicado em outubro — prevê duas etapas.') mantém integralmente a correção e o sentido original."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Aceitar uma única vírgula isolando sujeito longo ('Todos os candidatos que realizaram as provas de manhã, foram...').",
+        "howToAvoid": "Leia apenas o núcleo do sujeito colado ao verbo: 'Todos os candidatos, foram...' — o erro salta imediatamente aos olhos."
+      },
+      {
+        "trap": "Dizer que retirar a vírgula de uma oração explicativa 'não muda o sentido'.",
+        "howToAvoid": "Lembre sempre: restritiva (sem vírgula) = PARTE; explicativa (com vírgula) = TODOS."
+      }
+    ],
+    "summarySchema": "NUNCA 1 vírgula entre S-V ou V-O (só PAR para intercalação!) • ADVERBIAL: deslocado longo = obrig. | curto = facult. • ADJETIVA: sem vírgula = RESTRINGE (parte) | com vírgula = EXPLICA (todos) • REESCRITA = Correção gramatical + Sentido original.",
+    "activeRecallPrompts": [
+      {
+        "id": "port5-ar-1",
+        "question": "Qual a alteração semântica ao inserir vírgulas em uma oração subordinada adjetiva?",
+        "expectedKeyPoints": "Transforma a oração de restritiva (aplica-se a parte do conjunto) em explicativa (aplica-se a todos os elementos do conjunto), mantendo a correção gramatical."
+      },
+      {
+        "id": "port5-ar-2",
+        "question": "Quando a vírgula é obrigatória antes da conjunção 'e'?",
+        "expectedKeyPoints": "Quando liga orações com sujeitos diferentes ou quando assume valor adversativo (= 'mas')."
+      },
+      {
+        "id": "port5-ar-3",
+        "question": "Quais sinais podem substituir com segurança um par de vírgulas que isola aposto explicativo?",
+        "expectedKeyPoints": "Duplo travessão ou parênteses, mantendo integridade gramatical e sentido."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Por que está incorreta a frase: 'Os policiais de folga, compareceram ao treinamento'?",
+        "expectedAnswer": "Porque separa o sujeito ('Os policiais de folga') do verbo ('compareceram') com uma única vírgula."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Identifique a função da vírgula em: 'A equipe da capital revisou o plano; a do interior, os protocolos.'",
+        "expectedAnswer": "Indicar a elipse (omissão) do verbo 'revisou' na segunda oração (zeugma).",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Em reescrita FCC, pode-se suprimir as vírgulas de 'O estatuto, que foi alterado em 2023, prevê novas regras' sem alterar o sentido?",
+        "expectedAnswer": "Não. Suprimir as vírgulas transformaria a oração explicativa em restritiva, sugerindo que existem outros estatutos que não foram alterados em 2023.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de pontuação/reescrita e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC)",
+        "difference": "A FCC é a banca mais exigente em questões de reescrita longa combinando pontuação, voz verbal e valor de conjunções.",
+        "prevalentRule": "Checar primeiro se há vírgula única S-V ou mudança de restritiva/explicativa — elimina metade das alternativas rápido."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada na norma padrão e diretrizes abertas (Manual de Redação da PR).",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 22
+  },
+  {
+    "code": "UNIT-MAT-02",
+    "slug": "matematica-porcentagem-variacoes-sucessivas",
+    "subjectSlug": "matematica",
+    "skillCode": "MAT-PORC-01",
+    "title": "Porcentagem, Fatores Multiplicativos e Variações Sucessivas",
+    "contentArea": "Aritmética, Razão, Proporção e Porcentagem",
+    "subcontent": "Fator (1 ± i), aumentos/descontos sucessivos, variação reversa e juros simples",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Razão, proporção e regra de três (UNIT-MAT-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "educapes-matematica-basica-ufersa",
+        "title": "Matemática Básica — UFERSA/eduCAPES",
+        "chapter": "Porcentagem e matemática financeira básica"
+      },
+      {
+        "sourceSlug": "impa-livro-aberto-matematica",
+        "title": "Livro Aberto de Matemática — IMPA",
+        "chapter": "Aritmética aplicada e variações percentuais"
+      }
+    ],
+    "lessonMarkdown": "## 1. Porcentagem como fator multiplicativo\n\nToda porcentagem `p%` equivale à fração `p/100` (ex.: `15% = 0,15`). Em problemas de prova, evite fazer duas contas (calcular o valor e depois somar/subtrair) — use diretamente o **fator multiplicativo**:\n- **Aumento de `i%`:** multiplique por **`(1 + i)`**. Exemplo: +20% → `× 1,20`.\n- **Desconto de `i%`:** multiplique por **`(1 - i)`**. Exemplo: −15% → `× 0,85`.\n\n## 2. Aumentos e descontos sucessivos (não se somam!)\n\nAplicar variações em sequência equivale a **multiplicar os fatores**:\n`Fator final = F₁ × F₂ × ... × Fₙ`\n- Exemplo: aumento de 10% seguido de aumento de 20% → `1,10 × 1,20 = 1,32` → **+32%** (nunca 30%!).\n- Exemplo: aumento de 20% seguido de desconto de 20% → `1,20 × 0,80 = 0,96` → **−4% líquido** (nunca zero!).\n\n## 3. Variação percentual reversa (descobrir o valor inicial)\n\nSe um valor sofreu aumento de 25% e passou a valer R$ 250, **nunca** tire 25% de 250! Divida pelo fator:\n`Valor final = Valor inicial × 1,25` → `Valor inicial = 250 / 1,25 = R$ 200`.\nPara voltar ao original após aumento de `i`, o desconto necessário é sempre **menor** que `i`.\n\n## 4. Porcentagem de porcentagem e base de comparação\n\n- **'De' significa multiplicação:** *20% de 30%* = `0,20 × 0,30 = 0,06 = 6%`.\n- **Lucro sobre preço de custo × venda:** atenção à base! Um produto comprado por R$ 80 e vendido por R$ 100 teve lucro de R$ 20 → **25% sobre o custo** (`20/80`), mas **20% sobre o preço de venda** (`20/100`).\n\n## 5. Juros simples (conceito rápido)\n\n`J = C · i · t` e `M = C + J = C · (1 + i · t)`, sempre garantindo que **taxa `i` e tempo `t` estejam na mesma unidade** (ao mês com meses; ao ano com anos).",
+    "concepts": [
+      {
+        "term": "Fator de atualização (1 ± i)",
+        "definition": "Número decimal pelo qual se multiplica o valor base para obter diretamente o montante após aumento (1 + i) ou desconto (1 - i)."
+      },
+      {
+        "term": "Variações sucessivas",
+        "definition": "Sequência de aumentos e/ou descontos aplicada sobre o valor atualizado da etapa anterior, calculada pelo produto dos fatores."
+      },
+      {
+        "term": "Variação reversa",
+        "definition": "Cálculo do valor original a partir do valor final atualizado, feito pela divisão pelo fator multiplicativo correspondente."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Aumentos e descontos sucessivos multiplicam seus fatores e nunca se somam ou subtraem diretamente.",
+        "exception": "Só seriam aditivos se ambos incidissem sobre a mesma base inicial fixa (como ocorre em juros simples)."
+      },
+      {
+        "rule": "Em juros simples, taxa e tempo devem estar obrigatoriamente na mesma unidade temporal.",
+        "exception": "A conversão de taxas no regime simples é linear (ex.: 2% ao mês = 24% ao ano)."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Aumento e desconto iguais em sequência",
+        "scenario": "O efetivo de uma unidade cresceu 25% em um semestre e caiu 25% no semestre seguinte.",
+        "analysis": "Fator final = `1,25 × 0,75 = 0,9375`. Isso representa variação líquida de **−6,25%**, e não estabilidade."
+      },
+      {
+        "title": "Descobrindo o preço original antes do desconto",
+        "scenario": "Após desconto de 20%, um equipamento custou R$ 320. Qual era o preço cheio?",
+        "analysis": "`Inicial × 0,80 = 320` → `Inicial = 320 / 0,80 = R$ 400`. (Erro comum: somar 20% de 320 e achar R$ 384.)"
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Somar diretamente dois aumentos (10% + 10% = 20%) ou anular +x% com −x%.",
+        "howToAvoid": "Use sempre a base fictícia `100` ou multiplique os fatores: `1,1 × 1,1 = 1,21` (+21%)."
+      },
+      {
+        "trap": "Confundir porcentagem sobre preço de custo com porcentagem sobre preço de venda.",
+        "howToAvoid": "Sublinhe o referente após a palavra 'sobre' ou 'em relação a' — ele é sempre o denominador."
+      }
+    ],
+    "summarySchema": "AUMENTO: ×(1+i) | DESCONTO: ×(1−i) • SUCESSIVAS: multiplica fatores (F₁ × F₂) • REVERSA: divide pelo fator • 'DE' = × • JUROS SIMPLES: J = C·i·t (mesma unidade!).",
+    "activeRecallPrompts": [
+      {
+        "id": "mat2-ar-1",
+        "question": "Qual o aumento acumulado equivalente a dois aumentos sucessivos de 10% e 20%?",
+        "expectedKeyPoints": "Multiplicar os fatores: 1,10 × 1,20 = 1,32, ou seja, 32% de aumento acumulado (não 30%)."
+      },
+      {
+        "id": "mat2-ar-2",
+        "question": "Como recuperar o valor original se sabemos apenas o valor após um desconto de 30%?",
+        "expectedKeyPoints": "Dividir o valor final pelo fator 0,70 (e nunca somar 30% sobre o valor descontado)."
+      },
+      {
+        "id": "mat2-ar-3",
+        "question": "Um item custou R$ 200 e foi vendido por R$ 250. Qual o lucro percentual sobre o custo e sobre a venda?",
+        "expectedKeyPoints": "Lucro = R$ 50. Sobre o custo: 50/200 = 25%. Sobre a venda: 50/250 = 20%."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Qual o valor final de um item de R$ 400 após dois descontos sucessivos de 10%?",
+        "expectedAnswer": "400 × 0,90 × 0,90 = 400 × 0,81 = R$ 324 (desconto acumulado de 19%)."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Após um aumento de 25%, um produto deve sofrer qual desconto percentual para voltar exatamente ao preço inicial?",
+        "expectedAnswer": "Fator inverso: 1 / 1,25 = 0,80 → desconto de 20%.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Em um concurso, 60% dos inscritos são homens e 25% deles foram aprovados. Que percentual do total de inscritos corresponde a homens aprovados?",
+        "expectedAnswer": "25% de 60% = 0,25 × 0,60 = 0,15 = 15% do total de inscritos.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de fatores percentuais e acertar ≥75% em 5+ inéditas de porcentagem."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC)",
+        "difference": "A FCC cobra porcentagem contextualizada em gráficos, tabelas e variações sucessivas/reversas sem calculadora.",
+        "prevalentRule": "Dominar fator multiplicativo e base 100 para agilizar contas mentais."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em fundamentos abertos de Matemática (UFERSA / IMPA).",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 23
+  },
+  {
+    "code": "UNIT-MAT-03",
+    "slug": "matematica-equacoes-sistemas-primeiro-grau",
+    "subjectSlug": "matematica",
+    "skillCode": "MAT-ALG-01",
+    "title": "Modelagem Algébrica, Equações e Sistemas Lineares de 1º Grau",
+    "contentArea": "Equações, Combinatória e Probabilidade",
+    "subcontent": "Tradução de enunciados, equações com frações e sistemas 2×2",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "medium",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Operações com inteiros, frações e regra de sinais"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "educapes-matematica-basica-ufersa",
+        "title": "Matemática Básica — UFERSA/eduCAPES",
+        "chapter": "Equações e sistemas lineares de 1º grau"
+      },
+      {
+        "sourceSlug": "impa-livro-aberto-matematica",
+        "title": "Livro Aberto de Matemática — IMPA",
+        "chapter": "Álgebra elementar aplicada"
+      }
+    ],
+    "lessonMarkdown": "## 1. Traduzindo português para álgebra\n\nO segredo das questões da FCC não é a conta final, mas **montar corretamente a equação**:\n- *'o dobro de um número aumentado de 5'*: `2x + 5`.\n- *'o dobro da soma de um número com 5'*: `2(x + 5)` (parênteses mudam tudo!).\n- *'a diferença entre x e y'*: `x − y`.\n- *'x excede y em 12'*: `x = y + 12` (ou `x − y = 12`).\n- *'dois terços do restante'*: se gastou `1/4`, o restante é `3/4`, logo `(2/3) × (3/4)x = (1/2)x`.\n\n## 2. Equações de 1º grau com frações\n\nPara eliminar denominadores de uma vez, multiplique **todos os termos dos dois lados** pelo **MMC** dos denominadores.\nExemplo: `x/2 + x/3 = 10` → MMC(2,3) = 6 → `3x + 2x = 60` → `5x = 60` → `x = 12`.\n\n**Dica anti-erro:** sempre confira o sinal negativo antes de uma fração inteira: `−(x − 2)/3` exige distribuir o sinal para ambos os termos no numerador (`−x + 2`).\n\n## 3. Sistemas lineares `2×2`\n\nDois métodos rápidos:\n- **Substituição:** ideal quando uma incógnita tem coeficiente `1` (ex.: `x = 30 − y`). Substitua na outra equação.\n- **Adição (eliminação):** ideal quando coeficientes são opostos ou múltiplos fáceis. Multiplique uma equação para cancelar `x` ou `y` ao somar as duas linhas.\n\nExemplo clássico de prova (viaturas e agentes / notas / animais):\n`x + y = 20` e `2x + 4y = 56`.\nMultiplique a 1ª por `−2`: `−2x − 2y = −40`. Somando à 2ª: `2y = 16` → `y = 8`, logo `x = 12`.\n\n## 4. Verificação final (nunca entregue a incógnita errada!)\n\nEm problemas que perguntam *'a idade do mais velho'*, *'a diferença entre eles'* ou *'o triplo de y'*, muitas bancas colocam o valor de `x` como alternativa distratora. Releia sempre a **pergunta final** após encontrar `(x, y)` e substitua os valores nas duas equações originais.",
+    "concepts": [
+      {
+        "term": "Equação de 1º grau",
+        "definition": "Igualdade algébrica da forma ax + b = 0 (a ≠ 0), com solução única dada por x = −b/a."
+      },
+      {
+        "term": "Sistema linear 2×2",
+        "definition": "Conjunto de duas equações lineares com duas incógnitas que devem ser satisfeitas simultaneamente pelo mesmo par ordenado (x, y)."
+      },
+      {
+        "term": "Método da adição",
+        "definition": "Técnica de resolução que multiplica uma ou ambas as equações por constantes para cancelar uma incógnita ao somar as equações."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Para eliminar denominadores, todo termo (inclusive números inteiros isolados) deve ser multiplicado pelo MMC.",
+        "exception": "Em proporções simples do tipo a/b = c/d, pode-se aplicar diretamente a multiplicação cruzada (a·d = b·c)."
+      },
+      {
+        "rule": "Um sistema 2×2 com equações independentes e não paralelas admite solução única (SPD).",
+        "exception": "Se as equações forem proporcionais em todos os coeficientes, há infinitas soluções (SPI); se proporcionais só nos coeficientes de x e y, é impossível (SI)."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Gastos sucessivos sobre o restante",
+        "scenario": "Um candidato gastou 1/3 do orçamento em livros e, do que restou, 1/2 em simulados, sobrando R$ 120. Qual era o orçamento inicial?",
+        "analysis": "Restou 2/3 após livros; gastou metade disso, então sobrou `1/2 × 2/3 = 1/3` do total. Logo `(1/3)x = 120` → `x = R$ 360`."
+      },
+      {
+        "title": "Sistema clássico de quantidade × valor",
+        "scenario": "Uma prova tem 40 questões: +3 pontos por acerto e −1 por erro. Um aluno respondeu todas e fez 72 pontos. Quantas acertou?",
+        "analysis": "`A + E = 40` e `3A − E = 72`. Somando diretamente: `4A = 112` → `A = 28` acertos (e `E = 12` erros)."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Esquecer que 'do restante' muda o denominador/base da segunda fração.",
+        "howToAvoid": "Calcule sempre a fração que SOBROU após cada etapa e multiplique antes de igualar ao valor residual."
+      },
+      {
+        "trap": "Achar `x`, parar de ler e marcar a alternativa sem checar se o enunciado pediu `y`, `x + y` ou `x − y`.",
+        "howToAvoid": "Escreva ao lado da conta o que `x` representa e sublinhe a última frase do enunciado."
+      }
+    ],
+    "summarySchema": "TRADUÇÃO: 'do restante' = multiplica o que sobrou • FRAÇÕES: multiplica TODOS os termos pelo MMC • SISTEMA 2×2: substituição (coef. 1) ou adição (cancela incógnita) • FINAL: reler a pergunta + testar nas 2 equações.",
+    "activeRecallPrompts": [
+      {
+        "id": "mat3-ar-1",
+        "question": "Qual a diferença algébrica entre 'o triplo de um número menos 4' e 'o triplo da diferença entre um número e 4'?",
+        "expectedKeyPoints": "Respectivamente: 3x − 4 e 3(x − 4) = 3x − 12."
+      },
+      {
+        "id": "mat3-ar-2",
+        "question": "Quando o método da adição costuma ser mais rápido que o da substituição em sistemas 2×2?",
+        "expectedKeyPoints": "Quando os coeficientes de uma das incógnitas são opostos (ex.: +y e −y) ou múltiplos fáceis de cancelar."
+      },
+      {
+        "id": "mat3-ar-3",
+        "question": "O que fazer após encontrar o valor de x para evitar erro de distração (distratores)?",
+        "expectedKeyPoints": "Conferir nas equações originais e reler a pergunta final para saber se ela pede x, y, soma ou diferença."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Resolva o sistema: x + y = 30 e x − y = 8.",
+        "expectedAnswer": "Somando as duas: 2x = 38 → x = 19 e y = 11."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "A soma das idades de dois irmãos é 42 anos. A diferença entre elas é 6 anos. Qual a idade do mais novo?",
+        "expectedAnswer": "M + m = 42 e M − m = 6 → 2M = 48 → M = 24 → m = 18 anos.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Em um estacionamento há carros e motos, totalizando 25 veículos e 74 rodas. Quantos carros estão estacionados?",
+        "expectedAnswer": "C + M = 25 e 4C + 2M = 74. Dividindo a 2ª por 2: 2C + M = 37. Subtraindo a 1ª: C = 12 carros (e 13 motos).",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de equações/sistemas e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC)",
+        "difference": "A FCC cobra frequentemente problemas de idades, frações sucessivas do restante e pontuação com penalidade (+a / −b).",
+        "prevalentRule": "Nomear incógnitas com letras mnemônicas (A=acertos, E=erros) para não confundir na hora de marcar."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em fundamentos abertos de Matemática (UFERSA / IMPA).",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 24
+  },
+  {
+    "code": "UNIT-MAT-04",
+    "slug": "matematica-contagem-combinatoria-probabilidade",
+    "subjectSlug": "matematica",
+    "skillCode": "MAT-PROB-01",
+    "title": "Análise Combinatória (PFC, Arranjo, Combinação) e Probabilidade Básica",
+    "contentArea": "Equações, Combinatória e Probabilidade",
+    "subcontent": "Contagem ordenada/não ordenada, probabilidade clássica e evento complementar",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "medium",
+    "estimatedMinutes": 40,
+    "prerequisites": ["Frações, porcentagem e fatorial básico (n!)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "obmep-contagem-probabilidade-pdf",
+        "title": "OBMEP — Contagem e Probabilidade",
+        "chapter": "PFC, permutações, combinações e probabilidade finita"
+      },
+      {
+        "sourceSlug": "impa-livro-aberto-matematica",
+        "title": "Livro Aberto de Matemática — IMPA",
+        "chapter": "Análise combinatória e probabilidade"
+      }
+    ],
+    "lessonMarkdown": "## 1. Princípio Fundamental da Contagem (PFC)\n\nSe uma decisão envolve etapas **simultâneas/sucessivas** (*'E'*), **multiplique** as opções de cada etapa. Se envolve casos **mutuamente excludentes** (*'OU'*), **some** os resultados.\n**Regra de ouro:** comece sempre preenchendo as posições com **maior restrição** (ex.: último algarismo par, primeiro dígito diferente de zero).\n\n## 2. Arranjo × Combinação × Permutação\n\nFaça **uma única pergunta** antes de escolher a fórmula: **a ordem dos elementos escolhidos muda o resultado?**\n- **SIM, a ordem importa → Arranjo** (ou PFC direto em tracinhos!): senhas, placas, pódio (1º, 2º, 3º), cargos distintos (presidente, secretário). `A(n,p) = n! / (n − p)!`.\n- **NÃO, a ordem não importa → Combinação:** comissões, equipes, duplas de serviço, escolha de questões/sabores. `C(n,p) = n! / [p! · (n − p)!]`.\n- **Usa TODOS os elementos → Permutação:** anagramas e filas. `Pₙ = n!`. Com letras repetidas (`a`, `b`): `Pₙ = n! / (a! · b!)`.\n\n## 3. Probabilidade clássica (espaços equiprováveis)\n\n`P(A) = (nº de casos favoráveis) / (nº de casos possíveis)`\nSempre `0 ≤ P(A) ≤ 1` (ou `0%` a `100%`).\n\n## 4. Evento complementar e união/interseção\n\n- **Evento complementar ('pelo menos um'):** quase sempre é mais rápido calcular o contrário e subtrair de 1!\n  `P(pelo menos um) = 1 − P(nenhum)`.\n- **União (OU):** `P(A ∪ B) = P(A) + P(B) − P(A ∩ B)` (se forem mutuamente excludentes, `P(A ∩ B) = 0`).\n- **Eventos independentes (E):** `P(A ∩ B) = P(A) × P(B)` (atenção à diferença entre sorteio **com reposição** e **sem reposição**, onde o denominador diminui em 1!).",
+    "concepts": [
+      {
+        "term": "Arranjo × Combinação",
+        "definition": "No arranjo a ordem gera agrupamentos distintos (cargos, pódio); na combinação a ordem não altera o grupo (comissão, dupla)."
+      },
+      {
+        "term": "Espaço amostral (Ω)",
+        "definition": "Conjunto de todos os resultados possíveis de um experimento aleatório."
+      },
+      {
+        "term": "Evento complementar",
+        "definition": "Evento oposto (Ā) que ocorre exatamente quando A não ocorre, obedecendo a P(A) + P(Ā) = 1."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "No sorteio sem reposição, o total de casos possíveis (denominador) reduz-se em 1 a cada nova retirada.",
+        "exception": "Com reposição, as retiradas são independentes e o denominador permanece constante."
+      },
+      {
+        "rule": "Em anagramas com letras repetidas, divide-se n! pelos fatoriais das repetições.",
+        "exception": "Se todas as letras forem distintas, aplica-se diretamente Pₙ = n!."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Escolhendo equipe de patrulha (combinação)",
+        "scenario": "De 6 policiais, quantas duplas distintas de patrulha podem ser formadas?",
+        "analysis": "A dupla (Ana, Beto) é idêntica à dupla (Beto, Ana) → ordem **não importa** → Combinação: `C(6,2) = (6 × 5) / 2 = 15` duplas."
+      },
+      {
+        "title": "Probabilidade do 'pelo menos um'",
+        "scenario": "Uma moeda é lançada 3 vezes. Qual a probabilidade de sair pelo menos uma cara?",
+        "analysis": "Complementar = 'nenhuma cara' (3 coroas) = `(1/2)³ = 1/8`. Logo `P(pelo menos 1 cara) = 1 − 1/8 = 7/8 = 87,5%`."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Usar Arranjo em problema de comissão/dupla e multiplicar o resultado por `p!` sem perceber.",
+        "howToAvoid": "Teste trocando dois nomes de lugar: se o grupo continuar igual, divida por `p!` (Combinação)."
+      },
+      {
+        "trap": "Esquecer de subtrair a interseção em problemas de união ('A ou B').",
+        "howToAvoid": "Em baralho, dados ou pesquisas com pessoas que fazem os dois, sempre subtraia `P(A ∩ B)`."
+      }
+    ],
+    "summarySchema": "PFC: 'E'=× | 'OU'=+ (restrição 1º!) • ORDEM: importa=Arranjo | não importa=Combinação | todos=Permutação • PROB.: favoráveis/possíveis | 'pelo menos 1' = 1 − P(nenhum) | sem reposição diminui denominador.",
+    "activeRecallPrompts": [
+      {
+        "id": "mat4-ar-1",
+        "question": "Qual pergunta prática separa Arranjo de Combinação em qualquer enunciado?",
+        "expectedKeyPoints": "'A ordem dos elementos altera o resultado?' Sim = Arranjo; Não = Combinação."
+      },
+      {
+        "id": "mat4-ar-2",
+        "question": "Qual atalho resolve rapidamente problemas de probabilidade com a expressão 'pelo menos um'?",
+        "expectedKeyPoints": "Usar o evento complementar: P(pelo menos um) = 1 − P(nenhum)."
+      },
+      {
+        "id": "mat4-ar-3",
+        "question": "Quantos anagramas distintos possui a palavra 'PMBA' e quantos possui 'BALA'?",
+        "expectedKeyPoints": "'PMBA' = 4! = 24; 'BALA' = 4!/2! = 12 (divisão por 2! devido à repetição da letra A)."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Em um dado comum de 6 faces, qual a probabilidade de obter número par ou maior que 4?",
+        "expectedAnswer": "Pares = {2,4,6}; >4 = {5,6}. União = {2,4,5,6} → 4/6 = 2/3 ≈ 66,7%."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "De 5 candidatos, devem ser escolhidos 1 comandante e 1 subcomandante. De quantas maneiras distintas isso pode ocorrer?",
+        "expectedAnswer": "Cargos distintos → ordem importa → Arranjo: 5 × 4 = 20 maneiras.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Uma urna tem 3 bolas azuis e 2 brancas. Retiram-se 2 bolas sem reposição. Qual a probabilidade de ambas serem azuis?",
+        "expectedAnswer": "(3/5) × (2/4) = 6/20 = 3/10 = 30%.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de combinatória/probabilidade e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC)",
+        "difference": "Questões costumam combinar contagem simples (comissão/dupla) com cálculo direto de fração probabilística sem reposição.",
+        "prevalentRule": "Decidir primeiro se a ordem importa e checar se há reposição."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em materiais abertos de Matemática (OBMEP / IMPA).",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 25
+  }
+]

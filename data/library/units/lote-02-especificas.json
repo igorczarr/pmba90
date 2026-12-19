@@ -1,0 +1,835 @@
+[
+  {
+    "code": "UNIT-DCON-02",
+    "slug": "constitucional-art-5-direitos-garantias-fundamentais",
+    "subjectSlug": "direito-constitucional",
+    "skillCode": "DCON-DIRF-01",
+    "title": "Direitos e Garantias Fundamentais (Art. 5º da CF/88): Domicílio, Sigilo, Prisão e Remédios",
+    "contentArea": "Direitos e Garantias Fundamentais (Art. 5º da CF/88)",
+    "subcontent": "Inviolabilidades, regras constitucionais de prisão e remédios constitucionais",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 40,
+    "prerequisites": ["Noções básicas de Constituição, hierarquia das normas e art. 144 da CF/88"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "cf-1988-planalto",
+        "title": "Constituição Federal de 1988",
+        "chapter": "Título II, Capítulo I — Art. 5º (incisos XI, XII, LXI–LXVI, LXVIII–LXXIII)",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "sourceSlug": "constituicao-estado-bahia-ec37-2026",
+        "title": "Constituição do Estado da Bahia (até EC 37/2026)",
+        "chapter": "Dos Direitos e Garantias Fundamentais"
+      },
+      {
+        "sourceSlug": "educapes-introducao-direito-ufba-2023",
+        "title": "Introdução ao Direito — UFBA (2023)",
+        "chapter": "Direitos fundamentais e garantias constitucionais"
+      }
+    ],
+    "lessonMarkdown": "## 1. Inviolabilidade domiciliar (Art. 5º, XI)\n\nA casa é **asilo inviolável do indivíduo**, ninguém nela podendo penetrar sem consentimento do morador, salvo em quatro hipóteses constitucionais expressas:\n- **A qualquer hora (dia ou noite):** flagrante delito, desastre ou para prestar socorro.\n- **Somente durante o dia:** por determinação judicial (cláusula de reserva de jurisdição).\n\nPara o STF, o conceito constitucional de *casa* abrange qualquer compartimento habitado, aposento ocupado de habitação coletiva (quarto de hotel) e compartimento não aberto ao público onde alguém exerce profissão ou atividade (escritório, consultório). Na atuação policial sem mandado em caso de flagrante em crime permanente (ex.: tráfico), o STF exige **fundadas razões** devidamente justificadas a posteriori.\n\n## 2. Sigilo das comunicações e reserva jurisdicional (Art. 5º, XII)\n\nÉ inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso (**interceptação telefônica**), por **ordem judicial**, nas hipóteses e na forma que a lei estabelecer para fins de **investigação criminal** ou **instrução processual penal**.\n\nAtenção à distinção da FCC:\n- **CPI** pode quebrar sigilo bancário, fiscal e de dados (inclusive registros de chamadas já realizadas), mas **não** pode determinar interceptação telefônica (reserva de jurisdição estrita).\n- **Lei nº 9.296/1996** regulamenta a interceptação de comunicações telefônicas e de sistemas de informática e telemática.\n\n## 3. Regras de prisão e direitos do preso (Art. 5º, LXI a LXVI)\n\nNinguém será preso senão em **flagrante delito** ou por **ordem escrita e fundamentada de autoridade judiciária competente**, salvo nos casos de **transgressão militar** ou **crime propriamente militar**, definidos em lei.\n\nDireitos imediatos do preso:\n- Comunicação imediata da prisão e do local ao juiz competente e à família ou pessoa por ele indicada (inc. LXII).\n- Informação dos seus direitos, inclusive o de **permanecer calado**, sendo-lhe assegurada assistência da família e de advogado (inc. LXIII).\n- Identificação dos responsáveis por sua prisão ou interrogatório policial (inc. LXIV).\n- Relaxamento imediato da prisão ilegal pela autoridade judiciária (inc. LXV).\n- **Súmula Vinculante 11 (STF):** o uso de algemas só é lícito em casos de resistência, fundado receio de fuga ou perigo à integridade física própria ou alheia, justificado por escrito, sob pena de responsabilidade disciplinar, civil e penal e nulidade da prisão ou do ato.\n\n## 4. Remédios constitucionais (Art. 5º, LXVIII a LXXIII)\n\n- **Habeas Corpus (HC — LXVIII):** protege a liberdade de locomoção contra violência ou coação ilegal/abuso de poder. Gratuito; qualquer pessoa pode impetrar (inclusive sem advogado).\n- **Mandado de Segurança (MS — LXIX e LXX):** protege direito **líquido e certo** não amparado por HC ou HD. Exige prova pré-constituída e advogado. No **MS coletivo**, podem impetrar partido político com representação no Congresso, organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos **1 ano**.\n- **Mandado de Injunção (MI — LXXI):** falta de norma regulamentadora que inviabilize direitos/liberdades constitucionais e prerrogativas inerentes à nacionalidade, soberania e cidadania.\n- **Habeas Data (HD — LXXII):** assegura conhecimento ou retificação de informações pessoais constantes de bancos de dados governamentais ou de caráter público. Gratuito; exige recusa administrativa prévia (Súmula 2 STJ).\n- **Ação Popular (AP — LXXIII):** proposta por **qualquer cidadão** (eleitor em gozo dos direitos políticos) para anular ato lesivo ao patrimônio público, moralidade administrativa, meio ambiente e patrimônio histórico/cultural. Isento de custas, salvo comprovada má-fé.",
+    "concepts": [
+      {
+        "term": "Cláusula de reserva de jurisdição",
+        "definition": "Exigência constitucional de que determinadas restrições a direitos fundamentais (como busca domiciliar por mandado e interceptação telefônica) só possam ser ordenadas por juiz competente."
+      },
+      {
+        "term": "Direito líquido e certo",
+        "definition": "Direito comprovável de plano por prova documental pré-constituída, sem necessidade de dilação probatória, exigido para o Mandado de Segurança."
+      },
+      {
+        "term": "Súmula Vinculante 11 (STF)",
+        "definition": "Enunciado vinculante que restringe o uso de algemas às hipóteses de resistência, fundado receio de fuga ou perigo à integridade física, mediante justificativa escrita."
+      },
+      {
+        "term": "Remédio constitucional",
+        "definition": "Ação constitucional destinada a proteger ou restabelecer direitos e garantias fundamentais ameaçados ou violados pelo poder público ou quem lhe faça as vezes."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "A entrada na casa sem consentimento do morador depende de ordem judicial e deve ocorrer exclusivamente durante o dia.",
+        "exception": "Em caso de flagrante delito, desastre ou para prestar socorro, a entrada pode ocorrer a qualquer hora, inclusive à noite.",
+        "legalRef": "CF/88, art. 5º, XI"
+      },
+      {
+        "rule": "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente.",
+        "exception": "Transgressões militares e crimes propriamente militares, definidos em lei, admitem prisão sem ordem judicial prévia nos termos legais.",
+        "legalRef": "CF/88, art. 5º, LXI"
+      },
+      {
+        "rule": "A interceptação telefônica só pode ocorrer por ordem judicial para investigação criminal ou instrução processual penal.",
+        "exception": "CPIs e autoridades administrativas podem acessar dados fiscais/bancários/registros em hipóteses legais, mas jamais interceptar ligações em curso.",
+        "legalRef": "CF/88, art. 5º, XII"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Mandado judicial executado no período noturno",
+        "scenario": "Policiais munidos de mandado judicial de busca e apreensão ingressam na residência do investigado às 22h, sem flagrante, desastre ou pedido de socorro.",
+        "analysis": "Ilegalidade flagrante. Por determinação judicial, a entrada só é permitida durante o dia (art. 5º, XI). O horário noturno só é autorizado para flagrante, desastre ou socorro."
+      },
+      {
+        "title": "Legitimidade para Ação Popular",
+        "scenario": "Questão pergunta se pessoa jurídica ou estrangeiro residente no Brasil pode ajuizar Ação Popular contra ato lesivo ao patrimônio público.",
+        "analysis": "Não. A legitimidade ativa da Ação Popular é exclusiva do cidadão — brasileiro nato ou naturalizado em pleno gozo dos direitos políticos (título de eleitor regular). Já o Habeas Corpus pode ser impetrado por qualquer pessoa."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Trocar o objeto do Habeas Data pelo do Mandado de Segurança ou afirmar que CPI pode autorizar interceptação telefônica.",
+        "howToAvoid": "Associe: HD = dados PESSOAIS em banco público; HC = locomoção; MS = direito líquido e certo residual; interceptação telefônica = somente juiz na esfera penal."
+      },
+      {
+        "trap": "Esquecer o requisito de 1 ano para associações no MS coletivo ou aplicá-lo também a partidos políticos e sindicatos.",
+        "howToAvoid": "O prazo mínimo de 1 ano de constituição/funcionamento aplica-se apenas às associações — nunca a partido político ou organização sindical."
+      }
+    ],
+    "summarySchema": "DOMICÍLIO (XI): Noite/Dia = Flagrante, Desastre, Socorro | Só Dia = Juiz • TELEFONE (XII): Só Juiz + Penal • PRISÃO (LXI): Flagrante ou Juiz (exceto transgressão/crime propriamente militar) • REMÉDIOS: HC (livre/gratuito) | HD (dados pessoais/gratuito) | AP (cidadão/salvo má-fé) | MS (líquido e certo) | MI (omissão normativa).",
+    "activeRecallPrompts": [
+      {
+        "id": "dcon2-ar-1",
+        "question": "Quais são as 4 exceções constitucionais à inviolabilidade do domicílio e em qual delas existe limitação de horário?",
+        "expectedKeyPoints": "Flagrante delito, desastre e socorro (a qualquer hora); determinação judicial (exclusivamente durante o dia)."
+      },
+      {
+        "id": "dcon2-ar-2",
+        "question": "Em que hipóteses a prisão independe de ordem escrita e fundamentada de juiz segundo o art. 5º, LXI?",
+        "expectedKeyPoints": "Flagrante delito, transgressão militar e crime propriamente militar definidos em lei."
+      },
+      {
+        "id": "dcon2-ar-3",
+        "question": "Diferencie HC, HD e Ação Popular quanto ao bem protegido e à legitimidade ativa.",
+        "expectedKeyPoints": "HC: liberdade de locomoção, qualquer pessoa; HD: acesso/retificação de dados pessoais, titular; AP: patrimônio público/moralidade/meio ambiente, apenas cidadão eleitor."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Qual remédio constitucional deve ser impetrado para retificar dado pessoal incorreto mantido em cadastro público após negativa administrativa?",
+        "expectedAnswer": "Habeas Data (art. 5º, LXXII, 'b' da CF/88)."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Uma CPI estadual determina a interceptação telefônica em tempo real de um investigado. A medida é constitucional? Justifique.",
+        "expectedAnswer": "Não. A interceptação de comunicações telefônicas está sujeita à cláusula de reserva de jurisdição (art. 5º, XII), exigindo ordem judicial para investigação criminal ou instrução penal.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Em abordagem policial, o conduzido permaneceu calmo e cooperativo, mas foi algemado sem justificativa escrita. Qual súmula foi violada e quais as consequências?",
+        "expectedAnswer": "Violou-se a Súmula Vinculante 11 do STF, sujeitando o agente a responsabilidade disciplinar, civil e penal, além da nulidade da prisão ou do ato processual a que se refere.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo do art. 5º (inviolabilidades, prisão e remédios) e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC) vs PMAL (Cebraspe)",
+        "difference": "A FCC explora situações hipotéticas de abordagem domiciliar e legitimidade de remédios; o Cebraspe cobra literalidade seca de incisos e jurisprudência sumulada.",
+        "prevalentRule": "Dominar tanto a literalidade do art. 5º quanto a aplicação policial prática (SV 11 e flagrante em crime permanente)."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em texto constitucional em domínio público (art. 8º, IV, Lei nº 9.610/1998).",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 13
+  },
+  {
+    "code": "UNIT-DHUM-02",
+    "slug": "direitos-humanos-cadh-garantias-vedacao-tortura",
+    "subjectSlug": "direitos-humanos",
+    "skillCode": "DHUM-TRAT-01",
+    "title": "Convenção Americana (Pacto de San José) e Vedação à Tortura (Lei nº 9.455/1997)",
+    "contentArea": "Sistema Interamericano e Crimes de Tortura",
+    "subcontent": "Garantias judiciais, liberdade pessoal (CADH) e regime jurídico da tortura no Brasil",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Teoria geral dos Direitos Humanos e status supralegal dos tratados (UNIT-DHUM-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "cadh-pacto-san-jose-dec-678-1992",
+        "title": "Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992)",
+        "chapter": "Arts. 4º, 5º, 7º e 8º — Vida, integridade, liberdade pessoal e garantias judiciais"
+      },
+      {
+        "sourceSlug": "lei-tortura-9455-1997",
+        "title": "Lei de Tortura (Lei nº 9.455/1997)",
+        "chapter": "Definição de crimes, omissão, extraterritorialidade e efeitos da condenação"
+      },
+      {
+        "sourceSlug": "educapes-direitos-humanos-i-ufba-2023",
+        "title": "Direitos Humanos I — UFBA (2023)",
+        "chapter": "Sistema Interamericano de Proteção"
+      }
+    ],
+    "lessonMarkdown": "## 1. Convenção Americana sobre Direitos Humanos (CADH — Dec. 678/1992)\n\nPromulgada no Brasil pelo Decreto nº 678/1992, a CADH (Pacto de San José da Costa Rica) possui status **supralegal** (abaixo da CF/88 e acima das leis ordinárias, conforme STF — RE 466.343). Seus dispositivos mais cobrados em concursos policiais são:\n- **Art. 4º (Direito à vida):** protegido em geral desde o momento da concepção. Nos países que não aboliram a pena de morte, ela só pode ser imposta aos delitos mais graves, jamais restabelecida onde foi abolida, e vedada para menores de 18 anos, maiores de 70 anos e mulheres em estado de gravidez.\n- **Art. 5º (Integridade pessoal):** vedação absoluta à tortura e a penas/tratamentos cruéis, desumanos ou degradantes; separação entre processados e condenados; menores separados de adultos.\n- **Art. 7º (Liberdade pessoal):** proibição de detenção arbitrária; direito de ser conduzido **sem demora** à presença de um juiz (fundamento convencional da **audiência de custódia**); **proibição de prisão civil por dívida**, salvo inadimplemento de obrigação alimentar. Por isso o STF editou a **Súmula Vinculante 25**: é ilícita a prisão civil de depositário infiel.\n- **Art. 8º (Garantias judiciais):** juiz natural, presunção de inocência, intérprete gratuito, direito de não produzir prova contra si mesmo, duplo grau de jurisdição e irrenunciabilidade da assistência de defensor.\n\n## 2. Sistema Interamericano: Comissão × Corte\n\n- **Comissão Interamericana (CIDH):** órgão de natureza quase-judicial e promocional com sede em Washington. Recebe petições individuais de vítimas/ONGs, exige esgotamento prévio dos recursos internos (salvo exceções) e pode encaminhar casos à Corte.\n- **Corte Interamericana (Corte IDH):** órgão jurisdicional com sede em San José (Costa Rica). Só julga **Estados** que reconheceram sua jurisdição contenciosa (Brasil reconheceu em 1998). Indivíduos **não** acessam a Corte diretamente; suas sentenças são definitivas, inapeláveis e vinculantes.\n\n## 3. Lei de Tortura (Lei nº 9.455/1997)\n\nNo Brasil, a tortura é **crime comum** — pode ser praticada por qualquer pessoa, não exigindo qualidade de agente público (diferença clássica em relação à Convenção da ONU contra a Tortura). Principais modalidades do art. 1º:\n- **Tortura-prova, tortura-crime e tortura-discriminação (inc. I):** constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental, para obter informação/confissão, provocar ação/omissão criminosa ou em razão de discriminação racial ou religiosa.\n- **Tortura-castigo (inc. II):** submeter pessoa sob guarda, poder ou autoridade a intenso sofrimento físico ou mental como castigo pessoal ou medida preventiva.\n- **Tortura-omissão (art. 1º, § 2º):** quem se omite em face dessas condutas quando tinha o **dever de evitá-las ou apurá-las** (detenção de 1 a 4 anos — não é equiparada a hediondo segundo o STF/STJ).\n\n## 4. Efeitos específicos e regime penal\n\n- **Aumento de pena (§ 4º):** de 1/6 a 1/3 se cometida por agente público, contra criança/gestante/pessoa com deficiência/adolescente/maior de 60 anos ou mediante sequestro.\n- **Efeito automático da condenação (§ 5º):** perda do cargo, função ou emprego público e interdição para seu exercício pelo **dobro do prazo da pena aplicada**.\n- **Garantias constitucionais e art. 1º, § 6º:** crime **inafiançável** e insuscetível de **graça ou anistia** (equiparado a hediondo).\n- **Extraterritorialidade (art. 2º):** aplica-se a lei brasileira mesmo que o crime não seja cometido no território nacional, sendo a vítima brasileira ou encontrando-se o agente em local sob jurisdição brasileira.",
+    "concepts": [
+      {
+        "term": "Status supralegal",
+        "definition": "Posição hierárquica reconhecida pelo STF aos tratados de Direitos Humanos aprovados fora do rito do art. 5º, § 3º: acima das leis infraconstitucionais e abaixo da Constituição Federal."
+      },
+      {
+        "term": "Audiência de custódia (Art. 7º.5 CADH)",
+        "definition": "Apresentação imediata da pessoa presa ao juiz competente para controle da legalidade da prisão e verificação de eventual tortura ou maus-tratos."
+      },
+      {
+        "term": "Crime comum (Lei nº 9.455/1997)",
+        "definition": "Delito que pode ser praticado por qualquer pessoa; na legislação brasileira, a condição de agente público é causa de aumento de pena (1/6 a 1/3), e não elementar obrigatória."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "A Convenção Americana veda expressamente a prisão civil por dívida.",
+        "exception": "Permite-se apenas a prisão civil decorrente de inadimplemento voluntário e inescusável de obrigação alimentar.",
+        "legalRef": "CADH, art. 7º, 7 e SV 25 STF"
+      },
+      {
+        "rule": "Na Lei nº 9.455/1997, a condenação por tortura acarreta automaticamente a perda do cargo, função ou emprego público.",
+        "exception": "A interdição para novo exercício perdura pelo dobro do prazo da pena aplicada, sem exigir motivação separada na sentença.",
+        "legalRef": "Lei nº 9.455/1997, art. 1º, § 5º"
+      },
+      {
+        "rule": "O crime de tortura é inafiançável e insuscetível de graça ou anistia.",
+        "exception": "A modalidade culposa não existe na Lei 9.455/1997; e na tortura por omissão (art. 1º, § 2º), a doutrina e a jurisprudência afastam o regime inicial fechado obrigatório e a hediondez.",
+        "legalRef": "CF/88, art. 5º, XLIII; Lei nº 9.455/1997, art. 1º, § 6º"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Acesso direto à Corte Interamericana",
+        "scenario": "Alternativa afirma que o cidadão brasileiro pode ajuizar ação diretamente na Corte Interamericana de Direitos Humanos após sofrer abuso policial.",
+        "analysis": "ERRADA. Apenas Estados-partes e a Comissão Interamericana têm legitimidade para submeter um caso à Corte IDH. O indivíduo peticiona primeiro à Comissão."
+      },
+      {
+        "title": "Particular cometendo tortura-prova",
+        "scenario": "Morador não servidor público agride e ameaça suspeito de furto amarrado para fazê-lo confessar onde escondeu o bem.",
+        "analysis": "Configura tortura-prova (art. 1º, I, 'a' da Lei nº 9.455/1997). No Brasil, a tortura é crime comum e não exige que o autor seja agente do Estado."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Afirmar que a Lei de Tortura brasileira exige sujeito ativo funcionário público.",
+        "howToAvoid": "Separe: tratado da ONU exige agente público ou consentimento estatal; a Lei brasileira nº 9.455/1997 tipifica como crime comum (agente público apenas aumenta a pena em 1/6 a 1/3)."
+      },
+      {
+        "trap": "Dizer que a interdição para cargo público na tortura é pelo mesmo prazo da pena aplicada.",
+        "howToAvoid": "Lembre do multiplicador: DOBRO do prazo da pena aplicada (art. 1º, § 5º)."
+      }
+    ],
+    "summarySchema": "CADH (Supralegal): Art. 7º = Audiência de custódia + SEM prisão civil (salvo alimentos / SV 25) • CIDH recebe petição; Corte IDH julga Estados • TORTURA (9.455/97): crime comum | +1/6 a 1/3 se agente público | perda do cargo + interdição = DOBRO da pena | inafiançável e sem graça/anistia.",
+    "activeRecallPrompts": [
+      {
+        "id": "dhum2-ar-1",
+        "question": "Qual o impacto prático da Súmula Vinculante 25 combinada com o art. 7º.7 do Pacto de San José?",
+        "expectedKeyPoints": "Tornou ilícita a prisão civil do depositário infiel, mantendo somente a prisão civil por inadimplemento de obrigação alimentar."
+      },
+      {
+        "id": "dhum2-ar-2",
+        "question": "Quem pode submeter um caso diretamente à Corte Interamericana de Direitos Humanos?",
+        "expectedKeyPoints": "Somente os Estados-partes e a Comissão Interamericana de Direitos Humanos (nunca o indivíduo diretamente)."
+      },
+      {
+        "id": "dhum2-ar-3",
+        "question": "Qual o efeito automático da condenação por tortura sobre o cargo público e por quanto tempo dura a interdição?",
+        "expectedKeyPoints": "Perda automática do cargo, função ou emprego público e interdição para seu exercício pelo dobro do prazo da pena aplicada (art. 1º, § 5º)."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Qual a pena e a natureza da conduta do policial que, sabendo de sessão de tortura contra detento e tendo o dever de evitar, permanece omisso?",
+        "expectedAnswer": "Tortura por omissão (art. 1º, § 2º da Lei nº 9.455/1997), pena de detenção de 1 a 4 anos."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Cidadão brasileiro é torturado em país vizinho por agente estrangeiro que posteriormente ingressa no Brasil. A Lei nº 9.455/1997 pode ser aplicada?",
+        "expectedAnswer": "Sim. Trata-se de extraterritorialidade prevista expressamente no art. 2º da Lei nº 9.455/1997 (vítima brasileira ou agente em local sob jurisdição brasileira).",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Um país signatário da CADH que aboliu a pena de morte em 1980 pretende restabelecê-la para crimes graves em 2026. Isso é compatível com o art. 4º da Convenção?",
+        "expectedAnswer": "Não. O art. 4º, § 3º da CADH veda expressamente o restabelecimento da pena de morte nos Estados que a hajam abolido.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de CADH e Lei de Tortura e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMPE / PMSE",
+        "difference": "A CADH e a Lei de Tortura compõem o núcleo comum obrigatório de Direitos Humanos e Legislação Especial em todas as PMs do Nordeste.",
+        "prevalentRule": "Dominar literalmente os arts. 4º, 5º, 7º e 8º da CADH e a Lei nº 9.455/1997 na íntegra."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 elaborada a partir de tratado internacional promulgado e lei federal em domínio público.",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 14
+  },
+  {
+    "code": "UNIT-DADM-02",
+    "slug": "administrativo-atos-atributos-elementos-anulacao-revogacao",
+    "subjectSlug": "direito-administrativo",
+    "skillCode": "DADM-ATO-01",
+    "title": "Atos Administrativos: Elementos, Atributos, Anulação, Revogação e Convalidação",
+    "contentArea": "Atos Administrativos",
+    "subcontent": "Requisitos de validade (CO-FI-FO-MO-OB), atributos (PATI) e formas de extinção",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Princípios da Administração Pública e poderes administrativos (UNIT-DADM-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "cf-1988-planalto",
+        "title": "Constituição Federal de 1988",
+        "chapter": "Art. 37 — Princípios da Administração Pública"
+      },
+      {
+        "sourceSlug": "educapes-adm-publica-brasileira-uab",
+        "title": "Administração Pública Brasileira — UAB/eduCAPES",
+        "chapter": "Regime jurídico-administrativo e atos administrativos"
+      },
+      {
+        "sourceSlug": "educapes-gestao-publica-uab",
+        "title": "Gestão Pública — UAB/eduCAPES",
+        "chapter": "Controle e revisão de atos administrativos"
+      }
+    ],
+    "lessonMarkdown": "## 1. Conceito e requisitos de validade (CO-FI-FO-MO-OB)\n\nAto administrativo é a manifestação unilateral de vontade da Administração Pública (ou de quem lhe faça as vezes), sob regime de direito público, sujeita a controle judicial. Seus **5 elementos (requisitos de validade)** dividem-se em:\n- **Competência (sempre vinculado):** poder legal atribuído ao agente. Admite delegação e avocação (exceto atos normativos, recursos administrativos e competência exclusiva).\n- **Finalidade (sempre vinculado):** busca do interesse público e do resultado específico previsto em lei. Seu desvio gera abuso de poder (*desvio de finalidade*).\n- **Forma (sempre vinculado):** modo de exteriorização do ato (em regra escrita e motivada).\n- **Motivo (vinculado ou discricionário):** pressuposto de **fato e de direito** que autoriza ou exige a prática do ato. Não confundir com **motivação** (exposição escrita do motivo).\n- **Objeto (vinculado ou discricionário):** conteúdo ou efeito jurídico imediato produzido pelo ato.\n\n**Teoria dos Motivos Determinantes:** mesmo quando a lei dispensa motivação (ex.: exoneração de cargo em comissão), se a autoridade declarar um motivo, a validade do ato fica vinculada à existência e veracidade desse motivo.\n\n## 2. Atributos dos atos administrativos (PATI)\n\n- **Presunção de legitimidade e veracidade:** presume-se que o ato respeita a lei e que os fatos alegados são verdadeiros (*presunção relativa / juris tantum*), invertendo o ônus da prova contra o particular. Presente em **todos** os atos.\n- **Autoexecutoriedade:** poder de executar diretamente o ato sem prévia ordem judicial (ex.: apreensão de mercadoria irregular, remoção de veículo). **Não** está presente em todos os atos (ex.: cobrança forçada de multa exige execução judicial).\n- **Tipicidade:** todo ato administrativo deve corresponder a figuras definidas previamente em lei, vedando atos inominados.\n- **Imperatividade (extroversão):** impõe obrigações a terceiros independentemente de sua concordância (ausente em atos negociais, como licenças/permissões, e enunciativos, como certidões).\n\n## 3. Extinção: Anulação × Revogação × Convalidação\n\nA **Súmula 473 do STF** consolida o poder de **autotutela**:\n- **Anulação (invalidação):** incide sobre ato **ilegal** (vício em qualquer dos 5 elementos). Efeito **ex tunc** (retroativo), resguardados terceiros de boa-fé. Pode ser feita pela **Administração** (de ofício ou provocada, prazo decadencial de 5 anos para atos favoráveis salvo má-fé) **ou pelo Poder Judiciário** (somente mediante provocação).\n- **Revogação:** incide sobre ato **legal e discricionário**, mas tornado **inconveniente ou inoportuno** (controle de mérito). Efeito **ex nunc** (não retroativo). Exclusiva da **Administração Pública** (o Judiciário nunca revoga atos administrativos típicos de outro Poder). **Não podem ser revogados:** atos vinculados, atos consumados/exauridos, atos que geraram direito adquirido e meros atos enunciativos.\n- **Convalidação (saneamento):** corrige vícios **sanáveis** com efeito **ex tunc**, exclusivamente quando se tratar de vício de **competência** (não exclusiva) ou de **forma** (não essencial), desde que não haja lesão ao interesse público nem prejuízo a terceiros.",
+    "concepts": [
+      {
+        "term": "Teoria dos Motivos Determinantes",
+        "definition": "Regra segundo a qual a validade do ato administrativo fica vinculada à veracidade dos motivos fáticos e jurídicos declarados pela autoridade, mesmo quando a motivação não era obrigatória."
+      },
+      {
+        "term": "Autoexecutoriedade",
+        "definition": "Atributo que autoriza a Administração a executar materialmente suas decisões sem autorização prévia do Judiciário, nos casos previstos em lei ou urgência."
+      },
+      {
+        "term": "Autotutela (Súmula 473 STF)",
+        "definition": "Dever-poder de a própria Administração anular seus atos ilegais e revogar os inconvenientes ou inoportunos, respeitados os direitos adquiridos."
+      },
+      {
+        "term": "Convalidação",
+        "definition": "Correção retroativa (ex tunc) de atos administrativos com defeitos sanáveis de competência não exclusiva ou forma não essencial."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "O mérito administrativo (conveniência e oportunidade) está sujeito exclusivamente à revogação pela própria Administração.",
+        "exception": "O Judiciário não revoga atos administrativos alheios, mas pode anulá-los se houver ilegalidade ou abuso de poder (razoabilidade/proporcionalidade).",
+        "legalRef": "Súmula 473 STF"
+      },
+      {
+        "rule": "Os atos administrativos gozam de presunção relativa de legitimidade e veracidade.",
+        "exception": "A presunção não é absoluta (juris et de jure); admite prova em contrário produzida pelo interessado.",
+        "legalRef": "Doutrina e art. 37, caput, CF/88"
+      },
+      {
+        "rule": "Somente vícios de competência (não exclusiva) e forma (não essencial) admitem convalidação.",
+        "exception": "Vícios de finalidade, motivo e objeto são insanáveis e impõem anulação.",
+        "legalRef": "Lei nº 9.784/1999, art. 55 (referência geral)"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Exoneração de cargo em comissão com motivo falso",
+        "scenario": "Autoridade exonera servidor comissionado declarando por escrito 'desempenho insuficiente por faltas em maio'. Comprova-se que o servidor estava de licença médica regular.",
+        "analysis": "Ato NULO pela Teoria dos Motivos Determinantes. A exoneração *ad nutum* dispensava motivação, mas uma vez declarado o motivo, sua falsidade vicia o ato."
+      },
+      {
+        "title": "Revogação de licença para construir",
+        "scenario": "A Prefeitura pretende revogar uma licença para construir após o cidadão cumprir todos os requisitos legais.",
+        "analysis": "Ilegal. A licença é ato vinculado; não admite revogação por conveniência e oportunidade, apenas anulação (se ilegal) ou cassação (se o beneficiário descumprir as condições)."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Trocar 'ex tunc' por 'ex nunc' ou dizer que o Judiciário pode revogar ato administrativo inconveniente.",
+        "howToAvoid": "Use o mnemônico: Anulação = 'T'udo volta (ex Tunc) + Ilegalidade + Adm/Judiciário; Revogação = 'N'ão volta (ex Nunc) + Mérito + Só Adm."
+      },
+      {
+        "trap": "Afirmar que todos os atributos (PATI) estão presentes em todo ato administrativo.",
+        "howToAvoid": "Somente presunção de legitimidade e tipicidade são universais na doutrina majoritária; autoexecutoriedade e imperatividade faltam em vários atos (ex.: certidões, licenças, cobrança de multas)."
+      }
+    ],
+    "summarySchema": "ELEMENTOS (CO-FI-FO-MO-OB): Vinculados = CO, FI, FO | Mérito = MO, OB • ATRIBUTOS (PATI): Presunção (sempre), Autoexecutoriedade (nem sempre), Tipicidade, Imperatividade (nem sempre) • ANULAÇÃO: ilegal, ex tunc, Adm/Jud • REVOGAÇÃO: mérito, ex nunc, só Adm • CONVALIDAÇÃO: CO/FO sanáveis, ex tunc.",
+    "activeRecallPrompts": [
+      {
+        "id": "dadm2-ar-1",
+        "question": "Quais dos 5 elementos do ato administrativo são sempre vinculados e quais definem o mérito?",
+        "expectedKeyPoints": "Sempre vinculados: competência, finalidade e forma. Mérito administrativo (atos discricionários): motivo e objeto."
+      },
+      {
+        "id": "dadm2-ar-2",
+        "question": "Explique a diferença entre anulação e revogação quanto ao motivo, efeito temporal e quem pode praticar.",
+        "expectedKeyPoints": "Anulação: ilegalidade, ex tunc, Administração ou Judiciário. Revogação: conveniência/oportunidade, ex nunc, exclusivamente a Administração."
+      },
+      {
+        "id": "dadm2-ar-3",
+        "question": "O que determina a Teoria dos Motivos Determinantes?",
+        "expectedKeyPoints": "Que a validade do ato fica vinculada aos motivos fáticos/jurídicos declarados pela Administração, mesmo quando a motivação não era obrigatória por lei."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Qual atributo do ato administrativo justifica que o particular tenha o ônus de provar a ilegalidade de uma autuação?",
+        "expectedAnswer": "Presunção de legitimidade e veracidade (presunção relativa / juris tantum)."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "A Administração percebe que um ato de permissão foi assinado por chefe de seção incompetente, sendo matéria não exclusiva e sem prejuízo a terceiros. Qual a medida cabível?",
+        "expectedAnswer": "Convalidação (ratificação), pois o vício de competência não exclusiva é sanável e gera efeitos ex tunc.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Um município pode executar administrativamente a cobrança coercitiva de uma multa de trânsito não paga sem acionar o Judiciário?",
+        "expectedAnswer": "Não. A multa possui exigibilidade (meio indireto), mas NÃO possui autoexecutoriedade para cobrança forçada — exige inscrição em dívida ativa e execução fiscal judicial.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de atos administrativos e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMPE / PMSE",
+        "difference": "A matéria de Atos Administrativos é núcleo comum; na Bahia, observe também os prazos da Lei de Processo Administrativo estadual (Lei BA 12.209/2011) apenas como complemento.",
+        "prevalentRule": "Consolidar CO-FI-FO-MO-OB, PATI e Súmula 473 do STF."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em súmulas, legislação pública e manuais abertos UAB/eduCAPES.",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 15
+  },
+  {
+    "code": "UNIT-DPEN-02",
+    "slug": "penal-crimes-administracao-publica-contra-pessoa",
+    "subjectSlug": "direito-penal",
+    "skillCode": "DPEN-ESP-01",
+    "title": "Crimes contra a Administração Pública e contra a Pessoa (CP)",
+    "contentArea": "Direito Penal — Parte Especial",
+    "subcontent": "Peculato, concussão, corrupção, desacato, homicídio funcional, lesão e honra",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 40,
+    "prerequisites": ["Teoria do crime, dolo/culpa e excludentes de ilicitude (UNIT-DPEN-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "codigo-penal-dl-2848-1940",
+        "title": "Código Penal (Decreto-Lei nº 2.848/1940)",
+        "chapter": "Parte Especial — Arts. 121–141 e Arts. 312–333",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+      },
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Específicos — Direito Penal"
+      }
+    ],
+    "lessonMarkdown": "## 1. Conceito penal de funcionário público (Art. 327 do CP)\n\nPara efeitos penais, considera-se funcionário público quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública (inclusive por equiparação, quem trabalha para entidade paraestatal ou empresa prestadora de serviço contratada/conveniada para atividade típica da Administração). A pena é **aumentada da terça parte** (§ 2º) quando o autor ocupa cargo em comissão ou função de direção/assessoramento.\n\n## 2. Crimes praticados por funcionário público (Arts. 312 a 319)\n\nA banca FCC costuma diferenciar exatamente os verbos nucleares:\n- **Peculato (art. 312):** *apropriar-se* (peculato-apropriação) ou *desviar* (peculato-desvio) de dinheiro, valor ou bem móvel público/particular de que tem a **posse em razão do cargo**; *subtrair* valendo-se da facilidade do cargo (peculato-furto, § 1º). No **peculato culposo** (§ 2º), a reparação do dano **antes da sentença irrecorrível extingue a punibilidade**; após a sentença, reduz a pena pela metade (§ 3º).\n- **Concussão (art. 316):** **exigir** (ordem/coação) vantagem indevida, para si ou para outrem, direta ou indiretamente, em razão da função. Crime formal (consuma-se com a exigência).\n- **Corrupção passiva (art. 317):** **solicitar** (pedir), **receber** ou **aceitar promessa** de vantagem indevida. Se houver ato de ofício infringindo dever funcional, a pena aumenta em 1/3 (§ 1º). **Corrupção passiva privilegiada** (§ 2º): ceder a pedido ou influência de outrem.\n- **Prevaricação (art. 319):** retardar, deixar de praticar ou praticar ato de ofício contra disposição expressa de lei para satisfazer **interesse ou sentimento pessoal** (sem vantagem/pedido externo).\n\n## 3. Crimes praticados por particular contra a Adm. Pública (Arts. 329 a 333)\n\n- **Resistência (art. 329):** opor-se à execução de ato legal mediante **violência ou ameaça** a funcionário competente.\n- **Desobediência (art. 330):** descumprir ordem legal de funcionário público (sem violência/ameaça).\n- **Desacato (art. 331):** menosprezar/humilhar funcionário público no exercício da função ou em razão dela. O STJ e o STF mantêm a recepção constitucional do tipo penal.\n- **Corrupção ativa (art. 333):** **oferecer ou prometer** vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício. Atenção: *ceder* à exigência da concussão não é corrupção ativa.\n\n## 4. Crimes contra a Pessoa (Arts. 121 a 141)\n\n- **Homicídio (art. 121):** atenção especial ao **homicídio funcional** (art. 121, § 2º, VII), qualificado quando praticado contra autoridade ou agente de segurança pública (inclusive PM), integrantes do sistema prisional/Força Nacional, no exercício da função ou em decorrência dela, ou contra cônjuge, companheiro ou parente consanguíneo até **3º grau**, em razão dessa condição.\n- **Lesão corporal (art. 129):** ofender a integridade corporal ou a saúde. Grave (§ 1º: ex. incapacidade > 30 dias, perigo de vida, debilidade permanente) × Gravíssima (§ 2º: incapacidade permanente para trabalho, perda/inutilização de membro, deformidade permanente, aborto).\n- **Crimes contra a honra:** **Calúnia** (art. 138 — imputar falsamente fato criminoso; honra objetiva) × **Difamação** (art. 139 — imputar fato ofensivo à reputação, mesmo verdadeiro; honra objetiva) × **Injúria** (art. 140 — atribuir qualidade negativa/xingamento; honra subjetiva).",
+    "concepts": [
+      {
+        "term": "Concussão × Corrupção Passiva",
+        "definition": "Concussão é exigir (imposição) vantagem indevida; corrupção passiva é solicitar (pedido), receber ou aceitar promessa de vantagem indevida."
+      },
+      {
+        "term": "Peculato culposo",
+        "definition": "Modalidade em que o servidor concorre culposamente para o crime de outrem; a reparação do dano antes da sentença irrecorrível extingue a punibilidade."
+      },
+      {
+        "term": "Homicídio funcional (Art. 121, § 2º, VII)",
+        "definition": "Homicídio qualificado cometido contra agentes de segurança pública ou seus familiares até o 3º grau consanguíneo em razão da função exercida."
+      },
+      {
+        "term": "Honra objetiva × Honra subjetiva",
+        "definition": "Objetiva é a reputação social (calúnia e difamação — consumam-se quando terceiro toma ciência); subjetiva é a autoestima (injúria — consuma-se quando a própria vítima toma ciência)."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Na corrupção passiva, é dispensável o efetivo recebimento da vantagem para consumação (solicitar já consuma o crime).",
+        "exception": "Na modalidade 'receber', o crime se consuma com o recebimento; e na corrupção privilegiada, basta ceder a pedido/influência de outrem.",
+        "legalRef": "CP, art. 317"
+      },
+      {
+        "rule": "A reparação do dano no peculato doloso não extingue a punibilidade.",
+        "exception": "No peculato CULPOSO, a reparação antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz a pena pela metade.",
+        "legalRef": "CP, art. 312, §§ 2º e 3º"
+      },
+      {
+        "rule": "No crime de calúnia, em regra admite-se exceção da verdade.",
+        "exception": "Na difamação, a exceção da verdade só cabe se o ofendido for funcionário público e a ofensa for relativa ao exercício de suas funções.",
+        "legalRef": "CP, arts. 138, § 3º e 139, parágrafo único"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Diferenciando prevaricação de corrupção passiva privilegiada",
+        "scenario": "Um agente deixa de lavrar auto de infração porque o infrator é seu amigo de infância, atendendo ao pedido feito por ele no local.",
+        "analysis": "Corrupção passiva privilegiada (art. 317, § 2º) — pois houve **pedido ou influência de outrem**. Se tivesse agido por iniciativa própria (pena ou afeição, sem pedido), seria prevaricação (art. 319)."
+      },
+      {
+        "title": "Calúnia contra contravenção penal",
+        "scenario": "Pessoa imputa falsamente a colega a prática de contravenção penal de perturbação do sossego.",
+        "analysis": "Configura **difamação** (art. 139), e não calúnia. A calúnia (art. 138) exige imputação falsa de fato definido como **CRIME**."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Trocar 'exigir' (concussão) por 'solicitar' (corrupção passiva) ou chamar de corrupção ativa o pagamento extorquido pelo servidor.",
+        "howToAvoid": "Exigiu = Concussão (vítima que paga não comete crime). Solicitou/Recebeu/Aceitou promessa = Corrupção Passiva."
+      },
+      {
+        "trap": "Confundir o grau de parentesco do homicídio funcional (estender a afinidade ou passar do 3º grau).",
+        "howToAvoid": "Memorize a letra do art. 121, § 2º, VII: cônjuge, companheiro ou parente **consanguíneo até o 3º grau**."
+      }
+    ],
+    "summarySchema": "FUNCIONÁRIO (327) +1/3 direção • PECULATO: apropria/desvia/furto | Culposo: repara antes = extingue • CONCUSSÃO: exigir | CORRUPÇÃO PASSIVA: solicitar/receber/aceitar | PREVARICAÇÃO: sentimento pessoal • PARTICULAR: Resistência (violência) | Desobediência (sem violência) | Desacato (menosprezo) • HONRA: Calúnia (crime falso) | Difamação (fato) | Injúria (xingamento).",
+    "activeRecallPrompts": [
+      {
+        "id": "dpen2-ar-1",
+        "question": "Qual o verbo nuclear que separa concussão, corrupção passiva e prevaricação?",
+        "expectedKeyPoints": "Concussão = exigir; corrupção passiva = solicitar, receber ou aceitar promessa; prevaricação = retardar/omitir/praticar ato por interesse ou sentimento pessoal."
+      },
+      {
+        "id": "dpen2-ar-2",
+        "question": "Qual o efeito da reparação do dano no peculato culposo antes e depois do trânsito em julgado?",
+        "expectedKeyPoints": "Antes da sentença irrecorrível: extingue a punibilidade. Depois: reduz a pena imposta pela metade (art. 312, § 3º)."
+      },
+      {
+        "id": "dpen2-ar-3",
+        "question": "Quem são os familiares abrangidos pelo homicídio funcional do art. 121, § 2º, VII do CP?",
+        "expectedKeyPoints": "Cônjuge, companheiro ou parente consanguíneo até o terceiro grau, em razão dessa condição."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Em uma blitz, motorista se recusa a apresentar documentos e foge sem agredir ou ameaçar o policial. Qual crime contra a Administração pode ser avaliado?",
+        "expectedAnswer": "Desobediência (art. 330 do CP), pois não houve violência ou ameaça (que caracterizariam resistência, art. 329)."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Servidor público se apodera de um notebook da repartição usando a senha do almoxarifado à qual tinha acesso por causa da função, embora não tivesse a posse do bem. Qual o crime?",
+        "expectedAnswer": "Peculato-furto (art. 312, § 1º do CP), pois não tinha a posse prévia, mas subtraiu valendo-se da facilidade proporcionada pelo cargo.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Durante discussão privada sem testemunhas, X acusa Y de 'ter roubado o caixa da loja no mês passado'. Qual crime contra a honra ocorreu e por quê?",
+        "expectedAnswer": "Nenhum se o fato chegou apenas ao conhecimento de Y (não há consumação de calúnia sem ciência de terceiro). Calúnia exige ofensa à honra objetiva — conhecimento por terceiro diverso da vítima.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de crimes contra a Adm. Pública/Pessoa e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMPE / PMSE",
+        "difference": "A Parte Especial do CP é núcleo comum obrigatório em todas as PMs, com cobrança intensa de verbos nucleares na FCC.",
+        "prevalentRule": "Dominar literalmente os arts. 121–141 e 312–333 do Código Penal."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada no Código Penal brasileiro em domínio público.",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 16
+  },
+  {
+    "code": "UNIT-IRG-02",
+    "slug": "igualdade-genero-lei-maria-da-penha-medidas-protetivas",
+    "subjectSlug": "igualdade-racial-e-de-genero",
+    "skillCode": "IRG-GEN-01",
+    "title": "Lei Maria da Penha (Lei nº 11.340/2006): Atendimento Policial e Medidas Protetivas",
+    "contentArea": "Igualdade de Gênero e Violência Doméstica",
+    "subcontent": "Formas de violência, deveres da autoridade policial, art. 12-C e MPUs",
+    "curriculumScope": "especifico_pmba",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Noções de direitos humanos e art. 5º da CF/88"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "lei-maria-da-penha-11340-2006",
+        "title": "Lei Maria da Penha (Lei nº 11.340/2006)",
+        "chapter": "Arts. 5º, 7º, 10–12-C, 22–24-A e 41",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+      },
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Específicos — Igualdade Racial e de Gênero"
+      }
+    ],
+    "lessonMarkdown": "## 1. Âmbito de aplicação (Art. 5º) e 5 formas de violência (Art. 7º)\n\nA Lei nº 11.340/2006 cria mecanismos para coibir a violência doméstica e familiar contra a **mulher**, em qualquer uma de três relações (independentemente de orientação sexual): no âmbito da **unidade doméstica**, da **família** ou de **relação íntima de afeto** (mesmo sem coabitação).\n\nAs **5 formas de violência** (art. 7º — não se exige apenas agressão física!):\n1. **Física:** ofende a integridade ou saúde corporal.\n2. **Psicológica:** dano emocional, controle de ações, humilhação, manipulação, isolamento.\n3. **Sexual:** constrangimento a presenciar, manter ou participar de relação sexual não desejada, ou impedir uso de método contraceptivo.\n4. **Patrimonial:** retenção, subtração ou destruição de objetos, documentos pessoais, instrumentos de trabalho, bens ou recursos econômicos.\n5. **Moral:** conduta que configure calúnia, difamação ou injúria.\n\n## 2. Deveres da autoridade policial (Arts. 10 a 12-C)\n\nNa hipótese de iminência ou prática de violência, a autoridade policial que tomar conhecimento adotará, de imediato, as providências legais cabíveis (art. 10): garantir proteção policial, encaminhar a ofendida ao hospital/IML, fornecer transporte para abrigo ou local seguro se houver risco de vida, e acompanhar a retirada de pertences do local (art. 11).\n\n**Art. 12-C (afastamento imediato do lar pelo policial):** verificada existência de risco atual ou iminente à vida ou integridade física ou psicológica, o agressor será imediatamente afastado do lar:\n- Pela **autoridade judicial** (regra geral);\n- Pelo **delegado de polícia**, quando o município **não** for sede de comarca;\n- Pelo **policial** (ex.: PM na ocorrência), quando o município **não** for sede de comarca **e não houver delegado disponível** no momento da denúncia.\nNos dois últimos casos, o juiz deve ser comunicado no prazo máximo de **24 horas**, tendo mais **24 horas** para decidir sobre a manutenção ou revogação da medida.\n\n## 3. Medidas Protetivas de Urgência (Arts. 22 a 24-A) e Lei 14.550/2023\n\nAs MPUs obrigam o agressor (art. 22: suspensão de porte/posse de arma, afastamento do lar, proibição de aproximação/contato) ou protegem a ofendida (arts. 23–24). A **Lei nº 14.550/2023** consolidou que as MPUs são concedidas **independentemente** da tipificação penal, de boletim de ocorrência, de ação penal ou de inquérito, vigorando enquanto persistir o risco.\n\n**Descumprimento de MPU (art. 24-A):** crime de detenção de 3 meses a 2 anos (atualizado pela Lei nº 14.994/2024: reclusão de 2 a 5 anos e multa — confira sempre o texto vigente no Planalto!). Na prisão em flagrante pelo art. 24-A, **apenas a autoridade judicial** pode conceder fiança.\n\n## 4. Vedações e Súmulas fundamentais (STJ)\n\n- **Art. 41:** aos crimes praticados com violência doméstica e familiar contra a mulher **não** se aplica a Lei nº 9.099/1995 (Juizados Especiais).\n- **Súmula 536 STJ:** suspensão condicional do processo e transação penal não se aplicam na hipótese de delitos sujeitos à Lei Maria da Penha.\n- **Súmula 542 STJ:** a ação penal relativa ao crime de lesão corporal resultante de violência doméstica é **pública incondicionada**.\n- **Súmula 588 STJ:** prática de crime/contravenção com violência ou grave ameaça no ambiente doméstico impede a substituição da pena privativa de liberdade por restritiva de direitos.",
+    "concepts": [
+      {
+        "term": "Afastamento imediato (Art. 12-C)",
+        "definition": "Medida protetiva de emergência que permite ao delegado (fora de sede de comarca) ou ao policial (sem delegado disponível) afastar o agressor do lar, comunicando o juiz em até 24h."
+      },
+      {
+        "term": "Violência patrimonial e moral",
+        "definition": "Modalidades da Lei 11.340/2006 que dispensam agressão física: reter documentos/bens (patrimonial) ou ofender a honra por calúnia, difamação ou injúria (moral)."
+      },
+      {
+        "term": "Autonomia das MPUs (Lei nº 14.550/2023)",
+        "definition": "As medidas protetivas podem ser concedidas independentemente de tipificação penal, registro de BO ou existência de processo judicial, enquanto durar o risco à ofendida."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "No crime de descumprimento de medida protetiva de urgência (art. 24-A), a prisão em flagrante não admite fiança policial.",
+        "exception": "Apenas a autoridade judicial poderá conceder fiança em caso de prisão em flagrante por descumprimento de MPU.",
+        "legalRef": "Lei nº 11.340/2006, art. 24-A, § 2º"
+      },
+      {
+        "rule": "Os crimes praticados com violência doméstica contra a mulher não admitem os institutos despenalizadores da Lei nº 9.099/1995.",
+        "exception": "A retratação da representação, nos crimes que dela dependem (ex.: ameaça), só é admitida perante o juiz em audiência específica antes do recebimento da denúncia (art. 16).",
+        "legalRef": "Lei nº 11.340/2006, arts. 16 e 41; Súmulas 536 e 542 STJ"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Afastamento do lar por policial militar",
+        "scenario": "Em município que não é sede de comarca e sem delegado de plantão, PM constata risco atual à integridade física e psicológica da mulher.",
+        "analysis": "O policial PODE determinar o afastamento imediato do agressor do lar (art. 12-C, III), comunicando o juiz no prazo máximo de 24 horas para manutenção ou revogação."
+      },
+      {
+        "title": "Lesão corporal leve e renúncia da vítima",
+        "scenario": "Vítima de lesão corporal leve em contexto doméstico declara na delegacia que não deseja representar contra o ex-companheiro.",
+        "analysis": "A investigação e a ação penal prosseguem normalmente. Segundo a Súmula 542 do STJ, a ação penal de lesão corporal em violência doméstica é **pública incondicionada**."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Exigir coabitação para aplicar a Lei Maria da Penha ou afirmar que o delegado arbitra fiança no art. 24-A.",
+        "howToAvoid": "Relação íntima de afeto dispensa coabitação (art. 5º, III). No flagrante do art. 24-A, SOMENTE o juiz arbitra fiança."
+      },
+      {
+        "trap": "Trocar o prazo de comunicação do art. 12-C (24h) pelo prazo de remessa do expediente das MPUs pelo delegado ao juiz (48h — art. 12, III).",
+        "howToAvoid": "Art. 12, III (remessa de pedido de MPU) = 48 horas. Art. 12-C (comunicação de afastamento imediato) = 24 horas (+ 24h para o juiz decidir)."
+      }
+    ],
+    "summarySchema": "5 VIOLÊNCIAS: Física · Psicológica · Sexual · Patrimonial · Moral • PRAZOS: Art. 12 (pedido MPU) = 48h | Art. 12-C (afastamento delegado/PM fora de sede) = 24h (+24h juiz) • ART. 24-A: fiança SÓ JUIZ • SÚMULAS STJ: 536 (sem 9.099) | 542 (lesão = incondicionada) | 588 (sem restritiva de direitos).",
+    "activeRecallPrompts": [
+      {
+        "id": "irg2-ar-1",
+        "question": "Quando um policial militar (não delegado) pode determinar o afastamento imediato do agressor do lar segundo o art. 12-C?",
+        "expectedKeyPoints": "Quando houver risco atual ou iminente, o município não for sede de comarca e não houver delegado disponível no momento, comunicando o juiz em até 24 horas."
+      },
+      {
+        "id": "irg2-ar-2",
+        "question": "Diferencie os prazos de 24h (art. 12-C) e 48h (art. 12, III) na Lei Maria da Penha.",
+        "expectedKeyPoints": "48h é o prazo para o delegado remeter ao juiz o expediente com o pedido de MPU da ofendida. 24h é o prazo para comunicar ao juiz o afastamento cautelar imediato já aplicado."
+      },
+      {
+        "id": "irg2-ar-3",
+        "question": "O que dizem as Súmulas 536 e 542 do STJ sobre a Lei Maria da Penha?",
+        "expectedKeyPoints": "Súmula 536: não cabem suspensão condicional do processo nem transação penal. Súmula 542: a ação penal de lesão corporal doméstica é pública incondicionada."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "O ex-namorado retém os documentos pessoais e o celular de trabalho da vítima para impedir que ela vá ao emprego. Qual forma de violência da Lei 11.340/2006 se configura?",
+        "expectedAnswer": "Violência patrimonial (art. 7º, IV da Lei nº 11.340/2006)."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Um agressor é preso em flagrante por descumprir medida protetiva judicial de afastamento (art. 24-A). O delegado pode arbitrar fiança na delegacia?",
+        "expectedAnswer": "Não. Nos termos do art. 24-A, § 2º, apenas a autoridade judicial pode conceder fiança na hipótese de prisão em flagrante.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Para concessão de medida protetiva de urgência pela autoridade judicial, a vítima é obrigada a registrar boletim de ocorrência ou representar criminalmente?",
+        "expectedAnswer": "Não. Com a Lei nº 14.550/2023, as MPUs são autônomas e independem de tipificação penal, de boletim de ocorrência, de ação penal ou de inquérito.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo da Lei Maria da Penha e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (disciplina própria) vs PMAL / PMPE / PMSE",
+        "difference": "Na PMBA, Igualdade Racial e de Gênero possui bloco próprio nos conhecimentos específicos com peso alto; atenção às atualizações legislativas recentes (Leis 14.550/2023 e 14.994/2024).",
+        "prevalentRule": "Estudar a Lei nº 11.340/2006 atualizada combinada com as Súmulas 536, 542, 588 e 589 do STJ."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em legislação federal em domínio público e súmulas do STJ.",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 17
+  },
+  {
+    "code": "UNIT-DPM-02",
+    "slug": "penal-militar-motim-revolta-insubordinacao-desercao",
+    "subjectSlug": "direito-penal-militar",
+    "skillCode": "DPM-ESP-01",
+    "title": "CPM: Motim, Revolta, Insubordinação, Desobediência e Deserção",
+    "contentArea": "Crimes contra a Autoridade ou Disciplina Militar",
+    "subcontent": "Distinções entre motim e revolta, insubordinação, deserção, insubmissão e abandono de posto",
+    "curriculumScope": "especifico_pmba",
+    "priority": "high",
+    "estimatedMinutes": 40,
+    "prerequisites": ["Hipóteses de crime militar em tempo de paz — art. 9º do CPM (UNIT-DPM-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "codigo-penal-militar-dl-1001-1969",
+        "title": "Código Penal Militar (Decreto-Lei nº 1.001/1969)",
+        "chapter": "Parte Especial — Arts. 149–166, 183, 187–188 e 195",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1001.htm"
+      },
+      {
+        "sourceSlug": "estatuto-pmba-lei-7990-2001",
+        "title": "Estatuto dos Policiais Militares da Bahia (Lei nº 7.990/2001)",
+        "chapter": "Deveres, hierarquia e disciplina"
+      },
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Específicos — Direito Penal Militar"
+      }
+    ],
+    "lessonMarkdown": "## 1. Motim (Art. 149), Revolta e Conspiração (Art. 152)\n\nNo Código Penal Militar (DL nº 1.001/1969), os crimes coletivos contra a autoridade e a disciplina exigem atenção máxima aos detalhes literais:\n- **Motim (art. 149):** reunirem-se militares ou assemelhados (**no mínimo 2**, crime de concurso necessário) agindo contra a ordem recebida de superior ou negando-se a cumpri-la; recusando obediência; assentindo na recusa conjunta ou na prática de violência; ou ocupando quartel/viatura/estabelecimento sob ação militar. **Agentes desarmados.**\n- **Revolta (art. 149, parágrafo único):** é a forma **qualificada do motim** — ocorre exatamente nas mesmas condutas, porém com os agentes **ARMADOS**.\n- **Omissão de lealdade militar (art. 151):** deixar o militar de levar ao conhecimento do superior o motim ou revolta de cuja preparação teve notícia.\n- **Conspiração (art. 152):** concertarem-se militares para a prática do crime previsto no art. 149 (preparo prévio punido autonomamente — isenta-se de pena quem denuncia antes da execução).\n\n## 2. Violência, Desrespeito e Insubordinação\n\n- **Violência contra superior (art. 157):** praticar violência física contra superior (qualificada se for comandante da unidade, ou oficial-general, ou com uso de arma).\n- **Desrespeito a superior (art. 160):** desrespeitar superior diante de outro militar (crime próprio, exige presença de **outro militar** para configurar o tipo penal!).\n- **Recusa de obediência (art. 163 — insubordinação):** recusar obedecer à ordem do superior sobre **assunto ou matéria de serviço**, ou relativamente a dever imposto em lei, regulamento ou instrução. (Não é qualquer ordem privada!)\n- **Oposição a ordem de sentinela (art. 164):** opor-se às ordens da sentinela (vigia/guarda armada).\n- **Reunião ilícita (art. 165):** promover reunião de militares ou nela tomar parte para discussão de ato de superior ou assunto atinente à disciplina militar.\n- **Publicação ou crítica indevida (art. 166):** publicar ato/documento oficial sem licença ou criticar publicamente ato de superior ou assunto atinente à disciplina/resolução do governo.\n\n## 3. Deserção (Art. 187) × Insubmissão (Art. 183) × Abandono de Posto (Art. 195)\n\nTríade clássica de prova policial:\n- **Deserção (art. 187):** ausentar-se o **militar**, sem licença, da unidade em que serve, ou do lugar em que deve permanecer, por **mais de oito dias**. O prazo de graça conta-se a partir da **zero hora do dia seguinte** à verificação da ausência (CPPM art. 451). **Exige mais de 8 dias** (no 8º dia ainda é falta disciplinar; consuma-se no 9º dia).\n- **Insubmissão (art. 183):** crime praticado por **civil** convocado/selecionado que deixa de apresentar-se à incorporação dentro do prazo marcado (não existe na PM, pois o ingresso policial é por concurso público voluntário).\n- **Abandono de posto (art. 195):** abandonar, sem ordem superior, o posto ou lugar de serviço que lhe tenha sido designado, ou o serviço que lhe cumpria, antes de terminá-lo. **Não exige 8 dias** — basta o abandono momentâneo com potencial de risco ao serviço.",
+    "concepts": [
+      {
+        "term": "Motim × Revolta (Art. 149 CPM)",
+        "definition": "Ambos são crimes coletivos contra a autoridade militar; no motim os agentes estão desarmados e na revolta estão armados (forma qualificada)."
+      },
+      {
+        "term": "Desrespeito a superior (Art. 160)",
+        "definition": "Crime militar que exige o elemento normativo especial de ser praticado 'diante de outro militar'."
+      },
+      {
+        "term": "Prazo de graça da deserção",
+        "definition": "Período de 8 dias contado da zero hora do dia seguinte à ausência; a deserção só se consuma após mais de 8 dias (9º dia)."
+      },
+      {
+        "term": "Insubmissão (Art. 183)",
+        "definition": "Crime praticado por civil convocado para o serviço militar obrigatório que não se apresenta no prazo; inaplicável à carreira voluntária da PMBA."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "A deserção exige ausência injustificada por mais de oito dias da unidade ou lugar em que o militar deve permanecer.",
+        "exception": "Em casos especiais/assimilados (art. 188, como deixar de embarcar em navio ou aeronave militar, ou não se apresentar em estado de emergência), o crime pode se consumar imediatamente sem aguardar 8 dias.",
+        "legalRef": "CPM, arts. 187 e 188"
+      },
+      {
+        "rule": "O delito de conspiração (art. 152) pune o ajuste prévio entre militares para a prática de motim ou revolta.",
+        "exception": "Fica isento de pena o conspirador que, antes da execução e quando ainda é possível evitar o resultado, denuncia o ajuste.",
+        "legalRef": "CPM, art. 152, parágrafo único"
+      },
+      {
+        "rule": "A recusa de obediência (art. 163) tipifica apenas o descumprimento de ordem sobre assunto ou matéria de serviço ou dever legal/regulamentar.",
+        "exception": "Ordens manifestamente ilegais ou de natureza estritamente pessoal não obrigam ao cumprimento nem configuram o tipo penal.",
+        "legalRef": "CPM, arts. 38, § 2º e 163"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Contagem do prazo da deserção",
+        "scenario": "Soldado falta ao expediente no dia 10 sem licença. Retorna voluntariamente no dia 18.",
+        "analysis": "Contando a partir da zero hora do dia 11, do dia 11 ao dia 18 somam-se exatamente **8 dias**. Como o art. 187 exige **mais de 8 dias**, não houve deserção (apenas transgressão disciplinar)."
+      },
+      {
+        "title": "Desrespeito sem testemunha militar",
+        "scenario": "Soldado profere palavras desrespeitosas ao sargento em sala fechada, sem presença de qualquer outro militar.",
+        "analysis": "Não configura o crime de desrespeito a superior do art. 160 do CPM, pois o tipo exige que a conduta ocorra **diante de outro militar** (pode haver infração disciplinar ou desacato/injúria conforme o caso)."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Afirmar que deserção se consuma no 8º dia ou confundir deserção com abandono de posto.",
+        "howToAvoid": "Deserção = MAIS de 8 dias (9º dia); Abandono de posto = imediato, independentemente de prazo."
+      },
+      {
+        "trap": "Chamar motim com armas de 'motim agravado' ou confundir insubordinação (art. 163) com insubmissão (art. 183).",
+        "howToAvoid": "Motim + arma = REVOLTA (art. 149, par. único). Insubordinação = militar recusa ordem de serviço. Insubmissão = civil não se apresenta ao recrutamento."
+      }
+    ],
+    "summarySchema": "COLETIVOS: Motim (149, desarmados) | Revolta (149 p.ú., ARMADOS) | Conspiração (152, ajuste prévio) • HIERARQUIA: Violência (157) | Desrespeito (160, +outro militar!) | Recusa de obediência (163, matéria de serviço) • AUSÊNCIAS: Deserção (187, >8 dias) | Insubmissão (183, civil) | Abandono de posto (195, imediato).",
+    "activeRecallPrompts": [
+      {
+        "id": "dpm2-ar-1",
+        "question": "Qual a diferença exata entre motim, revolta e conspiração no CPM?",
+        "expectedKeyPoints": "Motim: reunião de militares desarmados negando/recusando ordem; Revolta: mesma conduta com agentes armados; Conspiração: ajuste prévio para praticar motim ou revolta."
+      },
+      {
+        "id": "dpm2-ar-2",
+        "question": "Quando se inicia a contagem e quando se consuma o crime de deserção propriamente dita (art. 187)?",
+        "expectedKeyPoints": "Inicia-se à zero hora do dia seguinte à ausência e consuma-se após mais de 8 dias completos (ou seja, no 9º dia)."
+      },
+      {
+        "id": "dpm2-ar-3",
+        "question": "Qual requisito objetivo indispensável do crime de desrespeito a superior (art. 160)?",
+        "expectedKeyPoints": "O desrespeito deve ocorrer diante de outro militar."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Durante patrulhamento noturno, um militar se afasta por 40 minutos do ponto de guarda designado para ir a uma lanchonete próxima sem autorização. Qual crime militar pode ser analisado?",
+        "expectedAnswer": "Abandono de posto (art. 195 do CPM), que dispensa o prazo de 8 dias exigido na deserção."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Cinco militares se reúnem em alojamento, todos desarmados, e se recusam conjuntamente a cumprir ordem de serviço do oficial de dia. Qual o crime?",
+        "expectedAnswer": "Motim (art. 149 do CPM), pois estavam desarmados. Se estivessem armados, configuraria revolta (parágrafo único).",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Um candidato aprovado em concurso da PMBA desiste e não comparece à matrícula no curso de formação. Isso configura o crime militar de insubmissão (art. 183)?",
+        "expectedAnswer": "Não. A insubmissão refere-se à convocação para serviço militar obrigatório das Forças Armadas; não se aplica a concursos públicos voluntários das Polícias Militares.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de motim/revolta/insubordinação/deserção e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMPE / PMSE",
+        "difference": "O CPM é aplicável a todas as PMs, mas a cobrança de crimes contra a autoridade e disciplina militar costuma ser ainda mais pesada na PMBA (FCC).",
+        "prevalentRule": "Dominar literalmente os arts. 149, 152, 157, 160, 163, 183, 187 e 195 do CPM."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada no Código Penal Militar e legislação estadual em domínio público.",
+    "batchTag": "lote-02",
+    "status": "published",
+    "displayOrder": 18
+  }
+]

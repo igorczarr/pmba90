@@ -584,6 +584,7 @@ export async function getStudyHubData(db: Database, userId: string) {
       estimatedMinutes: row.unit.estimatedMinutes,
       status: sched?.validationStatus ?? 'not_started',
       videosCount: directVideosCount,
+      totalVideoResourcesCount: videos.length,
       noteWordCount: n?.wordCount ?? 0,
       hasLessonRead: Boolean(sched?.lessonReadAt),
     };

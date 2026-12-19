@@ -1,14 +1,12 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import Link from 'next/link';
-import { ArrowRight, BookOpen, FileText, Video } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { SectionSubnav } from '@/components/shell/section-subnav';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import {
-  SCOPE_LABELS,
-  UNIT_STATUS_META,
-} from '@/components/library/library-labels';
+import { SCOPE_LABELS } from '@/components/library/library-labels';
+import { StudyUnitsCatalogClient } from '@/components/library/study-units-catalog-client';
 import { getDb } from '@/db';
 import { getSessionUser } from '@/lib/auth-guards';
 import { getStudyHubData } from '@/modules/library/library-queries';
@@ -135,69 +133,15 @@ export default async function EstudarPage() {
         </section>
       )}
 
-      {/* 12 units grid */}
+      {/* Complete units catalog */}
       <section className="space-y-3">
         <h2 className="text-base font-semibold tracking-tight">
-          Unidades didáticas — Lote 1 (12 disciplinas do edital PMBA)
+          Catálogo completo — {hub.units.length} unidades (100% do edital PMBA)
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
-          {hub.units.map((u) => {
-            const st = UNIT_STATUS_META[u.status] ?? {
-              label: u.status,
-              variant: 'neutral' as const,
-            };
-            const isToday = u.slug === hub.primaryUnitSlug;
-            return (
-              <Link
-                key={u.id}
-                href={`/estudar/${u.slug}`}
-                className="group rounded-[6px] border border-[var(--border)] bg-[var(--surface)] surface-panel p-4 flex flex-col justify-between gap-3 hover:border-[var(--accent)] transition-colors"
-              >
-                <div className="space-y-2">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--accent)]">
-                      {u.subjectName}
-                    </span>
-                    <div className="flex items-center gap-1.5">
-                      {isToday && (
-                        <Badge variant="accent" className="text-[10px]">
-                          Hoje
-                        </Badge>
-                      )}
-                      <Badge variant={st.variant} className="text-[10px]">
-                        {st.label}
-                      </Badge>
-                    </div>
-                  </div>
-                  <h3 className="text-sm font-semibold leading-snug text-[var(--fg)] group-hover:text-[var(--accent)] transition-colors">
-                    {u.title}
-                  </h3>
-                  <p className="text-xs text-[var(--fg-muted)] line-clamp-2">
-                    {u.contentArea}
-                  </p>
-                </div>
-
-                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] pt-2.5 text-[11px] text-[var(--fg-muted)]">
-                  <span>{SCOPE_LABELS[u.curriculumScope] ?? u.curriculumScope}</span>
-                  <span className="inline-flex items-center gap-2.5 font-mono">
-                    <span className="inline-flex items-center gap-1">
-                      <BookOpen className="h-3 w-3" />
-                      {u.hasLessonRead ? 'Lida' : `${u.estimatedMinutes}m`}
-                    </span>
-                    <span className="inline-flex items-center gap-1">
-                      <Video className="h-3 w-3" />
-                      {u.videosCount}
-                    </span>
-                    <span className="inline-flex items-center gap-1">
-                      <FileText className="h-3 w-3" />
-                      {u.noteWordCount}p
-                    </span>
-                  </span>
-                </div>
-              </Link>
-            );
-          })}
-        </div>
+        <StudyUnitsCatalogClient
+          units={hub.units}
+          primaryUnitSlug={hub.primaryUnitSlug}
+        />
       </section>
 
       {/* Comparative regional matrix */}

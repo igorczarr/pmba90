@@ -1,0 +1,654 @@
+[
+  {
+    "code": "UNIT-HIST-02",
+    "slug": "historia-crise-imperio-abolicao-proclamacao-republica",
+    "subjectSlug": "historia-do-brasil",
+    "skillCode": "HIST-IMP-01",
+    "title": "Crise do Império, Abolição da Escravidão e Proclamação da República (Impactos na Bahia)",
+    "contentArea": "Brasil Colônia, Independência e Império",
+    "subcontent": "Questões militar/religiosa/abolicionista, leis graduais, 1889 e Canudos",
+    "curriculumScope": "especifico_pmba",
+    "priority": "medium",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Conjuração Baiana e Independência na Bahia (UNIT-HIST-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Gerais — História do Brasil"
+      },
+      {
+        "sourceSlug": "alba-legislacao-constituicao-acervo",
+        "title": "ALBA — Acervo Histórico e Constitucional da Bahia",
+        "chapter": "Transição Império–República na Bahia"
+      }
+    ],
+    "lessonMarkdown": "## 1. Os três pilares da crise do Segundo Reinado\n\nA queda de D. Pedro II em **15 de novembro de 1889** resultou da perda simultânea de suas principais bases de sustentação:\n- **Questão Abolicionista:** fazendeiros tradicionais do Vale do Paraíba e parte da elite açucareira romperam com a Coroa após a Lei Áurea (1888) sem indenização financeira, tornando-se *'republicanos de última hora'*.\n- **Questão Militar:** após a Guerra do Paraguai (1864–1870), o Exército ganhou coesão corporativa, influência **positivista** (Benjamin Constant) e insatisfação com a proibição de militares se manifestarem politicamente na imprensa.\n- **Questão Religiosa (1872–1875):** atrito entre o imperador (regime do Padroado) e bispos católicos (D. Vital e D. Macedo Costa) que cumpriram a bula papal contra a maçonaria e foram presos.\n\n## 2. Leis abolicionistas e pós-abolição\n\nA transição do trabalho escravizado para o trabalho livre ocorreu sob pressão interna (movimento abolicionista, quilombos, fugas e imprensa negra) e externa (Inglaterra):\n- **1850 — Lei Eusébio de Queirós:** extinguiu o tráfico transatlântico de escravizados.\n- **1871 — Lei do Ventre Livre:** declarou livres os filhos de mulheres escravizadas nascidos a partir daquela data (com tutela até 8 ou 21 anos).\n- **1885 — Lei dos Sexagenários (Saraiva-Cotegipe):** libertou escravizados com mais de 60 anos (exigindo ainda anos de indenização/serviço).\n- **1888 — Lei Áurea (13 de maio):** aboliu legalmente a escravidão, porém **sem** política de reforma agrária, educação ou inserção social — reforçando desigualdades estruturais duradouras.\n\n## 3. Proclamação da República e repercussão na Bahia\n\nO movimento de 15/11/1889 foi liderado pelo Marechal Deodoro da Fonseca com baixa participação popular (a célebre expressão de Aristides Lobo: o povo assistiu *'bestializado'*). Seguiu-se a **República da Espada** (Deodoro e Floriano Peixoto) e a **Constituição de 1891** (federalismo, voto aberto e masculino para alfabetizados, separação Igreja–Estado).\n\n**Impacto na Bahia — Guerra de Canudos (1896–1897):** no sertão baiano (Belo Monte, atual Canudos), o arraial liderado por **Antônio Conselheiro** reuniu sertanejos empobrecidos excluídos pelo pós-abolição e pela seca. O governo republicano e elites locais interpretaram erroneamente o movimento como ameaça monarquista, enviando quatro expedições militares até a destruição do arraial — episódio imortalizado por Euclides da Cunha em *Os Sertões* (1902).",
+    "concepts": [
+      {
+        "term": "Padroado",
+        "definition": "Regime imperial que subordinava a Igreja Católica ao Estado brasileiro, permitindo ao imperador validar ou vetar decisões papais (origem da Questão Religiosa)."
+      },
+      {
+        "term": "Positivismo militar",
+        "definition": "Corrente filosófica (Auguste Comte) difundida na Escola Militar que defendia ordem, progresso técnico e república centralizada."
+      },
+      {
+        "term": "Abolição sem reparação",
+        "definition": "Processo encerrado pela Lei Áurea (1888) sem medidas de acesso à terra, renda ou escolarização para a população negra recém-liberta."
+      },
+      {
+        "term": "Guerra de Canudos (1896–1897)",
+        "definition": "Conflito social e messiânico no sertão baiano reprimido violentamente pelo Exército republicano sob acusação de conspiração monarquista."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "As leis abolicionistas brasileiras foram graduais e lentas, priorizando interesses econômicos dos proprietários.",
+        "exception": "A pressão popular, quilombos e fugas em massa nas décadas finais (1880) aceleraram o colapso do sistema escravista antes mesmo da Lei Áurea."
+      },
+      {
+        "rule": "A Constituição de 1891 instituiu o federalismo e o voto direto para presidente.",
+        "exception": "O sufrágio permanecia restritivo (excluía mulheres, analfabetos, mendigos e praças de pré) e era aberto, favorecendo fraudes coronelistas."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Reação das elites agrárias à Lei Áurea",
+        "scenario": "Questão pergunta por que antigos defensores da monarquia aderiram ao movimento republicano após maio de 1888.",
+        "analysis": "Porque a Lei Áurea foi sancionada sem indenização financeira pelos escravizados libertos, afastando a oligarquia escravista tradicional da Coroa ('republicanos de última hora')."
+      },
+      {
+        "title": "Interpretação correta de Canudos",
+        "scenario": "Alternativa afirma que Antônio Conselheiro organizou exército monarquista financiado por potências europeias para restaurar D. Pedro II.",
+        "analysis": "ERRADA. Canudos era um movimento social e messiânico nascido da miséria sertaneja, da seca e da exclusão fundiária; a narrativa de complô monarquista foi usada para justificar a repressão militar."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Trocar as datas ou conteúdos da Lei Eusébio de Queirós (1850), Ventre Livre (1871) e Sexagenários (1885).",
+        "howToAvoid": "Sequência cronológica: 1850 (tráfico) → 1871 (nascituros) → 1885 (60+ anos) → 1888 (total)."
+      },
+      {
+        "trap": "Atribuir a Proclamação da República a uma grande revolta popular urbana.",
+        "howToAvoid": "O 15 de novembro de 1889 foi um golpe/movimento cívico-militar com participação popular muito limitada."
+      }
+    ],
+    "summarySchema": "CRISE IMPÉRIO: Abolicionista (sem indenização) + Militar (Paraguai/Positivismo) + Religiosa (Padroado) • LEIS: 1850 Tráfico | 1871 Ventre | 1885 Sexagenários | 1888 Áurea (sem reforma agrária) • 1889: CF 1891 (federalismo/laico/voto aberto) • BAHIA: Canudos (1896–97, social/messiânico).",
+    "activeRecallPrompts": [
+      {
+        "id": "hist2-ar-1",
+        "question": "Quais foram as três crises que derrubaram o Segundo Reinado em 1889?",
+        "expectedKeyPoints": "Questão Abolicionista, Questão Militar (fortalecida após a Guerra do Paraguai e pelo positivismo) e Questão Religiosa (choque com o Padroado)."
+      },
+      {
+        "id": "hist2-ar-2",
+        "question": "Cite em ordem cronológica as quatro leis abolicionistas entre 1850 e 1888.",
+        "expectedKeyPoints": "1850: Eusébio de Queirós; 1871: Ventre Livre; 1885: Sexagenários; 1888: Lei Áurea."
+      },
+      {
+        "id": "hist2-ar-3",
+        "question": "Qual o caráter real do movimento de Canudos (1896–1897) em oposição ao discurso oficial republicano?",
+        "expectedKeyPoints": "Movimento social e messiânico ligado à exclusão agrária, pobreza e seca no sertão baiano — não uma conspiração monarquista armada para restaurar o Império."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Qual guerra elevou o prestígio político e a coesão corporativa do Exército brasileiro na segunda metade do século XIX?",
+        "expectedAnswer": "A Guerra do Paraguai (1864–1870)."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Qual inovação constitucional de 1891 rompeu diretamente com o regime do Padroado vigente no Império?",
+        "expectedAnswer": "A instituição do Estado laico (separação formal entre Estado e Igreja Católica).",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Por que a abolição de 1888 não produziu cidadania plena imediata para a população negra no Brasil?",
+        "expectedAnswer": "Porque foi aprovada sem medidas complementares de inclusão produtiva, reforma agrária, educação ou indenização aos ex-escravizados, mantendo exclusão socioeconômica estrutural.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo da transição Império–República e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMPE / PMSE",
+        "difference": "A PMBA destaca recorrentemente os reflexos da transição republicana no sertão baiano (Guerra de Canudos e coronelismo).",
+        "prevalentRule": "Articular a narrativa nacional (1850–1891) com o episódio de Canudos (1896–1897)."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em fontes públicas históricas e acervo ALBA.",
+    "batchTag": "lote-03",
+    "status": "published",
+    "displayOrder": 26
+  },
+  {
+    "code": "UNIT-HIST-03",
+    "slug": "historia-era-vargas-regime-militar-nova-republica",
+    "subjectSlug": "historia-do-brasil",
+    "skillCode": "HIST-REP-01",
+    "title": "Era Vargas, Regime Militar e Ciclos Constitucionais da República",
+    "contentArea": "Brasil República",
+    "subcontent": "Fases de Vargas (1930–1945), Constituições de 1934/37/46/67/88 e redemocratização",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "medium",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Proclamação da República e Constituição de 1891 (UNIT-HIST-02)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Gerais — História do Brasil"
+      },
+      {
+        "sourceSlug": "cf-1988-planalto",
+        "title": "Constituição Federal de 1988",
+        "chapter": "Contexto histórico da redemocratização"
+      }
+    ],
+    "lessonMarkdown": "## 1. As três fases da Era Vargas (1930–1945)\n\nA Revolução de 1930 encerrou a República Oligárquica ('café com leite') após a crise de 1929 e a cisão Minas–São Paulo:\n- **Governo Provisório (1930–1934):** fechamento do Congresso, nomeação de interventores estaduais, criação dos Ministérios do Trabalho e da Educação. Reação paulista na **Revolução Constitucionalista de 1932**.\n- **Governo Constitucional (1934–1937):** **Constituição de 1934** trouxe **voto secreto, voto feminino**, Justiça Eleitoral e direitos trabalhistas. Polarização ideológica entre **ANL** (esquerda/Luís Carlos Prestes) e **AIB** (integralismo/Plínio Salgado).\n- **Estado Novo (1937–1945):** golpe sob pretexto do falso *Plano Cohen*. **Constituição de 1937 ('Polaca')**: outorgada, autoritária e centralizadora; criou **DIP** (censura e propaganda), consolidou a **CLT (1943)** e empresas estatais de base (CSN, Vale do Rio Doce). O Brasil lutou contra o Eixo na 2ª Guerra (FEB), expondo a contradição de combater o fascismo vivendo uma ditadura interna.\n\n## 2. Período Democrático (1946–1964)\n\n- **Constituição de 1946 (promulgada):** restabeleceu eleições diretas, equilíbrio entre poderes e liberdades civis.\n- Destacam-se o nacional-desenvolvimentismo (2º governo Vargas — criação da **Petrobras** em 1953), o Plano de Metas de JK (*'50 anos em 5'*, construção de Brasília) e as Reformas de Base de João Goulart em meio à Guerra Fria.\n\n## 3. Regime Militar (1964–1985)\n\n- **Atos Institucionais:** **AI-2 (1965)** extinguiu partidos antigos e criou o **bipartidarismo** (ARENA governista × MDB oposição); **AI-5 (dez/1968)** representou o endurecimento máximo: fechamento do Congresso, suspensão do *habeas corpus* para crimes políticos e censura prévia.\n- Economia: *'milagre econômico'* (1969–1973, crescimento alto com concentração de renda e aumento da dívida externa) seguido por crise petrolífera e hiperinflação.\n- **Constituição de 1967 (e EC 1/1969):** centralizou poder no Executivo e reduziu garantias.\n- **Abertura:** 'lenta, gradual e segura' (Geisel/Figueiredo), Lei da Anistia (1979), fim do bipartidarismo e campanha das **Diretas Já (1984)**.\n\n## 4. Nova República e Constituição Cidadã (1988)\n\nEleição indireta de Tancredo Neves (1985), posse de José Sarney e promulgação da **Constituição de 1988**, que ampliou direitos individuais e sociais, criminalizou o racismo (inafiançável e imprescritível), estendeu o voto facultativo aos analfabetos e jovens de 16–17 anos e consolidou o Estado Democrático de Direito.",
+    "concepts": [
+      {
+        "term": "Trabalhismo e DIP (Estado Novo)",
+        "definition": "Duplo eixo de sustentação varguista: concessão controlada de direitos trabalhistas (CLT) combinada com censura e propaganda estatal (Departamento de Imprensa e Propaganda)."
+      },
+      {
+        "term": "AI-5 (dezembro de 1968)",
+        "definition": "Ato institucional mais duro do Regime Militar: autorizou fechamento do Congresso, cassações e suspendeu o habeas corpus para crimes políticos."
+      },
+      {
+        "term": "Constituição promulgada × outorgada",
+        "definition": "Promulgada nasce de assembleia constituinte eleita (1891, 1934, 1946, 1988); outorgada é imposta unilateralmente pelo governante (1824, 1937, 1967/EC 1-1969)."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "A Constituição de 1934 garantiu o voto secreto e o sufrágio feminino no plano constitucional.",
+        "exception": "Três anos depois, a Carta outorgada de 1937 ('Polaca') suspendeu partidos políticos e eleições presidenciais diretas."
+      },
+      {
+        "rule": "A Constituição de 1988 é promulgada e assegura voto direto, secreto e universal.",
+        "exception": "Para analfabetos, maiores de 70 anos e jovens de 16 a 17 anos, o voto é facultativo."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Contradição da participação na 2ª Guerra",
+        "scenario": "Questão pergunta como a participação brasileira na Segunda Guerra Mundial contribuiu para o fim do Estado Novo.",
+        "analysis": "Soldados da FEB combateram regimes fascistas na Europa enquanto o Brasil vivia sob ditadura e censura (DIP), gerando forte pressão democrática interna pela queda de Vargas em 1945."
+      },
+      {
+        "title": "Bipartidarismo do AI-2",
+        "scenario": "Identifique o ato institucional que extinguiu os partidos existentes em 1965 e instaurou ARENA e MDB.",
+        "analysis": "Foi o **AI-2 (1965)** — não confundir com o AI-5 (1968), que endureceu a repressão e suspendeu o habeas corpus."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Trocar o caráter promulgado/outorgado das Constituições de 1934, 1937, 1946 e 1967.",
+        "howToAvoid": "Regra mnemônica das 7 Constituições: P = 1891, 1934, 1946, 1988 | O = 1824, 1937, 1967 (EC 1/1969)."
+      },
+      {
+        "trap": "Atribuir a criação da CLT ao governo constitucional (1934) em vez do Estado Novo (1943).",
+        "howToAvoid": "Voto feminino/Justiça Eleitoral = CF 1934; CLT e DIP = Estado Novo (1937–1945); Petrobras = 2º governo Vargas (1953)."
+      }
+    ],
+    "summarySchema": "VARGAS: Provisório (30–34, Rev. 32) → Constit. (34, voto fem.) → Estado Novo (37 'Polaca', DIP, CLT 43) • 46–64: Petrobras (53), Brasília (JK) • 64–85: AI-2 (ARENA/MDB) | AI-5 (68, fim HC) | Anistia (79) | Diretas Já (84) • CF 88: Cidadã.",
+    "activeRecallPrompts": [
+      {
+        "id": "hist3-ar-1",
+        "question": "Qual Constituição brasileira inaugurou o voto feminino e qual foi outorgada durante o Estado Novo?",
+        "expectedKeyPoints": "Constituição de 1934 (promulgada — voto feminino e secreto) e Constituição de 1937 ('Polaca', outorgada no Estado Novo)."
+      },
+      {
+        "id": "hist3-ar-2",
+        "question": "Diferencie o conteúdo principal do AI-2 (1965) e do AI-5 (1968).",
+        "expectedKeyPoints": "AI-2 extinguiu partidos antigos criando bipartidarismo (ARENA/MDB); AI-5 endureceu o regime fechando o Congresso, ampliando censura e suspendendo habeas corpus político."
+      },
+      {
+        "id": "hist3-ar-3",
+        "question": "Em que fase de Vargas foram criadas a CLT e a Petrobras?",
+        "expectedKeyPoints": "CLT em 1943 (Estado Novo); Petrobras em 1953 (segundo governo Vargas, já eleito democraticamente sob a CF 1946)."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Qual pretexto foi utilizado pelo governo Vargas em 1937 para justificar o golpe do Estado Novo?",
+        "expectedAnswer": "O falso Plano Cohen, suposto plano de golpe comunista divulgado pelo governo."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Associe cada evento à Constituição correspondente: (a) Estado Novo; (b) Redemocratização pós-1985; (c) Voto feminino.",
+        "expectedAnswer": "(a) 1937 (outorgada); (b) 1988 (promulgada); (c) 1934 (promulgada).",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Qual característica marcou o 'milagre econômico' brasileiro (1969–1973) quanto à distribuição de renda?",
+        "expectedAnswer": "Elevado crescimento do PIB acompanhado por forte concentração de renda, arrocho salarial e crescimento da dívida externa.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar linha do tempo republicana/constitucional e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMPE / PMSE",
+        "difference": "A sequência Vargas → 1946 → 1964 → 1988 é núcleo comum nacional de História do Brasil em concursos policiais.",
+        "prevalentRule": "Consolidar as fases da Era Vargas e a classificação promulgada/outorgada das 7 Constituições."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em fontes históricas e constitucionais públicas.",
+    "batchTag": "lote-03",
+    "status": "published",
+    "displayOrder": 27
+  },
+  {
+    "code": "UNIT-GEO-02",
+    "slug": "geografia-populacao-migracoes-urbanizacao-regionalizacao",
+    "subjectSlug": "geografia-do-brasil",
+    "skillCode": "GEO-HUM-01",
+    "title": "População, Migrações, Urbanização e Regionalização (Brasil e Bahia)",
+    "contentArea": "População, Urbanização e Infraestrutura",
+    "subcontent": "Transição demográfica, migração de retorno, metropolização e Territórios de Identidade da Bahia",
+    "curriculumScope": "especifico_pmba",
+    "priority": "medium",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Biomas e dinâmica física do Brasil e da Bahia (UNIT-GEO-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "ibge-atlas-geografico-escolar-9ed",
+        "title": "IBGE — Atlas Geográfico Escolar (9ª ed.)",
+        "chapter": "População, urbanização e regionalização do Brasil"
+      },
+      {
+        "sourceSlug": "sei-territorios-identidade-bahia",
+        "title": "SEI/BA — Territórios de Identidade da Bahia",
+        "chapter": "Divisão territorial oficial em 27 Territórios de Identidade"
+      },
+      {
+        "sourceSlug": "sei-bahia-em-numeros",
+        "title": "SEI/BA — Bahia em Números",
+        "chapter": "Demografia e indicadores socioeconômicos baianos"
+      }
+    ],
+    "lessonMarkdown": "## 1. Transição demográfica e bônus demográfico\n\nO Brasil atravessa fase avançada de **transição demográfica**: queda acelerada da taxa de fecundidade (abaixo da taxa de reposição de 2,1 filhos por mulher), aumento da expectativa de vida e **envelhecimento populacional**. A pirâmide etária deixou de ter base larga e passou a estreitar a base e alargar o topo, exigindo políticas de previdência, saúde e segurança voltadas a uma população mais madura.\n\n## 2. Fluxos migratórios internos e migração de retorno\n\n- **Décadas de 1950–1980:** forte êxodo rural e migração do Nordeste para o Sudeste (indústria/construção civil), além da expansão das fronteiras agrícolas para Centro-Oeste e Norte.\n- **Décadas recentes (anos 2000–2020):** desconcentração industrial relativa, expansão de serviços, agronegócio (ex.: **Oeste Baiano / Matopiba**) e obras de infraestrutura favoreceram a **migração de retorno** para o Nordeste e a Bahia, reduzindo o ritmo histórico de saída populacional.\n\n## 3. Urbanização acelerada e metropolização\n\nA urbanização brasileira foi **rápida e concentrada** (impulsionada pela industrialização a partir de meados do século XX), gerando **macrocefalia urbana**, déficit habitacional, periferização e sobrecarga de mobilidade e saneamento. Cidades médias ganharam protagonismo nos últimos censos como polos regionais (na Bahia: Feira de Santana, Vitória da Conquista, Juazeiro, Ilhéus–Itabuna, Barreiras), além da **Região Metropolitana de Salvador (RMS)**.\n\n## 4. Regionalizações do Brasil e da Bahia\n\n- **Regiões Oficiais do IBGE (1970/1988):** 5 macrorregiões (Norte, Nordeste, Centro-Oeste, Sudeste, Sul) respeitando **limites estaduais**.\n- **Regiões Geoeconômicas / Complexos Regionais (Pedro Pinchas Geiger):** Amazônia, Nordeste e Centro-Sul — **não** respeitam limites estaduais (ex.: norte de Minas integra o Nordeste; oeste da Bahia já dialoga fortemente com a economia do Cerrado/agronegócio).\n- **Territórios de Identidade da Bahia (SEI/BA):** política estadual oficial que divide os **417 municípios baianos** em **27 Territórios de Identidade** para planejamento público descentralizado (ex.: Metropolitano de Salvador, Recôncavo, Portal do Sertão, Velho Chico, Bacia do Rio Grande, Chapada Diamantina).",
+    "concepts": [
+      {
+        "term": "Transição demográfica",
+        "definition": "Passagem de um regime populacional de altas taxas de natalidade e mortalidade para um de baixas taxas, resultando em envelhecimento da população."
+      },
+      {
+        "term": "Migração de retorno",
+        "definition": "Deslocamento de volta de migrantes para sua região de origem (ex.: retorno de nordestinos do Sudeste para a Bahia), estimulado por novos polos econômicos e custo de vida."
+      },
+      {
+        "term": "Macrocefalia urbana",
+        "definition": "Crescimento acelerado e desordenado de metrópoles acima da capacidade de oferta de infraestrutura, habitação e serviços públicos."
+      },
+      {
+        "term": "Territórios de Identidade (BA)",
+        "definition": "Regionalização oficial da Bahia composta por 27 territórios agrupando os 417 municípios segundo critérios culturais, econômicos e sociais."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "A regionalização oficial do IBGE respeita rigorosamente as fronteiras político-administrativas dos estados.",
+        "exception": "Os Complexos Regionais (Geiger) e os 'Quatro Brasis' (Milton Santos) usam critérios econômicos/técnicos e podem cortar um mesmo estado."
+      },
+      {
+        "rule": "A taxa de crescimento vegetativo brasileiro vem caindo continuamente desde a década de 1960.",
+        "exception": "A população total ainda cresceu em números absolutos nos últimos censos devido à inércia demográfica e ao aumento da expectativa de vida."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Norte de Minas na regionalização geoeconômica",
+        "scenario": "Questão pergunta qual regionalização inclui o norte de Minas Gerais no Nordeste.",
+        "analysis": "Os **Complexos Regionais (Pedro Pinchas Geiger)**. Na divisão oficial do IBGE, Minas Gerais pertence integralmente ao Sudeste."
+      },
+      {
+        "title": "Crescimento de cidades médias na Bahia",
+        "scenario": "Explique o papel econômico recente de cidades como Feira de Santana, Vitória da Conquista e Barreiras.",
+        "analysis": "Funcionam como polos regionais de serviços, logística e agronegócio (Oeste/Matopiba), contribuindo para a interiorização econômica e a desconcentração parcial em relação à RMS."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Afirmar que a base da pirâmide etária brasileira está se alargando ou que a fecundidade segue alta.",
+        "howToAvoid": "A base está ESTREITANDO (menos nascimentos) e o topo ALARGANDO (mais idosos)."
+      },
+      {
+        "trap": "Confundir a regionalização do IBGE (5 regiões rígidas) com a divisão em 27 Territórios de Identidade usada no planejamento baiano.",
+        "howToAvoid": "IBGE = Brasil (5 regiões, respeita estados). SEI/BA = Bahia (27 Territórios de Identidade, 417 municípios)."
+      }
+    ],
+    "summarySchema": "DEMOGRAFIA: fecundidade cai + expectativa sobe = envelhecimento (base estreita) • MIGRAÇÃO: 50–80 (NE→SE) → recente (retorno NE/BA + fronteira agrícola Oeste BA) • REGIONALIZAÇÃO: IBGE (respeita estados) × Geiger (corta estados) • BAHIA: 417 municípios / 27 Territórios (SEI).",
+    "activeRecallPrompts": [
+      {
+        "id": "geo2-ar-1",
+        "question": "Quais fatores explicam a chamada 'migração de retorno' ao Nordeste e à Bahia nas últimas décadas?",
+        "expectedKeyPoints": "Desconcentração industrial relativa, crescimento de serviços/comércio e agronegócio no interior (como o Oeste Baiano), obras de infraestrutura e menor custo de vida em relação às grandes metrópoles do Sudeste."
+      },
+      {
+        "id": "geo2-ar-2",
+        "question": "Qual a diferença central entre a regionalização do IBGE e os Complexos Regionais de Pedro Pinchas Geiger?",
+        "expectedKeyPoints": "O IBGE segue limites estaduais rígidos (5 macrorregiões); os Complexos Regionais seguem critérios geoeconômicos e podem dividir um mesmo estado entre regiões diferentes."
+      },
+      {
+        "id": "geo2-ar-3",
+        "question": "Como o Estado da Bahia organiza seus 417 municípios para fins de planejamento de políticas públicas?",
+        "expectedKeyPoints": "Em 27 Territórios de Identidade, geridos e monitorados pela SEI/BA."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "O que indica o estreitamento da base na pirâmide etária brasileira recente?",
+        "expectedAnswer": "Redução contínua da taxa de fecundidade e de natalidade no país."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Na divisão regional geoeconômica, o Maranhão é dividido entre quais complexos regionais?",
+        "expectedAnswer": "Entre a Amazônia (porção oeste) e o Nordeste (porção leste), demonstrando que essa regionalização não respeita fronteiras estaduais.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Relacione a urbanização acelerada brasileira do século XX aos desafios urbanos atuais de segurança pública.",
+        "expectedAnswer": "A urbanização rápida e desigual gerou macrocefalia, periferização e déficit de infraestrutura/serviços em áreas metropolitanas (como a RMS), agravando vulnerabilidades socioespaciais.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de demografia/urbanização/regionalização e acertar ≥75% em 5+ inéditas."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMPE / PMSE",
+        "difference": "A PMBA combina conceitos gerais do IBGE com indicadores e Territórios de Identidade específicos da Bahia (SEI/BA).",
+        "prevalentRule": "Dominar IBGE + Geiger + 27 Territórios de Identidade da Bahia."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em referências públicas do IBGE e SEI/BA.",
+    "batchTag": "lote-03",
+    "status": "published",
+    "displayOrder": 28
+  },
+  {
+    "code": "UNIT-ATUAL-02",
+    "slug": "atualidades-geopolitica-economia-transicao-energetica",
+    "subjectSlug": "atualidades",
+    "skillCode": "ATUAL-GLOB-01",
+    "title": "Geopolítica Contemporânea, Economia Global e Transição Energética",
+    "contentArea": "Cenário Nacional, Globalização e Sustentabilidade",
+    "subcontent": "Multipolaridade, cadeias globais de suprimento, mudanças climáticas e energia renovável na Bahia",
+    "curriculumScope": "atualidades",
+    "priority": "medium",
+    "estimatedMinutes": 30,
+    "prerequisites": ["Noções de globalização e políticas públicas urbanas (UNIT-ATUAL-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Gerais — Atualidades"
+      },
+      {
+        "sourceSlug": "sei-bahia-indicadores",
+        "title": "SEI/BA — Indicadores Econômicos e Conjunturais da Bahia",
+        "chapter": "Matriz energética e economia baiana"
+      }
+    ],
+    "lessonMarkdown": "## 1. Nova ordem geopolítica e cadeias globais\n\nO cenário internacional pós-Guerra Fria caminha para uma **multipolaridade assimétrica**: competição tecnológica e comercial entre EUA e China (semicondutores, IA, transição verde), reconfiguração do papel de blocos como o **BRICS+** e pressão sobre o multilateralismo (ONU, OMC). Conflitos regionais (Leste Europeu e Oriente Médio) mostraram a fragilidade das **cadeias globais de suprimento** (energia, fertilizantes e fretes marítimos), estimulando estratégias de *nearshoring* e diversificação de parceiros comerciais.\n\n## 2. Transição energética e protagonismo da Bahia\n\nA busca pela **descarbonização** e redução de gases de efeito estufa (Acordo de Paris, conferências COP) impulsiona a substituição gradual de combustíveis fósseis por fontes renováveis:\n- **Matriz brasileira:** historicamente renovável pela predominância hidrelétrica, agora diversificada com forte avanço **eólico e solar fotovoltaico**.\n- **Protagonismo do Nordeste e da Bahia:** a Bahia figura entre os principais produtores nacionais de **energia eólica e solar**, impulsionada pela estabilidade dos ventos e alta insolação do semiárido, além de projetos estratégicos de **hidrogênio verde** e minerais críticos.\n- **Desafio socioambiental:** expansão de parques energéticos exige licenciamento responsável, respeito a comunidades tradicionais/rurais e modernização das linhas de transmissão (integração SIN).\n\n## 3. Economia digital, trabalho e sustentabilidade\n\n- A **digitalização e a inteligência artificial** transformam produtividade, serviços públicos e também ameaças cibernéticas e desinformação.\n- Na pauta climática, ganham peso a adaptação urbana a eventos extremos (enchentes, ondas de calor, estiagens prolongadas), o combate ao desmatamento e a economia circular.\n- Para a prova da FCC em Atualidades, evite opiniões polarizadas: procure sempre **equilíbrio analítico**, identificando causas estruturais, atores institucionais e consequências econômicas/sociais.",
+    "concepts": [
+      {
+        "term": "Multipolaridade",
+        "definition": "Distribuição do poder econômico, tecnológico e estratégico global entre múltiplos polos (ex.: EUA, China, União Europeia, potências emergentes/BRICS), em contraste com a bipolaridade da Guerra Fria."
+      },
+      {
+        "term": "Transição energética",
+        "definition": "Mudança estrutural da matriz de energia baseada em combustíveis fósseis para fontes de baixa emissão de carbono (eólica, solar, biomassa, hidrogênio verde)."
+      },
+      {
+        "term": "Cadeias globais de suprimento",
+        "definition": "Rede interdependente de produção, logística e comércio distribuída entre vários países, vulnerável a choques geopolíticos, sanitários e climáticos."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "O Brasil possui matriz elétrica significativamente mais renovável que a média mundial.",
+        "exception": "Sua matriz energética total (incluindo transporte e indústria) ainda depende fortemente de derivados de petróleo; por isso a transição envolve eletrificação, biocombustíveis e eficiência."
+      },
+      {
+        "rule": "Fontes eólica e solar são limpas quanto à emissão direta de CO₂ na geração.",
+        "exception": "Apresentam intermitência natural (dependem de vento/sol), exigindo integração com hidrelétricas, armazenamento e transmissão robusta."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Diferença entre matriz elétrica e matriz energética",
+        "scenario": "Alternativa afirma que 'por gerar majoritariamente energia hidrelétrica, eólica e solar, o setor de transportes brasileiro não emite gases de efeito estufa'.",
+        "analysis": "ERRADA. **Matriz elétrica** refere-se apenas à geração de eletricidade; **matriz energética** abrange todos os usos, incluindo combustíveis fósseis nos transportes (diesel/gasolina)."
+      },
+      {
+        "title": "Leitura crítica de conflitos e inflação global",
+        "scenario": "Questão relaciona crises no Leste Europeu ou rotas marítimas ao aumento de preços de alimentos no Brasil.",
+        "analysis": "Pelo encadeamento das cadeias globais: choque em petróleo, gás e fertilizantes eleva custos de frete e insumos agrícolas, transmitindo pressão inflacionária internacional."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Confundir 'matriz elétrica' com 'matriz energética' ou dizer que energia eólica/solar dispensa qualquer impacto socioambiental local.",
+        "howToAvoid": "Elétrica = energia da tomada; Energética = tudo (inclusive combustível de caminhão). Toda obra de grande porte tem impacto local que exige mitigação."
+      },
+      {
+        "trap": "Escolher alternativas com tom panfletário, absolutista ('sempre', 'jamais', 'única solução') em Atualidades.",
+        "howToAvoid": "A FCC prefere enunciados analíticos que reconhecem avanços e limites simultaneamente."
+      }
+    ],
+    "summarySchema": "GEOPOLÍTICA: multipolaridade + cadeias globais sensíveis (energia/fertilizantes/fretes) • TRANSIÇÃO: descarbonização (Paris/COP) | Matriz ELÉTRICA ≠ ENERGÉTICA | BAHIA: liderança eólica/solar + hidrogênio verde (desafio: intermitência e transmissão).",
+    "activeRecallPrompts": [
+      {
+        "id": "atual2-ar-1",
+        "question": "Qual a diferença entre matriz elétrica e matriz energética ao analisar o Brasil?",
+        "expectedKeyPoints": "Matriz elétrica trata apenas da geração de eletricidade (altamente renovável no Brasil); matriz energética inclui todas as fontes usadas em transporte, indústria e residências (ainda com grande peso do petróleo)."
+      },
+      {
+        "id": "atual2-ar-2",
+        "question": "Por que o semiárido baiano e o Nordeste ocupam posição estratégica na transição energética brasileira?",
+        "expectedKeyPoints": "Elevado potencial eólico e solar fotovoltaico, ventos constantes, alta insolação e projetos de hidrogênio verde voltados à exportação e descarbonização."
+      },
+      {
+        "id": "atual2-ar-3",
+        "question": "Qual o principal limite técnico das fontes eólica e solar em comparação à geração hidrelétrica ou térmica?",
+        "expectedKeyPoints": "A intermitência (dependem da variação de ventos e radiação solar), exigindo rede integrada de transmissão e fontes complementares ou armazenamento."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Qual tipo de combustível fóssil ainda representa o principal desafio para reduzir emissões no setor brasileiro de transporte de cargas?",
+        "expectedAnswer": "Derivados de petróleo, especialmente óleo diesel."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Como conflitos geopolíticos em outros continentes podem pressionar a inflação de alimentos no Brasil?",
+        "expectedAnswer": "Através da interrupção ou encarecimento das cadeias globais de energia, fretes marítimos e fertilizantes agrícolas importados.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Avalie a afirmação: 'A expansão de parques eólicos e solares no Nordeste é totalmente isenta de desafios logísticos e socioambientais.'",
+        "expectedAnswer": "Incorreta. Há desafios de escoamento via linhas de transmissão, intermitência da geração e impactos locais sobre uso da terra e comunidades rurais/tradicionais.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de geopolítica/transição energética e acertar ≥75% em 5+ inéditas."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMPE / PMSE",
+        "difference": "Atualidades pode integrar tanto questões objetivas (FCC) quanto repertório de argumentação para eventual redação discursiva.",
+        "prevalentRule": "Priorizar dados estruturais (SEI/BA, IBGE, Acordo de Paris) em vez de manchetes passageiras."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em indicadores públicos da SEI/BA e literatura aberta sobre geopolítica e energia.",
+    "batchTag": "lote-03",
+    "status": "published",
+    "displayOrder": 29
+  },
+  {
+    "code": "UNIT-INFO-02",
+    "slug": "informatica-planilhas-formulas-referencias-funcoes",
+    "subjectSlug": "informatica",
+    "skillCode": "INFO-PLAN-01",
+    "title": "Planilhas (Excel e Calc): Fórmulas, Referências e Funções de Prova",
+    "contentArea": "Sistemas Operacionais, Editores e Planilhas",
+    "subcontent": "Operadores, referências relativas/absolutas/mistas, intervalos e funções essenciais",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "medium",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Noções de sistemas operacionais e informática básica (UNIT-INFO-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "microsoft-office-docs-ptbr",
+        "title": "Documentação Oficial Microsoft Office (pt-BR)",
+        "chapter": "Fórmulas, referências e funções do Excel"
+      },
+      {
+        "sourceSlug": "libreoffice-english-docs",
+        "title": "Documentação Oficial LibreOffice",
+        "chapter": "Fórmulas e funções no LibreOffice Calc"
+      },
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Gerais — Noções de Informática"
+      }
+    ],
+    "lessonMarkdown": "## 1. Sintaxe, precedência e operadores\n\nToda fórmula no Excel ou LibreOffice Calc inicia com **`=`**.\nOrdem de precedência (da maior para a menor):\n1. **Parênteses `()`**\n2. **Exponenciação `^`**\n3. **Multiplicação `*` e Divisão `/`** (da esquerda para a direita)\n4. **Adição `+` e Subtração `-`** (da esquerda para a direita)\n\n**Operadores de referência (pegadinha clássica!):**\n- **`:` (dois-pontos) = ATÉ** (intervalo contínuo): `=SOMA(A1:A5)` soma A1, A2, A3, A4 e A5.\n- **`;` (ponto e vírgula) = E** (células separadas): `=SOMA(A1;A5)` soma **apenas** A1 e A5.\n\n## 2. Referências relativas, absolutas e mistas (`$`)\n\nO cifrão **`$`** trava a coordenada que está **imediatamente à sua direita** ao copiar/arrastar a fórmula:\n- **`A1` (relativa):** altera coluna e linha ao arrastar.\n- **`$A$1` (absoluta):** trava coluna E linha (nunca muda ao arrastar).\n- **`$A1` (mista — coluna travada):** coluna `A` fixa, linha `1` varia.\n- **`A$1` (mista — linha travada):** coluna `A` varia, linha `1` fixa.\n\n**Regra prática de deslocamento:** copiar da célula `C2` para `E5` desloca **+2 colunas** (`C→E`) e **+3 linhas** (`2→5`). Aplique o deslocamento **apenas** onde NÃO houver `$`.\n\n## 3. Funções mais cobradas em concursos policiais\n\n- **`=SOMA(intervalo)`:** soma apenas valores numéricos.\n- **`=MÉDIA(intervalo)`:** média aritmética (ignora células vazias e texto; **zero `0` entra na contagem!**).\n- **`=MÁXIMO(intervalo)` / `=MÍNIMO(intervalo)`:** maior / menor valor.\n- **`=MAIOR(intervalo; k)` / `=MENOR(intervalo; k)`:** k-ésimo maior ou menor valor.\n- **`=SE(teste_lógico; valor_se_verdadeiro; valor_se_falso)`:** desvio condicional.\n- **`=CONT.SE(intervalo; critério)`:** conta células que atendem a um critério (ex.: `\">=7\"`).\n- **`=SOMASE(intervalo_critério; critério; intervalo_soma)`:** soma valores correspondentes a um critério.\n- **`=PROCV(valor_procurado; matriz_tabela; núm_índice_coluna; [procurar_intervalo])`:** busca na **primeira coluna** da matriz; `FALSO` (ou `0`) exige correspondência **exata**.\n\n## 4. Diferença rápida Excel × LibreOffice Calc\n\nNo Calc em português, funções são equivalentes na maioria dos editais (e separador de argumentos é `;`). Cuidado com erros clássicos: `#DIV/0!` (divisão por zero), `#VALOR!` (tipo de dado incompatível) e `#REF!` (referência de célula excluída).",
+    "concepts": [
+      {
+        "term": "Referência absoluta ($A$1)",
+        "definition": "Endereço de célula que permanece fixo em coluna e linha quando a fórmula é copiada ou preenchida para outras células."
+      },
+      {
+        "term": "Intervalo contínuo (:) × células isoladas (;)",
+        "definition": "':' inclui todas as células entre o início e o fim do intervalo; ';' separa argumentos ou células individuais."
+      },
+      {
+        "term": "Função SE",
+        "definition": "Função lógica que avalia uma condição e retorna um resultado caso seja verdadeira e outro caso seja falsa."
+      },
+      {
+        "term": "PROCV (correspondência exata)",
+        "definition": "Busca vertical pela primeira coluna de uma tabela; exige o 4º argumento FALSO/0 para impedir correspondência aproximada indevida."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "A função MÉDIA ignora células vazias e células contendo apenas texto.",
+        "exception": "Uma célula contendo o número 0 (zero) é contabilizada normalmente no denominador da média."
+      },
+      {
+        "rule": "Ao copiar uma fórmula com cifrão ($), apenas a coordenada imediatamente precedida pelo $ permanece travada.",
+        "exception": "Em referências mistas ($A1 ou A$1), a parte sem cifrão desloca-se normalmente conforme linhas/colunas copiadas."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Deslocamento de referência mista",
+        "scenario": "A fórmula `=$A1+B$2` está em `C1` e é copiada para `D3` (+1 coluna, +2 linhas). Qual fórmula surge em `D3`?",
+        "analysis": "`$A` fica travado (`$A`), linha `1` soma +2 (`3`) → `$A3`. Coluna `B` soma +1 (`C`), `$2` fica travado (`$2`) → `C$2`. Resultado: **`=$A3+C$2`**."
+      },
+      {
+        "title": "Armadilha ':' vs ';'",
+        "scenario": "Dados: A1=10, A2=20, A3=30. Compare `=SOMA(A1:A3)` e `=SOMA(A1;A3)`.",
+        "analysis": "`=SOMA(A1:A3)` soma os três valores (**60**). `=SOMA(A1;A3)` soma apenas A1 e A3 (**40**)."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Executar adição antes de multiplicação ou esquecer que `^` vem antes de `*`.",
+        "howToAvoid": "Na fórmula `=2+3*2^2`, calcule primeiro `2^2 = 4`, depois `3*4 = 12`, depois `2+12 = 14`."
+      },
+      {
+        "trap": "Contar célula vazia no divisor da função `MÉDIA` ou esquecer de contar o zero `0`.",
+        "howToAvoid": "Vazio/texto = IGNORA; zero `0` = CONTA no divisor."
+      }
+    ],
+    "summarySchema": "PRECEDÊNCIA: () → ^ → */ → +- • OPERADORES: ':' = ATÉ | ';' = E • '$' TRAVA O QUE VEM DEPOIS ($A1 fixa col | A$1 fixa lin | $A$1 tudo) • MÉDIA: ignora vazio/texto, CONTA 0 • PROCV: 1ª coluna, FALSO=exato.",
+    "activeRecallPrompts": [
+      {
+        "id": "info2-ar-1",
+        "question": "Qual a diferença prática entre `=SOMA(A1:A4)` e `=SOMA(A1;A4)`?",
+        "expectedKeyPoints": "':' soma o intervalo contínuo A1+A2+A3+A4; ';' soma apenas as células A1 e A4."
+      },
+      {
+        "id": "info2-ar-2",
+        "question": "Se `=$B2+C$3` for copiada de D1 para F4 (+2 colunas, +3 linhas), qual fórmula resultará?",
+        "expectedKeyPoints": "=$B5+E$3 ($B permanece, 2+3=5; C+2=E, $3 permanece)."
+      },
+      {
+        "id": "info2-ar-3",
+        "question": "Como a função MÉDIA trata células vazias, células com texto e células com o número zero?",
+        "expectedKeyPoints": "Ignora células vazias e texto; inclui o número zero no cálculo (somando 0 e aumentando o divisor em 1)."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Qual o resultado da fórmula `=10+2*3^2` no Excel/Calc?",
+        "expectedAnswer": "3^2 = 9 → 2*9 = 18 → 10+18 = 28."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Sendo A1=8, A2 vazio, A3=0 e A4=4, qual o resultado de `=MÉDIA(A1:A4)`?",
+        "expectedAnswer": "Ignora A2 (vazio), conta A1, A3 e A4 → (8 + 0 + 4) / 3 = 4.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "O que retorna `=SE(A1>=7;\"Apto\";\"Reforço\")` quando A1 contém o valor 6,5?",
+        "expectedAnswer": "Retorna 'Reforço', pois o teste lógico 6,5>=7 é falso.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo de planilhas/fórmulas e acertar ≥75% em 5+ inéditas sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMPE / PMSE",
+        "difference": "A PMBA alterna entre Microsoft Excel e LibreOffice Calc; as regras de precedência, '$' e funções básicas são praticamente idênticas.",
+        "prevalentRule": "Dominar precedência, referências mistas ($), MÉDIA, SE, CONT.SE, SOMASE e PROCV."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada nas documentações oficiais abertas do LibreOffice e Microsoft Office.",
+    "batchTag": "lote-03",
+    "status": "published",
+    "displayOrder": 30
+  }
+]
