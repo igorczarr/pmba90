@@ -1,0 +1,3446 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "official",
+    "title": "Prova Oficial Soldado PMBA 2023 — FCC (Caderno PMM Tipo 001)",
+    "boardName": "FCC",
+    "examYear": 2023,
+    "documentFilename": "fcc-2023-pm-ba-soldado-prova.pdf",
+    "licenseNotes": "Prova pública SAEB 02/2022 — FCC (gabarito definitivo oficial aplicado).",
+    "validationLevel": "A"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA-2023-FCC-Q001",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 1,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Na crônica, o chefe da seção acusa o homem que foi à repartição em busca de um documento de ser",
+      "sourcePage": 2,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "preguiçoso."
+        },
+        {
+          "letter": "B",
+          "text": "egoísta."
+        },
+        {
+          "letter": "C",
+          "text": "contraditório."
+        },
+        {
+          "letter": "D",
+          "text": "resignado."
+        },
+        {
+          "letter": "E",
+          "text": "rancoroso. 3"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q002",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 2,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O cronista expressa uma retificação no seguinte trecho:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O servente sobe na cadeira e comanda o coro: (23o parágrafo)"
+        },
+        {
+          "letter": "B",
+          "text": "− Muito bem! Muito bem! − funcionários batiam palmas. (12o parágrafo)"
+        },
+        {
+          "letter": "C",
+          "text": "− Está certo, mas será que, voltando na quinta-feira, eu encontro o meu papel pronto mesmo? (17o parágrafo)"
+        },
+        {
+          "letter": "D",
+          "text": "A muito custo, atenderam; isto é, confessaram que não podiam atender, por causa do jogo com a Bulgária. (2o parágrafo)"
+        },
+        {
+          "letter": "E",
+          "text": "Estava salva a honra da torcida, e o importuno retirou-se precipitadamente. (25o parágrafo)"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q003",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 3,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "− Já sei que vai se desculpar. O momento não é para dissensões. O momento é de união nacional, cérebros e corações uníssonos. (14o parágrafo) O termo sublinhado acima pode ser substituído, sem prejuízo para o sentido do texto original, por:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "desavenças."
+        },
+        {
+          "letter": "B",
+          "text": "distrações."
+        },
+        {
+          "letter": "C",
+          "text": "mentiras."
+        },
+        {
+          "letter": "D",
+          "text": "hesitações."
+        },
+        {
+          "letter": "E",
+          "text": "especulações."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q004",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 4,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "• Foi um lapso do funcionário que lhe prometeu tal coisa. (7o parágrafo) • Vamos, cavalheiro, não perturbe a preparação espiritual dos meus colegas, que estão analisando a Seleção Búlgara e des- cobrindo meios de frustrar a marcação de Pelé. (14o parágrafo) Os pronomes sublinhados no texto referem-se, respectivamente, a",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "funcionário e colegas."
+        },
+        {
+          "letter": "B",
+          "text": "lapso e colegas."
+        },
+        {
+          "letter": "C",
+          "text": "coisa e Seleção Búlgara."
+        },
+        {
+          "letter": "D",
+          "text": "lapso e preparação espiritual."
+        },
+        {
+          "letter": "E",
+          "text": "funcionário e preparação espiritual."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q005",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 5,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "É invariável quanto a gênero e a número o termo sublinhado em:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mas prometeram que meu papel ficaria pronto hoje sem falta."
+        },
+        {
+          "letter": "B",
+          "text": "Que negócio é esse?"
+        },
+        {
+          "letter": "C",
+          "text": "Eu aliás não forço opinião de ninguém."
+        },
+        {
+          "letter": "D",
+          "text": "É muita responsabilidade."
+        },
+        {
+          "letter": "E",
+          "text": "Na hora da batalha, formamos uma frente única."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q006",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 6,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Verifica-se o emprego de vírgula(s) para isolar um vocativo em:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ah, o senhor é terrível, nem numa hora dessas esquece o seu papelzinho! (18o parágrafo)"
+        },
+        {
+          "letter": "B",
+          "text": "Perdão, o jogo vai ser logo mais, às quinze horas. (8o parágrafo)"
+        },
+        {
+          "letter": "C",
+          "text": "Mas, perdão, eu… eu… (13o parágrafo)"
+        },
+        {
+          "letter": "D",
+          "text": "Na hora da batalha, formamos uma frente única. (16o parágrafo)"
+        },
+        {
+          "letter": "E",
+          "text": "Seja razoável, meu amigo, procure colaborar. (18o parágrafo)"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q007",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-CONC-01"
+      ],
+      "questionNumber": 7,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Exerce a função sintática de sujeito o elemento sublinhado no seguinte trecho:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O senhor está ficando impertinente (11o parágrafo)."
+        },
+        {
+          "letter": "B",
+          "text": "Quinta-feira não haverá jogo (5o parágrafo)."
+        },
+        {
+          "letter": "C",
+          "text": "Estava salva a honra da torcida (25o parágrafo)."
+        },
+        {
+          "letter": "D",
+          "text": "Na hora da batalha, formamos uma frente única (16o parágrafo)."
+        },
+        {
+          "letter": "E",
+          "text": "Não diga uma besteira dessas (20o parágrafo)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q008",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 8,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Observa-se o emprego de voz passiva em:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ninguém me atende? (1o parágrafo)"
+        },
+        {
+          "letter": "B",
+          "text": "E os senhores por acaso foram escalados para jogar? (3o parágrafo)"
+        },
+        {
+          "letter": "C",
+          "text": "É meio-dia, e já estão torcendo? (8o parágrafo)"
+        },
+        {
+          "letter": "D",
+          "text": "Se vieram trabalhar, por que não trabalham? (10o parágrafo)"
+        },
+        {
+          "letter": "E",
+          "text": "O senhor acha bem o 4-2-4 ou prefere o 4-3-3? (14o parágrafo) 4"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q009",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 9,
+      "questionType": "historico_fcc",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Em conformidade com a norma-padrão da língua portuguesa, as lacunas I, II e III devem ser preenchidas, respectivamente, por:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "à – a – à."
+        },
+        {
+          "letter": "B",
+          "text": "à – à – a."
+        },
+        {
+          "letter": "C",
+          "text": "a – à – a."
+        },
+        {
+          "letter": "D",
+          "text": "a – à – à."
+        },
+        {
+          "letter": "E",
+          "text": "a – a – à."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q010",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 10,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "É hoje um país mal desenvolvido por ter adotado um padrão de crescimento socialmente perverso. Em relação ao trecho que o antecede, o segmento sublinhado expressa ideia de",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "concessão."
+        },
+        {
+          "letter": "B",
+          "text": "consequência."
+        },
+        {
+          "letter": "C",
+          "text": "condição."
+        },
+        {
+          "letter": "D",
+          "text": "comparação."
+        },
+        {
+          "letter": "E",
+          "text": "causa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q011",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 11,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Um setor administrativo recebeu 150 caixas de equipamentos que serão distribuídas para três grupos de funcionários. O pri- meiro grupo deverá receber 30 caixas a menos do que o segundo grupo e o terceiro grupo a metade do que vai receber o segundo. O número de caixas que serão recebidas pelo primeiro e o terceiro grupos juntos é:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "78"
+        },
+        {
+          "letter": "B",
+          "text": "52"
+        },
+        {
+          "letter": "C",
+          "text": "44"
+        },
+        {
+          "letter": "D",
+          "text": "80"
+        },
+        {
+          "letter": "E",
+          "text": "96"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q012",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 12,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Em um fornecedor de uniformes, três camisas e duas calças custam, juntas, R$ 455,00, e um conjunto de calça e camisa do mesmo tipo custa R$ 190,00. O preço, em reais, para a compra de duas camisas e uma calça é:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "215"
+        },
+        {
+          "letter": "B",
+          "text": "240"
+        },
+        {
+          "letter": "C",
+          "text": "265"
+        },
+        {
+          "letter": "D",
+          "text": "280"
+        },
+        {
+          "letter": "E",
+          "text": "305"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q013",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 13,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A sequência de 3 figuras a seguir é formada com palitos de fósforo, acrescentando sempre um triângulo à figura anterior. Figura 1 Figura 2 Figura 3 O número de palitos necessários para continuarmos a sequência até a Figura 20 é:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "620"
+        },
+        {
+          "letter": "B",
+          "text": "520"
+        },
+        {
+          "letter": "C",
+          "text": "560"
+        },
+        {
+          "letter": "D",
+          "text": "670"
+        },
+        {
+          "letter": "E",
+          "text": "750 5"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q014",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 14,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Placas para identificação de veículos deverão conter 4 letras distintas. Se escolhermos as letras X, Y, Z e W, o número de pla- cas distintas que poderão ser produzidas é",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "36"
+        },
+        {
+          "letter": "B",
+          "text": "24"
+        },
+        {
+          "letter": "C",
+          "text": "20"
+        },
+        {
+          "letter": "D",
+          "text": "16"
+        },
+        {
+          "letter": "E",
+          "text": "12"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q015",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 15,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A soma das raízes da equação x (x −1) • (x + 3) • ) 16 x ( 2 + = 0 é",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "−2"
+        },
+        {
+          "letter": "B",
+          "text": "2"
+        },
+        {
+          "letter": "C",
+          "text": "0"
+        },
+        {
+          "letter": "D",
+          "text": "4"
+        },
+        {
+          "letter": "E",
+          "text": "16"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q016",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 16,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Uma rampa será construída para acesso ao primeiro andar de uma construção, que está a 2,5 m de altura em relação ao nível do terreno. Decidiu-se que a inclinação da rampa deve ser de 30° em relação ao nível do térreo. O comprimento dessa rampa será",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 m"
+        },
+        {
+          "letter": "B",
+          "text": "3,5 m"
+        },
+        {
+          "letter": "C",
+          "text": "4 m"
+        },
+        {
+          "letter": "D",
+          "text": "4,5 m"
+        },
+        {
+          "letter": "E",
+          "text": "5 m"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q017",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 17,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Num terreno retangular com 80 m de comprimento e 60 m de largura, duas áreas triangulares foram demarcadas para o plantio de árvores, como mostra a figura. O comprimento de um dos lados de cada triângulo é 20 m. A área da parte restante do terreno é, em m2:",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 400"
+        },
+        {
+          "letter": "B",
+          "text": "3 000"
+        },
+        {
+          "letter": "C",
+          "text": "3 400"
+        },
+        {
+          "letter": "D",
+          "text": "3 600"
+        },
+        {
+          "letter": "E",
+          "text": "3 800"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q018",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 18,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O comprimento da aresta de um cubo é igual ao comprimento do lado do quadrado que é base de uma pirâmide quadrangular. A medida da altura da pirâmide é o dobro do comprimento do lado de sua base. A razão entre o volume do cubo e o volume da pirâmide é:",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3"
+        },
+        {
+          "letter": "B",
+          "text": "2"
+        },
+        {
+          "letter": "C",
+          "text": "2 3"
+        },
+        {
+          "letter": "D",
+          "text": "3 4"
+        },
+        {
+          "letter": "E",
+          "text": "2 5 6"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q019",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 19,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "No início da colonização portuguesa no Brasil, o emprego do sistema de Capitanias Hereditárias teve como objetivo",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "incentivar o povoamento, por meio da distribuição de lotes de terras restritos à faixa litorânea que ainda permaneciam como sendo de propriedade e administração do rei, mas podiam ser explorados economicamente pelos donatários e por seus herdeiros."
+        },
+        {
+          "letter": "B",
+          "text": "acelerar a ocupação de uma região que se estendia do litoral atlântico ao Meridiano de Tordesilhas, por meio da doação de terras a homens de posses, que pudessem desenvolvê-las com recursos próprios, mediante o pagamento de tributos."
+        },
+        {
+          "letter": "C",
+          "text": "promover o desenvolvimento de uma vasta região do território a partir de um experimento inédito, ainda não empregado pela Coroa em suas colônias, e que se mostrou ineficiente, pois diversas capitanias fracassaram."
+        },
+        {
+          "letter": "D",
+          "text": "assegurar a participação direta de nobres e burgueses ligados à Coroa portuguesa no esforço de colonização, tarefa que resultou, nas catorze capitanias regulamentadas, na instalação de vilas e sesmarias voltadas ao cultivo da cana."
+        },
+        {
+          "letter": "E",
+          "text": "atrair investidores de diversas nacionalidades, que tivessem capital para empregar na colonização, adquirindo escravi- zados e se comprometendo, mediante um contrato assinado com a Coroa Portuguesa e com a Igreja Católica, a empregar as leis portuguesas e a catequizar índios e escravizados."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q020",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 20,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O surgimento da Coluna Prestes se deu no contexto",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "da expansão do movimento tenentista, principalmente nos estados do Sul e do atual Sudeste, e das reivindicações por uma ampla reforma política que assegurasse, entre várias demandas sociais e políticas, o voto secreto, o acesso ao ensino primário e o fim do poder das oligarquias."
+        },
+        {
+          "letter": "B",
+          "text": "da insatisfação de parte dos militares com a chamada República Velha, em virtude do poder abusivo exercido por determinadas oligarquias regionais, exigindo, como solução, um golpe militar e uma restruturação do sistema de governo de partido único, por meio da qual as Forças Armadas passariam a ter especial influência sobre o Poder Executivo."
+        },
+        {
+          "letter": "C",
+          "text": "da chamada Revolução de 30, sob a liderança de Getúlio Vargas, que decidiu pela criação da Coluna a fim de ocupar a capital do país e enfrentar a cúpula do Exército e os movimentos conservadores, como os integralistas, que apoiavam a chamada política do café com leite."
+        },
+        {
+          "letter": "D",
+          "text": "da influência das ideias marxistas entre os jovens militares brasileiros que, insatisfeitos com o governo autoritário de Artur Bernardes, se reuniram, nos anos 1920, sob a liderança do comunista Luís Carlos Prestes e formaram uma coluna com aspirações revolucionárias."
+        },
+        {
+          "letter": "E",
+          "text": "de crescimento da oposição popular e da imprensa ao governo, dadas as evidências de práticas antidemocráticas, como o voto de cabresto e a concessão de privilégios econômicos às oligarquias cafeeiras, fatores que resultaram em uma ampla frente popular armada, composta majoritariamente por camponeses, que contou com a preparação militar dos tenentes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q021",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 21,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A Sabinada foi uma revolta que eclodiu em Salvador e",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "teve entre seus líderes o médico Francisco Sabino e o advogado João Carneiro da Silva que, inspirados pela Conjuração Baiana e pela Revolta dos Malês, haviam se tornado defensores da autonomia provincial e do fim da escravidão."
+        },
+        {
+          "letter": "B",
+          "text": "foi duramente reprimida após alguns meses de sublevação em função do parco apoio recebido, tanto das camadas médias, como dos grandes proprietários de terras, sendo seus líderes condenados ao degredo, na África."
+        },
+        {
+          "letter": "C",
+          "text": "ocorreu logo após a abdicação de Pedro I ao trono, em defesa da proclamação da República, uma vez que o poder estava acéfalo e o regime monárquico, desde a independência, vinha sendo duramente combatido na Bahia."
+        },
+        {
+          "letter": "D",
+          "text": "defendia a separação da Bahia e que esta se constituísse em uma república independente e transitória, enquanto D. Pedro II não atingisse a maioridade, dado o grande descontentamento com a situação econômica e com o governo regencial."
+        },
+        {
+          "letter": "E",
+          "text": "se contrapôs às medidas promulgadas pela Regência Trina, que reforçou o centralismo político, e principalmente contra o recrutamento de cidadãos baianos para a Guarda nacional, a fim de lutarem contra os separatistas do Sul."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q022",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 22,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O período conhecido como Estado Novo, durante a Era Vargas, foi marcado",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "pelo anticomunismo e pela perseguição aos opositores mediante a atuação do DOPS, Departamento de Ordem Política e Social, organismo criado pelo Estado Novo, por meio da Lei de Segurança Nacional."
+        },
+        {
+          "letter": "B",
+          "text": "por uma nova constituição de caráter autoritário e pelas ações de propaganda ideológica e censura promovidas pelo Departamento de Imprensa e Propaganda, criado no início desse período."
+        },
+        {
+          "letter": "C",
+          "text": "pela aliança inicial com os países do Eixo, quando irrompeu a Segunda Guerra Mundial, até o rompimento com estes e a adesão aos Aliados, sob pressão norte-americana, no último ano desse conflito."
+        },
+        {
+          "letter": "D",
+          "text": "pela criação de um partido situacionista liderado por Getúlio Vargas, que comandava o Estado Brasileiro junto com uma Câmara Corporativa por ele indicada."
+        },
+        {
+          "letter": "E",
+          "text": "pela tentativa de levante comunista no início deste período e pelo apoio dos integralistas liderados por Vargas na repres- são à esquerda."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q023",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 23,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A escravidão no Brasil",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "perdurou desde o início da colonização portuguesa até o começo do período republicano, sendo o Brasil um dos últimos países a abolir a escravidão, que atingiu a cifra de milhares de africanos e afrodescendentes escravizados."
+        },
+        {
+          "letter": "B",
+          "text": "vigorou sob o amparo de uma legislação permanente, conhecida como Código Negro, que assegurou, durante o período colonial e imperial, o tráfico negreiro e amplos direitos dos proprietários sobre os escravizados, sendo toda essa legislação revogada, de uma vez, com a Lei Áurea."
+        },
+        {
+          "letter": "C",
+          "text": "foi marcada pela submissão, por meio da força, de indígenas nativos no início do período colonial e, a partir da segunda metade do século XVI, pela importação de uma grande massa de africanos escravizados, estes últimos frequentemente explorados também nas propriedades da Igreja Católica."
+        },
+        {
+          "letter": "D",
+          "text": "rendeu enormes lucros para a Companhia das Índias Ocidentais, empresa criada em Portugal e que detinha o monopólio do tráfico negreiro nos entrepostos portugueses da África."
+        },
+        {
+          "letter": "E",
+          "text": "foi empregada desde o início da colonização, utilizando-se exclusivamente de mão de obra africana, como forma de pre- servar os indígenas do trabalho forçado, uma vez que os povos nativos eram considerados súditos da Coroa Portuguesa e aptos à catequese. 7"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q024",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 24,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A Independência do Brasil foi fruto de um processo histórico permeado por fatores externos e internos importantes. São exem- plos de um fator externo e um fator interno que impactaram na relação entre Portugal e Brasil, respectivamente,",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "as Cortes de Cádiz, que obrigaram o pronto retorno de Dom João VI a Portugal, e a circulação de ideias liberais e repu- blicanas na imprensa das principais províncias brasileiras."
+        },
+        {
+          "letter": "B",
+          "text": "a leva de independências ocorrida na América Hispânica, na década anterior, e as manifestações urbanas contra os privi- légios da Coroa Portuguesa nos anos 1820, como a Noite das Garrafadas."
+        },
+        {
+          "letter": "C",
+          "text": "a crise política interna de Portugal, devido à invasão de Napoleão, e a pressão popular provocada pelo assassinato de Líbero Badaró, jornalista militante da causa independentista."
+        },
+        {
+          "letter": "D",
+          "text": "o aumento da exploração colonial devido à situação econômica de Portugal após ações de combate, por parte da Ingla- terra, ao tráfico negreiro por meio da lei conhecida como Bill Aberdeen, e a criação das Juntas Provisórias nas províncias."
+        },
+        {
+          "letter": "E",
+          "text": "a Revolução Liberal do Porto e o crescimento de mobilizações pela independência em várias regiões da América portu- guesa, que demonstravam grande descontentamento por parte das elites locais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q025",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-BA-01"
+      ],
+      "questionNumber": 25,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Considere as afirmações sobre a Revolta dos Malês, ocorrida em Salvador. I. Essa revolta contou com ampla participação de escravizados africanos e afrodescendentes, de diferentes procedências e crenças, que se insubordinaram em função de sua condição de vida. II. O termo malê provém de uma palavra de origem iorubá que significa muçulmano, e os escravizados que professavam essa crença lideraram o levante. III. A revolta ocorreu durante o Primeiro Reinado e foi reprimida com extrema violência pelo Imperador, sendo derrotada em cerca de 24 horas, graças a uma denúncia notificando o planejamento da insurreição. IV. Irmandades de negros, a Igreja católica e profissionais liberais simpáticos à abolição apoiaram essa revolta, que se valeu da estratégia de provocar alguns incêndios para distrair a atenção das forças de segurança. São corretas APENAS as afirmações",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e II."
+        },
+        {
+          "letter": "B",
+          "text": "I e III."
+        },
+        {
+          "letter": "C",
+          "text": "I, III e IV."
+        },
+        {
+          "letter": "D",
+          "text": "II e IV."
+        },
+        {
+          "letter": "E",
+          "text": "II e III."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q026",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-REP-01"
+      ],
+      "questionNumber": 26,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Dentre os Presidentes do Brasil que tomaram posse entre 1964 e 2019, foram eleitos por meio do voto direto popular, especi- ficamente para esse cargo:",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tancredo Neves, José Sarney, Itamar Franco, Fernando Collor, Fernando Henrique Cardoso, Luiz Inácio Lula da Silva (em duas eleições consecutivas), Dilma Roussef (em duas eleições consecutivas) e Jair Bolsonaro."
+        },
+        {
+          "letter": "B",
+          "text": "Fernando Collor, Fernando Henrique Cardoso (em duas eleições consecutivas), Luiz Inácio Lula da Silva (em duas elei- ções consecutivas), Dilma Roussef (em duas eleições consecutivas) e Jair Bolsonaro."
+        },
+        {
+          "letter": "C",
+          "text": "José Sarney, Fernando Collor, Itamar Franco, Fernando Henrique Cardoso, Luiz Inácio Lula da Silva (em duas eleições consecutivas), Dilma Roussef (em duas eleições consecutivas), Michel Temer, Jair Bolsonaro e Luiz Inácio Lula da Silva."
+        },
+        {
+          "letter": "D",
+          "text": "Ulisses Guimarães, Tancredo Neves, Itamar Franco, Fernando Collor, Fernando Henrique Cardoso (em duas eleições con- secutivas), Luiz Inácio Lula da Silva (em duas eleições consecutivas), Dilma Roussef e Jair Bolsonaro."
+        },
+        {
+          "letter": "E",
+          "text": "João Figueiredo, Tancredo Neves, Fernando Collor, Fernando Henrique Cardoso (em duas eleições consecutivas), Luiz Inácio Lula da Silva (em duas eleições consecutivas), Dilma Roussef e Jair Bolsonaro."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q027",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 27,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Leia os dois textos: I. São as áreas mais baixas e planas do relevo onde predominam os processos de sedimentação, já que recebem sedi- mentos oriundos de áreas mais elevadas. II. São áreas de médias e elevadas altitudes; as superfícies são irregulares e os processos de erosão são predominantes. É a forma predominante do relevo brasileiro. Os textos I e II definem, respectivamente,",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "chapadas e planícies."
+        },
+        {
+          "letter": "B",
+          "text": "depressões e serras."
+        },
+        {
+          "letter": "C",
+          "text": "planícies e planaltos."
+        },
+        {
+          "letter": "D",
+          "text": "depressões e tabuleiros."
+        },
+        {
+          "letter": "E",
+          "text": "chapadas e serras. 8"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q028",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 28,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Segundo dados do Instituto Brasileiro de Geografia e Estatística (IBGE), em 1991 existiam 12 cidades com população superior a 1 milhão de habitantes. Em 2020, o número de cidades milionárias chegou a 17. Sobre esse crescimento observado entre 1991 e 2020 é correto afirmar que",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o dinamismo socioeconômico da sociedade brasileira se reflete, principalmente, nas grandes cidades."
+        },
+        {
+          "letter": "B",
+          "text": "mais da metade da população brasileira passou a viver concentrada nessas 17 cidades."
+        },
+        {
+          "letter": "C",
+          "text": "o forte crescimento vegetativo da população foi o fator responsável pelo crescimento urbano no país."
+        },
+        {
+          "letter": "D",
+          "text": "o aumento do número de grandes cidades teve pouca influência sobre as densidades demográficas do país."
+        },
+        {
+          "letter": "E",
+          "text": "as regiões Sudeste e Sul, as mais populosas, passaram a concentrar 15 das 17 cidades milionárias do país."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q029",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-BA-01"
+      ],
+      "questionNumber": 29,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Considere o mapa e os textos a seguir. Bahia: Hidrografia Legenda:  Itapecuru  Paraguaçu  de Contas  Pardo e Jequitinhonha (IBGE) I. O rio percorre cerca de 620 km até encontrar com as águas do Oceano Atlântico na cidade de Itacaré. Sua nascente é na Serra da Tromba na região central do estado. O baixo curso do rio atravessa a região conhecida como Costa do Cacau. II. É o maior rio genuinamente baiano. Este rio já foi a principal via de transporte e comunicação de toda a região da bacia, in- cluindo o Recôncavo Baiano. Com a construção de uma barragem, responsável pelo controle de suas cheias, ganhou mais uma utilização, a de responder por parte do abastecimento de água de todo o Recôncavo, Feira de Santana e da Grande Salvador. As descrições I e II referem-se, respectivamente, aos rios indicados pelos números",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4 e 3."
+        },
+        {
+          "letter": "B",
+          "text": "4 e 1."
+        },
+        {
+          "letter": "C",
+          "text": "2 e 4."
+        },
+        {
+          "letter": "D",
+          "text": "3 e 2."
+        },
+        {
+          "letter": "E",
+          "text": "1 e 3."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q030",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-BA-01"
+      ],
+      "questionNumber": 30,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Um levantamento do Instituto Brasileiro de Geografia e Estatística (IBGE), divulgado em 2021, apontou que, entre 2000 e 2018, a Bahia registrou, em números absolutos, o maior crescimento da área agrícola no Nordeste. Segundo o IBGE, durante os 18 anos, o território baiano destinado à agricultura cresceu 87,4%, passando de 16.808 para 31.490 km2. (Disponível em: https://g1.globo.com. Adaptado) O principal fator responsável pelo crescimento foi a",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "introdução do cultivo de grãos no leste baiano."
+        },
+        {
+          "letter": "B",
+          "text": "implantação de áreas vinícolas no vale do São Francisco."
+        },
+        {
+          "letter": "C",
+          "text": "recuperação de áreas cacaueiras do sul do estado."
+        },
+        {
+          "letter": "D",
+          "text": "instalação da pecuária leiteira nas áreas do cerrado."
+        },
+        {
+          "letter": "E",
+          "text": "expansão da fronteira agrícola no oeste do estado. 9"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q031",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 31,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Em relação à matriz energética, a fonte de energia mais utilizada no Brasil é:",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Derivados da cana-de-açúcar."
+        },
+        {
+          "letter": "B",
+          "text": "Petróleo e seus derivados."
+        },
+        {
+          "letter": "C",
+          "text": "Gás natural."
+        },
+        {
+          "letter": "D",
+          "text": "Carvão Mineral."
+        },
+        {
+          "letter": "E",
+          "text": "Eólica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q032",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 32,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "As brisas marítimas ou terrestres são correntes de ar que se originam nas regiões costeiras e têm duas direções possíveis: do mar para a areia (durante o dia) e da areia para o mar (à noite). (Disponível em: http://jovemexplorador.iag.usp.br) As duas direções possíveis das brisas ocorrem devido",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "às extensas barreiras de corais do litoral brasileiro, que afetam a dinâmica dos ventos e das marés."
+        },
+        {
+          "letter": "B",
+          "text": "ao elevado desmatamento da Mata Atlântica gerado no processo de urbanização brasileira."
+        },
+        {
+          "letter": "C",
+          "text": "às diferenças de temperaturas entre a superfície terrestre e a superfície aquática."
+        },
+        {
+          "letter": "D",
+          "text": "à proximidade do território brasileiro com a Zona de Convergência Intertropical."
+        },
+        {
+          "letter": "E",
+          "text": "ao fato de o Brasil estar localizado à oeste do Meridiano de Greenwich e ser atravessado pelo Trópico de Capricórnio."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q033",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 33,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Os dois textos descrevem problemas ambientais em biomas brasileiros. I. A agricultura, especialmente a cultura da soja, do milho e de vários cereais, assim como a pecuária têm sido responsáveis pela rápida devastação desse bioma. Estima-se que mais da metade de área originalmente ocupada pelo bioma já foi transformada para uso humano, num ritmo elevado de destruição. II. O difícil acesso à região protegeu-a de um grande impacto humano. Os maiores problemas são a pesca e caça preda- tória, o tráfico de animais silvestres e a poluição das águas dos rios que desaguam na região. Os textos fazem referência, respectivamente, aos biomas",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cerrado e Pantanal."
+        },
+        {
+          "letter": "B",
+          "text": "Mata Atlântica e Floresta Amazônica."
+        },
+        {
+          "letter": "C",
+          "text": "Caatinga e Campos Sulinos."
+        },
+        {
+          "letter": "D",
+          "text": "Pantanal e Mata Atlântica."
+        },
+        {
+          "letter": "E",
+          "text": "Floresta Amazônica e Cerrado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q034",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 34,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Refere-se ao clima Tropical Semiárido quente o que se encontra em:",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Caracteriza-se por apresentar temperatura média do mês mais frio sempre superior a 18 °C, apresentando uma estação seca de pequena duração que é compensada pelos totais elevados de precipitação."
+        },
+        {
+          "letter": "B",
+          "text": "Chuvas uniformemente distribuídas, sem estação seca, e a temperatura média do mês mais quente não chega a 22 °C. Precipitação de 1.100 a 2.000 mm."
+        },
+        {
+          "letter": "C",
+          "text": "O total das chuvas do mês mais seco é superior a 60 mm, com precipitações maiores de março a agosto, ultrapassando o total de 1.500 mm anuais. Nos meses mais quentes (janeiro e fevereiro) a temperatura é de 24 a 25 °C."
+        },
+        {
+          "letter": "D",
+          "text": "É caracterizado por escassez de chuvas e grande irregularidade em sua distribuição, baixa nebulosidade, índices elevados de evaporação e temperaturas médias elevadas."
+        },
+        {
+          "letter": "E",
+          "text": "Apresenta estação chuvosa no verão e nítida estação seca no inverno. A temperatura média do mês mais frio é superior a 18 °C. As precipitações são superiores a 750 mm anuais, atingindo 1800 mm."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q035",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 35,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Leia a notícia: Robin West tem 17 anos de idade e é uma pessoa diferente das demais − ela não tem um smartphone (telefone inteligente). Em vez de rolar a tela em aplicativos como TikTok e Instagram o dia inteiro, ela usa o chamado “telefone burro”. (Disponível em: https://www.bbc.com) Sobre o “telefone burro” é correto afirmar:",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Foi projetado para aprimorar o uso do e-mail como comunicação oficial no mundo do trabalho."
+        },
+        {
+          "letter": "B",
+          "text": "Contém apenas a função de efetuar e receber ligações, tanto nacionais como internacionais."
+        },
+        {
+          "letter": "C",
+          "text": "É aparelho similar a alguns dos primeiros telefones celulares do final da década de 1990."
+        },
+        {
+          "letter": "D",
+          "text": "É obrigatório para reuniões e chamadas de vídeo embora não possa receber mensagens por SMS."
+        },
+        {
+          "letter": "E",
+          "text": "Funciona apenas para recebimento e compartilhamento de notícias publicadas em agências institucionais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q036",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 36,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Um dia histórico para o mundo da música. A cantora conquistou o Grammy Latino de “Melhor Álbum de Música Popular Brasileira” nesta quinta-feira (17.11) e se tornou a primeira artista assumidamente trans a levar esse prêmio. Ao ter seu nome revelado na cerimônia, que acontece em Las Vegas, todos os convidados a aplaudiram de pé. (Disponível em: https://cultura.uol.com.br) A notícia trata do prêmio dado à cantora",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pabllo Vittar."
+        },
+        {
+          "letter": "B",
+          "text": "Liniker."
+        },
+        {
+          "letter": "C",
+          "text": "Linn da Quebrada."
+        },
+        {
+          "letter": "D",
+          "text": "Aretuza Lovi."
+        },
+        {
+          "letter": "E",
+          "text": "Gloria Groove. 10"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q037",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 37,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Recentemente o empresário Elon Musk comprou a rede social Twitter, uma das plataformas de comunicação mais acessadas no planeta. Uma das primeiras ações do novo proprietário foi a",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "proibição de manifestações político-partidárias na plataforma em anos de eleições nacionais."
+        },
+        {
+          "letter": "B",
+          "text": "mudança da sede do Twitter, de São Francisco, nos Estados Unidos, para Londres, na Inglaterra."
+        },
+        {
+          "letter": "C",
+          "text": "criação de uma nova rede social, a partir da fusão do Twitter com o Instagram e o Facebook."
+        },
+        {
+          "letter": "D",
+          "text": "demissão de boa parte dos funcionários, incluindo vários executivos do alto escalão."
+        },
+        {
+          "letter": "E",
+          "text": "liberação de postagens que fazem apologia a crimes de ódio, desde que devidamente identificadas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q038",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 38,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Apesar de ser um evento que abarca diversos países e culturas do planeta, a Copa do Mundo de Futebol Masculino de 2022, realizada no Catar, tem gerado polêmicas entre jogadores e organização do torneio. Uma das principais polêmicas se refere",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "à liberação de roupas e hábitos de consumo ocidentais em um país com costumes distintos como o Catar."
+        },
+        {
+          "letter": "B",
+          "text": "às manifestações de ex-colônias europeias que reivindicam reparação histórica pela exploração ocorrida."
+        },
+        {
+          "letter": "C",
+          "text": "aos pedidos por equiparação salarial de jogadores profissionais em todas as ligas do planeta."
+        },
+        {
+          "letter": "D",
+          "text": "às reclamações sobre patrocinadores que não seguem padrões internacionais de condições e leis trabalhistas."
+        },
+        {
+          "letter": "E",
+          "text": "à proibição do uso do símbolo One Love em uniformes ou braçadeiras dos capitães de equipes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q039",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-SOC-01"
+      ],
+      "questionNumber": 39,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O Parque de Exposições, em Salvador, será palco do evento, considerado o maior festival de cultura negra do mundo. Para os organizadores, esta segunda edição tem um ‘gosto de primeira vez’, já que será 100% presencial na cidade mais negra fora da África, a capital baiana, Salvador. (Disponível em: https://www.cnnbrasil.com.br) A notícia anuncia a realização do evento:",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Samba do Nordeste."
+        },
+        {
+          "letter": "B",
+          "text": "Carnaval na Primavera."
+        },
+        {
+          "letter": "C",
+          "text": "Afropunk Bahia."
+        },
+        {
+          "letter": "D",
+          "text": "Lollapalooza."
+        },
+        {
+          "letter": "E",
+          "text": "Rock in Salvador."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q040",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-SOC-01"
+      ],
+      "questionNumber": 40,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A grave crise humanitária que se abate sobre o país asiático provocou um novo fluxo migratório de afegãos para diversas partes do mundo, inclusive o Brasil, que também tem recebido muitos refugiados. (Disponível em: https://www12.senado.leg.br) Em relação à atual situação dos refugiados no planeta, está correto o que se afirma em:",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pesadas medidas de restrição na Europa têm aumentado o fluxo de refugiados para países emergentes do Sul."
+        },
+        {
+          "letter": "B",
+          "text": "Índia e Estados Unidos aparecem como os principais destinos de refugiados oriundos do continente africano."
+        },
+        {
+          "letter": "C",
+          "text": "A China tem o maior contingente de evasão de refugiados devido ao alto desemprego e perseguições políticas."
+        },
+        {
+          "letter": "D",
+          "text": "O Canadá tem, desde 2020, suas fronteiras abertas para os mexicanos no intuito de estimular o crescimento demográfico canadense."
+        },
+        {
+          "letter": "E",
+          "text": "Têm diminuído os movimentos migratórios em nível mundial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q041",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-SOC-01"
+      ],
+      "questionNumber": 41,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "No contexto da globalização o comércio internacional é fundamental para a economia de um país. No caso do Brasil, dois de seus principais parceiros comerciais são",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "México e Colômbia."
+        },
+        {
+          "letter": "B",
+          "text": "Austrália e Canadá."
+        },
+        {
+          "letter": "C",
+          "text": "França e Japão."
+        },
+        {
+          "letter": "D",
+          "text": "Argentina e China."
+        },
+        {
+          "letter": "E",
+          "text": "Uruguai e África do Sul."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q042",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 42,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A partir de 2020 teve início a expansão de Covid-19 por todos os continentes. Recentemente, a varíola dos macacos (Monkeypox) passou a ser diagnosticada em diferentes países do mundo. Novas epidemias podem surgir e se difundir. Esta situação ocorre devido",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ao pequeno avanço da medicina, mesmo nos países desenvolvidos."
+        },
+        {
+          "letter": "B",
+          "text": "ao grande número de habitantes do mundo, que, atualmente, conta com 8 milhões de pessoas."
+        },
+        {
+          "letter": "C",
+          "text": "à deficiente rede de comunicações entre os países mais pobres."
+        },
+        {
+          "letter": "D",
+          "text": "às diferenças econômicas, pois a população dos países ricos não é atingida pelas pandemias."
+        },
+        {
+          "letter": "E",
+          "text": "à globalização, que facilita a movimentação das pessoas pelo mundo. 11"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q043",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 43,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Na ferramenta Impress do LibreOffice 7.4.2, em português, para definir o plano de fundo e outras características de todos os slides na apresentação é necessário criar um slide com um conjunto específico de características que atuam como um modelo que é utilizado como o ponto inicial para criar outros slides. Este slide é chamado de",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Design Pattern."
+        },
+        {
+          "letter": "B",
+          "text": "Slide Mestre."
+        },
+        {
+          "letter": "C",
+          "text": "Frame Default."
+        },
+        {
+          "letter": "D",
+          "text": "Head Slide."
+        },
+        {
+          "letter": "E",
+          "text": "Slide Base."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q044",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-PLAN-01"
+      ],
+      "questionNumber": 44,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Na ferramenta Calc do LibreOffice 7.4.2, em português, um usuário possui na célula A1 os valores 1,2,3,4,5 e deseja separar automaticamente esses números, colocando o número 1 na célula A1, 2 na célula B1, 3 na célula C1, 4 na célula D1 e 5 na célula E1. Após selecionar a célula A1, este usuário conseguirá fazer essa distribuição, a partir de configurações que aparecerão na janela que será exibida após clicar no menu",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dados e na opção Classificar"
+        },
+        {
+          "letter": "B",
+          "text": "Ferramentas e na opção Atingir Meta"
+        },
+        {
+          "letter": "C",
+          "text": "Dados e na opção Texto para colunas..."
+        },
+        {
+          "letter": "D",
+          "text": "Ferramentas e na opção Fragmentar"
+        },
+        {
+          "letter": "E",
+          "text": "Editar e na opção Separar valores..."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q045",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 45,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Na ferramenta Writer do LibreOffice 7.4.2, em português, é possível criar uma lista de elementos dispostos em vários níveis. Após criar uma lista, um usuário escreveu o elemento de primeiro nível em uma linha e pressionou a tecla Enter. Na nova linha, para avançar para o próximo nível (segundo nível) da lista este usuário deverá pressionar",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Shift + Tab."
+        },
+        {
+          "letter": "B",
+          "text": "Insert ou Ins."
+        },
+        {
+          "letter": "C",
+          "text": "F2."
+        },
+        {
+          "letter": "D",
+          "text": "Tab."
+        },
+        {
+          "letter": "E",
+          "text": "Alt + Tab."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q046",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 46,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Um policial está utilizando um computador com o Windows 10 em português, e, após abrir um software, a janela congelou, indicando que o software parou de responder, mas outros recursos continuam acessíveis. Ao fazer contato com o suporte, foi orientado a encerrar o processo do software na memória, por meio da opção Finalizar Tarefa do Gerenciador de Tarefas do Windows. Rapidamente o policial lembrou-se que o Gerenciador de Tarefas pode ser acessado após",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "pressionar simultaneamente a tecla que contém o símbolo do Windows e a tecla T."
+        },
+        {
+          "letter": "B",
+          "text": "clicar no botão Iniciar, depois na opção Configurações e, por último, na opção Gerenciador de Processos."
+        },
+        {
+          "letter": "C",
+          "text": "pressionar a tecla F11 ou a partir da opção Gerenciador de Processos do Painel de Controle."
+        },
+        {
+          "letter": "D",
+          "text": "clicar com o botão direito do mouse no botão Iniciar e depois, com o botão esquerdo do mouse, na opção Gerenciador de Dispositivos."
+        },
+        {
+          "letter": "E",
+          "text": "pressionar simultaneamente as teclas CTRL ALT DEL ou CTRL ALT DELETE."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q047",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-PLAN-01"
+      ],
+      "questionNumber": 47,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Utilizando o Excel da suíte de aplicativos do Office 365, em português, um policial precisa dividir a soma do intervalo de células de A3 até A6 pela média do intervalo de células de B3 até B6. Na célula que vai receber o resultado, deve utilizar a fórmula:",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "=SOMA(A3,A6)/MÉDIA(B3,B6)"
+        },
+        {
+          "letter": "B",
+          "text": "=SOMA(A3:A6)/MÉDIA(B3:B6)"
+        },
+        {
+          "letter": "C",
+          "text": "=SOMA(A3..A6)/MÉDIA(B3..B6)"
+        },
+        {
+          "letter": "D",
+          "text": "=SOMA(A3+A4+A5+A6)/MÉDIA(B3+B4+B5+B6)"
+        },
+        {
+          "letter": "E",
+          "text": "=SOMA(A3;A6)/MÉDIA(B3;B6)"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q048",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 48,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Para criar, em um terminal Linux, uma pasta chamada polmil, um policial deverá digitar a instrução",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "mkdir polmil"
+        },
+        {
+          "letter": "B",
+          "text": "md polmil"
+        },
+        {
+          "letter": "C",
+          "text": "create folder polmil"
+        },
+        {
+          "letter": "D",
+          "text": "cf polmil"
+        },
+        {
+          "letter": "E",
+          "text": "cd polmil"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q049",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-PLAN-01"
+      ],
+      "questionNumber": 49,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Imediatamente após salvar um documento no Microsoft Word, um policial pressionou simultaneamente as teclas ALT F4 para",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "maximizar a janela do Microsoft Word."
+        },
+        {
+          "letter": "B",
+          "text": "alternar para a janela de outra ferramenta aberta."
+        },
+        {
+          "letter": "C",
+          "text": "fechar o arquivo e a janela do Microsoft Word."
+        },
+        {
+          "letter": "D",
+          "text": "fechar o arquivo, mantendo a janela do Microsoft Word aberta."
+        },
+        {
+          "letter": "E",
+          "text": "minimizar a janela do Microsoft Word. 12"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q050",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 50,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "No prompt de comandos do Windows 10, um policial digitou o comando ipconfig e pressionou a tecla Enter para",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "mudar o endereço IP do seu computador."
+        },
+        {
+          "letter": "B",
+          "text": "ver o endereço IP do seu computador na rede."
+        },
+        {
+          "letter": "C",
+          "text": "renovar o endereço IP do seu computador."
+        },
+        {
+          "letter": "D",
+          "text": "conectar seu computador à rede local."
+        },
+        {
+          "letter": "E",
+          "text": "obter seu endereço IP público na internet. CONHECIMENTOS ESPECÍFICOS"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q051",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 51,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Nos termos da Constituição Federal, constitui um dos objetivos fundamentais da República Federativa do Brasil",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "erradicar as desigualdades sociais e regionais."
+        },
+        {
+          "letter": "B",
+          "text": "reduzir a pobreza e a marginalização."
+        },
+        {
+          "letter": "C",
+          "text": "garantir o desenvolvimento nacional e internacional."
+        },
+        {
+          "letter": "D",
+          "text": "assegurar a cooperação entre os povos para o progresso da humanidade."
+        },
+        {
+          "letter": "E",
+          "text": "construir uma sociedade livre, justa e solidária."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q052",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-SEG-01"
+      ],
+      "questionNumber": 52,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "De acordo com a Constituição Federal, são órgãos responsáveis pela segurança pública, dentre outros,",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "polícias penais estaduais e municipais e polícia federal."
+        },
+        {
+          "letter": "B",
+          "text": "polícias militares e corpos de bombeiros militares."
+        },
+        {
+          "letter": "C",
+          "text": "seguranças de empresas privadas e polícia ferroviária federal."
+        },
+        {
+          "letter": "D",
+          "text": "polícia ferroviária federal e polícias penais estaduais e municipais."
+        },
+        {
+          "letter": "E",
+          "text": "corpos de bombeiros civis e polícias militares."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q053",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 53,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Virgulino tem uma dívida civil vencida de R$ 5.000,00 e está com receio de ser preso, caso não faça a respectiva quitação. Após consulta a um advogado, o profissional respondeu a ele que, nos termos da Constituição Federal, é",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "vedada a prisão civil por dívida, desde que de valores inferiores a R$ 10.000,00."
+        },
+        {
+          "letter": "B",
+          "text": "permitida a prisão civil por dívida, desde que de valores superiores R$ 3.000,00."
+        },
+        {
+          "letter": "C",
+          "text": "vedada a prisão civil por dívida, em qualquer hipótese e valor."
+        },
+        {
+          "letter": "D",
+          "text": "permitida a prisão civil por dívida, do responsável pelo pagamento de obrigação alimentícia, se o inadimplemento decorre de ato voluntário e inescusável do devedor."
+        },
+        {
+          "letter": "E",
+          "text": "permitida a prisão civil por dívida, do responsável pelo pagamento de obrigação alimentícia, ainda que o inadimplemento decorra de ato involuntário e escusável do devedor."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q054",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 54,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Nos termos da Constituição Federal, a Administração Pública é regida, dentre outros, pelos princípios da",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "tipicidade, legalidade e impessoalidade."
+        },
+        {
+          "letter": "B",
+          "text": "autoexecutoriedade, moralidade e impessoalidade."
+        },
+        {
+          "letter": "C",
+          "text": "moralidade, publicidade e eficiência."
+        },
+        {
+          "letter": "D",
+          "text": "eficiência, imperatividade e legalidade."
+        },
+        {
+          "letter": "E",
+          "text": "impessoalidade, moralidade e autoexecutoriedade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q055",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 55,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O Conselho de Defesa Nacional, constituindo-se em um órgão de consulta do Presidente da República, segundo a Constituição Federal, é integrado, na qualidade de membros natos, dentre outros, por",
+      "sourcePage": 12,
+      "objectiveExplanation": "Questão anulada oficialmente após recursos pela banca FCC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vice-Presidente da República e Ministro da Justiça."
+        },
+        {
+          "letter": "B",
+          "text": "líderes da maioria no Senado Federal e Governadores de Estado."
+        },
+        {
+          "letter": "C",
+          "text": "Vice-Governadores de Estado e Vice-Presidente da República."
+        },
+        {
+          "letter": "D",
+          "text": "líderes da maioria no Senado Federal e Governadores de Estado."
+        },
+        {
+          "letter": "E",
+          "text": "Presidente do Senado Federal e Prefeitos das Capitais. 13"
+        }
+      ],
+      "answerKey": {
+        "status": "annulled_award_all",
+        "correctLetter": null,
+        "officialReason": "Questão anulada oficialmente pela banca FCC (pontuação atribuída a todos)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q057",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TRAT-01"
+      ],
+      "questionNumber": 57,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A Constituição brasileira estabelece que é dever da família, da sociedade e do Estado, em relação à criança, ao adolescente e ao jovem, colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão. Entre outras regras consagradas em tratados e convenções internacionais de que o Estado brasileiro é partícipe, referida norma constitucional guarda relação com previsão contida na Convenção Americana sobre Direitos Humanos (Pacto de San José da Costa Rica, de 1969), segundo a qual",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "toda criança tem direito às medidas de proteção que a sua condição de menor requer por parte da sua família, da sociedade e do Estado."
+        },
+        {
+          "letter": "B",
+          "text": "a criança e o adolescente gozam de todos os direitos fundamentais inerentes à pessoa humana, autorizada sua suspensão apenas em caso de guerra, de perigo público ou outra emergência que ameace a segurança do Estado."
+        },
+        {
+          "letter": "C",
+          "text": "ninguém deve ser constrangido a executar trabalho forçado ou obrigatório, sendo proibido o cumprimento de pena dessa natureza, ainda que o país a prescreva e que seja imposta por juiz ou tribunal competente."
+        },
+        {
+          "letter": "D",
+          "text": "a infância tem direito a cuidados e assistência especiais, devendo todas as crianças, nascidas dentro ou fora do matrimônio, gozar da mesma proteção social."
+        },
+        {
+          "letter": "E",
+          "text": "devem ser concedidas à família as mais amplas proteção e assistência possíveis, especialmente para a sua constituição e enquanto for responsável pela criação e educação dos filhos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q058",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TRAT-01"
+      ],
+      "questionNumber": 58,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Ao dispor sobre os direitos de circulação e residência, a Convenção Americana sobre Direitos Humanos (Pacto de San José da Costa Rica, de 1969) estabelece que",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a expulsão de estrangeiro que se ache legalmente no território de Estado-Parte na Convenção deve se dar mediante decisão adotada conforme a lei, somente sendo admitida a expulsão coletiva de estrangeiros nos casos de risco à integridade do território ou à segurança nacional."
+        },
+        {
+          "letter": "B",
+          "text": "o exercício desses direitos pode ser restringido, em virtude de lei, na medida indispensável, numa sociedade democrática, para, entre outras finalidades, proteger a moral ou a saúde públicas, ou os direitos e liberdades das demais pessoas."
+        },
+        {
+          "letter": "C",
+          "text": "toda pessoa tem o direito de sair livremente de qualquer país, exceto do próprio, em que o exercício desse direito pode ser restringido, por decisão da autoridade administrativa, em zonas determinadas, por motivo de interesse público."
+        },
+        {
+          "letter": "D",
+          "text": "toda pessoa tem o direito de buscar e receber asilo em território estrangeiro, em caso de perseguição por delitos políticos ou comuns conexos com delitos políticos, independentemente da legislação de cada Estado."
+        },
+        {
+          "letter": "E",
+          "text": "o estrangeiro não pode ser entregue a outro país, onde seu direito à vida ou à liberdade pessoal esteja em risco de viola- ção por causa da sua raça, nacionalidade, religião, condição social ou de suas opiniões políticas, exceto se se tratar de seu país de origem."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q059",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TRAT-01"
+      ],
+      "questionNumber": 59,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Relativamente à educação e à cultura, de acordo com o Pacto Internacional dos Direitos Econômicos, Sociais e Culturais, os Estados Parte reconhecem que I. a educação deverá capacitar todas as pessoas a participar efetivamente de uma sociedade livre, favorecer a compreen- são, a tolerância e a amizade entre todas as nações e entre todos os grupos raciais, étnicos ou religiosos. II. cada indivíduo tem o direito de participar da vida cultural, de desfrutar o processo científico e suas aplicações, e de beneficiar-se da proteção dos interesses morais e materiais decorrentes de toda a produção científica, literária ou artística de que seja autor. III. indivíduos e entidades têm liberdade de criar e dirigir instituições de ensino, desde que respeitados os princípios estabelecidos no Pacto e que essas instituições observem os padrões mínimos prescritos pelo Estado. Está correto o que se afirma em",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e II, apenas."
+        },
+        {
+          "letter": "B",
+          "text": "II e III, apenas."
+        },
+        {
+          "letter": "C",
+          "text": "I, II e III."
+        },
+        {
+          "letter": "D",
+          "text": "I, apenas."
+        },
+        {
+          "letter": "E",
+          "text": "III, apenas. 14"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q061",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 61,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "No exercício de suas atividades, a Administração Pública",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "não tem como objetivo trabalhar em favor da cultura, de uma maneira geral, por se tratar de manifestação estritamente pri- vada, desprovida de interesse público."
+        },
+        {
+          "letter": "B",
+          "text": "tem como objetivo apenas a prestação de segurança pública à coletividade, tendo os agentes públicos plenos poderes para atingir os seus fins."
+        },
+        {
+          "letter": "C",
+          "text": "tem como objetivo trabalhar a favor do interesse público, por meio da prestação de serviços públicos e fomento de inicia- tivas de utilidade pública, dentre outros."
+        },
+        {
+          "letter": "D",
+          "text": "tem como objetivo restringir-se à forma centralizada e concentrada de atribuição de competências, pois somente o Poder Executivo é competente para a prestação de serviço de qualidade ao administrado."
+        },
+        {
+          "letter": "E",
+          "text": "tem como objetivo a observância pelo administrador dos usos e costumes da região administrada, ainda que a vontade da lei fixe finalidade a ser perseguida de modo diverso."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q062",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 62,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Relativamente ao poder de polícia da Administração Pública,",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a polícia administrativa deve atuar preventiva e repressivamente quando há ilícito penal."
+        },
+        {
+          "letter": "B",
+          "text": "cabe à polícia judiciária proibir o porte de arma de fogo ou a direção de veículos automotores."
+        },
+        {
+          "letter": "C",
+          "text": "restringe-se a sua atuação ao âmbito da polícia judiciária, sendo vedado o seu exercício em se tratando de polícia administrativa."
+        },
+        {
+          "letter": "D",
+          "text": "é a atividade do Estado consistente em limitar o exercício do interesse público em detrimento dos direitos individuais do cidadão."
+        },
+        {
+          "letter": "E",
+          "text": "é a atividade do Estado por meio da qual se limita ou disciplina o exercício de direitos em benefício do interesse público."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q063",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 63,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Em virtude do princípio constitucional da legalidade que rege a Administração Pública,",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ao administrador faculta-se atuar sem previsão legal, pautando-se apenas pela sua vontade pessoal."
+        },
+        {
+          "letter": "B",
+          "text": "age licitamente o administrador que atuar em conformidade com o que estiver previsto no ordenamento jurídico."
+        },
+        {
+          "letter": "C",
+          "text": "o interesse do particular se sobrepõe ao interesse da Administração quando contrariá-lo."
+        },
+        {
+          "letter": "D",
+          "text": "pode o administrador emitir, em benefício pessoal, orientação colidente com aquela estabelecida previamente no ordena- mento jurídico, mediante justificativa expressa, em processo administrativo."
+        },
+        {
+          "letter": "E",
+          "text": "a apuração e avaliação da conduta do agente público será delegada ao particular, pois este detém maior capacidade técnica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q064",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 64,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Na hipótese de o administrador público praticar conduta fora dos limites da lei, expressa ou implicitamente, produzindo resultado ilegítimo, haverá",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "exercício regular de direito."
+        },
+        {
+          "letter": "B",
+          "text": "aplicação regular de prerrogativa."
+        },
+        {
+          "letter": "C",
+          "text": "uso do poder-dever ínsito ao agente público."
+        },
+        {
+          "letter": "D",
+          "text": "abuso de poder."
+        },
+        {
+          "letter": "E",
+          "text": "15"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q065",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 65,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Nos termos do Estatuto dos Policiais Militares do Estado da Bahia (Lei Estadual no 7.990/2001), são formas de provimento do cargo de policial militar:",
+      "sourcePage": 15,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "nomeação e reintegração."
+        },
+        {
+          "letter": "B",
+          "text": "nomeação e remoção."
+        },
+        {
+          "letter": "C",
+          "text": "remoção e reintegração."
+        },
+        {
+          "letter": "D",
+          "text": "reintegração e transferência."
+        },
+        {
+          "letter": "E",
+          "text": "transferência e nomeação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q066",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 66,
+      "questionType": "historico_fcc",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Pedro e Paulo praticaram crime de furto em concurso de pessoas, tendo o delito chegado ao conhecimento das autoridades. Após o oferecimento da denúncia pelo Ministério Público, Pedro, sem o conhecimento de Paulo, restituiu o objeto furtado. O juiz da comarca ainda não analisou a denúncia. Diante da situação hipotética acima mencionada,",
+      "sourcePage": 15,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pedro e Paulo não terão qualquer benefício, pois a restituição se deu após a denúncia."
+        },
+        {
+          "letter": "B",
+          "text": "somente Pedro fará jus à causa de diminuição relativa ao arrependimento posterior."
+        },
+        {
+          "letter": "C",
+          "text": "Pedro e Paulo fazem jus à causa de diminuição relativa ao arrependimento posterior."
+        },
+        {
+          "letter": "D",
+          "text": "Pedro e Paulo fazem jus ao benefício de redução da pena relativa à desistência eficaz."
+        },
+        {
+          "letter": "E",
+          "text": "somente Pedro fará jus à causa de diminuição relativa à desistência eficaz."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q067",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 67,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Adriano, soldado da polícia militar, sacava uma certa quantia em dinheiro no caixa eletrônico existente em uma praça do município, ocasião em que foi abordado por Flávio que, fazendo uso de um estilete, anunciou o assalto, subtraindo o valor sacado por Adriano naquele instante. Na sequência, Flávio foge do local em sua bicicleta, ocasião em que Adriano, armado de um revólver, passa a persegui-lo, localizando-o, aproximadamente, uma hora depois dos fatos, há três quilômetros do local, quando então efetua um disparo contra Adriano que, ferido, cai de sua bicicleta, vindo a falecer no local. Diante da situação acima descrita, Adriano",
+      "sourcePage": 15,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "deverá responder pelo excesso, embora tenha agido em legítima defesa."
+        },
+        {
+          "letter": "B",
+          "text": "praticou crime de homicídio doloso contra Flávio."
+        },
+        {
+          "letter": "C",
+          "text": "ficará isento de pena diante da inexigibilidade de conduta diversa."
+        },
+        {
+          "letter": "D",
+          "text": "estará acobertado pela excludente da legítima defesa."
+        },
+        {
+          "letter": "E",
+          "text": "ficará isento de pena por ter agido em estrito cumprimento de um dever legal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q068",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 68,
+      "questionType": "historico_fcc",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Analise as assertivas abaixo: I. O cumprimento da pena do crime de tortura se dará integralmente em regime fechado, vedando-se a progressão. II. A condenação no crime de tortura acarretará a perda do cargo, função ou emprego público e a interdição para seu exer- cício pelo dobro do prazo da pena aplicada. III. O crime de tortura é inafiançável e insuscetível de graça ou anistia. IV. Aumenta-se a pena do crime de tortura até o dobro se ele for cometido mediante sequestro. De acordo com o que estabelece a Lei no 9.455/1997, que define os crimes de tortura e dá outras providências, está correto APENAS o que se afirma em",
+      "sourcePage": 15,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, III e IV."
+        },
+        {
+          "letter": "B",
+          "text": "I e IV."
+        },
+        {
+          "letter": "C",
+          "text": "I e III."
+        },
+        {
+          "letter": "D",
+          "text": "II e IV."
+        },
+        {
+          "letter": "E",
+          "text": "II e III."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q069",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 69,
+      "questionType": "historico_fcc",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Arthur mantinha um estabelecimento no centro da cidade onde explorava a prática ilegal de jogos de azar. Tomando ciência desse fato, os policiais civis Bruno e Cândido dirigiram-se até o local, ocasião em que lhes foi oferecida, por parte de Arthur, determinada quantia em dinheiro para que não fossem apreendidos os equipamentos de jogo ilegal, o que foi por eles prontamente aceito. Diante da situação hipotética acima mencionada,",
+      "sourcePage": 15,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "todos os envolvidos praticaram o crime de corrupção ativa."
+        },
+        {
+          "letter": "B",
+          "text": "Arthur praticou o crime de corrupção passiva, enquanto Bruno e Cândido praticaram o crime de corrupção ativa."
+        },
+        {
+          "letter": "C",
+          "text": "Arthur praticou o crime de corrupção ativa, enquanto Bruno e Cândido praticaram o crime de corrupção passiva."
+        },
+        {
+          "letter": "D",
+          "text": "todos os envolvidos praticaram o crime de corrupção passiva."
+        },
+        {
+          "letter": "E",
+          "text": "a conduta de Arthur somente será enquadrada como contravenção pela prática de jogos de azar, enquanto a dos policiais será tipificada como corrupção ativa. 16"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q070",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 70,
+      "questionType": "historico_fcc",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Marina pedalava sua bicicleta em via pública, ocasião em que Carlos, pilotando sua motocicleta no mesmo local, aproximou-se da ciclista. Aproveitando-se da distração de Marina, Carlos passou sua mão nas nádegas da vítima, empreendendo, na sequên- cia, fuga do local. Diante da situação hipotética acima mencionada, Carlos praticou em tese o crime de",
+      "sourcePage": 16,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "importunação sexual."
+        },
+        {
+          "letter": "B",
+          "text": "assédio sexual."
+        },
+        {
+          "letter": "C",
+          "text": "tentativa de estupro."
+        },
+        {
+          "letter": "D",
+          "text": "estupro consumado."
+        },
+        {
+          "letter": "E",
+          "text": "estupro privilegiado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q071",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 71,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "De acordo com o Estatuto de Igualdade Racial, o estudo da história geral da África e da história da população negra no Brasil é",
+      "sourcePage": 16,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "obrigatório somente nos estabelecimentos de ensino fundamental e de ensino médio públicos."
+        },
+        {
+          "letter": "B",
+          "text": "facultativo nos estabelecimentos de ensino fundamental e de ensino médio, públicos e privados."
+        },
+        {
+          "letter": "C",
+          "text": "obrigatório nos estabelecimentos de ensino fundamental e de ensino médio, públicos e privados."
+        },
+        {
+          "letter": "D",
+          "text": "facultativo somente nos estabelecimentos de ensino fundamental e de ensino médio privados."
+        },
+        {
+          "letter": "E",
+          "text": "obrigatório somente nos estabelecimentos de ensino médio públicos e privados."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q072",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 72,
+      "questionType": "historico_fcc",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Sobre a inquirição da mulher em situação de violência doméstica e familiar, avalie as assertivas abaixo: I. O depoimento não poderá ser registrado em meio eletrônico ou magnético. II. A mulher em situação de violência doméstica e familiar poderá ser inquirida sucessivas vezes sobre o mesmo fato nos âmbitos criminal, cível e administrativo, bem como ser questionada sobre a vida privada. III. Deve-se garantir que, em nenhuma hipótese, a mulher em situação de violência doméstica e familiar terá contato direto com investigados ou suspeitos e pessoas a eles relacionadas. Está correto o que consta APENAS de",
+      "sourcePage": 16,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I."
+        },
+        {
+          "letter": "B",
+          "text": "III."
+        },
+        {
+          "letter": "C",
+          "text": "II."
+        },
+        {
+          "letter": "D",
+          "text": "I e III."
+        },
+        {
+          "letter": "E",
+          "text": "I e II."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q073",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 73,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "É considerado afiançável o crime de",
+      "sourcePage": 16,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "tortura."
+        },
+        {
+          "letter": "B",
+          "text": "racismo."
+        },
+        {
+          "letter": "C",
+          "text": "tráfico de entorpecentes."
+        },
+        {
+          "letter": "D",
+          "text": "ameaça no âmbito de violência doméstica e familiar contra a mulher."
+        },
+        {
+          "letter": "E",
+          "text": "ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q074",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 74,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "De acordo com a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher, os Estados Partes se comprometem a I. tomar as medidas apropriadas para eliminar a discriminação contra a mulher praticada por qualquer pessoa ou órgãos públicos, mas não em relação às empresas. II. adotar todas as medidas adequadas, inclusive de caráter legislativo, para modificar ou derrogar leis, regulamentos, usos e práticas que constituam discriminação contra a mulher. III. derrogar todas as disposições penais nacionais que constituam discriminação contra a mulher. Está correto o que consta em",
+      "sourcePage": 16,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "III, apenas."
+        },
+        {
+          "letter": "B",
+          "text": "I e II, apenas."
+        },
+        {
+          "letter": "C",
+          "text": "I e III apenas."
+        },
+        {
+          "letter": "D",
+          "text": "I, II e III."
+        },
+        {
+          "letter": "E",
+          "text": "II e III, apenas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q075",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 75,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "São objetivos fundamentais da República Federativa do Brasil: I. promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação. II. permitir a livre manifestação do pensamento, sendo permitido o anonimato. III. erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais. Está correto o que consta de",
+      "sourcePage": 16,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e III, apenas"
+        },
+        {
+          "letter": "B",
+          "text": "II e III, apenas."
+        },
+        {
+          "letter": "C",
+          "text": "I, apenas"
+        },
+        {
+          "letter": "D",
+          "text": "II, apenas."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III. 17"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q076",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 76,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "De acordo com o que estabelece o Código Penal Militar sobre o crime de violência contra superior (art. 157),",
+      "sourcePage": 17,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "se a violência é praticada com arma, a pena é aumentada de 1/6 a 1/3."
+        },
+        {
+          "letter": "B",
+          "text": "a pena é aumentada da metade, se o crime ocorre em serviço."
+        },
+        {
+          "letter": "C",
+          "text": "a pena é dobrada, se da violência resulta morte."
+        },
+        {
+          "letter": "D",
+          "text": "se da violência resulta lesão corporal, aplica-se, além da pena da violência, a do crime contra a pessoa."
+        },
+        {
+          "letter": "E",
+          "text": "se o superior é comandante da unidade a que pertence o agente, ou oficial general, a pena é aumentada da sexta parte."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q077",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 77,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Opor-se à execução de ato legal, mediante ameaça ou violência ao executor, ou a quem esteja prestando auxílio, configura, nos termos do que dispõe o Código Penal Militar, o crime de",
+      "sourcePage": 17,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Resistência mediante ameaça ou violência."
+        },
+        {
+          "letter": "B",
+          "text": "Recusa de obediência."
+        },
+        {
+          "letter": "C",
+          "text": "Oposição a ordem de sentinela."
+        },
+        {
+          "letter": "D",
+          "text": "Descumprimento de missão."
+        },
+        {
+          "letter": "E",
+          "text": "Motim, revolta ou conspiração."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q078",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 78,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Emerson, policial militar, presenciou dois colegas da corporação, também militares, embriagados, deixando, em razão do sen- timento de amizade que nutria por eles, de comunicar tal fato ao seu superior. Agindo dessa forma, Emerson, em tese, praticou",
+      "sourcePage": 17,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o crime de desrespeito a superior."
+        },
+        {
+          "letter": "B",
+          "text": "mera infração administrativa."
+        },
+        {
+          "letter": "C",
+          "text": "o crime de descumprimento de missão."
+        },
+        {
+          "letter": "D",
+          "text": "o crime de desobediência."
+        },
+        {
+          "letter": "E",
+          "text": "o crime de prevaricação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q079",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-ESP-01"
+      ],
+      "questionNumber": 79,
+      "questionType": "historico_fcc",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Analise as assertivas abaixo: I. A pena de desacato a superior é agravada, se o superior é oficial general ou comandante da unidade a que pertence o agente. II. As penas previstas em abstrato para os crimes de desacato a superior e desacato a militar são idênticas. III. Haverá o crime de desobediência mesmo que a ordem da autoridade militar seja ilegal. De acordo com o que estabelece o Código Penal Militar, está correto o que se afirma APENAS em",
+      "sourcePage": 17,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "II."
+        },
+        {
+          "letter": "B",
+          "text": "I e II."
+        },
+        {
+          "letter": "C",
+          "text": "I."
+        },
+        {
+          "letter": "D",
+          "text": "III."
+        },
+        {
+          "letter": "E",
+          "text": "II e III."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2023-FCC-Q080",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 80,
+      "questionType": "historico_fcc",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Ronaldo, soldado da polícia militar, em patrulhamento pelas ruas de determinado município do Estado da Bahia, decidiu, durante o seu horário de trabalho, estacionar a viatura que conduzia, em via pública, para fazer um lanche em um estabelecimento co- mercial no centro da cidade, deixando as chaves no interior do veículo. Distraído, não percebeu que um indivíduo não iden- tificado, aproveitando-se da situação, ingressou no interior da viatura e a subtraiu do local. Diante dos fatos hipotéticos acima mencionados, Ronaldo praticou, em tese, o crime de",
+      "sourcePage": 17,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "peculato-furto."
+        },
+        {
+          "letter": "B",
+          "text": "peculato culposo."
+        },
+        {
+          "letter": "C",
+          "text": "prevaricação."
+        },
+        {
+          "letter": "D",
+          "text": "concussão."
+        },
+        {
+          "letter": "E",
+          "text": "desobediência culposa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (FCC 2023)."
+      }
+    }
+  ]
+}

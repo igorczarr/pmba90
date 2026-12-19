@@ -1,0 +1,2613 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Matemática)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-MAT-051",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 51,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O número de atendimentos registrados por uma base comunitária aumentou 25% em 2024 em relação a 2023. Em 2025, devido a ações preventivas, esse número caiu 20% em relação a 2024. Comparando 2025 com 2023, pode-se afirmar corretamente que houve:",
+      "objectiveExplanation": "Os fatores multiplicativos são 1,25 e 0,80. O produto 1,25 × 0,80 = 1,00 indica retorno exato ao patamar de 2023 (variação acumulada de 0%).",
+      "deepExplanation": "Em frações fica ainda mais evidente: aumentar 25% equivale a multiplicar por 5/4; reduzir 20% equivale a multiplicar por 4/5. Como (5/4) × (4/5) = 1, não houve variação líquida entre 2023 e 2025.",
+      "conceptualFoundation": "Variações percentuais inversamente compensatórias: (1 + i)·(1 − d) = 1.",
+      "resolutionStrategy": "1) Converta +25% em 5/4 (1,25) e −20% em 4/5 (0,80). 2) Multiplique: 1,25 × 0,80 = 1,00. 3) Interprete: variação nula (0%).",
+      "trapAnalysis": "Somar +25% − 20% = +5% é a armadilha clássica preparada para quem trata taxas sucessivas de bases distintas como lineares.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "aumento de 5%",
+          "distractorAnalysis": "Incorreta: resulta da subtração direta das taxas (25% − 20%), erro clássico em variações sucessivas."
+        },
+        {
+          "letter": "B",
+          "text": "estabilidade (variação de 0%)",
+          "distractorAnalysis": "Correta: 1,25 × 0,80 = 1,00, retornando exatamente ao valor inicial."
+        },
+        {
+          "letter": "C",
+          "text": "redução de 5%",
+          "distractorAnalysis": "Incorreta: inverte o resultado da soma algébrica errada."
+        },
+        {
+          "letter": "D",
+          "text": "aumento de 2%",
+          "distractorAnalysis": "Incorreta: confunde com o resultado de +20% seguido de −15% (1,20 × 0,85 = 1,02)."
+        },
+        {
+          "letter": "E",
+          "text": "redução de 4%",
+          "distractorAnalysis": "Incorreta: corresponderia a +20% seguido de −20% (1,20 × 0,80 = 0,96), não +25% seguido de −20%."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "1,25 × 0,80 = 1,00 ⇒ variação acumulada de 0%."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-052",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 52,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um capital aplicado no regime de juros simples triplicou de valor após exatamente 10 anos. A taxa anual de juros simples utilizada nessa aplicação foi de:",
+      "objectiveExplanation": "Se o capital triplica (M = 3C), os juros acumulados são J = 3C − C = 2C. Usando J = C·i·t: 2C = C·i·10 ⇒ i = 2/10 = 0,20 = 20% ao ano.",
+      "deepExplanation": "Atenção crucial: 'triplicar' significa que o montante é 3C, mas apenas 2C são juros (pois 1C já era o capital inicial). Como o tempo é 10 anos, 200% ÷ 10 anos = 20% ao ano.",
+      "conceptualFoundation": "Relação entre montante e juros simples: M = C·(1 + i·t).",
+      "resolutionStrategy": "1) Se M = 3C, então J = 2C (200% do capital). 2) Divida pelo prazo (10 anos): 200% ÷ 10 = 20% ao ano.",
+      "trapAnalysis": "Usar J = 3C (em vez de 2C) leva diretamente ao distrator 30% ao ano.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10% ao ano",
+          "distractorAnalysis": "Incorreta: a 10% a.a. por 10 anos o capital renderia 100%, apenas dobrando (M = 2C)."
+        },
+        {
+          "letter": "B",
+          "text": "15% ao ano",
+          "distractorAnalysis": "Incorreta: renderia 150%, levando a montante de 2,5C."
+        },
+        {
+          "letter": "C",
+          "text": "25% ao ano",
+          "distractorAnalysis": "Incorreta: renderia 250%, levando a montante de 3,5C."
+        },
+        {
+          "letter": "D",
+          "text": "30% ao ano",
+          "distractorAnalysis": "Incorreta: divide 300% por 10 anos, confundindo montante (3C) com juros (2C)."
+        },
+        {
+          "letter": "E",
+          "text": "20% ao ano",
+          "distractorAnalysis": "Correta: J = 2C = C × 0,20 × 10 ⇒ M = 3C."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "M = 3C ⇒ 1 + 10i = 3 ⇒ i = 0,20 = 20% ao ano."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-053",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 53,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma loja anuncia um colete tático por R$ 1.000,00 com duas condições de pagamento: à vista, com 10% de desconto; ou em parcela única após 1 mês, por R$ 990,00. Considerando o valor à vista como referência real do produto, a taxa mensal efetiva de juros cobrada no pagamento após 1 mês é:",
+      "objectiveExplanation": "O preço real à vista é R$ 900,00 (1.000 − 10%). Ao pagar R$ 990,00 após 1 mês, pagam-se R$ 90,00 de juros sobre R$ 900,00. Assim, i = 90 ÷ 900 = 0,10 = 10% ao mês.",
+      "deepExplanation": "Em matemática financeira, a base de cálculo de juros embutidos no parcelamento é sempre o preço à vista (valor presente real), e nunca o preço de tabela inflado.",
+      "conceptualFoundation": "Taxa efetiva de juros implícita em operações comerciais: i = (Vf − V₀) / V₀.",
+      "resolutionStrategy": "1) Calcule o preço à vista: 0,90 × 1.000 = R$ 900,00. 2) Calcule os juros: 990 − 900 = R$ 90,00. 3) Divida pela base à vista: 90 ÷ 900 = 10%.",
+      "trapAnalysis": "A banca explora o erro de comparar R$ 990,00 com R$ 1.000,00 (achando que há desconto de 1%) ou somar os dois percentuais (9%).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10% ao mês",
+          "distractorAnalysis": "Correta: R$ 90,00 de juros sobre o valor à vista de R$ 900,00 equivalem a 10% ao mês."
+        },
+        {
+          "letter": "B",
+          "text": "1% ao mês",
+          "distractorAnalysis": "Incorreta: compara R$ 990,00 com o preço nominal de R$ 1.000,00, ignorando o valor real à vista."
+        },
+        {
+          "letter": "C",
+          "text": "9% ao mês",
+          "distractorAnalysis": "Incorreta: calcula 90 ÷ 1.000 (sobre o preço cheio) em vez de 90 ÷ 900 (sobre o preço à vista)."
+        },
+        {
+          "letter": "D",
+          "text": "9,09% ao mês",
+          "distractorAnalysis": "Incorreta: divide os juros de R$ 90,00 pelo montante final (990) em vez do capital inicial (900)."
+        },
+        {
+          "letter": "E",
+          "text": "11% ao mês",
+          "distractorAnalysis": "Incorreta: arredonda incorretamente a razão entre R$ 90,00 e R$ 900,00."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "(990 − 900) ÷ 900 = 0,10 = 10% ao mês."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-054",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 54,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um capital de R$ 10.000,00 foi aplicado por 2 meses à taxa de 4% ao mês. A diferença entre os juros obtidos no regime de juros compostos e os juros obtidos no regime de juros simples será de:",
+      "objectiveExplanation": "Em juros simples: Jₛ = 10.000 × 0,04 × 2 = R$ 800,00. Em juros compostos: M = 10.000 × (1,04)² = 10.816 ⇒ J꜀ = R$ 816,00. A diferença é exatamente R$ 16,00.",
+      "deepExplanation": "Para 2 períodos, a diferença entre juros compostos e simples é exatamente o juro sobre o juro do 1º mês: i × (C·i) = C·i² = 10.000 × (0,04)² = 10.000 × 0,0016 = R$ 16,00.",
+      "conceptualFoundation": "Comparação entre juros compostos e simples em n = 2: J꜀ − Jₛ = C·i².",
+      "resolutionStrategy": "1) Juro do 1º mês: 4% de 10.000 = R$ 400,00. 2) A diferença no 2º mês é apenas 4% desse juro: 0,04 × 400 = R$ 16,00.",
+      "trapAnalysis": "Confundir a diferença (R$ 16,00) com os juros totais simples (R$ 800,00) ou compostos (R$ 816,00).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 4,00",
+          "distractorAnalysis": "Incorreta: calcula 1% de R$ 400,00 em vez de 4%."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 8,00",
+          "distractorAnalysis": "Incorreta: calcula apenas metade do juro sobre juro real."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 40,00",
+          "distractorAnalysis": "Incorreta: erro de casa decimal ou usa taxa de 10% sobre R$ 400,00."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 16,00",
+          "distractorAnalysis": "Correta: R$ 816,00 − R$ 800,00 = R$ 16,00 (4% sobre os R$ 400,00 do 1º mês)."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 160,00",
+          "distractorAnalysis": "Incorreta: erro de uma ordem de grandeza (multiplica por 10)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "J꜀ − Jₛ = C·i² = 10.000 × 0,0016 = R$ 16,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-055",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 55,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De um total de 250 ocorrências atendidas por um pelotão no mês, 44% ocorreram no período noturno e as demais no período diurno. Sabendo que 15% das ocorrências diurnas envolveram acidentes de trânsito, o número de ocorrências diurnas com envolvimento de trânsito foi:",
+      "objectiveExplanation": "As ocorrências diurnas correspondem a 100% − 44% = 56% de 250 = 140 ocorrências. Calculando 15% de 140: 10% (14) + 5% (7) = 21 ocorrências.",
+      "deepExplanation": "Trabalhar com a fração complementar (56%) evita um passo de subtração sobre o total absoluto (250 − 110 = 140), embora ambos os caminhos levem rapidamente a 140 × 0,15 = 21.",
+      "conceptualFoundation": "Porcentagem sobre o complemento de um conjunto finito.",
+      "resolutionStrategy": "1) Percentual diurno: 100% − 44% = 56%. 2) Quantidade diurna: 0,56 × 250 = 140. 3) 15% de 140 = 14 + 7 = 21.",
+      "trapAnalysis": "Aplicar 15% sobre o total de ocorrências (37,5) ou sobre as noturnas (16,5) são distrações comuns.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "14",
+          "distractorAnalysis": "Incorreta: calcula apenas 10% de 140, esquecendo os 5% restantes."
+        },
+        {
+          "letter": "B",
+          "text": "18",
+          "distractorAnalysis": "Incorreta: erro aritmético ao calcular 15% de 140 (corresponderia a 15% de 120)."
+        },
+        {
+          "letter": "C",
+          "text": "21",
+          "distractorAnalysis": "Correta: 56% de 250 = 140 diurnas; 15% de 140 = 21."
+        },
+        {
+          "letter": "D",
+          "text": "28",
+          "distractorAnalysis": "Incorreta: calcula 20% de 140 em vez de 15%."
+        },
+        {
+          "letter": "E",
+          "text": "38",
+          "distractorAnalysis": "Incorreta: aproxima 15% do total de 250 ocorrências (37,5), ignorando a restrição ao período diurno."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "0,56 × 0,15 × 250 = 21 ocorrências."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-056",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 56,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O preço de um rádio comunicador sofreu um reajuste de 25%. Para que o preço retorne exatamente ao valor anterior ao reajuste, deve-se aplicar sobre o novo preço um desconto percentual de:",
+      "objectiveExplanation": "Adotando valor inicial 100, após +25% o preço vai para 125. Para voltar de 125 para 100, reduz-se 25 sobre a base 125: 25 ÷ 125 = 1/5 = 0,20 = 20%.",
+      "deepExplanation": "Em geral, para reverter um aumento de i%, aplica-se desconto d = i / (1 + i). Aqui, 0,25 / 1,25 = 0,20 = 20%.",
+      "conceptualFoundation": "Desconto compensatório para anular aumento percentual: d = i / (1 + i).",
+      "resolutionStrategy": "1) Suponha preço inicial = 100. 2) Novo preço = 125. 3) Redução necessária = 25. 4) Divida pela nova base: 25 ÷ 125 = 20%.",
+      "trapAnalysis": "A resposta intuitiva errada '25%' é sempre o distrator principal nesse tipo de questão FCC/IBFC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "15%",
+          "distractorAnalysis": "Incorreta: sobre 125, desconto de 15% reduziria o preço apenas para 106,25."
+        },
+        {
+          "letter": "B",
+          "text": "18%",
+          "distractorAnalysis": "Incorreta: sobre 125, desconto de 18% reduziria o preço para 102,50."
+        },
+        {
+          "letter": "C",
+          "text": "25%",
+          "distractorAnalysis": "Incorreta: aplica 25% sobre 125 (reduzindo 31,25), levando o preço para 93,75."
+        },
+        {
+          "letter": "D",
+          "text": "20%",
+          "distractorAnalysis": "Correta: 125 × 0,80 = 100, retornando exatamente ao valor original."
+        },
+        {
+          "letter": "E",
+          "text": "30%",
+          "distractorAnalysis": "Incorreta: sobre 125, desconto de 30% reduziria o preço para 87,50."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "d = 0,25 / 1,25 = 0,20 = 20%."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-057",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 57,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A cota mensal de combustível de uma companhia foi ampliada em 30%, passando a ser de 1.950 litros. A cota mensal anterior a essa ampliação era de:",
+      "objectiveExplanation": "Após aumento de 30%, o novo valor equivale a 130% (1,30) do anterior: 1,30·C = 1.950 ⇒ C = 1.950 ÷ 1,30 = 1.500 litros.",
+      "deepExplanation": "Conferência rápida: 30% de 1.500 = 450 L; 1.500 + 450 = 1.950 L.",
+      "conceptualFoundation": "Reversão de acréscimo percentual: Valor inicial = Valor final / (1 + i).",
+      "resolutionStrategy": "1) Reconheça 1.950 como 130% da cota anterior. 2) Divida 1.950 por 1,3 (ou 19.500 ÷ 13). 3) Resultado: 1.500 litros.",
+      "trapAnalysis": "Subtrair 30% diretamente de 1.950 litros leva ao distrator 1.365 litros.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1.500 litros",
+          "distractorAnalysis": "Correta: 1.500 × 1,30 = 1.950 litros."
+        },
+        {
+          "letter": "B",
+          "text": "1.365 litros",
+          "distractorAnalysis": "Incorreta: calcula 70% de 1.950 (desconto de 30% sobre o novo valor) em vez de dividir por 1,30."
+        },
+        {
+          "letter": "C",
+          "text": "1.450 litros",
+          "distractorAnalysis": "Incorreta: com +30%, resultaria em 1.885 litros."
+        },
+        {
+          "letter": "D",
+          "text": "1.600 litros",
+          "distractorAnalysis": "Incorreta: com +30%, resultaria em 2.080 litros."
+        },
+        {
+          "letter": "E",
+          "text": "1.650 litros",
+          "distractorAnalysis": "Incorreta: subtrai 300 em vez de reverter 30% (1.650 × 1,30 = 2.145)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "1.950 ÷ 1,30 = 1.500 litros."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-058",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 58,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma consulta interna com 400 policiais, 320 aprovaram integralmente o novo modelo de fardamento. Dos policiais que não aprovaram integralmente, 30% sugeriram ajustes especificamente no tecido. O percentual de policiais que sugeriram ajustes no tecido, em relação ao TOTAL de consultados, é:",
+      "objectiveExplanation": "Não aprovaram integralmente: 400 − 320 = 80 policiais. Desses, 30% sugeriram ajustes no tecido: 0,30 × 80 = 24 policiais. Em relação ao total (400): 24 ÷ 400 = 0,06 = 6%.",
+      "deepExplanation": "Em termos apenas percentuais: 320/400 = 80% aprovaram; logo 20% não aprovaram. E 30% de 20% = 0,30 × 0,20 = 0,06 = 6%.",
+      "conceptualFoundation": "Porcentagem relativa ao universo total a partir de subconjunto complementar.",
+      "resolutionStrategy": "1) Calcule o complementar: 400 − 320 = 80. 2) Calcule 30% de 80 = 24. 3) Relacione com o total: 24/400 = 6/100 = 6%.",
+      "trapAnalysis": "Usar 80 como base final mantém a resposta em 30%, e confundir 24 (número absoluto) com 24% são os principais distratores.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4%",
+          "distractorAnalysis": "Incorreta: corresponderia a apenas 16 policiais em 400."
+        },
+        {
+          "letter": "B",
+          "text": "5%",
+          "distractorAnalysis": "Incorreta: corresponderia a 20 policiais em 400 (25% de 80)."
+        },
+        {
+          "letter": "C",
+          "text": "6%",
+          "distractorAnalysis": "Correta: 24 policiais em 400 representam 6% do total."
+        },
+        {
+          "letter": "D",
+          "text": "24%",
+          "distractorAnalysis": "Incorreta: confunde a quantidade absoluta (24 policiais) com porcentagem."
+        },
+        {
+          "letter": "E",
+          "text": "30%",
+          "distractorAnalysis": "Incorreta: repete o percentual relativo apenas ao grupo dos 80 que não aprovaram."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "(0,30 × 80) ÷ 400 = 24 ÷ 400 = 6%."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-059",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 59,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma equipe policial cumpriu duas etapas consecutivas de instrução: a primeira durou 3,4 horas e a segunda durou 1 hora e 48 minutos. A duração total das duas etapas juntas foi de:",
+      "objectiveExplanation": "Convertendo a parte decimal de hora: 0,4 hora = 0,4 × 60 = 24 minutos. Logo, a 1ª etapa durou 3h24min. Somando 1h48min: 4h72min = 5h12min.",
+      "deepExplanation": "O sistema sexagesimal (base 60) exige multiplicar a fração decimal de hora por 60 — nunca ler 3,4 h como '3h40min'.",
+      "conceptualFoundation": "Conversão entre representação decimal de tempo e sistema sexagesimal (horas e minutos).",
+      "resolutionStrategy": "1) Converta 0,4 h = 0,4 × 60 = 24 min ⇒ 3h24min. 2) Some 1h48min: 24 + 48 = 72 min = 1h12min. 3) Horas: 3 + 1 + 1 = 5h12min.",
+      "trapAnalysis": "Ler 3,4 h como 3h40min leva a 5h28min — a armadilha mais clássica de questões de tempo em concursos policiais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4h52min",
+          "distractorAnalysis": "Incorreta: erro ao somar os minutos (24 + 48 ≠ 52)."
+        },
+        {
+          "letter": "B",
+          "text": "5h08min",
+          "distractorAnalysis": "Incorreta: lê 3,4 h como 3h20min em vez de 3h24min."
+        },
+        {
+          "letter": "C",
+          "text": "5h20min",
+          "distractorAnalysis": "Incorreta: arredonda 0,4 h incorretamente."
+        },
+        {
+          "letter": "D",
+          "text": "5h28min",
+          "distractorAnalysis": "Incorreta: erro clássico de ler 3,4 h como 3h40min (somando 3h40min + 1h48min = 5h28min)."
+        },
+        {
+          "letter": "E",
+          "text": "5h12min",
+          "distractorAnalysis": "Correta: 3h24min + 1h48min = 4h72min = 5h12min."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "3,4 h = 3h24min; 3h24min + 1h48min = 5h12min."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-060",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 60,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma viatura percorre determinado trecho de rodovia em 45 minutos quando mantém velocidade média de 80 km/h. Se realizar o mesmo trecho mantendo velocidade média de 100 km/h, o tempo gasto será de:",
+      "objectiveExplanation": "Velocidade e tempo são inversamente proporcionais para distância fixa: 80 × 45 = 100 × t ⇒ t = 3.600 ÷ 100 = 36 minutos.",
+      "deepExplanation": "A distância percorrida é 80 × (45/60) = 60 km. A 100 km/h, leva-se 60/100 = 0,6 h = 0,6 × 60 = 36 minutos.",
+      "conceptualFoundation": "Regra de três simples inversa: v₁·t₁ = v₂·t₂.",
+      "resolutionStrategy": "1) Reconheça proporcionalidade inversa: mais velocidade ⇒ menos tempo. 2) Monte 100·t = 80 × 45. 3) Resolva: t = 3.600 ÷ 100 = 36 min.",
+      "trapAnalysis": "Fazer regra de três direta (100/80 × 45 = 56,25 min) ou subtrair 20 minutos (25 min) são erros clássicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "25 minutos",
+          "distractorAnalysis": "Incorreta: subtrai os 20 km/h diretamente dos 45 minutos."
+        },
+        {
+          "letter": "B",
+          "text": "36 minutos",
+          "distractorAnalysis": "Correta: 80 × 45 ÷ 100 = 36 minutos."
+        },
+        {
+          "letter": "C",
+          "text": "32 minutos",
+          "distractorAnalysis": "Incorreta: corresponde a velocidade de 112,5 km/h."
+        },
+        {
+          "letter": "D",
+          "text": "40 minutos",
+          "distractorAnalysis": "Incorreta: corresponde a velocidade de 90 km/h."
+        },
+        {
+          "letter": "E",
+          "text": "56 minutos",
+          "distractorAnalysis": "Incorreta: aproxima regra de três direta (45 × 100/80 = 56,25), incoerente com o aumento de velocidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "t = (80 × 45) ÷ 100 = 36 minutos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-061",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 61,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma gratificação coletiva de R$ 21.000,00 será dividida entre dois pelotões (A e B) de forma diretamente proporcional ao número de operações concluídas (3 para A e 6 para B) e inversamente proporcional ao número de faltas registradas (2 para A e 3 para B). O pelotão B receberá:",
+      "objectiveExplanation": "Na divisão mista, cada peso é (índice direto)/(índice inverso). Para A: 3/2 = 1,5. Para B: 6/3 = 2. Simplificando a razão 1,5 : 2 multiplicando por 2, temos 3 : 4 (soma = 7). Cada parte vale 21.000 ÷ 7 = R$ 3.000,00. Assim, B recebe 4 × 3.000 = R$ 12.000,00.",
+      "deepExplanation": "Conferência: A recebe 3 × 3.000 = R$ 9.000,00 e B recebe R$ 12.000,00. Soma = R$ 21.000,00. Observe que mesmo B tendo o dobro de operações, teve 50% mais faltas, o que equilibrou a razão para 4:3 (não 2:1).",
+      "conceptualFoundation": "Divisão proporcional composta (direta em relação a uma grandeza e inversa a outra).",
+      "resolutionStrategy": "1) Monte os pesos: A = 3/2 e B = 6/3 = 2. 2) Multiplique ambos por 2: A = 3, B = 4. 3) Divida 21.000 por (3 + 4 = 7) ⇒ 3.000. 4) B = 4 × 3.000 = R$ 12.000,00.",
+      "trapAnalysis": "Considerar apenas a parte direta (3:6 = 1:2 ⇒ R$ 14.000,00) ou apenas a inversa (1/2 : 1/3 = 3:2 ⇒ R$ 8.400,00) leva aos principais distratores.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 8.400,00",
+          "distractorAnalysis": "Incorreta: considera apenas a proporção inversa às faltas (2/5 × 21.000)."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 9.000,00",
+          "distractorAnalysis": "Incorreta: corresponde à parte recebida pelo pelotão A, não pelo pelotão B."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 10.500,00",
+          "distractorAnalysis": "Incorreta: divide igualmente entre os dois pelotões."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 14.000,00",
+          "distractorAnalysis": "Incorreta: considera apenas a proporção direta às operações (6/9 × 21.000)."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 12.000,00",
+          "distractorAnalysis": "Correta: pesos 3/2 e 6/3 simplificam para 3:4; 4/7 × 21.000 = R$ 12.000,00."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Pesos 1,5 e 2 (razão 3:4) ⇒ B recebe 4/7 de R$ 21.000 = R$ 12.000,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-062",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 62,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma gráfica institucional, 4 impressoras idênticas imprimem 600 boletins em 15 minutos. Para imprimir 1.000 desses boletins em apenas 10 minutos, o número de impressoras idênticas operando simultaneamente deverá ser igual a:",
+      "objectiveExplanation": "A produção unitária é 600 ÷ (4 × 15) = 10 boletins por impressora por minuto. Em 10 minutos, cada impressora faz 100 boletins. Para produzir 1.000 boletins, precisam-se de 1.000 ÷ 100 = 10 impressoras.",
+      "deepExplanation": "Na regra de três composta: x = 4 × (1.000/600) × (15/10) = 4 × (5/3) × (3/2) = 10 impressoras. Note que boletins é direta e tempo é inversa em relação ao número de impressoras.",
+      "conceptualFoundation": "Regra de três composta mista (uma grandeza direta e outra inversa).",
+      "resolutionStrategy": "1) Taxa por impressora: 600 ÷ 4 = 150 boletins em 15 min ⇒ 10 boletins/min. 2) Em 10 min, 1 impressora gera 100 boletins. 3) 1.000 ÷ 100 = 10 impressoras.",
+      "trapAnalysis": "Tratar o tempo como diretamente proporcional (obtendo 4,44) ou ajustar apenas o volume de boletins (6,67) gera distratores imediatos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "8",
+          "distractorAnalysis": "Incorreta: 8 impressoras em 10 minutos imprimem apenas 800 boletins."
+        },
+        {
+          "letter": "B",
+          "text": "10",
+          "distractorAnalysis": "Correta: 10 impressoras × 10 boletins/min × 10 min = 1.000 boletins."
+        },
+        {
+          "letter": "C",
+          "text": "6",
+          "distractorAnalysis": "Incorreta: 6 impressoras em 10 minutos imprimem apenas 600 boletins (precisariam de 16,7 min para 1.000)."
+        },
+        {
+          "letter": "D",
+          "text": "12",
+          "distractorAnalysis": "Incorreta: 12 impressoras em 10 minutos imprimem 1.200 boletins."
+        },
+        {
+          "letter": "E",
+          "text": "15",
+          "distractorAnalysis": "Incorreta: confunde o tempo inicial (15 min) com o número de máquinas necessárias."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "x = 4 × (1000/600) × (15/10) = 10 impressoras."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-063",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 63,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma equipe de 18 policiais em operação rural dispõe de provisões de água suficientes para exatamente 12 dias. Se mais 6 policiais se juntarem à equipe desde o início da operação, mantendo-se o mesmo consumo diário por pessoa, essa mesma reserva de água durará:",
+      "objectiveExplanation": "O total de provisões é 18 × 12 = 216 rações-dia. Com 18 + 6 = 24 policiais, a reserva durará 216 ÷ 24 = 9 dias.",
+      "deepExplanation": "A quantidade de policiais e a duração das provisões são inversamente proporcionais. Como o efetivo aumentou de 18 para 24 (fator 4/3), a duração cai pelo fator inverso (3/4): 12 × 3/4 = 9 dias.",
+      "conceptualFoundation": "Regra de três simples inversa com conservação de estoque.",
+      "resolutionStrategy": "1) Calcule o novo efetivo: 18 + 6 = 24 policiais. 2) Multiplique inicial: 18 × 12 = 216. 3) Divida pelo novo efetivo: 216 ÷ 24 = 9 dias.",
+      "trapAnalysis": "Usar 6 (os novos integrantes) em vez de 24 (total da equipe) ou fazer regra de três direta (16 dias) são erros clássicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "6 dias",
+          "distractorAnalysis": "Incorreta: exigiria dobrar o efetivo para 36 policiais."
+        },
+        {
+          "letter": "B",
+          "text": "8 dias",
+          "distractorAnalysis": "Incorreta: exigiria 27 policiais (216 ÷ 8 = 27)."
+        },
+        {
+          "letter": "C",
+          "text": "10 dias",
+          "distractorAnalysis": "Incorreta: 24 policiais em 10 dias consumiriam 240 rações-dia."
+        },
+        {
+          "letter": "D",
+          "text": "9 dias",
+          "distractorAnalysis": "Correta: 18 × 12 ÷ 24 = 9 dias."
+        },
+        {
+          "letter": "E",
+          "text": "16 dias",
+          "distractorAnalysis": "Incorreta: aplica regra de três direta (12 × 24/18 = 16), ignorando que mais gente reduz a duração."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "d = (18 × 12) ÷ 24 = 9 dias."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-064",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 64,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma viatura com consumo médio de 14 km/L realizará uma missão de ida e volta entre duas bases distantes 350 km uma da outra. Sabendo que o tanque tem capacidade de 40 litros e encontra-se atualmente com 1/4 de sua capacidade, o volume mínimo de combustível adicional que precisará ser abastecido ao longo da missão para concluir todo o trajeto é:",
+      "objectiveExplanation": "A distância total ida e volta é 2 × 350 = 700 km. O consumo necessário é 700 ÷ 14 = 50 litros. Como já há 1/4 × 40 = 10 litros no tanque, falta abastecer 50 − 10 = 40 litros.",
+      "deepExplanation": "Atenção dupla: considerar ida e volta (700 km, e não 350 km) e descontar os 10 litros já presentes no tanque.",
+      "conceptualFoundation": "Razão de consumo (km/L), distância total e fração de capacidade.",
+      "resolutionStrategy": "1) Distância total: 350 × 2 = 700 km. 2) Litros necessários: 700 ÷ 14 = 50 L. 3) Litros já disponíveis: 40 ÷ 4 = 10 L. 4) Falta abastecer: 50 − 10 = 40 L.",
+      "trapAnalysis": "Esquecer a volta (25 − 10 = 15 L) ou esquecer de descontar 1/4 do tanque (50 L) leva aos distratores mais marcados.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "40 litros",
+          "distractorAnalysis": "Correta: necessários 50 L; menos 10 L já no tanque = 40 L adicionais."
+        },
+        {
+          "letter": "B",
+          "text": "15 litros",
+          "distractorAnalysis": "Incorreta: considera apenas o trecho de ida (350 km = 25 L; 25 − 10 = 15 L)."
+        },
+        {
+          "letter": "C",
+          "text": "25 litros",
+          "distractorAnalysis": "Incorreta: corresponde ao consumo apenas da ida, sem descontar o combustível já presente."
+        },
+        {
+          "letter": "D",
+          "text": "30 litros",
+          "distractorAnalysis": "Incorreta: corresponde apenas à capacidade vazia atual do tanque (3/4 de 40 L), insuficiente para completar os 700 km."
+        },
+        {
+          "letter": "E",
+          "text": "50 litros",
+          "distractorAnalysis": "Incorreta: representa o consumo total da viagem, sem descontar os 10 L já existentes no tanque."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "(700/14) − (40/4) = 50 − 10 = 40 litros."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-065",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 65,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Duas equipes de manutenção (Alfa e Beta), trabalhando juntas, concluem a revisão de um lote de viaturas em 6 horas. Se apenas a equipe Alfa trabalhasse, levaria 10 horas para concluir o mesmo lote. Trabalhando sozinha, a equipe Beta concluiria a revisão desse lote em:",
+      "objectiveExplanation": "A taxa conjunta é 1/6 do lote por hora e a taxa de Alfa é 1/10 por hora. Logo, a taxa de Beta é 1/6 − 1/10 = (5 − 3)/30 = 2/30 = 1/15 por hora. Portanto, Beta sozinha levaria 15 horas.",
+      "deepExplanation": "Conferência prática usando lote de 30 viaturas: Alfa + Beta fazem 5 viaturas/h; Alfa sozinha faz 3 viaturas/h; logo Beta faz 2 viaturas/h. Para 30 viaturas: 30 ÷ 2 = 15 horas.",
+      "conceptualFoundation": "Subtração de taxas de trabalho: 1/tB = 1/T − 1/tA.",
+      "resolutionStrategy": "1) 1/tB = 1/6 − 1/10. 2) Use MMC(6,10) = 30: (5 − 3)/30 = 2/30 = 1/15. 3) Inverta: tB = 15 horas.",
+      "trapAnalysis": "Subtrair diretamente 10 − 6 = 4 horas é a armadilha clássica (faria Beta ser mais rápida sozinha do que as duas juntas!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4 horas",
+          "distractorAnalysis": "Incorreta: subtrai os tempos diretamente (10 − 6), resultado impossível pois Beta não pode ser mais rápida sozinha que em conjunto."
+        },
+        {
+          "letter": "B",
+          "text": "12 horas",
+          "distractorAnalysis": "Incorreta: com Beta em 12 h, juntas fariam em aproximadamente 5,45 horas."
+        },
+        {
+          "letter": "C",
+          "text": "15 horas",
+          "distractorAnalysis": "Correta: 1/6 − 1/10 = 1/15 ⇒ Beta leva 15 horas."
+        },
+        {
+          "letter": "D",
+          "text": "16 horas",
+          "distractorAnalysis": "Incorreta: soma diretamente os tempos 10 + 6 = 16 horas."
+        },
+        {
+          "letter": "E",
+          "text": "20 horas",
+          "distractorAnalysis": "Incorreta: com Beta em 20 h, juntas levariam 20/3 ≈ 6,67 horas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "1/tB = 1/6 − 1/10 = 1/15 ⇒ tB = 15 horas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-066",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 66,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma pista de treinamento retilínea possui comprimento real de 1,2 km. Em um desenho técnico elaborado na escala 1 : 4.000, essa pista será representada por um segmento de comprimento igual a:",
+      "objectiveExplanation": "Convertemos 1,2 km em centímetros: 1,2 × 100.000 = 120.000 cm. Dividindo pelo denominador da escala: 120.000 ÷ 4.000 = 30 cm.",
+      "deepExplanation": "Cada 1 cm no desenho equivale a 4.000 cm = 40 metros na realidade. Como 1,2 km = 1.200 metros, temos 1.200 ÷ 40 = 30 cm.",
+      "conceptualFoundation": "Escala cartográfica no sentido real → desenho: d = D / denom.",
+      "resolutionStrategy": "1) Converta 1,2 km para metros: 1.200 m. 2) Converta 4.000 cm para metros: 40 m. 3) Divida: 1.200 ÷ 40 = 30 cm.",
+      "trapAnalysis": "Errar um zero na conversão km → m → cm conduz a 3 cm ou 300 cm.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "30 cm",
+          "distractorAnalysis": "Correta: 120.000 cm ÷ 4.000 = 30 cm."
+        },
+        {
+          "letter": "B",
+          "text": "3 cm",
+          "distractorAnalysis": "Incorreta: erro de uma casa decimal (divide 12.000 por 4.000)."
+        },
+        {
+          "letter": "C",
+          "text": "12 cm",
+          "distractorAnalysis": "Incorreta: confunde a escala 1:4.000 com 1:10.000."
+        },
+        {
+          "letter": "D",
+          "text": "40 cm",
+          "distractorAnalysis": "Incorreta: confunde o valor de 1 cm real (40 m) com a medida final no desenho."
+        },
+        {
+          "letter": "E",
+          "text": "300 cm",
+          "distractorAnalysis": "Incorreta: erro de uma ordem de grandeza para cima."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "120.000 cm ÷ 4.000 = 30 cm."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-067",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 67,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 1,
+      "expectedSeconds": 90,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O dobro de certo número natural, somado a 14, é igual ao quíntuplo desse mesmo número menos 19. Esse número é igual a:",
+      "objectiveExplanation": "Traduzindo em equação: 2x + 14 = 5x − 19. Isolando x: 14 + 19 = 5x − 2x ⇒ 33 = 3x ⇒ x = 11.",
+      "deepExplanation": "Conferência direta: 2(11) + 14 = 22 + 14 = 36; e 5(11) − 19 = 55 − 19 = 36. Igualdade confirmada.",
+      "conceptualFoundation": "Tradução algébrica e resolução de equação do 1º grau.",
+      "resolutionStrategy": "1) Monte 2x + 14 = 5x − 19. 2) Agrupe incógnitas e constantes: 33 = 3x. 3) Divida por 3: x = 11.",
+      "trapAnalysis": "Errar o sinal ao passar −19 para o outro lado (14 − 19 = −5) ou somar 2x + 5x = 7x são erros elementares.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "7",
+          "distractorAnalysis": "Incorreta: 2(7)+14 = 28 e 5(7)−19 = 16."
+        },
+        {
+          "letter": "B",
+          "text": "9",
+          "distractorAnalysis": "Incorreta: 2(9)+14 = 32 e 5(9)−19 = 26."
+        },
+        {
+          "letter": "C",
+          "text": "11",
+          "distractorAnalysis": "Correta: 2(11) + 14 = 36 = 5(11) − 19."
+        },
+        {
+          "letter": "D",
+          "text": "13",
+          "distractorAnalysis": "Incorreta: 2(13)+14 = 40 e 5(13)−19 = 46."
+        },
+        {
+          "letter": "E",
+          "text": "33",
+          "distractorAnalysis": "Incorreta: corresponde a 3x = 33, esquecendo de dividir por 3."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "2x + 14 = 5x − 19 ⇒ 3x = 33 ⇒ x = 11."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-068",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 68,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma palestra de segurança pública, 2 ingressos inteiros e 3 meias-entradas custam juntos R$ 110,00. Já 1 ingresso inteiro e 2 meias-entradas custam juntos R$ 65,00. O preço de 1 ingresso inteiro é:",
+      "objectiveExplanation": "Do sistema 2I + 3M = 110 e I + 2M = 65, multiplicamos a 2ª equação por 2: 2I + 4M = 130. Subtraindo a 1ª: M = R$ 20,00. Substituindo na 2ª: I + 40 = 65 ⇒ I = R$ 25,00.",
+      "deepExplanation": "Note um detalhe sutil e real: aqui a meia-entrada não foi definida como metade exata de I (é apenas o nome de outra tarifa), e os dados do sistema determinam unicamente M = 20 e I = 25.",
+      "conceptualFoundation": "Sistema linear 2×2 resolvido por eliminação.",
+      "resolutionStrategy": "1) Dobre a segunda equação: 2I + 4M = 130. 2) Subtraia a primeira (2I + 3M = 110): M = 20. 3) Substitua: I = 65 − 40 = R$ 25,00.",
+      "trapAnalysis": "Assumir M = I/2 (sem ler o sistema) ou marcar o preço da meia-entrada (R$ 20,00) leva aos distratores.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 20,00",
+          "distractorAnalysis": "Incorreta: corresponde ao valor da meia-entrada (M), não do ingresso inteiro (I)."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 25,00",
+          "distractorAnalysis": "Correta: 2(25) + 3(20) = 110 e 25 + 2(20) = 65."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 30,00",
+          "distractorAnalysis": "Incorreta: geraria M = 17,50 na 2ª equação, e 2(30)+3(17,50) = 112,50 ≠ 110."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 35,00",
+          "distractorAnalysis": "Incorreta: geraria M = 15 na 2ª equação, e 2(35)+3(15) = 115 ≠ 110."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 45,00",
+          "distractorAnalysis": "Incorreta: subtrai 20 de 65 apenas uma vez em vez de 2 × 20."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "M = 20, I = 65 − 40 = R$ 25,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-069",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 69,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O menor número inteiro x que satisfaz a inequação 3x − 7 > x + 10 é igual a:",
+      "objectiveExplanation": "Isolando x: 3x − x > 10 + 7 ⇒ 2x > 17 ⇒ x > 8,5. Como x deve ser inteiro e estritamente maior que 8,5, o menor valor possível é 9.",
+      "deepExplanation": "Conferência: para x = 8, 3(8)−7 = 17 e 8+10 = 18 (17 > 18 é falso). Para x = 9, 3(9)−7 = 20 e 9+10 = 19 (20 > 19 é verdadeiro).",
+      "conceptualFoundation": "Resolução de inequação do 1º grau no conjunto dos números inteiros (ℤ).",
+      "resolutionStrategy": "1) Agrupe os termos: 2x > 17. 2) Divida por 2: x > 8,5. 3) Tome o primeiro inteiro acima de 8,5: x = 9.",
+      "trapAnalysis": "Truncar 8,5 para 8 desrespeita a desigualdade estrita '>' (dando 17 > 18, falso).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "7",
+          "distractorAnalysis": "Incorreta: 3(7) − 7 = 14, que é menor que 7 + 10 = 17."
+        },
+        {
+          "letter": "B",
+          "text": "8",
+          "distractorAnalysis": "Incorreta: trunca 8,5 para baixo; para x = 8 temos 17 > 18 (falso)."
+        },
+        {
+          "letter": "C",
+          "text": "10",
+          "distractorAnalysis": "Incorreta: satisfaz a inequação, mas não é o menor número inteiro."
+        },
+        {
+          "letter": "D",
+          "text": "17",
+          "distractorAnalysis": "Incorreta: esquece de dividir 17 por 2 na inequação."
+        },
+        {
+          "letter": "E",
+          "text": "9",
+          "distractorAnalysis": "Correta: menor inteiro estritamente maior que 8,5 (20 > 19)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "2x > 17 ⇒ x > 8,5 ⇒ menor inteiro = 9."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-070",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 70,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O produto de dois números inteiros positivos e consecutivos é igual a 182. A soma desses dois números é igual a:",
+      "objectiveExplanation": "Como n·(n + 1) = 182, basta observar os quadrados perfeitos vizinhos: 13² = 169 e 14² = 196. Testando 13 × 14 = 182. Logo, a soma é 13 + 14 = 27.",
+      "deepExplanation": "Resolvendo pela equação do 2º grau: n² + n − 182 = 0 ⇒ Δ = 1 + 728 = 729 = 27². As raízes são (−1 ± 27)/2, dando n = 13 (positivo) ou n = −14 (descartado).",
+      "conceptualFoundation": "Equação do 2º grau e estimativa por quadrados perfeitos.",
+      "resolutionStrategy": "1) Procure a raiz aproximada de 182 (entre 13 e 14). 2) Teste 13 × 14 = 182. 3) Some: 13 + 14 = 27.",
+      "trapAnalysis": "Marcar apenas um dos números (13 ou 14) em vez da soma (27) é a distração mais comum.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "13",
+          "distractorAnalysis": "Incorreta: corresponde apenas ao menor número consecutivo, não à soma."
+        },
+        {
+          "letter": "B",
+          "text": "14",
+          "distractorAnalysis": "Incorreta: corresponde apenas ao maior número consecutivo, não à soma."
+        },
+        {
+          "letter": "C",
+          "text": "25",
+          "distractorAnalysis": "Incorreta: soma de 12 e 13, cujo produto é 156."
+        },
+        {
+          "letter": "D",
+          "text": "27",
+          "distractorAnalysis": "Correta: 13 × 14 = 182 e 13 + 14 = 27."
+        },
+        {
+          "letter": "E",
+          "text": "29",
+          "distractorAnalysis": "Incorreta: soma de 14 e 15, cujo produto é 210."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "13 × 14 = 182 ⇒ soma = 13 + 14 = 27."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-071",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 71,
+      "questionType": "logica_sequencial",
+      "commandType": "complete",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere a sequência numérica lógica: 2, 5, 11, 23, 47, ___. O próximo termo que mantém exatamente o padrão dessa sequência é:",
+      "objectiveExplanation": "Cada termo é obtido multiplicando o anterior por 2 e somando 1: 2×2+1 = 5; 5×2+1 = 11; 11×2+1 = 23; 23×2+1 = 47. Assim, o próximo é 47×2+1 = 95.",
+      "deepExplanation": "Também é possível observar as diferenças: +3, +6, +12, +24 (uma PG de razão 2). A próxima diferença é +48, e 47 + 48 = 95.",
+      "conceptualFoundation": "Sequência recursiva afim (aₙ = 2·aₙ₋₁ + 1) e diferenças em PG.",
+      "resolutionStrategy": "1) Calcule as diferenças: 5−2=3, 11−5=6, 23−11=12, 47−23=24. 2) Dobre a última diferença: 48. 3) Some: 47 + 48 = 95.",
+      "trapAnalysis": "Apenas dobrar o último termo (94) sem somar 1 é o principal distrator.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "83",
+          "distractorAnalysis": "Incorreta: soma apenas +36 em vez de +48."
+        },
+        {
+          "letter": "B",
+          "text": "94",
+          "distractorAnalysis": "Incorreta: apenas dobra 47, esquecendo de somar 1."
+        },
+        {
+          "letter": "C",
+          "text": "95",
+          "distractorAnalysis": "Correta: 2 × 47 + 1 = 95 (ou 47 + 48 = 95)."
+        },
+        {
+          "letter": "D",
+          "text": "96",
+          "distractorAnalysis": "Incorreta: soma +2 após dobrar 47."
+        },
+        {
+          "letter": "E",
+          "text": "71",
+          "distractorAnalysis": "Incorreta: repete a diferença anterior (+24) em vez de dobrá-la (+48)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "a₆ = 2×47 + 1 = 95."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-072",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 72,
+      "questionType": "logica_sequencial",
+      "commandType": "complete",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Observe a seguinte sequência numérica: 3, 4, 7, 12, 19, ___. Mantendo a mesma lei de formação, o 6º termo dessa sequência é:",
+      "objectiveExplanation": "As diferenças entre termos consecutivos formam a sequência dos números ímpares: +1, +3, +5, +7. A próxima diferença é +9. Portanto, 19 + 9 = 28.",
+      "deepExplanation": "A fórmula explícita desse padrão é aₙ = (n − 1)² + 3: n=1 → 3; n=2 → 4; n=3 → 7; n=4 → 12; n=5 → 19; n=6 → 25 + 3 = 28.",
+      "conceptualFoundation": "Sequência de segunda ordem (diferenças primeiras em progressão aritmética).",
+      "resolutionStrategy": "1) Subtraia pares vizinhos: 1, 3, 5, 7. 2) Identifique o próximo ímpar: 9. 3) Some ao último termo: 19 + 9 = 28.",
+      "trapAnalysis": "Somar +7 novamente (26) ou achar que a diferença dobra (+14 → 33) são erros clássicos de sequências.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "26",
+          "distractorAnalysis": "Incorreta: repete a diferença +7 em vez de avançar para +9."
+        },
+        {
+          "letter": "B",
+          "text": "27",
+          "distractorAnalysis": "Incorreta: soma +8 (número par) em vez de +9 (ímpar)."
+        },
+        {
+          "letter": "C",
+          "text": "30",
+          "distractorAnalysis": "Incorreta: soma +11 pulando o número 9."
+        },
+        {
+          "letter": "D",
+          "text": "28",
+          "distractorAnalysis": "Correta: 19 + 9 = 28."
+        },
+        {
+          "letter": "E",
+          "text": "33",
+          "distractorAnalysis": "Incorreta: dobra a diferença anterior (+14) em vez de somar 2 à diferença."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Diferenças +1, +3, +5, +7, +9 ⇒ 19 + 9 = 28."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-073",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 73,
+      "questionType": "logica_sequencial",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 90,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Se hoje é quarta-feira, então daqui a exatamente 100 dias será:",
+      "objectiveExplanation": "Os dias da semana se repetem em ciclos de 7. Dividindo 100 por 7, temos quociente 14 e resto 2 (100 = 14×7 + 2). Avançando 2 dias após quarta-feira, chegamos a sexta-feira.",
+      "deepExplanation": "Em qualquer problema de calendário periódico, apenas o resto da divisão por 7 altera o dia da semana; os múltiplos exatos de 7 sempre caem no mesmo dia da semana de partida.",
+      "conceptualFoundation": "Aritmética modular (módulo 7) aplicada a ciclos semanais.",
+      "resolutionStrategy": "1) Divida 100 por 7: 7 × 14 = 98, resto 2. 2) Avance 2 dias a partir de quarta: quinta (1), sexta (2).",
+      "trapAnalysis": "Contar quarta-feira como 'dia 1' em vez de 'dia 0' desloca a resposta para quinta-feira.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "quarta-feira",
+          "distractorAnalysis": "Incorreta: ocorreria somente se o resto da divisão de 100 por 7 fosse 0 (como em 98 dias)."
+        },
+        {
+          "letter": "B",
+          "text": "quinta-feira",
+          "distractorAnalysis": "Incorreta: avança apenas 1 dia (como se o resto fosse 1 ou contando hoje como dia 1)."
+        },
+        {
+          "letter": "C",
+          "text": "sábado",
+          "distractorAnalysis": "Incorreta: avança 3 dias em vez de 2."
+        },
+        {
+          "letter": "D",
+          "text": "domingo",
+          "distractorAnalysis": "Incorreta: avança 4 dias (erro de cálculo no resto da divisão por 7)."
+        },
+        {
+          "letter": "E",
+          "text": "sexta-feira",
+          "distractorAnalysis": "Correta: 100 ≡ 2 (mod 7); quarta-feira + 2 dias = sexta-feira."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "100 = 14 × 7 + 2; quarta + 2 = sexta-feira."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-074",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 74,
+      "questionType": "logica_sequencial",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A sequência de caracteres PMBA90PMBA90PMBA90... é formada pela repetição contínua do bloco de 6 caracteres \"PMBA90\". O 143º caractere dessa sequência é:",
+      "objectiveExplanation": "Dividindo 143 por 6 (tamanho do bloco), obtém-se quociente 23 e resto 5 (23 × 6 = 138; 143 − 138 = 5). O 5º caractere do bloco P-M-B-A-9-0 é o algarismo 9.",
+      "deepExplanation": "A correspondência de restos para o bloco de 6 caracteres é: resto 1 → P, 2 → M, 3 → B, 4 → A, 5 → 9 e resto 0 → 0 (último do bloco).",
+      "conceptualFoundation": "Aritmética modular (resto da divisão euclidiana) em sequências periódicas.",
+      "resolutionStrategy": "1) Conte o tamanho do bloco: 6. 2) Divida 143 ÷ 6 = 23 com resto 5. 3) Pegue a 5ª posição de PMBA90: P(1) M(2) B(3) A(4) 9(5).",
+      "trapAnalysis": "Errar a subtração 143 − 138 ou contar a partir do índice 0 leva aos caracteres A ou 0.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A",
+          "distractorAnalysis": "Incorreta: corresponde ao 4º caractere do bloco (resto 4, como na posição 142)."
+        },
+        {
+          "letter": "B",
+          "text": "9",
+          "distractorAnalysis": "Correta: 143 = 23 × 6 + 5; o 5º caractere do bloco PMBA90 é 9."
+        },
+        {
+          "letter": "C",
+          "text": "0",
+          "distractorAnalysis": "Incorreta: corresponde ao 6º caractere do bloco (resto 0, como na posição 144)."
+        },
+        {
+          "letter": "D",
+          "text": "B",
+          "distractorAnalysis": "Incorreta: corresponde ao 3º caractere do bloco (resto 3)."
+        },
+        {
+          "letter": "E",
+          "text": "M",
+          "distractorAnalysis": "Incorreta: corresponde ao 2º caractere do bloco (resto 2)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "143 = 23 × 6 + 5 ⇒ 5º caractere de PMBA90 é '9'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-075",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 75,
+      "questionType": "logica_sequencial",
+      "commandType": "complete",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere a sequência formada por duas progressões intercaladas: 1, 10, 3, 8, 5, 6, 7, 4, X, Y. A soma X + Y dos dois próximos termos dessa sequência é igual a:",
+      "objectiveExplanation": "Nas posições ímpares temos 1, 3, 5, 7, X (+2 a cada passo) ⇒ X = 9. Nas posições pares temos 10, 8, 6, 4, Y (−2 a cada passo) ⇒ Y = 2. Logo, X + Y = 9 + 2 = 11.",
+      "deepExplanation": "Outra verificação elegante: a soma de cada par consecutivo (1+10, 3+8, 5+6, 7+4) é sempre constante e igual a 11! Portanto, X + Y também vale 11.",
+      "conceptualFoundation": "Sequências numéricas intercaladas com invariância de soma par a par.",
+      "resolutionStrategy": "1) Separe posições ímpares (1, 3, 5, 7 → 9) e pares (10, 8, 6, 4 → 2). 2) Some os resultados: 9 + 2 = 11.",
+      "trapAnalysis": "Somar apenas o próximo termo X (9) ou subtrair 9 − 2 = 7 são os distratores imediatos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "11",
+          "distractorAnalysis": "Correta: X = 9 e Y = 2, logo X + Y = 11 (soma constante dos pares)."
+        },
+        {
+          "letter": "B",
+          "text": "7",
+          "distractorAnalysis": "Incorreta: calcula a diferença X − Y (9 − 2) em vez da soma."
+        },
+        {
+          "letter": "C",
+          "text": "9",
+          "distractorAnalysis": "Incorreta: corresponde apenas ao valor de X, esquecendo de somar Y."
+        },
+        {
+          "letter": "D",
+          "text": "10",
+          "distractorAnalysis": "Incorreta: erro aritmético ao calcular X = 8 ou Y = 1."
+        },
+        {
+          "letter": "E",
+          "text": "13",
+          "distractorAnalysis": "Incorreta: soma X = 9 com Y = 4 (repetindo o último termo par)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "X = 9, Y = 2 ⇒ X + Y = 11."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-076",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 76,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A soma dos 20 primeiros números naturais ímpares positivos (1 + 3 + 5 + ... + 39) é exatamente igual a:",
+      "objectiveExplanation": "Trata-se de uma PA com a₁ = 1, a₂₀ = 39 e n = 20. Pela fórmula da soma: S₂₀ = (1 + 39) × 20 ÷ 2 = 40 × 10 = 400. Note também a propriedade clássica: a soma dos n primeiros ímpares positivos é sempre n² = 20² = 400.",
+      "deepExplanation": "A identidade 1 + 3 + 5 + ... + (2n − 1) = n² é muito útil em concursos FCC e IBFC para economizar tempo em somas de PA.",
+      "conceptualFoundation": "Soma dos n primeiros termos de uma PA e identidade dos ímpares consecutivos: Sₙ = n².",
+      "resolutionStrategy": "1) Aplique S₂₀ = (1 + 39) × 20 ÷ 2. 2) Simplifique: 40 × 10 = 400 (ou diretamente 20² = 400).",
+      "trapAnalysis": "Esquecer de dividir por 2 gera 800; confundir com a soma de 1 até 20 gera 210.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "210",
+          "distractorAnalysis": "Incorreta: corresponde à soma de 1 a 20 (20×21/2), não dos 20 primeiros ímpares."
+        },
+        {
+          "letter": "B",
+          "text": "380",
+          "distractorAnalysis": "Incorreta: equivale à soma de 20×19 (os 19 primeiros ímpares somam 361)."
+        },
+        {
+          "letter": "C",
+          "text": "420",
+          "distractorAnalysis": "Incorreta: corresponde à soma dos 20 primeiros pares positivos (2 + 4 + ... + 40 = 20×21)."
+        },
+        {
+          "letter": "D",
+          "text": "400",
+          "distractorAnalysis": "Correta: (1 + 39) × 20 ÷ 2 = 400 (ou 20² = 400)."
+        },
+        {
+          "letter": "E",
+          "text": "800",
+          "distractorAnalysis": "Incorreta: esquece de dividir por 2 na fórmula da soma da PA."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "S₂₀ = (1 + 39)×20/2 = 400."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-077",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 77,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O valor da soma infinita da progressão geométrica decrescente 16 + 8 + 4 + 2 + 1 + 1/2 + ... é igual a:",
+      "objectiveExplanation": "Na PG infinita convergente com a₁ = 16 e razão q = 1/2 (|q| < 1), a soma é S∞ = a₁ / (1 − q) = 16 / (1 − 1/2) = 16 / (1/2) = 32.",
+      "deepExplanation": "A cada passo somado, adiciona-se exatamente metade da distância restante até o limite 32 (16 → 24 → 28 → 30 → 31 → 31,5 → ...).",
+      "conceptualFoundation": "Soma da PG infinita convergente (|q| < 1): S∞ = a₁ / (1 − q).",
+      "resolutionStrategy": "1) Identifique a₁ = 16 e q = 8/16 = 1/2. 2) Calcule 1 − q = 1/2. 3) Divida: 16 ÷ (1/2) = 16 × 2 = 32.",
+      "trapAnalysis": "Somar apenas os primeiros termos inteiros (31) ou dividir 16 por 2 (8) são distratores frequentes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "32",
+          "distractorAnalysis": "Correta: 16 / (1 − 1/2) = 32."
+        },
+        {
+          "letter": "B",
+          "text": "31",
+          "distractorAnalysis": "Incorreta: soma apenas os cinco primeiros termos inteiros (16+8+4+2+1), ignorando as frações infinitas."
+        },
+        {
+          "letter": "C",
+          "text": "30",
+          "distractorAnalysis": "Incorreta: soma apenas os quatro primeiros termos (16+8+4+2)."
+        },
+        {
+          "letter": "D",
+          "text": "24",
+          "distractorAnalysis": "Incorreta: calcula 16 / (1 + 1/2) errado ou soma apenas os dois primeiros termos."
+        },
+        {
+          "letter": "E",
+          "text": "64",
+          "distractorAnalysis": "Incorreta: dobra o resultado real ao dividir por 1/4 em vez de 1/2."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "S∞ = 16 / (1 − 1/2) = 32."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-078",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 78,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O custo operacional C(x) de determinado serviço varia linearmente com o número x de horas de uso, isto é, C(x) = ax + b. Sabendo que para 2 horas o custo é 11 e para 5 horas o custo é 23, o valor de C(8) será:",
+      "objectiveExplanation": "A taxa de variação é a = (23 − 11) ÷ (5 − 2) = 12 ÷ 3 = 4. Como de x = 5 até x = 8 há um acréscimo de 3 horas, C(8) = 23 + 3 × 4 = 35.",
+      "deepExplanation": "Resolvendo por função explícita: 4(2) + b = 11 ⇒ b = 3. Logo, C(x) = 4x + 3. Para x = 8: C(8) = 32 + 3 = 35.",
+      "conceptualFoundation": "Função afim (linear): coeficiente angular a = Δy / Δx.",
+      "resolutionStrategy": "1) Calcule a inclinação: (23 − 11) ÷ (5 − 2) = 4. 2) Avance +3 horas a partir de C(5): 23 + 3×4 = 35.",
+      "trapAnalysis": "Fazer regra de três direta sobre C(5) (23 × 8/5 = 36,8) ignora o custo fixo b = 3.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "32",
+          "distractorAnalysis": "Incorreta: calcula apenas 4 × 8, esquecendo de somar o custo fixo b = 3."
+        },
+        {
+          "letter": "B",
+          "text": "34",
+          "distractorAnalysis": "Incorreta: soma C(2) + C(5) diretamente (11 + 23 = 34), ignorando que b é contado duas vezes."
+        },
+        {
+          "letter": "C",
+          "text": "35",
+          "distractorAnalysis": "Correta: C(x) = 4x + 3 ⇒ C(8) = 4(8) + 3 = 35."
+        },
+        {
+          "letter": "D",
+          "text": "36",
+          "distractorAnalysis": "Incorreta: erro ao determinar o coeficiente angular a."
+        },
+        {
+          "letter": "E",
+          "text": "37",
+          "distractorAnalysis": "Incorreta: acrescenta 14 em vez de 12 ao passar de x = 5 para x = 8."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "a = 4, b = 3 ⇒ C(8) = 35."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-079",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 79,
+      "questionType": "logica_sequencial",
+      "commandType": "complete",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 90,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Observe a sequência numérica: 1, 2, 6, 24, 120, ___. O próximo número que preserva a lógica de formação dessa sequência é:",
+      "objectiveExplanation": "A sequência corresponde aos fatoriais dos inteiros positivos: 1! = 1, 2! = 2, 3! = 6, 4! = 24, 5! = 120. Portanto, o próximo termo é 6! = 120 × 6 = 720.",
+      "deepExplanation": "Também pode ser enxergada pela regra multiplicativa crescente: ×2, ×3, ×4, ×5, logo o próximo passo é ×6 (120 × 6 = 720).",
+      "conceptualFoundation": "Sequência dos fatoriais: aₙ = n! = n·(n − 1)!.",
+      "resolutionStrategy": "1) Verifique a razão entre termos vizinhos: 2/1=2, 6/2=3, 24/6=4, 120/24=5. 2) Próximo multiplicador: 6. 3) Calcule 120 × 6 = 720.",
+      "trapAnalysis": "Repetir o multiplicador ×5 (600) ou pular para ×7 (840) são erros comuns.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "240",
+          "distractorAnalysis": "Incorreta: apenas dobra 120 (×2)."
+        },
+        {
+          "letter": "B",
+          "text": "720",
+          "distractorAnalysis": "Correta: 120 × 6 = 720 (6!)."
+        },
+        {
+          "letter": "C",
+          "text": "600",
+          "distractorAnalysis": "Incorreta: repete o multiplicador anterior (120 × 5 = 600)."
+        },
+        {
+          "letter": "D",
+          "text": "480",
+          "distractorAnalysis": "Incorreta: multiplica 120 por 4 em vez de 6."
+        },
+        {
+          "letter": "E",
+          "text": "840",
+          "distractorAnalysis": "Incorreta: multiplica 120 por 7, pulando o fator 6."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "6! = 120 × 6 = 720."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-080",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 80,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Hoje, um oficial tem exatamente o dobro da idade de seu filho. Daqui a 15 anos, a soma das idades dos dois será igual a 90 anos. A idade atual do filho é:",
+      "objectiveExplanation": "Seja F a idade atual do filho e P = 2F a do pai. Daqui a 15 anos: (2F + 15) + (F + 15) = 90 ⇒ 3F + 30 = 90 ⇒ 3F = 60 ⇒ F = 20 anos.",
+      "deepExplanation": "Conferência: hoje o filho tem 20 e o pai tem 40. Daqui a 15 anos terão 35 e 55, somando exatamente 90 anos.",
+      "conceptualFoundation": "Equação do 1º grau com deslocamento temporal simultâneo de idades.",
+      "resolutionStrategy": "1) Subtraia 30 anos (15 de cada um) de 90: soma atual = 60 anos. 2) Divida 60 na razão 2:1 (3 partes): 60 ÷ 3 = 20 anos.",
+      "trapAnalysis": "Subtrair apenas 15 (em vez de 30) da soma 90 leva ao distrator 25 anos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "15 anos",
+          "distractorAnalysis": "Incorreta: hoje seriam 15 e 30; em 15 anos somariam 75, não 90."
+        },
+        {
+          "letter": "B",
+          "text": "25 anos",
+          "distractorAnalysis": "Incorreta: subtrai 15 apenas uma vez de 90 (75 ÷ 3 = 25), esquecendo que ambos envelhecem 15 anos."
+        },
+        {
+          "letter": "C",
+          "text": "30 anos",
+          "distractorAnalysis": "Incorreta: divide 90 diretamente por 3, ignorando o acréscimo de 15 anos."
+        },
+        {
+          "letter": "D",
+          "text": "40 anos",
+          "distractorAnalysis": "Incorreta: corresponde à idade atual do pai, não do filho."
+        },
+        {
+          "letter": "E",
+          "text": "20 anos",
+          "distractorAnalysis": "Correta: filho = 20, pai = 40; daqui a 15 anos, 35 + 55 = 90."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "3F + 30 = 90 ⇒ F = 20 anos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-081",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 81,
+      "questionType": "conjuntos_venn",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em um grupo de 120 policiais militares, 75 concluíram o curso de tiro tático, 62 concluíram o curso de direção defensiva e 18 não concluíram nenhum dos dois cursos. O número de policiais desse grupo que concluíram AMBOS os cursos é:",
+      "objectiveExplanation": "Os que concluíram pelo menos um curso são 120 − 18 = 102. Pela inclusão-exclusão: |T∩D| = |T| + |D| − |T∪D| = 75 + 62 − 102 = 137 − 102 = 35 policiais.",
+      "deepExplanation": "Montando o Diagrama de Venn: apenas tiro = 75 − 35 = 40; ambos = 35; apenas direção = 62 − 35 = 27; nenhum = 18. Conferindo: 40 + 35 + 27 + 18 = 120.",
+      "conceptualFoundation": "Princípio da Inclusão-Exclusão para dois conjuntos: |A∪B| = |A| + |B| − |A∩B|.",
+      "resolutionStrategy": "1) Desconte quem não fez nenhum: 120 − 18 = 102. 2) Some os dois cursos: 75 + 62 = 137. 3) Subtraia: 137 − 102 = 35.",
+      "trapAnalysis": "Esquecer de descontar os 18 que não fizeram nenhum curso leva diretamente ao distrator 17.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "17",
+          "distractorAnalysis": "Incorreta: calcula 75 + 62 − 120 = 17, esquecendo de descontar os 18 que não fizeram nenhum curso."
+        },
+        {
+          "letter": "B",
+          "text": "35",
+          "distractorAnalysis": "Correta: 75 + 62 − (120 − 18) = 137 − 102 = 35 policiais."
+        },
+        {
+          "letter": "C",
+          "text": "27",
+          "distractorAnalysis": "Incorreta: corresponde aos que fizeram apenas direção defensiva (62 − 35)."
+        },
+        {
+          "letter": "D",
+          "text": "40",
+          "distractorAnalysis": "Incorreta: corresponde aos que fizeram apenas tiro tático (75 − 35)."
+        },
+        {
+          "letter": "E",
+          "text": "53",
+          "distractorAnalysis": "Incorreta: soma 35 + 18 indevidamente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "75 + 62 − (120 − 18) = 35."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-082",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 82,
+      "questionType": "conjuntos_venn",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre 80 candidatos entrevistados, 48 afirmaram revisar Direito Penal, 42 afirmaram revisar Direito Constitucional e 16 afirmaram revisar ambas as disciplinas. O número de candidatos que revisam APENAS UMA dessas duas disciplinas é igual a:",
+      "objectiveExplanation": "Apenas Penal: 48 − 16 = 32. Apenas Constitucional: 42 − 16 = 26. Somando os dois grupos exclusivos: 32 + 26 = 58 candidatos.",
+      "deepExplanation": "Atenção à expressão 'apenas uma': ela exclui a interseção (16). Também é válido fazer |P∪C| − |P∩C| = (48 + 42 − 16) − 16 = 74 − 16 = 58.",
+      "conceptualFoundation": "Diferença simétrica entre dois conjuntos: |A Δ B| = |A| + |B| − 2·|A∩B|.",
+      "resolutionStrategy": "1) Subtraia a interseção de cada conjunto: 48 − 16 = 32 e 42 − 16 = 26. 2) Some os resultados exclusivos: 32 + 26 = 58.",
+      "trapAnalysis": "Marcar a união (74) inclui quem estuda ambas; subtrair 16 uma única vez em vez de duas é a armadilha clássica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "26",
+          "distractorAnalysis": "Incorreta: representa apenas os que revisam exclusivamente Direito Constitucional."
+        },
+        {
+          "letter": "B",
+          "text": "32",
+          "distractorAnalysis": "Incorreta: representa apenas os que revisam exclusivamente Direito Penal."
+        },
+        {
+          "letter": "C",
+          "text": "58",
+          "distractorAnalysis": "Correta: (48 − 16) + (42 − 16) = 32 + 26 = 58 candidatos."
+        },
+        {
+          "letter": "D",
+          "text": "74",
+          "distractorAnalysis": "Incorreta: representa a união (pelo menos uma), incluindo os 16 que estudam ambas."
+        },
+        {
+          "letter": "E",
+          "text": "64",
+          "distractorAnalysis": "Incorreta: subtrai 16 do total de 80 candidatos (80 − 16), ignorando os 6 que não revisam nenhuma."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "(48 − 16) + (42 − 16) = 58."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-083",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 83,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma companhia com 100 militares (60 homens e 40 mulheres), sabe-se que 15 homens e 10 mulheres possuem graduação em Direito. Escolhendo-se ao acaso um militar que POSSUI graduação em Direito, a probabilidade de esse militar ser mulher é:",
+      "objectiveExplanation": "A condição 'possui graduação em Direito' reduz o espaço amostral para apenas 15 + 10 = 25 militares. Dentre esses, 10 são mulheres. Logo, P = 10/25 = 2/5 = 40%.",
+      "deepExplanation": "Na probabilidade condicional, o denominador nunca é o universo total (100), mas sim a cardinalidade do evento condicionante (25).",
+      "conceptualFoundation": "Probabilidade condicional com redução do espaço amostral: P(M|D) = |M∩D| / |D|.",
+      "resolutionStrategy": "1) Restrinja o grupo aos graduados em Direito: 15 + 10 = 25. 2) Identifique casos favoráveis (mulheres graduadas): 10. 3) Calcule: 10 ÷ 25 = 0,40 = 40%.",
+      "trapAnalysis": "Usar 100 (10%) ou 40 (25%) no denominador são os erros clássicos de quem ignora a condição imposta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "40%",
+          "distractorAnalysis": "Correta: 10 mulheres entre os 25 graduados em Direito = 10/25 = 40%."
+        },
+        {
+          "letter": "B",
+          "text": "10%",
+          "distractorAnalysis": "Incorreta: usa o total geral da companhia (10/100) em vez do grupo condicionado (25)."
+        },
+        {
+          "letter": "C",
+          "text": "25%",
+          "distractorAnalysis": "Incorreta: calcula a chance de ser graduada dado que é mulher (10/40), invertendo a condição."
+        },
+        {
+          "letter": "D",
+          "text": "50%",
+          "distractorAnalysis": "Incorreta: supõe divisão igualitária entre homens e mulheres graduados."
+        },
+        {
+          "letter": "E",
+          "text": "60%",
+          "distractorAnalysis": "Incorreta: corresponde à probabilidade complementar (de ser homem entre os graduados em Direito)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "P(M|D) = 10 / (15 + 10) = 10/25 = 40%."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-084",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 84,
+      "questionType": "raciocinio_logico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma caixa opaca contém 8 coletes azuis, 6 coletes verdes e 5 coletes vermelhos. O número MÍNIMO de coletes que devem ser retirados da caixa, aleatoriamente e sem reposição, para se ter CERTEZA absoluta de que foram retirados pelo menos 3 coletes vermelhos é:",
+      "objectiveExplanation": "Aplica-se o Princípio da Casa dos Pombos (pior cenário possível): antes de tirar 3 vermelhos, pode-se esgotar todos os 8 azuis, todos os 6 verdes e ainda tirar 2 vermelhos (8 + 6 + 2 = 16). Na próxima retirada (17ª), obrigatoriamente sairá o 3º colete vermelho.",
+      "deepExplanation": "Em problemas de 'número mínimo para ter certeza', nunca conte com a sorte (que seria 3): imagine sempre o caso mais azarado possível e adicione 1.",
+      "conceptualFoundation": "Princípio da Casa dos Pombos (análise do pior caso possível).",
+      "resolutionStrategy": "1) Retire todas as cores indesejadas: 8 azuis + 6 verdes = 14. 2) Retire quase o limite desejado: 2 vermelhos (total = 16). 3) Some +1 para garantir o 3º vermelho: 17.",
+      "trapAnalysis": "Somar apenas 8 + 6 + 1 = 15 garante apenas 1 vermelho, não 3. Marcar 3 confunde mínimo possível com mínimo garantido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3",
+          "distractorAnalysis": "Incorreta: é o mínimo possível contando com sorte, não com certeza absoluta."
+        },
+        {
+          "letter": "B",
+          "text": "11",
+          "distractorAnalysis": "Incorreta: desconsidera que os 8 azuis e 6 verdes podem sair todos antes do terceiro vermelho."
+        },
+        {
+          "letter": "C",
+          "text": "15",
+          "distractorAnalysis": "Incorreta: garante apenas pelo menos 1 colete vermelho (8 + 6 + 1 = 15), não 3."
+        },
+        {
+          "letter": "D",
+          "text": "17",
+          "distractorAnalysis": "Correta: pior caso 8 + 6 + 2 = 16; mais 1 = 17 coletes garantem 3 vermelhos."
+        },
+        {
+          "letter": "E",
+          "text": "19",
+          "distractorAnalysis": "Incorreta: corresponde ao total de coletes na caixa; não é necessário esvaziar tudo para garantir 3 vermelhos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "8 + 6 + 2 + 1 = 17 coletes."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-085",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 85,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Cinco policiais (Ana, Bruno, Carlos, Dani e Eduardo) devem posicionar-se lado a lado em fila para uma fotografia oficial. Sabendo que Ana e Bruno desejam ficar obrigatoriamente juntos, o número de formas distintas de organizar essa fila é:",
+      "objectiveExplanation": "Tratando o bloco [Ana + Bruno] como uma única unidade, temos 4 elementos para permutar: 4! = 24. Como Ana e Bruno podem trocar de posição entre si dentro do bloco (2! = 2), o total é 24 × 2 = 48 filas.",
+      "deepExplanation": "O método do 'bloco' é a técnica padrão para restrições de adjacência em permutações simples: (n − k + 1)! × k!, onde k é o tamanho do bloco.",
+      "conceptualFoundation": "Permutação com elementos adjacentes (técnica do bloco).",
+      "resolutionStrategy": "1) Agrupe Ana e Bruno em 1 bloco: total de 4 blocos (bloco, C, D, E). 2) Permute os blocos: 4! = 24. 3) Permute internamente Ana e Bruno: 2! = 2. 4) Multiplique: 24 × 2 = 48.",
+      "trapAnalysis": "Esquecer de multiplicar por 2! (permutação interna do par) leva diretamente ao distrator 24.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "12",
+          "distractorAnalysis": "Incorreta: corresponde a 3! × 2, como se restassem apenas 3 blocos em vez de 4."
+        },
+        {
+          "letter": "B",
+          "text": "24",
+          "distractorAnalysis": "Incorreta: calcula 4! mas esquece de multiplicar por 2! (inversão entre Ana e Bruno)."
+        },
+        {
+          "letter": "C",
+          "text": "72",
+          "distractorAnalysis": "Incorreta: corresponde a subtrair 48 de 120 (as filas em que ficam separados, não juntos)."
+        },
+        {
+          "letter": "D",
+          "text": "120",
+          "distractorAnalysis": "Incorreta: é o total sem nenhuma restrição (5! = 120)."
+        },
+        {
+          "letter": "E",
+          "text": "48",
+          "distractorAnalysis": "Correta: 4! × 2! = 24 × 2 = 48 filas distintas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "4! × 2! = 48."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-086",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 86,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Estão disponíveis 6 soldados e 4 cabos para compor uma equipe de ronda com exatamente 2 soldados e 2 cabos. O número total de equipes distintas que podem ser formadas é:",
+      "objectiveExplanation": "Como a ordem não altera a equipe, usamos combinações independentes multiplicadas: C(6,2) × C(4,2) = 15 × 6 = 90 equipes.",
+      "deepExplanation": "C(6,2) = (6×5)/2 = 15 maneiras de escolher os soldados; C(4,2) = (4×3)/2 = 6 maneiras de escolher os cabos. Pelo PFC, 15 × 6 = 90.",
+      "conceptualFoundation": "Produto de combinações simples em escolhas por categorias disjuntas.",
+      "resolutionStrategy": "1) Escolha os soldados: C(6,2) = 15. 2) Escolha os cabos: C(4,2) = 6. 3) Multiplique: 15 × 6 = 90.",
+      "trapAnalysis": "Somar 15 + 6 = 21 ou usar arranjos (30 × 12 = 360) são os dois erros mais comuns.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "21",
+          "distractorAnalysis": "Incorreta: soma C(6,2) + C(4,2) em vez de multiplicar as escolhas."
+        },
+        {
+          "letter": "B",
+          "text": "45",
+          "distractorAnalysis": "Incorreta: divide o resultado correto por 2 indevidamente."
+        },
+        {
+          "letter": "C",
+          "text": "210",
+          "distractorAnalysis": "Incorreta: calcula C(10,4), ignorando a exigência de 2 soldados e 2 cabos."
+        },
+        {
+          "letter": "D",
+          "text": "360",
+          "distractorAnalysis": "Incorreta: usa arranjos A(6,2) × A(4,2) = 30 × 12, quando a ordem dentro da equipe não importa."
+        },
+        {
+          "letter": "E",
+          "text": "90",
+          "distractorAnalysis": "Correta: C(6,2) × C(4,2) = 15 × 6 = 90 equipes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "C(6,2) × C(4,2) = 15 × 6 = 90."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-087",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 87,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 1,
+      "expectedSeconds": 90,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na construção da tabela-verdade completa de uma proposição composta formada por exatamente 4 proposições simples distintas (p, q, r e s), o número total de linhas dessa tabela será igual a:",
+      "objectiveExplanation": "O número de linhas de uma tabela-verdade é dado por 2ⁿ, onde n é a quantidade de proposições simples distintas. Para n = 4, temos 2⁴ = 16 linhas.",
+      "deepExplanation": "Cada proposição simples admite 2 valores lógicos possíveis (V ou F). Pelo Princípio Fundamental da Contagem, 2 × 2 × 2 × 2 = 16 combinações distintas.",
+      "conceptualFoundation": "Cardinalidade da tabela-verdade: L = 2ⁿ.",
+      "resolutionStrategy": "1) Conte as proposições simples distintas: 4. 2) Eleve 2 à quarta potência: 2⁴ = 16.",
+      "trapAnalysis": "Multiplicar 2 × 4 = 8 ou calcular 4² = 16 (por coincidência numérica) esconde o erro conceitual em outros valores de n.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4",
+          "distractorAnalysis": "Incorreta: apenas repete a quantidade de proposições simples."
+        },
+        {
+          "letter": "B",
+          "text": "8",
+          "distractorAnalysis": "Incorreta: corresponde a 2³, válido para apenas 3 proposições simples (ou erro 2 × 4)."
+        },
+        {
+          "letter": "C",
+          "text": "12",
+          "distractorAnalysis": "Incorreta: não corresponde a nenhuma potência de base 2."
+        },
+        {
+          "letter": "D",
+          "text": "16",
+          "distractorAnalysis": "Correta: 2⁴ = 16 combinações distintas de V e F."
+        },
+        {
+          "letter": "E",
+          "text": "32",
+          "distractorAnalysis": "Incorreta: corresponde a 2⁵, válido para 5 proposições simples."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "2⁴ = 16 linhas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-088",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 88,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A negação lógica da proposição \"O policial realizou a ronda e elaborou o relatório\" é corretamente expressa por:",
+      "objectiveExplanation": "Pela Primeira Lei de De Morgan, a negação da conjunção (p ∧ q) é a disjunção das negações (¬p ∨ ¬q): \"O policial não realizou a ronda ou não elaborou o relatório\".",
+      "deepExplanation": "Para negar uma afirmação 'E' (ambas verdadeiras), basta que PELO MENOS UMA seja falsa — por isso troca-se 'E' por 'OU' e negam-se as duas proposições simples.",
+      "conceptualFoundation": "Lei de De Morgan para negação da conjunção: ¬(p ∧ q) ≡ ¬p ∨ ¬q.",
+      "resolutionStrategy": "1) Identifique o conectivo principal: E (∧). 2) Negue cada parte. 3) Troque E por OU.",
+      "trapAnalysis": "Manter o conectivo 'E' (\"não realizou a ronda E não elaborou o relatório\") é a armadilha número 1 em provas FCC e IBFC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O policial não realizou a ronda e não elaborou o relatório.",
+          "distractorAnalysis": "Incorreta: mantém o conectivo 'e'; exige falsidade simultânea de ambas, não sendo a negação completa."
+        },
+        {
+          "letter": "B",
+          "text": "O policial não realizou a ronda ou não elaborou o relatório.",
+          "distractorAnalysis": "Correta: aplica exatamente De Morgan ¬(p ∧ q) ≡ ¬p ∨ ¬q."
+        },
+        {
+          "letter": "C",
+          "text": "O policial realizou a ronda e não elaborou o relatório.",
+          "distractorAnalysis": "Incorreta: abrange apenas um dos três casos de negação, omitindo quando o policial não realizou a ronda."
+        },
+        {
+          "letter": "D",
+          "text": "O policial não realizou a ronda e elaborou o relatório.",
+          "distractorAnalysis": "Incorreta: afirma falsamente uma parte e verdadeira a outra usando 'e'."
+        },
+        {
+          "letter": "E",
+          "text": "Ou o policial não realizou a ronda, ou não elaborou o relatório, mas não ambos.",
+          "distractorAnalysis": "Incorreta: usa disjunção exclusiva (ou...ou), excluindo o caso em que ambas são falsas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "¬(p ∧ q) ≡ ¬p ∨ ¬q (Lei de De Morgan)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-089",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 89,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A negação lógica da proposição condicional \"Se há alerta vermelho, então o efetivo é reforçado\" é:",
+      "objectiveExplanation": "A negação de uma condicional p → q é p ∧ ¬q (regra do MANÉ: MAntém a primeira E NEga a segunda): \"Há alerta vermelho e o efetivo não é reforçado\".",
+      "deepExplanation": "A única linha da tabela-verdade em que p → q é FALSA ocorre quando o antecedente p é VERDADEIRO e o consequente q é FALSO.",
+      "conceptualFoundation": "Negação da implicação lógica: ¬(p → q) ≡ p ∧ ¬q.",
+      "resolutionStrategy": "1) Mantenha a primeira parte: 'Há alerta vermelho'. 2) Troque 'se...então' por 'E'. 3) Negue a segunda parte: 'o efetivo não é reforçado'.",
+      "trapAnalysis": "Negar uma condicional com outra condicional (\"Se não há alerta vermelho, então o efetivo não é reforçado\") é a pegadinha clássica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se não há alerta vermelho, então o efetivo não é reforçado.",
+          "distractorAnalysis": "Incorreta: forma uma nova condicional (inversa), que não nega a original."
+        },
+        {
+          "letter": "B",
+          "text": "Se o efetivo não é reforçado, então não há alerta vermelho.",
+          "distractorAnalysis": "Incorreta: essa é a contrapositiva, logicamente EQUIVALENTE à original (não sua negação)."
+        },
+        {
+          "letter": "C",
+          "text": "Há alerta vermelho e o efetivo não é reforçado.",
+          "distractorAnalysis": "Correta: aplica ¬(p → q) ≡ p ∧ ¬q."
+        },
+        {
+          "letter": "D",
+          "text": "Não há alerta vermelho ou o efetivo é reforçado.",
+          "distractorAnalysis": "Incorreta: essa é uma EQUIVALÊNCIA disjuntiva (¬p ∨ q), não a negação."
+        },
+        {
+          "letter": "E",
+          "text": "Não há alerta vermelho e o efetivo não é reforçado.",
+          "distractorAnalysis": "Incorreta: nega ambas as partes indevidamente; na negação do 'se...então', mantém-se a primeira."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "¬(p → q) ≡ p ∧ ¬q."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-090",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 90,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma proposição logicamente EQUIVALENTE à afirmação \"Se o candidato estuda com disciplina, então é aprovado\" é:",
+      "objectiveExplanation": "A equivalência contrapositiva de p → q é ¬q → ¬p (inverte-se a ordem e negam-se ambas): \"Se o candidato não é aprovado, então não estuda com disciplina\".",
+      "deepExplanation": "Nunca se pode simplesmente inverter (q → p) ou negar sem inverter (¬p → ¬q); apenas inverter E negar simultaneamente preserva a tabela-verdade exata da condicional.",
+      "conceptualFoundation": "Equivalência contrapositiva: (p → q) ≡ (¬q → ¬p).",
+      "resolutionStrategy": "1) Identifique p (estuda com disciplina) e q (é aprovado). 2) Inverta a posição e negue ambas: ¬q → ¬p.",
+      "trapAnalysis": "A recíproca (\"Se é aprovado, então estuda\") e a inversa (\"Se não estuda, então não é aprovado\") são os distratores clássicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se o candidato não é aprovado, então não estuda com disciplina.",
+          "distractorAnalysis": "Correta: contrapositiva exata ¬q → ¬p."
+        },
+        {
+          "letter": "B",
+          "text": "Se o candidato é aprovado, então estuda com disciplina.",
+          "distractorAnalysis": "Incorreta: recíproca (q → p), não equivalente à original."
+        },
+        {
+          "letter": "C",
+          "text": "Se o candidato não estuda com disciplina, então não é aprovado.",
+          "distractorAnalysis": "Incorreta: inversa (¬p → ¬q), não equivalente à original."
+        },
+        {
+          "letter": "D",
+          "text": "O candidato estuda com disciplina e não é aprovado.",
+          "distractorAnalysis": "Incorreta: representa a NEGAÇÃO da condicional, não sua equivalência."
+        },
+        {
+          "letter": "E",
+          "text": "O candidato estuda com disciplina ou é aprovado.",
+          "distractorAnalysis": "Incorreta: faltou negar a primeira proposição na equivalência disjuntiva (seria ¬p ∨ q)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "(p → q) ≡ (¬q → ¬p)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-091",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 91,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta uma proposição logicamente EQUIVALENTE a \"Se a viatura está sem combustível, então a ronda é interrompida\".",
+      "objectiveExplanation": "Pela equivalência disjuntiva da condicional (regra do NEYMA: NEga a primeira OU MAntém a segunda), p → q ≡ ¬p ∨ q: \"A viatura não está sem combustível ou a ronda é interrompida\" (ou \"está com combustível ou...\").",
+      "deepExplanation": "A tabela-verdade de ¬p ∨ q é falsa unicamente quando ¬p é F (p = V) e q é F — exatamente o mesmo caso único de falsidade da condicional p → q.",
+      "conceptualFoundation": "Equivalência disjuntiva da condicional: (p → q) ≡ (¬p ∨ q).",
+      "resolutionStrategy": "1) Negue a 1ª parte: 'A viatura não está sem combustível' (ou seja, está abastecida/com combustível). 2) Troque 'se...então' por 'OU'. 3) Mantenha a 2ª parte.",
+      "trapAnalysis": "Trocar 'ou' por 'e' ou esquecer de negar a primeira parte são os erros mais cobrados pela FCC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A viatura está com combustível ou a ronda é interrompida.",
+          "distractorAnalysis": "Correta: ¬p ∨ q, com ¬('está sem combustível') = 'está com combustível'."
+        },
+        {
+          "letter": "B",
+          "text": "A viatura está sem combustível ou a ronda não é interrompida.",
+          "distractorAnalysis": "Incorreta: mantém p e nega q (p ∨ ¬q), que equivale a q → p."
+        },
+        {
+          "letter": "C",
+          "text": "A viatura está com combustível e a ronda é interrompida.",
+          "distractorAnalysis": "Incorreta: usa conjunção 'e' em vez de disjunção 'ou'."
+        },
+        {
+          "letter": "D",
+          "text": "A viatura está sem combustível e a ronda não é interrompida.",
+          "distractorAnalysis": "Incorreta: representa a NEGAÇÃO da proposição original (p ∧ ¬q)."
+        },
+        {
+          "letter": "E",
+          "text": "Se a ronda é interrompida, então a viatura está sem combustível.",
+          "distractorAnalysis": "Incorreta: recíproca (q → p), que não preserva equivalência lógica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "(p → q) ≡ (¬p ∨ q)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-092",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 92,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 90,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A negação lógica da proposição \"Chove em Salvador ou faz frio em Vitória da Conquista\" é:",
+      "objectiveExplanation": "Pela Segunda Lei de De Morgan, ¬(p ∨ q) ≡ ¬p ∧ ¬q. Logo: \"Não chove em Salvador e não faz frio em Vitória da Conquista\".",
+      "deepExplanation": "Para que uma disjunção inclusiva ('ou') seja falsa, é indispensável que AMBAS as proposições simples sejam simultaneamente falsas.",
+      "conceptualFoundation": "Lei de De Morgan para negação da disjunção: ¬(p ∨ q) ≡ ¬p ∧ ¬q.",
+      "resolutionStrategy": "1) Negue as duas frases simples. 2) Substitua o conectivo 'ou' por 'e'.",
+      "trapAnalysis": "Manter o conectivo 'ou' invalida completamente a negação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Não chove em Salvador ou não faz frio em Vitória da Conquista.",
+          "distractorAnalysis": "Incorreta: mantém o conectivo 'ou'; não exige a falsidade simultânea das duas afirmações."
+        },
+        {
+          "letter": "B",
+          "text": "Chove em Salvador e não faz frio em Vitória da Conquista.",
+          "distractorAnalysis": "Incorreta: nega apenas a segunda proposição simples."
+        },
+        {
+          "letter": "C",
+          "text": "Não chove em Salvador e faz frio em Vitória da Conquista.",
+          "distractorAnalysis": "Incorreta: nega apenas a primeira proposição simples."
+        },
+        {
+          "letter": "D",
+          "text": "Se não chove em Salvador, então não faz frio em Vitória da Conquista.",
+          "distractorAnalysis": "Incorreta: gera condicional que não é negação de disjunção."
+        },
+        {
+          "letter": "E",
+          "text": "Não chove em Salvador e não faz frio em Vitória da Conquista.",
+          "distractorAnalysis": "Correta: aplica ¬(p ∨ q) ≡ ¬p ∧ ¬q."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "¬(p ∨ q) ≡ ¬p ∧ ¬q."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-093",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 93,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A negação lógica da proposição categórica \"Todo policial militar é pontual\" é:",
+      "objectiveExplanation": "A negação do quantificador universal 'TODO A é B' é o particular negativo 'ALGUM A não é B' (ou 'Pelo menos um A não é B'): \"Algum policial militar não é pontual\".",
+      "deepExplanation": "Para derrubar uma regra universal ('todos são'), não é necessário que nenhum seja — basta encontrar um único contraexemplo que não cumpra a propriedade.",
+      "conceptualFoundation": "Negação de quantificador universal: ¬(∀x, P(x)) ≡ ∃x, ¬P(x).",
+      "resolutionStrategy": "1) Substitua 'Todo' por 'Algum / Existe / Pelo menos um'. 2) Negue o predicado: 'não é pontual'.",
+      "trapAnalysis": "A armadilha mais clássica de toda a lógica de concursos é negar 'Todo A é B' com 'Nenhum A é B' (que é apenas contrária, não contraditória!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nenhum policial militar é pontual.",
+          "distractorAnalysis": "Incorreta: armadilha clássica; é proposição contrária, podendo ambas serem falsas se alguns forem pontuais e outros não."
+        },
+        {
+          "letter": "B",
+          "text": "Todo policial militar não é pontual.",
+          "distractorAnalysis": "Incorreta: equivale semanticamente a 'Nenhum policial militar é pontual'."
+        },
+        {
+          "letter": "C",
+          "text": "Algum policial militar é pontual.",
+          "distractorAnalysis": "Incorreta: não nega a afirmação universal (pelo contrário, pode ser verdadeira junto com ela)."
+        },
+        {
+          "letter": "D",
+          "text": "Algum policial militar não é pontual.",
+          "distractorAnalysis": "Correta: um único contraexemplo basta para negar a proposição universal."
+        },
+        {
+          "letter": "E",
+          "text": "Somente policiais militares são pontuais.",
+          "distractorAnalysis": "Incorreta: altera o sentido lógico sem negar a inclusão dos policiais entre os pontuais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "¬(∀x P(x)) ≡ ∃x ¬P(x)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-094",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 94,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A negação lógica da proposição \"Existe alguma viatura sem rádio comunicador\" é corretamente dada por:",
+      "objectiveExplanation": "A negação de 'EXISTE algum A que é B' é 'NENHUM A é B', ou equivalentemente 'TODO A não é B': \"Todas as viaturas possuem rádio comunicador\".",
+      "deepExplanation": "Em símbolos: ¬(∃x ¬R(x)) ≡ ∀x R(x). Se não existe nenhuma viatura sem rádio, então todas elas possuem rádio.",
+      "conceptualFoundation": "Negação de quantificador existencial: ¬(∃x, ¬P(x)) ≡ ∀x, P(x).",
+      "resolutionStrategy": "1) Negue 'Existe alguma' para 'Nenhuma' (ou 'Todas'). 2) Negue 'sem rádio' para 'com rádio/possuem rádio'.",
+      "trapAnalysis": "Trocar 'sem' por 'com' mantendo 'existe alguma' cria duas frases que podem ser simultaneamente verdadeiras.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Existe alguma viatura com rádio comunicador.",
+          "distractorAnalysis": "Incorreta: compatível com a original (uma frota pode ter viaturas com e sem rádio ao mesmo tempo)."
+        },
+        {
+          "letter": "B",
+          "text": "Nenhuma viatura possui rádio comunicador.",
+          "distractorAnalysis": "Incorreta: afirma o oposto extremo, podendo ambas serem falsas."
+        },
+        {
+          "letter": "C",
+          "text": "Todas as viaturas possuem rádio comunicador.",
+          "distractorAnalysis": "Correta: negar que existe ao menos uma sem rádio equivale a afirmar que todas possuem rádio."
+        },
+        {
+          "letter": "D",
+          "text": "Nem toda viatura possui rádio comunicador.",
+          "distractorAnalysis": "Incorreta: equivale semanticamente à própria proposição original."
+        },
+        {
+          "letter": "E",
+          "text": "A maioria das viaturas possui rádio comunicador.",
+          "distractorAnalysis": "Incorreta: ainda admite a existência de viaturas sem rádio."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "¬(∃x ¬R(x)) ≡ ∀x R(x)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-095",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 95,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere duas proposições simples quaisquer p e q. Dentre as proposições compostas abaixo, a ÚNICA que constitui uma TAUTOLOGIA (verdadeira em todas as linhas da tabela-verdade) é:",
+      "objectiveExplanation": "Na fórmula (p → q) ∨ p, reescrevemos p → q como (¬p ∨ q). Assim: (¬p ∨ q) ∨ p = (¬p ∨ p) ∨ q = V ∨ q = V, sempre verdadeira independentemente dos valores de p e q.",
+      "deepExplanation": "Teste rápido: se p = V, a disjunção com p já é V; se p = F, o antecedente da condicional p → q é F, tornando (p → q) verdadeira (V), e logo a disjunção é V.",
+      "conceptualFoundation": "Classificação de fórmulas proposicionais: tautologia, contradição e contingência.",
+      "resolutionStrategy": "1) Teste as alternativas usando equivalência (p → q ≡ ¬p ∨ q). 2) Verifique se alguma linha gera F. 3) Em (p → q) ∨ p, (¬p ∨ p) garante V em todas as linhas.",
+      "trapAnalysis": "A banca mistura uma contradição (p ∧ ¬p) com contingências parecidas para confundir quem não testa as 4 combinações V/F.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "p ∧ ¬p",
+          "distractorAnalysis": "Incorreta: é uma CONTRADIÇÃO (sempre falsa)."
+        },
+        {
+          "letter": "B",
+          "text": "(p → q) ∨ p",
+          "distractorAnalysis": "Correta: equivale a (¬p ∨ q) ∨ p ≡ V ∨ q ≡ V em todas as 4 linhas."
+        },
+        {
+          "letter": "C",
+          "text": "(p → q) ∧ p",
+          "distractorAnalysis": "Incorreta: é uma contingência (se p = F, resulta em F)."
+        },
+        {
+          "letter": "D",
+          "text": "(p ∨ q) ∧ ¬p",
+          "distractorAnalysis": "Incorreta: é uma contingência (se p = V, resulta em F)."
+        },
+        {
+          "letter": "E",
+          "text": "p ↔ q",
+          "distractorAnalysis": "Incorreta: é uma contingência (quando p ≠ q, resulta em F)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "(p → q) ∨ p ≡ ¬p ∨ q ∨ p ≡ V (tautologia)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-096",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 96,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sabendo que a proposição simples p é FALSA (F) e a proposição simples q é VERDADEIRA (V), o valor lógico da proposição composta (¬p ∧ q) → (p ∨ ¬q) é:",
+      "objectiveExplanation": "Antecedente: ¬p = V e q = V, logo (V ∧ V) = V. Consequente: p = F e ¬q = F, logo (F ∨ F) = F. A condicional final fica V → F, que é FALSA (F).",
+      "deepExplanation": "A única situação em que a implicação (→) resulta em FALSO é exatamente a combinação 'Vera Fischer' (V → F = F).",
+      "conceptualFoundation": "Avaliação direta de tabelas-verdade para conectivos ¬, ∧, ∨ e →.",
+      "resolutionStrategy": "1) Substitua: ¬p = V, q = V, p = F, ¬q = F. 2) Esquerda: V ∧ V = V. 3) Direita: F ∨ F = F. 4) Implicação: V → F = F.",
+      "trapAnalysis": "Errar a negação de um dos termos ou achar que F ∨ F é V inverte o resultado para Verdadeiro.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Verdadeiro, pois p é falsa.",
+          "distractorAnalysis": "Incorreta: p aparece negada no antecedente, tornando o antecedente verdadeiro."
+        },
+        {
+          "letter": "B",
+          "text": "Verdadeiro, pois q é verdadeira.",
+          "distractorAnalysis": "Incorreta: q aparece negada no consequente, tornando o consequente falso."
+        },
+        {
+          "letter": "C",
+          "text": "Falso, pois resulta na condicional V → F.",
+          "distractorAnalysis": "Correta: (V ∧ V) → (F ∨ F) ≡ V → F ≡ F."
+        },
+        {
+          "letter": "D",
+          "text": "Falso, pois resulta na condicional F → V.",
+          "distractorAnalysis": "Incorreta: a condicional F → V tem valor lógico Verdadeiro, não Falso."
+        },
+        {
+          "letter": "E",
+          "text": "Indeterminado, pois faltam os valores de r e s.",
+          "distractorAnalysis": "Incorreta: a fórmula depende exclusivamente de p e q, cujos valores foram fornecidos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "(V ∧ V) → (F ∨ F) = V → F = F."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-097",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 97,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere verdadeiras as três premissas a seguir:\nI. Se há ocorrência grave, então o oficial é acionado.\nII. Se o oficial é acionado, então o relatório especial é emitido.\nIII. O relatório especial NÃO foi emitido.\nCom base exclusivamente nessas premissas, conclui-se logicamente que:",
+      "objectiveExplanation": "Por Modus Tollens encadeado (partindo da premissa simples III): como o relatório especial não foi emitido, por II o oficial não foi acionado; e por I, não houve ocorrência grave.",
+      "deepExplanation": "Em cadeias condicionais verdadeiras com consequente falso, a falsidade 'volta de trás para frente': ¬C → ¬B → ¬A.",
+      "conceptualFoundation": "Argumentação lógica dedutiva — Regra do Modus Tollens.",
+      "resolutionStrategy": "1) Comece pela premissa simples (III): C = F. 2) Em II (B → F) ser V, exige B = F. 3) Em I (A → F) ser V, exige A = F.",
+      "trapAnalysis": "Concluir apenas sobre o oficial ignorando a ocorrência grave ou afirmar o oposto da premissa são os distratores clássicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Houve ocorrência grave, mas o oficial não foi acionado.",
+          "distractorAnalysis": "Incorreta: violaria diretamente a premissa I (V → F = F)."
+        },
+        {
+          "letter": "B",
+          "text": "Não houve ocorrência grave e o oficial não foi acionado.",
+          "distractorAnalysis": "Correta: Modus Tollens em cadeia garante ¬B e ¬A."
+        },
+        {
+          "letter": "C",
+          "text": "O oficial foi acionado, porém não emitiu o relatório especial.",
+          "distractorAnalysis": "Incorreta: violaria diretamente a premissa II (V → F = F)."
+        },
+        {
+          "letter": "D",
+          "text": "Não é possível concluir nada sobre a ocorrência grave.",
+          "distractorAnalysis": "Incorreta: a premissa I combinada com ¬B obriga ¬A."
+        },
+        {
+          "letter": "E",
+          "text": "Houve ocorrência grave e o relatório especial foi emitido.",
+          "distractorAnalysis": "Incorreta: contradiz diretamente a premissa III."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "¬C ⇒ ¬B (II) ⇒ ¬A (I)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-098",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 98,
+      "questionType": "raciocinio_logico",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Três suspeitos (Alfa, Beta e Gama) foram ouvidos sobre o extravio de um objeto, sendo certo que APENAS UM deles é o culpado e que EXATAMENTE UM dos três disse a verdade:\n• Alfa afirmou: \"Beta não é o culpado.\"\n• Beta afirmou: \"Gama é o culpado.\"\n• Gama afirmou: \"Eu sou o culpado.\"\nCom base nessas informações, o único culpado é:",
+      "objectiveExplanation": "Testando cada hipótese:\n• Se Alfa for o culpado: Alfa (V), Beta (F), Gama (F) → exatamente 1 verdade!\n• Se Beta for o culpado: Alfa (F), Beta (F), Gama (F) → 0 verdades.\n• Se Gama for o culpado: Alfa (V), Beta (V), Gama (V) → 3 verdades.\nPortanto, Alfa é o único culpado (e foi quem disse a verdade).",
+      "deepExplanation": "Observe que Beta e Gama fazem afirmações equivalentes (ambos dizem que Gama é o culpado). Logo, ou ambos falam a verdade ou ambos mentem! Como há apenas 1 verdade no total, ambos necessariamente mentem — logo Gama não é culpado e Alfa fala a verdade.",
+      "conceptualFoundation": "Resolução de enigmas de verdades e mentiras por teste exaustivo de hipóteses / equivalência.",
+      "resolutionStrategy": "1) Note que Beta e Gama dizem a mesma coisa (Gama culpado). 2) Como só há 1 verdade, nenhum dos dois pode ser verdadeiro (senão seriam 2 verdades). 3) Logo, Alfa é verdadeiro e Gama é inocente. 4) Como Beta é falso e Alfa diz que Beta é inocente, sobra Alfa como culpado.",
+      "trapAnalysis": "Descartar Alfa como culpado apenas por ter dito a verdade é um viés psicológico comum — o enunciado não proíbe o culpado de dizer a verdade!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Alfa",
+          "distractorAnalysis": "Correta: é a única hipótese que produz exatamente 1 declaração verdadeira (a do próprio Alfa)."
+        },
+        {
+          "letter": "B",
+          "text": "Beta",
+          "distractorAnalysis": "Incorreta: se Beta fosse o culpado, todas as três declarações seriam falsas (0 verdades)."
+        },
+        {
+          "letter": "C",
+          "text": "Gama",
+          "distractorAnalysis": "Incorreta: se Gama fosse o culpado, todas as três declarações seriam verdadeiras (3 verdades)."
+        },
+        {
+          "letter": "D",
+          "text": "Alfa e Beta em conjunto.",
+          "distractorAnalysis": "Incorreta: contradiz a premissa explícita de que apenas um é culpado."
+        },
+        {
+          "letter": "E",
+          "text": "Não há dados suficientes para determinar o culpado.",
+          "distractorAnalysis": "Incorreta: o problema possui solução lógica única (Alfa)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente 'Alfa culpado' gera exatamente 1 afirmação verdadeira."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-099",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 99,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A negação lógica da proposição bicondicional \"O efetivo sai em operação se, e somente se, o tempo estiver firme\" equivale logicamente à proposição:",
+      "objectiveExplanation": "A bicondicional (p ↔ q) é verdadeira quando p e q têm o mesmo valor lógico. Logo, sua negação ¬(p ↔ q) é verdadeira quando p e q têm valores lógicos OPOSTOS, o que corresponde exatamente à disjunção exclusiva (p ⊻ q): \"Ou o efetivo sai em operação, ou o tempo está firme (mas não ambos)\".",
+      "deepExplanation": "Conferência por tabela-verdade: se (p,q) = (V,V) ou (F,F), então p ↔ q = V e p ⊻ q = F. Se (p,q) = (V,F) ou (F,V), então p ↔ q = F e p ⊻ q = V.",
+      "conceptualFoundation": "Negação da bicondicional: ¬(p ↔ q) ≡ (p ⊻ q).",
+      "resolutionStrategy": "1) Reconheça o conectivo 'se, e somente se' (↔). 2) Sua negação ocorre quando as partes divergem. 3) Expresse por 'ou...ou' exclusivo.",
+      "trapAnalysis": "Confundir 'ou...ou' (exclusivo) com 'ou' simples (inclusivo) ou com 'e' leva aos distratores mais comuns.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O efetivo não sai em operação se, e somente se, o tempo não estiver firme.",
+          "distractorAnalysis": "Incorreta: ¬p ↔ ¬q é EQUIVALENTE a p ↔ q, e não sua negação."
+        },
+        {
+          "letter": "B",
+          "text": "O efetivo não sai em operação e o tempo não está firme.",
+          "distractorAnalysis": "Incorreta: nessa situação ambos são falsos, tornando a bicondicional original VERDADEIRA."
+        },
+        {
+          "letter": "C",
+          "text": "O efetivo sai em operação ou o tempo está firme.",
+          "distractorAnalysis": "Incorreta: disjunção inclusiva; quando ambos são verdadeiros, p ↔ q também é verdadeira."
+        },
+        {
+          "letter": "D",
+          "text": "Se o efetivo sai em operação, então o tempo não está firme.",
+          "distractorAnalysis": "Incorreta: é verdadeira quando ambos são falsos, momento em que a bicondicional original também é verdadeira."
+        },
+        {
+          "letter": "E",
+          "text": "Ou o efetivo sai em operação, ou o tempo está firme, mas não ambos.",
+          "distractorAnalysis": "Correta: ¬(p ↔ q) ≡ (p ⊻ q), a disjunção exclusiva."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "¬(p ↔ q) ≡ p ⊻ q."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-100",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 100,
+      "questionType": "logica_proposicional",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere as duas premissas a seguir como verdadeiras:\n• Premissa 1: Todo soldado aprovado no TAF está apto para o estágio.\n• Premissa 2: Alguns candidatos da turma X são soldados aprovados no TAF.\nA partir exclusivamente dessas premissas, é logicamente NECESSÁRIO concluir que:",
+      "objectiveExplanation": "Pela Premissa 1, o conjunto dos soldados aprovados no TAF (A) está contido no conjunto dos aptos para o estágio (B): A ⊆ B. Pela Premissa 2, existe pelo menos um candidato da turma X dentro de A. Logo, esse mesmo candidato está obrigatoriamente dentro de B: \"Alguns candidatos da turma X estão aptos para o estágio\".",
+      "deepExplanation": "Em silogismos categóricos (diagramas lógicos), não se pode extrapolar além da interseção garantida: nada impede que outros candidatos de X não sejam de A, nem que existam pessoas em B fora de X.",
+      "conceptualFoundation": "Silogismo categórico e diagramas de Euler-Venn (inclusão e interseção não vazia).",
+      "resolutionStrategy": "1) Desenhe o círculo A (aprovados no TAF) inteiro dentro de B (aptos ao estágio). 2) Marque um ponto X dentro de A. 3) Veja que o ponto X caiu inevitavelmente dentro de B.",
+      "trapAnalysis": "Generalizar 'Alguns' para 'Todos' ou inferir 'Nenhum' são as duas maiores armadilhas da banca IBFC/FCC em diagramas lógicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Todos os candidatos da turma X estão aptos para o estágio.",
+          "distractorAnalysis": "Incorreta: generaliza indevidamente a premissa particular 'Alguns' para 'Todos'."
+        },
+        {
+          "letter": "B",
+          "text": "Todos os aptos para o estágio são candidatos da turma X.",
+          "distractorAnalysis": "Incorreta: inverte a relação de inclusão sem fundamento nas premissas."
+        },
+        {
+          "letter": "C",
+          "text": "Alguns candidatos da turma X não estão aptos para o estágio.",
+          "distractorAnalysis": "Incorreta: as premissas não proíbem que todos os candidatos da turma X estejam aptos."
+        },
+        {
+          "letter": "D",
+          "text": "Alguns candidatos da turma X estão aptos para o estágio.",
+          "distractorAnalysis": "Correta: A ⊆ B e X ∩ A ≠ ∅ garantem necessariamente X ∩ B ≠ ∅."
+        },
+        {
+          "letter": "E",
+          "text": "Nenhum soldado apto para o estágio está fora da turma X.",
+          "distractorAnalysis": "Incorreta: extrapola indevidamente sobre elementos fora da turma X."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A ⊆ B e X ∩ A ≠ ∅ ⇒ X ∩ B ≠ ∅."
+      }
+    }
+  ]
+}

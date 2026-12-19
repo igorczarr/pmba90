@@ -1,0 +1,2263 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Língua Portuguesa)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-PORT-136",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 136,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o acento indicativo de crase está empregado CORRETAMENTE em locução feminina de valor adverbial, prepositivo ou conjuntivo.",
+      "objectiveExplanation": "Na alternativa B, a locução conjuntiva proporcional \"à medida que\" recebe obrigatoriamente o acento grave, por ter núcleo substantivo feminino.",
+      "deepExplanation": "As locuções adverbiais (\"à noite\", \"à tarde\", \"às vezes\", \"às pressas\"), prepositivas (\"à frente de\", \"à procura de\", \"à custa de\") e conjuntivas (\"à medida que\", \"à proporção que\") constituídas por palavra feminina exigem, via de regra, o acento indicativo de crase. Atenção: não se confunde \"à medida que\" (proporção, com crase) com \"na medida em que\" (causa, sem crase).",
+      "conceptualFoundation": "Crase obrigatória em locuções femininas adverbiais, prepositivas e conjuntivas (\"à medida que\", \"à proporção que\", \"à noite\", \"às vezes\").",
+      "resolutionStrategy": "1. Identifique se a expressão é uma locução fixa iniciada por \"a\" cujo núcleo é palavra feminina. 2. Separe \"à medida que\" (proporcional, com crase) de \"na medida em que\" (causal). 3. Elimine locuções masculinas com crase (\"à prazo\", \"à bordo\").",
+      "trapAnalysis": "A banca costuma trocar \"à medida que\" por \"a medida que\" (sem crase) ou \"à medida em que\" (híbrido errado), além de aplicar crase em expressões com substantivo masculino.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os recrutas permaneceram no pátio durante todo o dia, sendo dispensados apenas a noite.",
+          "distractorAnalysis": "Incorreta. \"À noite\" é locução adverbial feminina de tempo e exige acento grave obrigatório: \"apenas à noite\"."
+        },
+        {
+          "letter": "B",
+          "text": "À medida que o efetivo aumenta, o tempo médio de resposta às chamadas tende a diminuir.",
+          "distractorAnalysis": "Correta. \"À medida que\" é locução conjuntiva proporcional feminina e exige crase obrigatória; \"às chamadas\" também traz crase correta (\"resposta a + as chamadas\")."
+        },
+        {
+          "letter": "C",
+          "text": "As compras dos equipamentos táticos foram parceladas à prazo conforme previsto no contrato.",
+          "distractorAnalysis": "Incorreta. \"Prazo\" é substantivo masculino; é proibida a crase em \"a prazo\"."
+        },
+        {
+          "letter": "D",
+          "text": "A comissão técnica revisou o edital as pressas antes de liberá-lo para publicação oficial.",
+          "distractorAnalysis": "Incorreta. \"Às pressas\" é locução adverbial feminina de modo e exige acento grave: \"às pressas\"."
+        },
+        {
+          "letter": "E",
+          "text": "À proporção em que os relatórios chegam, o comando realiza o mapeamento das ocorrências.",
+          "distractorAnalysis": "Incorreta. Embora a crase em \"À proporção\" esteja correta, a locução conjuntiva proporcional exige \"que\" (\"À proporção que\"), não \"em que\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B a locução conjuntiva proporcional \"À medida que\" está grafada corretamente com acento grave e conjunção \"que\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-137",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 137,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a ausência do acento indicativo de crase está INTEIRAMENTE correta segundo a norma padrão.",
+      "objectiveExplanation": "Na alternativa D, a crase é proibida tanto antes do verbo \"participar\" quanto antes do pronome de tratamento \"Vossa Excelência\" (\"a participar\", \"a Vossa Excelência\").",
+      "deepExplanation": "Casos clássicos de crase proibida cobrados por FCC e IBFC: (1) antes de verbos (\"começou a chover\"); (2) antes de palavras masculinas (\"a pé\", \"a cavalo\", \"a prazo\"); (3) antes de pronomes pessoais (\"a ela\", \"a mim\"), pronomes indefinidos (\"a toda\", \"a qualquer\", \"a cada\") e quase todos os pronomes de tratamento (\"a Vossa Excelência\", \"a Vossa Senhoria\", \"a você\"), excetuando-se apenas \"senhora\", \"senhorita\" e \"dona\" quando especificados ou admitindo artigo.",
+      "conceptualFoundation": "Casos de crase proibida: antes de verbo, palavra masculina, pronomes pessoais, indefinidos e de tratamento (salvo \"senhora\", \"senhorita\" e \"dona\").",
+      "resolutionStrategy": "1. Verifique a classe gramatical do termo seguinte ao \"a\". 2. Se for verbo, masculino, pronome pessoal, pronome indefinido ou pronome de tratamento (\"Vossa...\" / \"você\"), a crase é proibida!",
+      "trapAnalysis": "A banca costuma colocar \"à partir de\", \"à Vossa Senhoria\" e \"à ela\" justamente porque são erros muito frequentes em ofícios e petições reais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As novas escalas entrarão em vigor a partir da próxima segunda-feira, sem prejuízo à ninguém.",
+          "distractorAnalysis": "Incorreta. \"A partir\" está correto (antes de verbo), mas \"à ninguém\" está errado: \"ninguém\" é pronome indefinido que rejeita artigo e crase (\"a ninguém\")."
+        },
+        {
+          "letter": "B",
+          "text": "O ofício foi entregue pessoalmente a Vossa Senhoria, que pediu a equipe revisão imediata.",
+          "distractorAnalysis": "Incorreta. \"A Vossa Senhoria\" está correto, mas \"pediu a equipe\" exige crase, pois \"pedir algo a alguém\" rege \"a\" diante do substantivo feminino \"a equipe\": \"pediu à equipe\"."
+        },
+        {
+          "letter": "C",
+          "text": "A testemunha não se referiu a ela durante o depoimento prestado a autoridade policial.",
+          "distractorAnalysis": "Incorreta. \"A ela\" está correto, mas \"prestado a autoridade\" exige crase (preposição \"a\" + artigo \"a\" antes de \"autoridade\"): \"à autoridade policial\"."
+        },
+        {
+          "letter": "D",
+          "text": "Convidamos Vossa Excelência a participar do evento e reiteramos nosso respeito a toda a corporação.",
+          "distractorAnalysis": "Correta. Não ocorre crase antes do verbo \"participar\" nem antes do pronome indefinido \"toda\" (pois já há artigo após ele, em \"a toda a\")."
+        },
+        {
+          "letter": "E",
+          "text": "O requerimento foi submetido a qualquer setor competente, mas cabe a chefia homologá-lo.",
+          "distractorAnalysis": "Incorreta. \"A qualquer\" está correto, mas \"cabe a chefia\" exige crase por regência de \"caber\" + artigo feminino: \"cabe à chefia\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D todas as ocorrências de \"a\" sem acento grave correspondem a casos reais de proibição de crase."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-138",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 138,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego (ou não) da crase diante de palavras repetidas ou de substantivo feminino no plural obedece à norma padrão.",
+      "objectiveExplanation": "Na alternativa A, \"face a face\" não leva crase (palavras repetidas) e \"a pessoas\" não leva crase porque \"a\" está no singular antes de substantivo no plural, indicando sentido genérico.",
+      "deepExplanation": "Duas regras infalíveis em concursos FCC e IBFC: (1) entre palavras repetidas (\"face a face\", \"cara a cara\", \"gota a gota\", \"dia a dia\"), NÃO ocorre crase (mesmo que sejam palavras femininas); (2) \"a\" no SINGULAR antes de palavra feminina no PLURAL (\"a normas\", \"a pessoas\", \"a viagens\") significa ausência de artigo definido — há apenas preposição \"a\"! Logo, é crase proibida. Para haver crase no plural, ambos precisam concordar no plural (\"às normas\", \"às pessoas\").",
+      "conceptualFoundation": "Crase proibida entre palavras repetidas e com preposição \"a\" no singular diante de substantivo feminino no plural.",
+      "resolutionStrategy": "1. Viu duas palavras iguais separadas por \"a\" (\"cara a cara\", \"frente a frente\")? Corte a crase! 2. Viu \"a\" (sem \"s\") antes de palavra feminina com \"s\" (\"a situações\")? Corte a crase!",
+      "trapAnalysis": "A banca explora o famoso \"a + plural sem s\" colocando um verbo que rege preposição \"a\" (\"obedecer\", \"referir-se\", \"acesso\") para forçar o candidato a acentuar o \"a\" singular.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O encontro face a face permitiu esclarecer dúvidas relativas a pessoas ainda não cadastradas.",
+          "distractorAnalysis": "Correta. Não ocorre crase entre palavras repetidas (\"face a face\") nem antes de substantivo plural com \"a\" no singular (\"a pessoas\")."
+        },
+        {
+          "letter": "B",
+          "text": "O policial manteve vigilância rígida para evitar o acesso à áreas restritas do complexo.",
+          "distractorAnalysis": "Incorreta. \"A\" no singular antes de palavra feminina no plural (\"áreas\") é apenas preposição, sendo proibida a crase: \"acesso a áreas restritas\" (ou \"às áreas restritas\")."
+        },
+        {
+          "letter": "C",
+          "text": "As orientações foram repassadas ponta à ponta para garantir uniformidade na operação.",
+          "distractorAnalysis": "Incorreta. Entre palavras repetidas (\"ponta a ponta\") não há artigo definido nem crase: \"ponta a ponta\"."
+        },
+        {
+          "letter": "D",
+          "text": "O manual faz referência explícita à ocorrências registradas em áreas de fronteira estadual.",
+          "distractorAnalysis": "Incorreta. Diante de substantivo feminino no plural (\"ocorrências\"), \"a\" no singular não recebe acento grave: \"a ocorrências\"."
+        },
+        {
+          "letter": "E",
+          "text": "Durante a negociação, os interlocutores ficaram frente à frente por mais de vinte minutos.",
+          "distractorAnalysis": "Incorreta. Em locuções formadas por palavras repetidas (\"frente a frente\"), não se emprega o sinal indicativo de crase."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A estão respeitadas as duas proibições clássicas: palavras repetidas e \"a\" singular diante de substantivo plural."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-139",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 139,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o acento indicativo de crase é considerado FACULTATIVO segundo a norma culta da língua portuguesa.",
+      "objectiveExplanation": "Na alternativa E, a crase ocorre antes de pronome possessivo adjetivo feminino no singular (\"sua equipe\"), um dos três casos clássicos de crase facultativa.",
+      "deepExplanation": "Há exatamente três casos clássicos de crase facultativa cobrados pelas bancas: (1) antes de pronome possessivo adjetivo feminino no SINGULAR (\"a sua/minha/nossa equipe\" ou \"à sua/minha/nossa equipe\" — atenção: se o possessivo for plural \"suas\" com \"a\" plural, \"às suas\", a crase passa a ser obrigatória!); (2) antes de nome próprio feminino de pessoa sem intimidade/especificação (\"a Mariana\" ou \"à Mariana\"); (3) após a preposição \"até\" seguida de substantivo feminino determinado (\"até a porta\" ou \"até à porta\").",
+      "conceptualFoundation": "Os três casos clássicos de crase facultativa: pronome possessivo feminino singular, nome próprio feminino e após a preposição \"até\".",
+      "resolutionStrategy": "1. Memorize o mnemônico \"ATÉ SUA MARIA\" (após \"até\", antes de possessivo feminino singular, antes de nome próprio feminino). 2. Cuidado: se o possessivo feminino for PLURAL (\"às suas\"), ou se for pronome possessivo SUBSTANTIVO (sem substantivo logo após), a crase é obrigatória!",
+      "trapAnalysis": "A banca coloca \"às suas ordens\" (plural → obrigatória!) ou \"à minha\" sem substantivo (pronome substantivo → obrigatória!) ou \"à Bahia\" (topônimo com artigo → obrigatória!) como falsos casos facultativos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As novas instruções foram encaminhadas às suas superiores hierárquicas ainda ontem.",
+          "distractorAnalysis": "Incorreta (obrigatória, não facultativa). Com pronome possessivo feminino no PLURAL antecedido de \"as\" (\"às suas superiores\"), o uso do artigo está explícito no \"s\", tornando a crase obrigatória."
+        },
+        {
+          "letter": "B",
+          "text": "O sargento referiu-se àquela operação realizada no extremo sul do estado.",
+          "distractorAnalysis": "Incorreta (obrigatória, não facultativa). Diante do demonstrativo \"aquela\" com regência \"a\" (\"referir-se a + aquela\"), a crase é obrigatória."
+        },
+        {
+          "letter": "C",
+          "text": "O reforço policial foi enviado à Bahia para atuar durante o período dos festejos.",
+          "distractorAnalysis": "Incorreta (obrigatória, não facultativa). O topônimo \"Bahia\" exige artigo feminino (\"voltou da Bahia\"); logo, a crase é obrigatória."
+        },
+        {
+          "letter": "D",
+          "text": "Sua proposta de escala é semelhante à minha, embora exija menos deslocamentos.",
+          "distractorAnalysis": "Incorreta (obrigatória, não facultativa). Aqui \"minha\" é pronome possessivo SUBSTANTIVO (retoma \"a proposta\" com artigo obrigatório: \"semelhante à [proposta] minha\"), tornando a crase obrigatória."
+        },
+        {
+          "letter": "E",
+          "text": "O oficial transmitiu as novas orientações de segurança à sua equipe antes da ronda.",
+          "distractorAnalysis": "Correta. \"Sua equipe\" traz pronome possessivo adjetivo feminino no singular (acompanha o substantivo \"equipe\"); logo, o artigo é facultativo e a crase também é facultativa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E a crase incide sobre pronome possessivo adjetivo feminino no singular (\"à sua equipe\"), configurando caso facultativo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-140",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 140,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Aplicando a regra de crase diante de nomes geográficos (topônimos), assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa C, não há crase em \"a Salvador\" (quem volta, volta DE Salvador) e há crase obrigatória em \"à Bahia\" (quem volta, volta DA Bahia).",
+      "deepExplanation": "Para decidir se ocorre crase antes de nomes de lugares (cidades, estados, países), aplica-se o teste clássico: \"Se vou a e volto da, crase há! Se vou a e volto de, crase pra quê?\". Assim: \"vou a Salvador\" (volto de Salvador) → sem crase; \"vou à Bahia\" (volto da Bahia) → com crase. Entretanto, se o topônimo que normalmente repele artigo vier ESPECIFICADO por um adjunto ou oração adjetiva (\"à Salvador do Pelourinho\", \"à histórica Brasília\"), o artigo se torna obrigatório e ocorre a crase!",
+      "conceptualFoundation": "Crase diante de topônimos (presença ou ausência de artigo definido e obrigatoriedade quando há especificação).",
+      "resolutionStrategy": "1. Substitua \"ir a\" por \"voltar de\". 2. Se resultar em \"da\", use crase (\"à\"). 3. Se resultar em \"de\", não use crase (\"a\"), SALVO se o nome do lugar vier especificado/modificado por adjetivo ou locução adjetiva!",
+      "trapAnalysis": "A banca costuma colocar \"à Brasília\" ou \"à Salvador\" sem especificador, ou omitir a crase em \"a Brasília dos monumentos\" / \"a Bahia\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Após o treinamento tático, a comitiva viajou à Brasília para assinatura do convênio federal.",
+          "distractorAnalysis": "Incorreta. \"Brasília\" sem especificador não admite artigo (\"volto de Brasília\"); logo, não há crase: \"viajou a Brasília\"."
+        },
+        {
+          "letter": "B",
+          "text": "Os recrutas retornarão a Bahia assim que concluírem o módulo externo de salvamento.",
+          "distractorAnalysis": "Incorreta. \"Bahia\" exige artigo feminino (\"volto da Bahia\"); logo, a crase é obrigatória: \"à Bahia\"."
+        },
+        {
+          "letter": "C",
+          "text": "A delegação seguirá primeiro a Salvador e, na semana seguinte, viajará à Bahia histórica do Recôncavo.",
+          "distractorAnalysis": "Correta. \"A Salvador\" dispensa artigo/crase (\"volto de Salvador\"), e \"à Bahia\" exige crase (\"volto da Bahia\")."
+        },
+        {
+          "letter": "D",
+          "text": "O oficial foi transferido a Curitiba dos parques, cidade onde iniciará nova etapa profissional.",
+          "distractorAnalysis": "Incorreta. Embora \"Curitiba\" sozinha não leve crase, está especificada (\"dos parques\"), o que torna o artigo e a crase obrigatórios: \"à Curitiba dos parques\"."
+        },
+        {
+          "letter": "E",
+          "text": "Os representantes do estado compareceram à Portugal para conhecer tecnologias de monitoramento.",
+          "distractorAnalysis": "Incorreta. \"Portugal\" não admite artigo feminino (\"volto de Portugal\"); o correto é \"a Portugal\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C ambos os topônimos respeitam a regra do artigo definido (sem crase em \"a Salvador\", com crase em \"à Bahia\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-141",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 141,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego (ou ausência) da crase diante das palavras \"casa\", \"terra\" e \"distância\" está rigorosamente correto.",
+      "objectiveExplanation": "Na alternativa C, \"a casa\" (lar próprio, sem especificador) dispensa crase, enquanto \"à casa de sua irmã\" (especificada) exige crase obrigatória.",
+      "deepExplanation": "Três substantivos femininos com regras específicas muito cobradas pela FCC e pela IBFC: (1) \"casa\" no sentido de \"lar/residência própria\" e sem especificador NÃO aceita artigo nem crase (\"voltou a casa\"); se vier especificada (\"à casa dos pais\", \"à casa de João\"), leva crase; (2) \"terra\" no sentido de \"solo firme\" (em oposição a bordo/ar) não leva crase (\"desceu a terra\"); se significar \"planeta/solo natal\" ou vier especificada (\"à terra natal\", \"à terra dos seus avós\"), leva crase; (3) \"distância\" só leva crase se estiver especificada (\"à distância de cem metros\"); sem especificador (\"ensino a distância\", \"acompanhar a distância\"), não leva crase.",
+      "conceptualFoundation": "Crase diante das palavras \"casa\", \"terra\" e \"distância\" (sentido não especificado versus especificado).",
+      "resolutionStrategy": "1. Pergunte se \"casa\", \"terra\" ou \"distância\" vêm acompanhadas de algum termo que as especifique (\"de...\", \"do...\", adjetivo). 2. Se vierem especificadas, aplique crase (havendo preposição \"a\"). 3. Se estiverem soltas no sentido genérico (lar, solo firme, a distância), não use crase!",
+      "trapAnalysis": "A expressão \"ensino à distância\" e \"retornou à casa\" (sentido de lar próprio) são muito vistas no cotidiano e costumam derrubar candidatos atentos apenas à regra geral.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Encerrado o plantão noturno, o soldado retornou à casa exausto e descansou até o almoço.",
+          "distractorAnalysis": "Incorreta. \"Casa\" no sentido de lar próprio e sem especificador não admite artigo nem crase: \"retornou a casa\"."
+        },
+        {
+          "letter": "B",
+          "text": "O curso de atualização legislativa será ofertado integralmente à distância pela plataforma estadual.",
+          "distractorAnalysis": "Incorreta. Sem especificação numérica ou locução determinadora, \"a distância\" não recebe acento grave: \"a distância\"."
+        },
+        {
+          "letter": "C",
+          "text": "Após a ronda, voltou a casa rapidamente; mais tarde, foi à casa de sua irmã buscar os livros.",
+          "distractorAnalysis": "Correta. \"A casa\" (lar próprio, sem especificador) vem sem crase; \"à casa de sua irmã\" (especificada) traz crase obrigatória."
+        },
+        {
+          "letter": "D",
+          "text": "Os militares que estavam embarcados só conseguiram regressar à terra após a melhora do tempo.",
+          "distractorAnalysis": "Incorreta. \"Terra\" em oposição a \"bordo/mar\" (terra firme, sem especificador) não recebe artigo nem crase: \"regressar a terra\"."
+        },
+        {
+          "letter": "E",
+          "text": "A viatura posicionou-se a distância de cinquenta metros para preservar o isolamento da cena.",
+          "distractorAnalysis": "Incorreta. Estando \"distância\" especificada (\"de cinquenta metros\"), o acento grave é obrigatório: \"à distância de cinquenta metros\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C ambos os empregos de \"casa\" (sem e com especificação) seguem com exatidão a norma padrão."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-142",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 142,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego (ou ausência) da crase nos pronomes demonstrativos \"aquele\", \"aquela\" e \"aquilo\" está inteiramente CORRETO.",
+      "objectiveExplanation": "Na alternativa A, o verbo \"obedecer\" exige a preposição \"a\", que se funde ao \"a\" inicial do pronome demonstrativo \"aqueles\", formando corretamente \"àqueles\".",
+      "deepExplanation": "A crase em \"àquele(s)\", \"àquela(s)\" e \"àquilo\" não exige que a palavra seja feminina: ela resulta da fusão da preposição \"a\" (exigida pelo termo anterior) com a vogal \"a\" inicial do próprio pronome demonstrativo. O teste mais seguro é substituir \"aquele/aquela/aquilo\" por \"este/esta/isto\": se aparecer \"a este / a esta / a isto\", há crase (\"àquele/àquela/àquilo\"); se aparecer apenas \"este/esta/isto\" (sem \"a\") ou outra preposição, não há crase.",
+      "conceptualFoundation": "Crase nos pronomes demonstrativos \"àquele(s)\", \"àquela(s)\" e \"àquilo\" (fusão de preposição \"a\" com vogal inicial \"a\").",
+      "resolutionStrategy": "1. Troque \"aquele/aquela/aquilo\" por \"este/esta/isto\". 2. Se surgir \"a este / a esta / a isto\", acentue (\"àquele/àquela/àquilo\"). 3. Se surgir apenas \"este/esta/isto\" (objeto direto ou sujeito), não acentue!",
+      "trapAnalysis": "Muitos candidatos acham que nunca há crase antes de \"aquele\" por ser masculino — erro fatal! Ou colocam crase em \"àquele\" mesmo quando o verbo é transitivo direto (\"visitar aquele local\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As orientações do manual destinam-se àqueles agentes que atuarão na fiscalização de trânsito.",
+          "distractorAnalysis": "Correta. \"Destinar-se\" exige preposição \"a\" (\"destinam-se a estes agentes\"), que se funde ao \"a\" inicial de \"aqueles\", impondo \"àqueles\"."
+        },
+        {
+          "letter": "B",
+          "text": "A comissão de avaliação visitou àquela unidade do interior para conferir a infraestrutura.",
+          "distractorAnalysis": "Incorreta. \"Visitar\" é verbo transitivo direto (\"visitou esta unidade\"); não há preposição \"a\" nem crase: \"visitou aquela unidade\"."
+        },
+        {
+          "letter": "C",
+          "text": "Não compreendi àquilo que foi exposto no encerramento da reunião extraordinária.",
+          "distractorAnalysis": "Incorreta. \"Compreender\" é VTD (\"não compreendi isto\"); não ocorre crase: \"aquilo\"."
+        },
+        {
+          "letter": "D",
+          "text": "O regulamento não faz referência direta aquele procedimento adotado no turno anterior.",
+          "distractorAnalysis": "Incorreta. \"Referência\" exige preposição \"a\" (\"referência a este procedimento\"), tornando obrigatória a crase: \"àquele procedimento\"."
+        },
+        {
+          "letter": "E",
+          "text": "As novas viaturas foram encaminhadas para àquelas companhias com maior demanda operacional.",
+          "distractorAnalysis": "Incorreta. Já existe a preposição \"para\" antes do demonstrativo; não há fusão com \"a\" (não se diz \"para a estas\"): o correto é \"para aquelas companhias\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A a regência de \"destinar-se a\" provoca a fusão prepositiva com \"aqueles\", justificando \"àqueles\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-143",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 143,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego do acento indicativo de crase na indicação de horas está inteiramente de acordo com a norma padrão.",
+      "objectiveExplanation": "Na alternativa E, \"às doze horas\" recebe crase obrigatória (paralelismo \"das oito às doze horas\"), e \"para as quatorze horas\" dispensa corretamente o acento grave após a preposição \"para\".",
+      "deepExplanation": "Na indicação de horas: (1) usa-se crase quando há preposição \"a\" + hora exata determinada (\"às 14h\", \"à uma hora\", \"das 8h às 12h\"); (2) NÃO se usa crase quando já existe outra preposição antes do artigo (\"após as 18h\", \"desde as 7h\", \"para as 9h\", \"entre as 10h e as 12h\"); (3) exceção facultativa: após a preposição \"até\", o uso da crase antes de hora determinada é facultativo (\"até as 18h\" ou \"até às 18h\"); (4) com \"meio-dia\" e \"meia-noite\": \"ao meio-dia\" (masculino, sem crase) e \"à meia-noite\" (feminino, com crase).",
+      "conceptualFoundation": "Crase na indicação de horas: obrigatória em hora exata determinada, proibida após outras preposições (\"após\", \"desde\", \"para\", \"entre\") e facultativa após \"até\".",
+      "resolutionStrategy": "1. Substitua a hora feminina por \"meio-dia\". 2. Se aparecer \"ao meio-dia\" → use crase (\"às 10h\"). 3. Se aparecer \"o meio-dia\" (ex.: \"desde o meio-dia\", \"após o meio-dia\", \"para o meio-dia\") → proíba a crase!",
+      "trapAnalysis": "A banca costuma colocar \"após às 18h\", \"desde às 7h\", \"para às 9h\" e \"entre às 10h e às 12h\" — todos com crase proibida porque já há outra preposição!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os portões do centro de aplicação serão abertos desde às sete horas da manhã.",
+          "distractorAnalysis": "Incorreta. A preposição \"desde\" já está presente (\"desde o meio-dia\"); é proibida a crase: \"desde as sete horas\"."
+        },
+        {
+          "letter": "B",
+          "text": "A reunião extraordinária foi remarcada para às dezesseis horas no auditório principal.",
+          "distractorAnalysis": "Incorreta. Após a preposição \"para\" (\"para o meio-dia\"), não se admite crase: \"para as dezesseis horas\"."
+        },
+        {
+          "letter": "C",
+          "text": "O atendimento ao público ocorre continuamente entre às oito e às doze horas nos dias úteis.",
+          "distractorAnalysis": "Incorreta. Com a preposição \"entre\" (\"entre o meio-dia e...\"), a crase é proibida: \"entre as oito e as doze horas\"."
+        },
+        {
+          "letter": "D",
+          "text": "As ocorrências registradas após às vinte horas serão encaminhadas ao plantão regional.",
+          "distractorAnalysis": "Incorreta. A preposição \"após\" repele a preposição \"a\" (\"após o meio-dia\"); o correto é \"após as vinte horas\"."
+        },
+        {
+          "letter": "E",
+          "text": "O curso funcionará das oito às doze horas, com retomada prevista para as quatorze horas.",
+          "distractorAnalysis": "Correta. \"Das oito às doze\" traz paralelismo perfeito com crase obrigatória, e \"para as quatorze horas\" dispensa corretamente o acento grave após a preposição \"para\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E a crase é usada na hora determinada regida por \"a\" (\"às doze\") e omitida corretamente após a preposição \"para\" (\"para as quatorze\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-144",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 144,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a crase diante do pronome relativo \"a qual\" ou \"as quais\" está corretamente empregada.",
+      "objectiveExplanation": "Na alternativa B, o verbo \"referir-se\" exige a preposição \"a\" antes do relativo feminino \"as quais\" (retomando \"as normas\"), impondo corretamente a crase em \"às quais\".",
+      "deepExplanation": "Para saber se ocorre crase antes de \"a qual\" ou \"as quais\", basta substituir o substantivo feminino retomado por um substantivo MASCULINO equivalente e verificar se aparece \"ao qual / aos quais\". Se aparecer \"ao qual / aos quais\", há crase obrigatória em \"à qual / às quais\"! Se aparecer apenas \"o qual / os quais\" ou outra preposição (\"com o qual\", \"para o qual\"), a crase é proibida.",
+      "conceptualFoundation": "Crase nos pronomes relativos \"à qual\" e \"às quais\" condicionada pela regência verbal ou nominal da oração adjetiva.",
+      "resolutionStrategy": "1. Substitua o antecedente feminino por um masculino equivalente (ex.: \"a norma\" → \"o regulamento\"). 2. Leia a oração adjetiva: \"ao qual\" → \"à qual\"; \"aos quais\" → \"às quais\"; \"o qual\" → \"a qual\".",
+      "trapAnalysis": "A banca costuma colocar verbos transitivos diretos (\"conhecer\", \"aprovar\", \"revisar\") antes de \"à qual\" para enganar quem memorizou \"à qual sempre tem crase\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A diretoria encaminhou a planilha às quais todos os comandos regionais aprovaram na reunião.",
+          "distractorAnalysis": "Incorreta. Além da concordância plural inadequada com \"a planilha\", o verbo \"aprovar\" é VTD (\"os comandos aprovaram os planos\"), não admitindo preposição \"a\" nem crase: \"a qual\"."
+        },
+        {
+          "letter": "B",
+          "text": "As normas técnicas às quais o relatório se refere já foram revogadas pelo novo estatuto.",
+          "distractorAnalysis": "Correta. \"Referir-se\" exige preposição \"a\" (\"os regulamentos aos quais o relatório se refere\"), justificando plenamente \"às quais\"."
+        },
+        {
+          "letter": "C",
+          "text": "A vistoria à qual foi concluída ontem identificou falhas pontuais no sistema de iluminação.",
+          "distractorAnalysis": "Incorreta. O relativo exerce função de sujeito (\"o laudo o qual foi concluído\"), jamais admitindo preposição ou crase: \"a qual foi concluída\"."
+        },
+        {
+          "letter": "D",
+          "text": "A medida disciplinar a qual o agente recorreu está prevista no artigo específico da lei.",
+          "distractorAnalysis": "Incorreta. \"Recorrer\" (no sentido de interpor recurso) rege a preposição \"a\" (\"o despacho ao qual recorreu\"), tornando obrigatória a crase: \"à qual\"."
+        },
+        {
+          "letter": "E",
+          "text": "As testemunhas para às quais a intimação foi expedida comparecerão ainda nesta semana.",
+          "distractorAnalysis": "Incorreta. A preposição \"para\" já antecede o relativo (\"para os quais\"), impedindo a crase: \"para as quais\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B a regência de \"referir-se a\" impõe a crase em \"às quais\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-145",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 145,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que ocorre corretamente a crase por elipse da expressão \"à moda de / à maneira de\" (ou por subentendimento de substantivo feminino).",
+      "objectiveExplanation": "Na alternativa D, \"à maneira de\" está subentendida diante de um nome próprio masculino (\"à Castro Alves\"), caso clássico em que a crase é obrigatória mesmo antes de palavra masculina.",
+      "deepExplanation": "Em regra, não há crase antes de palavras masculinas. Entretanto, existe uma exceção consagrada e muito cobrada pela FCC e pela IBFC: quando está subentendida a locução \"à moda de\" ou \"à maneira de\" (\"bife à milanesa\", \"gol à Pelé\", \"redação à Machado de Assis\") ou um substantivo feminino anteriormente citado/subentendido (\"uma escala semelhante à do mês passado\", isto é, \"à [escala] do mês passado\").",
+      "conceptualFoundation": "Crase por elipse de \"à moda de / à maneira de\" ou de substantivo feminino subentendido.",
+      "resolutionStrategy": "1. Diante de palavra masculina com crase, teste inserir \"à moda de\" ou o substantivo feminino já citado na frase. 2. Se o sentido encaixar perfeitamente, a crase é obrigatória! 3. Se for apenas preposição antes de palavra masculina (\"a prazo\", \"a pé\", \"a óleo\"), a crase é proibida.",
+      "trapAnalysis": "A banca mistura expressões legítimas (\"à moda de\") com falsas elipses antes de masculino (\"redação à lápis\", \"viagem à cavalo\", \"pintura à óleo\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O croqui preliminar da colisão foi desenhado à lápis pelo auxiliar de perícia no local.",
+          "distractorAnalysis": "Incorreta. \"Lápis\" é substantivo masculino indicando instrumento; não há elipse de \"à moda de\". O correto é \"a lápis\"."
+        },
+        {
+          "letter": "B",
+          "text": "Em alguns trechos de difícil acesso, o patrulhamento ainda é realizado à cavalo pela tropa.",
+          "distractorAnalysis": "Incorreta. \"Cavalo\" é substantivo masculino indicando meio de locomoção; a crase é proibida: \"a cavalo\"."
+        },
+        {
+          "letter": "C",
+          "text": "O regulamento interno determina que o relatório seja entregue preferencialmente à prazo fixo.",
+          "distractorAnalysis": "Incorreta. \"Prazo\" é substantivo masculino sem qualquer elipse de expressão feminina; não existe crase: \"a prazo fixo\"."
+        },
+        {
+          "letter": "D",
+          "text": "O orador encerrou a solenidade recitando um poema em estilo à Castro Alves, homenageando a Bahia.",
+          "distractorAnalysis": "Correta. Está claramente subentendida a locução \"à maneira de / à moda de\" (\"à [maneira de] Castro Alves\"), legitimando a crase mesmo diante de nome próprio masculino."
+        },
+        {
+          "letter": "E",
+          "text": "A nova diretriz adotada este ano difere da norma anterior, sendo mais clara que a do último ciclo.",
+          "distractorAnalysis": "Incorreta. Não ocorre crase em nenhum ponto dessa alternativa: \"que a\" reúne conjunção comparativa e pronome demonstrativo sem preposição \"a\", não configurando o caso pedido de crase por elipse de \"à moda de / à maneira de\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D ocorre corretamente o acento grave pela elipse de \"à maneira de / à moda de\" diante de nome próprio masculino."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-146",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 146,
+      "questionType": "crase",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que preenche correta e respectivamente as lacunas do período a seguir:\n\n\"______ cerca de seis meses o sistema foi atualizado; daqui ______ pouco, todos terão acesso ______ nova versão, ficando ______ disposição da equipe o manual completo.\"",
+      "objectiveExplanation": "Na alternativa E, \"Há\" indica tempo passado decorrido; \"a\" indica tempo futuro (\"daqui a pouco\"); \"à\" cumpre a regência de \"acesso a\" + artigo \"a\" antes de \"nova versão\"; e \"à\" forma a locução adverbial/prepositiva feminina \"à disposição\".",
+      "deepExplanation": "A distinção entre \"há\", \"a\" e \"à\" é uma das questões mais recorrentes da IBFC e da FCC: (1) \"há\" (verbo haver) indica tempo PASSADO decorrido (= faz) ou existência (= existe); (2) \"a\" (preposição) indica tempo FUTURO (\"daqui a duas semanas\"), distância (\"a dois quilômetros\") ou acompanha termos sem artigo; (3) \"à\" (crase) ocorre quando a preposição \"a\" se contrai com artigo feminino ou forma locução feminina (\"à disposição\", \"acesso à nova versão\").",
+      "conceptualFoundation": "Distinção normativa entre \"há\" (tempo passado/existir), \"a\" (tempo futuro/distância/preposição) e \"à\" (crase).",
+      "resolutionStrategy": "1. Substitua a primeira lacuna por \"faz\": se couber, use \"Há\". 2. Em expressões de tempo futuro (\"daqui ___ pouco\"), use sempre \"a\" (sem h e sem crase). 3. Nos termos femininos determinados regidos por \"a\", use \"à\".",
+      "trapAnalysis": "O erro mais comum é escrever \"daqui há pouco\" (misturando futuro com verbo de tempo passado) ou \"a cerca de seis meses\" (trocando tempo passado por preposição).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A – há – à – a",
+          "distractorAnalysis": "Incorreta. Inverte \"A\" e \"há\" (tempo passado exige \"Há\", e \"daqui a pouco\" indica futuro com \"a\"), além de omitir a crase em \"à disposição\"."
+        },
+        {
+          "letter": "B",
+          "text": "Há – há – a – à",
+          "distractorAnalysis": "Incorreta. \"Daqui há pouco\" é erro clássico (futuro usa \"a\", não \"há\"), e \"acesso a nova versão\" omite a crase obrigatória."
+        },
+        {
+          "letter": "C",
+          "text": "Há – a – a – a",
+          "distractorAnalysis": "Incorreta. Omite as duas crases obrigatórias: \"acesso à nova versão\" e \"à disposição\"."
+        },
+        {
+          "letter": "D",
+          "text": "A – a – à – à",
+          "distractorAnalysis": "Incorreta. Tempo decorrido passado exige o verbo \"Há\" (equivale a \"Faz cerca de seis meses\"), nunca a preposição \"A\"."
+        },
+        {
+          "letter": "E",
+          "text": "Há – a – à – à",
+          "distractorAnalysis": "Correta. \"Há\" (tempo passado decorrido), \"a\" (tempo futuro), \"à\" (\"acesso à nova versão\") e \"à\" (locução \"à disposição\")."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente a sequência E distingue corretamente tempo passado (\"Há\"), futuro (\"a\") e os dois casos obrigatórios de crase (\"à\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-147",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 147,
+      "questionType": "crase",
+      "commandType": "judge",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Analise as três afirmativas a seguir quanto ao emprego do acento indicativo de crase:\n\nI. O inspetor entregou o relatório à chefe do setor e depois saiu a pé em direção ao pátio.\nII. A palestra destinada à novos recrutas começará exatamente à uma hora da tarde.\nIII. Referimo-nos à sua conduta exemplar, que se manteve fiel à legislação vigente.\n\nEstá correto o que se afirma APENAS em:",
+      "objectiveExplanation": "As afirmativas I e III estão inteiramente corretas (crase obrigatória em \"à chefe\", proibida em \"a pé\", facultativa em \"à sua conduta\" e obrigatória em \"à legislação\"). Já em II, \"à novos recrutas\" contém crase proibida diante de substantivo masculino no plural.",
+      "deepExplanation": "A questão avalia simultaneamente três domínios da crase: em I, \"entregar algo a alguém\" + artigo feminino = \"à chefe\", enquanto \"a pé\" (masculino) repele crase; em II, \"à uma hora\" está correto (hora exata), mas \"à novos recrutas\" é erro grave porque \"novos recrutas\" é expressão masculina plural (o correto é \"a novos recrutas\"); em III, \"à sua conduta\" traz crase facultativa correta (possessivo feminino singular) e \"fiel à legislação\" traz crase obrigatória (regência de \"fiel a\" + artigo \"a\").",
+      "conceptualFoundation": "Revisão combinada de crase obrigatória, proibida (masculino plural) e facultativa (pronome possessivo feminino singular).",
+      "resolutionStrategy": "1. Julgue cada ocorrência de \"a/à\" separadamente em I, II e III. 2. Lembre-se de que um único erro em uma afirmativa a invalida por completo!",
+      "trapAnalysis": "Na afirmativa II, o candidato vê \"à uma hora\" perfeitamente acentuado no final e pode ignorar o erro evidente em \"à novos recrutas\" no início. Na afirmativa III, muitos julgam \"à sua conduta\" errado por desconhecer a facultatividade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, apenas.",
+          "distractorAnalysis": "Incorreta. Ignora a afirmativa III, que também está inteiramente correta (crase facultativa em \"à sua conduta\" e obrigatória em \"à legislação\")."
+        },
+        {
+          "letter": "B",
+          "text": "II, apenas.",
+          "distractorAnalysis": "Incorreta. A afirmativa II contém erro grave em \"à novos recrutas\" (masculino plural não admite crase)."
+        },
+        {
+          "letter": "C",
+          "text": "I e III, apenas.",
+          "distractorAnalysis": "Correta. As afirmativas I e III respeitam integralmente a norma padrão, enquanto II erra em \"à novos recrutas\"."
+        },
+        {
+          "letter": "D",
+          "text": "II e III, apenas.",
+          "distractorAnalysis": "Incorreta. Inclui II, que está errada por empregar crase antes do masculino plural \"novos recrutas\"."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III.",
+          "distractorAnalysis": "Incorreta. Não pode incluir a afirmativa II, pois há crase proibida em \"à novos recrutas\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Apenas as afirmativas I e III apresentam emprego inteiramente correto da crase."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-148",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 148,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando locuções adverbiais de modo ou instrumento (como \"à vista\", \"à toa\", \"à deriva\", \"a caneta\", \"a bala\"), assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa D, a locução adverbial feminina \"à vista\" exige crase obrigatória, e \"a caneta\" indica instrumento (sem necessidade de crase — segundo a maioria dos gramáticos modernos, opcional apenas para evitar ambiguidade, sendo a forma sem crase a recomendada em \"preencher a caneta\").",
+      "deepExplanation": "Em locuções femininas de modo/estado como \"à vista\", \"à toa\", \"à deriva\", \"à custa de\", \"à mão armada\", a crase é consagrada e obrigatória. Já com substantivos femininos indicando INSTRUMENTO ou MEIO (\"preencher a caneta\", \"lavar a máquina\", \"ferir a bala\", \"escrever a máquina\"), a doutrina majoritária (Bechara, Cunha & Cintra, Rocha Lima) dispensa a crase quando não há ambiguidade (embora alguns gramáticos a admitam especificamente para clareza, como em \"lavar à máquina\" = com auxílio da máquina). Na prova, verifique sempre os erros inequívocos (como \"a vista\", \"a toa\", \"à prazo\", \"à pé\").",
+      "conceptualFoundation": "Crase em locuções femininas fixas (\"à vista\", \"à toa\", \"à deriva\", \"à custa de\") em contraste com expressões masculinas ou de meio/instrumento.",
+      "resolutionStrategy": "1. Procure primeiro os erros categóricos (crase ausente em \"à vista\", \"à toa\", \"à deriva\", \"à custa de\" ou crase presente em palavra masculina). 2. Lembre-se de que \"a bala / a caneta\" sem ambiguidade é normalmente grafada sem acento grave.",
+      "trapAnalysis": "A banca costuma retirar a crase de \"à vista\" e \"à toa\" e colocá-la em \"à vapor\" ou \"à lápis\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As embarcações ficaram a deriva durante toda a madrugada até a chegada da equipe naval.",
+          "distractorAnalysis": "Incorreta. \"À deriva\" é locução adverbial feminina fixa e exige acento indicativo de crase."
+        },
+        {
+          "letter": "B",
+          "text": "A corporação não pode tomar decisões precipitadas a toa, sem prévio levantamento técnico.",
+          "distractorAnalysis": "Incorreta. \"À toa\" é locução adverbial feminina fixa que exige crase obrigatória."
+        },
+        {
+          "letter": "C",
+          "text": "A aquisição dos equipamentos de informática foi realizada com pagamento a vista e desconto.",
+          "distractorAnalysis": "Incorreta. \"À vista\" (oposto de \"a prazo\") é locução adverbial feminina e exige acento grave."
+        },
+        {
+          "letter": "D",
+          "text": "O pagamento foi feito à vista, e o recibo oficial foi preenchido integralmente a caneta azul.",
+          "distractorAnalysis": "Correta. \"À vista\" recebe crase obrigatória, e \"a caneta azul\" (locução de instrumento sem ambiguidade) é corretamente grafada sem crase."
+        },
+        {
+          "letter": "E",
+          "text": "A obra foi concluída a custa de grande esforço administrativo e amplo apoio das regionais.",
+          "distractorAnalysis": "Incorreta. A locução prepositiva feminina \"à custa de\" exige obrigatoriamente o acento grave."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D a locução feminina \"à vista\" apresenta crase obrigatória e a locução de instrumento \"a caneta azul\" está adequada."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-149",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 149,
+      "questionType": "crase",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a reescrita da frase \"O comando recomendou prudência às equipes durante a operação.\" mantém a correção gramatical quanto ao emprego do sinal indicativo de crase.",
+      "objectiveExplanation": "Na alternativa A, \"às unidades operacionais\" mantém tanto a regência do verbo \"recomendar\" (exige preposição \"a\") quanto o artigo definido feminino plural \"as\", justificando \"às\".",
+      "deepExplanation": "Em questões de reescrita típicas da FCC, a banca altera o complemento feminino determinado por um substantivo masculino, por pronome indefinido, por termo sem artigo ou por verbo, testando se o candidato percebe quando a crase deve permanecer, desaparecer ou migrar para \"ao/aos\".",
+      "conceptualFoundation": "Manutenção ou supressão do acento indicativo de crase na reescrita de períodos com troca de complemento nominal ou verbal.",
+      "resolutionStrategy": "1. Verifique se o verbo/nome regente ainda exige a preposição \"a\". 2. Verifique se o novo termo admite artigo definido feminino (\"a/as\"). 3. Somente se ambos existirem (e não houver proibição), mantenha a crase!",
+      "trapAnalysis": "Ao trocar \"às equipes\" por \"a todas as equipes\", \"a cada equipe\" ou \"aos agentes\", muitos candidatos conservam mecanicamente a crase da frase original.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O comando recomendou prudência às unidades operacionais durante a ação.",
+          "distractorAnalysis": "Correta. \"Unidades operacionais\" é substantivo feminino plural determinado pelo artigo \"as\", combinando-se à preposição \"a\" regida por \"recomendar\": \"às unidades\"."
+        },
+        {
+          "letter": "B",
+          "text": "O comando recomendou prudência à todas as equipes durante a ação.",
+          "distractorAnalysis": "Incorreta. Não ocorre crase antes do pronome indefinido \"todas\" (pois \"a\" não se contrai com \"todas\"): o correto é \"a todas as equipes\"."
+        },
+        {
+          "letter": "C",
+          "text": "O comando recomendou prudência à cada equipe destacada para a ação.",
+          "distractorAnalysis": "Incorreta. Antes do pronome indefinido \"cada\", é proibida a crase: \"a cada equipe\"."
+        },
+        {
+          "letter": "D",
+          "text": "O comando recomendou prudência às guarnição destacadas para a ação.",
+          "distractorAnalysis": "Incorreta. Há erro de concordância de número entre \"às\" (plural) e \"guarnição\" (singular); o correto seria \"à guarnição destacada\" ou \"às guarnições destacadas\"."
+        },
+        {
+          "letter": "E",
+          "text": "O comando recomendou prudência à equipes selecionadas para a ação.",
+          "distractorAnalysis": "Incorreta. \"A\" no singular antes de substantivo feminino no plural (\"equipes\") não aceita acento grave: \"a equipes selecionadas\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A a substituição preserva corretamente a preposição \"a\" e o artigo feminino plural \"as\" (\"às unidades\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-150",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 150,
+      "questionType": "colocacao_pronominal",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando as regras de colocação pronominal da norma padrão, assinale a alternativa CORRETA quanto ao início de período e ao emprego após pausa (vírgula ou ponto e vírgula).",
+      "objectiveExplanation": "Na alternativa B, o período inicia-se corretamente com ênclise (\"Encaminhou-se\"), evitando iniciar a oração com pronome oblíquo átono.",
+      "deepExplanation": "Na norma padrão cobrada por FCC e IBFC, NÃO se inicia período — nem oração logo após pausa marcada por vírgula ou ponto e vírgula sem palavra atrativa — com pronome oblíquo átono (\"me\", \"te\", \"se\", \"o\", \"a\", \"nos\", \"lhe\"). Portanto, em vez de \"Me disseram\" ou \"Se nota\", usa-se ênclise: \"Disseram-me\", \"Nota-se\".",
+      "conceptualFoundation": "Colocação pronominal: proibição de próclise em início de período e após pausa sem termo atrativo.",
+      "resolutionStrategy": "1. Olhe imediatamente para a primeira palavra da frase e para a palavra logo após cada vírgula ou ponto e vírgula. 2. Se for pronome átono (\"me, te, se, o, a, lhe, nos, vos\"), descarte a alternativa!",
+      "trapAnalysis": "A fala brasileira e até textos jornalísticos usam frequentemente \"Se observa\", \"Me informaram\", \"Lhe entregamos\" — todos proibidos na gramática normativa de concurso.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se determinou a imediata abertura de sindicância para apurar a extravio do equipamento.",
+          "distractorAnalysis": "Incorreta. Não se inicia período com pronome oblíquo átono (\"Se\"); o correto seria \"Determinou-se\" (além de \"o extravio\")."
+        },
+        {
+          "letter": "B",
+          "text": "Encaminhou-se ao gabinete o parecer conclusivo sobre a reforma do alojamento central.",
+          "distractorAnalysis": "Correta. O período evita iniciar com pronome átono, aplicando corretamente a ênclise: \"Encaminhou-se\"."
+        },
+        {
+          "letter": "C",
+          "text": "Durante a inspeção realizada ontem, se verificou a necessidade de novos extintores.",
+          "distractorAnalysis": "Incorreta. Após a vírgula que isola o adjunto adverbial deslocado, sem palavra atrativa, não se admite próclise: o correto é \"verificou-se\"."
+        },
+        {
+          "letter": "D",
+          "text": "Me avisaram por telefone sobre a alteração inesperada do horário da instrução.",
+          "distractorAnalysis": "Incorreta. É vedado iniciar frase com pronome oblíquo átono (\"Me\"); a forma culta é \"Avisaram-me\"."
+        },
+        {
+          "letter": "E",
+          "text": "Os relatórios foram conferidos; os entregaram ainda antes do encerramento do expediente.",
+          "distractorAnalysis": "Incorreta. Após ponto e vírgula (início de nova oração sem termo atrativo), é incorreto iniciar com pronome oblíquo átono \"os\": o correto é \"entregaram-nos\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B a colocação pronominal evita próclise em início de frase e após pausa, empregando corretamente a ênclise."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-151",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 151,
+      "questionType": "colocacao_pronominal",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando a atração pronominal exercida por palavras de sentido negativo, assinale a alternativa CORRETA segundo a norma padrão.",
+      "objectiveExplanation": "Na alternativa A, o advérbio de negação \"não\" (sem vírgula entre ele e o verbo) atrai obrigatoriamente o pronome oblíquo átono para antes do verbo: \"não se confirmaram\".",
+      "deepExplanation": "Palavras de sentido negativo (\"não\", \"nunca\", \"jamais\", \"ninguém\", \"nada\", \"nem\", \"nenhum\") são fatores obrigatórios de próclise quando não há pausa (vírgula) que as separe do verbo. Portanto, em \"não se confirmaram\", \"nunca lhe disse\" e \"jamais nos esquecemos\", o pronome deve obrigatoriamente anteceder o verbo. A ênclise nesses contextos constitui erro cobrado recorrentemente pela IBFC e pela FCC.",
+      "conceptualFoundation": "Próclise obrigatória diante de palavras atrativas de sentido negativo (\"não\", \"nunca\", \"jamais\", \"ninguém\", \"nada\", \"nem\").",
+      "resolutionStrategy": "1. Procure palavras negativas antes de verbos acompanhados de pronome átono. 2. Se não houver vírgula separando a negativa do verbo, exija próclise (pronome ANTES do verbo)!",
+      "trapAnalysis": "A banca coloca ênclise depois de \"não\", \"nunca\" e \"jamais\" (\"nunca esqueceu-se\", \"não informou-me\") porque a sequência pode parecer formal aos olhos de quem evita começar frases com pronome.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As hipóteses iniciais não se confirmaram após a conclusão do laudo pericial complementar.",
+          "distractorAnalysis": "Correta. O advérbio negativo \"não\" atrai obrigatoriamente o pronome apassivador \"se\" para a posição proclítica: \"não se confirmaram\"."
+        },
+        {
+          "letter": "B",
+          "text": "Nenhum dos integrantes da comissão manifestou-se favoravelmente ao arquivamento imediato.",
+          "distractorAnalysis": "Incorreta. O pronome indefinido negativo \"Nenhum\" atrai o pronome para antes do verbo (próclise): \"se manifestou\"."
+        },
+        {
+          "letter": "C",
+          "text": "O suspeito jamais entregou-se espontaneamente às autoridades policiais antes da intimação.",
+          "distractorAnalysis": "Incorreta. O advérbio negativo \"jamais\" exige próclise obrigatória: \"jamais se entregou\"."
+        },
+        {
+          "letter": "D",
+          "text": "Ninguém avisou-nos sobre o adiantamento do horário da solenidade de passagem de comando.",
+          "distractorAnalysis": "Incorreta. O pronome negativo \"Ninguém\" atrai o pronome oblíquo: \"Ninguém nos avisou\"."
+        },
+        {
+          "letter": "E",
+          "text": "Os agentes nunca descuidaram-se da segurança do perímetro durante as festividades públicas.",
+          "distractorAnalysis": "Incorreta. O advérbio negativo \"nunca\" exige próclise obrigatória: \"nunca se descuidaram\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A a palavra negativa \"não\" exerce corretamente a atração proclítica sobre o pronome \"se\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-152",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 152,
+      "questionType": "colocacao_pronominal",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a colocação pronominal junto a pronome relativo ou conjunção subordinativa está inteiramente de acordo com a norma padrão.",
+      "objectiveExplanation": "Na alternativa E, a conjunção subordinativa concessiva \"embora\" atrai obrigatoriamente o pronome oblíquo átono \"se\" para antes do verbo: \"embora se tratasse\".",
+      "deepExplanation": "Tanto os pronomes relativos (\"que\", \"quem\", \"onde\", \"cujo\", \"o qual\") quanto as conjunções subordinativas (\"que\", \"se\", \"embora\", \"quando\", \"porque\", \"conforme\", \"caso\", \"como\") exigem próclise obrigatória sempre que não houver pausa separando-os do verbo. Essa é uma das regras mais frequentes da FCC nas questões de reescrita e correção gramatical.",
+      "conceptualFoundation": "Próclise obrigatória em orações introduzidas por pronomes relativos e conjunções subordinativas.",
+      "resolutionStrategy": "1. Identifique a classe do conectivo antes do verbo (\"que\", \"embora\", \"quando\", \"caso\", \"porque\"). 2. Se for pronome relativo ou conjunção subordinativa, coloque o pronome átono antes do verbo!",
+      "trapAnalysis": "A banca costuma colocar ênclise elegante em orações adjetivas e adverbiais (\"os fatos que registraram-se\", \"quando dirigiu-se\"), enganando o ouvido do candidato.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os documentos que encaminharam-se à diretoria ainda aguardam assinatura final.",
+          "distractorAnalysis": "Incorreta. O pronome relativo \"que\" exige próclise obrigatória: \"que se encaminharam\"."
+        },
+        {
+          "letter": "B",
+          "text": "Caso apresentem-se novas testemunhas, o prazo de apuração será prorrogado por quinze dias.",
+          "distractorAnalysis": "Incorreta. A conjunção subordinativa condicional \"Caso\" exige próclise: \"Caso se apresentem\"."
+        },
+        {
+          "letter": "C",
+          "text": "Quando dirigiu-se ao posto avançado, o oficial constatou a regularidade da escala.",
+          "distractorAnalysis": "Incorreta. A conjunção temporal \"Quando\" atrai o pronome para antes do verbo: \"Quando se dirigiu\"."
+        },
+        {
+          "letter": "D",
+          "text": "O setor onde encontram-se os arquivos originais permanece sob controle eletrônico restrito.",
+          "distractorAnalysis": "Incorreta. O pronome relativo \"onde\" exige próclise obrigatória: \"onde se encontram\"."
+        },
+        {
+          "letter": "E",
+          "text": "A comissão concluiu a análise preliminar, embora se tratasse de demanda altamente complexa.",
+          "distractorAnalysis": "Correta. A conjunção subordinativa concessiva \"embora\" atrai corretamente o pronome \"se\" para a posição proclítica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E a conjunção subordinativa (\"embora\") mantém corretamente a próclise obrigatória (\"se tratasse\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-153",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 153,
+      "questionType": "colocacao_pronominal",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a colocação pronominal diante de advérbio (com ou sem vírgula) atende rigorosamente à norma padrão.",
+      "objectiveExplanation": "Na alternativa B, o advérbio \"Hoje\" vem seguido de vírgula, o que quebra a atração proclítica e torna correta a ênclise: \"Hoje, dispõe-se\".",
+      "deepExplanation": "Advérbios (\"sempre\", \"talvez\", \"aqui\", \"hoje\", \"ontem\", \"já\", \"ainda\", \"também\") são fatores obrigatórios de próclise quando NÃO há vírgula entre eles e o verbo (\"Hoje se dispõe\", \"Aqui se trabalha\"). Entretanto, se o advérbio vier isolado por VÍRGULA (pausa), sua força atrativa é quebrada e impõe-se a ênclise (\"Hoje, dispõe-se\", \"Aqui, trabalha-se\"), pois não se inicia oração com pronome átono após pausa.",
+      "conceptualFoundation": "Colocação pronominal com advérbio: próclise obrigatória sem vírgula versus ênclise obrigatória após pausa (vírgula).",
+      "resolutionStrategy": "1. Localize o advérbio antes do verbo. 2. Há vírgula entre o advérbio e o verbo? SIM → ênclise obrigatória! NÃO → próclise obrigatória!",
+      "trapAnalysis": "A banca explora os dois lados da regra na mesma questão: coloca vírgula com próclise (\"Aqui, se estuda\") e tira a vírgula mantendo ênclise (\"Sempre dedicou-se\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aqui, se respeitam rigorosamente todos os protocolos de segurança previstos no manual.",
+          "distractorAnalysis": "Incorreta. A vírgula após \"Aqui\" quebra a atração adverbial e proíbe a próclise; o correto é \"Aqui, respeitam-se\"."
+        },
+        {
+          "letter": "B",
+          "text": "Hoje, dispõe-se de tecnologia avançada para monitorar os pontos críticos da capital.",
+          "distractorAnalysis": "Correta. Havendo vírgula isolando o advérbio \"Hoje\", a atração proclítica cessa e impõe-se adequadamente a ênclise (\"dispõe-se\")."
+        },
+        {
+          "letter": "C",
+          "text": "O instrutor sempre dedicou-se com empenho à formação prática das novas turmas.",
+          "distractorAnalysis": "Incorreta. Sem vírgula após o advérbio \"sempre\", a próclise é obrigatória: \"sempre se dedicou\"."
+        },
+        {
+          "letter": "D",
+          "text": "Talvez apresente-se amanhã a versão definitiva do cronograma das provas físicas.",
+          "distractorAnalysis": "Incorreta. Sem vírgula entre o advérbio de dúvida \"Talvez\" e o verbo, exige-se próclise: \"Talvez se apresente\"."
+        },
+        {
+          "letter": "E",
+          "text": "Ontem, nos enviaram os dados atualizados referentes às ocorrências do interior.",
+          "distractorAnalysis": "Incorreta. A vírgula após \"Ontem\" interrompe a atração adverbial e impede próclise logo após a pausa: o correto é \"Ontem, enviaram-nos\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B a presença da vírgula após o advérbio \"Hoje\" justifica corretamente a ênclise (\"dispõe-se\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-154",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 154,
+      "questionType": "colocacao_pronominal",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a colocação pronominal junto a pronome indefinido ou demonstrativo está CORRETA segundo a norma padrão.",
+      "objectiveExplanation": "Na alternativa D, o pronome indefinido \"Todos\" atrai corretamente o pronome reflexivo \"se\" para antes do verbo: \"Todos se apresentaram\".",
+      "deepExplanation": "Além das negativas, relativos e advérbios, também exigem próclise obrigatória os pronomes indefinidos (\"tudo\", \"todos\", \"alguém\", \"ninguém\", \"muitos\", \"poucos\", \"outro\", \"qualquer\") e os pronomes demonstrativos (\"isso\", \"isto\", \"aquilo\", \"este\", \"esse\", \"aquele\") quando antecedem diretamente o verbo sem pausa.",
+      "conceptualFoundation": "Próclise obrigatória provocada por pronomes indefinidos e pronomes demonstrativos.",
+      "resolutionStrategy": "1. Identifique a palavra imediatamente anterior ao verbo. 2. Se for pronome indefinido (\"todos\", \"tudo\", \"alguém\", \"muitos\") ou demonstrativo (\"isso\", \"isto\", \"aquilo\"), exija próclise!",
+      "trapAnalysis": "Candidatos costumam confundir \"Todos apresentaram-se\" com sujeito comum (como \"Os soldados apresentaram-se\", em que a próclise/ênclise é facultativa), esquecendo que \"todos\" é pronome indefinido atrativo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tudo resolveu-se rapidamente assim que a chefia validou o novo despacho administrativo.",
+          "distractorAnalysis": "Incorreta. O pronome indefinido \"Tudo\" exige próclise obrigatória: \"Tudo se resolveu\"."
+        },
+        {
+          "letter": "B",
+          "text": "Isso refere-se diretamente ao cumprimento das metas previstas no plano trimestral.",
+          "distractorAnalysis": "Incorreta. O pronome demonstrativo \"Isso\" atrai obrigatoriamente o pronome para antes do verbo: \"Isso se refere\"."
+        },
+        {
+          "letter": "C",
+          "text": "Alguém esqueceu-se de registrar a saída da segunda viatura no livro de ocorrências.",
+          "distractorAnalysis": "Incorreta. O pronome indefinido \"Alguém\" exige próclise: \"Alguém se esqueceu\"."
+        },
+        {
+          "letter": "D",
+          "text": "Todos se apresentaram no horário determinado para iniciar a instrução de campo.",
+          "distractorAnalysis": "Correta. O pronome indefinido \"Todos\" atua como fator obrigatório de próclise, exigindo adequadamente \"se apresentaram\"."
+        },
+        {
+          "letter": "E",
+          "text": "Muitos dedicaram-se exclusivamente à resolução de questões comentadas durante a preparação.",
+          "distractorAnalysis": "Incorreta. O pronome indefinido \"Muitos\" atrai o pronome \"se\" para a próclise: \"Muitos se dedicaram\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D o pronome indefinido \"Todos\" atrai corretamente o pronome oblíquo átono para antes do verbo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-155",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 155,
+      "questionType": "colocacao_pronominal",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando as regras de emprego da mesóclise na norma padrão, assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa C, o verbo está no futuro do presente (\"realizará\") em início de período, sem qualquer fator de próclise, o que torna obrigatória a mesóclise: \"Realizar-se-á\".",
+      "deepExplanation": "A mesóclise (pronome inserido no meio do verbo, entre o infinitivo e as desinências -ei, -ás, -á, -emos, -ão, -ia, -iam...) ocorre EXCLUSIVAMENTE com verbos no futuro do presente ou no futuro do pretérito do indicativo, desde que NÃO haja fator de próclise! Se houver fator de próclise (palavra negativa, pronome relativo, advérbio sem vírgula, pronome indefinido), a próclise SEMPRE prevalece sobre a mesóclise (\"Não se realizará\", e nunca \"Não realizar-se-á\").",
+      "conceptualFoundation": "Mesóclise obrigatória em futuro do presente/pretérito sem palavra atrativa versus prevalência da próclise quando há fator atrativo.",
+      "resolutionStrategy": "1. Identifique se o verbo está no futuro do presente ou do pretérito. 2. Há palavra atrativa antes (não, que, sempre, todos)? SIM → próclise obrigatória (\"Não lhe enviarei\"). NÃO → mesóclise obrigatória (\"Enviar-lhe-ei\")!",
+      "trapAnalysis": "A banca costuma colocar mesóclise depois de \"não\", \"nunca\" ou \"que\" (\"Não realizar-se-á\"), ou aplicar mesóclise em verbos que não estão no futuro (ex.: pretérito perfeito).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Não realizar-se-á nenhuma alteração no calendário oficial sem prévia publicação em diário.",
+          "distractorAnalysis": "Incorreta. Havendo fator de próclise (o advérbio negativo \"Não\"), a próclise prevalece sobre a mesóclise: \"Não se realizará\"."
+        },
+        {
+          "letter": "B",
+          "text": "Os policiais que destacar-se-ão no curso serão homenageados na formatura de encerramento.",
+          "distractorAnalysis": "Incorreta. O pronome relativo \"que\" obriga a próclise, proibindo a mesóclise: \"que se destacarão\"."
+        },
+        {
+          "letter": "C",
+          "text": "Realizar-se-á na próxima semana a inspeção técnica dos equipamentos de comunicação móvel.",
+          "distractorAnalysis": "Correta. O verbo está no futuro do presente em início de período (sem fator atrativo), tornando obrigatória a mesóclise: \"Realizar-se-á\"."
+        },
+        {
+          "letter": "D",
+          "text": "Encaminhou-se-ia o documento ainda ontem caso o sistema não tivesse ficado indisponível.",
+          "distractorAnalysis": "Incorreta. Erro morfológico na formação da mesóclise: no futuro do pretérito de \"encaminhar\", a forma correta é \"Encaminhar-se-ia\" (nunca com raiz do pretérito perfeito)."
+        },
+        {
+          "letter": "E",
+          "text": "Jamais negar-lhe-íamos o acesso aos autos do procedimento disciplinar administrativo.",
+          "distractorAnalysis": "Incorreta. A palavra negativa \"Jamais\" atrai obrigatoriamente o pronome para antes do verbo: \"Jamais lhe negaríamos\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C a mesóclise é usada corretamente no futuro do presente em início de frase, sem fator de próclise."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-156",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 156,
+      "questionType": "colocacao_pronominal",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que há ERRO de colocação pronominal por emprego indevido de ênclise em verbo no futuro ou no particípio.",
+      "objectiveExplanation": "Na alternativa D, o particípio \"entregue\" não admite ênclise (\"entregue-nos\"); o pronome átono jamais pode ligar-se posposto a verbo no particípio.",
+      "deepExplanation": "A gramática normativa impõe duas proibições absolutas quanto à ênclise: (1) NUNCA se usa ênclise em verbos no futuro do presente ou no futuro do pretérito (\"enviará-lhe\", \"faria-se\"); (2) NUNCA se usa ênclise em verbos no particípio (\"tinha entregado-me\", \"havia dito-lhe\", \"foi entregue-nos\"). Nos tempos compostos, o pronome se liga ao verbo auxiliar (\"tinha-me entregado\", \"haviam-no avisado\", ou proclítico se houver atração).",
+      "conceptualFoundation": "Proibições absolutas de ênclise: verbos no futuro do presente, futuro do pretérito e particípio.",
+      "resolutionStrategy": "1. Leia com atenção o comando (INCORRETA!). 2. Identifique a forma verbal imediatamente antes do hífen + pronome. 3. Se for futuro ou particípio, encontrou o erro!",
+      "trapAnalysis": "Em locuções com particípio, o pronome costuma parecer natural preso ao último verbo (\"tinha informado-lhe\", \"foi entregue-nos\"), mas isso é terminantemente proibido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O comando havia-nos comunicado antecipadamente a mudança de turno no batalhão.",
+          "distractorAnalysis": "Correta (não é o gabarito). Em locução com particípio sem fator atrativo, o pronome liga-se corretamente ao verbo auxiliar: \"havia-nos comunicado\"."
+        },
+        {
+          "letter": "B",
+          "text": "Enviar-lhes-ei ainda hoje a relação nominal dos agentes escalados para o evento.",
+          "distractorAnalysis": "Correta. Futuro do presente sem palavra atrativa exige corretamente mesóclise: \"Enviar-lhes-ei\"."
+        },
+        {
+          "letter": "C",
+          "text": "Não se divulgarão os dados preliminares antes da conferência oficial da diretoria.",
+          "distractorAnalysis": "Correta. A palavra negativa \"Não\" impõe próclise antes do verbo no futuro: \"Não se divulgarão\"."
+        },
+        {
+          "letter": "D",
+          "text": "O relatório técnico foi entregue-nos sem o visto da chefia imediata responsável.",
+          "distractorAnalysis": "Incorreta (gabarito). É terminantemente proibido empregar ênclise após verbo no particípio (\"entregue-nos\"). O correto seria \"foi-nos entregue\"."
+        },
+        {
+          "letter": "E",
+          "text": "A comissão já nos tinha enviado as diretrizes atualizadas no início da semana.",
+          "distractorAnalysis": "Correta. O advérbio \"já\" atrai o pronome para antes do verbo auxiliar: \"já nos tinha enviado\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Apenas D comete o erro proibido de ênclise em verbo no particípio (\"entregue-nos\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-157",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 157,
+      "questionType": "colocacao_pronominal",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a colocação pronominal na locução verbal está inteiramente de acordo com a norma padrão.",
+      "objectiveExplanation": "Na alternativa B, diante de locução com infinitivo precedida de fator de próclise (\"não\"), a norma culta aceita corretamente tanto a próclise ao auxiliar (\"não lhe queriam entregar\") quanto a ênclise ao infinitivo (\"não queriam entregar-lhe\").",
+      "deepExplanation": "Nas locuções verbais: (1) Auxiliar + INFINITIVO ou GERÚNDIO: sem palavra atrativa, cabem três posições (ênclise ao auxiliar, próclise ao principal ou ênclise ao principal); com palavra atrativa, cabem próclise ao auxiliar OU ênclise ao infinitivo/gerúndio (\"não se deve falar\" / \"não deve falar-se\"), mas NÃO se deixa o pronome solto sem hífen antes do principal com sentido de \"pendurado\"; (2) Auxiliar + PARTICÍPIO: NUNCA se usa ênclise ao particípio! Com palavra atrativa, apenas próclise ao auxiliar (\"não se tinha feito\").",
+      "conceptualFoundation": "Colocação pronominal em locuções verbais (auxiliar + infinitivo/gerúndio/particípio) com e sem palavra atrativa.",
+      "resolutionStrategy": "1. Identifique a forma nominal do verbo principal (infinitivo, gerúndio ou particípio). 2. Se for particípio, proíba ênclise ao principal. 3. Verifique se há palavra atrativa (negativa, relativa, conjunção subordinativa): se houver, proíba ênclise ao verbo auxiliar!",
+      "trapAnalysis": "A banca costuma colocar palavra negativa antes de locução com ênclise ao auxiliar (\"não devo-me ausentar\" → errado!) ou ênclise ao particípio (\"tem dado-lhe\" → errado!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os agentes não podem-se ausentar do posto sem prévia autorização do superior.",
+          "distractorAnalysis": "Incorreta. A palavra negativa \"não\" impede a ênclise ao verbo auxiliar (\"não podem-se\"); o correto é \"não se podem ausentar\" ou \"não podem ausentar-se\"."
+        },
+        {
+          "letter": "B",
+          "text": "Os servidores não queriam entregar-lhe o documento sem antes conferir a identificação.",
+          "distractorAnalysis": "Correta. Em locução com infinitivo precedida de negativa, admite-se perfeitamente a ênclise ao infinitivo (\"entregar-lhe\"), além da próclise ao auxiliar (\"não lhe queriam entregar\")."
+        },
+        {
+          "letter": "C",
+          "text": "A comissão tem avaliado-os com extremo rigor durante todas as fases eliminatórias.",
+          "distractorAnalysis": "Incorreta. Não se admite ênclise ligada ao particípio (\"avaliado-os\"); o correto seria \"tem-nos avaliado\"."
+        },
+        {
+          "letter": "D",
+          "text": "Quando foi-me solicitado o relatório, o arquivo já estava devidamente finalizado.",
+          "distractorAnalysis": "Incorreta. A conjunção subordinativa \"Quando\" impede ênclise ao verbo auxiliar (\"foi-me\") e \"solicitado\" é particípio; o correto é \"Quando me foi solicitado\"."
+        },
+        {
+          "letter": "E",
+          "text": "Se apresentar-nos o comprovante até sexta-feira, a inscrição será regularmente homologada.",
+          "distractorAnalysis": "Incorreta. A conjunção condicional \"Se\" exige próclise ao verbo simples (\"apresentar\"), impedindo a ênclise: \"Se nos apresentar\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B a locução verbal com infinitivo e negativa respeita a norma padrão (ênclise ao infinitivo: \"entregar-lhe\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-158",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 158,
+      "questionType": "colocacao_pronominal",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a adaptação fonética dos pronomes oblíquos átonos \"o/a/os/as\" em posição enclítica está inteiramente CORRETA.",
+      "objectiveExplanation": "Na alternativa C, o verbo \"revisar\" termina em \"-r\", que cai para receber a forma pronominal \"-lo\" (\"revisá-lo\" com acento agudo no \"a\" tônico), e \"conferiram\" termina em som nasal \"-m\", exigindo \"-no\" (\"conferiram-no\").",
+      "deepExplanation": "Na ênclise com pronomes oblíquos diretos (\"o, a, os, as\"): (1) se o verbo termina em \"-r\", \"-s\" ou \"-z\", suprime-se essa consoante e o pronome assume as formas \"-lo, -la, -los, -las\" (observando acentuação gráfica: \"revisá-lo\", \"mantê-la\", \"compô-los\", \"pô-la\"); (2) se o verbo termina em som nasal (\"-m\", \"-ão\", \"-õe\"), o pronome assume as formas \"-no, -na, -nos, -nas\" (\"fizeram-no\", \"dispõem-na\", \"põe-no\").",
+      "conceptualFoundation": "Adaptação fonética da ênclise: formas pronominais \"-lo/-la/-los/-las\" (após r, s, z) e \"-no/-na/-nos/-nas\" (após terminação nasal).",
+      "resolutionStrategy": "1. Olhe a última letra do verbo antes do hífen. 2. Termina em R, S ou Z? Corte a letra e use LO/LA/LOS/LAS (cheque acento!). 3. Termina em M, ÃO ou ÕE? Mantenha tudo e use NO/NA/NOS/NAS!",
+      "trapAnalysis": "A banca costuma esquecer o acento em oxítonas terminadas em \"a/e/o\" (\"revisa-lo\", \"mante-la\"), ou usar \"-lo\" depois de som nasal (\"fizeram-lo\"), ou \"-o\" depois de \"r/s/z\" (\"fazer-o\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os relatórios foram recebidos ontem, mas os diretores ainda não conseguiram analisa-los.",
+          "distractorAnalysis": "Incorreta. Após a queda do \"r\", \"analisa\" é oxítona terminada em \"a\", exigindo acento agudo: \"analisá-los\"."
+        },
+        {
+          "letter": "B",
+          "text": "A testemunha entregou os documentos e os agentes arquivaram-los imediatamente no cofre.",
+          "distractorAnalysis": "Incorreta. Verbo terminado em som nasal \"-m\" exige a forma \"-nos\", não \"-los\": \"arquivaram-nos\"."
+        },
+        {
+          "letter": "C",
+          "text": "O chefe decidiu revisá-lo com calma, depois que os técnicos conferiram-no na sede.",
+          "distractorAnalysis": "Correta. \"Revisar + o\" → \"revisá-lo\" (com acento agudo na oxítona em \"a\"), e \"conferiram + o\" (som nasal \"-m\") → \"conferiram-no\"."
+        },
+        {
+          "letter": "D",
+          "text": "O perito recolheu o fragmento e precisou mantê-o sob refrigeração até o exame final.",
+          "distractorAnalysis": "Incorreta. O infinitivo \"manter\" termina em \"-r\", que se suprime para assumir a forma \"-lo\": \"mantê-lo\"."
+        },
+        {
+          "letter": "E",
+          "text": "As novas normas são rígidas, e a direção pretende faze-las cumprir em todo o estado.",
+          "distractorAnalysis": "Incorreta. Falta o acento circunflexo na oxítona terminada em \"e\" após a queda do \"r\": \"fazê-las\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C tanto a adaptação \"-lo\" (com acentuação correta) quanto a forma nasal \"-no\" atendem à norma padrão."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-159",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 159,
+      "questionType": "colocacao_pronominal",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a colocação pronominal com a construção \"em + gerúndio\" ou em oração optativa/exclamativa está inteiramente CORRETA.",
+      "objectiveExplanation": "Na alternativa E, a estrutura \"Em se tratando de\" segue a regra obrigatória de próclise para construções formadas pela preposição \"em\" + pronome átono + gerúndio.",
+      "deepExplanation": "Três regras refinadas da gramática normativa cobradas pela FCC: (1) na estrutura \"em + gerúndio\", a próclise é obrigatória (\"Em se tratando de\", \"Em se confirmando\"); (2) em frases optativas (que exprimem desejo) ou exclamativas, usa-se próclise (\"Deus lhe pague!\", \"Bons ventos o levem!\"); (3) em gerúndio SEM a preposição \"em\", usa-se ênclise (\"tratando-se de\", \"referindo-se a\"), salvo se houver palavra negativa antes.",
+      "conceptualFoundation": "Colocação pronominal em construções \"em + gerúndio\" (próclise obrigatória), gerúndio simples (ênclise) e frases optativas/exclamativas (próclise).",
+      "resolutionStrategy": "1. Viu \"Em\" + gerúndio? Exija próclise (\"Em se tratando\", \"Em se verificando\"). 2. Viu gerúndio sem \"em\" e sem negativa? Exija ênclise (\"Tratando-se\"). 3. Viu frase exclamativa de desejo? Exija próclise!",
+      "trapAnalysis": "A banca costuma trocar \"Em se tratando de\" por \"Em tratando-se de\" e \"Tratando-se de\" (sem \"em\") por \"Se tratando de\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Em tratando-se de segurança pública, toda medida preventiva merece atenção prioritária.",
+          "distractorAnalysis": "Incorreta. A construção \"em + gerúndio\" exige próclise obrigatória: \"Em se tratando de\"."
+        },
+        {
+          "letter": "B",
+          "text": "Se confirmando a previsão de chuva intensa, a operação externa será reagendada.",
+          "distractorAnalysis": "Incorreta. Não se inicia período com pronome oblíquo átono; o correto é \"Confirmando-se\" ou \"Em se confirmando\"."
+        },
+        {
+          "letter": "C",
+          "text": "Em verificando-se qualquer irregularidade no equipamento, comunique imediatamente o setor.",
+          "distractorAnalysis": "Incorreta. Com a preposição \"em\" seguida de gerúndio, a próclise é obrigatória: \"Em se verificando\"."
+        },
+        {
+          "letter": "D",
+          "text": "O comandante encerrou o discurso dizendo: proteja-os Deus em todas as missões!",
+          "distractorAnalysis": "Incorreta. Frases optativas (que expressam voto/desejo) pedem tradicionalmente próclise: \"Deus os proteja!\"."
+        },
+        {
+          "letter": "E",
+          "text": "Em se tratando de direitos fundamentais, exige-se estrita observância à legalidade.",
+          "distractorAnalysis": "Correta. \"Em se tratando\" cumpre rigorosamente a regra de próclise na estrutura \"em + gerúndio\", e \"exige-se\" evita próclise após vírgula."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E a construção \"em + gerúndio\" traz próclise obrigatória (\"Em se tratando\") e a segunda oração emprega ênclise correta após vírgula (\"exige-se\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-160",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 160,
+      "questionType": "colocacao_pronominal",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que TODAS as colocações pronominais do período atendem rigorosamente à norma padrão, no estilo FCC.",
+      "objectiveExplanation": "Na alternativa A, os três pontos são perfeitos: próclise obrigatória com \"não\" (\"não se alteraram\"), ênclise após vírgula sem palavra atrativa (\"observou-se\") e próclise obrigatória com conjunção subordinativa \"porque\" (\"porque lhe faltavam\").",
+      "deepExplanation": "Em questões avançadas de colocação pronominal da FCC, cada período traz de dois a três pronomes oblíquos átonos combinando fatores de atração distintos (negativa, vírgula/pausa, conjunção subordinativa, futuro sem atração, relativo). O único método à prova de erros é auditar pronome por pronome isoladamente.",
+      "conceptualFoundation": "Revisão integrada de colocação pronominal: fatores de próclise, pausa (vírgula), ênclise e mesóclise em um mesmo período.",
+      "resolutionStrategy": "1. Circule mentalmente cada pronome átono do período. 2. Identifique a palavra imediatamente à esquerda e o tempo verbal do verbo associado. 3. Rejeite a alternativa assim que encontrar uma única violação.",
+      "trapAnalysis": "A banca acerta deliberadamente os dois primeiros pronomes de cada alternativa incorreta e coloca o desvio no último pronome do período.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Embora as regras não se tenham alterado, observou-se certa demora na triagem porque lhe faltavam dados completos.",
+          "distractorAnalysis": "Correta. \"Não se tenham alterado\" (negativa atrai próclise), \"observou-se\" (após vírgula, ênclise obrigatória) e \"porque lhe faltavam\" (conjunção subordinativa atrai próclise)."
+        },
+        {
+          "letter": "B",
+          "text": "As medidas não aplicaram-se de imediato, mas espera-se que o novo sistema resolva-nos o problema.",
+          "distractorAnalysis": "Incorreta. Dois erros: \"não aplicaram-se\" (correto: \"não se aplicaram\") e \"que o novo sistema resolva-nos\" (a conjunção integrante \"que\" exige próclise: \"que o novo sistema nos resolva\")."
+        },
+        {
+          "letter": "C",
+          "text": "Encaminhou-se o processo à assessoria; contudo, ninguém manifestou-se até o final da tarde.",
+          "distractorAnalysis": "Incorreta. \"Encaminhou-se\" está correto, mas \"ninguém manifestou-se\" viola a próclise obrigatória diante da palavra negativa \"ninguém\": \"ninguém se manifestou\"."
+        },
+        {
+          "letter": "D",
+          "text": "Quando se encerrou o prazo, se divulgou o resultado que todos aguardavam com expectativa.",
+          "distractorAnalysis": "Incorreta. Após a vírgula que fecha a oração adverbial, não há palavra atrativa, tornando incorreta a próclise \"se divulgou\": o correto é \"divulgou-se\"."
+        },
+        {
+          "letter": "E",
+          "text": "Não fará-se nenhuma exceção ao regulamento, pois todos devem submeter-se às normas vigentes.",
+          "distractorAnalysis": "Incorreta. \"Não fará-se\" comete duplo erro: ênclise proibida no futuro e violação da atração negativa \"Não\" (correto: \"Não se fará\")."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A os três pronomes oblíquos átonos respeitam integralmente as regras de atração e pausa da norma padrão."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-161",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01", "PORT-PONT-01"],
+      "questionNumber": 161,
+      "questionType": "sintaxe",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o pronome oblíquo átono substitui corretamente o termo destacado segundo a transitividade verbal (\"o/a/os/as\" como objeto direto versus \"lhe/lhes\" como objeto indireto).",
+      "objectiveExplanation": "Na alternativa A, \"comunicar\" (no sentido de avisar alguém) rege \"a alguém\" (OI) quando já há OD (\"o horário\"), legitimando o uso de \"lhe\" (\"comunicou-lhe o horário\").",
+      "deepExplanation": "Um clássico da FCC é substituir complementos nominais por pronomes oblíquos átonos: (1) \"o, a, os, as\" (e variantes \"lo/la, no/na\") substituem exclusivamente OBJETO DIRETO (verbos transitivos diretos); (2) \"lhe, lhes\" substituem exclusivamente OBJETO INDIRETO regido por \"a\" (e em geral referente a pessoa, ou com valor possessivo). Nunca se usa \"lhe\" para substituir objeto direto (ex.: \"ajudá-lo\", nunca \"ajudar-lhe\" na norma estrita como VTD).",
+      "conceptualFoundation": "Função sintática dos pronomes oblíquos átonos: \"o/a/os/as\" (objeto direto) versus \"lhe/lhes\" (objeto indireto com preposição \"a\").",
+      "resolutionStrategy": "1. Analise a transitividade do verbo da alternativa. 2. VTD? Exija \"o/a/os/as\" (ou lo/la, no/na). 3. VTI com preposição \"a\" (pessoa)? Exija \"lhe/lhes\"!",
+      "trapAnalysis": "A banca costuma colocar \"lhe\" junto a verbos transitivos diretos (\"convidar-lhe\", \"encontrar-lhe\", \"elogiou-lhe\") ou \"o/a\" junto a verbos transitivos indiretos (\"obedecê-lo\", \"pertencê-lo\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A secretaria comunicou-lhe o novo horário da entrevista com antecedência.",
+          "distractorAnalysis": "Correta. \"Comunicar\" funciona como VTDI: \"o novo horário\" é objeto direto e \"lhe\" (= a ele/a ela) é corretamente o objeto indireto."
+        },
+        {
+          "letter": "B",
+          "text": "O comando chamou o soldado destaque e elogiou-lhe publicamente diante da tropa.",
+          "distractorAnalysis": "Incorreta. \"Elogiar\" é VTD (elogia alguém, não \"a alguém\"); o pronome correto é \"o\": \"elogiou-o publicamente\"."
+        },
+        {
+          "letter": "C",
+          "text": "A testemunha não compareceu à sede, mas os agentes encontraram-lhe no bairro vizinho.",
+          "distractorAnalysis": "Incorreta. \"Encontrar\" é VTD; deve-se usar \"encontraram-na\" (adaptação fonética após \"-m\"), nunca \"encontraram-lhe\"."
+        },
+        {
+          "letter": "D",
+          "text": "A nova diretriz foi divulgada e a equipe procurou obedecê-la durante todo o semestre.",
+          "distractorAnalysis": "Incorreta. \"Obedecer\" é VTI (rege \"a\"); não admite o pronome objeto direto \"la\". O correto é \"obedecer a ela\" (ou \"lhes obedecer\" no plural)."
+        },
+        {
+          "letter": "E",
+          "text": "Os candidatos concluíram a prova e a banca convidou-lhes para a entrega documental.",
+          "distractorAnalysis": "Incorreta. \"Convidar\" é VTD (convida alguém); o correto é \"convidou-os para a entrega documental\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A o pronome \"lhe\" desempenha corretamente a função de objeto indireto exigida pela regência de \"comunicar algo a alguém\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-162",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01", "PORT-PONT-01"],
+      "questionNumber": 162,
+      "questionType": "sintaxe",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego dos pronomes pessoais retos e oblíquos (\"eu/mim\", \"tu/ti\", \"comigo/conosco\") está inteiramente de acordo com a norma padrão.",
+      "objectiveExplanation": "Na alternativa D, \"para eu revisar\" emprega corretamente o pronome reto \"eu\" como sujeito do verbo no infinitivo \"revisar\", e \"entre mim e você\" emprega corretamente o pronome oblíquo tônico \"mim\" após a preposição \"entre\".",
+      "deepExplanation": "Duas regras clássicas e muito frequentes na IBFC e na FCC: (1) \"eu\" (pronome reto) exerce função de SUJEITO de verbo no infinitivo (\"para eu fazer\", \"sem eu perceber\"), enquanto \"mim\" (pronome oblíquo tônico) é complemento precedido de preposição, NÃO exercendo função de sujeito (\"entre mim e você\", \"trouxe para mim\"); (2) após a preposição \"entre\" (\"entre mim e você\", nunca \"entre eu e você\"), usam-se pronomes oblíquos tônicos (exceto \"você/ele/ela\", que têm forma única).",
+      "conceptualFoundation": "Emprego de pronomes pessoais do caso reto (\"eu\", sujeito) versus oblíquo tônico (\"mim\", após preposição sem sujeito verbal).",
+      "resolutionStrategy": "1. Há verbo no infinitivo depois de \"para/sem\"? Se o pronome praticar essa ação, use \"eu\" (\"para eu revisar\"). 2. Não há verbo, apenas preposição (\"entre\", \"contra\", \"para\")? Use \"mim\" (\"entre mim e você\", \"trouxe para mim\")!",
+      "trapAnalysis": "A banca costuma trocar \"para eu fazer\" por \"para mim fazer\" e \"entre mim e você\" por \"entre eu e você\", explorando o som hipercorreto da oralidade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O chefe trouxe o relatório preliminar para mim assinar ainda antes do fim do expediente.",
+          "distractorAnalysis": "Incorreta. Há verbo no infinitivo (\"assinar\") cujo sujeito é a 1ª pessoa; logo, exige-se pronome reto: \"para eu assinar\"."
+        },
+        {
+          "letter": "B",
+          "text": "Ficou acordado entre eu e você que a revisão do edital seria concluída nesta sexta-feira.",
+          "distractorAnalysis": "Incorreta. Após a preposição \"entre\" (sem verbo regido pelo pronome), deve-se usar o pronome oblíquo tônico \"mim\": \"entre mim e você\"."
+        },
+        {
+          "letter": "C",
+          "text": "Sem mim confirmar a presença, a comissão não poderá fechar a lista final dos inscritos.",
+          "distractorAnalysis": "Incorreta. \"Confirmar\" tem sujeito expresso; deve-se empregar o pronome reto \"eu\": \"Sem eu confirmar\"."
+        },
+        {
+          "letter": "D",
+          "text": "O processo foi separado para eu revisar os anexos; quanto à escala, tudo ficou acertado entre mim e você.",
+          "distractorAnalysis": "Correta. \"Para eu revisar\" traz \"eu\" como sujeito do infinitivo, e \"entre mim e você\" traz corretamente \"mim\" após a preposição \"entre\"."
+        },
+        {
+          "letter": "E",
+          "text": "Não existe qualquer divergência técnica entre eu e o novo coordenador do setor.",
+          "distractorAnalysis": "Incorreta. Depois da preposição \"entre\", não se usa \"eu\", e sim o oblíquo tônico \"mim\": \"entre mim e o novo coordenador\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D os pronomes \"eu\" (sujeito de infinitivo) e \"mim\" (oblíquo tônico após preposição \"entre\") estão empregados corretamente."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-163",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 163,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a pontuação está inteiramente CORRETA, sem incorrer na separação proibida entre sujeito e verbo.",
+      "objectiveExplanation": "Na alternativa E, o aposto explicativo \"órgão responsável pelo controle disciplinar\" está corretamente isolado entre DUAS vírgulas (abertura e fechamento), mantendo intacta a ligação sintática entre o sujeito e o verbo.",
+      "deepExplanation": "A regra número um de pontuação em qualquer concurso brasileiro é: NÃO SE SEPARA SUJEITO DO VERBO com UMA vírgula simples — nem mesmo quando o sujeito é longo, composto ou oracional! Entretanto, é plenamente permitido (e obrigatório) inserir DUAS vírgulas para isolar um termo intercalado (como aposto explicativo, adjunto adverbial ou oração explicativa) entre o sujeito e o verbo, pois o par de vírgulas não quebra a ligação sintática — apenas marca a intercalação.",
+      "conceptualFoundation": "Pontuação: proibição de vírgula simples separando sujeito e predicado (verbo) versus uso correto de duas vírgulas isolando termo intercalado.",
+      "resolutionStrategy": "1. Encontre o verbo principal e pergunte \"quem/o que\" pratica a ação para delimitar todo o sujeito. 2. Há uma única vírgula logo antes do verbo separando-o do sujeito? Descarte imediatamente! 3. Há duas vírgulas cercando um termo explicativo/adverbial? Teste ler a frase pulando esse trecho: se a ligação sujeito-verbo estiver limpa, está correta!",
+      "trapAnalysis": "A banca escreve sujeitos longos (com 10 a 15 palavras) para provocar no candidato o desejo respiratório de pôr uma vírgula antes do verbo — armadilha clássica da IBFC e da FCC!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Todos os candidatos aprovados nas etapas objetiva e discursiva do último certame estadual, deverão comparecer à inspeção.",
+          "distractorAnalysis": "Incorreta. Há uma única vírgula proibida separando o sujeito longo (\"Todos os candidatos aprovados...\") do verbo (\"deverão\")."
+        },
+        {
+          "letter": "B",
+          "text": "O novo protocolo de atendimento às ocorrências urbanas de maior complexidade, entrou em vigor ontem.",
+          "distractorAnalysis": "Incorreta. Separa erroneamente o sujeito do seu verbo com vírgula simples antes de \"entrou\"."
+        },
+        {
+          "letter": "C",
+          "text": "O comandante do batalhão e os chefes das seções administrativas, avaliaram positivamente o resultado mensal.",
+          "distractorAnalysis": "Incorreta. Separa o sujeito composto (\"O comandante... e os chefes...\") do verbo \"avaliaram\" por meio de vírgula proibida."
+        },
+        {
+          "letter": "D",
+          "text": "A entrega pontual de todos os relatórios técnicos solicitados pela diretoria geral, é requisito indispensável.",
+          "distractorAnalysis": "Incorreta. Coloca vírgula simples entre o sujeito (\"A entrega pontual...\") e o verbo de ligação (\"é\")."
+        },
+        {
+          "letter": "E",
+          "text": "A corregedoria, órgão responsável pelo controle disciplinar, divulgou as metas de celeridade para o semestre.",
+          "distractorAnalysis": "Correta. As duas vírgulas isolam exatamente o aposto explicativo intercalado (\"órgão responsável pelo controle disciplinar\"), preservando intacta a ligação entre o sujeito \"A corregedoria\" e o verbo \"divulgou\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E não ocorre vírgula simples separando sujeito e verbo; as duas vírgulas isolam corretamente um aposto explicativo intercalado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-164",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 164,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a pontuação está CORRETA, sem separar o verbo de seus complementos nem o nome de seu complemento nominal ou adjunto adnominal.",
+      "objectiveExplanation": "Na alternativa C, a vírgula isola corretamente apenas o adjunto adverbial antecipado (\"Após cuidadosa análise dos autos,\"), mantendo verbo e complemento direto unidos sem pausa indevida.",
+      "deepExplanation": "Assim como não se separa sujeito de verbo, a norma padrão PROÍBE separar por vírgula simples: (1) o verbo de seu objeto direto ou objeto indireto (inclusive oração subordinada substantiva objetiva direta iniciada por \"que\"); (2) o nome (substantivo/adjetivo) de seu complemento nominal ou adjunto adnominal restritivo; (3) o verbo de ligação de seu predicativo.",
+      "conceptualFoundation": "Pontuação: proibição de vírgula entre verbo e complementos (OD/OI) ou entre nome e complemento nominal/adjunto adnominal.",
+      "resolutionStrategy": "1. Procure vírgula antes de \"que\" (conjunção integrante) ou antes de \"de/a/sobre\" ligando um termo ao verbo/nome que o rege. 2. Lembre-se: pausa de leitura na fala NÃO autoriza vírgula na escrita!",
+      "trapAnalysis": "A vírgula imediatamente antes de \"que\" em orações objetivas diretas (\"Informamos, que...\") é um dos erros de redação oficial mais comuns e um dos alvos favoritos da IBFC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O setor de recursos humanos informou, que os comprovantes deverão ser entregues até sexta-feira.",
+          "distractorAnalysis": "Incorreta. Separa erroneamente o verbo \"informou\" de seu objeto direto oracional (\"que os comprovantes deverão ser entregues...\")."
+        },
+        {
+          "letter": "B",
+          "text": "Os agentes mantêm plena confiança, na eficiência do novo sistema de despacho eletrônico.",
+          "distractorAnalysis": "Incorreta. A vírgula separa o substantivo \"confiança\" de seu complemento nominal (\"na eficiência do novo sistema\")."
+        },
+        {
+          "letter": "C",
+          "text": "Após cuidadosa análise dos autos, a comissão encaminhou o parecer conclusivo ao comando.",
+          "distractorAnalysis": "Correta. A vírgula isola adequadamente o adjunto adverbial deslocado \"Após cuidadosa análise dos autos\", preservando a união entre sujeito, verbo e complementos."
+        },
+        {
+          "letter": "D",
+          "text": "A diretoria autorizou a compra de, novos equipamentos de radiocomunicação para o interior.",
+          "distractorAnalysis": "Incorreta. A vírgula jamais pode separar a preposição \"de\" do seu termo regido (\"novos equipamentos\")."
+        },
+        {
+          "letter": "E",
+          "text": "A perícia entregou, o laudo balístico definitivo antes do prazo estipulado pela autoridade.",
+          "distractorAnalysis": "Incorreta. Separa indevidamente o verbo transitivo direto (\"entregou\") de seu objeto direto (\"o laudo balístico definitivo\")."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C a vírgula exerce função legítima (isolar adjunto adverbial antecipado), sem romper laços sintáticos essenciais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-165",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 165,
+      "questionType": "pontuacao",
+      "commandType": "inference",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Compare as duas frases a seguir:\n\nI. Os soldados, que concluíram o curso tático, foram designados para o patrulhamento especial.\nII. Os soldados que concluíram o curso tático foram designados para o patrulhamento especial.\n\nAssinale a alternativa que interpreta CORRETAMENTE a diferença sintática e semântica produzida pelas vírgulas.",
+      "objectiveExplanation": "Na alternativa B, a frase I apresenta oração adjetiva explicativa (isolada por vírgulas, indicando que TODOS os soldados concluíram o curso), enquanto a frase II apresenta oração adjetiva restritiva (sem vírgulas, indicando que APENAS PARTE dos soldados concluiu o curso).",
+      "deepExplanation": "A pontuação das orações subordinadas adjetivas altera radicalmente o SENTIDO do texto (questão clássica da FCC e da IBFC): (1) COM vírgulas → oração subordinada adjetiva EXPLICATIVA: acrescenta uma informação acessória válida para TODO o conjunto citado (todos os soldados concluíram o curso e foram designados); (2) SEM vírgulas → oração subordinada adjetiva RESTRITIVA: delimita/seleciona apenas um SUBCONJUNTO (apenas os soldados que concluíram o curso foram designados; os demais não!).",
+      "conceptualFoundation": "Pontuação e alteração de sentido em orações subordinadas adjetivas explicativas (com vírgulas) versus restritivas (sem vírgulas).",
+      "resolutionStrategy": "1. Viu \"que\" + oração entre vírgulas → pense em \"TODOS\" (explicativa). 2. Viu \"que\" + oração sem vírgulas → pense em \"APENAS AQUELES QUE\" (restritiva).",
+      "trapAnalysis": "O candidato costuma achar que as vírgulas são meramente estilísticas/opcionais ou inverter os rótulos \"restritiva\" e \"explicativa\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ambas as frases possuem exatamente o mesmo sentido, sendo as vírgulas em I meramente facultativas.",
+          "distractorAnalysis": "Incorreta. A presença ou ausência das vírgulas modifica diretamente a extensão semântica do sujeito \"Os soldados\" (todos versus apenas parte)."
+        },
+        {
+          "letter": "B",
+          "text": "Em I, a oração adjetiva é explicativa e indica que todos os soldados concluíram o curso; em II, é restritiva e indica que apenas parte deles concluiu o curso.",
+          "distractorAnalysis": "Correta. As vírgulas em I transformam a oração em explicativa (generaliza a característica para todo o grupo); sua ausência em II torna a oração restritiva (restringe a designação a um subconjunto)."
+        },
+        {
+          "letter": "C",
+          "text": "Em I, a oração é restritiva, selecionando apenas os concluintes; em II, é explicativa, abrangendo toda a tropa.",
+          "distractorAnalysis": "Incorreta. Inverte completamente as definições: explicativa = com vírgulas; restritiva = sem vírgulas."
+        },
+        {
+          "letter": "D",
+          "text": "A frase II está gramaticalmente incorreta, pois toda oração iniciada pelo pronome relativo \"que\" exige isolamento por vírgulas.",
+          "distractorAnalysis": "Incorreta. Orações adjetivas restritivas são perfeitamente corretas e não levam vírgula."
+        },
+        {
+          "letter": "E",
+          "text": "Em I, apenas a segunda vírgula é obrigatória, pois a primeira separa indevidamente o sujeito do pronome relativo.",
+          "distractorAnalysis": "Incorreta. A oração explicativa intercalada exige obrigatoriamente o PAR de vírgulas (abertura e fechamento); deixar só uma separaria sujeito e verbo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Apenas B descreve com precisão a oposição semântica e sintática entre oração adjetiva explicativa (I) e restritiva (II)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-166",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 166,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a pontuação de adjunto adverbial deslocado, vocativo ou aposto explicativo está inteiramente de acordo com a norma padrão.",
+      "objectiveExplanation": "Na alternativa E, o vocativo \"Senhor Comandante\" está corretamente isolado por vírgula no início da fala, e o adjunto adverbial de tempo deslocado \"ainda hoje\" não quebra laço sintático proibido.",
+      "deepExplanation": "Três usos obrigatórios da vírgula em provas policiais: (1) VOCATIVO (chamamento direto ao interlocutor) → sempre isolado por vírgula(s), em qualquer posição da frase (\"Senhor Comandante, os dados chegaram\"); (2) APOSTO EXPLICATIVO → sempre isolado por vírgula(s), travessões ou parênteses; (3) ADJUNTO ADVERBIAL deslocado: se for LONGO (3 ou mais palavras), a vírgula é obrigatória; se for CURTO (1 ou 2 palavras), é facultativa (\"Ontem[,] a equipe saiu\"), mas se vier intercalado exige as duas vírgulas ou nenhuma!",
+      "conceptualFoundation": "Emprego da vírgula para isolar vocativo, aposto explicativo e adjunto adverbial deslocado (curto versus longo).",
+      "resolutionStrategy": "1. Localize chamamentos (vocativos) e confira se estão separados por vírgula(s). 2. Localize termos intercalados (adjuntos adverbiais ou apostos) e exija o PAR de vírgulas (nunca apenas uma).",
+      "trapAnalysis": "Um erro clássico da FCC é omitir uma das duas vírgulas de um termo intercalado (abrindo antes do aposto ou adjunto, mas esquecendo de fechar antes do verbo!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O sargento, durante toda a noite de sexta-feira permaneceu atento às chamadas via rádio.",
+          "distractorAnalysis": "Incorreta. Falta a segunda vírgula para fechar o adjunto adverbial longo intercalado; do modo escrito, separa-se o sujeito do verbo."
+        },
+        {
+          "letter": "B",
+          "text": "Solicito, caros candidatos que confiram o número da sala antes de ingressar no prédio.",
+          "distractorAnalysis": "Incorreta. O vocativo \"caros candidatos\" está intercalado e exige o par de vírgulas (falta a vírgula após \"candidatos\")."
+        },
+        {
+          "letter": "C",
+          "text": "Salvador capital do estado da Bahia, recebeu reforço adicional durante o verão.",
+          "distractorAnalysis": "Incorreta. Falta a vírgula de abertura do aposto explicativo \"capital do estado da Bahia\"."
+        },
+        {
+          "letter": "D",
+          "text": "Na manhã do último sábado ensolarado e tranquilo a tropa realizou exercício simulado.",
+          "distractorAnalysis": "Incorreta. Adjunto adverbial longo deslocado para o início do período (\"Na manhã do último sábado ensolarado e tranquilo\") exige vírgula obrigatória ao final."
+        },
+        {
+          "letter": "E",
+          "text": "Senhor Comandante, o relatório consolidado do trimestre seguirá assinado ainda hoje.",
+          "distractorAnalysis": "Correta. O vocativo \"Senhor Comandante\" está adequadamente isolado por vírgula, e o restante do período segue em ordem direta sem pausas indevidas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E o vocativo está corretamente isolado por vírgula, sem omissão de par de vírgulas em termos intercalados."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-167",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 167,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a vírgula junto a conjunções coordenativas (\"porém\", \"contudo\", \"entretanto\", \"portanto\" ou \"e\") está inteiramente CORRETA.",
+      "objectiveExplanation": "Na alternativa A, a conjunção adversativa deslocada \"contudo\" está corretamente isolada entre duas vírgulas no meio da oração.",
+      "deepExplanation": "Conjunções coordenativas adversativas (\"porém\", \"contudo\", \"entretanto\", \"todavia\", \"no entanto\") e conclusivas (\"portanto\", \"logo\", \"assim\"): (1) quando iniciam a segunda oração, exigem vírgula (ou ponto e vírgula) ANTES delas — e \"mas\" normalmente não aceita vírgula logo depois (\"mas, \", salvo se seguir termo intercalado!); (2) quando vêm DESLOCADAS para o meio da oração, ficam obrigatoriamente isoladas entre DUAS vírgulas (\"A equipe, porém, manteve...\"). Quanto à conjunção aditiva \"e\", admite/recomenda vírgula quando liga orações com SUJEITOS DIFERENTES.",
+      "conceptualFoundation": "Pontuação de conjunções coordenativas adversativas/conclusivas (início de oração versus posição deslocada) e vírgula antes de \"e\" com sujeitos distintos.",
+      "resolutionStrategy": "1. Identifique a posição da conjunção adversativa/conclusiva. 2. No meio da oração? Exija duas vírgulas! 3. No início da oração? Exija vírgula ou ponto e vírgula antes (nunca vírgula sozinha depois de \"mas\" ou \"logo\" sem intercalação).",
+      "trapAnalysis": "A banca costuma colocar vírgula apenas antes de \"portanto\" deslocado (esquecendo a segunda vírgula) ou uma vírgula solta logo depois de \"mas\" (\"mas, a equipe...\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As evidências iniciais pareciam frágeis; o laudo complementar, contudo, esclareceu toda a dinâmica do fato.",
+          "distractorAnalysis": "Correta. O ponto e vírgula separa adequadamente as orações coordenadas, e a conjunção adversativa deslocada \"contudo\" vem corretamente isolada entre duas vírgulas."
+        },
+        {
+          "letter": "B",
+          "text": "A vistoria foi realizada no prazo previsto, mas, o resultado oficial só sairá na próxima semana.",
+          "distractorAnalysis": "Incorreta. Não se emprega vírgula isolada imediatamente após a conjunção \"mas\" quando não há termo intercalado."
+        },
+        {
+          "letter": "C",
+          "text": "Os relatórios foram conferidos o comando, portanto autorizou a liberação imediata das viaturas.",
+          "distractorAnalysis": "Incorreta. Faltam pontuação antes de \"o comando\" (ponto e vírgula/vírgula) e a segunda vírgula fechando \"portanto\" intercalado: \"; o comando, portanto, autorizou\"."
+        },
+        {
+          "letter": "D",
+          "text": "A chuva reduziu a visibilidade na rodovia porém as guarnições mantiveram a fiscalização ativa.",
+          "distractorAnalysis": "Incorreta. Falta a vírgula obrigatória antes da conjunção adversativa \"porém\": \"na rodovia, porém\"."
+        },
+        {
+          "letter": "E",
+          "text": "Os agentes cumpriram todas as etapas técnicas e, por isso não houve qualquer atraso no serviço.",
+          "distractorAnalysis": "Incorreta. A locução conclusiva \"por isso\" está intercalada e exige a segunda vírgula após \"isso\": \"e, por isso, não houve\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A a conjunção adversativa deslocada (\"contudo\") está corretamente isolada por par de vírgulas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-168",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 168,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando o emprego dos dois-pontos, do ponto e vírgula e dos travessões na norma culta, assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa B, os dois-pontos introduzem adequadamente um aposto enumerativo (os três requisitos exigidos), enquanto o ponto e vírgula (ou vírgulas simples) organiza o período com clareza.",
+      "deepExplanation": "Em concursos policiais, os dois-pontos anunciam explicação, enumeração, esclarecimento ou citação direta — mas NÃO devem separar o verbo de seu objeto direto (\"Foram exigidos: certidão e RG\" é errado quando funciona apenas como enumeração direta de sujeito/objeto sem aposto introdutório). Já os travessões equivalem a um par de vírgulas ou parênteses para intercalações enfáticas (nunca pode abrir travessão e esquecer de fechar no meio do período!). O ponto e vírgula separa itens de uma enumeração longa ou orações coordenadas extensas/que já contenham vírgulas internas.",
+      "conceptualFoundation": "Emprego adequado de dois-pontos, ponto e vírgula e travessões duplos em textos formais e administrativos.",
+      "resolutionStrategy": "1. Confira se todo travessão aberto no meio da frase foi devidamente fechado. 2. Confira se os dois-pontos não quebram indevidamente a relação direta entre verbo e complemento/preposição. 3. Confira se o ponto e vírgula separa unidades autônomas ou itens de enumeração.",
+      "trapAnalysis": "A banca costuma colocar dois-pontos depois de verbos transitivos diretos ou preposições (\"Precisamos de: tempo e foco\") e abrir travessão no meio do período fechando com vírgula!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Para concluir o cadastro, o candidato precisa apresentar: comprovante de residência e certidão negativa.",
+          "distractorAnalysis": "Incorreta. Os dois-pontos separam indevidamente o verbo \"apresentar\" de seus objetos diretos (\"comprovante de residência e certidão negativa\")."
+        },
+        {
+          "letter": "B",
+          "text": "O edital estabelece três requisitos básicos: idoneidade moral, aptidão física e aprovação objetiva.",
+          "distractorAnalysis": "Correta. Os dois-pontos anunciam com precisão o aposto enumerativo que detalha o sintagma \"três requisitos básicos\"."
+        },
+        {
+          "letter": "C",
+          "text": "A comissão técnica — responsável pela revisão final, divulgou o gabarito definitivo nesta manhã.",
+          "distractorAnalysis": "Incorreta. Não se deve misturar abertura de travessão com fechamento por vírgula; deve-se manter simetria (\"— ... —\" ou \", ... ,\")."
+        },
+        {
+          "letter": "D",
+          "text": "O efetivo deslocado para o evento contará com o apoio de: cavalaria, policiamento aéreo e trânsito.",
+          "distractorAnalysis": "Incorreta. Os dois-pontos não podem separar a preposição \"de\" dos seus complementos nominais."
+        },
+        {
+          "letter": "E",
+          "text": "Embora as provas fossem extensas; todos os candidatos conseguiram finalizar a redação no prazo.",
+          "distractorAnalysis": "Incorreta. O ponto e vírgula não deve separar oração subordinada adverbial concessiva (\"Embora...\") de sua oração principal; cabe apenas vírgula."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B os dois-pontos introduzem corretamente um aposto enumerativo, sem romper regência verbal ou prepositiva."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-169",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01", "PORT-PONT-01"],
+      "questionNumber": 169,
+      "questionType": "sintaxe",
+      "commandType": "association",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a classificação do sujeito da oração em destaque está inteiramente CORRETA.",
+      "objectiveExplanation": "Na alternativa D, o verbo \"Precisa-se\" (VTI regido por \"de\") acompanhado da partícula \"se\" (índice de indeterminação do sujeito) configura corretamente um caso de sujeito indeterminado.",
+      "deepExplanation": "A classificação correta do sujeito exige testar a transitividade verbal e a pessoalidade do verbo: (1) \"Havia muitos documentos\" → verbo \"haver\" no sentido de \"existir\" = oração SEM sujeito (sujeito inexistente); (2) \"Precisa-se de técnicos\" → VTI + \"se\" (IIS) = sujeito INDETERMINADO; (3) \"Revisaram-se os laudos\" → VTD + \"se\" (PA) = sujeito SIMPLES paciente (\"os laudos\"); (4) \"Chegaram ao posto o sargento e o cabo\" → sujeito COMPOSTO posposto; (5) \"Concluímos o relatório\" → sujeito OCULTO/ELÍPTICO/DESINENCIAL (\"nós\").",
+      "conceptualFoundation": "Classificação sintática do sujeito (simples, composto, oculto/desinencial, indeterminado e inexistente/oração sem sujeito).",
+      "resolutionStrategy": "1. Verifique primeiro se o verbo é impessoal (haver existencial, fazer tempo/clima, fenômeno da natureza) → oração sem sujeito. 2. Há \"se\"? Teste a transitividade (VTD → sujeito simples paciente; VTI/VI/VL → sujeito indeterminado). 3. Sem \"se\", pergunte \"quem/o que\" ao verbo.",
+      "trapAnalysis": "A banca costuma classificar \"Havia muitos problemas\" como sujeito simples/indeterminado e \"Vendem-se lotes\" como sujeito indeterminado (quando na verdade é sujeito simples paciente!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Na frase \"Havia muitas pendências no setor\", o sujeito é simples (\"muitas pendências\").",
+          "distractorAnalysis": "Incorreta. \"Haver\" no sentido de \"existir\" é impessoal; trata-se de oração sem sujeito (\"muitas pendências\" é objeto direto)."
+        },
+        {
+          "letter": "B",
+          "text": "Na frase \"Apuraram-se todas as denúncias\", o sujeito é indeterminado.",
+          "distractorAnalysis": "Incorreta. \"Apurar\" é VTD acompanhado de pronome apassivador \"se\"; logo, o sujeito é simples paciente (\"todas as denúncias\")."
+        },
+        {
+          "letter": "C",
+          "text": "Na frase \"Choveu intensamente durante a ronda\", o sujeito é oculto.",
+          "distractorAnalysis": "Incorreta. Verbo que expressa fenômeno da natureza em sentido denotativo é impessoal, formando oração sem sujeito (inexistente)."
+        },
+        {
+          "letter": "D",
+          "text": "Na frase \"Precisa-se de novos radiocomunicadores\", o sujeito é indeterminado.",
+          "distractorAnalysis": "Correta. \"Precisar\" é VTI (rege \"de\"), e o \"se\" atua como índice de indeterminação do sujeito, mantendo o verbo na 3ª pessoa do singular."
+        },
+        {
+          "letter": "E",
+          "text": "Na frase \"Faz dois anos desde o último concurso\", o sujeito é composto (\"dois anos\").",
+          "distractorAnalysis": "Incorreta. \"Fazer\" indicando tempo decorrido é impessoal, configurando oração sem sujeito."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D a classificação do sujeito corresponde à análise sintática normativa (VTI + \"se\" = sujeito indeterminado)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-170",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 170,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o termo preposicionado entre aspas exerce corretamente a função sintática de COMPLEMENTO NOMINAL.",
+      "objectiveExplanation": "Na alternativa C, \"do regulamento interno\" completa o sentido do substantivo abstrato \"aprovação\", sendo o ALVO/PACIENTE da ação de aprovar (não seu agente); logo, é complemento nominal.",
+      "deepExplanation": "A distinção entre COMPLEMENTO NOMINAL (CN), ADJUNTO ADNOMINAL (AA) e OBJETO INDIRETO (OI) é um clássico da FCC e da IBFC: (1) se o termo preposicionado se liga a um VERBO → é objeto indireto; (2) se se liga a um ADJETIVO ou ADVÉRBIO → é SEMPRE complemento nominal; (3) se se liga a um SUBSTANTIVO CONCRETO → é SEMPRE adjunto adnominal; (4) se se liga a um SUBSTANTIVO ABSTRATO: ideia de posse/agente (quem pratica) = AA; ideia de paciente/alvo (quem sofre a ação) = CN!",
+      "conceptualFoundation": "Distinção sintática entre complemento nominal, adjunto adnominal e objeto indireto.",
+      "resolutionStrategy": "1. Olhe a palavra à esquerda da preposição: é verbo? (OI). É adjetivo/advérbio? (CN). 2. É substantivo concreto? (AA). 3. É substantivo abstrato? Teste agente (AA) versus paciente/alvo (CN).",
+      "trapAnalysis": "A banca explora termos iniciados por \"de\" ligados a substantivos abstratos (\"a leitura do inspetor\" = agente/AA vs. \"a leitura do relatório\" = paciente/CN) para testar se o candidato decorou apenas \"tem preposição é CN\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O comandante confia \"no preparo técnico\" dos novos soldados.",
+          "distractorAnalysis": "Incorreta. \"No preparo técnico\" completa o sentido de um VERBO (\"confia\"); trata-se, portanto, de objeto indireto, não de complemento nominal."
+        },
+        {
+          "letter": "B",
+          "text": "A decisão \"do tribunal estadual\" foi publicada ainda na manhã de ontem.",
+          "distractorAnalysis": "Incorreta. \"Do tribunal estadual\" indica o agente que decidiu (o tribunal pratica a ação de decidir); logo, é adjunto adnominal."
+        },
+        {
+          "letter": "C",
+          "text": "A aprovação \"do regulamento interno\" dependia apenas da assinatura da chefia.",
+          "distractorAnalysis": "Correta. \"Do regulamento interno\" liga-se ao substantivo abstrato \"aprovação\" com valor paciente (o regulamento É aprovado, sofre a ação), exercendo função de complemento nominal."
+        },
+        {
+          "letter": "D",
+          "text": "As chaves \"da viatura blindada\" ficaram sob a guarda do oficial de serviço.",
+          "distractorAnalysis": "Incorreta. \"Chaves\" é substantivo concreto; logo, o termo preposicionado \"da viatura blindada\" é adjunto adnominal."
+        },
+        {
+          "letter": "E",
+          "text": "A resposta \"do sargento\" esclareceu todas as dúvidas sobre o roteiro.",
+          "distractorAnalysis": "Incorreta. O sargento é o agente que responde (possui/pratica a ação); portanto, \"do sargento\" exerce função de adjunto adnominal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C o termo preposicionado completa um substantivo abstrato com valor paciente (\"o regulamento foi aprovado\"), sendo complemento nominal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-171",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 171,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o adjetivo destacado entre aspas exerce a função sintática de PREDICATIVO DO OBJETO.",
+      "objectiveExplanation": "Na alternativa C, o adjetivo \"inadequado\" atribui uma característica transitória/avaliativa ao objeto direto \"o procedimento\" por meio do verbo \"considerou\" (\"o procedimento era considerado inadequado\"), exercendo função de predicativo do objeto.",
+      "deepExplanation": "Diferença essencial: (1) ADJUNTO ADNOMINAL integra o próprio sintagma nominal (acompanha o substantivo e se move junto com ele na pronominalização: \"Vi o documento falso\" → \"Vi-o\"); (2) PREDICATIVO DO OBJETO atribui qualidade/estado ao objeto direto fora do sintagma nominal (verbo de julgamento/opinião como \"considerar\", \"julgar\", \"achar\", \"nomear\", \"eleger\", \"declarar\"): ao pronominalizar o objeto direto, o adjetivo PERMANECE solto (\"A comissão considerou o procedimento inadequado\" → \"A comissão considerou-o inadequado\"). (3) PREDICATIVO DO SUJEITO qualifica o sujeito.",
+      "conceptualFoundation": "Distinção sintática entre predicativo do objeto, predicativo do sujeito e adjunto adnominal.",
+      "resolutionStrategy": "1. Substitua o substantivo por pronome oblíquo (\"o/a/os/as\"). 2. Se o adjetivo ficar DE FORA do pronome (\"considerou-o inadequado\"), é predicativo do objeto! 3. Se desaparecer junto com o substantivo (\"entregou-o\"), é adjunto adnominal!",
+      "trapAnalysis": "A banca compara \"considerou o relatório falho\" (PO) com \"entregou o relatório falho\" (AA) — visualmente idênticas, mas sintaticamente distintas!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os recrutas permaneceram \"atentos\" durante toda a palestra inaugural.",
+          "distractorAnalysis": "Incorreta. \"Atentos\" qualifica o sujeito \"Os recrutas\" por meio do verbo de ligação \"permaneceram\"; é predicativo do sujeito."
+        },
+        {
+          "letter": "B",
+          "text": "O perito analisou o documento \"adulterado\" ainda no início da tarde.",
+          "distractorAnalysis": "Incorreta. Ao pronominalizar (\"analisou-o\"), o adjetivo \"adulterado\" integra o próprio objeto direto; trata-se de adjunto adnominal."
+        },
+        {
+          "letter": "C",
+          "text": "A comissão técnica considerou o procedimento \"inadequado\" para operações noturnas.",
+          "distractorAnalysis": "Correta. Pronominalizando o objeto (\"considerou-o inadequado\"), o adjetivo permanece como atributo externo do objeto direto: predicativo do objeto."
+        },
+        {
+          "letter": "D",
+          "text": "A viatura \"blindada\" estacionou rapidamente diante do acesso principal.",
+          "distractorAnalysis": "Incorreta. \"Blindada\" restringe o substantivo \"viatura\" dentro do sujeito; é adjunto adnominal."
+        },
+        {
+          "letter": "E",
+          "text": "Após a longa vistoria, o sargento retornou \"exausto\" à sede do batalhão.",
+          "distractorAnalysis": "Incorreta. \"Exausto\" indica estado momentâneo do sujeito \"o sargento\"; trata-se de predicativo do sujeito (com verbo significativo = predicado verbo-nominal)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C o adjetivo atribui qualidade avaliativa ao objeto direto do verbo \"considerar\", exercendo função de predicativo do objeto."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-172",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 172,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o termo destacado entre aspas exerce a função sintática de APOSTO ESPECIFICATIVO.",
+      "objectiveExplanation": "Na alternativa E, o nome próprio \"Castro Alves\" especifica o substantivo comum \"poeta\" sem o emprego de vírgulas, exercendo classicamente a função de aposto especificativo.",
+      "deepExplanation": "O aposto pode ser: (1) EXPLICATIVO (entre vírgulas, esclarece termo anterior); (2) ENUMERATIVO (após dois-pontos, lista elementos); (3) RESUMITIVO (\"tudo\", \"nada\", \"ninguém\" sintetizando enumeração); (4) ESPECIFICATIVO (individualiza um substantivo comum genérico — como rua, cidade, rio, poeta, mês — por meio de nome próprio, SEM vírgulas: \"a cidade de Salvador\", \"o poeta Castro Alves\", \"o mês de junho\"). Já o VOCATIVO serve para interpelar diretamente alguém, nunca especificando um substantivo da oração.",
+      "conceptualFoundation": "Classificação do aposto (explicativo, enumerativo, resumitivo e especificativo) e distinção em relação ao vocativo.",
+      "resolutionStrategy": "1. Procure substantivo comum genérico (cidade, avenida, poeta, rio, sargento) seguido de nome próprio sem vírgula → aposto especificativo. 2. Se houver vírgula e tom explicativo → aposto explicativo. 3. Se for chamamento direto → vocativo.",
+      "trapAnalysis": "Candidatos costumam confundir aposto explicativo com especificativo ou confundir o vocativo com o aposto quando ambos estão isolados por vírgulas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Salvador, \"primeira capital do Brasil\", concentra importantes unidades operacionais.",
+          "distractorAnalysis": "Incorreta. Isolado por vírgulas e acrescentando informação sobre \"Salvador\", o termo é aposto explicativo (não especificativo)."
+        },
+        {
+          "letter": "B",
+          "text": "Atenção, \"senhores recrutas\": o horário da inspeção foi antecipado.",
+          "distractorAnalysis": "Incorreta. Trata-se de interpelação direta aos interlocutores; logo, é vocativo, e não aposto."
+        },
+        {
+          "letter": "C",
+          "text": "O rádio, o colete e a lanterna, \"nada\" foi esquecido durante a conferência.",
+          "distractorAnalysis": "Incorreta. \"Nada\" sintetiza os elementos anteriores; é aposto resumitivo."
+        },
+        {
+          "letter": "D",
+          "text": "O comando destacou dois objetivos: \"celeridade e transparência\" na apuração.",
+          "distractorAnalysis": "Incorreta. Após dois-pontos listando elementos de \"dois objetivos\", o termo é aposto enumerativo."
+        },
+        {
+          "letter": "E",
+          "text": "O poeta \"Castro Alves\" foi homenageado durante a solenidade cívica da academia.",
+          "distractorAnalysis": "Correta. O nome próprio \"Castro Alves\" individualiza/especifica o substantivo comum \"poeta\", sem vírgulas: trata-se de aposto especificativo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E ocorre aposto especificativo, individualizando sem vírgulas o substantivo comum \"poeta\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-173",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01", "PORT-REG-01"],
+      "questionNumber": 173,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o termo preposicionado entre aspas exerce corretamente a função de AGENTE DA PASSIVA.",
+      "objectiveExplanation": "Na alternativa A, a oração está na voz passiva analítica (\"foi elaborada\"), e o termo \"pela equipe técnica\" indica quem praticou efetivamente a ação de elaborar o documento, sendo agente da passiva.",
+      "deepExplanation": "O agente da passiva ocorre exclusivamente na voz passiva analítica (verbo auxiliar \"ser/estar\" + particípio) e vem normalmente introduzido pelas preposições \"por\" (pelo, pela, pelos, pelas) ou, mais raramente, \"de\" (\"cercado de cuidados\"). O teste infalível é inverter a frase para a voz ativa: o agente da passiva vira SUJEITO da voz ativa (\"A equipe técnica elaborou a planilha\").",
+      "conceptualFoundation": "Identificação sintática do agente da passiva versus complemento nominal, adjunto adverbial de causa e objeto indireto.",
+      "resolutionStrategy": "1. Verifique se existe verbo na voz passiva (\"foi + particípio\"). 2. Passe a frase para a voz ativa. 3. Se o termo preposicionado virar o sujeito que pratica a ação verbal, é agente da passiva!",
+      "trapAnalysis": "A banca costuma colocar locuções iniciadas por \"pela/pelo\" em voz ativa (adjunto adverbial de meio/causa) ou termos com \"de\" ligados a adjetivos (complemento nominal).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A nova planilha de escalas foi elaborada \"pela equipe técnica\" do departamento pessoal.",
+          "distractorAnalysis": "Correta. Passando para a voz ativa (\"A equipe técnica elaborou a nova planilha de escalas\"), \"pela equipe técnica\" assume a função de sujeito agente; logo, é agente da passiva."
+        },
+        {
+          "letter": "B",
+          "text": "A avenida permaneceu bloqueada durante horas \"por causa do alagamento\" intenso.",
+          "distractorAnalysis": "Incorreta. \"Por causa do alagamento\" exprime ideia circunstancial de causa; trata-se de adjunto adverbial de causa."
+        },
+        {
+          "letter": "C",
+          "text": "O servidor mostrou-se totalmente favorável \"à revisão imediata\" do regimento interno.",
+          "distractorAnalysis": "Incorreta. Completa o sentido do adjetivo \"favorável\" em voz ativa; é complemento nominal."
+        },
+        {
+          "letter": "D",
+          "text": "Os recrutas seguiram o trajeto previsto \"pela rodovia estadual\" durante o deslocamento.",
+          "distractorAnalysis": "Incorreta. A oração está na voz ativa (\"seguiram\"); \"pela rodovia estadual\" indica percurso/lugar, sendo adjunto adverbial de lugar."
+        },
+        {
+          "letter": "E",
+          "text": "O comando enviou o ofício \"pelo sistema eletrônico\" antes do encerramento do prazo.",
+          "distractorAnalysis": "Incorreta. A oração está na voz ativa (\"enviou\"); \"pelo sistema eletrônico\" indica o meio utilizado, sendo adjunto adverbial de meio."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A o termo iniciado por \"pela\" pratica a ação sofrida pelo sujeito paciente na voz passiva analítica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-174",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 174,
+      "questionType": "sintaxe",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Transpondo corretamente a frase \"A perícia criminal teria revisado todos os laudos pendentes.\" para a voz passiva analítica, mantendo tempo e modo verbais, obtém-se:",
+      "objectiveExplanation": "Na alternativa B, o sujeito paciente plural \"Todos os laudos pendentes\" concorda com o auxiliar no futuro do pretérito composto \"teriam sido revisados\", preservando exatamente tempo e modo da voz ativa (\"teria revisado\").",
+      "deepExplanation": "Na transposição da voz ativa para a voz passiva analítica, o segredo é manter o MESMO tempo e modo do verbo original, acrescentando o verbo auxiliar \"ser\" conjugado nesse mesmo tempo/modo + o particípio do verbo principal (concordando com o novo sujeito paciente!): se a ativa é \"teria revisado\" (futuro do pretérito composto), na passiva entra \"sido\" → \"teriam sido revisados\"!",
+      "conceptualFoundation": "Transposição entre voz ativa e voz passiva analítica com preservação exata de tempo e modo verbais em tempos compostos.",
+      "resolutionStrategy": "1. Inverta sujeito e objeto direto (\"Todos os laudos pendentes\" vira sujeito plural). 2. Mantenha o auxiliar \"ter\" no futuro do pretérito plural (\"teriam\"). 3. Insira \"sido\" + particípio flexionado (\"revisados\"). 4. Transforme o antigo sujeito em agente da passiva (\"pela perícia criminal\").",
+      "trapAnalysis": "A banca costuma trocar o tempo verbal (\"foram revisados\", \"seriam revisados\", \"tinham sido revisados\") ou errar a concordância do auxiliar/particípio.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Todos os laudos pendentes seriam revisados pela perícia criminal.",
+          "distractorAnalysis": "Incorreta. Altera o tempo composto (\"teria revisado\" = futuro do pretérito composto) para futuro do pretérito simples (\"seriam revisados\")."
+        },
+        {
+          "letter": "B",
+          "text": "Todos os laudos pendentes teriam sido revisados pela perícia criminal.",
+          "distractorAnalysis": "Correta. Mantém o futuro do pretérito composto (\"teriam sido\") e flexiona corretamente o verbo auxiliar e o particípio (\"revisados\") no plural."
+        },
+        {
+          "letter": "C",
+          "text": "Todos os laudos pendentes tinham sido revisados pela perícia criminal.",
+          "distractorAnalysis": "Incorreta. Troca o futuro do pretérito (\"teria\") pelo pretérito mais-que-perfeito composto (\"tinham sido\")."
+        },
+        {
+          "letter": "D",
+          "text": "Todos os laudos pendentes teria sido revisados pela perícia criminal.",
+          "distractorAnalysis": "Incorreta. Erro de concordância verbal: o auxiliar \"ter\" deve concordar no plural com \"Todos os laudos pendentes\" (\"teriam sido\")."
+        },
+        {
+          "letter": "E",
+          "text": "Todos os laudos pendentes foram revisados pela perícia criminal.",
+          "distractorAnalysis": "Incorreta. Converte indevidamente o futuro do pretérito composto em pretérito perfeito simples (\"foram\"), mudando totalmente o valor hipotético da frase."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B a voz passiva analítica preserva fielmente o futuro do pretérito composto e a concordância plural."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-175",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 175,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a palavra \"que\" exerce a função de CONJUNÇÃO INTEGRANTE (introduzindo oração subordinada substantiva).",
+      "objectiveExplanation": "Na alternativa D, a oração iniciada por \"que\" pode ser substituída integralmente pelo pronome \"ISSO\" (\"O comando confirmou ISSO\"), caracterizando perfeitamente a conjunção integrante.",
+      "deepExplanation": "Em concursos FCC e IBFC, distinguir \"que\" conjunção integrante de \"que\" pronome relativo é habilidade indispensável: (1) CONJUNÇÃO INTEGRANTE → introduz oração substantiva e pode ser trocada junto com sua oração por \"ISSO\" (\"É necessário [que estudem]\" = \"É necessário ISSO\"); (2) PRONOME RELATIVO → retoma um substantivo anterior e pode ser trocado por \"o qual / a qual / os quais / as quais\" (\"O laudo [que] li\" = \"O laudo [o qual] li\"); (3) CONJUNÇÃO CONSECUTIVA → ligada a \"tão/tanto/tamanho\"; (4) CONJUNÇÃO EXPLICATIVA/CAUSAL → equivale a \"pois/porque\".",
+      "conceptualFoundation": "Classificação morfossintática do vocábulo \"que\" (conjunção integrante versus pronome relativo e conjunção adverbial/explicativa).",
+      "resolutionStrategy": "1. Tente substituir toda a oração iniciada por \"que\" por \"ISSO\". Se fizer sentido completo, é conjunção integrante! 2. Se couber trocar apenas o \"que\" por \"o qual / a qual\", é pronome relativo!",
+      "trapAnalysis": "A banca costuma colocar um substantivo logo antes de um \"que\" integrante (como em \"A certeza de que vencerá\") para que o candidato o confunda com pronome relativo!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O relatório \"que\" o sargento protocolou ontem já foi analisado pela diretoria.",
+          "distractorAnalysis": "Incorreta. Retoma o substantivo \"O relatório\" e admite troca por \"o qual\": trata-se de pronome relativo."
+        },
+        {
+          "letter": "B",
+          "text": "A neblina estava tão intensa \"que\" o patrulhamento rodoviário precisou ser reduzido.",
+          "distractorAnalysis": "Incorreta. Em correlação com o intensificador \"tão\", o \"que\" é conjunção subordinativa adverbial consecutiva."
+        },
+        {
+          "letter": "C",
+          "text": "Retorne imediatamente ao posto, \"que\" a equipe de apoio já está chegando.",
+          "distractorAnalysis": "Incorreta. Equivale a \"pois/porque\" após ordem no imperativo: é conjunção coordenativa explicativa."
+        },
+        {
+          "letter": "D",
+          "text": "O comando confirmou \"que\" as novas viaturas serão entregues na próxima semana.",
+          "distractorAnalysis": "Correta. Toda a oração \"que as novas viaturas serão entregues...\" equivale a \"ISSO\" (\"O comando confirmou ISSO\"), exercendo função de objeto direto: conjunção integrante."
+        },
+        {
+          "letter": "E",
+          "text": "A instrução tática a \"que\" assistimos trouxe orientações indispensáveis para o serviço.",
+          "distractorAnalysis": "Incorreta. Precedido da preposição \"a\" e retomando \"A instrução tática\" (\"à qual assistimos\"), trata-se de pronome relativo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D a oração introduzida por \"que\" substitui-se por \"ISSO\" (objeto direto oracional), caracterizando conjunção integrante."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-176",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01", "PORT-PONT-01"],
+      "questionNumber": 176,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a partícula \"se\" desempenha a função de CONJUNÇÃO SUBORDINATIVA INTEGRANTE.",
+      "objectiveExplanation": "Na alternativa B, a oração \"se todos os relatórios haviam sido conferidos antes do protocolo\" substitui-se integralmente por \"ISSO\" (\"O oficial perguntou ISSO\"), comprovando que o \"se\" atua como conjunção integrante.",
+      "deepExplanation": "Funções clássicas da partícula \"se\" em provas da FCC e da IBFC: (1) CONJUNÇÃO INTEGRANTE → equivale a \"ISSO\" em dúvida/pergunta indireta (\"Não sabemos [se ele virá]\" = \"Não sabemos ISSO\"); (2) CONJUNÇÃO CONDICIONAL → equivale a \"caso\" (\"[Se] chover, suspenderemos\"); (3) PRONOME APASSIVADOR → junto a VTD/VTDI sem preposição, admite voz passiva analítica (\"Revisou-se o texto\"); (4) ÍNDICE DE INDETERMINAÇÃO DO SUJEITO → junto a VTI/VI/VL (\"Precisa-se de ajuda\"); (5) PRONOME REFLEXIVO → equivale a \"a si mesmo\".",
+      "conceptualFoundation": "Classificação morfossintática do vocábulo \"se\" (conjunção integrante, condicional, PA, IIS e pronome reflexivo).",
+      "resolutionStrategy": "1. Substitua a oração com \"se\" por \"ISSO\" → conjunção integrante! 2. Substitua \"se\" por \"caso\" → conjunção condicional! 3. Transforme para \"foi + particípio\" → pronome apassivador! 4. VTI/VI/VL + \"se\" → índice de indeterminação!",
+      "trapAnalysis": "A confusão mais comum é entre \"se\" integrante (ex.: \"verifique se está certo\") e \"se\" condicional (\"se estiver certo, envie\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"Se\" houver atraso na entrega do material, a diretoria aplicará a multa contratual.",
+          "distractorAnalysis": "Incorreta. Equivale a \"Caso haja atraso\"; trata-se de conjunção subordinativa condicional."
+        },
+        {
+          "letter": "B",
+          "text": "O oficial perguntou \"se\" todos os relatórios haviam sido conferidos antes do protocolo.",
+          "distractorAnalysis": "Correta. A oração \"se todos os relatórios haviam sido conferidos\" equivale a \"ISSO\" (\"O oficial perguntou ISSO\"), logo \"se\" é conjunção integrante."
+        },
+        {
+          "letter": "C",
+          "text": "Necessita-\"se\" de técnicos qualificados para operar o sistema de videomonitoramento.",
+          "distractorAnalysis": "Incorreta. \"Necessitar de\" é VTI; logo, \"se\" atua como índice de indeterminação do sujeito."
+        },
+        {
+          "letter": "D",
+          "text": "Divulgaram-\"se\" nesta manhã os locais definitivos de aplicação da etapa objetiva.",
+          "distractorAnalysis": "Incorreta. \"Divulgar\" é VTD e \"os locais definitivos\" é sujeito paciente (\"foram divulgados\"); trata-se de pronome apassivador."
+        },
+        {
+          "letter": "E",
+          "text": "Durante a simulação, o instrutor feriu-\"se\" levemente ao demonstrar a manobra.",
+          "distractorAnalysis": "Incorreta. A ação recai sobre o próprio sujeito (\"feriu a si mesmo\"); trata-se de pronome reflexivo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B o vocábulo \"se\" introduz oração subordinada substantiva (\"perguntou ISSO\"), exercendo função de conjunção integrante."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-177",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 177,
+      "questionType": "sintaxe",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a oração subordinada adverbial destacada entre aspas expressa ideia de CONCESSÃO.",
+      "objectiveExplanation": "Na alternativa C, a conjunção subordinativa \"conquanto\" (empregada com verbo no subjuntivo: \"dificultasse\") expressa corretamente ideia de concessão, equivalendo a \"embora/ainda que\".",
+      "deepExplanation": "Conjunções subordinativas adverbiais concessivas introduzem um fato contrário à expectativa da oração principal, sem impedi-la: \"embora\", \"ainda que\", \"mesmo que\", \"apesar de (que)\", \"conquanto\", \"se bem que\", \"posto que\" (em sentido clássico, com verbo no subjuntivo!). Atenção: \"conquanto\" e \"posto que\" são clássicos favoritos da FCC! Não se deve confundir concessão (\"embora/conquanto\") com causa (\"visto que/já que\") nem com condição (\"contanto que/caso\").",
+      "conceptualFoundation": "Valores semânticos das orações subordinadas adverbiais (concessiva, causal, condicional, conformativa e proporcional).",
+      "resolutionStrategy": "1. Substitua a conjunção da alternativa por \"EMBORA\". 2. Se o sentido lógico da frase se mantiver exatamente o mesmo, a oração é concessiva! 3. Cuidado para não confundir \"CONQUANTO\" (concessiva = embora) com \"CONTANTO QUE\" (condicional = desde que).",
+      "trapAnalysis": "A banca costuma explorar \"visto que\" (causal), \"contanto que\" (condicional) e \"posto que / conquanto\" (concessivas), apostando na semelhança gráfica entre eles.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A entrega foi prorrogada, \"visto que\" surgiram falhas técnicas no servidor estadual.",
+          "distractorAnalysis": "Incorreta. \"Visto que\" equivale a \"porque/já que\", expressando relação de causa (oração adverbial causal)."
+        },
+        {
+          "letter": "B",
+          "text": "O candidato avançará de fase, \"contanto que\" apresente toda a documentação original.",
+          "distractorAnalysis": "Incorreta. \"Contanto que\" equivale a \"desde que\", expressando condição (oração adverbial condicional)."
+        },
+        {
+          "letter": "C",
+          "text": "A operação ocorreu dentro da normalidade, \"conquanto\" a chuva intensa dificultasse a visibilidade.",
+          "distractorAnalysis": "Correta. \"Conquanto\" equivale exatamente a \"embora/ainda que\", introduzindo uma oração subordinada adverbial concessiva."
+        },
+        {
+          "letter": "D",
+          "text": "Os agentes agiram no local \"conforme\" determinava o protocolo estadual de segurança.",
+          "distractorAnalysis": "Incorreta. \"Conforme\" equivale a \"segundo/de acordo com\", expressando conformidade (oração adverbial conformativa)."
+        },
+        {
+          "letter": "E",
+          "text": "O tempo de resposta melhora \"à medida que\" as equipes são posicionadas estrategicamente.",
+          "distractorAnalysis": "Incorreta. \"À medida que\" exprime relação de proporcionalidade (oração adverbial proporcional)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C a conjunção \"conquanto\" (= embora) introduz ideia clara de concessão."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-178",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-PONT-01"],
+      "questionNumber": 178,
+      "questionType": "sintaxe",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a oração subordinada substantiva entre aspas está classificada como SUBJETIVA.",
+      "objectiveExplanation": "Na alternativa D, a oração \"que todos os registros sejam auditados\" exerce a função de sujeito do verbo \"Urge\" (\"ISSO urge\" = é urgente que todos os registros sejam auditados), sendo subordinada substantiva subjetiva.",
+      "deepExplanation": "A oração subordinada substantiva subjetiva exerce a função de SUJEITO da oração principal (que, portanto, não possui outro sujeito explícito e mantém o verbo na 3ª pessoa do singular!). Padrões clássicos: (1) verbo de ligação + predicativo + \"que\" (\"É necessário que...\", \"Parece claro que...\"); (2) verbo impessoalizado/unipessoal (\"Convém que...\", \"Urge que...\", \"Importa que...\"); (3) voz passiva + \"que\" (\"Sabe-se que...\", \"Informou-se que...\").",
+      "conceptualFoundation": "Classificação das orações subordinadas substantivas (subjetiva, objetiva direta, objetiva indireta, completiva nominal e predicativa).",
+      "resolutionStrategy": "1. Troque a oração iniciada por \"que\" pela palavra \"ISSO\". 2. Pergunte qual função sintática \"ISSO\" ocupa na oração principal: sujeito (\"ISSO urge\"), objeto direto (\"confirmou ISSO\"), objeto indireto (\"necessita DISSO\"), complemento nominal (\"certeza DISSO\") ou predicativo (\"o fato é ISSO\").",
+      "trapAnalysis": "A banca costuma colocar \"O fato é que...\" (predicativa!) e \"Tenho certeza de que...\" (completiva nominal!) como distratores parecidos com a subjetiva.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O chefe insistiu em \"que o novo formulário fosse testado ainda hoje\".",
+          "distractorAnalysis": "Incorreta. \"Insistir em\" rege preposição \"em\"; a oração substitui \"NISSO\" e é objeto indireto (subordinada substantiva objetiva indireta)."
+        },
+        {
+          "letter": "B",
+          "text": "Os policiais tinham convicção de \"que o plano preventivo daria resultado\".",
+          "distractorAnalysis": "Incorreta. Completa o substantivo abstrato \"convicção\" (\"tinham convicção DISSO\"): subordinada substantiva completiva nominal."
+        },
+        {
+          "letter": "C",
+          "text": "O objetivo principal da reunião é \"que todas as metas sejam reavaliadas\".",
+          "distractorAnalysis": "Incorreta. Há sujeito explícito (\"O objetivo principal da reunião\") seguido de verbo de ligação (\"é\"): trata-se de subordinada substantiva predicativa."
+        },
+        {
+          "letter": "D",
+          "text": "Urge \"que todos os registros eletrônicos sejam auditados pela comissão técnica\".",
+          "distractorAnalysis": "Correta. Não há sujeito na oração principal; \"ISSO urge\" (= é urgente), demonstrando que a oração desempenha função de sujeito (subordinada substantiva subjetiva)."
+        },
+        {
+          "letter": "E",
+          "text": "A comissão esclareceu \"que os prazos recursais não sofrerão redução\".",
+          "distractorAnalysis": "Incorreta. \"A comissão\" é o sujeito; \"ISSO\" completa o verbo transitivo direto \"esclareceu\": subordinada substantiva objetiva direta."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D a oração substantiva atua como sujeito da oração principal (\"Urge ISSO\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-179",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01", "PORT-PONT-01"],
+      "questionNumber": 179,
+      "questionType": "sintaxe",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta rigoroso PARALELISMO sintático e semântico na construção do período, conforme o padrão exigido pela FCC.",
+      "objectiveExplanation": "Na alternativa A, os três elementos coordenados vinculados ao verbo \"visar a\" mantêm estrutura gramatical idêntica (preposição + artigo + substantivo feminino: \"à prevenção\", \"à integração\", \"à celeridade\").",
+      "deepExplanation": "O paralelismo sintático exige que elementos coordenados (listados em série ou ligados por \"tanto... quanto\", \"não só... mas também\", \"seja... seja\") apresentem a MESMA estrutura gramatical (todos substantivos, todos infinitivos, todos com artigo e preposição equivalentes, etc.). Misturar verbo no infinitivo com substantivo, ou usar crase no primeiro item e omiti-la no segundo em série idêntica, configura quebra de paralelismo.",
+      "conceptualFoundation": "Paralelismo sintático e semântico em enumerações e construções correlativas (\"não só... mas também\", \"tanto... quanto\").",
+      "resolutionStrategy": "1. Separe em lista vertical os itens coordenados da frase. 2. Compare a forma de abertura de cada item (classe gramatical, artigo, preposição/crase). 3. Rejeite qualquer alternativa em que um item quebre o padrão dos demais!",
+      "trapAnalysis": "A banca mistura na mesma série um substantivo determinado com um verbo no infinitivo (\"à melhoria, à prevenção e treinar\") ou usa artigo em um item e omite no outro (\"à segurança e a saúde\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O plano estadual visa não só à prevenção do delito, mas também à integração das agências e à celeridade no atendimento.",
+          "distractorAnalysis": "Correta. Os três complementos mantêm paralelismo simétrico absoluto: preposição \"a\" + artigo \"a\" + substantivo feminino (\"à prevenção\", \"à integração\", \"à celeridade\")."
+        },
+        {
+          "letter": "B",
+          "text": "O curso de formação tem como metas melhorar o preparo físico, o domínio legal e que o aluno aja com ética.",
+          "distractorAnalysis": "Incorreta. Quebra de paralelismo: mistura infinitivo (\"melhorar\"), substantivo (\"o domínio\") e oração desenvolvida (\"que o aluno aja\")."
+        },
+        {
+          "letter": "C",
+          "text": "As orientações aplicam-se tanto à segurança dos agentes quanto a integridade física da população.",
+          "distractorAnalysis": "Incorreta. Quebra de paralelismo e erro de crase: se há crase no primeiro termo (\"à segurança\"), deve haver crase também no segundo (\"quanto à integridade\")."
+        },
+        {
+          "letter": "D",
+          "text": "O oficial elogiou a pontualidade dos recrutas, o zelo com o fardamento e por respeitarem a hierarquia.",
+          "distractorAnalysis": "Incorreta. Mistura dois objetos diretos nominais (\"a pontualidade\", \"o zelo\") com uma oração adverbial causal (\"por respeitarem\")."
+        },
+        {
+          "letter": "E",
+          "text": "A corporação precisa investir em equipamentos modernos, capacitar os instrutores e na ampliação das bases.",
+          "distractorAnalysis": "Incorreta. Quebra o paralelismo alternando locução \"investir em\" + substantivo, verbo \"capacitar\" e expressão preposicionada \"na ampliação\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A todos os termos coordenados respeitam exatamente a mesma estrutura sintática (preposição + artigo + substantivo feminino)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-180",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01", "PORT-PONT-01"],
+      "questionNumber": 180,
+      "questionType": "sintaxe",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta correção SIMULTÂNEA quanto à concordância, à regência, à crase, à colocação pronominal e à pontuação.",
+      "objectiveExplanation": "Na alternativa E, o adjunto adverbial longo vem isolado por vírgula sem separar sujeito e verbo; \"não se confirmaram\" respeita próclise negativa e concordância plural com \"as falhas\"; e \"atribuídas às oscilações\" aplica corretamente regência e crase.",
+      "deepExplanation": "Esta questão de encerramento integra os cinco pilares cobrados na Parte B de Língua Portuguesa (concordância, regência, crase, colocação pronominal e pontuação/sintaxe) exatamente no formato de análise global de período da FCC e da IBFC. Auditar cada item com calma — sujeito/verbo, transitividade/crase, atração pronominal e vírgulas — assegura domínio sólido da prova.",
+      "conceptualFoundation": "Revisão integradora: concordância verbal/passiva sintética, regência verbal/nominal, crase, colocação pronominal e pontuação.",
+      "resolutionStrategy": "1. Verifique a vírgula entre sujeito e verbo. 2. Verifique impessoalidade/passiva sintética. 3. Verifique fator de próclise ou pausa após vírgula. 4. Verifique regência e acento grave de cada preposição \"a\".",
+      "trapAnalysis": "Cada distrator apresenta uma frase sofisticada com apenas UM ou DOIS erros sutis distribuídos em tópicos diferentes para testar atenção total.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os documentos encaminhados pela equipe do interior, não se referiam à nova portaria publicada ontem.",
+          "distractorAnalysis": "Incorreta. Há uma vírgula proibida separando o sujeito longo (\"Os documentos encaminhados pela equipe do interior\") do predicado (\"não se referiam...\")."
+        },
+        {
+          "letter": "B",
+          "text": "Conforme foi acordado na reunião, se revisaram todas as cláusulas referentes a aquisição das viaturas.",
+          "distractorAnalysis": "Incorreta. Dois erros: após a vírgula sem palavra atrativa é vedada a próclise (correto: \"revisaram-se\"), e falta crase em \"referentes à aquisição\"."
+        },
+        {
+          "letter": "C",
+          "text": "Ainda que existam bastantes obstáculos, o plano visa o fortalecimento do setor e não implica em custos extras.",
+          "distractorAnalysis": "Incorreta. Dois erros de regência: \"visa ao fortalecimento\" (VTI com \"a\") e \"não implica custos extras\" (\"implicar\" = acarretar é VTD, sem \"em\")."
+        },
+        {
+          "letter": "D",
+          "text": "Fazem seis meses que o comando informou aos agentes de que o curso seria ofertado à distância.",
+          "distractorAnalysis": "Incorreta. Três erros: \"Faz seis meses\" (impessoal), \"informou aos agentes que\" ou \"informou os agentes de que\" (evitar dois OI) e \"a distância\" (sem especificador, sem crase)."
+        },
+        {
+          "letter": "E",
+          "text": "Após minuciosa verificação dos relatórios mensais, não se confirmaram as falhas inicialmente atribuídas às oscilações do sistema.",
+          "distractorAnalysis": "Correta. Vírgula exata após adjunto adverbial longo (sem quebrar sujeito-verbo); próclise obrigatória diante de \"não\"; concordância correta no plural com o sujeito paciente \"as falhas\"; e crase obrigatória em \"atribuídas às oscilações\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E todos os cinco critérios normativos (concordância, regência, crase, colocação pronominal e pontuação) estão plenamente corretos."
+      }
+    }
+  ]
+}

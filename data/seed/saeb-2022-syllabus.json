@@ -1,0 +1,537 @@
+{
+  "competition": {
+    "slug": "pmba-soldado",
+    "agency": "PMBA",
+    "roleTitle": "Soldado",
+    "stateCode": "BA"
+  },
+  "version": {
+    "code": "SAEB-02-2022",
+    "status": "historical",
+    "boardName": "FCC",
+    "examDate": "2023-01-22",
+    "publishedAt": "2022-09-28",
+    "totalQuestions": 80,
+    "generalQuestions": 50,
+    "specificQuestions": 30,
+    "optionsCount": 5,
+    "durationMinutes": 270,
+    "minPassingScore": "60.00",
+    "sourceUrl": "https://jcconcursos.uol.com.br/media/uploads/anexos/concurso-pm-ba-edital-2022-soldado.pdf"
+  },
+  "scoringRuleset": {
+    "name": "Regra Histórica SAEB 02/2022 (FCC)",
+    "pointsPerGeneral": "1.25",
+    "pointsPerSpecific": "1.25",
+    "wrongAnswerPenalty": "0.00",
+    "blankAnswerPenalty": "0.00",
+    "annulledPolicy": "award_all"
+  },
+  "subjects": [
+    {
+      "area": "general",
+      "slug": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "displayOrder": 1,
+      "topics": [
+        {
+          "slug": "compreensao-e-interpretacao",
+          "name": "Compreensão e Interpretação de Textos",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "leitura-e-inferencia",
+              "name": "Leitura Literal, Inferência e Coesão",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "PORT-INT-01",
+                  "name": "Localizar informação explícita e tese central",
+                  "description": "Distinguir afirmações literalmente sustentadas pelo texto de extrapolações ou reduções indevidas."
+                },
+                {
+                  "code": "PORT-INT-02",
+                  "name": "Realizar inferência e identificar relações coesivas",
+                  "description": "Interpretar pressupostos, subentendidos e valor semântico de conectivos e pronomes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "morfossintaxe-e-concordancia",
+          "name": "Morfossintaxe, Concordância e Regência",
+          "displayOrder": 2,
+          "subtopics": [
+            {
+              "slug": "concordancia-verbal-e-nominal",
+              "name": "Concordância Verbal e Nominal",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "PORT-CONC-01",
+                  "name": "Identificar o núcleo do sujeito e aplicar concordância verbal",
+                  "description": "Localizar sujeito posposto, oracional, partitivo ou composto e aplicar a flexão verbal padrão."
+                },
+                {
+                  "code": "PORT-REG-01",
+                  "name": "Aplicar regência verbal/nominal e emprego da crase",
+                  "description": "Reconhecer transitividade, preposição exigida e ocorrência obrigatória ou proibida de crase."
+                }
+              ]
+            },
+            {
+              "slug": "pontuacao-e-reescrita",
+              "name": "Pontuação e Reescrita de Frases",
+              "displayOrder": 2,
+              "skills": [
+                {
+                  "code": "PORT-PONT-01",
+                  "name": "Avaliar pontuação e equivalência semântica na reescrita",
+                  "description": "Identificar vírgulas proibidas entre termos essenciais e preservar sentido original na reescrita."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "general",
+      "slug": "matematica",
+      "name": "Matemática",
+      "displayOrder": 2,
+      "topics": [
+        {
+          "slug": "aritmetica-e-proporcionalidade",
+          "name": "Aritmética, Razão, Proporção e Porcentagem",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "porcentagem-e-regra-de-tres",
+              "name": "Porcentagem e Regra de Três",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "MAT-PORC-01",
+                  "name": "Modelar problemas contextualizados com porcentagem e variações sucessivas",
+                  "description": "Traduzir enunciados verbais em fatores de aumento/desconto e identificar a base percentual correta."
+                },
+                {
+                  "code": "MAT-PROP-01",
+                  "name": "Resolver grandezas direta e inversamente proporcionais",
+                  "description": "Identificar relação direta ou inversa em regra de três simples e composta."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "algebra-e-contagem",
+          "name": "Equações, Combinatória e Probabilidade",
+          "displayOrder": 2,
+          "subtopics": [
+            {
+              "slug": "equacoes-e-probabilidade",
+              "name": "Sistemas Lineares e Probabilidade Básica",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "MAT-ALG-01",
+                  "name": "Montar e resolver equações e sistemas de 1º grau",
+                  "description": "Extrair variáveis e restrições de situações-problema com precisão algébrica."
+                },
+                {
+                  "code": "MAT-PROB-01",
+                  "name": "Calcular probabilidade e contagem em espaços amostrais finitos",
+                  "description": "Distinguir arranjo, combinação e eventos independentes/complementares."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "general",
+      "slug": "historia-do-brasil",
+      "name": "História do Brasil",
+      "displayOrder": 3,
+      "topics": [
+        {
+          "slug": "brasil-colonia-e-imperio",
+          "name": "Brasil Colônia, Independência e Império",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "bahia-e-processos-emancipacionistas",
+              "name": "História da Bahia e Movimentos Emancipacionistas",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "HIST-BA-01",
+                  "name": "Analisar a Conjuração Baiana e a Independência na Bahia (2 de Julho)",
+                  "description": "Relacionar composição social, reivindicações e marcos da emancipação na Bahia."
+                },
+                {
+                  "code": "HIST-IMP-01",
+                  "name": "Interpretar crises do Império, abolição e proclamação da República",
+                  "description": "Identificar fatores econômicos, militares e políticos da transição Império–República."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "brasil-republica",
+          "name": "Brasil República",
+          "displayOrder": 2,
+          "subtopics": [
+            {
+              "slug": "era-vargas-e-redemocratizacao",
+              "name": "Era Vargas, Regime Militar e Nova República",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "HIST-REP-01",
+                  "name": "Distinguir fases da Era Vargas e ciclos constitucionais republicanos",
+                  "description": "Associar características políticas, trabalhistas e institucionais aos períodos republicanos."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "general",
+      "slug": "geografia-do-brasil",
+      "name": "Geografia do Brasil",
+      "displayOrder": 4,
+      "topics": [
+        {
+          "slug": "espaco-fisico-e-ambiental",
+          "name": "Relevo, Clima, Biomas e Recursos Hídricos",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "territorio-brasileiro-e-bahia",
+              "name": "Domínios Morfoclimáticos e Geografia da Bahia",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "GEO-FIS-01",
+                  "name": "Caracterizar biomas, bacias hidrográficas e dinâmica climática do Brasil e da Bahia",
+                  "description": "Relacionar Caatinga, Cerrado, Mata Atlântica e Bacia do São Francisco ao uso socioeconômico."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "geografia-humana-e-economica",
+          "name": "População, Urbanização e Infraestrutura",
+          "displayOrder": 2,
+          "subtopics": [
+            {
+              "slug": "dinamica-urbana-e-demografia",
+              "name": "Transição Demográfica e Urbanização",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "GEO-HUM-01",
+                  "name": "Interpretar fluxos migratórios, urbanização e regionalização econômica",
+                  "description": "Analisar indicadores demográficos, metropolização e matriz produtiva regional."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "general",
+      "slug": "atualidades",
+      "name": "Atualidades",
+      "displayOrder": 5,
+      "topics": [
+        {
+          "slug": "sociedade-politica-e-tecnologia",
+          "name": "Cenário Nacional, Globalização e Sustentabilidade",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "temas-contemporaneos",
+              "name": "Segurança, Meio Ambiente, Geopolítica e Inovação",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "ATUAL-GLOB-01",
+                  "name": "Analisar fatos contemporâneos de geopolítica, economia e transição energética",
+                  "description": "Distinguir causas estruturais de notícias superficiais em temas atuais."
+                },
+                {
+                  "code": "ATUAL-SOC-01",
+                  "name": "Relacionar políticas públicas brasileiras, tecnologia e desafios urbanos",
+                  "description": "Interpretar impactos sociais de inovações digitais, clima e segurança cidadã."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "general",
+      "slug": "informatica",
+      "name": "Informática",
+      "displayOrder": 6,
+      "topics": [
+        {
+          "slug": "sistemas-operacionais-e-escritorio",
+          "name": "Sistemas Operacionais, Editores e Planilhas",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "produtividade-e-atalhos",
+              "name": "Windows/Linux, Textos e Planilhas",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "INFO-PLAN-01",
+                  "name": "Interpretar fórmulas, referências absolutas/relativas e funções em planilhas",
+                  "description": "Avaliar resultados exatos de SE, SOMA, MÉDIA, PROCV e referências $A$1."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "redes-e-seguranca",
+          "name": "Redes, Internet e Segurança da Informação",
+          "displayOrder": 2,
+          "subtopics": [
+            {
+              "slug": "ameacas-e-protocolos",
+              "name": "Malwares, Engenharia Social e Protocolos",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "INFO-SEG-01",
+                  "name": "Distinguir tipos de malware, golpes digitais e controles criptográficos",
+                  "description": "Diferenciar phishing, ransomware, worm, trojan, firewall, VPN e autenticação multifator."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "specific",
+      "slug": "direito-constitucional",
+      "name": "Direito Constitucional",
+      "displayOrder": 7,
+      "topics": [
+        {
+          "slug": "direitos-e-garantias-fundamentais",
+          "name": "Direitos e Garantias Fundamentais (Art. 5º da CF/88)",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "inviolabilidades-e-remedios",
+              "name": "Inviolabilidades, Prisão e Remédios Constitucionais",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "DCON-DIRF-01",
+                  "name": "Aplicar regras e exceções do art. 5º (domicílio, sigilo, prisão e habeas corpus)",
+                  "description": "Identificar hipóteses constitucionais exatas de ingresso em domicílio e garantias do preso."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "seguranca-publica-cf88",
+          "name": "Defesa do Estado e Segurança Pública (Art. 144 da CF/88)",
+          "displayOrder": 2,
+          "subtopics": [
+            {
+              "slug": "competencias-policiais",
+              "name": "Competências das Polícias Militares e Demais Órgãos",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "DCON-SEG-01",
+                  "name": "Distinguir atribuições constitucionais dos órgãos do art. 144",
+                  "description": "Separar polícia ostensiva/preservação da ordem pública (PM) de polícia judiciária (PC/PF)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "specific",
+      "slug": "direitos-humanos",
+      "name": "Direitos Humanos",
+      "displayOrder": 8,
+      "topics": [
+        {
+          "slug": "teoria-geral-e-declaracoes",
+          "name": "Teoria Geral, DUDH e Pacto de San José",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "caracteristicas-e-tratados",
+              "name": "Características e Sistema Interamericano",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "DHUM-TEO-01",
+                  "name": "Identificar características dos Direitos Humanos e hierarquia de tratados",
+                  "description": "Aplicar historicidade, inalienabilidade, imprescritibilidade e status supralegal/constitucional."
+                },
+                {
+                  "code": "DHUM-TRAT-01",
+                  "name": "Aplicar garantias da Convenção Americana e vedação à tortura",
+                  "description": "Reconhecer garantias judiciais, prisão civil e atuação policial conforme tratados."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "specific",
+      "slug": "direito-administrativo",
+      "name": "Direito Administrativo",
+      "displayOrder": 9,
+      "topics": [
+        {
+          "slug": "principios-e-poderes",
+          "name": "Princípios, Organização e Poderes Administrativos",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "poder-de-policia-e-atos",
+              "name": "Poder de Polícia, Atos Administrativos e Improbidade",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "DADM-POD-01",
+                  "name": "Distinguir poderes vinculado, discricionário, hierárquico, disciplinar e de polícia",
+                  "description": "Identificar atributos do poder de polícia e limites do controle de legalidade."
+                },
+                {
+                  "code": "DADM-ATO-01",
+                  "name": "Diferenciar atributos, elementos, anulação e revogação do ato administrativo",
+                  "description": "Avaliar vício de legalidade vs mérito administrativo e efeitos ex tunc / ex nunc."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "specific",
+      "slug": "direito-penal",
+      "name": "Direito Penal",
+      "displayOrder": 10,
+      "topics": [
+        {
+          "slug": "teoria-do-crime",
+          "name": "Aplicação da Lei Penal e Teoria do Crime",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "fato-tipico-ilicitude-culpabilidade",
+              "name": "Dolo, Culpa, Excludentes e Crimes em Espécie",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "DPEN-CRIM-01",
+                  "name": "Analisar excludentes de ilicitude e distinguir dolo eventual de culpa consciente",
+                  "description": "Aplicar legítima defesa, estado de necessidade e estrito cumprimento do dever legal em casos concretos."
+                },
+                {
+                  "code": "DPEN-ESP-01",
+                  "name": "Diferenciar crimes contra a Administração Pública e contra a pessoa",
+                  "description": "Distinguir peculato, concussão, corrupção passiva, prevaricação e abuso de autoridade."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "specific",
+      "slug": "igualdade-racial-e-de-genero",
+      "name": "Igualdade Racial e de Gênero",
+      "displayOrder": 11,
+      "topics": [
+        {
+          "slug": "legislacao-protetiva-e-igualdade",
+          "name": "Estatuto da Igualdade Racial, Lei do Racismo e Lei Maria da Penha",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "crimes-e-medidas-protetivas",
+              "name": "Racismo, Injúria Racial e Violência Doméstica",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "IRG-RAC-01",
+                  "name": "Aplicar a Lei 7.716/1989 e o Estatuto da Igualdade Racial (Lei 12.288/2010)",
+                  "description": "Identificar imprescritibilidade, inafiançabilidade e tipificações de racismo e injúria racial."
+                },
+                {
+                  "code": "IRG-GEN-01",
+                  "name": "Aplicar medidas protetivas e deveres da autoridade policial na Lei Maria da Penha",
+                  "description": "Reconhecer formas de violência doméstica e atribuições policiais urgentes (Lei 11.340/2006)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "area": "specific",
+      "slug": "direito-penal-militar",
+      "name": "Direito Penal Militar",
+      "displayOrder": 12,
+      "topics": [
+        {
+          "slug": "aplicacao-cpm-e-crimes-militares",
+          "name": "Crime Militar (Art. 9º do CPM) e Crimes contra a Autoridade",
+          "displayOrder": 1,
+          "subtopics": [
+            {
+              "slug": "competencia-e-disciplina-militar",
+              "name": "Conceito de Crime Militar, Deserção e Insubordinação",
+              "displayOrder": 1,
+              "skills": [
+                {
+                  "code": "DPM-CRMIL-01",
+                  "name": "Identificar hipóteses de crime militar em tempo de paz (art. 9º do CPM)",
+                  "description": "Avaliar sujeito ativo, local, função e extensão trazida pela Lei 13.491/2017."
+                },
+                {
+                  "code": "DPM-ESP-01",
+                  "name": "Distinguir motim, revolta, insubordinação, desobediência e deserção",
+                  "description": "Diferenciar elementos objetivos (violência, reunião, prazo de graça) nos crimes militares."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

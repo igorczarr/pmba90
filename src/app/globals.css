@@ -1,26 +1,77 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #f2efe6;
+  --surface: #faf8f2;
+  --surface-elevated: #e7e2d3;
+  --sidebar-bg: #23211b;
+  --sidebar-fg: #efece2;
+  --sidebar-muted: #a69f8c;
+  --sidebar-border: #3a362b;
+  --border: #cfc8b4;
+  --border-strong: #a79e86;
+  --fg: #1c1a15;
+  --fg-muted: #595345;
+  --accent: #7a5a1e;
+  --accent-fg: #faf8f2;
+  --tactical: #3f4d34;
+  --tactical-fg: #faf8f2;
+  --success: #2e5e3a;
+  --warning: #9a6312;
+  --danger: #9e2a2b;
+}
+
+.dark {
+  --bg: #141511;
+  --surface: #1b1c17;
+  --surface-elevated: #24261f;
+  --sidebar-bg: #10110e;
+  --sidebar-fg: #efece2;
+  --sidebar-muted: #9b9786;
+  --sidebar-border: #2a2d24;
+  --border: #32352b;
+  --border-strong: #4a4e3f;
+  --fg: #efece2;
+  --fg-muted: #a4a090;
+  --accent: #d4a843;
+  --accent-fg: #141511;
+  --tactical: #6f8759;
+  --tactical-fg: #141511;
+  --success: #5ba06e;
+  --warning: #e0a646;
+  --danger: #d65a5a;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+}
+
+* {
+  border-color: var(--border);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }

@@ -1,0 +1,1942 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Direito Administrativo)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-DADM-039",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 39,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quanto à formação da vontade, a doutrina classifica os atos administrativos em simples, complexos e compostos. Um exemplo clássico de ato administrativo COMPLEXO, consagrado inclusive pela Súmula Vinculante nº 3 do STF e pela jurisprudência da Corte, é",
+      "objectiveExplanation": "A aposentadoria do servidor público (e a reforma militar) é o exemplo clássico de ato complexo segundo o STF: aperfeiçoa-se apenas com a conjugação das vontades do órgão de origem (concessão) e do Tribunal de Contas (registro).",
+      "deepExplanation": "Diferenciação fundamental em provas da FCC e IBFC: (1) **Ato simples**: resulta da manifestação de vontade de um **único órgão**, seja singular ou colegiado (ex.: decisão de um conselho, portaria do comandante). (2) **Ato complexo**: exige a **conjugação de vontades autônomas de dois ou mais órgãos distintos** para formar um único ato perfeito (ex.: aposentadoria de servidor público — órgão de origem + registro no Tribunal de Contas; nomeação de Ministro do STF — Presidente da República + aprovação do Senado). (3) **Ato composto**: forma-se pela vontade principal de um órgão, que depende de manifestação **acessória ou instrumental** de outro órgão (visto, aprovação, homologação, ratificação) apenas para se tornar exequível ou eficaz.",
+      "legalFoundation": "Jurisprudência do STF (RE 195.861; MS 25.116); art. 71, III, da CF/88 (registro de aposentadorias pelo Tribunal de Contas).",
+      "resolutionStrategy": "Conte os órgãos e o papel das vontades: 1 órgão (mesmo colegiado!) = Simples. 2 órgãos formando UM ato = Complexo. 1 vontade principal + 1 acessória (ratificação/visto) = Composto.",
+      "trapAnalysis": "A banca explora duas pegadinhas: (1) dizer que deliberação de órgão colegiado é ato complexo (é ato simples!); (2) dizer que a aposentadoria é ato composto (para o STF é ato complexo!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a deliberação tomada por um conselho estadual colegiado composto por nove membros.",
+          "distractorAnalysis": "Incorreta. Mesmo sendo órgão colegiado com vários membros, trata-se de manifestação de vontade de um único órgão: ato administrativo simples."
+        },
+        {
+          "letter": "B",
+          "text": "a nomeação de servidor público aprovada mediante portaria assinada isoladamente pelo Secretário de Administração.",
+          "distractorAnalysis": "Incorreta. Há apenas um órgão manifestando vontade: ato simples."
+        },
+        {
+          "letter": "C",
+          "text": "a concessão inicial de aposentadoria de servidor público estatutário, que somente se aperfeiçoa com o registro definitivo pelo Tribunal de Contas competente.",
+          "distractorAnalysis": "Correta. Posição consolidada do STF: trata-se de ato administrativo complexo (órgão de origem + Tribunal de Contas)."
+        },
+        {
+          "letter": "D",
+          "text": "a certidão de tempo de serviço emitida por servidor do setor de recursos humanos.",
+          "distractorAnalysis": "Incorreta. É ato simples (um único órgão) e enunciativo."
+        },
+        {
+          "letter": "E",
+          "text": "o auto de infração lavrado pelo agente de trânsito em blitz isolada.",
+          "distractorAnalysis": "Incorreta. Trata-se de ato simples e punitivo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Jurisprudência pacífica do STF: concessão de aposentadoria é ato complexo (art. 71, III, CF/88)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-040",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 40,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No plano da teoria do ato administrativo, distinguem-se três planos distintos: perfeição, validade e eficácia. Um ato administrativo já concluído em seu ciclo de formação e conforme a lei, mas cuja produção de efeitos está condicionada à publicação oficial ou ao implemento de termo inicial futuro, é tecnicamente classificado como",
+      "objectiveExplanation": "O ato está perfeito (ciclo de formação encerrado), válido (conforme ao ordenamento jurídico) e pendente/ineficaz (ainda não apto a produzir efeitos típicos por depender de condição suspensiva, termo ou publicação).",
+      "deepExplanation": "A escada tricotômica do ato administrativo evita confusões conceituais: (1) **Perfeição**: o ato completou todas as etapas do seu ciclo de formação (existe juridicamente). (2) **Validade**: o ato perfeito atende aos requisitos legais de competência, finalidade, forma, motivo e objeto. (3) **Eficácia**: o ato está pronto/liberado para produzir seus efeitos jurídicos típicos (não pende termo, condição suspensiva ou publicação). É perfeitamente possível um ato ser **perfeito, válido e ineficaz** (ex.: portaria assinada de promoção a valer a partir do primeiro dia do próximo mês), bem como um ato ser **perfeito, inválido e eficaz** (ex.: ato ilegal já publicado que produz efeitos até ser anulado).",
+      "legalFoundation": "Planos da existência (perfeição), validade e eficácia do ato administrativo (doutrina de Celso Antônio Bandeira de Mello).",
+      "resolutionStrategy": "Teste cada plano separadamente: (1) Terminou o ciclo de formação? -> Perfeito. (2) Está conforme a lei? -> Válido. (3) Já pode produzir efeitos hoje? -> Eficaz (se depende de prazo/publicação -> Ineficaz/Pendente).",
+      "trapAnalysis": "Erro recorrente é imaginar que um ato só 'existe' depois de publicado ou que 'ineficaz' é sinônimo de 'nulo'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "imperfeito, inválido e ineficaz.",
+          "distractorAnalysis": "Incorreta. O ciclo de formação está encerrado (é perfeito) e o ato respeita a lei (é válido)."
+        },
+        {
+          "letter": "B",
+          "text": "perfeito, inválido e eficaz.",
+          "distractorAnalysis": "Incorreta. O enunciado afirma que o ato está conforme a lei (válido) e ainda depende de publicação ou termo para produzir efeitos (ineficaz)."
+        },
+        {
+          "letter": "C",
+          "text": "perfeito, válido e eficaz.",
+          "distractorAnalysis": "Incorreta. Não é eficaz ainda, pois sua produção de efeitos está subordinada a publicação oficial ou termo futuro."
+        },
+        {
+          "letter": "D",
+          "text": "perfeito, válido e ineficaz (pendente).",
+          "distractorAnalysis": "Correta. Descreve exatamente os três planos de um ato concluído, legal e ainda aguardando evento de eficácia."
+        },
+        {
+          "letter": "E",
+          "text": "inexistente no mundo jurídico até a ocorrência do termo inicial.",
+          "distractorAnalysis": "Incorreta. O ato já existe (é perfeito); apenas a produção de seus efeitos está diferida."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Ato concluído conforme a lei, aguardando publicação ou termo inicial, é perfeito, válido e pendente (ineficaz)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-041",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01",
+        "DADM-POD-01"
+      ],
+      "questionNumber": 41,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos da Súmula nº 473 do Supremo Tribunal Federal, expressão clássica do princípio da autotutela administrativa, assinale a alternativa correta acerca da anulação e da revogação dos atos administrativos.",
+      "objectiveExplanation": "A Administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial.",
+      "deepExplanation": "A Súmula 473 do STF é um dos enunciados mais cobrados em toda a história dos concursos policiais brasileiros. Seus pontos fundamentais: (1) **Anulação (invalidação)**: decorre de vício de **legalidade**; produz efeitos **ex tunc** (retroativos), ressalvados terceiros de boa-fé; pode ser feita pela própria Administração (de ofício ou provocada) **ou pelo Poder Judiciário** (provocado). (2) **Revogação**: decorre de motivo de **conveniência ou oportunidade** (mérito administrativo) sobre ato válido e discricionário; produz efeitos **ex nunc** (prospectivos — não retroagem); respeita os direitos adquiridos; só pode ser praticada pela **própria Administração** (o Judiciário não revoga atos administrativos de outros Poderes).",
+      "legalFoundation": "Súmula nº 473 e Súmula nº 346 do STF; art. 53 da Lei nº 9.784/1999.",
+      "resolutionStrategy": "Memorize o par Súmula 473: Anula (ilegalidade, ex tunc, Adm. e Judiciário); Revoga (mérito, ex nunc, só Adm., respeita direitos adquiridos).",
+      "trapAnalysis": "A banca costuma trocar 'conveniência/oportunidade' por 'ilegalidade', inverter 'ex tunc' com 'ex nunc', ou retirar a ressalva da apreciação judicial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Administração pode revogar seus atos ilegais por motivo de conveniência e oportunidade, com efeitos retroativos (ex tunc), afastando o controle judicial.",
+          "distractorAnalysis": "Incorreta. Atos ilegais são anulados (não revogados), revogação tem efeitos ex nunc, e jamais se afasta a apreciação judicial."
+        },
+        {
+          "letter": "B",
+          "text": "A Administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial.",
+          "distractorAnalysis": "Correta. Reproduz fielmente o conteúdo consagrado na Súmula nº 473 do STF."
+        },
+        {
+          "letter": "C",
+          "text": "A revogação de ato administrativo válido pode ser decretada pelo Poder Judiciário sempre que o juiz entender mais oportuna outra solução de governo.",
+          "distractorAnalysis": "Incorreta. Somente a própria Administração revoga seus atos por mérito administrativo."
+        },
+        {
+          "letter": "D",
+          "text": "A anulação e a revogação produzem sempre efeitos ex nunc, preservando integralmente todos os efeitos financeiros gerados por atos ilegais.",
+          "distractorAnalysis": "Incorreta. A regra da anulação é o efeito ex tunc (retroativo), pois de atos ilegais não se originam direitos (salvo terceiros de boa-fé)."
+        },
+        {
+          "letter": "E",
+          "text": "Os atos vinculados podem ser revogados livremente por conveniência e oportunidade do novo chefe do órgão.",
+          "distractorAnalysis": "Incorreta. Atos vinculados não possuem mérito administrativo e, portanto, não admitem revogação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Literalidade da Súmula nº 473 do Supremo Tribunal Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-042",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 42,
+      "questionType": "distincao_conceitual",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A revogação é forma de extinção de ato administrativo válido e discricionário por razões supervenientes de conveniência e oportunidade. Segundo a doutrina consolidada, NÃO admitem revogação os seguintes atos, EXCETO:",
+      "objectiveExplanation": "Os atos vinculados, consumados (exauridos), geradores de direito adquirido, meros atos enunciativos, atos complexos e integrantes de procedimento em curso não admitem revogação. Já a permissão ou autorização discricionária precária ainda em vigor admite revogação.",
+      "deepExplanation": "O clássico mnemônico **V.I.C.E.D.P.** ajuda a lembrar os atos irrevogáveis: (1) **V**inculados (falta mérito administrativo — ex.: licença cumpridos os requisitos); (2) **I**mperativos/que já **E**xauriram seus efeitos (consumados — ex.: autorização para evento que já ocorreu ontem); (3) **C**ertificados/Enunciativos (ex.: certidão, atestado, parecer); (4) **D**ireito adquirido (atos que já integraram direito subjetivo ao patrimônio jurídico do administrado — ex.: aposentadoria concedida); (5) **P**rocedimento administrativo precluso (cada ato superado no curso do processo licitatório ou disciplinar). Por outro lado, autorizações precárias e permissões de uso ainda produzindo efeitos são revogáveis por natureza.",
+      "legalFoundation": "Súmula nº 473 do STF; limites doutrinários ao poder de revogação.",
+      "resolutionStrategy": "Identifique qual alternativa contém um ato discricionário e precário que ainda está produzindo efeitos no presente.",
+      "trapAnalysis": "Fique atento ao comando EXCETO: quatro alternativas listam atos irrevogáveis (vinculados, consumados, enunciativos, direito adquirido).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os atos que já exauriram todos os seus efeitos materiais (atos consumados).",
+          "distractorAnalysis": "Incorreta (não admite revogação). Não se revoga o passado; se os efeitos já se consumaram, não há o que suprimir ex nunc."
+        },
+        {
+          "letter": "B",
+          "text": "Os atos vinculados, como a licença para construir expedida após atendimento de todos os requisitos legais.",
+          "distractorAnalysis": "Incorreta (não admite revogação). Atos vinculados não comportam juízo de conveniência ou oportunidade."
+        },
+        {
+          "letter": "C",
+          "text": "Os atos que já geraram direito adquirido ao administrado.",
+          "distractorAnalysis": "Incorreta (não admite revogação). A própria Súmula 473 STF e o art. 5º, XXXVI, da CF/88 mandam respeitar os direitos adquiridos."
+        },
+        {
+          "letter": "D",
+          "text": "Os atos meramente enunciativos, tais como certidões, atestados e pareceres.",
+          "distractorAnalysis": "Incorreta (não admite revogação). Apenas declaram fatos ou emitem opinião, sem conteúdo discricionário passível de revogação."
+        },
+        {
+          "letter": "E",
+          "text": "Uma autorização precária de uso de bem público ainda vigente, diante de superveniente interesse público de reforma da praça.",
+          "distractorAnalysis": "Correta (exceção pedida). Trata-se de ato discricionário e precário ainda em vigor, plenamente passível de revogação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Autorização precária vigente é ato discricionário sujeito à revogação por superveniente conveniência e oportunidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-043",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 43,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um cidadão obteve regularmente licença ambiental e alvará de funcionamento para operar uma oficina mecânica. Meses depois, por descuido exclusivo do proprietário, ele passou a despejar óleo contaminante diretamente na rede fluvial, descumprindo condição essencial imposta na própria licença. A Administração Pública decidiu extinguir o ato administrativo originariamente válido em razão do descumprimento pelo beneficiário. Essa forma específica de extinção denomina-se",
+      "objectiveExplanation": "Trata-se de cassação: extinção do ato administrativo válido em virtude de o destinatário ter descumprido condições indispensáveis à manutenção daquele ato.",
+      "deepExplanation": "As formas de extinção dos atos administrativos diferem quanto à causa: (1) **Anulação**: ilegalidade originária do ato. (2) **Revogação**: mérito (conveniência e oportunidade) sobre ato válido. (3) **Cassação**: ato inicialmente válido, mas extinto porque o **beneficiário descumpriu condições** essenciais para mantê-lo (ex.: restaurante que perde alvará por desrespeitar higiene; motorista que tem CNH cassada por dirigir com licença suspensa). (4) **Caducidade**: extinção por **lei superveniente** que torna incompatível a manutenção do ato (ex.: nova lei de zoneamento proíbe indústrias na região). (5) **Contraposição (derrubada)**: edição de novo ato com efeitos opostos que elimina o anterior (ex.: exoneração extingue a nomeação). (6) **Renúncia**: manifestação do próprio beneficiário abrindo mão de vantagem.",
+      "legalFoundation": "Formas de extinção dos atos administrativos (doutrina de Maria Sylvia Di Pietro e Hely Lopes Meirelles).",
+      "resolutionStrategy": "Identifique o gatilho da extinção: vício legal -> Anulação; mérito -> Revogação; culpa/descumprimento do beneficiário -> Cassação; lei nova -> Caducidade; ato oposto -> Contraposição.",
+      "trapAnalysis": "A banca costuma trocar 'cassação' (culpa do particular) por 'caducidade' (lei nova superveniente) ou 'revogação' (mérito administrativo).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "caducidade, por ter ocorrido modificação normativa superveniente que tornou a atividade proibida.",
+          "distractorAnalysis": "Incorreta. Caducidade pressupõe lei superveniente incompatível com o ato anterior, e não falta cometida pelo beneficiário."
+        },
+        {
+          "letter": "B",
+          "text": "revogação, visto que a Administração agiu por puro juízo de oportunidade e conveniência administrativa.",
+          "distractorAnalysis": "Incorreta. A extinção não ocorreu por conveniência, mas por infração às condições impostas no alvará."
+        },
+        {
+          "letter": "C",
+          "text": "cassação, pois o ato era inicialmente válido e foi extinto em razão do descumprimento, pelo beneficiário, das condições necessárias à sua manutenção.",
+          "distractorAnalysis": "Correta. Define tecnicamente o instituto da cassação administrativa."
+        },
+        {
+          "letter": "D",
+          "text": "contraposição, decorrente da expedição de decreto regulamentar contrário à atividade mecânica.",
+          "distractorAnalysis": "Incorreta. Contraposição ocorre quando ato de competência diversa com efeitos opostos elimina o ato anterior (ex.: exoneração x nomeação)."
+        },
+        {
+          "letter": "E",
+          "text": "convalidação punitiva, visando sanar o defeito de competência na concessão original do alvará.",
+          "distractorAnalysis": "Incorreta. Não havia defeito original na licença, e convalidação serve para sanar vícios, jamais para extinguir o ato."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Descumprimento pelo beneficiário de condições exigidas para manter ato válido caracteriza cassação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-044",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 44,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com o art. 55 da Lei nº 9.784/1999, em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração. Sobre a convalidação, assinale a alternativa correta.",
+      "objectiveExplanation": "A convalidação (saneamento) alcança apenas vícios sanáveis — classicamente incompetência não exclusiva e vício de forma não essencial — produzindo efeitos retroativos (ex tunc), desde que não haja lesão ao interesse público nem prejuízo a terceiros.",
+      "deepExplanation": "A convalidação (ou saneamento) busca aproveitar atos administrativos portadores de vícios leves, preservando a segurança jurídica e a economia administrativa. Os dois únicos requisitos comumente apontados como sanáveis (**FO-CO**: Forma e Competência) são: (1) **Competência não exclusiva** (chama-se ratificação — ex.: ato praticado por subordinado quando podia ter sido delegado pelo superior); e (2) **Forma não essencial** (quando a lei não exige determinada forma como condição *ad solemnitatem* de validade). Por outro lado, **não são convalidáveis** vícios de **motivo**, **objeto** e **finalidade** (desvio de poder), bem como competência exclusiva ou em razão da matéria. Seus efeitos são sempre **ex tunc** (retroagem à data em que o ato originário foi praticado).",
+      "legalFoundation": "Art. 55 da Lei nº 9.784/1999.",
+      "resolutionStrategy": "Aplique o mnemônico FO-CO (Forma não essencial e Competência não exclusiva). Lembre dos dois filtros do art. 55: sem lesão ao interesse público + sem prejuízo a terceiros. Efeito = ex tunc.",
+      "trapAnalysis": "A banca costuma afirmar que 'desvio de finalidade' ou 'falsidade de motivo' são convalidáveis ou que a convalidação só produz efeitos para o futuro (ex nunc).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A convalidação produz efeitos ex nunc, mantendo nulo todo o período anterior à decisão saneadora.",
+          "distractorAnalysis": "Incorreta. Os efeitos da convalidação são sempre ex tunc (retroativos), validando o ato desde a sua origem."
+        },
+        {
+          "letter": "B",
+          "text": "Vícios nos elementos motivo, objeto e finalidade (desvio de poder) são sempre sanáveis mediante simples ratificação do superior.",
+          "distractorAnalysis": "Incorreta. Motivo, objeto e finalidade contêm vícios insanáveis que impõem a anulação do ato."
+        },
+        {
+          "letter": "C",
+          "text": "São classicamente convalidáveis os vícios de competência não exclusiva e de forma não essencial, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros.",
+          "distractorAnalysis": "Correta. Expressa com precisão o art. 55 da Lei nº 9.784/1999 aliado à doutrina majoritária (FO-CO)."
+        },
+        {
+          "letter": "D",
+          "text": "Atos praticados com usurpação de competência exclusiva ou em razão da matéria podem ser convalidados a qualquer tempo.",
+          "distractorAnalysis": "Incorreta. Apenas a competência relativa/não exclusiva (quanto à pessoa) é passível de ratificação/convalidação."
+        },
+        {
+          "letter": "E",
+          "text": "A convalidação pode ser realizada mesmo quando causar prejuízo comprovado a terceiros de boa-fé, prevalecendo a celeridade.",
+          "distractorAnalysis": "Incorreta. O art. 55 exige expressamente a ausência de prejuízo a terceiros e de lesão ao interesse público."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 55 da Lei nº 9.784/1999 e doutrina clássica (vícios sanáveis: competência não exclusiva e forma não essencial, efeito ex tunc)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-045",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 45,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em março de 2018, um servidor público estadual recebeu adicional funcional calculado a maior em razão de erro exclusivo de interpretação da Administração Pública, agindo o servidor com comprovada boa-fé durante todo o período. Em abril de 2026 (oito anos após o ato inicial), o órgão descobriu o equívoco e instaurou procedimento para anular o ato concessivo. Aplicando-se analogicamente a regra do art. 54 da Lei nº 9.784/1999, o direito de a Administração anular tal ato encontra-se",
+      "objectiveExplanation": "O direito de a Administração anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+      "deepExplanation": "O art. 54 da Lei nº 9.784/1999 consagra o prazo **decadencial quinquenal** (5 anos) como concretização do princípio da segurança jurídica e proteção da confiança legítima. Passados cinco anos da prática do ato que gerou efeitos favoráveis ao destinatário de boa-fé, consolida-se a situação, não podendo mais a Administração anulá-lo. No caso de efeitos patrimoniais contínuos (como pagamento de adicional), o prazo conta-se da percepção do primeiro pagamento (§ 1º). A única exceção prevista no dispositivo é a **comprovada má-fé** do beneficiário (além da ressalva jurisprudencial do STF para situações flagrantemente inconstitucionais, como efetivação sem concurso público após a CF/88). Como transcorreram 8 anos e havia boa-fé, operou-se a decadência.",
+      "legalFoundation": "Art. 54, caput e § 1º, da Lei nº 9.784/1999.",
+      "resolutionStrategy": "Confira 3 dados no enunciado: (1) Ato favorável ao destinatário? SIM. (2) Boa-fé do beneficiário? SIM. (3) Mais de 5 anos desde o primeiro pagamento/ato? SIM (8 anos). Resultado: decadência administrativa.",
+      "trapAnalysis": "A banca costuma trocar 'decadência' por 'prescrição', dizer que o prazo é de 3 ou 10 anos, ou afirmar que a boa-fé é irrelevante.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "prescrito em três anos, nos termos do prazo geral do Código Civil para reparação civil.",
+          "distractorAnalysis": "Incorreta. Não se trata de prescrição trienal civil, mas de decadência administrativa quinquenal prevista no art. 54 da Lei nº 9.784/1999."
+        },
+        {
+          "letter": "B",
+          "text": "decadente, pois transcorreram mais de cinco anos desde a prática do ato favorável sem que houvesse comprovada má-fé do beneficiário.",
+          "distractorAnalysis": "Correta. Aplica fielmente o prazo decadencial de cinco anos do art. 54 da Lei nº 9.784/1999."
+        },
+        {
+          "letter": "C",
+          "text": "plenamente exigível, porque atos administrativos ilegais jamais se estabilizam pelo decurso do tempo, mesmo após décadas.",
+          "distractorAnalysis": "Incorreta. O art. 54 limita temporalmente a autotutela administrativa em respeito à segurança jurídica."
+        },
+        {
+          "letter": "D",
+          "text": "interrompido automaticamente pelo simples erro contábil da folha de pagamento, renovando o prazo decenal.",
+          "distractorAnalysis": "Incorreta. O prazo é de cinco anos (não dez) e só é impedido por qualquer medida de autoridade administrativa que importe impugnação à validade do ato (art. 54, § 2º)."
+        },
+        {
+          "letter": "E",
+          "text": "extinto apenas se o servidor tiver protocolado requerimento judicial de usucapião administrativa.",
+          "distractorAnalysis": "Incorreta. Inexiste figura de 'usucapião administrativa'; a decadência opera-se pelo decurso objetivo de 5 anos (salvo má-fé)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 54 da Lei nº 9.784/1999: decadência em 5 anos para anulação de atos favoráveis salvo má-fé."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-046",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 46,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quando uma nova lei estadual entra em vigor proibindo definitivamente o funcionamento de casas de jogos que antes operavam sob autorização válida do poder público, a extinção dos atos administrativos anteriores por força dessa inovação legislativa denomina-se",
+      "objectiveExplanation": "A extinção de ato administrativo válido em razão de lei superveniente que torna incompatível a manutenção da situação jurídica anterior denomina-se caducidade (ou decaimento).",
+      "deepExplanation": "Em concursos FCC e IBFC, é indispensável não confundir cassação, caducidade e revogação: na **caducidade**, o ato nasceu válido e o particular nada fez de errado — quem tornou a permanência inviável foi uma **norma jurídica superveniente** (ex.: nova lei proíbe ou impõe proibição de uso incompatible com a licença/autorização anterior). Atenção para não confundir com a *caducidade de contrato de concessão* (Lei nº 8.987/1995, art. 38), que é rescisão contratual por inexecução culposa da concessionária! No tema *atos administrativos*, caducidade = lei superveniente incompatível.",
+      "legalFoundation": "Doutrina das formas de extinção dos atos administrativos (caducidade / decaimento).",
+      "resolutionStrategy": "Diferencie: no tema ATOS -> caducidade = lei superveniente. No tema CONTRATOS DE CONCESSÃO -> caducidade = culpa/inexecução da concessionária. Aqui a questão trata claramente de extinção de ato por nova lei.",
+      "trapAnalysis": "Armadilha sofisticada: muitos candidatos lembram de 'caducidade na concessão' (por culpa) e acabam descartando a resposta certa em uma questão sobre atos administrativos!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "cassação.",
+          "distractorAnalysis": "Incorreta. Cassação ocorre por culpa/descumprimento do beneficiário, e não por edição de nova lei."
+        },
+        {
+          "letter": "B",
+          "text": "revogação.",
+          "distractorAnalysis": "Incorreta. Revogação decorre de juízo discricionário de conveniência e oportunidade da própria Administração, não de lei superveniente proibitiva."
+        },
+        {
+          "letter": "C",
+          "text": "anulação.",
+          "distractorAnalysis": "Incorreta. Anulação pressupõe ilegalidade originária no ato, o que não ocorreu no caso (o ato nasceu válido)."
+        },
+        {
+          "letter": "D",
+          "text": "caducidade.",
+          "distractorAnalysis": "Correta. Na teoria dos atos administrativos, caducidade é a extinção do ato válido por norma jurídica superveniente incompatível."
+        },
+        {
+          "letter": "E",
+          "text": "renúncia.",
+          "distractorAnalysis": "Incorreta. Renúncia depende de manifestação de vontade do próprio beneficiário abrindo mão do benefício."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Extinção de ato administrativo válido por superveniência de lei incompatível caracteriza caducidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-047",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 47,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a classificação dos atos administrativos quanto ao grau de liberdade do administrador (vinculados e discricionários) e quanto aos destinatários (gerais e individuais), assinale a alternativa correta.",
+      "objectiveExplanation": "Os atos gerais (normativos) não possuem destinatários determinados, prevalecendo sobre os individuais em caso de conflito e podendo ser revogados a qualquer tempo; os individuais atingem sujeitos determinados e, se gerarem direito adquirido, não podem ser livremente revogados.",
+      "deepExplanation": "A classificação quanto aos destinatários divide os atos em: (1) **Atos gerais ou normativos**: alcançam uma coletividade indeterminada de pessoas que se encontrem na mesma situação jurídica (ex.: decretos, instruções normativas, editais). São revogáveis a qualquer tempo (não geram direito adquirido contra a nova regra geral) e exigem publicação oficial para eficácia externa. (2) **Atos individuais ou concretos**: dirigem-se a destinatários certos e determinados (ex.: portaria de nomeação, multa aplicada a motorista específico). Podem ter destinatário único (ato singular) ou vários destinatários nomeados (ato plúrimo), e geram eficácia mediante notificação pessoal ou publicação, criando eventualmente direito adquirido.",
+      "legalFoundation": "Classificação doutrinária dos atos administrativos (vinculados/discricionários e gerais/individuais).",
+      "resolutionStrategy": "Diferencie: Geral = destinatário indeterminado, prevalece sobre o individual, não gera direito adquirido perante nova regra geral. Individual = destinatário determinado (singular ou plúrimo).",
+      "trapAnalysis": "A banca costuma chamar de 'ato geral' um ato que atinge 50 servidores especificamente listados em portaria — isso é ato individual plúrimo, não ato geral!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Um decreto regulamentar que estabelece normas de trânsito para todos os condutores é classificado como ato administrativo individual plúrimo.",
+          "distractorAnalysis": "Incorreta. Como os destinatários são indeterminados, trata-se de ato geral (normativo), não individual plúrimo."
+        },
+        {
+          "letter": "B",
+          "text": "Uma portaria que concede férias a trinta policiais militares nominalmente listados configura ato administrativo geral.",
+          "distractorAnalysis": "Incorreta. Havendo destinatários certos e identificáveis (ainda que vários), trata-se de ato individual plúrimo."
+        },
+        {
+          "letter": "C",
+          "text": "Atos administrativos gerais possuem destinatários indeterminados e prevalecem sobre os atos individuais com eles conflitantes.",
+          "distractorAnalysis": "Correta. Expressa com precisão a natureza e a hierarquia lógica entre atos gerais e individuais."
+        },
+        {
+          "letter": "D",
+          "text": "Os atos vinculados conferem ao administrador ampla liberdade de escolha quanto à conveniência e oportunidade de sua prática.",
+          "distractorAnalysis": "Incorreta. Essa liberdade (mérito administrativo) caracteriza os atos discricionários, não os vinculados."
+        },
+        {
+          "letter": "E",
+          "text": "Os atos administrativos gerais sempre dispensam publicação oficial para produzir efeitos externos contra os cidadãos.",
+          "distractorAnalysis": "Incorreta. Atos gerais que produzem efeitos externos dependem de publicação oficial como condição de eficácia."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Atos gerais atingem destinatários indeterminados e prevalecem sobre os individuais no plano normativo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-048",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 48,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 37, § 6º, da Constituição Federal de 1988, as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de",
+      "objectiveExplanation": "A Constituição adota a responsabilidade civil objetiva para o Estado e prestadoras de serviço público (independe de dolo ou culpa), assegurando ação regressiva contra o agente público responsável mediante comprovação de dolo ou culpa (responsabilidade subjetiva).",
+      "deepExplanation": "O art. 37, § 6º, da CF/88 institui um sistema duplo: (1) **Perante a vítima**: responsabilidade **objetiva** (basta comprovar conduta estatal, dano e nexo de causalidade — independe de dolo ou culpa do agente); (2) **Entre o Estado e seu agente (ação regressiva)**: responsabilidade **subjetiva** (exige comprovação de **dolo ou culpa** do servidor). Atinge todas as pessoas jurídicas de direito público (União, Estados, DF, Municípios, autarquias e fundações públicas de direito público) e as pessoas jurídicas de direito privado **prestadoras de serviços públicos** (concessionárias, permissionárias e estatais prestadoras de serviço público — não abrange as estatais meramente exploradoras de atividade econômica).",
+      "legalFoundation": "Art. 37, § 6º, da Constituição Federal de 1988.",
+      "resolutionStrategy": "Guarde a dupla chave do § 6º: Estado -> vítima = Objetiva (sem culpa/dolo). Regresso contra agente = Subjetiva (dolo OU culpa).",
+      "trapAnalysis": "A banca costuma trocar 'dolo ou culpa' por 'apenas dolo', ou dizer que 'as estatais econômicas (ex.: bancos)' também respondem pelo art. 37, § 6º.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "dolo exclusivo, ficando afastado o direito de regresso quando o servidor agir com mera negligência ou imprudência.",
+          "distractorAnalysis": "Incorreta. O art. 37, § 6º, prevê expressamente regresso nos casos de 'dolo ou culpa' (que inclui negligência, imprudência e imperícia)."
+        },
+        {
+          "letter": "B",
+          "text": "responsabilidade objetiva do agente público, dispensando o Estado de provar culpa ou dolo na ação regressiva.",
+          "distractorAnalysis": "Incorreta. A responsabilidade objetiva incide na relação Estado–vítima; a ação regressiva contra o agente é subjetiva."
+        },
+        {
+          "letter": "C",
+          "text": "dolo ou culpa, caracterizando responsabilidade subjetiva do agente público na ação regressiva.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão a parte final do art. 37, § 6º, da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "apenas culpa grave comprovada previamente em processo penal transitado em julgado.",
+          "distractorAnalysis": "Incorreta. Qualquer modalidade de culpa (ou dolo) enseja regresso, sem exigir prévio trânsito em julgado penal."
+        },
+        {
+          "letter": "E",
+          "text": "qualquer prejuízo financeiro estatal, mesmo que o agente tenha agido no estrito cumprimento do dever legal e sem culpa.",
+          "distractorAnalysis": "Incorreta. Sem dolo ou culpa, não há fundamento para ação regressiva contra o servidor."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 37, § 6º, CF/88: direito de regresso assegurado contra o responsável nos casos de dolo ou culpa."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-049",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 49,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Constituição Federal adota, como regra geral para a responsabilidade civil extracontratual do Estado por atos comissivos, a teoria do risco administrativo. Diferentemente da teoria do risco integral, o risco administrativo",
+      "objectiveExplanation": "A teoria do risco administrativo admite causas excludentes e atenuantes do nexo causal — como culpa exclusiva da vítima, força maior e fato exclusivo de terceiro —, enquanto o risco integral não admite excludentes.",
+      "deepExplanation": "Diferença vital para provas de Direito Administrativo: (1) **Risco administrativo** (regra geral no Brasil — art. 37, § 6º, CF): a responsabilidade é objetiva, porém o Estado pode se eximir total ou parcialmente caso prove rompimento ou atenuação do nexo causal (culpa exclusiva da vítima, caso fortuito/força maior externa ou fato exclusivo de terceiro — e culpa concorrente atenua a indenização proporcionalmente). (2) **Risco integral** (excepcionalíssimo — não admite excludentes): aplica-se apenas em hipóteses taxativas previstas na Constituição/lei e jurisprudência, como **danos nucleares** (art. 21, XXIII, 'd', CF), **dano ambiental** (STJ), **atentados terroristas/atos de guerra em aeronaves brasileiras** (Leis 10.309/2001 e 10.744/2003) e antigo seguro DPVAT.",
+      "legalFoundation": "Art. 37, § 6º, e art. 21, XXIII, 'd', da CF/88.",
+      "resolutionStrategy": "Associe: Risco Administrativo = regra geral + ADMITE excludentes (culpa exclusiva da vítima, força maior, fato de terceiro). Risco Integral = exceção + NÃO admite excludentes.",
+      "trapAnalysis": "Muitas questões tentam afirmar que a CF/88 adotou o 'risco integral' como regra geral, ou que na 'culpa concorrente' o Estado fica totalmente isento de indenizar (na verdade, apenas reduz proporcionalmente o valor!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "torna o Estado segurador universal, impedindo qualquer exclusão de responsabilidade mesmo em caso de culpa exclusiva da vítima.",
+          "distractorAnalysis": "Incorreta. Essa é a definição da teoria do risco integral, e não do risco administrativo."
+        },
+        {
+          "letter": "B",
+          "text": "admite excludentes do nexo de causalidade, tais como culpa exclusiva da vítima, fato exclusivo de terceiro e força maior.",
+          "distractorAnalysis": "Correta. Expressa exatamente o traço distintivo entre o risco administrativo (regra) e o risco integral (exceção)."
+        },
+        {
+          "letter": "C",
+          "text": "exige que a vítima prove o dolo ou a culpa do servidor público para obter indenização estatal.",
+          "distractorAnalysis": "Incorreta. Tanto no risco administrativo quanto no integral a responsabilidade é objetiva (independe de dolo ou culpa)."
+        },
+        {
+          "letter": "D",
+          "text": "isenta integralmente o Estado do dever de indenizar quando configurada culpa concorrente da vítima.",
+          "distractorAnalysis": "Incorreta. A culpa concorrente não exclui a responsabilidade estatal; apenas atenua/reduz proporcionalmente o valor da indenização."
+        },
+        {
+          "letter": "E",
+          "text": "é afastada nos acidentes envolvendo danos nucleares, nos quais incide apenas a responsabilidade subjetiva.",
+          "distractorAnalysis": "Incorreta. Nos danos nucleares aplica-se a teoria do risco integral (art. 21, XXIII, 'd', da CF/88)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "No risco administrativo, o Estado pode afastar ou mitigar o dever de indenizar mediante excludentes/atenuantes do nexo causal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-050",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 50,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um motorista particular foi atingido por um tiro disparado durante assalto cometido por criminosos em uma via pública de grande movimentação. Ao acionar o Estado pleiteando indenização por 'falta de policiamento ostensivo', alegou que o Poder Público possui dever geral de segurança. Paralelamente, outro cidadão, detento recolhido a estabelecimento prisional estadual, foi morto por outro preso dentro da cela superlotada. À luz da jurisprudência do STF (inclusive Tema 592 da Repercussão Geral), assinale a alternativa correta.",
+      "objectiveExplanation": "Na omissão genérica (falta de policiamento geral em via pública), não há responsabilidade objetiva automática; já na morte de detento sob custódia estatal (omissão específica — dever especial de guarda), o STF reconhece responsabilidade civil objetiva do Estado (Tema 592), salvo causa impeditiva do dever de proteção.",
+      "deepExplanation": "A jurisprudência do STF e do STJ distingue **omissão genérica** de **omissão específica**: (1) **Omissão genérica** (ex.: roubo em rua sem patrulhamento naquele instante): aplica-se a teoria subjetiva (culpa do serviço / *faute du service*), devendo a vítima provar que o Estado podia e devia evitar especificamente aquele dano e falhou. (2) **Omissão específica** (ex.: morte de detento em presídio — **STF, RE 841.526, Tema 592**; ou morte de aluno sob guarda da escola pública): o Estado assume posição de **garante** com dever específico de custódia e proteção (art. 5º, XLIX, CF), respondendo **objetivamente**, exceto se demonstrar impossibilidade absoluta de evitar o dano (ex.: suicídio repentino sem falha previsível de vigilância).",
+      "legalFoundation": "Art. 37, § 6º, e art. 5º, XLIX, da CF/88; STF, RE 841.526/RS — Tema 592 da Repercussão Geral.",
+      "resolutionStrategy": "Diferencie: Via pública/assalto comum = omissão genérica (não gera responsabilidade objetiva automática). Preso dentro de presídio/aluno em escola = omissão específica (dever de custódia -> objetiva no Tema 592 STF).",
+      "trapAnalysis": "A banca costuma afirmar que o Estado nunca responde por morte de preso (por ser fato de terceiro) ou que o Estado sempre responde objetivamente por qualquer assalto ocorrido em rua.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Estado responde objetivamente por ambos os casos sob a teoria do risco integral, sendo irrelevante a presença de dever específico de custódia.",
+          "distractorAnalysis": "Incorreta. Não se aplica risco integral nem responsabilidade objetiva automática por assalto genérico em via pública."
+        },
+        {
+          "letter": "B",
+          "text": "Não há responsabilidade estatal em nenhum dos casos, pois ambos os homicídios e lesões decorreram de fato exclusivo de terceiro.",
+          "distractorAnalysis": "Incorreta. No caso do detento sob custódia, o Estado tem dever constitucional específico de integridade física (Tema 592 STF)."
+        },
+        {
+          "letter": "C",
+          "text": "No caso do assalto em via pública trata-se de omissão genérica (sem responsabilidade objetiva automática), enquanto na morte de detento sob custódia estatal incide responsabilidade civil objetiva pelo dever específico de proteção, salvo causa impeditiva.",
+          "distractorAnalysis": "Correta. Sintetiza com exatidão o entendimento consolidado do STF (incluindo o Tema 592)."
+        },
+        {
+          "letter": "D",
+          "text": "A morte de detento somente gera indenização se os familiares provarem dolo direto do diretor do presídio.",
+          "distractorAnalysis": "Incorreta. O Tema 592 fixou responsabilidade objetiva pela inobservância do dever específico de proteção."
+        },
+        {
+          "letter": "E",
+          "text": "O Estado responde objetivamente apenas pelo assalto na via pública, por ser a rua um bem público de uso comum.",
+          "distractorAnalysis": "Incorreta. Inverte completamente a jurisprudência: o dever específico de guarda existe no presídio, não no patrulhamento universal de cada esquina."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "STF Tema 592 (RE 841.526): responsabilidade objetiva em morte de detento; omissão genérica em assalto comum não gera responsabilidade objetiva automática."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-051",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 51,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Carlos foi atropelado por uma viatura oficial conduzida em alta velocidade, sem justificativa de urgência, pelo soldado Marcos, durante serviço regular. Revoltado, Carlos ajuizou ação de indenização por danos materiais e morais diretamente em face da pessoa física do soldado Marcos, sem incluir o Estado no polo passivo. À luz da tese vinculante fixada pelo STF no Tema 940 da Repercussão Geral (RE 1.027.633 — teoria da dupla garantia), a ação proposta diretamente contra o policial é",
+      "objectiveExplanation": "Pelo Tema 940 do STF (tese da dupla garantia), a ação por danos causados por agente público deve ser ajuizada contra o Estado (ou pessoa jurídica prestadora de serviço público), sendo parte ilegítima passiva o autor do ato, assegurado o direito de regresso em caso de dolo ou culpa.",
+      "deepExplanation": "A **tese da dupla garantia** (STF, RE 1.027.633, Tema 940) protege simultaneamente dois sujeitos: (1) a **vítima**, que tem assegurada a demanda contra um devedor solvente (o Estado ou concessionária) sob responsabilidade objetiva; e (2) o **agente público**, que somente poderá ser responsabilizado perante o próprio ente estatal em eventual **ação regressiva** (subjetiva, provando dolo ou culpa), ficando protegido contra ações indenizatórias diretas de particulares pelo exercício de função pública. Assim, o agente público é **parte ilegítima passiva** na ação proposta diretamente pelo lesado.",
+      "legalFoundation": "STF, RE 1.027.633/SP — Tema 940 da Repercussão Geral; art. 37, § 6º, da CF/88.",
+      "resolutionStrategy": "Identifique quem está no polo passivo: foi o servidor diretamente (pessoa física)? -> Ilegitimidade passiva (Tema 940 STF — dupla garantia). A vítima deve acionar o Estado, que depois pode exercer regresso.",
+      "trapAnalysis": "A banca costuma oferecer a alternativa de 'escolha livre da vítima' (STJ antigo) ou dizer que a vítima pode litisconsorciar obrigatoriamente Estado + servidor. O STF superou isso no Tema 940!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "legítima, pois cabe à vítima escolher livremente entre acionar o Estado, o servidor isoladamente ou ambos em litisconsórcio passivo.",
+          "distractorAnalysis": "Incorreta. Esse entendimento antigo está expressamente superado pelo STF no Tema 940 (tese da dupla garantia)."
+        },
+        {
+          "letter": "B",
+          "text": "extinta sem resolução de mérito por ilegitimidade passiva do servidor, devendo a ação ser ajuizada contra o Estado, assegurado o regresso em caso de dolo ou culpa.",
+          "distractorAnalysis": "Correta. Reproduz fielmente a tese da dupla garantia firmada pelo STF no Tema 940 da Repercussão Geral."
+        },
+        {
+          "letter": "C",
+          "text": "legítima apenas porque a viatura era conduzida sem sirene ligada, o que retira automaticamente a condição de agente público.",
+          "distractorAnalysis": "Incorreta. O soldado estava em serviço regular conduzindo viatura oficial ('nessa qualidade'); o abuso não transfere automaticamente a legitimidade passiva."
+        },
+        {
+          "letter": "D",
+          "text": "legítima, pois o Estado somente pode ser acionado se ficar comprovada a insolvência prévia do policial.",
+          "distractorAnalysis": "Incorreta. Não há responsabilidade subsidiária do Estado; o Estado é o único legitimado passivo direto perante a vítima."
+        },
+        {
+          "letter": "E",
+          "text": "impossível de ser proposta inclusive contra o Estado, pois acidentes de trânsito com viatura policial configuram caso fortuito.",
+          "distractorAnalysis": "Incorreta. A condução imprudente de viatura oficial em serviço gera clara responsabilidade civil objetiva do Estado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "STF Tema 940 (RE 1.027.633): ilegitimidade passiva do agente público na ação indenizatória direta proposta pela vítima."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-052",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 52,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma empresa privada concessionária de transporte coletivo urbano causou um acidente ao atropelar um ciclista que trafegava na calçada (terceiro não usuário do serviço público). Sobre a responsabilidade civil dessa concessionária perante o ciclista, segundo o entendimento vinculante do STF (RE 591.874 — Tema 130), é correto afirmar que",
+      "objectiveExplanation": "A responsabilidade civil das pessoas jurídicas de direito privado prestadoras de serviço público é objetiva relativamente a terceiros usuários e também a terceiros não usuários do serviço.",
+      "deepExplanation": "Houve época em que se discutia se a expressão 'terceiros' no art. 37, § 6º, da CF/88 alcançava apenas os passageiros (usuários) do transporte coletivo ou também pedestres/ciclistas atropelados fora do ônibus (não usuários). No julgamento do RE 591.874/MS (Tema 130 da Repercussão Geral), o STF encerrou a controvérsia fixando que a responsabilidade das pessoas jurídicas de direito privado prestadoras de serviço público é **objetiva tanto para usuários quanto para não usuários**, pois a Constituição não fez distinção e o risco criado pela atividade pública delegada atinge toda a coletividade.",
+      "legalFoundation": "Art. 37, § 6º, da CF/88; STF, RE 591.874/MS — Tema 130 da Repercussão Geral.",
+      "resolutionStrategy": "Lembre: Concessionária de serviço público = responsabilidade objetiva para USUÁRIOS e NÃO USUÁRIOS. E o Estado responde apenas subsidiariamente se a concessionária for insolvente!",
+      "trapAnalysis": "A banca costuma ressuscitar a antiga distinção de que 'não usuário depende de provar culpa (subjetiva)' ou dizer que o Estado responde solidariamente em primeiro grau pela concessionária.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "é subjetiva em relação ao ciclista, pois a responsabilidade objetiva restringe-se exclusivamente aos passageiros pagantes.",
+          "distractorAnalysis": "Incorreta. Contraria o Tema 130 do STF (RE 591.874), que estendeu a responsabilidade objetiva aos não usuários."
+        },
+        {
+          "letter": "B",
+          "text": "é inexistente em relação à concessionária, respondendo exclusivamente o Estado em primeiro plano.",
+          "distractorAnalysis": "Incorreta. A concessionária responde diretamente e de forma primária; o Estado responde apenas de forma subsidiária em caso de exaurimento patrimonial da concessionária."
+        },
+        {
+          "letter": "C",
+          "text": "é objetiva tanto perante os usuários do serviço público quanto perante terceiros não usuários prejudicados pela execução do serviço.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão a tese vinculante fixada pelo STF no Tema 130."
+        },
+        {
+          "letter": "D",
+          "text": "depende da prova de culpa grave do motorista contratado pela concessionária, uma vez que se trata de empresa privada.",
+          "distractorAnalysis": "Incorreta. Mesmo sendo pessoa jurídica de direito privado, por prestar serviço público sujeita-se ao art. 37, § 6º, da CF/88 (responsabilidade objetiva)."
+        },
+        {
+          "letter": "E",
+          "text": "rege-se exclusivamente pelo risco integral, vedando à empresa demonstrar culpa exclusiva da vítima.",
+          "distractorAnalysis": "Incorreta. Aplica-se a teoria do risco administrativo, admitindo excludentes como culpa exclusiva da vítima."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "STF Tema 130 (RE 591.874/MS): responsabilidade objetiva de prestadoras de serviço público perante usuários e não usuários."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-053",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 53,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca da prescritibilidade das ações de ressarcimento ao erário à luz da interpretação sistemática do art. 37, § 5º, da Constituição Federal e dos precedentes vinculantes do Supremo Tribunal Federal (Temas 666, 897 e 899), assinale a alternativa correta.",
+      "objectiveExplanation": "São prescritíveis as ações de reparação de danos à Fazenda Pública decorrentes de ilícito civil (Tema 666); são imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa (Tema 897).",
+      "deepExplanation": "Quadro definitivo dos três temas do STF sobre prescrição do ressarcimento ao erário — cobradíssimo em provas de alto nível: (1) **Tema 666 (RE 669.069)**: é **prescritível** (5 anos) a ação de reparação de danos à Fazenda Pública decorrente de **ilícito civil** (ex.: servidor que bate viatura culposamente). (2) **Tema 897 (RE 852.475)**: são **imprescritíveis** as ações de ressarcimento ao erário fundadas na prática de **ato doloso** tipificado na Lei de Improbidade Administrativa. (3) **Tema 899 (RE 636.886)**: é **prescritível** (5 anos) a pretensão de ressarcimento ao erário fundada em **decisão de Tribunal de Contas**.",
+      "legalFoundation": "Art. 37, § 5º, da CF/88; STF Temas 666, 897 e 899 da Repercussão Geral.",
+      "resolutionStrategy": "Memorize a exceção única de imprescritibilidade (Tema 897): ato DOLOSO de improbidade administrativa! Ilícito civil comum (Tema 666) e decisão do TC (Tema 899) = prescritíveis.",
+      "trapAnalysis": "Muitas bancas usam a leitura antiga do art. 37, § 5º, afirmando que 'todo e qualquer ressarcimento ao erário é imprescritível' — falso após os Temas 666 e 899!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Todas as ações de ressarcimento ao erário, inclusive por simples acidente culposo de trânsito envolvendo viatura pública, são imprescritíveis.",
+          "distractorAnalysis": "Incorreta. Ilícitos civis comuns são prescritíveis (Tema 666 STF)."
+        },
+        {
+          "letter": "B",
+          "text": "A pretensão de ressarcimento ao erário baseada em decisão condenatória de Tribunal de Contas é imprescritível em qualquer hipótese.",
+          "distractorAnalysis": "Incorreta. Conforme o Tema 899 do STF, é prescritível (prazo quinquenal) a pretensão fundada em decisão de Tribunal de Contas."
+        },
+        {
+          "letter": "C",
+          "text": "São imprescritíveis tanto os atos culposos quanto os atos dolosos de improbidade administrativa, não se aplicando prescrição ao ressarcimento.",
+          "distractorAnalysis": "Incorreta. Além de a Lei 14.230/2021 ter extinguido a improbidade culposa, o Tema 897 restringiu a imprescritibilidade aos atos DOLOSOS de improbidade."
+        },
+        {
+          "letter": "D",
+          "text": "São prescritíveis as ações de reparação por ilícito civil e as fundadas em decisão de Tribunal de Contas, mas são imprescritíveis as ações de ressarcimento ao erário decorrentes de ato doloso de improbidade administrativa.",
+          "distractorAnalysis": "Correta. Sintetiza com perfeição os Temas 666, 899 e 897 do STF."
+        },
+        {
+          "letter": "E",
+          "text": "A imprescritibilidade do ressarcimento prevista no STF abrange apenas danos morais coletivos causados a particulares.",
+          "distractorAnalysis": "Incorreta. O art. 37, § 5º, e o Tema 897 tratam de ressarcimento ao erário público por improbidade dolosa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Síntese dos Temas 666 (ilícito civil prescritível), 899 (decisão de TC prescritível) e 897 (improbidade dolosa imprescritível)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-054",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 54,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em razão da construção regular de um viaduto estadual perfeitamente autorizado em lei, um comerciante perdeu o acesso direto de veículos ao seu estacionamento, sofrendo prejuízo econômico anormal e específico, desproporcional em relação aos demais moradores da cidade. Sobre a responsabilidade civil do Estado por atos lícitos, assinale a alternativa correta.",
+      "objectiveExplanation": "No Direito Administrativo brasileiro, é possível haver responsabilidade civil objetiva do Estado mesmo por atos lícitos quando a atuação estatal causar dano anormal, específico e desproporcional a determinado particular, com base no princípio da igualdade na repartição dos encargos públicos.",
+      "deepExplanation": "A responsabilidade civil objetiva sob a teoria do risco administrativo não pressupõe necessariamente ilicitude da conduta estatal. Quando o Estado pratica um **ato lícito** (como uma grande obra pública em benefício de toda a coletividade), mas esse ato impõe um **sacrifício especial, anormal e específico** a um único particular ou grupo restrito (ex.: desvalorização grave de imóvel e inviabilização de acesso), surge o dever de indenizar com fundamento no **princípio da isonomia (repartição equitativa dos encargos públicos)**: toda a sociedade se beneficia da obra, logo não é justo que apenas um cidadão suporte o ônus desproporcional.",
+      "legalFoundation": "Art. 37, § 6º, e art. 5º, caput (isonomia), da CF/88; responsabilidade estatal por ato lícito.",
+      "resolutionStrategy": "Verifique se o dano é: (a) genérico/normal (ex.: barulho comum de obra por alguns dias) -> não indeniza; (b) anormal, específico e desproporcional -> indeniza mesmo sendo ato lícito!",
+      "trapAnalysis": "Erro comum é pensar que 'ato lícito jamais gera indenização estatal' ou exigir que o comerciante prove ilegalidade na obra pública.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Estado jamais pode ser condenado a indenizar por atos lícitos, visto que a responsabilidade civil pressupõe obrigatoriamente conduta ilegal.",
+          "distractorAnalysis": "Incorreta. A responsabilidade objetiva do Estado abrange também atos lícitos quando provocam dano anormal e específico."
+        },
+        {
+          "letter": "B",
+          "text": "Haverá dever de indenizar mesmo sendo a obra lícita, desde que demonstrado dano anormal e específico ao particular, em homenagem ao princípio da igualdade na repartição dos encargos públicos.",
+          "distractorAnalysis": "Correta. Expressa exatamente a doutrina consolidada da responsabilidade por atos lícitos."
+        },
+        {
+          "letter": "C",
+          "text": "A indenização dependerá da comprovação de dolo do governador ao escolher o traçado da obra.",
+          "distractorAnalysis": "Incorreta. Trata-se de responsabilidade objetiva, dispensando prova de dolo ou culpa."
+        },
+        {
+          "letter": "D",
+          "text": "O comerciante somente terá direito à indenização se conseguir anular judicialmente a licença da obra pública.",
+          "distractorAnalysis": "Incorreta. A obra permanece lícita e mantida no interesse público; apenas o prejuízo anormal e específico é indenizado."
+        },
+        {
+          "letter": "E",
+          "text": "Todo inconveniente mínimo e passageiro gerado por qualquer obra pública gera automaticamente direito à indenização estatal.",
+          "distractorAnalysis": "Incorreta. Pequenos desconfortos comuns e genéricos suportados por todos não são indenizáveis; exige-se dano anormal e específico."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Atos lícitos que geram dano anormal e específico ensejam responsabilidade objetiva fundada na isonomia dos encargos públicos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-055",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 55,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um preso condenado fugiu da penitenciária estadual por falha de vigilância e, quatro meses depois, em outra cidade, praticou crime de roubo seguido de morte contra um cidadão comum. A família da vítima ajuizou ação de indenização contra o Estado. À luz da jurisprudência vinculante do STF (Tema 362 da Repercussão Geral — RE 608.880), assinale a alternativa correta.",
+      "objectiveExplanation": "Conforme o Tema 362 do STF, nos termos do art. 37, § 6º, da CF/88, não se caracteriza a responsabilidade civil objetiva do Estado por danos decorrentes de crime praticado por pessoa foragida do sistema prisional, quando não demonstrado o nexo causal direto entre o momento da fuga e a conduta praticada.",
+      "deepExplanation": "No julgamento do RE 608.880/MT (Tema 362), o STF consolidou que, adotando o Brasil a teoria do dano direto e imediato (art. 403 do Código Civil), a fuga de preso **não torna o Estado responsável eterno** por todos os crimes que o foragido venha a cometer semanas ou meses depois. Sem nexo causal direto e imediato (por exemplo, um crime cometido no exato instante da perseguição imediata da fuga ou dentro das imediações sob controle direto da escolta), não há responsabilidade civil objetiva do Estado.",
+      "legalFoundation": "STF, RE 608.880/MT — Tema 362 da Repercussão Geral; art. 37, § 6º, da CF/88; art. 403 do Código Civil.",
+      "resolutionStrategy": "Diferencie: Morte de preso DENTRO da cela (Tema 592) -> Estado responde objetivamente. Crime praticado por preso FORAGIDO meses depois (Tema 362) -> Estado NÃO responde por falta de nexo causal direto.",
+      "trapAnalysis": "A banca costuma misturar os dois precedentes famosos do STF sobre sistema prisional (Tema 592 x Tema 362). Guarde o tempo e o local do evento!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Estado responde objetivamente sob a teoria do risco integral por todo crime futuro cometido por ex-detento foragido, sem limite temporal.",
+          "distractorAnalysis": "Incorreta. Contraria frontalmente o Tema 362 do STF."
+        },
+        {
+          "letter": "B",
+          "text": "O Estado não responde objetivamente, pois, passado tanto tempo desde a fuga em outro município, não há nexo causal direto e imediato entre a evasão e o crime praticado.",
+          "distractorAnalysis": "Correta. Aplica fielmente a tese fixada pelo STF no Tema 362 (RE 608.880)."
+        },
+        {
+          "letter": "C",
+          "text": "O Estado responde solidariamente com a família do preso foragido por falha na ressocialização.",
+          "distractorAnalysis": "Incorreta. Inexiste solidariedade estatal com a família do criminoso."
+        },
+        {
+          "letter": "D",
+          "text": "A responsabilidade estatal só seria afastada se o crime tivesse ocorrido fora do território brasileiro.",
+          "distractorAnalysis": "Incorreta. O critério decisivo do STF é o nexo causal direto e imediato, e não a fronteira nacional."
+        },
+        {
+          "letter": "E",
+          "text": "O dever de indenizar decorre automaticamente da aplicação do Tema 592 do STF, que equipara crimes cometidos na rua às mortes ocorridas dentro dos presídios.",
+          "distractorAnalysis": "Incorreta. O Tema 592 trata exclusivamente de morte de detento sob custódia dentro do estabelecimento prisional."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "STF Tema 362 (RE 608.880): ausência de nexo causal direto entre a fuga pretérita e o crime cometido meses depois."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-056",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 56,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No que diz respeito à responsabilidade civil do Estado por atos legislativos e atos jurisdicionais típicos, segundo a jurisprudência do STF e a doutrina majoritária, assinale a alternativa correta.",
+      "objectiveExplanation": "Como regra, o Estado não responde civilmente por atos legislativos típicos ou atos jurisdicionais típicos; excepcionalmente, admite-se responsabilização em caso de lei inconstitucional declarada que cause dano concreto, lei de efeitos concretos danosa, ou erro judiciário / prisão além do tempo fixado na sentença (art. 5º, LXXV, CF).",
+      "deepExplanation": "Em regra, atos legislativos (leis gerais e abstratas) e atos jurisdicionais (sentenças e decisões judiciais) são manifestações da soberania estatal e não geram indenização automática. As **exceções** clássicas cobradas em prova são: (1) **Atos legislativos**: edição de **lei inconstitucional** (assim declarada pelo STF) que cause dano direto ao particular, ou **lei de efeitos concretos** que atinja singularmente determinada pessoa; e (2) **Atos jurisdicionais**: previsão constitucional expressa do **art. 5º, LXXV, da CF/88** — o Estado indenizará o condenado por **erro judiciário**, assim como o que ficar preso além do tempo fixado na sentença (além da responsabilidade por dolo/fraude do magistrado).",
+      "legalFoundation": "Art. 5º, LXXV, e art. 37, § 6º, da CF/88; art. 143 do CPC.",
+      "resolutionStrategy": "Busque a alternativa que preserve a regra geral (irresponsabilidade por atos típicos) aliada às exceções constitucionais clássicas (lei inconstitucional/efeitos concretos e erro judiciário/excesso de prisão).",
+      "trapAnalysis": "A banca costuma afirmar que qualquer decisão judicial reformada em recurso gera indenização estatal (falso!) ou que o art. 5º, LXXV, não se aplica ao preso mantido após o fim da pena.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Qualquer sentença judicial reformada pelo Tribunal de Justiça gera automaticamente o dever de indenizar por erro judiciário.",
+          "distractorAnalysis": "Incorreta. A reforma recursal decorre do exercício regular da jurisdição e do duplo grau; não configura automaticamente erro judiciário indenizável."
+        },
+        {
+          "letter": "B",
+          "text": "O Estado responde objetivamente por toda lei ordinária válida que venha a aumentar tributos ou restringir atividades econômicas em geral.",
+          "distractorAnalysis": "Incorreta. Leis gerais e constitucionais não geram direito à indenização pelo prejuízo genérico imposto à sociedade."
+        },
+        {
+          "letter": "C",
+          "text": "O preso que permanecer encarcerado além do tempo fixado na sentença condenatória não tem direito à indenização, pois o Estado atua sob imunidade absoluta.",
+          "distractorAnalysis": "Incorreta. O art. 5º, LXXV, da CF/88 determina expressamente a indenização nesse caso."
+        },
+        {
+          "letter": "D",
+          "text": "Embora a regra seja a irresponsabilidade por atos legislativos e jurisdicionais típicos, o Estado indenizará casos como erro judiciário, prisão além do tempo da sentença e danos decorrentes de lei inconstitucional ou de efeitos concretos.",
+          "distractorAnalysis": "Correta. Equilibra com precisão a regra geral e as exceções consagradas na CF/88 e na doutrina."
+        },
+        {
+          "letter": "E",
+          "text": "A indenização por erro judiciário depende da condenação criminal prévia do juiz sentenciante por prevaricação.",
+          "distractorAnalysis": "Incorreta. A responsabilidade estatal perante a vítima de erro judiciário (art. 5º, LXXV) é direta e independe de prévia condenação criminal do magistrado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 5º, LXXV, CF/88 e exceções clássicas à irresponsabilidade estatal por atos legislativos e jurisdicionais típicos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-057",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01",
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 57,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com a profunda reforma promovida pela Lei nº 14.230/2021 na Lei de Improbidade Administrativa (Lei nº 8.429/1992), no que se refere ao elemento subjetivo exigido para a configuração dos atos de improbidade administrativa, assinale a alternativa correta.",
+      "objectiveExplanation": "Após a Lei nº 14.230/2021, exige-se dolo (vontade livre e consciente de alcançar o resultado ilícito tipificado) para TODOS os atos de improbidade administrativa (arts. 9º, 10 e 11), tendo sido revogada a modalidade culposa que existia no art. 10.",
+      "deepExplanation": "A maior transformação da Lei nº 14.230/2021 foi a extinção definitiva da improbidade administrativa culposa (inclusive no art. 10 — lesão ao erário). Hoje dispõe expressamente o art. 1º, §§ 1º e 2º, da LIA: consideram-se atos de improbidade as condutas **dolosas** tipificadas nos arts. 9º, 10 e 11, considerando-se dolo a **vontade livre e consciente de alcançar o resultado ilícito** tipificado nos respectivos artigos, **não bastando a voluntariedade do agente** (dolo específico / fim ilícito). Ademais, o art. 1º, § 3º, reforça que o mero exercício da função pública sem comprovação de ato doloso com fim ilícito afasta a responsabilidade por improbidade.",
+      "legalFoundation": "Art. 1º, §§ 1º, 2º e 3º, e art. 10, caput, da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021).",
+      "resolutionStrategy": "Atenção total à atualização de 2021: NÃO existe mais improbidade culposa em nenhum artigo! Dolo = vontade livre e consciente de alcançar o resultado ilícito (não basta mera voluntariedade).",
+      "trapAnalysis": "A pegadinha mais recorrente nas provas recentes é ressuscitar o texto antigo do art. 10 ('ação ou omissão, dolosa ou culposa') ou afirmar que basta a voluntariedade/dolo genérico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Permanece admitida a modalidade culposa exclusivamente para os atos de lesão ao erário previstos no art. 10.",
+          "distractorAnalysis": "Incorreta. A Lei nº 14.230/2021 extinguiu a improbidade culposa inclusive no art. 10."
+        },
+        {
+          "letter": "B",
+          "text": "Admite-se responsabilidade objetiva do gestor público quando houver prejuízo financeiro relevante ao Município ou Estado.",
+          "distractorAnalysis": "Incorreta. É expressamente vedada a responsabilidade objetiva; exige-se comprovação de dolo específico."
+        },
+        {
+          "letter": "C",
+          "text": "Para todos os tipos de improbidade (arts. 9º, 10 e 11), exige-se dolo, assim entendido como a vontade livre e consciente de alcançar o resultado ilícito, não bastando a mera voluntariedade do agente.",
+          "distractorAnalysis": "Correta. Reproduz com rigor a nova redação do art. 1º, §§ 1º e 2º, da Lei nº 8.429/1992."
+        },
+        {
+          "letter": "D",
+          "text": "A mera divergência na interpretação da lei baseada em jurisprudência já configura improbidade administrativa dolosa.",
+          "distractorAnalysis": "Incorreta. O art. 1º, § 8º, da LIA afasta expressamente a improbidade em caso de divergência interpretativa baseada em jurisprudência."
+        },
+        {
+          "letter": "E",
+          "text": "Os atos que atentam contra os princípios da Administração Pública (art. 11) admitem tanto dolo quanto culpa grave.",
+          "distractorAnalysis": "Incorreta. O art. 11 também exige exclusivamente dolo (além de possuir agora rol taxativo)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 1º, §§ 1º e 2º, da Lei nº 8.429/1992 (Lei nº 14.230/2021): dolo específico para todos os tipos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-058",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01",
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 58,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No que diz respeito à natureza jurídica do rol das condutas tipificadas nos arts. 9º (enriquecimento ilícito), 10 (lesão ao erário) e 11 (violação aos princípios da Administração Pública) da Lei nº 8.429/1992, após as alterações da Lei nº 14.230/2021, assinale a alternativa correta.",
+      "objectiveExplanation": "Os róis dos arts. 9º (enriquecimento ilícito) e 10 (lesão ao erário) permanecem exemplificativos ('notadamente'), enquanto o rol do art. 11 (atentado contra os princípios) tornou-se TAXATIVO após a Lei nº 14.230/2021.",
+      "deepExplanation": "Observe a diferença textual fundamental mantida e criada pela Lei nº 14.230/2021: o art. 9º manteve a expressão **'e notadamente'** (rol **exemplificativo**); o art. 10 também manteve **'e notadamente'** (rol **exemplificativo**); já o art. 11 foi radicalmente modificado para dispor **'caracterizada por uma das seguintes condutas'** (rol **taxativo** ou *numerus clausus*), revogando ainda os antigos incisos I e II (que permitiam enquadrar genericamente qualquer ato ilegal ou retardamento de ato de ofício como improbidade). Assim, para haver improbidade por violação a princípios, a conduta dolosa deve se amoldar exatamente a um dos incisos vigentes do art. 11.",
+      "legalFoundation": "Arts. 9º, 10 e 11 da Lei nº 8.429/1992 (redação dada pela Lei nº 14.230/2021).",
+      "resolutionStrategy": "Memorize a nova regra pós-2021: Art. 9º (exemplificativo); Art. 10 (exemplificativo); Art. 11 (TAXATIVO!).",
+      "trapAnalysis": "Muitas questões desatualizadas tratam todos os três róis como exemplificativos, ou dizem que os três passaram a ser taxativos. Apenas o art. 11 é taxativo!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os três artigos passaram a apresentar róis estritamente taxativos após a reforma de 2021.",
+          "distractorAnalysis": "Incorreta. Os arts. 9º e 10 mantiveram o termo 'notadamente', continuando exemplificativos."
+        },
+        {
+          "letter": "B",
+          "text": "Apenas os arts. 9º e 10 têm róis taxativos, permanecendo o art. 11 como rol exemplificativo aberto.",
+          "distractorAnalysis": "Incorreta. Inverte a realidade legal: o art. 11 é o único com rol taxativo."
+        },
+        {
+          "letter": "C",
+          "text": "Os arts. 9º e 10 mantêm róis exemplificativos, enquanto o art. 11 (violação aos princípios) passou a possuir rol taxativo.",
+          "distractorAnalysis": "Correta. Descreve com exatidão a mudança estrutural introduzida pela Lei nº 14.230/2021."
+        },
+        {
+          "letter": "D",
+          "text": "Todos os três róis continuam exemplificativos, bastando violar genericamente o princípio da moralidade para enquadramento no art. 11.",
+          "distractorAnalysis": "Incorreta. A violação genérica sem subsunção aos incisos vigentes do art. 11 foi expressamente afastada pela Lei nº 14.230/2021."
+        },
+        {
+          "letter": "E",
+          "text": "O art. 11 foi integralmente revogado pela Lei nº 14.230/2021, deixando de existir improbidade por violação aos princípios.",
+          "distractorAnalysis": "Incorreta. O art. 11 continua vigente com hipóteses específicas (como nepotismo, promoção pessoal, frustração de concurso e revelação de fato sigiloso)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Arts. 9º e 10 ('notadamente' = exemplificativos) x art. 11 ('uma das seguintes condutas' = taxativo) na Lei nº 8.429/1992."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-059",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 59,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta corretamente os prazos máximos de suspensão dos direitos políticos e de proibição de contratar com o poder público previstos no art. 12 da Lei nº 8.429/1992 (com a redação da Lei nº 14.230/2021) para cada espécie de ato de improbidade administrativa.",
+      "objectiveExplanation": "Enriquecimento ilícito (art. 9º): até 14 anos. Lesão ao erário (art. 10): até 12 anos. Violação aos princípios (art. 11): NÃO há suspensão dos direitos políticos nem perda da função pública, mas multa de até 24x a remuneração e proibição de contratar por até 4 anos.",
+      "deepExplanation": "Tabela atualizada de ouro (art. 12 da LIA pós-14.230/2021): \n- **Art. 9º (Enriquecimento ilícito)**: perda dos bens acrescidos + perda da função pública + suspensão dos direitos políticos **até 14 anos** + multa equivalente ao acréscimo patrimonial + proibição de contratar **até 14 anos**. \n- **Art. 10 (Lesão ao erário)**: perda dos bens acrescidos (se houver) + perda da função pública + suspensão dos direitos políticos **até 12 anos** + multa equivalente ao valor do dano + proibição de contratar **até 12 anos**. \n- **Art. 11 (Princípios)**: **SEM perda da função pública e SEM suspensão dos direitos políticos!** Apenas multa civil de **até 24 vezes a remuneração** + proibição de contratar **até 4 anos**.",
+      "legalFoundation": "Art. 12, I, II e III, da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021).",
+      "resolutionStrategy": "Memorize a nova escada numérica: 14 / 12 / 4 (proibição de contratar) e 14 / 12 / ZERO (suspensão de direitos políticos e perda da função).",
+      "trapAnalysis": "A banca costuma colocar os prazos antigos pré-2021 (8 a 10 anos; 5 a 8 anos; 3 a 5 anos) ou atribuir perda da função pública/suspensão de direitos políticos ao art. 11.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Art. 9º: suspensão de direitos políticos de 8 a 10 anos; art. 10: de 5 a 8 anos; art. 11: de 3 a 5 anos.",
+          "distractorAnalysis": "Incorreta. Esses eram os prazos antigos da redação original de 1992, inteiramente substituídos pela Lei nº 14.230/2021."
+        },
+        {
+          "letter": "B",
+          "text": "Art. 9º: suspensão até 14 anos e proibição de contratar até 14 anos; art. 10: suspensão até 12 anos e proibição de contratar até 12 anos; art. 11: sem suspensão de direitos políticos e proibição de contratar até 4 anos.",
+          "distractorAnalysis": "Correta. Reflete com exatidão os limites máximos atuais dos incisos I, II e III do art. 12 da LIA."
+        },
+        {
+          "letter": "C",
+          "text": "Art. 11: perda da função pública, suspensão dos direitos políticos até 8 anos e multa de até 100 vezes o valor da remuneração.",
+          "distractorAnalysis": "Incorreta. No art. 11 pós-2021 não há perda da função nem suspensão de direitos políticos, e a multa é de até 24 vezes a remuneração."
+        },
+        {
+          "letter": "D",
+          "text": "Art. 10: suspensão dos direitos políticos até 20 anos e proibição de contratar por prazo perpétuo.",
+          "distractorAnalysis": "Incorreta. A CF/88 proíbe penas de caráter perpétuo, e o art. 12, II, fixa o teto de 12 anos."
+        },
+        {
+          "letter": "E",
+          "text": "Art. 9º: multa máxima limitada a dez vezes a remuneração do agente, sem possibilidade de perda dos bens ilicitamente acrescidos.",
+          "distractorAnalysis": "Incorreta. No art. 9º há perda dos bens ou valores acrescidos ilicitamente e multa civil equivalente ao valor do acréscimo patrimonial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 12, I, II e III, da Lei nº 8.429/1992 (Lei nº 14.230/2021): 14/14, 12/12 e 0/4."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-060",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 60,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do prazo prescricional e da prescrição intercorrente nas ações para aplicação das sanções previstas na Lei de Improbidade Administrativa (art. 23 da Lei nº 8.429/1992, com a redação da Lei nº 14.230/2021), assinale a alternativa correta.",
+      "objectiveExplanation": "A ação para aplicação das sanções prescreve em 8 anos, contados a partir da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência. Interrompida a prescrição, o prazo recomeça a correr pela metade (4 anos — prescrição intercorrente).",
+      "deepExplanation": "A Lei nº 14.230/2021 unificou o regime prescricional no art. 23 da LIA, acabando com a antiga regra que vinculava o prazo ao término do mandato eletivo. Agora: (1) **Prazo geral**: **8 anos** contados da **ocorrência do fato** ou, no caso de infrações permanentes, do dia em que **cessou a permanência**; (2) **Interrupção**: ocorre, entre outros marcos (§ 4º), pelo ajuizamento da ação, publicação da sentença condenatória e publicação de decisão/acórdão que confirme condenação ou reforme sentença de improcedência; (3) **Prescrição intercorrente** (§ 5º): interrompida a prescrição, o prazo recomeça a correr do dia da interrupção **pela metade do prazo** previsto no caput — isto é, **4 anos**.",
+      "legalFoundation": "Art. 23, caput e §§ 4º e 5º, da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021).",
+      "resolutionStrategy": "Guarde o par de ouro do art. 23 pós-2021: Prazo geral = 8 anos (do fato ou cessação). Intercorrente (metade) = 4 anos entre os marcos interruptivos.",
+      "trapAnalysis": "Erro clássico é usar a regra antiga de '5 anos após o término do exercício de mandato, cargo em comissão ou função de confiança' — regra totalmente revogada em 2021!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O prazo prescricional é de cinco anos contados exclusivamente após o término do exercício de mandato, cargo em comissão ou função de confiança.",
+          "distractorAnalysis": "Incorreta. Essa era a regra anterior à Lei nº 14.230/2021, já revogada."
+        },
+        {
+          "letter": "B",
+          "text": "A ação prescreve em oito anos, contados da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência, sendo de quatro anos a prescrição intercorrente entre os marcos interruptivos.",
+          "distractorAnalysis": "Correta. Expressa com rigor literal o caput e o § 5º do art. 23 da Lei nº 8.429/1992."
+        },
+        {
+          "letter": "C",
+          "text": "Não existe previsão de prescrição intercorrente na Lei de Improbidade Administrativa após a reforma de 2021.",
+          "distractorAnalysis": "Incorreta. A prescrição intercorrente de 4 anos foi justamente uma das grandes inovações da Lei nº 14.230/2021."
+        },
+        {
+          "letter": "D",
+          "text": "As sanções punitivas (como multa e perda da função pública) são todas imprescritíveis nos termos da Constituição Federal.",
+          "distractorAnalysis": "Incorreta. Apenas o ressarcimento ao erário decorrente de ato doloso de improbidade é imprescritível (Tema 897 STF); as demais sanções prescrevem."
+        },
+        {
+          "letter": "E",
+          "text": "O prazo prescricional interrompe-se exclusivamente pelo trânsito em julgado da sentença condenatória.",
+          "distractorAnalysis": "Incorreta. Os marcos interruptivos do art. 23, § 4º, incluem ajuizamento da ação, publicação de sentença condenatória, acórdãos confirmatórios etc."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 23, caput e § 5º, da LIA (Lei nº 14.230/2021): 8 anos (geral) e 4 anos (intercorrente)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-061",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 61,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No que se refere à medida cautelar de indisponibilidade de bens na ação de improbidade administrativa (art. 16 da Lei nº 8.429/1992, com a redação dada pela Lei nº 14.230/2021), assinale a alternativa correta.",
+      "objectiveExplanation": "Após a Lei nº 14.230/2021, a indisponibilidade exige demonstração concreta de perigo de dano irreparável ou risco ao resultado útil do processo (não há mais periculum in mora presumido), recai apenas sobre o valor do dano/acréscimo ilícito (excluindo a multa civil) e não atinge bem de família salvo se comprovado ser fruto de vantagem ilícita.",
+      "deepExplanation": "Três regras vitais do art. 16 pós-2021 que caem muito em provas de nível policial e jurídico: (1) **Perigo de dano (§ 3º)**: não mais se presume — deve haver demonstração no caso concreto de perigo de dano irreparável ou de risco ao resultado útil do processo. (2) **Exclusão da multa civil (§ 10)**: a indisponibilidade recairá sobre bens que assegurem exclusivamente o integral ressarcimento do dano ao erário ou o acréscimo patrimonial ilícito, **não** incluindo os valores a serem eventualmente aplicados a título de multa civil. (3) **Bem de família (§ 14)**: fica **vedada** a decretação de indisponibilidade sobre o bem de família do réu, **salvo** se comprovado que o imóvel seja fruto de vantagem patrimonial indevida (art. 9º).",
+      "legalFoundation": "Art. 16, §§ 3º, 10 e 14, da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021).",
+      "resolutionStrategy": "Verifique os 3 pontos: (a) periculum in mora CONCRETO (não presumido); (b) SEM multa civil; (c) bem de família PROTEGIDO salvo se fruto de vantagem ilícita.",
+      "trapAnalysis": "Antes de 2021, o STJ admitia *periculum in mora* presumido e incluía a multa civil na indisponibilidade — a Lei 14.230/2021 derrubou exatamente esses dois pontos!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O perigo de dano (periculum in mora) é presumido em toda ação de improbidade administrativa, dispensando comprovação concreta.",
+          "distractorAnalysis": "Incorreta. A Lei nº 14.230/2021 revogou o entendimento anterior, exigindo demonstração concreta no caso (§ 3º)."
+        },
+        {
+          "letter": "B",
+          "text": "O bloqueio de bens deve incluir obrigatoriamente o valor estimado da eventual multa civil máxima prevista no art. 12.",
+          "distractorAnalysis": "Incorreta. O art. 16, § 10, proíbe expressamente a inclusão da multa civil ou do acréscimo patrimonial lícito na indisponibilidade."
+        },
+        {
+          "letter": "C",
+          "text": "O bem de família pode ser livremente bloqueado em qualquer ação por violação aos princípios da Administração (art. 11).",
+          "distractorAnalysis": "Incorreta. O art. 16, § 14, veda a indisponibilidade do bem de família, salvo se comprovado ser fruto de vantagem patrimonial indevida."
+        },
+        {
+          "letter": "D",
+          "text": "A indisponibilidade exige demonstração concreta de perigo de dano ou risco ao resultado útil do processo, exclui valores de eventual multa civil e ressalva o bem de família, salvo se fruto de vantagem ilícita.",
+          "distractorAnalysis": "Correta. Sintetiza com perfeição os §§ 3º, 10 e 14 do art. 16 da Lei nº 8.429/1992."
+        },
+        {
+          "letter": "E",
+          "text": "É permitida a decretação de indisponibilidade de bens no importe de até R$ 500.000,00 mesmo em ações sem dano ao erário nem enriquecimento ilícito.",
+          "distractorAnalysis": "Incorreta. Sem dano ao erário nem acréscimo patrimonial ilícito a ressarcir, não cabe indisponibilidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 16, §§ 3º, 10 e 14, da LIA (Lei nº 14.230/2021)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-062",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 62,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A respeito da legitimidade ativa para propor a ação de improbidade administrativa e celebrar acordo de não persecução civil (ANPC), considerando o texto da Lei nº 14.230/2021 e a decisão vinculante do STF nas ADIs 7042 e 7043, assinale a alternativa correta.",
+      "objectiveExplanation": "Embora a redação literal da Lei nº 14.230/2021 atribuísse legitimidade exclusiva ao Ministério Público, o STF (ADIs 7042 e 7043) reconheceu a legitimidade ativa concorrente e disjuntiva entre o Ministério Público e a pessoa jurídica interessada, inclusive para celebrar acordo de não persecução civil.",
+      "deepExplanation": "Pegadinha de altíssimo nível que separa quem estuda lei seca atualizada + STF: a Lei nº 14.230/2021 tentou tornar a legitimidade ativa **exclusiva** do Ministério Público. Contudo, em 2022, ao julgar as **ADIs 7042 e 7043**, o Supremo Tribunal Federal declarou a inconstitucionalidade parcial sem redução de texto para **restabelecer a legitimidade ativa concorrente e disjuntiva** entre o Ministério Público e a **pessoa jurídica interessada** (ente público lesado), tanto para ajuizar a ação quanto para celebrar o **acordo de não persecução civil (ANPC — art. 17-B)**.",
+      "legalFoundation": "Arts. 17 e 17-B da Lei nº 8.429/1992; STF, ADIs 7042 e 7043 (2022).",
+      "resolutionStrategy": "Atenção ao enunciado: ele cita expressamente as ADIs 7042 e 7043. Lembre da decisão do STF: MP + Pessoa Jurídica interessada têm legitimidade CONCORRENTE e DISJUNTIVA.",
+      "trapAnalysis": "Quem decorou apenas a letra crua da Lei 14.230/2021 marca 'exclusiva do Ministério Público' e cai na armadilha!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A legitimidade ativa pertence exclusivamente ao Ministério Público, sendo vedado ao ente público lesado propor a ação.",
+          "distractorAnalysis": "Incorreta. Esse trecho da reforma foi declarado inconstitucional pelo STF nas ADIs 7042 e 7043."
+        },
+        {
+          "letter": "B",
+          "text": "Qualquer cidadão no gozo de seus direitos políticos possui legitimidade ativa para propor ação de improbidade administrativa.",
+          "distractorAnalysis": "Incorreta. Cidadão pode propor ação popular (Lei nº 4.717/65), mas não ação de improbidade administrativa."
+        },
+        {
+          "letter": "C",
+          "text": "A legitimidade ativa é concorrente e disjuntiva entre o Ministério Público e a pessoa jurídica interessada, que também podem celebrar acordo de não persecução civil.",
+          "distractorAnalysis": "Correta. Expressa exatamente o resultado vinculante das ADIs 7042 e 7043 do STF."
+        },
+        {
+          "letter": "D",
+          "text": "O acordo de não persecução civil foi expressamente vedado pelo STF nas ADIs 7042 e 7043.",
+          "distractorAnalysis": "Incorreta. O ANPC permanece plenamente válido e exige ressarcimento integral do dano e reversão da vantagem indevida."
+        },
+        {
+          "letter": "E",
+          "text": "A pessoa jurídica lesada só pode propor a ação se houver autorização prévia e unânime do Conselho Nacional do Ministério Público.",
+          "distractorAnalysis": "Incorreta. A legitimidade é concorrente e disjuntiva — ou seja, independe de autorização prévia do MP."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "STF, ADIs 7042 e 7043: legitimidade ativa concorrente e disjuntiva entre MP e pessoa jurídica interessada (ação e ANPC)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-063",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 63,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um empresário particular, sem qualquer vínculo funcional com o poder público, conluiou-se dolosamente com um diretor estadual para fraudar dispensa de licitação e desviar recursos públicos em benefício mútuo. Durante o processo judicial, o servidor morreu, deixando patrimônio lícito considerável aos seus herdeiros. À luz da Lei nº 8.429/1992 (arts. 3º e 8º), assinale a alternativa correta.",
+      "objectiveExplanation": "O particular pode responder por improbidade administrativa quando induz ou concorre dolosamente para a prática do ato em conjunto com agente público (art. 3º). Já o sucessor/herdeiro daquele que causar dano ao erário ou se enriquecer ilicitamente responde apenas pela obrigação de reparar o dano até o limite do valor da herança ou patrimônio transferido (art. 8º).",
+      "deepExplanation": "Duas regras clássicas e cobradíssimas da LIA: (1) **Terceiro/particular (art. 3º)**: responde pela Lei de Improbidade **mesmo não sendo agente público**, desde que **induza ou concorra dolosamente** para a prática do ato. Contudo, a jurisprudência do STJ consolida que **não cabe ação de improbidade exclusivamente contra particular** sem a presença/autoria de pelo menos um agente público no fato ilícito. (2) **Sucessor/herdeiro (art. 8º)**: com a redação da Lei nº 14.230/2021, está sujeito **apenas à obrigação de reparar o dano** (nos casos de dano ao erário ou enriquecimento ilícito), **até o limite do valor da herança ou do patrimônio transferido** — nunca alcançando bens próprios do herdeiro nem penas pessoais (como multa punitiva, segundo a nova lógica de pessoalidade, ou suspensão de direitos políticos).",
+      "legalFoundation": "Arts. 3º e 8º da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021).",
+      "resolutionStrategy": "Verifique os dois sujeitos: (1) Particular em concurso doloso com agente -> responde (art. 3º). (2) Herdeiro -> repara o dano até o limite da herança (art. 8º).",
+      "trapAnalysis": "A banca costuma afirmar que o herdeiro responde 'com seu patrimônio pessoal' ou que o particular jamais se sujeita à Lei de Improbidade por não ser servidor.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O empresário particular não responde pela Lei de Improbidade Administrativa, pois essa norma incide exclusivamente sobre servidores estatutários.",
+          "distractorAnalysis": "Incorreta. O art. 3º inclui expressamente quem, mesmo não sendo agente público, induza ou concorra dolosamente para o ato de improbidade."
+        },
+        {
+          "letter": "B",
+          "text": "Os herdeiros do servidor respondem integralmente pelo prejuízo causado ao erário, inclusive com seus próprios salários e bens particulares anteriores à herança.",
+          "distractorAnalysis": "Incorreta. A responsabilidade dos herdeiros está expressamente limitada ao valor da herança ou do patrimônio transferido (art. 8º)."
+        },
+        {
+          "letter": "C",
+          "text": "O empresário particular responde por ter concorrido dolosamente com o agente público, e os herdeiros respondem apenas pela obrigação de reparar o dano até o limite do valor da herança ou do patrimônio transferido.",
+          "distractorAnalysis": "Correta. Aplica fielmente os arts. 3º e 8º da Lei nº 8.429/1992."
+        },
+        {
+          "letter": "D",
+          "text": "Os herdeiros também sofrerão a sanção de suspensão dos direitos políticos pelo prazo remanescente atribuído ao servidor falecido.",
+          "distractorAnalysis": "Incorreta. Sanções pessoais como perda da função e suspensão dos direitos políticos são intransmissíveis aos herdeiros."
+        },
+        {
+          "letter": "E",
+          "text": "O falecimento do servidor público impede automaticamente a cobrança de qualquer reparação patrimonial ao espólio ou ao particular coautor.",
+          "distractorAnalysis": "Incorreta. Nem o particular se exime de sua responsabilidade nem a reparação nos limites da herança é extinta pela morte do agente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 3º (particular em concurso doloso) e art. 8º (sucessor/herdeiro até o limite da herança) da Lei nº 8.429/1992."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-064",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 64,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 14.230/2021 incluiu expressamente no rol taxativo do art. 11 da Lei de Improbidade Administrativa duas hipóteses muito recorrentes em concursos públicos: o nepotismo (inciso XI) e a promoção pessoal (inciso XII). Sobre a configuração do nepotismo no art. 11, XI, da LIA, assinale a alternativa correta.",
+      "objectiveExplanation": "Constitui ato de improbidade administrativa (art. 11, XI) nomear cônjuge, companheiro ou parente até o terceiro grau, inclusive em nomeações recíprocas, para exercício de cargo em comissão ou de confiança — exigindo-se dolo —, não se configurando improbidade a mera nomeação ou indicação política de parente para cargo político sem demonstração de dolo com finalidade ilícita (§ 5º).",
+      "deepExplanation": "O inciso XI do art. 11 da LIA positivou no texto legal a essência da Súmula Vinculante nº 13 do STF, alcançando cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, **até o terceiro grau**, inclusive em ajuste de reciprocidade (nepotismo cruzado). Contudo, atenção ao **§ 5º do art. 11** (incluído pela Lei nº 14.230/2021): *não se configurará improbidade a mera nomeação ou indicação política por parte dos detentores de mandatos eletivos, sendo necessária a aferição de dolo com finalidade ilícita por parte do agente*.",
+      "legalFoundation": "Art. 11, XI e XII, e § 5º, da Lei nº 8.429/1992 (incluídos pela Lei nº 14.230/2021).",
+      "resolutionStrategy": "Verifique se a alternativa mantém os dois elementos: (1) limite de parentesco até o 3º grau (+ nepotismo cruzado); (2) exigência de dolo com finalidade ilícita (e a ressalva do § 5º).",
+      "trapAnalysis": "A banca costuma omitir a necessidade de dolo ou reduzir/ampliar o grau de parentesco (2º grau ou 4º grau — o correto é 3º grau!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O nepotismo tipificado no art. 11, XI, restringe-se apenas a parentes até o segundo grau, excluindo tios e sobrinhos.",
+          "distractorAnalysis": "Incorreta. A lei abrange parentes até o terceiro grau (incluindo tios e sobrinhos)."
+        },
+        {
+          "letter": "B",
+          "text": "A prática de nepotismo passou a configurar ato de enriquecimento ilícito (art. 9º), sujeito à suspensão dos direitos políticos por até 14 anos.",
+          "distractorAnalysis": "Incorreta. O nepotismo foi tipificado expressamente no art. 11, XI (violação aos princípios), e não no art. 9º."
+        },
+        {
+          "letter": "C",
+          "text": "O art. 11, XI, tipifica a nomeação dolosa de cônjuge, companheiro ou parente até o terceiro grau, inclusive mediante designações recíprocas, ressalvando o § 5º que a mera indicação política exige aferição de dolo com finalidade ilícita.",
+          "distractorAnalysis": "Correta. Expressa com precisão literal o inciso XI e o § 5º do art. 11 da LIA."
+        },
+        {
+          "letter": "D",
+          "text": "Por expressa determinação legal, o nepotismo culposo também enseja perda imediata da função pública.",
+          "distractorAnalysis": "Incorreta. Não existe improbidade culposa após 2021, nem perda da função pública nas hipóteses do art. 11."
+        },
+        {
+          "letter": "E",
+          "text": "A promoção pessoal do agente com recursos públicos em placas de obras foi excluída da Lei de Improbidade Administrativa em 2021.",
+          "distractorAnalysis": "Incorreta. Ao contrário, foi expressamente incluída no inciso XII do art. 11 da LIA."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 11, XI e § 5º, da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-065",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 65,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca das regras sobre perda da função pública previstas no art. 12, § 1º, da Lei nº 8.429/1992 (com a redação conferida pela Lei nº 14.230/2021), assinale a alternativa correta.",
+      "objectiveExplanation": "Como regra geral, a sanção de perda da função pública atinge apenas o vínculo de mesma qualidade e natureza que o agente público ou político detinha com o poder público na época do cometimento da infração (podendo, excepcionalmente, atingir os demais vínculos na hipótese do art. 9º — enriquecimento ilícito).",
+      "deepExplanation": "O § 1º do art. 12 trouxe uma regra muito cobrada após 2021: antes da reforma, discutia-se se o agente que praticou improbidade como servidor comissionado e depois virou concursado em outro órgão perderia o novo cargo efetivo. A Lei nº 14.230/2021 estabeleceu que a perda da função pública **atinge apenas o vínculo de mesma qualidade e natureza** detido na época da infração — **porém**, em caráter **excepcional**, na hipótese de **enriquecimento ilícito (art. 9º)**, o magistrado pode estendê-la aos demais vínculos, consideradas as circunstâncias do caso e a gravidade da infração.",
+      "legalFoundation": "Art. 12, § 1º, da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021).",
+      "resolutionStrategy": "Diferencie regra e exceção: Regra = apenas o vínculo de mesma qualidade e natureza da época da infração. Exceção = pode atingir outros vínculos no caso do art. 9º (enriquecimento ilícito).",
+      "trapAnalysis": "A banca costuma apagar a exceção do art. 9º ou afirmar que qualquer condenação por improbidade (inclusive art. 11) gera perda de todos os vínculos públicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A perda da função pública sempre atinge indistintamente todos os vínculos futuros ou passados do agente, inclusive em caso de mera violação a princípios (art. 11).",
+          "distractorAnalysis": "Incorreta. Além de o art. 11 não comportar perda da função pública, a regra geral do § 1º limita a perda ao vínculo de mesma qualidade e natureza."
+        },
+        {
+          "letter": "B",
+          "text": "A sanção de perda da função pública foi integralmente abolida da Lei de Improbidade Administrativa pela Lei nº 14.230/2021.",
+          "distractorAnalysis": "Incorreta. Ela continua prevista expressamente nos arts. 9º e 10 (art. 12, I e II)."
+        },
+        {
+          "letter": "C",
+          "text": "Em regra, a perda da função pública atinge apenas o vínculo de mesma qualidade e natureza detido à época da infração, podendo, em caráter excepcional, ser estendida aos demais vínculos no caso de enriquecimento ilícito (art. 9º).",
+          "distractorAnalysis": "Correta. Reproduz exatamente a disciplina do art. 12, § 1º, da Lei nº 8.429/1992."
+        },
+        {
+          "letter": "D",
+          "text": "A perda da função pública pode ser decretada administrativamente pela chefia imediata antes mesmo do ajuizamento de ação judicial.",
+          "distractorAnalysis": "Incorreta. As sanções da LIA dependem de ação judicial própria com trânsito em julgado (art. 20 da LIA)."
+        },
+        {
+          "letter": "E",
+          "text": "Somente os detentores de mandato eletivo estão sujeitos à perda da função pública por ato de improbidade.",
+          "distractorAnalysis": "Incorreta. Alcança servidores estatutários, comissionados, empregados públicos e quaisquer agentes públicos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 12, § 1º, da LIA (Lei nº 14.230/2021)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-066",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 66,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 20 da Lei nº 8.429/1992 (com a redação conferida pela Lei nº 14.230/2021), quanto ao momento de efetivação das sanções de perda da função pública e suspensão dos direitos políticos, bem como quanto ao afastamento cautelar do agente público, assinale a alternativa correta.",
+      "objectiveExplanation": "A perda da função pública e a suspensão dos direitos políticos só se efetivam com o trânsito em julgado da sentença condenatória. O afastamento cautelar do agente é possível quando necessário para instrução processual ou para evitar a iminente prática de novos ilícitos, pelo prazo de até 90 dias, prorrogável uma única vez por igual prazo.",
+      "deepExplanation": "Duas regras numéricas muito cobradas no art. 20 da LIA pós-2021: (1) **Efetivação**: perda da função pública e suspensão dos direitos políticos exigem **trânsito em julgado** da sentença condenatória (caput). (2) **Afastamento cautelar** (§§ 1º e 2º): sem prejuízo da remuneração, pelo juiz, quando necessário à instrução processual ou para evitar a iminente prática de novos ilícitos, pelo prazo de **até 90 dias**, prorrogável **uma única vez por igual prazo** (total máximo = 180 dias), mediante decisão motivada.",
+      "legalFoundation": "Art. 20, caput e §§ 1º e 2º, da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021).",
+      "resolutionStrategy": "Memorize: perda/suspensão -> trânsito em julgado! Afastamento cautelar -> COM remuneração, até 90 dias + 1 prorrogação de até 90 dias (total 180).",
+      "trapAnalysis": "A banca costuma trocar 'sem prejuízo da remuneração' por 'com corte salarial', ou '90 + 90 dias' por 'prazo indeterminado até o julgamento final'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A suspensão dos direitos políticos efetiva-se provisoriamente a partir da publicação da sentença de primeiro grau, antes mesmo do recurso.",
+          "distractorAnalysis": "Incorreta. O caput do art. 20 exige expressamente o trânsito em julgado da sentença condenatória."
+        },
+        {
+          "letter": "B",
+          "text": "O afastamento cautelar do agente público implica a suspensão imediata de sua remuneração pelo prazo de dois anos.",
+          "distractorAnalysis": "Incorreta. O afastamento cautelar ocorre sem prejuízo da remuneração e tem limite máximo de 90 dias prorrogáveis uma única vez por igual período."
+        },
+        {
+          "letter": "C",
+          "text": "O afastamento cautelar não pode ser prorrogado em nenhuma hipótese após o término dos primeiros trinta dias.",
+          "distractorAnalysis": "Incorreta. O prazo inicial é de até 90 dias, prorrogável uma única vez por igual prazo (totalizando até 180 dias)."
+        },
+        {
+          "letter": "D",
+          "text": "A perda da função e a suspensão dos direitos políticos só se efetivam com o trânsito em julgado, sendo admitido o afastamento cautelar remunerado por até 90 dias, prorrogável uma única vez por igual prazo.",
+          "distractorAnalysis": "Correta. Reproduz com fidelidade o caput e os §§ 1º e 2º do art. 20 da Lei nº 8.429/1992."
+        },
+        {
+          "letter": "E",
+          "text": "Somente a autoridade administrativa superior pode decretar o afastamento cautelar na ação de improbidade, sendo vedado ao juiz fazê-lo.",
+          "distractorAnalysis": "Incorreta. A própria autoridade judicial competente determina o afastamento cautelar motivado na ação de improbidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 20, caput e §§ 1º e 2º, da Lei nº 8.429/1992 (Lei nº 14.230/2021)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-067",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 67,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta uma conduta que NÃO integra o rol taxativo do art. 11 da Lei nº 8.429/1992 (atos que atentam contra os princípios da Administração Pública, após a Lei nº 14.230/2021).",
+      "objectiveExplanation": "A conduta de 'retardar ou deixar de praticar, indevidamente, ato de ofício' (antigo inciso II do art. 11) foi revogada pela Lei nº 14.230/2021, não integrando mais o rol taxativo do art. 11.",
+      "deepExplanation": "A Lei nº 14.230/2021 revogou os incisos I, II, IX e X do art. 11 da LIA. Assim, **não** são mais condutas típicas autônomas do art. 11: 'praticar ato visando fim proibido em lei ou diverso do previsto' (antigo inciso I) e **'retardar ou deixar de praticar, indevidamente, ato de ofício'** (antigo inciso II). Por outro lado, **permanecem tipificados no art. 11**: revelar fato sigiloso (inciso III), negar publicidade aos atos oficiais (inciso IV), frustrar a licitude de concurso público ou procedimento seletivo (inciso V), deixar de prestar contas quando obrigado e para ocultar irregularidades (inciso VI), nepotismo (inciso XI) e promoção pessoal com recursos públicos (inciso XII).",
+      "legalFoundation": "Art. 11, III, IV, V, VI, XI e XII, da Lei nº 8.429/1992 (revogação dos incisos I e II pela Lei nº 14.230/2021).",
+      "resolutionStrategy": "Identifique os incisos revogados pela reforma de 2021 (especialmente o antigo inciso II: retardar ou deixar de praticar ato de ofício — lembre que isso continua podendo ser crime de prevaricação no Código Penal, mas saiu da LIA!).",
+      "trapAnalysis": "Excelente pegadinha interdisciplinar: 'retardar ou deixar de praticar ato de ofício' soa muito familiar por ser texto do crime de prevaricação (art. 319 CP) e do antigo art. 11, II, da LIA!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada.",
+          "distractorAnalysis": "Incorreta (integra o rol vigente). Prevista expressamente no art. 11, III, da LIA."
+        },
+        {
+          "letter": "B",
+          "text": "Negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei.",
+          "distractorAnalysis": "Incorreta (integra o rol vigente). Prevista expressamente no art. 11, IV, da LIA."
+        },
+        {
+          "letter": "C",
+          "text": "Frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de procedimento licitatório, com vistas à obtenção de benefício próprio ou de terceiros.",
+          "distractorAnalysis": "Incorreta (integra o rol vigente). Prevista expressamente no art. 11, V, da LIA."
+        },
+        {
+          "letter": "D",
+          "text": "Retardar ou deixar de praticar, indevidamente, ato de ofício, sem subsunção a nenhuma outra hipótese específica legal.",
+          "distractorAnalysis": "Correta (NÃO integra mais o art. 11). O antigo inciso II foi expressamente revogado pela Lei nº 14.230/2021."
+        },
+        {
+          "letter": "E",
+          "text": "Praticar, no âmbito da administração pública e com recursos do erário, ato de publicidade que contrarie o disposto no § 1º do art. 37 da Constituição Federal, promovendo inequívoco enaltecimento do agente.",
+          "distractorAnalysis": "Incorreta (integra o rol vigente). Prevista expressamente no art. 11, XII, da LIA."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O antigo inciso II do art. 11 ('retardar ou deixar de praticar ato de ofício') foi revogado pela Lei nº 14.230/2021."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-068",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 68,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos da Lei nº 8.429/1992 (art. 12, § 7º, e art. 21, I), com a redação dada pela Lei nº 14.230/2021, no que concerne à independência entre as instâncias e à aplicação das sanções da Lei de Improbidade Administrativa, assinale a alternativa correta.",
+      "objectiveExplanation": "A aplicação das sanções previstas na LIA independe da efetiva ocorrência de dano ao patrimônio público (salvo quanto à pena de ressarcimento e às condutas previstas no art. 10) e independe da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal de Contas.",
+      "deepExplanation": "O art. 21 da LIA reforça a relativa independência entre as esferas administrativa, de contas e judicial de improbidade: (I) a aplicação das sanções independe da efetiva ocorrência de dano ao patrimônio público (ressalvado o ressarcimento e o art. 10, que naturalmente exige dano ao erário); (II) independe da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal ou Conselho de Contas. Contudo, a Lei nº 14.230/2021 incluiu o importante **§ 4º no art. 21**: a **absolvição criminal** em ação que discuta os mesmos fatos, confirmada por decisão colegiada, **impede o trâmite da ação de improbidade** (ressalvada a questão da ausência de provas/não tipicidade em sentido diverso conforme interpretação do STF nas ADIs 7236).",
+      "legalFoundation": "Art. 21, I e II, da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021).",
+      "resolutionStrategy": "Diferencie: rejeição/aprovação de contas pelo TC -> NÃO vincula a ação de improbidade! E para o art. 9º e art. 11 não se exige dano efetivo ao erário (apenas no art. 10).",
+      "trapAnalysis": "A banca costuma afirmar que a aprovação das contas pelo Tribunal de Contas 'impede' automaticamente a ação de improbidade administrativa — falso!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A aprovação das contas do gestor pelo Tribunal de Contas competente impede o ajuizamento de ação de improbidade administrativa sobre os mesmos fatos.",
+          "distractorAnalysis": "Incorreta. O art. 21, II, dispõe expressamente que a aplicação das sanções independe da aprovação ou rejeição das contas pelo Tribunal de Contas."
+        },
+        {
+          "letter": "B",
+          "text": "Para a configuração do ato de enriquecimento ilícito (art. 9º), é indispensável comprovar dano financeiro direto ao erário estatal.",
+          "distractorAnalysis": "Incorreta. O servidor pode enriquecer ilicitamente (ex.: recebendo propina de particular) sem desfalcar diretamente os cofres públicos."
+        },
+        {
+          "letter": "C",
+          "text": "As sanções da LIA aplicam-se de forma independente da aprovação ou rejeição das contas pelo Tribunal de Contas e, nos casos dos arts. 9º e 11, independem de efetivo dano ao patrimônio público.",
+          "distractorAnalysis": "Correta. Expressa fielmente o conteúdo do art. 21, I e II, da Lei nº 8.429/1992."
+        },
+        {
+          "letter": "D",
+          "text": "A condenação penal do agente impede a responsabilização na esfera de improbidade por vedação absoluta ao bis in idem.",
+          "distractorAnalysis": "Incorreta. As instâncias penal, civil e de improbidade são distintas (são independentes), embora eventual pena de mesma natureza exija compensação/detração."
+        },
+        {
+          "letter": "E",
+          "text": "A rejeição das contas pelo controle interno acarreta automaticamente a condenação judicial do agente por improbidade.",
+          "distractorAnalysis": "Incorreta. A rejeição de contas não substitui a instrução judicial nem a comprovação do dolo específico."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 21, I e II, da Lei nº 8.429/1992."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-069",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 69,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021) reformulou profundamente as modalidades licitatórias no ordenamento brasileiro. Assinale a alternativa que apresenta APENAS modalidades atualmente previstas no art. 28 da referida lei.",
+      "objectiveExplanation": "A Lei nº 14.133/2021 prevê exatamente cinco modalidades de licitação (art. 28): pregão, concorrência, concurso, leilão e diálogo competitivo. Foram extintas a tomada de preços e o convite.",
+      "deepExplanation": "Com a revogação definitiva da antiga Lei nº 8.666/1993 em dezembro de 2023, vigora integralmente o art. 28 da Lei nº 14.133/2021. São exatamente **cinco modalidades** (mnemônico **P-C-C-L-D**): **P**regão, **C**oncorrência, **C**oncurso, **L**eilão e **D**iálogo competitivo (esta última criada pela nova lei para objetos com inovação tecnológica ou soluções complexas). As antigas modalidades *tomada de preços* e *convite* foram **extintas** (e é vedada a criação de outras modalidades ou a combinação delas).",
+      "legalFoundation": "Art. 28, I a V e § 2º, da Lei nº 14.133/2021.",
+      "resolutionStrategy": "Aplique a regra de ouro da 14.133/2021: extinguiu 'tomada de preços' e 'convite'; criou 'diálogo competitivo'. Restaram 5: pregão, concorrência, concurso, leilão e diálogo competitivo.",
+      "trapAnalysis": "Qualquer alternativa contendo 'tomada de preços', 'convite' ou 'RDC' como modalidade da Lei 14.133/2021 deve ser imediatamente descartada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pregão, concorrência, tomada de preços, convite e leilão.",
+          "distractorAnalysis": "Incorreta. Tomada de preços e convite foram extintas pela Lei nº 14.133/2021."
+        },
+        {
+          "letter": "B",
+          "text": "Pregão, concorrência, concurso, leilão e diálogo competitivo.",
+          "distractorAnalysis": "Correta. Lista exatamente as cinco modalidades vigentes previstas no art. 28 da Lei nº 14.133/2021."
+        },
+        {
+          "letter": "C",
+          "text": "Concorrência, tomada de preços, concurso, diálogo competitivo e RDC.",
+          "distractorAnalysis": "Incorreta. Tomada de preços foi extinta e o Regime Diferenciado de Contratações (RDC) foi absorvido/revogado."
+        },
+        {
+          "letter": "D",
+          "text": "Convite, pregão, leilão, diálogo competitivo e registro de preços.",
+          "distractorAnalysis": "Incorreta. Convite foi extinto e registro de preços é procedimento auxiliar (não modalidade)."
+        },
+        {
+          "letter": "E",
+          "text": "Concorrência, pregão, concurso, carta-convite e credenciamento.",
+          "distractorAnalysis": "Incorreta. Convite foi extinto e credenciamento é procedimento auxiliar de contratação (art. 78)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 28 da Lei nº 14.133/2021: pregão, concorrência, concurso, leilão e diálogo competitivo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-070",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 70,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No regime de contratação direta da Lei nº 14.133/2021, a inexigibilidade de licitação (art. 74) distingue-se da dispensa de licitação (art. 75). Assinale a alternativa correta acerca dessa distinção.",
+      "objectiveExplanation": "Na inexigibilidade (art. 74, rol exemplificativo), há inviabilidade de competição (ex.: fornecedor exclusivo, artista consagrado). Na dispensa (art. 75, rol taxativo), a competição é viável, mas a lei autoriza o administrador a não licitar em hipóteses específicas (ex.: baixo valor, emergência).",
+      "deepExplanation": "Dois critérios fundamentais separam inexigibilidade de dispensa: (1) **Viabilidade de competição**: na **inexigibilidade** (art. 74), é **inviável competir** — há apenas um fornecedor ou não há critério objetivo de comparação (ex.: artista consagrado pela crítica, fornecedor exclusivo, contratação de serviços técnicos especializados de natureza predominantemente intelectual com profissionais de notória especialização — vedada para publicidade e divulgação!). Na **dispensa** (art. 75), a competição seria possível, mas o legislador entendeu que licitar seria ineficiente ou inadequado (ex.: pequeno valor, guerra, calamidade pública, emergência). (2) **Natureza do rol**: inexigibilidade = **exemplificativo**; dispensa = **taxativo**.",
+      "legalFoundation": "Arts. 74 e 75 da Lei nº 14.133/2021.",
+      "resolutionStrategy": "Faça a pergunta-chave: 'É possível haver competição?' NÃO -> Inexigibilidade (rol exemplificativo). SIM, mas a lei autoriza não licitar -> Dispensa (rol taxativo).",
+      "trapAnalysis": "A banca costuma trocar os tipos de rol (dizer que inexigibilidade é taxativa) ou classificar 'emergência/calamidade' e 'baixo valor' como inexigibilidade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Na dispensa de licitação (art. 75), o rol legal é meramente exemplificativo e caracteriza-se pela absoluta inviabilidade de competição.",
+          "distractorAnalysis": "Incorreta. Inverte ambos os conceitos: na dispensa o rol é taxativo e a competição é viável."
+        },
+        {
+          "letter": "B",
+          "text": "A contratação de fornecedor exclusivo e de profissional do setor artístico consagrado pela crítica constituem hipóteses típicas de dispensa de licitação.",
+          "distractorAnalysis": "Incorreta. Ambos são exemplos clássicos de inexigibilidade de licitação (art. 74, I e II)."
+        },
+        {
+          "letter": "C",
+          "text": "Na inexigibilidade de licitação (art. 74), há inviabilidade de competição e o rol legal é exemplificativo; na dispensa (art. 75), a competição é viável e o rol legal é taxativo.",
+          "distractorAnalysis": "Correta. Expressa com perfeição os dois critérios distintivos fundamentais da contratação direta."
+        },
+        {
+          "letter": "D",
+          "text": "A situação de emergência ou calamidade pública caracteriza hipótese de inexigibilidade de licitação.",
+          "distractorAnalysis": "Incorreta. Emergência e calamidade pública configuram hipótese típica de dispensa de licitação (art. 75, VIII)."
+        },
+        {
+          "letter": "E",
+          "text": "A contratação de serviços de publicidade e divulgação pode ser realizada livremente por inexigibilidade sob o argumento de notória especialização.",
+          "distractorAnalysis": "Incorreta. O art. 74, III, veda expressamente a inexigibilidade para serviços de publicidade e divulgação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Arts. 74 (inexigibilidade: inviabilidade de competição, exemplificativo) e 75 (dispensa: competição viável, taxativo) da Lei nº 14.133/2021."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-071",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 71,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No âmbito do controle externo exercido pelo Poder Legislativo com o auxílio dos Tribunais de Contas (arts. 70 e 71 da CF/88), assinale a alternativa correta sobre as competências constitucionais do Tribunal de Contas da União (aplicáveis por simetria aos Tribunais de Contas Estaduais).",
+      "objectiveExplanation": "Os Tribunais de Contas integram o Poder Legislativo (como órgãos auxiliares independentes), julgam as contas dos administradores públicos em geral (exceto as contas do Chefe do Executivo, sobre as quais emitem parecer prévio) e apreciam, para fins de registro, a legalidade dos atos de admissão (exceto cargos em comissão) e de aposentadorias, reformas e pensões.",
+      "deepExplanation": "Três pegadinhas clássicas do art. 71 da CF/88: (1) **Contas do Chefe do Executivo** (Presidente/Governador/Prefeito): o Tribunal de Contas **NÃO julga**, apenas emite **parecer prévio** em 60 dias; quem julga é o respectivo Poder Legislativo! Já as contas dos demais administradores (ex.: secretários, diretores de autarquia) o TC **julga**. (2) **Registro de pessoal (inciso III)**: aprecia atos de admissão (excluídas nomeações para **cargo em comissão**) e concessões de **aposentadorias, reformas e pensões** (excluídas melhorias posteriores que não alterem o fundamento legal). (3) **Natureza das decisões**: o TC não integra o Poder Judiciário; suas decisões não fazem coisa julgada judicial, mas imputação de débito ou multa tem eficácia de **título executivo** (§ 3º).",
+      "legalFoundation": "Arts. 70 e 71, I, II, III e § 3º, da Constituição Federal de 1988.",
+      "resolutionStrategy": "Atenção ao verbo: Chefe do Executivo = PARECER PRÉVIO (quem julga é o Legislativo). Demais gestores = JULGA. Cargo em comissão = EXCLUÍDO do registro do TC.",
+      "trapAnalysis": "A banca adora dizer que o Tribunal de Contas 'pertence ao Poder Judiciário', que 'julga as contas do Governador/Presidente' ou que 'registra nomeações de cargos em comissão'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Tribunal de Contas integra a estrutura do Poder Judiciário, razão pela qual suas decisões fazem coisa julgada material insuscetível de revisão judicial.",
+          "distractorAnalysis": "Incorreta. Não integra o Poder Judiciário (auxilia o Legislativo) e suas decisões podem ser controladas pelo Judiciário."
+        },
+        {
+          "letter": "B",
+          "text": "Compete ao Tribunal de Contas julgar definitivamente as contas anuais prestadas pelo Presidente da República e pelos Governadores.",
+          "distractorAnalysis": "Incorreta. Em relação às contas do Chefe do Executivo, o TC emite apenas parecer prévio; o julgamento cabe ao Poder Legislativo."
+        },
+        {
+          "letter": "C",
+          "text": "O registro de admissão de pessoal apreciado pelo Tribunal de Contas abrange obrigatoriamente as nomeações para cargos em comissão.",
+          "distractorAnalysis": "Incorreta. O art. 71, III, exclui expressamente as nomeações para cargo de provimento em comissão."
+        },
+        {
+          "letter": "D",
+          "text": "O Tribunal de Contas emite parecer prévio sobre as contas do Chefe do Executivo, julga as contas dos demais gestores públicos e aprecia, para fins de registro, admissões efetivas, aposentadorias, reformas e pensões.",
+          "distractorAnalysis": "Correta. Sintetiza com perfeição os incisos I, II e III do art. 71 da Constituição Federal."
+        },
+        {
+          "letter": "E",
+          "text": "As decisões do Tribunal de Contas de que resulte imputação de débito ou multa não têm eficácia de título executivo.",
+          "distractorAnalysis": "Incorreta. O art. 71, § 3º, da CF/88 confere expressamente eficácia de título executivo a essas decisões."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 71, I, II e III, da Constituição Federal de 1988."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-072",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01",
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 72,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No campo do controle judicial da Administração Pública, o mandado de segurança e a ação popular são importantes remédios constitucionais. A respeito desses dois instrumentos, assinale a alternativa correta.",
+      "objectiveExplanation": "A ação popular (art. 5º, LXXIII, CF) só pode ser proposta por cidadão (brasileiro no gozo dos direitos políticos) para anular ato lesivo ao patrimônio público, moralidade administrativa, meio ambiente e patrimônio histórico e cultural, ficando o autor isento de custas e sucumbência salvo comprovada má-fé.",
+      "deepExplanation": "Diferenciação essencial entre os dois remédios mais cobrados: (1) **Mandado de segurança** (art. 5º, LXIX, CF; Lei nº 12.016/2009): protege direito **líquido e certo** (prova pré-constituída, sem dilação probatória), não amparado por *habeas corpus* ou *habeas data*, contra ilegalidade ou abuso de poder de autoridade pública ou agente de PJ no exercício de atribuições do poder público. Prazo decadencial de **120 dias** da ciência do ato. (2) **Ação popular** (art. 5º, LXXIII, CF; Lei nº 4.717/1965): legitimidade exclusiva do **cidadão** (título de eleitor em dia; pessoa jurídica não pode — Súmula 365 STF); visa anular ato lesivo ao patrimônio público, moralidade administrativa, meio ambiente e patrimônio histórico/cultural; autor isento de custas e ônus da sucumbência, **salvo comprovada má-fé**.",
+      "legalFoundation": "Art. 5º, LXIX e LXXIII, da CF/88; Lei nº 12.016/2009; Lei nº 4.717/1965; Súmula 365 do STF.",
+      "resolutionStrategy": "Associe: MS = direito líquido e certo + 120 dias + sem dilação probatória. Ação Popular = cidadão (eleitor) + isenta de custas salvo má-fé.",
+      "trapAnalysis": "Pegadinha clássica: dizer que 'qualquer pessoa jurídica pode propor ação popular' (Súmula 365 STF veda!) ou que 'o prazo do MS é de 180 dias' (é de 120 dias!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pessoa jurídica regularmente constituída no Brasil tem legitimidade ativa para propor ação popular.",
+          "distractorAnalysis": "Incorreta. Conforme a Súmula 365 do STF, pessoa jurídica não tem legitimidade para propor ação popular (exclusiva do cidadão)."
+        },
+        {
+          "letter": "B",
+          "text": "O prazo decadencial para impetração do mandado de segurança é de cinco anos a contar da publicação do ato impugnado.",
+          "distractorAnalysis": "Incorreta. O prazo decadencial do mandado de segurança é de 120 dias (art. 23 da Lei nº 12.016/2009)."
+        },
+        {
+          "letter": "C",
+          "text": "A ação popular só pode ser ajuizada por cidadão e busca anular ato lesivo ao patrimônio público, moralidade administrativa, meio ambiente e patrimônio histórico e cultural, com isenção de custas salvo comprovada má-fé.",
+          "distractorAnalysis": "Correta. Reproduz fielmente o art. 5º, LXXIII, da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "O mandado de segurança admite ampla produção de prova testemunhal e pericial ao longo do processo.",
+          "distractorAnalysis": "Incorreta. Exige direito líquido e certo com prova documental pré-constituída, sem dilação probatória."
+        },
+        {
+          "letter": "E",
+          "text": "O Ministério Público é parte ilegítima para dar prosseguimento à ação popular em caso de desistência do autor.",
+          "distractorAnalysis": "Incorreta. Conforme o art. 9º da Lei nº 4.717/1965, o MP ou qualquer outro cidadão pode prosseguir com a ação popular abandonada."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 5º, LXXIII, da CF/88 e Súmula 365 do STF."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-073",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 73,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "À luz da Lei nº 8.987/1995 (regime de concessão e permissão da prestação de serviços públicos), em relação ao princípio da continuidade do serviço público e às hipóteses legais de interrupção do fornecimento, assinale a alternativa correta.",
+      "objectiveExplanation": "Não caracteriza descontinuidade do serviço público a sua interrupção em situação de emergência ou após prévio aviso, quando motivada por razões de ordem técnica ou de segurança das instalações, ou por inadimplemento do usuário, considerado o interesse da coletividade.",
+      "deepExplanation": "O art. 6º, § 1º, da Lei nº 8.987/1995 define **serviço adequado** como aquele que satisfaz condições de regularidade, **continuidade**, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas. Porém, o § 3º do mesmo artigo traz **duas hipóteses que NÃO configuram descontinuidade**: (1) situação de **emergência** (independentemente de aviso prévio); e (2) **após prévio aviso**, por razões de **ordem técnica ou de segurança das instalações**, OU por **inadimplemento do usuário**, considerado o interesse da coletividade (ex.: segundo o STJ, não se corta energia de hospital público ou serviço essencial vital de forma abrupta, nem se cobra débito pretérito consolidado mediante corte).",
+      "legalFoundation": "Art. 6º, §§ 1º e 3º, da Lei nº 8.987/1995.",
+      "resolutionStrategy": "Diferencie emergência (pode interromper sem aviso prévio) de ordem técnica/segurança ou inadimplemento (exigem prévio aviso e consideração do interesse da coletividade).",
+      "trapAnalysis": "A banca costuma afirmar que a concessionária nunca pode interromper o serviço por falta de pagamento ou que o corte por inadimplência dispensa aviso prévio.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O princípio da continuidade impede a interrupção do serviço público mesmo diante de situação de emergência iminente que ponha vidas em risco.",
+          "distractorAnalysis": "Incorreta. A emergência é exceção expressa do art. 6º, § 3º, que admite interrupção imediata."
+        },
+        {
+          "letter": "B",
+          "text": "O inadimplemento do usuário autoriza o corte imediato do serviço essencial sem necessidade de qualquer aviso prévio.",
+          "distractorAnalysis": "Incorreta. O inciso II do § 3º exige expressamente prévio aviso ao usuário."
+        },
+        {
+          "letter": "C",
+          "text": "Não caracteriza descontinuidade a interrupção em situação de emergência ou, após prévio aviso, por razões de ordem técnica/segurança das instalações ou inadimplemento do usuário, considerado o interesse da coletividade.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o art. 6º, § 3º, da Lei nº 8.987/1995."
+        },
+        {
+          "letter": "D",
+          "text": "A concessionária pode cobrar tarifas elevadas livremente, pois a modicidade tarifária aplica-se apenas a serviços prestados diretamente pelo Estado.",
+          "distractorAnalysis": "Incorreta. A modicidade das tarifas é requisito expresso do serviço adequado prestado sob concessão ou permissão."
+        },
+        {
+          "letter": "E",
+          "text": "A permissão de serviço público dispensa licitação prévia, diferentemente da concessão.",
+          "distractorAnalysis": "Incorreta. Tanto a concessão quanto a permissão de serviço público exigem licitação prévia (art. 175 da CF/88)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 6º, § 3º, I e II, da Lei nº 8.987/1995."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-074",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 74,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No estudo dos serviços públicos e suas formas de delegação (concessão, permissão e autorização), assinale a alternativa que apresenta corretamente as características da concessão de serviço público comum disciplinada pela Lei nº 8.987/1995.",
+      "objectiveExplanation": "A concessão de serviço público comum é delegação da prestação (não da titularidade) feita pelo poder concedente mediante licitação, na modalidade concorrência ou diálogo competitivo, a pessoa jurídica ou consórcio de empresas (não a pessoa física), por prazo determinado, por conta e risco da concessionária.",
+      "deepExplanation": "Atenção à atualização trazida pela Lei nº 14.133/2021 ao art. 2º, II, da Lei nº 8.987/1995! Antes só se falava em *concorrência*; hoje a concessão é precedida de licitação na modalidade **concorrência ou diálogo competitivo**. Compare rapidamente: **Concessão**: contrato administrativo bilateral, prazo determinado, **PJ ou consórcio de empresas** (nunca pessoa física!), modalidade concorrência ou diálogo competitivo. **Permissão**: contrato de adesão precário, precedido de licitação (qualquer modalidade compatível), admite **pessoa física ou jurídica** (art. 2º, IV). **Autorização de serviço público**: ato unilateral, precário e discricionário (art. 21, XI/XII, CF — ex.: radiodifusão, táxi).",
+      "legalFoundation": "Art. 2º, II e IV, da Lei nº 8.987/1995 (atualizado pela Lei nº 14.133/2021); art. 175 da CF/88.",
+      "resolutionStrategy": "Verifique 3 travas da concessão comum: (1) só PJ ou consórcio (NÃO PF); (2) modalidade concorrência ou diálogo competitivo; (3) prazo determinado, transfere só execução (não titularidade).",
+      "trapAnalysis": "A banca costuma trocar 'pessoa jurídica ou consórcio' por 'pessoa física' (que só é permitida na permissão!) ou afirmar que a concessão transfere a titularidade do serviço.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Transfere definitivamente a titularidade do serviço público ao particular vencedor da licitação.",
+          "distractorAnalysis": "Incorreta. A concessão transfere apenas a execução temporária; a titularidade permanece sempre com o Poder Público."
+        },
+        {
+          "letter": "B",
+          "text": "Pode ser firmada por prazo indeterminado com pessoa física individual selecionada mediante convite.",
+          "distractorAnalysis": "Incorreta. A concessão exige prazo determinado, é vedada a pessoa física e a modalidade convite foi extinta."
+        },
+        {
+          "letter": "C",
+          "text": "É delegação contratual da prestação do serviço a pessoa jurídica ou consórcio de empresas, por prazo determinado, mediante licitação nas modalidades concorrência ou diálogo competitivo.",
+          "distractorAnalysis": "Correta. Expressa com perfeição o art. 2º, II, da Lei nº 8.987/1995 atualizado pela Lei nº 14.133/2021."
+        },
+        {
+          "letter": "D",
+          "text": "É outorgada por ato administrativo unilateral precário, revogável sem qualquer compensação contratual.",
+          "distractorAnalysis": "Incorreta. Trata-se de contrato bilateral estável; eventual encampação exige lei autorizativa específica e prévia indenização (art. 37)."
+        },
+        {
+          "letter": "E",
+          "text": "Transfere o risco econômico da atividade integralmente para o poder concedente na concessão comum.",
+          "distractorAnalysis": "Incorreta. Na concessão comum, a concessionária executa o serviço por sua conta e risco (diferentemente das PPPs, em que há repartição de riscos)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 2º, II, da Lei nº 8.987/1995 c/ redação da Lei nº 14.133/2021."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-075",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01",
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 75,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No tocante aos poderes e deveres do administrador público (poder-dever de agir, dever de eficiência, dever de probidade e dever de prestar contas), assinale a alternativa correta.",
+      "objectiveExplanation": "Os poderes administrativos têm natureza de poder-dever (função pública): são irrenunciáveis e de exercício obrigatório sempre que o interesse público exigir, respondendo o agente tanto pelo abuso (ação excessiva ou desviada) quanto pela omissão injustificada.",
+      "deepExplanation": "Diferentemente dos poderes privados (meros direitos facultativos que o particular pode exercer ou não), os poderes conferidos ao agente público configuram **função** (poder-dever de agir — *munus publico*). Assim: (1) **Irrenunciabilidade**: o administrador não pode abrir mão de sua competência; (2) **Obrigatoriedade de exercício**: havendo motivo legal que exija atuação, a omissão é tão ilícita quanto o abuso; (3) **Dever de eficiência**: impõe rendimento funcional, celeridade e economicidade; (4) **Dever de probidade**: atuação honesta, leal e conforme a moralidade; (5) **Dever de prestar contas** (art. 70, parágrafo único, CF): impõe-se a qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos.",
+      "legalFoundation": "Art. 37, caput, e art. 70, parágrafo único, da CF/88; teoria dos poderes-deveres (Hely Lopes Meirelles).",
+      "resolutionStrategy": "Lembre: no Direito Administrativo, poder = DEVER (irrenunciável e obrigatório). E o dever de prestar contas alcança também entidades privadas que gerenciem dinheiro público!",
+      "trapAnalysis": "Armadilha clássica é tratar o poder administrativo como faculdade livre do chefe ou limitar o dever de prestar contas apenas aos servidores públicos efetivos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O agente público pode renunciar livremente às suas competências administrativas sempre que considerar a atividade onerosa ou impopular.",
+          "distractorAnalysis": "Incorreta. Os poderes administrativos são irrenunciáveis e constituem verdadeiro poder-dever de agir."
+        },
+        {
+          "letter": "B",
+          "text": "O dever de prestar contas restringe-se apenas aos chefes do Poder Executivo, não alcançando particulares que administrem recursos públicos mediante convênio.",
+          "distractorAnalysis": "Incorreta. O art. 70, parágrafo único, da CF/88 abrange qualquer pessoa física ou jurídica, pública ou privada, que gerencie dinheiros ou bens públicos."
+        },
+        {
+          "letter": "C",
+          "text": "Os poderes administrativos são faculdades discricionárias de exercício opcional, de modo que a omissão estatal nunca gera responsabilidade.",
+          "distractorAnalysis": "Incorreta. A omissão injustificada diante do poder-dever de agir viola a lei e pode ensejar responsabilização civil, administrativa e criminal."
+        },
+        {
+          "letter": "D",
+          "text": "Os poderes do administrador configuram verdadeiro poder-dever de natureza irrenunciável, impondo atuação obrigatória em prol do interesse público, além dos deveres de eficiência, probidade e prestação de contas.",
+          "distractorAnalysis": "Correta. Sintetiza com perfeição a concepção publicista da função administrativa."
+        },
+        {
+          "letter": "E",
+          "text": "O dever de probidade aplica-se exclusivamente à fase de licitação, não incidindo sobre atos de polícia ou gestão de pessoal.",
+          "distractorAnalysis": "Incorreta. A probidade rege toda e qualquer conduta do administrador público, em todas as áreas de atuação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Conceito clássico de poder-dever irrenunciável e deveres do administrador (arts. 37 e 70, parágrafo único, CF/88)."
+      }
+    }
+  ]
+}

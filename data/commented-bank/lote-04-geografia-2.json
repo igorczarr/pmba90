@@ -1,0 +1,1763 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Geografia do Brasil)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-GEO-036",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 36,
+      "questionType": "analise_historica_espacial",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Brasil passou por um dos processos de urbanização mais rápidos do mundo na segunda metade do século XX, invertendo sua distribuição populacional entre o campo e a cidade já na década de 1970. Assinale a alternativa que explica corretamente os fatores determinantes desse processo.",
+      "objectiveExplanation": "A rápida urbanização brasileira resultou da combinação entre a industrialização tardia e concentrada no Centro-Sul (fator de atração urbana) e a mecanização agrícola somada à concentração fundiária e às secas (fatores de repulsão rural / êxodo rural).",
+      "deepExplanation": "Em 1940, cerca de 31% dos brasileiros viviam em cidades; em 1970, a população urbana ultrapassou a rural pela primeira vez; e nos censos recentes supera os 84%–87% (dependendo dos critérios metodológicos do IBGE). Diferentemente dos países europeus — onde a urbanização foi gradual ao longo de mais de um século —, no Brasil ela foi acelerada, concentrada e desacompanhada de planejamento urbano adequado. Atuaram simultaneamente fatores de atração (industrialização por substituição de importações, abertura de empregos urbanos e expansão de serviços) e fatores de repulsão no campo (mecanização pós-Revolução Verde, estrutura fundiária altamente concentrada, falta de assistência ao pequeno produtor e estiagens severas no Nordeste).",
+      "conceptualFoundation": "Urbanização brasileira (Milton Santos — A Urbanização Brasileira); Censos Demográficos do IBGE.",
+      "resolutionStrategy": "Identifique a dupla engrenagem do processo: atração pela cidade (indústria/serviços) + repulsão pelo campo (mecanização/concentração fundiária/secas).",
+      "trapAnalysis": "A banca costuma afirmar que a urbanização brasileira foi lenta, planejada ou motivada pela reforma agrária ampla — o exato oposto da realidade histórica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A combinação entre industrialização acelerada nas cidades (atração) e a mecanização agrícola, concentração fundiária e estiagens no campo (repulsão).",
+          "distractorAnalysis": "Correta. Expressa com precisão os fatores de atração urbana e repulsão rural que promoveram a inversão campo-cidade no Brasil a partir da década de 1970."
+        },
+        {
+          "letter": "B",
+          "text": "A distribuição igualitária de terras agrícolas no interior do país durante a década de 1960, que reduziu o interesse pelo trabalho na lavoura.",
+          "distractorAnalysis": "Incorreta. Não houve reforma agrária distributiva ampla no período; ao contrário, a concentração fundiária e a modernização conservadora expulsaram trabalhadores do campo."
+        },
+        {
+          "letter": "C",
+          "text": "O planejamento estatal rigoroso que construiu previamente saneamento básico, moradia popular e transporte metroviário em todas as capitais antes da chegada dos migrantes.",
+          "distractorAnalysis": "Incorreta. A urbanização brasileira ocorreu de modo acelerado e desordenado, acumulando profundos déficits de habitação, saneamento e mobilidade urbana."
+        },
+        {
+          "letter": "D",
+          "text": "O crescimento exclusivo da imigração europeia em direção ao interior da Amazônia, sem participação relevante do êxodo rural nordestino.",
+          "distractorAnalysis": "Incorreta. O auge da imigração europeia ocorreu entre o final do século XIX e início do século XX; pós-1950 predominaram as migrações internas (especialmente o êxodo rural nordestino e mineiro)."
+        },
+        {
+          "letter": "E",
+          "text": "A desativação das indústrias do Sudeste na década de 1950, levando milhões de operários para os polos agrícolas mecanizados da Bahia.",
+          "distractorAnalysis": "Incorreta. A década de 1950 marcou justamente a consolidação da industrialização concentrada no Sudeste (com destaque para o Plano de Metas de Juscelino Kubitschek)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A rápida urbanização brasileira decorreu da interação entre industrialização urbana (fator de atração) e mecanização agrícola, concentração fundiária e secas (fatores de repulsão rural)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-037",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 37,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O estudo Regiões de Influência das Cidades (REGIC), elaborado pelo IBGE, estabelece a hierarquia urbana brasileira a partir da capacidade de gestão, oferta de serviços de alta complexidade, comércio e fluxos de pessoas. Considerando a rede urbana da Bahia no REGIC 2018 (vigente como referência oficial recente), assinale a alternativa correta.",
+      "objectiveExplanation": "Na hierarquia do REGIC/IBGE, Salvador classifica-se como Metrópole (ao lado de Recife e Fortaleza no Nordeste), enquanto centros regionais baianos como Feira de Santana, Vitória da Conquista e o arranjo Ilhéus-Itabuna exercem o papel de Capitais Regionais.",
+      "deepExplanation": "O REGIC classifica os centros urbanos brasileiros em cinco grandes níveis: Metrópoles (Grande Metrópole Nacional: SP; Metrópoles Nacionais: RJ e Brasília; e demais Metrópoles, incluindo Salvador), Capitais Regionais (A, B e C), Centros Sub-regionais, Centros de Zona e Centros Locais. Na Bahia, Salvador destaca-se como Metrópole (liderando o arranjo populacional da RMS e estendendo influência para além do estado, inclusive em partes de Sergipe). No interior baiano, destacam-se como importantes Capitais Regionais Feira de Santana (Capital Regional B, entroncamento rodoviário vital), Vitória da Conquista (Capital Regional B), o arranjo Ilhéus-Itabuna, Barreiras e o arranjo Juazeiro-Petrolina (polo interestadual BA/PE).",
+      "conceptualFoundation": "IBGE — Regiões de Influência das Cidades (REGIC 2018); hierarquia e rede urbana contemporânea.",
+      "resolutionStrategy": "Identifique a posição de Salvador (Metrópole — não Grande Metrópole Nacional) e das cidades médias baianas (Capitais Regionais).",
+      "trapAnalysis": "A banca costuma rebaixar Salvador para 'Centro Sub-regional' ou elevá-la para 'Grande Metrópole Nacional' (título exclusivo de São Paulo no REGIC).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Salvador é classificada como a única Grande Metrópole Nacional do Brasil, superando São Paulo na oferta de serviços financeiros globais.",
+          "distractorAnalysis": "Incorreta. A única Grande Metrópole Nacional do Brasil é São Paulo; Salvador ocupa a categoria de Metrópole."
+        },
+        {
+          "letter": "B",
+          "text": "A hierarquia urbana do IBGE baseia-se unicamente na população absoluta municipal, ignorando fluxos de saúde, ensino superior e decisões empresariais.",
+          "distractorAnalysis": "Incorreta. O REGIC avalia centralidade funcional (gestão pública e empresarial, comércio, serviços de saúde, educação, transportes e fluxos), e não apenas o tamanho populacional."
+        },
+        {
+          "letter": "C",
+          "text": "Feira de Santana e Vitória da Conquista são classificadas como Centros Locais, pois exercem influência restrita exclusivamente à própria zona rural.",
+          "distractorAnalysis": "Incorreta. Ambas são Capitais Regionais (nível B), com forte influência sobre dezenas de municípios vizinhos no interior da Bahia."
+        },
+        {
+          "letter": "D",
+          "text": "Salvador exerce a função de Metrópole na rede urbana brasileira, enquanto Feira de Santana, Vitória da Conquista e o arranjo Ilhéus-Itabuna atuam como Capitais Regionais no interior baiano.",
+          "distractorAnalysis": "Correta. Retrata com fidelidade a estruturação da rede urbana baiana segundo o REGIC do IBGE."
+        },
+        {
+          "letter": "E",
+          "text": "Na atualidade, não existem fluxos urbanos entre cidades baianas e municípios de estados vizinhos, como ocorre entre Juazeiro (BA) e Petrolina (PE).",
+          "distractorAnalysis": "Incorreta. A rede urbana brasileira integra arranjos interestaduais muito fortes, sendo o arranjo Petrolina (PE) – Juazeiro (BA) um dos exemplos clássicos do Nordeste."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "No REGIC/IBGE, Salvador classifica-se como Metrópole, e polos regionais como Feira de Santana, Vitória da Conquista e Ilhéus-Itabuna estruturam a rede interiorana como Capitais Regionais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-038",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 38,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao circular entre Salvador e municípios vizinhos como Lauro de Freitas e Simões Filho, ou entre Petrolina (PE) e Juazeiro (BA), percebe-se que a mancha urbana se tornou praticamente contínua, integrando fluxos cotidianos de trabalho, estudo e transporte entre cidades politicamente distintas. Na Geografia Urbana, esse fenômeno denomina-se:",
+      "objectiveExplanation": "Conurbação é o encontro físico e funcional das áreas urbanas de dois ou mais municípios vizinhos em razão de seu crescimento horizontal, formando uma malha urbana contínua.",
+      "deepExplanation": "A conurbação ocorre quando o crescimento espacial de duas ou mais cidades adjacentes faz com que seus limites urbanos se encontrem, apagando a separação rural visível na paisagem — embora os municípios mantenham suas autonomias político-administrativas (prefeituras e câmaras distintas). Na Bahia, o exemplo clássico é Salvador–Lauro de Freitas (e sua extensão na Região Metropolitana de Salvador, envolvendo Simões Filho, Camaçari, Dias d'Ávila, Candeias etc.), além da integração urbana Ilhéus–Itabuna e do eixo interestadual Juazeiro–Petrolina (separado pelo Rio São Francisco e conectado pela Ponte Presidente Dutra).",
+      "conceptualFoundation": "Conceitos da Geografia Urbana: conurbação, região metropolitana, megalópole e segregação socioespacial.",
+      "resolutionStrategy": "Lembre a palavra-chave: unificação física das manchas urbanas de cidades vizinhas = CONURBAÇÃO.",
+      "trapAnalysis": "A banca costuma trocar 'conurbação' por 'gentrificação' (enobrecimento/substituição social de moradores em um bairro) ou por 'megalópole' (integração em grande escala de duas ou mais regiões metropolitanas).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Gentrificação.",
+          "distractorAnalysis": "Incorreta. Gentrificação refere-se à valorização imobiliária e revitalização de bairros centrais/populares que acaba expulsando moradores de baixa renda."
+        },
+        {
+          "letter": "B",
+          "text": "Conurbação.",
+          "distractorAnalysis": "Correta. Define exatamente o encontro e a continuidade física da malha urbana entre municípios vizinhos (ex.: Salvador e Lauro de Freitas)."
+        },
+        {
+          "letter": "C",
+          "text": "Ruralização.",
+          "distractorAnalysis": "Incorreta. A integração contínua de manchas urbanas indica expansão urbana, não retorno ao modo de vida rural."
+        },
+        {
+          "letter": "D",
+          "text": "Megalópole.",
+          "distractorAnalysis": "Incorreta. Megalópole corresponde à integração funcional de múltiplas regiões metropolitanas em escala muito mais ampla (como a Megalópole BosWash nos EUA)."
+        },
+        {
+          "letter": "E",
+          "text": "Bacia sedimentar urbana.",
+          "distractorAnalysis": "Incorreta. Trata-se de um distrator que mistura conceito geológico (bacia sedimentar) com fenômeno socioespacial urbano."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O encontro físico e a integração funcional da mancha urbana de dois ou mais municípios vizinhos denominam-se conurbação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-039",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 39,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em áreas históricas e litorâneas de diversas capitais brasileiras — como ocorre em trechos de revitalização urbana do Rio de Janeiro, Recife e do Centro Histórico/Santo Antônio Além do Carmo em Salvador —, observa-se um processo de reforma de imóveis, atração de empreendimentos turísticos e gastronômicos e forte elevação dos aluguéis, levando à saída progressiva de antigos moradores de baixa renda. Esse fenômeno é denominado:",
+      "objectiveExplanation": "A gentrificação (ou enobrecimento urbano) consiste na transformação física e econômica de áreas degradadas ou populares mediante investimentos públicos/privados que elevam o custo de vida e substituem a população original de menor renda por grupos de maior poder aquisitivo.",
+      "deepExplanation": "O conceito de gentrificação (do inglês *gentrification*, associado à chegada de uma 'nova elite/classe média') é recorrente em concursos FCC/IBFC. Embora reformas urbanas possam recuperar patrimônio histórico, melhorar iluminação e estimular turismo, quando realizadas sem políticas de proteção habitacional e aluguel social provocam a especulação imobiliária, encarecem o IPTU/aluguéis e expulsam moradores tradicionais e pequenos comércios para periferias distantes — aprofundando a segregação socioespacial.",
+      "conceptualFoundation": "Geografia Urbana crítica: gentrificação, especulação imobiliária e direito à cidade.",
+      "resolutionStrategy": "Identifique a sequência clássica: reforma/revitalização de bairro popular → valorização imobiliária → aumento de aluguéis → expulsão dos antigos moradores = GENTRIFICAÇÃO.",
+      "trapAnalysis": "Não confunda gentrificação com favelização (que é ocupação informal precarizada) nem com metropolização (crescimento/polarização de metrópoles).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Favelização periférica.",
+          "distractorAnalysis": "Incorreta. A favelização refere-se ao adensamento de moradias precárias e informais; ela costuma ser consequência para onde os antigos moradores deslocados vão, não o processo de enobrecimento descrito."
+        },
+        {
+          "letter": "B",
+          "text": "Êxodo urbano.",
+          "distractorAnalysis": "Incorreta. Êxodo urbano seria o deslocamento massivo da população da cidade em direção ao campo."
+        },
+        {
+          "letter": "C",
+          "text": "Conurbação interestadual.",
+          "distractorAnalysis": "Incorreta. Conurbação é o encontro físico entre manchas urbanas de cidades vizinhas, sem relação específica com valorização e substituição de moradores em bairros históricos."
+        },
+        {
+          "letter": "D",
+          "text": "Desmetropolização demográfica.",
+          "distractorAnalysis": "Incorreta. Desmetropolização indica perda relativa de ritmo de crescimento das grandes metrópoles frente às cidades médias."
+        },
+        {
+          "letter": "E",
+          "text": "Gentrificação.",
+          "distractorAnalysis": "Correta. Descreve com precisão o enobrecimento urbano, o encarecimento imobiliário e a substituição progressiva da população tradicional de menor renda."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O processo de revitalização e valorização imobiliária de áreas históricas ou populares que resulta no afastamento dos antigos moradores de baixa renda chama-se gentrificação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-040",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01", "GEO-FIS-01"],
+      "questionNumber": 40,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em metrópoles costeiras brasileiras como Salvador, a combinação entre crescimento urbano acelerado, desigualdade socioeconômica e déficit habitacional histórico levou amplos contingentes populacionais a ocupar encostas íngremes e fundos de vale. Sob o ponto de vista da Geografia Urbana e Ambiental, esse quadro evidencia:",
+      "objectiveExplanation": "A ocupação desordenada de áreas de risco (encostas e fundos de vale) resulta da segregação socioespacial e da macrocefalia urbana, potencializando deslizamentos de massa e alagamentos durante períodos de chuvas intensas.",
+      "deepExplanation": "A urbanização excludente brasileira empurra a população de menor renda para os espaços ambientalmente mais vulneráveis e menos dotados de infraestrutura urbana (áreas de preservação permanente, fundos de vale sujeitos a cheias e encostas de elevada declividade sujeitas a deslizamentos). Em Salvador — cidade caracterizada por relevo acidentado de tabuleiros, colinas e vales profundos —, esse risco torna-se crítico no outono-inverno (pico de chuvas atlânticas), quando a saturação do solo aliada ao corte irregular dos taludes, ao descarte inadequado de lixo e à ausência de drenagem pode desencadear movimentos de massa (escorregamentos).",
+      "conceptualFoundation": "Segregação socioespacial, macrocefalia urbana e vulnerabilidade socioambiental em cidades brasileiras.",
+      "resolutionStrategy": "Vincule a causa social (segregação socioespacial / déficit habitacional) ao efeito físico-ambiental (instabilidade de encostas e inundações em episódios de chuva intensa).",
+      "trapAnalysis": "A banca costuma culpar exclusivamente os 'eventos climáticos raros' ou a 'escolha cultural' dos moradores, omitindo o papel estrutural da especulação imobiliária e da falta de habitação digna.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Um processo de planejamento urbano preventivo que prioriza áreas íngremes para habitação de baixo custo devido à maior segurança geotécnica dos taludes.",
+          "distractorAnalysis": "Incorreta. Encostas íngremes apresentam maior risco geotécnico (deslizamentos), especialmente quando ocupadas sem drenagem e contenção adequadas."
+        },
+        {
+          "letter": "B",
+          "text": "A erradicação da segregação socioespacial, uma vez que ricos e pobres ocupam de forma homogênea as mesmas áreas de risco e a orla valorizada.",
+          "distractorAnalysis": "Incorreta. O quadro expressa o aprofundamento (e não a erradicação) da segregação socioespacial, com forte concentração de infraestrutura e renda em bairros nobres."
+        },
+        {
+          "letter": "C",
+          "text": "A manifestação da segregação socioespacial aliada à vulnerabilidade socioambiental, agravando riscos de deslizamentos e inundações durante períodos chuvosos.",
+          "distractorAnalysis": "Correta. Integra corretamente a dimensão socioeconômica (exclusão do mercado formal de moradia) à dimensão físico-ambiental (riscos em encostas e vales)."
+        },
+        {
+          "letter": "D",
+          "text": "Um fenômeno exclusivamente natural provocado por terremotos de alta magnitude na falha geológica de Salvador durante a primavera.",
+          "distractorAnalysis": "Incorreta. Não há terremotos de alta magnitude em Salvador; os desastres de encosta associam-se a chuvas intensas e ocupação sem infraestrutura."
+        },
+        {
+          "letter": "E",
+          "text": "A completa impermeabilização natural dos solos das encostas da Caatinga, impedindo a infiltração de água da chuva.",
+          "distractorAnalysis": "Incorreta. Salvador situa-se no domínio da Mata Atlântica/tropical úmido (não da Caatinga), e a impermeabilização decorre sobretudo da urbanização antrópica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A ocupação precária de encostas e fundos de vale em Salvador traduz a articulação entre segregação socioespacial (déficit habitacional) e vulnerabilidade socioambiental frente às chuvas intensas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-041",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 41,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nas últimas décadas, o Brasil — e também a Bahia — passou por um movimento de relativa desconcentração econômica e urbana, conhecido como 'interiorização do desenvolvimento' ou crescimento das cidades médias. Na Bahia, municípios como Feira de Santana, Vitória da Conquista, Barreiras e Luís Eduardo Magalhães exemplificam esse papel porque:",
+      "objectiveExplanation": "Cidades médias interioranas vêm crescendo em ritmo proporcionalmente elevado ao atrair universidades, hospitais, comércio regional, logística rodoviária, agroindústrias e unidades fabris, reduzindo parte da dependência exclusiva em relação à capital.",
+      "deepExplanation": "A partir do final do século XX, o aumento dos custos nas grandes metrópoles (deseconomias de aglomeração: trânsito, aluguéis caros, violência, saturação de infraestrutura e salários mais elevados) incentivou empresas a se deslocarem para cidades médias bem conectadas logisticamente — fenômeno conhecido como desconcentração industrial/econômica ou desmetropolização relativa. Na Bahia, enquanto a capital Salvador registrou queda populacional absoluta no Censo 2022, polos do interior como Luís Eduardo Magalhães (expansão acelerada pelo agronegócio do Matopiba), Barreiras, Vitória da Conquista e Feira de Santana consolidaram funções regionais de serviços, indústria, comércio e logística.",
+      "conceptualFoundation": "Desconcentração espacial e crescimento das cidades médias brasileiras e baianas (IBGE — Censo 2022).",
+      "resolutionStrategy": "Relacione o dinamismo das cidades médias a dois fatores: deseconomias de aglomeração nas metrópoles + oferta de logística, serviços regionais e incentivos no interior.",
+      "trapAnalysis": "A banca costuma afirmar que 'todas as metrópoles continuam crescendo mais rápido que as cidades médias' ou que o interior baiano permanece puramente agrário de subsistência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Consolidam polos regionais de comércio, logística, ensino superior, saúde e indústria/agronegócio, atraindo investimentos e absorvendo parte dos fluxos populacionais.",
+          "distractorAnalysis": "Correta. Explica com exatidão o protagonismo econômico e demográfico recente das cidades médias baianas."
+        },
+        {
+          "letter": "B",
+          "text": "Apresentaram perda demográfica drástica e encerramento de suas atividades comerciais em razão do avanço exclusivo da mineração de carvão no litoral.",
+          "distractorAnalysis": "Incorreta. Não há mineração de carvão relevante no litoral baiano, e cidades como Luís Eduardo Magalhães, Vitória da Conquista e Feira de Santana destacaram-se pelo dinamismo econômico."
+        },
+        {
+          "letter": "C",
+          "text": "Dependem exclusivamente da pesca artesanal na Baía de Todos-os-Santos para sustentar seu Produto Interno Bruto.",
+          "distractorAnalysis": "Incorreta. Todos os municípios citados situam-se no interior da Bahia, sem contato direto com a Baía de Todos-os-Santos."
+        },
+        {
+          "letter": "D",
+          "text": "Foram esvaziadas pela política estadual de proibição de universidades e hospitais fora da Região Metropolitana de Salvador.",
+          "distractorAnalysis": "Incorreta. Ocorreu justamente o movimento inverso: interiorização do ensino superior público e privado (UNEB, UEFS, UESB, UFOB etc.) e regionalização de serviços de saúde."
+        },
+        {
+          "letter": "E",
+          "text": "Constituem áreas isoladas sem nenhuma ligação rodoviária com o restante da Bahia ou com a Região Centro-Sul do Brasil.",
+          "distractorAnalysis": "Incorreta. Feira de Santana e Vitória da Conquista estão em eixos vitais (como BR-116, BR-101/BR-324), e Barreiras/LEM conectam-se pela BR-242 e BR-020."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "As cidades médias baianas consolidam-se como polos regionais de serviços, logística, agroindústria e ensino, refletindo o processo recente de desconcentração urbana e econômica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-042",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 42,
+      "questionType": "demografia_teorica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A teoria da transição demográfica descreve a passagem de uma população com altas taxas de natalidade e mortalidade para um estágio de baixas taxas em ambos os indicadores. No caso brasileiro atual, essa transição caracteriza-se principalmente pela:",
+      "objectiveExplanation": "O Brasil concluiu a fase de queda acentuada da mortalidade há décadas e hoje vive a queda sustentada da taxa de fecundidade para patamares abaixo do nível de reposição (2,1 filhos por mulher), acelerando o envelhecimento populacional.",
+      "deepExplanation": "A transição demográfica no Brasil foi muito mais veloz que nos países europeus. Entre 1940 e 1960, a mortalidade caiu fortemente (vacinas, antibióticos, saneamento básico), enquanto a natalidade seguia alta — gerando o auge do crescimento vegetativo (explosão demográfica relativa). A partir do final da década de 1960 e aceleradamente nos anos 1980–2000, a taxa de fecundidade despencou (de mais de 6 filhos por mulher em 1960 para cerca de 1,5–1,6 segundo projeções recentes pós-Censo 2022), abaixo da taxa de reposição (2,1). Os principais fatores foram: urbanização (aumento do custo de criação dos filhos), entrada da mulher no mercado de trabalho, maior escolaridade feminina e acesso a métodos contraceptivos. Resultado: desaceleração do crescimento populacional e rápido envelhecimento.",
+      "conceptualFoundation": "Teoria da Transição Demográfica aplicada ao Brasil (IBGE — Projeções da População e Censo 2022).",
+      "resolutionStrategy": "Identifique o padrão atual do Brasil: natalidade/fecundidade MUITO baixa (abaixo de 2,1) + mortalidade baixa + expectativa de vida maior = envelhecimento acelerado.",
+      "trapAnalysis": "Não confunda taxa de natalidade com taxa de fecundidade, nem diga que o Brasil continua vivendo 'explosão demográfica' com mais de 4 filhos por mulher.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Elevação contínua da taxa de fecundidade para valores superiores a 5 filhos por mulher devido à rápida ruralização do país.",
+          "distractorAnalysis": "Incorreta. A fecundidade brasileira caiu drasticamente para níveis abaixo de 2 filhos por mulher em um país majoritariamente urbano."
+        },
+        {
+          "letter": "B",
+          "text": "Aumento explosivo da mortalidade infantil e redução acentuada da expectativa de vida ao nascer em todas as regiões.",
+          "distractorAnalysis": "Incorreta. A tendência histórica de longo prazo no Brasil foi de queda da mortalidade infantil e aumento expressivo da esperança de vida."
+        },
+        {
+          "letter": "C",
+          "text": "Estagnação total do envelhecimento populacional, mantendo a base da pirâmide etária mais larga que em 1960.",
+          "distractorAnalysis": "Incorreta. A base da pirâmide etária brasileira vem se estreitando continuamente, enquanto o topo (idosos) se alarga de forma acelerada."
+        },
+        {
+          "letter": "D",
+          "text": "Queda acentuada da taxa de fecundidade abaixo do nível de reposição (2,1 filhos por mulher), associada à urbanização, escolarização feminina e acesso a métodos contraceptivos.",
+          "distractorAnalysis": "Correta. Sintetiza fielmente o estágio avançado da transição demográfica brasileira e seus principais fatores socioeconômicos."
+        },
+        {
+          "letter": "E",
+          "text": "Manutenção de um crescimento vegetativo recorde superior a 4% ao ano impulsionado pelas elevadas taxas de natalidade nas metrópoles.",
+          "distractorAnalysis": "Incorreta. Segundo o Censo 2022, a taxa média geométrica de crescimento anual do Brasil caiu para cerca de 0,52% ao ano (entre 2010 e 2022), a menor da série histórica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A transição demográfica brasileira atual é marcada por fecundidade abaixo da reposição (2,1 filhos por mulher), urbanização, maior inserção e escolaridade feminina e envelhecimento acelerado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-043",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 43,
+      "questionType": "demografia_teorica",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante a transição demográfica, um país atravessa temporariamente uma configuração etária conhecida como 'bônus demográfico' (ou janela de oportunidade demográfica). Assinale a alternativa que descreve corretamente esse conceito e seus desafios para o Brasil contemporâneo.",
+      "objectiveExplanation": "O bônus demográfico ocorre quando a parcela da População em Idade Ativa (adultos de 15 a 64 anos) cresce proporcionalmente mais que a população dependente (crianças e idosos), reduzindo a razão de dependência — fase que exige investimentos em educação e empregos produtivos antes do rápido envelhecimento.",
+      "deepExplanation": "O bônus demográfico não garante riqueza automaticamente; é apenas uma janela temporal favorável. Ele se instala porque a queda da natalidade reduz o número de crianças (dependentes jovens) antes que o número de idosos (dependentes idosos) se torne muito grande. Assim, há proporcionalmente mais pessoas em idade potencialmente produtiva sustentando menos dependentes. Contudo, para aproveitar essa oportunidade (como fizeram países do Leste Asiático), é indispensável qualificar a força de trabalho (educação/ciência/tecnologia) e gerar empregos formais de qualidade. No Brasil, essa janela já se encontra em fase final/encerramento nesta década, impondo urgência em políticas de produtividade, previdência e saúde do idoso.",
+      "conceptualFoundation": "Demografia econômica: bônus demográfico, razão de dependência e envelhecimento populacional.",
+      "resolutionStrategy": "Foque na razão de dependência: bônus demográfico = MAIOR proporção de adultos em idade ativa / MENOR proporção de crianças + idosos.",
+      "trapAnalysis": "A banca costuma definir o bônus demográfico como 'pagamento estatal mensal aos idosos' ou como 'momento em que há mais idosos do que adultos jovens'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É um programa governamental permanente de transferência de renda destinado exclusivamente a famílias com mais de quatro filhos.",
+          "distractorAnalysis": "Incorreta. Bônus demográfico é um conceito estatístico-estrutural da pirâmide etária, não um programa assistencial de transferência de renda."
+        },
+        {
+          "letter": "B",
+          "text": "É o período temporário em que a proporção da população em idade ativa (adultos) supera proporcionalmente os dependentes (crianças e idosos), exigindo investimentos em educação e emprego.",
+          "distractorAnalysis": "Correta. Define com precisão a janela demográfica favorável e ressalta a necessidade de aproveitamento econômico antes do envelhecimento acelerado."
+        },
+        {
+          "letter": "C",
+          "text": "Ocorre exclusivamente quando o número de idosos acima de 65 anos ultrapassa 50% de toda a população nacional.",
+          "distractorAnalysis": "Incorreta. Quando a proporção de idosos cresce fortemente, a razão de dependência volta a subir, marcando o fim (e não a ocorrência) do bônus demográfico."
+        },
+        {
+          "letter": "D",
+          "text": "Garante automaticamente o desenvolvimento econômico e o equilíbrio da previdência, independentemente do nível de escolaridade ou de desemprego.",
+          "distractorAnalysis": "Incorreta. Sem qualificação profissional e geração de empregos formais, a janela demográfica pode ser desperdiçada."
+        },
+        {
+          "letter": "E",
+          "text": "É uma característica eterna da demografia brasileira, pois o índice de envelhecimento permanece congelado desde 1980.",
+          "distractorAnalysis": "Incorreta. O bônus é sempre temporário; com o aumento da proporção de idosos, o Brasil caminha rapidamente para uma razão de dependência mais alta."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O bônus demográfico representa a redução temporária da razão de dependência, quando predomina a população em idade ativa, demandando políticas de educação, produtividade e geração de empregos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-044",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 44,
+      "questionType": "analise_dados_censitarios",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Os resultados do Censo Demográfico de 2022 divulgados pelo IBGE trouxeram atualizações essenciais sobre a dinâmica populacional do Brasil e da Bahia. Assinale a alternativa que apresenta corretamente uma constatação oficial desse levantamento.",
+      "objectiveExplanation": "No Censo 2022, o Brasil somou cerca de 203,1 milhões de habitantes (com menor ritmo médio anual de crescimento da história, 0,52% a.a.) e a Bahia confirmou-se como o 4º estado mais populoso do país e o mais populoso do Nordeste, com cerca de 14,1 milhões de habitantes.",
+      "deepExplanation": "O Censo IBGE 2022 revelou um Brasil com aproximadamente 203,08 milhões de habitantes — abaixo das projeções anteriores — confirmando a desaceleração acentuada do crescimento populacional (0,52% ao ano entre 2010 e 2022). Regionalmente, o Centro-Oeste foi a região que mais cresceu percentualmente (1,2% a.a.), enquanto o Nordeste manteve o segundo maior contingente regional (~54,6 milhões). A Bahia registrou cerca de 14,14 milhões de habitantes, permanecendo como o 4º estado mais populoso do Brasil (atrás de SP, MG e RJ) e o 1º do Nordeste. Já o município de Salvador recuou de ~2,67 milhões (2010) para ~2,41 milhões (2022), reforçando debates sobre urbanização, fecundidade e migração para municípios vizinhos da RMS.",
+      "conceptualFoundation": "IBGE — Censo Demográfico 2022: primeiros resultados de população (Brasil, Nordeste e Bahia).",
+      "resolutionStrategy": "Relembre os números-chave do Censo 2022: Brasil ~203 milhões; ritmo recorde baixo (0,52% a.a.); Bahia ~14,1 milhões (4º do BR / 1º do NE); Salvador ~2,4 milhões.",
+      "trapAnalysis": "A banca costuma colocar a Bahia como '2º estado mais populoso do Brasil' (errado, é o 4º) ou dizer que a população de Salvador explodiu acima de 4 milhões no Censo 2022.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Brasil ultrapassou 240 milhões de habitantes, registrando a maior taxa de crescimento populacional desde 1950.",
+          "distractorAnalysis": "Incorreta. A população brasileira registrada foi de cerca de 203,1 milhões de habitantes, com a menor taxa média de crescimento anual da série histórica (0,52% a.a.)."
+        },
+        {
+          "letter": "B",
+          "text": "A Região Nordeste ultrapassou o Sudeste em população total, tornando-se a macrorregião mais populosa e industrializada do Brasil.",
+          "distractorAnalysis": "Incorreta. O Sudeste permanece com folga a macrorregião mais populosa (~84,8 milhões) e mais industrializada do país."
+        },
+        {
+          "letter": "C",
+          "text": "A Região Sul registrou a maior taxa percentual de crescimento anual entre 2010 e 2022, superando o Centro-Oeste.",
+          "distractorAnalysis": "Incorreta. A região com maior taxa percentual média anual de crescimento entre 2010 e 2022 foi o Centro-Oeste (~1,2% a.a.), impulsionado pela fronteira agropecuária."
+        },
+        {
+          "letter": "D",
+          "text": "Salvador tornou-se o segundo município mais populoso do Brasil no Censo 2022, ultrapassando o Rio de Janeiro e Brasília.",
+          "distractorAnalysis": "Incorreta. Salvador registrou cerca de 2,41 milhões de habitantes (recuo em relação a 2010), ficando atrás de São Paulo, Rio de Janeiro, Brasília e Fortaleza."
+        },
+        {
+          "letter": "E",
+          "text": "O Brasil alcançou cerca de 203,1 milhões de habitantes com desaceleração do crescimento, e a Bahia manteve-se como o 4º estado mais populoso do país (1º do Nordeste), com cerca de 14,1 milhões.",
+          "distractorAnalysis": "Correta. Apresenta com precisão os principais dados demográficos oficiais divulgados pelo IBGE no Censo 2022."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme o Censo 2022 do IBGE, o Brasil somou cerca de 203,1 milhões de habitantes (crescimento anual de 0,52%) e a Bahia manteve-se em 4º lugar nacional (~14,14 milhões)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-045",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 45,
+      "questionType": "interpretacao_demografica",
+      "commandType": "inference",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao comparar graficamente a pirâmide etária brasileira de 1980 com a do Censo de 2022, um geógrafo constata clara mudança geométrica: a base ficou proporcionalmente muito mais estreita, enquanto o corpo (adultos) e o topo (idosos) se tornaram sensivelmente mais largos. A leitura correta dessa transformação indica:",
+      "objectiveExplanation": "O estreitamento da base reflete a redução da taxa de fecundidade/natalidade, e o alargamento do corpo e do topo expressa o envelhecimento populacional e o aumento da esperança de vida ao nascer.",
+      "deepExplanation": "A pirâmide etária é um gráfico de barras duplas (homens à esquerda, mulheres à direita) agrupadas por faixas de idade da base (crianças) ao topo (idosos). Em países jovens de alta natalidade e baixa expectativa de vida (como o Brasil de 1950–1980), a pirâmide tem formato clássico triangular (base larga, topo fino). Em 2022, o Brasil apresenta perfil de transição avançada: base estreitada (menos nascimentos), meio bojudo (ainda com grande população adulta) e topo alargado (mais idosos, sobretudo mulheres devido à sobremortalidade masculina em faixas jovens e adultas). Isso gera impactos diretos em políticas públicas: menor demanda relativa por creches no longo prazo e crescente pressão por saúde geriátrica, assistência e previdência.",
+      "conceptualFoundation": "Interpretação de pirâmides etárias: base (natalidade), corpo (PEA/PIA) e topo (longevidade/expectativa de vida).",
+      "resolutionStrategy": "Decodifique cada parte do gráfico: base estreita = menos nascimentos; topo largo = maior longevidade/mais idosos.",
+      "trapAnalysis": "A banca costuma trocar o significado da base (associando-a a 'idosos') pelo do topo (associando-o a 'crianças'), ou concluir que o topo largo significa 'aumento da mortalidade geral'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aumento expressivo da taxa de natalidade e queda brusca da longevidade da população idosa.",
+          "distractorAnalysis": "Incorreta. Base estreita indica redução (não aumento) da natalidade, e topo largo indica maior (não menor) longevidade."
+        },
+        {
+          "letter": "B",
+          "text": "Retorno do Brasil ao padrão demográfico de países em estágio pré-transicional, típico do século XIX.",
+          "distractorAnalysis": "Incorreta. O estágio pré-transicional apresenta base muito larga e topo extremamente afilado, exatamente o oposto do padrão de 2022."
+        },
+        {
+          "letter": "C",
+          "text": "Redução da fecundidade (menor número de nascimentos) e ampliação da esperança de vida ao nascer, elevando demandas futuras de previdência e saúde do idoso.",
+          "distractorAnalysis": "Correta. Interpreta com rigor as duas mudanças geométricas da pirâmide etária brasileira e suas repercussões em políticas públicas."
+        },
+        {
+          "letter": "D",
+          "text": "Aumento súbito da mortalidade infantil e desaparecimento da população feminina acima dos 60 anos.",
+          "distractorAnalysis": "Incorreta. Na faixa de idosos (topo da pirâmide), o contingente feminino é inclusive superior ao masculino no Brasil."
+        },
+        {
+          "letter": "E",
+          "text": "Estagnação do envelhecimento populacional e necessidade prioritária de triplicar maternidades públicas frente ao crescimento do número de bebês.",
+          "distractorAnalysis": "Incorreta. O número anual de nascimentos vem recuando no Brasil, de modo que a pressão estrutural maior desloca-se para o segmento idoso."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O estreitamento da base traduz queda da fecundidade, e o alargamento do corpo e do topo reflete maior longevidade e acelerado envelhecimento populacional."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-046",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 46,
+      "questionType": "analise_historica_espacial",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre as décadas de 1950 e 1980, milhões de brasileiros — muitos vindos do interior da Bahia e de outros estados nordestinos — deslocaram-se em direção às metrópoles do Sudeste (especialmente São Paulo e Rio de Janeiro) e à construção de Brasília. Esse grande fluxo histórico interno envolveu principalmente:",
+      "objectiveExplanation": "Os fluxos migratórios da segunda metade do século XX foram impulsionados pela forte concentração industrial e construção civil no Sudeste/Centro-Oeste (Brasília), somada ao êxodo rural decorrente de secas, pobreza e modernização desigual no Nordeste.",
+      "deepExplanation": "O período 1950–1980 representou o auge das migrações inter-regionais do Nordeste e de Minas Gerais rumo ao Sudeste (São Paulo e Rio de Janeiro, especialmente para a indústria e a construção civil) e ao Centro-Oeste (construção de Brasília a partir de 1956, com forte participação dos chamados 'candangos'). Na década de 1970, também se intensificaram os fluxos em direção à fronteira agrícola no Centro-Oeste e na Amazônia (projetos de colonização e mineração). No Nordeste, a concentração de terras, a falta de políticas estruturantes de convivência com o semiárido e as secas severas atuavam como fortes fatores de repulsão.",
+      "conceptualFoundation": "Migrações internas brasileiras (1950–1980): fluxos inter-regionais Nordeste–Sudeste e fronteiras de ocupação.",
+      "resolutionStrategy": "Identifique o eixo histórico predominante do período 1950–1980: Nordeste → Sudeste (indústria/construção) e Brasília/Centro-Oeste.",
+      "trapAnalysis": "A banca costuma inverter a direção cronológica, situando o auge da 'migração de retorno' na década de 1950 (quando, na verdade, ela ganhou força a partir de 1990/2000).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fatores de repulsão no campo e no semiárido aliados à forte atração exercida pela industrialização do Sudeste e pelas obras de construção de Brasília.",
+          "distractorAnalysis": "Correta. Resume os vetores socioeconômicos responsáveis pela maior onda de migração interna da história republicana brasileira."
+        },
+        {
+          "letter": "B",
+          "text": "A migração de retorno predominante do Sudeste para o sertão baiano em virtude do esvaziamento industrial de São Paulo em 1960.",
+          "distractorAnalysis": "Incorreta. Entre 1950 e 1980 São Paulo vivia auge de crescimento industrial e atração de migrantes; o fluxo de retorno ganhou destaque apenas a partir da década de 1990."
+        },
+        {
+          "letter": "C",
+          "text": "A proibição estatal de deslocamento interno para São Paulo, desviando todo o êxodo rural baiano para o Pampa gaúcho.",
+          "distractorAnalysis": "Incorreta. Não houve tal proibição nem migração maciça de baianos para o Pampa gaúcho naquele período."
+        },
+        {
+          "letter": "D",
+          "text": "A busca por empregos na agricultura irrigada de soja do Matopiba, já consolidada na Bahia em meados da década de 1950.",
+          "distractorAnalysis": "Incorreta. A expansão da soja no Oeste baiano e o conceito Matopiba consolidaram-se muito depois (a partir das décadas de 1980–2000)."
+        },
+        {
+          "letter": "E",
+          "text": "Um movimento puramente sazonal (transumância), no qual todos os migrantes retornavam semanalmente para suas propriedades no Nordeste.",
+          "distractorAnalysis": "Incorreta. Tratou-se majoritariamente de migração definitiva ou de longa duração (mudança de residência), e não de retorno semanal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "No período 1950–1980, os grandes fluxos migratórios internos saíram sobretudo do Nordeste em direção ao Sudeste industrializado e às frentes de obras/ocupação como Brasília."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-047",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 47,
+      "questionType": "analise_contemporanea",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A partir do final da década de 1990 e ao longo dos anos 2000, pesquisadores e dados do IBGE passaram a registrar uma alteração significativa nos fluxos migratórios inter-regionais brasileiros: a intensificação da chamada 'migração de retorno' em direção ao Nordeste e a estados como a Bahia. Entre as causas principais desse fenômeno destaca-se:",
+      "objectiveExplanation": "A migração de retorno ao Nordeste decorre tanto das deseconomias e custo de vida/violência das metrópoles do Sudeste (fator de repulsão) quanto da desconcentração industrial, expansão de serviços, agropecuária moderna e programas sociais/investimentos no Nordeste (fator de atração).",
+      "deepExplanation": "A migração de retorno ocorre quando indivíduos que haviam migrado para outra região (sobretudo Sudeste) retornam ao seu estado ou região de origem. No caso da Bahia e do Nordeste, esse fenômeno reduziu sensivelmente a perda líquida populacional histórica. Do lado da repulsão nos grandes polos do Sudeste, atuaram a reestruturação produtiva (desemprego estrutural, automação), o elevado custo de vida e a saturação urbana. Do lado da atração nordestina, destacaram-se incentivos fiscais para indústrias, obras de infraestrutura, crescimento do turismo, energias renováveis (eólica/solar), polos do agronegócio (Oeste baiano e Juazeiro/Petrolina), ampliação do ensino superior e políticas sociais que fortaleceram a renda local.",
+      "conceptualFoundation": "Migrações internas contemporâneas no Brasil: migração de retorno e desconcentração econômica (IBGE / PNAD).",
+      "resolutionStrategy": "Identifique o duplo fator que inverte parcialmente o fluxo antigo: dificuldades/saturação no Sudeste + novas oportunidades econômicas e sociais no Nordeste/Bahia.",
+      "trapAnalysis": "A banca costuma exagerar afirmando que 'a migração de retorno acabou completamente com todas as desigualdades regionais' ou atribuí-la à 'falência total da economia de São Paulo'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O encerramento definitivo de todas as atividades industriais e financeiras do estado de São Paulo a partir de 1995.",
+          "distractorAnalysis": "Incorreta. São Paulo continua concentrando o maior PIB industrial e financeiro do Brasil; houve desconcentração relativa, não encerramento."
+        },
+        {
+          "letter": "B",
+          "text": "A obrigatoriedade legal de que migrantes nordestinos retornem às suas cidades natais após completar cinco anos fora da região.",
+          "distractorAnalysis": "Incorreta. A Constituição Federal garante plena liberdade de locomoção e residência no território nacional."
+        },
+        {
+          "letter": "C",
+          "text": "O desaparecimento completo do clima semiárido baiano após a inauguração da Transposição do Rio São Francisco em 1998.",
+          "distractorAnalysis": "Incorreta. O clima semiárido não desaparece por obras hídricas, a Transposição não foi inaugurada em 1998 e a Bahia não recebe seus canais principais."
+        },
+        {
+          "letter": "D",
+          "text": "A combinação entre saturação/custo de vida e desemprego estrutural nas metrópoles do Sudeste e a expansão de investimentos, serviços, comércio e agroindústrias no Nordeste.",
+          "distractorAnalysis": "Correta. Aponta de forma equilibrada e realista tanto os fatores de retração nos antigos polos quanto os novos atrativos econômicos e sociais no Nordeste e na Bahia."
+        },
+        {
+          "letter": "E",
+          "text": "A substituição da energia eólica e solar na Bahia por grandes minas de carvão mineral abertas em Salvador.",
+          "distractorAnalysis": "Incorreta. A Bahia destaca-se justamente pelo avanço das energias renováveis (eólica e solar), e não por minas de carvão em Salvador."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A migração de retorno ao Nordeste resulta da saturação e alto custo de vida no Sudeste combinados com desconcentração industrial, expansão de serviços, agronegócio e políticas sociais na região de origem."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-048",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 48,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 90,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Milhares de trabalhadores e estudantes residem em Lauro de Freitas, Camaçari ou Simões Filho e deslocam-se diariamente para Salvador (e vice-versa) a fim de trabalhar ou estudar, retornando às suas residências ao final do dia. Do mesmo modo, fluxo cotidiano semelhante ocorre entre Juazeiro (BA) e Petrolina (PE). Esse tipo de deslocamento denomina-se:",
+      "objectiveExplanation": "A migração pendular (ou movimento pendular) consiste no deslocamento diário da população entre municípios vizinhos (em geral entre a moradia e o local de trabalho/estudo) sem mudança definitiva de residência.",
+      "deepExplanation": "A tipologia das migrações considera o tempo e a natureza do deslocamento: (1) migração pendular — deslocamento diário de ida e volta casa–trabalho/escola entre municípios (muito comum em regiões metropolitanas como a RMS e em arranjos urbanos conurbados como Juazeiro–Petrolina ou Ilhéus–Itabuna), gerando fortes demandas por transporte metropolitano e infraestrutura viária; (2) migração sazonal ou transumância — deslocamento temporário vinculado a estações do ano, colheitas agrícolas ou estiagens; (3) migração definitiva — mudança permanente de domicílio.",
+      "conceptualFoundation": "Tipologia dos movimentos populacionais: migração pendular, sazonal (transumância), êxodo rural e retorno.",
+      "resolutionStrategy": "Identifique a frequência temporal: deslocamento DIÁRIO de ida e volta (como o pêndulo de um relógio) = migração/movimento pendular.",
+      "trapAnalysis": "A banca costuma trocar 'pendular' (diário) por 'sazonal/transumância' (estações/safras) ou 'diáspora' (dispersão forçada ou em massa para outros países).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Transumância climática.",
+          "distractorAnalysis": "Incorreta. Transumância (ou migração sazonal) é um deslocamento temporário ligado a estações do ano ou ciclos de colheita/estiagem, não um trajeto diário."
+        },
+        {
+          "letter": "B",
+          "text": "Migração (ou movimento) pendular.",
+          "distractorAnalysis": "Correta. Expressa com precisão o deslocamento cotidiano casa–trabalho/estudo entre municípios vizinhos."
+        },
+        {
+          "letter": "C",
+          "text": "Diáspora metropolitana.",
+          "distractorAnalysis": "Incorreta. Diáspora refere-se à dispersão de um povo ou grupo étnico para fora de sua terra natal, normalmente em escala internacional e de longo prazo."
+        },
+        {
+          "letter": "D",
+          "text": "Êxodo rural definitivo.",
+          "distractorAnalysis": "Incorreta. Êxodo rural é a saída definitiva do campo para a cidade; no enunciado não há mudança de residência nem origem rural obrigatória."
+        },
+        {
+          "letter": "E",
+          "text": "Refúgio humanitário.",
+          "distractorAnalysis": "Incorreta. Refúgio diz respeito a deslocamento forçado por perseguição, guerra ou grave violação de direitos humanos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O deslocamento diário entre municípios distintos para trabalho ou estudo, com retorno cotidiano à residência de origem, define o movimento (ou migração) pendular."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-049",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 49,
+      "questionType": "caso_hipotetico",
+      "commandType": "association",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere três situações hipotéticas envolvendo trabalhadores brasileiros:\nI. Um trabalhador deixa sua propriedade rural no sertão e transfere-se permanentemente com a família para trabalhar no comércio da capital.\nII. Um grupo de cortadores de cana ou colhedores de café desloca-se durante quatro meses do ano para trabalhar na safra em outro estado, retornando ao lar após a colheita.\nIII. Uma jovem é forçada a abandonar seu país de origem devido a perseguição política armada, buscando proteção internacional no Brasil.\nAs situações I, II e III correspondem, respectivamente, a:",
+      "objectiveExplanation": "Situação I: êxodo rural (mudança definitiva campo → cidade). Situação II: migração sazonal/temporária (ciclo de safra). Situação III: refúgio/migração forçada (perseguição armada/política).",
+      "deepExplanation": "A diferenciação entre modalidades migratórias é recorrente em provas de concursos policiais. O êxodo rural (I) refere-se à saída permanente do meio rural para o urbano. A migração sazonal ou transumância (II) ocorre em ciclos periódicos ligados a safras agrícolas (como cana, café, laranja, frutas irrigadas) ou a estações climáticas/secas, com retorno previsto. O refúgio (III) é regido pela Convenção de 1951 da ONU e pela Lei brasileira nº 9.474/1997, aplicando-se a pessoas que sofrem fundado temor de perseguição (por raça, religião, nacionalidade, grupo social, opinião política) ou grave e generalizada violação de direitos humanos.",
+      "conceptualFoundation": "Tipologia migratória e Lei do Refúgio no Brasil (Lei nº 9.474/1997).",
+      "resolutionStrategy": "Classifique cada item individualmente (I = campo→cidade definitivo; II = 4 meses de safra e volta; III = fuga de perseguição armada) e cruze com as opções.",
+      "trapAnalysis": "O erro mais frequente é confundir 'migrante econômico voluntário' com 'refugiado' ou confundir 'sazonal' com 'pendular'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Migração pendular, emigração definitiva e turismo sazonal.",
+          "distractorAnalysis": "Incorreta. Nenhuma das três classificações corresponde às situações descritas."
+        },
+        {
+          "letter": "B",
+          "text": "Transumância, êxodo urbano e migração de retorno.",
+          "distractorAnalysis": "Incorreta. Inverte o êxodo rural com urbano e omite a condição jurídica de refúgio no item III."
+        },
+        {
+          "letter": "C",
+          "text": "Migração de retorno, migração pendular e nomadismo pastoril.",
+          "distractorAnalysis": "Incorreta. Não há retorno ao local de origem no item I, deslocamento diário no II nem nomadismo pastoril no III."
+        },
+        {
+          "letter": "D",
+          "text": "Êxodo rural, migração definitiva e imigração econômica voluntária.",
+          "distractorAnalysis": "Incorreta. O item II é temporário (não definitivo) e o item III descreve perseguição armada (refúgio forçado, não escolha voluntária)."
+        },
+        {
+          "letter": "E",
+          "text": "Êxodo rural, migração sazonal (temporária) e refúgio (migração forçada).",
+          "distractorAnalysis": "Correta. Classifica com precisão as três modalidades migratórias descritas no enunciado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "I representa êxodo rural definitivo; II exemplifica migração sazonal ligada à safra; e III configura refúgio decorrente de perseguição política."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-050",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 50,
+      "questionType": "analise_contemporanea",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nas últimas décadas, o perfil migratório internacional do Brasil tornou-se mais complexo: além de manter uma expressiva comunidade de brasileiros vivendo no exterior (especialmente nos Estados Unidos, Portugal e outros países europeus), o país passou a receber novos fluxos de imigrantes e solicitantes de refúgio provenientes sobretudo do Sul Global (como Venezuela, Haiti, Bolívia, Colômbia e países africanos). Esse cenário demonstra que o Brasil:",
+      "objectiveExplanation": "Na atualidade, o Brasil atua simultaneamente como país de emigração (saída de brasileiros em busca de oportunidades no exterior) e como destino de imigração regional e humanitária (especialmente de países vizinhos e do Sul Global).",
+      "deepExplanation": "Historicamente receptor de imigrantes europeus, asiáticos e africanos trazidos à força pelo tráfico negreiro (séculos XVI–XX), o Brasil passou na década de 1980 ('década perdida') a ser também forte país de emigração (saída de brasileiros para EUA, Europa e Japão/dekasseguis). A partir de 2010, consolidaram-se fluxos de imigração latino-americana e caribenha — com destaque para haitianos (após o terremoto de 2010) e venezuelanos (crise econômica e humanitária recente, com interiorização via Operação Acolhida a partir de Roraima). Ressalte-se que a Lei de Migração brasileira (Lei nº 13.445/2017) trata o migrante sob a ótica dos direitos humanos, repudiando a xenofobia.",
+      "conceptualFoundation": "Geografia da população e migrações internacionais contemporâneas; Lei de Migração (Lei nº 13.445/2017).",
+      "resolutionStrategy": "Busque a afirmação equilibrada que reconheça o duplo papel brasileiro: simultaneamente emissor (emigração) e receptor (imigração/refúgio).",
+      "trapAnalysis": "A banca costuma colocar alternativas radicais dizendo que 'o Brasil não possui mais emigrantes' ou que 'a maioria absoluta dos imigrantes atuais vem da Europa Ocidental e da América do Norte'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É hoje um país estritamente fechado a imigrantes internacionais, proibindo legalmente a concessão de refúgio humanitário.",
+          "distractorAnalysis": "Incorreta. O Brasil mantém política humanitária de refúgio (Lei nº 9.474/1997) e recebeu dezenas de milhares de refugiados e migrantes na última década."
+        },
+        {
+          "letter": "B",
+          "text": "Recebe majoritariamente mão de obra pouco qualificada oriunda da Europa Ocidental, invertendo os fluxos da era colonial.",
+          "distractorAnalysis": "Incorreta. Os fluxos recentes de imigrantes e refugiados para o Brasil provêm majoritariamente de países da América Latina, Caribe e África (Sul Global)."
+        },
+        {
+          "letter": "C",
+          "text": "Desempenha simultaneamente o papel de país de emigração de brasileiros para o exterior e de país receptor de fluxos migratórios e humanitários, sobretudo latino-americanos e caribenhos.",
+          "distractorAnalysis": "Correta. Expressa com precisão a dualidade contemporânea da inserção brasileira nos fluxos migratórios internacionais."
+        },
+        {
+          "letter": "D",
+          "text": "Não apresenta mais nenhum brasileiro residindo fora de suas fronteiras desde a crise financeira internacional de 2008.",
+          "distractorAnalysis": "Incorreta. Milhões de brasileiros vivem no exterior (estimativas do MRE apontam mais de 4 milhões), com forte presença nos EUA e em Portugal."
+        },
+        {
+          "letter": "E",
+          "text": "Concentra 100% da população venezuelana que chega ao país no interior do estado da Bahia por meio da ponte ferroviária sobre o rio São Francisco.",
+          "distractorAnalysis": "Incorreta. A principal porta de entrada terrestre dos migrantes venezuelanos é Roraima (Pacaraima/Boa Vista), com posterior interiorização para vários estados brasileiros."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O Brasil contemporâneo caracteriza-se pela coexistência de emigração (brasileiros rumo a EUA, Europa e outros destinos) e imigração/refúgio provenientes majoritariamente do Sul Global."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-051",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01", "GEO-FIS-01"],
+      "questionNumber": 51,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O acrônimo Matopiba designa uma das mais dinâmicas fronteiras agrícolas modernas do Brasil, abrangendo majoritariamente o bioma Cerrado. Na Bahia, essa região engloba municípios do Extremo Oeste como Barreiras, Luís Eduardo Magalhães, São Desidério e Formosa do Rio Preto. Sobre o Matopiba, assinale a alternativa correta.",
+      "objectiveExplanation": "Formado por áreas do Maranhão, Tocantins, Piauí e Bahia, o Matopiba destaca-se pela produção altamente mecanizada de grãos e fibras (soja, milho e algodão), mas enfrenta desafios de logística de escoamento, desmatamento do Cerrado e conflitos pelo uso da água (como no Aquífero Urucuia).",
+      "deepExplanation": "O Matopiba (MA + TO + PI + BA) consolidou-se desde a década de 1990/2000 como fronteira agroexportadora de alta tecnologia (agricultura de precisão, sementes adaptadas ao Cerrado, pivôs centrais, calagem). Na Bahia, o Oeste baiano é um dos maiores polos produtores nacionais de algodão, soja e milho — com destaque para o salto demográfico e econômico de Luís Eduardo Magalhães e Barreiras. Todavia, esse modelo gera debates importantes: avanço sobre a vegetação nativa do Cerrado, fragmentação de habitats, uso intensivo de defensivos, pressão sobre o Sistema Aquífero Urucuia e conflitos hídricos/fundiários com comunidades tradicionais (geraiszeiros e ribeirinhos), além de gargalos logísticos para exportação pelos portos.",
+      "conceptualFoundation": "EMBRAPA — Delimitação territorial do Matopiba (Decreto nº 8.447/2015); geografia agrária do Oeste da Bahia.",
+      "resolutionStrategy": "Confira as 4 siglas (MA-TO-PI-BA), o bioma dominante (Cerrado), os cultivos (soja/milho/algodão) e os passivos socioambientais (desmatamento/água/logística).",
+      "trapAnalysis": "A banca costuma trocar um estado do acrônimo (ex.: colocar Mato Grosso no lugar de Maranhão, ou Alagoas no lugar da Bahia) ou dizer que o Matopiba é dominado pela agricultura familiar de cacau.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Integra áreas de Maranhão, Tocantins, Piauí e Bahia, destacando-se na produção mecanizada de soja, milho e algodão no Cerrado, mas gerando pressões sobre o desmatamento e o uso da água.",
+          "distractorAnalysis": "Correta. Apresenta com exatidão os quatro estados, o bioma, os principais cultivos de exportação e os desafios socioambientais do Matopiba."
+        },
+        {
+          "letter": "B",
+          "text": "Abrange Mato Grosso, Tocantins, Pernambuco e Bahia, voltando-se exclusivamente à pecuária leiteira artesanal em pequenas propriedades.",
+          "distractorAnalysis": "Incorreta. Erra os estados do acrônimo (é Maranhão e Piauí, não Mato Grosso e Pernambuco) e erra a atividade econômica predominante."
+        },
+        {
+          "letter": "C",
+          "text": "Localiza-se integralmente no bioma Mata Atlântica litorâneo, tendo o cacau sombreado e a piaçava como suas principais commodities exportadoras.",
+          "distractorAnalysis": "Incorreta. Cacau e piaçava pertencem ao Sul da Bahia (Mata Atlântica), enquanto o Matopiba concentra-se majoritariamente no Cerrado."
+        },
+        {
+          "letter": "D",
+          "text": "Prescinde de fertilizantes e corretores de solo devido à fertilidade natural extrema e à alcalinidade dos solos arenosos do Extremo Oeste baiano.",
+          "distractorAnalysis": "Incorreta. Os solos do Cerrado são ácidos e pobres em nutrientes naturais, dependendo de calagem e intensa adubação química."
+        },
+        {
+          "letter": "E",
+          "text": "Não apresenta nenhum conflito fundiário ou preocupação ambiental, pois a expansão agrícola ocorreu apenas em áreas já desmatadas desde o século XVII.",
+          "distractorAnalysis": "Incorreta. O Cerrado do Matopiba é hoje uma das regiões brasileiras com maiores taxas de conversão de vegetação nativa e registra tensões pelo uso da água e da terra."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O Matopiba reúne áreas do MA, TO, PI e BA (no Oeste baiano), consolidando fronteira mecanizada de soja, milho e algodão sobre o Cerrado, com pressões sobre a vegetação nativa e os recursos hídricos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-052",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 52,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A região cacaueira do Sul da Bahia — polarizada historicamente por Ilhéus e Itabuna — viveu décadas de grande prosperidade econômica antes de mergulhar em profunda crise a partir do final dos anos 1980. Sobre a trajetória e a configuração atual da cacauicultura baiana, assinale a alternativa correta.",
+      "objectiveExplanation": "A crise do cacau baiano decorreu da disseminação do fungo conhecido como vassoura-de-bruxa combinada à queda dos preços internacionais; atualmente, busca-se recuperação com variedades resistentes, diversificação produtiva e valorização do cacau fino/gourmet e do sistema agroflorestal cabruca.",
+      "deepExplanation": "A lavoura cacaueira moldou a história, a cultura (imortalizada na literatura de Jorge Amado) e a paisagem do Litoral Sul da Bahia. A introdução do fungo *Moniliophthora perniciosa* (causador da doença vassoura-de-bruxa), identificada na região em 1989, coincidiu com a queda das cotações mundiais do produto e elevado endividamento dos produtores, derrubando drasticamente a produção baiana e gerando forte desemprego e êxodo rural/periferização urbana em Ilhéus e Itabuna. Nos anos recentes, a economia regional vem buscando diversificação (turismo, serviços, ensino superior, pecuária, outros cultivos) e retomada qualitativa da cadeia do cacau, apostando na clonagem de plantas tolerantes, na produção de chocolates de origem/cacau fino (com Indicação Geográfica) e na preservação ambiental proporcionada pelo sistema cabruca.",
+      "conceptualFoundation": "Economia regional da Bahia: Região Cacaueira, crise da vassoura-de-bruxa, sistema cabruca e indicação geográfica do Sul da Bahia.",
+      "resolutionStrategy": "Identifique o tripé histórico do Sul baiano: vassoura-de-bruxa (1989) + crise/êxodo + retomada atual com cacau fino e sistema cabruca.",
+      "trapAnalysis": "A banca costuma atribuir a crise do cacau a 'secas prolongadas do semiárido' (falso: Ilhéus e Itabuna estão na Mata Atlântica úmida) ou confundir a Bahia com o Pará na produção total (hoje o Pará disputa e frequentemente lidera o volume total brasileiro, enquanto a Bahia aposta também em valor agregado e cacau fino).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A crise do final dos anos 1980 foi provocada exclusivamente por secas prolongadas típicas do clima semiárido de Ilhéus e Itabuna.",
+          "distractorAnalysis": "Incorreta. Ilhéus e Itabuna apresentam clima tropical úmido com elevada pluviosidade anual; a crise decorreu da vassoura-de-bruxa e de fatores de mercado."
+        },
+        {
+          "letter": "B",
+          "text": "O sistema cabruca exige o corte raso integral da Mata Atlântica para o plantio mecanizado do cacau em grandes pivôs centrais.",
+          "distractorAnalysis": "Incorreta. É justamente o contrário: no sistema cabruca, o cacaueiro é cultivado sob o sombreamento parcial das árvores nativas preservadas da Mata Atlântica."
+        },
+        {
+          "letter": "C",
+          "text": "Após a crise de 1989, o cultivo de cacau foi totalmente banido da Bahia, sendo hoje concentrado exclusivamente no Rio Grande do Sul.",
+          "distractorAnalysis": "Incorreta. A Bahia permanece entre os dois maiores produtores brasileiros de cacau (junto ao Pará), investindo em clonagem e cacau fino; o Rio Grande do Sul não produz cacau em escala comercial devido ao clima frio."
+        },
+        {
+          "letter": "D",
+          "text": "A disseminação da praga fúngica vassoura-de-bruxa somada à queda de preços provocou forte crise regional; hoje a região busca retomada por meio de diversificação econômica, cacau fino e valorização do sistema cabruca.",
+          "distractorAnalysis": "Correta. Descreve com precisão as causas da crise cacaueira e as estratégias contemporâneas de reconstrução econômica e ambiental do Sul da Bahia."
+        },
+        {
+          "letter": "E",
+          "text": "O ciclo do cacau baiano esteve historicamente sediado no Extremo Oeste do estado, nas chapadas de Luís Eduardo Magalhães.",
+          "distractorAnalysis": "Incorreta. Luís Eduardo Magalhães pertence ao Cerrado e à produção moderna de grãos/algodão (Matopiba); o cacau histórico baiano concentra-se no Sul da Bahia."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A crise do cacau sul-baiano a partir de 1989 resultou da vassoura-de-bruxa aliada à baixa dos preços internacionais; atualmente busca-se agregação de valor via cacau fino, cabruca e diversificação regional."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-053",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 53,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No Submédio do Rio São Francisco, o eixo interestadual formado por Juazeiro (BA) e Petrolina (PE) transformou-se no maior polo de fruticultura irrigada exportadora do Brasil. A excelência dessa produção (com destaque para manga e uva) explica-se pela combinação de:",
+      "objectiveExplanation": "A fruticultura irrigada de Juazeiro–Petrolina combina água perene do Rio São Francisco, tecnologia de irrigação (como gotejamento), altíssima insolação anual, baixíssima incidência de chuvas excessivas (reduzindo fungos e permitindo múltiplas safras/colheita programada) e logística de exportação.",
+      "deepExplanation": "O que inicialmente parecia um paradoxo geográfico — produzir frutas tropicais e de clima temperado em pleno semiárido — tornou-se uma vantagem comparativa decisiva. Com a regularização da vazão do São Francisco (Lago de Sobradinho) e investimentos públicos/privados (Codevasf) em perímetros irrigados (como Maniçoba, Curaçá e Tourão na Bahia, e Senador Nilo Coelho em Pernambuco), a região oferece cerca de 300 dias de sol por ano e baixa umidade relativa do ar. Isso permite controlar exatamente a água recebida pela planta (por gotejamento/microaspersão), induzir floradas em qualquer época do ano (programando a colheita para a entressafra europeia e norte-americana) e reduzir doenças fúngicas. Por outro lado, especialistas alertam para riscos de salinização dos solos e concentração dos benefícios econômicos.",
+      "conceptualFoundation": "Agropecuária moderna no Nordeste: Polo de Fruticultura Irrigada Petrolina/PE – Juazeiro/BA (Codevasf).",
+      "resolutionStrategy": "Identifique o segredo técnico do polo: água perene do São Francisco + sol o ano inteiro + controle hídrico por irrigação localizada = até mais de uma safra anual e exportação na entressafra.",
+      "trapAnalysis": "A banca costuma afirmar que a região exporta frutas por causa de 'chuvas constantes de inverno' ou atribuir o sucesso à 'ausência total de irrigação artificial'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ausência total de irrigação artificial, aproveitando chuvas abundantes e constantes que ocorrem durante os doze meses do ano no semiárido.",
+          "distractorAnalysis": "Incorreta. A região está em pleno clima semiárido com chuvas escassas e irregulares; o polo depende diretamente da irrigação artificial com água do Rio São Francisco."
+        },
+        {
+          "letter": "B",
+          "text": "Oferta hídrica perene do São Francisco, tecnologia de irrigação localizada, elevada insolação e baixa umidade do ar, permitindo colheitas programadas de alta qualidade para exportação.",
+          "distractorAnalysis": "Correta. Sintetiza com rigor os fatores naturais e tecnológicos que transformaram Juazeiro e Petrolina em referência global na produção de manga e uva."
+        },
+        {
+          "letter": "C",
+          "text": "Ocorrência de geadas anuais regulares e solos basálticos vulcânicos (terra roxa), típicos da Região Sul brasileira.",
+          "distractorAnalysis": "Incorreta. Não há geadas nem terra roxa vulcânica em Juazeiro/Petrolina; o clima é semiárido quente."
+        },
+        {
+          "letter": "D",
+          "text": "Localização diretamente na foz oceânica do Rio São Francisco, eliminando completamente a necessidade de transporte rodoviário ou aeroportuário.",
+          "distractorAnalysis": "Incorreta. Juazeiro e Petrolina localizam-se no interior (Submédio São Francisco), a centenas de quilômetros da foz, dependendo fortemente de rodovias, aeroportos e portos (como Suape, Salvador/Aratu e Pecém)."
+        },
+        {
+          "letter": "E",
+          "text": "Substituição da agricultura comercial pela pesca artesanal exclusiva para subsistência local.",
+          "distractorAnalysis": "Incorreta. Trata-se de um dos polos mais capitalizados e orientados à exportação da fruticultura mundial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O polo Juazeiro–Petrolina alia a água perene do São Francisco à alta insolação, baixa umidade e irrigação tecnológica, viabilizando safras programadas de manga e uva voltadas ao mercado externo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-054",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 54,
+      "questionType": "analise_historica_espacial",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A expressão 'modernização conservadora', amplamente utilizada por geógrafos e economistas agrários para caracterizar a transformação do campo brasileiro desde os anos 1960–1970 (Revolução Verde), sintetiza um processo marcado por:",
+      "objectiveExplanation": "A modernização foi 'conservadora' porque modernizou a base técnica (máquinas, insumos químicos, biotecnologia, crédito rural) elevando fortemente a produtividade e a produção agroexportadora, mas manteve intacta — ou até aprofundou — a histórica concentração fundiária e a desigualdade social no campo.",
+      "deepExplanation": "Diferentemente de países que realizaram reformas agrárias distributivas antes ou durante sua modernização agrícola, o Brasil financiou (via crédito rural subsidiado pelo Estado) a adoção de tratores, colheitadeiras, fertilizantes químicos, agrotóxicos e sementes selecionadas sobretudo nos médios e grandes estabelecimentos orientados a *commodities* de exportação (soja, café, laranja, cana, algodão, carnes). Assim, houve enorme salto produtivo e tecnológico ('modernização'), mas sem alterar a estrutura desigual de posse da terra ('conservadora'), gerando êxodo rural, precarização em certos segmentos e permanência de conflitos agrários.",
+      "conceptualFoundation": "Geografia Agrária Brasileira: Revolução Verde, modernização conservadora e estrutura fundiária.",
+      "resolutionStrategy": "Decomponha o oxímoro: 'modernização' (técnica/máquinas/insumos) + 'conservadora' (manutenção da concentração de terras/latifúndios).",
+      "trapAnalysis": "A banca costuma trocar o sentido de 'conservadora' por 'conservação ambiental/ecológica' (erro conceitual clássico!). Aqui, 'conservadora' refere-se à conservação da estrutura fundiária concentrada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Extinção total dos latifúndios e criação de pequenas cooperativas orgânicas livres de agrotóxicos em todo o Centro-Oeste.",
+          "distractorAnalysis": "Incorreta. A Revolução Verde e a modernização conservadora intensificaram o uso de insumos químicos e não extinguiram a concentração fundiária."
+        },
+        {
+          "letter": "B",
+          "text": "Rejeição completa de máquinas agrícolas modernas em nome da preservação exclusiva de técnicas manuais coloniais.",
+          "distractorAnalysis": "Incorreta. A modernização promoveu justamente a mecanização intensa nas lavouras empresariais."
+        },
+        {
+          "letter": "C",
+          "text": "Proteção integral dos biomas nativos brasileiros, impedindo o avanço da fronteira agrícola sobre o Cerrado e a Amazônia.",
+          "distractorAnalysis": "Incorreta. Confunde 'conservadora' (da estrutura social/fundiária) com 'conservacionista' (ambiental)."
+        },
+        {
+          "letter": "D",
+          "text": "Estatização de todas as fazendas exportadoras do país com distribuição gratuita de terras para trabalhadores urbanos.",
+          "distractorAnalysis": "Incorreta. Não houve estatização generalizada da terra; o Estado apoiou e financiou o agronegócio privado por meio de crédito e pesquisa (Embrapa)."
+        },
+        {
+          "letter": "E",
+          "text": "Incorporação de alta tecnologia e aumento da produtividade agropecuária sem alterar — e frequentemente reforçando — a histórica concentração fundiária e desigualdades no campo.",
+          "distractorAnalysis": "Correta. Expressa com precisão o conceito acadêmico e de prova da 'modernização conservadora' no espaço agrário brasileiro."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A 'modernização conservadora' refere-se ao avanço técnico-produtivo da agropecuária brasileira acompanhado da preservação (e até ampliação) da concentração fundiária histórica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-055",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 55,
+      "questionType": "analise_dados_censitarios",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com os dados do Censo Agropecuário do IBGE (2017), o espaço agrário brasileiro apresenta forte complementaridade e contraste entre a agricultura patronal (agronegócio de larga escala) e a agricultura familiar. Sobre a agricultura familiar no Brasil e na Bahia, é correto afirmar que:",
+      "objectiveExplanation": "A agricultura familiar reúne a maioria dos estabelecimentos rurais e emprega a maior parte da mão de obra ocupada no campo brasileiro, sendo decisiva para o abastecimento do mercado interno de alimentos básicos (como mandioca, feijão, hortaliças e leite), mesmo ocupando parcela menor da área total.",
+      "deepExplanation": "Segundo o Censo Agropecuário 2017 (IBGE), cerca de 77% dos estabelecimentos agropecuários do Brasil pertencem à agricultura familiar, mas ocupam apenas cerca de 23% da área total — evidenciando a forte concentração fundiária. Em contrapartida, a agricultura familiar responde por cerca de 67% do pessoal ocupado no campo (mais de 10 milhões de pessoas) e tem peso fundamental na segurança alimentar brasileira (produzindo expressiva parcela de mandioca, feijão, hortifrútis, leite e pequenos animais). A Bahia possui o maior número absoluto de estabelecimentos de agricultura familiar entre todos os estados do Brasil, constituindo pilar social essencial em territórios como Sisal, Piemonte da Diamantina, Sertão Produtivo e Recôncavo.",
+      "conceptualFoundation": "IBGE — Censo Agropecuário 2017; Lei da Agricultura Familiar (Lei nº 11.326/2006).",
+      "resolutionStrategy": "Memorize a proporção invertida do Censo Agro 2017: agricultura familiar = maioria dos estabelecimentos (~77%) e do emprego rural (~67%), mas minoria da área total (~23%).",
+      "trapAnalysis": "A banca costuma trocar os números (dizendo que a agricultura familiar ocupa mais de 75% das terras) ou afirmar que ela só produz soja e algodão para exportação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ocupa mais de 80% da área total agricultável do país, embora empregue menos de 5% da força de trabalho do campo.",
+          "distractorAnalysis": "Incorreta. Inverte a realidade do Censo Agropecuário: os estabelecimentos familiares ocupam ~23% da área e respondem pela maioria da mão de obra ocupada (~67%)."
+        },
+        {
+          "letter": "B",
+          "text": "É praticamente inexistente na Bahia, estado onde 100% dos estabelecimentos rurais são grandes latifúndios mecanizados de soja.",
+          "distractorAnalysis": "Incorreta. A Bahia é justamente o estado brasileiro com o maior número absoluto de estabelecimentos de agricultura familiar."
+        },
+        {
+          "letter": "C",
+          "text": "Reúne a maioria dos estabelecimentos agropecuários e da mão de obra no campo brasileiro, exercendo papel estratégico na produção de alimentos para o mercado interno (como mandioca, feijão e hortaliças).",
+          "distractorAnalysis": "Correta. Retrata fielmente os dados estruturais do Censo Agropecuário e a relevância socioeconômica e alimentar da agricultura familiar."
+        },
+        {
+          "letter": "D",
+          "text": "Dispensa qualquer política pública de crédito ou compras institucionais, pois opera exclusivamente com grandes tradings internacionais de grãos.",
+          "distractorAnalysis": "Incorreta. A agricultura familiar é altamente beneficiada por políticas públicas como PRONAF, PNAE (merenda escolar) e PAA."
+        },
+        {
+          "letter": "E",
+          "text": "Concentra-se exclusivamente na produção de soja transgênica e celulose para exportação, não participando do abastecimento das feiras livres.",
+          "distractorAnalysis": "Incorreta. Soja e celulose predominam em empreendimentos patronais de larga escala; a agricultura familiar abastece fortemente feiras livres e o mercado interno."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conforme o Censo Agropecuário do IBGE, a agricultura familiar concentra a maioria dos estabelecimentos e empregos no campo, sendo central para a segurança alimentar interna."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-056",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 56,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "association",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A diversidade climática e geomorfológica da Bahia permite a especialização agrícola de diferentes regiões estaduais. Assinale a alternativa que associa corretamente um produto agropecuário de relevo na economia baiana à sua região produtora característica.",
+      "objectiveExplanation": "Na Bahia, destacam-se historicamente e atualmente: sisal na região de Conceição do Coité/Valente/Serrinha (Território do Sisal); café de altitude no Planalto de Vitória da Conquista e na Chapada Diamantina; cacau no Litoral Sul; soja/algodão no Extremo Oeste; e fruticultura irrigada em Juazeiro.",
+      "deepExplanation": "Conhecer a geografia produtiva estadual é clássico da FCC e da IBFC na PMBA. A Bahia responde pela quase totalidade da produção nacional de sisal (fibra resistente adaptada à semiaridez), concentrada no Território do Sisal (Conceição do Coité, Valente, Retirolândia, Campo Formoso). O café arábica especial/de altitude destaca-se nas terras altas da Chapada Diamantina (Piatã, Ibicoara, Mucugê) e no Planalto de Vitória da Conquista (Barra do Choça, Planalto). Além disso, Irecê foi tradicional polo de feijão e mamona; o Extremo Sul (Teixeira de Freitas, Eunápolis, Mucuri) destaca-se pela silvicultura de eucalipto e papel/celulose.",
+      "conceptualFoundation": "SEI (Superintendência de Estudos Econômicos e Sociais da Bahia) — Produção agropecuária regionalizada da Bahia.",
+      "resolutionStrategy": "Faça a checagem climática de cada par produto-região: sisal (semiárido), café de altitude (áreas altas mais amenas), eucalipto/celulose (Extremo Sul úmido), soja/algodão (Oeste/Cerrado).",
+      "trapAnalysis": "A banca costuma trocar o sisal (semiárido/nordeste baiano) para o Extremo Sul ou o café de altitude para Juazeiro (muito baixo e quente).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sisal no semiárido nordestino baiano (como Conceição do Coité e Valente) e café arábica de altitude no Planalto de Vitória da Conquista e na Chapada Diamantina.",
+          "distractorAnalysis": "Correta. Estabelece com exatidão dois dos mais tradicionais e reconhecidos polos produtivos regionais da Bahia."
+        },
+        {
+          "letter": "B",
+          "text": "Celulose e silvicultura de eucalipto no Raso da Catarina e trigo de inverno na faixa litorânea de Salvador.",
+          "distractorAnalysis": "Incorreta. A grande silvicultura de eucalipto e indústria de celulose concentram-se no Extremo Sul baiano (Eunápolis, Mucuri), e não há cultivo comercial de trigo no litoral de Salvador."
+        },
+        {
+          "letter": "C",
+          "text": "Cacau sombreado no Extremo Oeste (Luís Eduardo Magalhães) e soja mecanizada nas encostas íngremes de Ilhéus.",
+          "distractorAnalysis": "Incorreta. Inverte absurdamente as duas principais regiões agrícolas: soja/grãos ficam no Extremo Oeste e cacau fica no Sul da Bahia (Ilhéus/Itabuna)."
+        },
+        {
+          "letter": "D",
+          "text": "Uva e manga irrigadas para exportação no alto do Pico do Barbado e criação de ovelhas em manguezais da Baía de Todos-os-Santos.",
+          "distractorAnalysis": "Incorreta. Uva e manga irrigadas concentram-se em Juazeiro (Submédio São Francisco), e não no alto da Chapada; tampouco há pecuária ovina nos manguezais."
+        },
+        {
+          "letter": "E",
+          "text": "Café arábica de altitude nas áreas de baixa altitude de Paulo Afonso e extração de piaçava na divisa com o estado de Goiás.",
+          "distractorAnalysis": "Incorreta. Paulo Afonso é quente e baixo (semiárido), inadequado ao café arábica de altitude, e a piaçava é típica do litoral/Baixo Sul baiano, não da divisa com Goiás."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A Bahia destaca-se nacionalmente pelo sisal na região semiárida de Conceição do Coité/Valente e pelo café especial de altitude na Chapada Diamantina e no Planalto de Vitória da Conquista."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-057",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01", "GEO-FIS-01"],
+      "questionNumber": 57,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos últimos anos, a Bahia consolidou-se como o principal estado brasileiro na geração de energia eólica, superando antigos polos e atraindo bilhões em investimentos em municípios do interior como Caetité, Campo Formoso, Sento Sé, Sobradinho e Gentio do Ouro. O protagonismo baiano e nordestino nesse setor deve-se sobretudo:",
+      "objectiveExplanation": "A Bahia e o Nordeste reúnem ventos alísios constantes, unidirecionais e com elevada velocidade (especialmente nos topos de serras/chapadas e na seca, quando as hidrelétricas estão com reservatórios mais baixos), gerando grande complementaridade energética.",
+      "deepExplanation": "A Bahia lidera a capacidade instalada e geração eólica no Brasil (respondendo por cerca de um terço da geração eólica nacional, seguida pelo Rio Grande do Norte). Esse sucesso decorre da excelência física dos 'ventos da safra' no Nordeste: ventos alísios estáveis, constantes, de baixa turbulência e alta velocidade — especialmente nas chapadas e cristas serranas do interior baiano (Caetité, Guanambi, Campo Formoso, Morro do Chapéu, Sento Sé, Gentio do Ouro/Serra do Assuruá). Além disso, há uma complementaridade estratégica: os ventos ficam ainda mais fortes durante o período seco (inverno/primavera no Centro-Sul/NE), justamente quando os reservatórios hidrelétricos reduzem seu nível — permitindo poupar água nas barragens.",
+      "conceptualFoundation": "EPE / ANEEL — Expansão da energia eólica no Brasil e liderança da Bahia (Atlas Eólico da Bahia).",
+      "resolutionStrategy": "Identifique o fator físico-climático decisivo (ventos alísios constantes e intensos em áreas elevadas/chapadas) e a vantagem sistêmica (complementaridade com as hidrelétricas na estiagem).",
+      "trapAnalysis": "A banca costuma situar os maiores parques eólicos baianos 'apenas na orla de Salvador' (quando a grande expansão baiana é interiorana/onshore em serras e chapadas) ou afirmar que os ventos eólicos são mais fracos na estação seca.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "À ocorrência frequente de furacões e tornados tropicais que giram com extrema violência sobre a Baía de Todos-os-Santos.",
+          "distractorAnalysis": "Incorreta. Furacões e tornados são destrutivos e inviabilizariam aerogeradores; a geração eólica exige ventos fortes, porém constantes e regulares."
+        },
+        {
+          "letter": "B",
+          "text": "À instalação exclusiva de usinas eólicas marítimas (offshore) em Salvador, já que o interior baiano não possui potencial eólico viável.",
+          "distractorAnalysis": "Incorreta. Os parques eólicos da Bahia em operação atualmente são terrestres (onshore), concentrados sobretudo no interior (Caetité, Campo Formoso, Sento Sé, Morro do Chapéu)."
+        },
+        {
+          "letter": "C",
+          "text": "À substituição integral das usinas hidrelétricas brasileiras pela queima de carvão mineral durante os meses de vento fraco.",
+          "distractorAnalysis": "Incorreta. A energia eólica é renovável e limpa e atua de modo complementar às hidrelétricas, não incentivando o retorno ao carvão."
+        },
+        {
+          "letter": "D",
+          "text": "À constância, regularidade e intensidade dos ventos (especialmente alísios em relevos elevados do interior), que inclusive se intensificam nos períodos secos e complementam a geração hidrelétrica.",
+          "distractorAnalysis": "Correta. Explica com rigor a vantagem natural baiana e a complementaridade sazonal entre energia eólica e hidrelétrica no Sistema Interligado Nacional."
+        },
+        {
+          "letter": "E",
+          "text": "Ao uso de combustíveis fósseis subsidiados pelo estado para acionar manualmente as pás das turbinas eólicas.",
+          "distractorAnalysis": "Incorreta. Turbinas eólicas convertem diretamente a energia cinética dos ventos em eletricidade, sem queima de combustível fóssil."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A liderança eólica da Bahia resulta de ventos constantes, unidirecionais e intensos nas serras e chapadas do interior, apresentando complementaridade sazonal com a geração hidrelétrica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-058",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01", "GEO-FIS-01"],
+      "questionNumber": 58,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Paralelamente ao avanço eólico, a Bahia consolidou posição de destaque nacional na geração centralizada de energia solar fotovoltaica, com grandes usinas em municípios como Bom Jesus da Lapa, Juazeiro, Sobradinho, Itaguaçu da Bahia e Oliveira dos Brejinhos. Além dos elevados níveis de irradiação solar no semiárido, um benefício socioambiental relevante dessa fonte é:",
+      "objectiveExplanation": "A energia solar fotovoltaica é uma fonte renovável que não emite gases de efeito estufa durante a operação, exige menor área alagada que grandes reservatórios hidrelétricos e pode gerar emprego e renda local em regiões semiáridas de baixa pluviosidade.",
+      "deepExplanation": "O interior semiárido da Bahia e do norte de Minas Gerais reúne alguns dos maiores índices de irradiação solar direta do Brasil devido à baixa latitude, à baixa nebulosidade na maior parte do ano e ao relevo relativamente plano. Isso favoreceu a instalação de gigantescos complexos solares (incluindo soluções híbridas que combinam energia eólica e solar no mesmo ponto de conexão). Contudo, nenhuma fonte é isenta de desafios: a geração solar é intermitente (só ocorre durante o dia, dependendo da luminosidade), demanda ampliação de linhas de transmissão (Sistema Interligado Nacional — SIN) e envolve cuidados ambientais no descarte/reciclagem futura dos módulos e na supressão local da Caatinga para instalação dos painéis.",
+      "conceptualFoundation": "EPE / ABSOLAR — Energia solar fotovoltaica centralizada e distribuída na Bahia e no Brasil.",
+      "resolutionStrategy": "Identifique o atributo real da energia solar (renovável, sem emissão de GEE na geração, aproveita alta irradiação do semiárido) sem cair em promessas absolutas ('zero impacto' ou 'gera à noite sem baterias').",
+      "trapAnalysis": "A banca costuma colocar alternativas que afirmam geração 'ininterrupta 24 horas sem baterias' ou 'emissão maciça de CO2 durante a operação dos painéis'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Garantir geração elétrica constante durante 24 horas por dia, inclusive à noite, dispensando qualquer sistema de armazenamento ou integração com outras fontes.",
+          "distractorAnalysis": "Incorreta. A energia solar fotovoltaica é intermitente e não gera eletricidade à noite sem sistemas de armazenamento (baterias) ou apoio de outras fontes no SIN."
+        },
+        {
+          "letter": "B",
+          "text": "Ser uma fonte renovável e limpa na operação (sem emissão de gases de efeito estufa na geração), capaz de dinamizar a economia de municípios do semiárido baiano.",
+          "distractorAnalysis": "Correta. Destaca a característica sustentável da operação fotovoltaica e seu impacto positivo de diversificação econômica no semiárido."
+        },
+        {
+          "letter": "C",
+          "text": "Produzir elevados volumes de rejeitos radioativos de alta atividade semelhantes aos das usinas nucleares de Angra dos Reis.",
+          "distractorAnalysis": "Incorreta. Painéis fotovoltaicos não operam por fissão nuclear e não geram rejeitos radioativos."
+        },
+        {
+          "letter": "D",
+          "text": "Exigir o represamento de grandes rios perenes e o alagamento de milhares de quilômetros quadrados de florestas tropicais.",
+          "distractorAnalysis": "Incorreta. Esse impacto caracteriza grandes hidrelétricas de reservatório, e não as usinas solares fotovoltaicas."
+        },
+        {
+          "letter": "E",
+          "text": "Depender da ocorrência de chuvas intensas e céu permanentemente nublado para resfriar e maximizar a eficiência das placas solares.",
+          "distractorAnalysis": "Incorreta. Chuvas e nebulosidade intensa reduzem a radiação solar incidente sobre as placas, diminuindo a geração de eletricidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A energia solar fotovoltaica é renovável e não emite GEE durante a geração, aproveitando a elevada irradiação do semiárido e diversificando a economia interiorana da Bahia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-059",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 59,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em análises geográficas e econômicas divulgadas pela Empresa de Pesquisa Energética (EPE), é fundamental não confundir 'matriz energética' com 'matriz elétrica'. Considerando a realidade atual do Brasil em comparação à média mundial, assinale a alternativa correta.",
+      "objectiveExplanation": "A matriz energética abrange toda a energia consumida no país (incluindo transportes, indústria e uso residencial — onde petróleo e derivados ainda têm grande peso), enquanto a matriz elétrica refere-se apenas à geração de eletricidade — na qual o Brasil é altamente renovável (hidráulica, eólica, solar e biomassa).",
+      "deepExplanation": "Essa distinção é adorada pelas bancas FCC e IBFC! A matriz energética global é fortemente dependente de combustíveis fósseis (mais de 80%: petróleo, carvão mineral e gás natural). No Brasil, graças ao papel dos biocombustíveis (etanol da cana, biodiesel) e da eletricidade limpa, a matriz energética possui cerca de 48%–49% de fontes renováveis — muito acima da média mundial (~15%). Já na matriz ELÉTRICA (apenas a geração de energia elétrica), a participação renovável brasileira supera os 85%–88% (somando hidrelétricas — maioria —, eólica, solar e biomassa). Portanto, o petróleo e seus derivados ainda pesam bastante na matriz energética (combustíveis de transporte), mas têm papel muito reduzido na geração de eletricidade no país.",
+      "conceptualFoundation": "EPE — Balanço Energético Nacional (BEN): matriz energética vs. matriz elétrica.",
+      "resolutionStrategy": "Diferencie: energética = TUDO (gasolina/diesel/eletricidade/lenha/etanol); elétrica = APENAS eletricidade nas tomadas (predominantemente renovável no Brasil).",
+      "trapAnalysis": "A banca costuma afirmar que 'os dois conceitos são sinônimos' ou que 'a geração elétrica brasileira depende majoritariamente de carvão mineral, assim como a China'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Matriz energética e matriz elétrica são termos estritamente sinônimos, medindo apenas a potência instalada em usinas hidrelétricas.",
+          "distractorAnalysis": "Incorreta. A matriz elétrica é apenas um subconjunto da matriz energética, pois esta inclui também combustíveis de transporte, calor industrial etc."
+        },
+        {
+          "letter": "B",
+          "text": "A matriz elétrica brasileira é majoritariamente fóssil (mais de 80% proveniente de carvão mineral), seguindo o mesmo padrão da China e da Índia.",
+          "distractorAnalysis": "Incorreta. A matriz elétrica brasileira é uma das mais renováveis do mundo (~85%–88%), liderada pela hidreletricidade em rápida expansão com eólica e solar."
+        },
+        {
+          "letter": "C",
+          "text": "O petróleo e seus derivados já foram completamente eliminados da matriz energética brasileira, não sendo mais utilizados no transporte rodoviário.",
+          "distractorAnalysis": "Incorreta. O transporte rodoviário brasileiro ainda depende amplamente de óleo diesel e gasolina derivados do petróleo, razão pela qual fontes fósseis respondem por cerca de metade da matriz energética nacional."
+        },
+        {
+          "letter": "D",
+          "text": "A participação de fontes renováveis na matriz energética mundial supera amplamente a brasileira, alcançando mais de 90% na União Europeia.",
+          "distractorAnalysis": "Incorreta. O Brasil possui participação de renováveis muito superior à média mundial, tanto na matriz energética (~49% vs ~15% global) quanto na matriz elétrica."
+        },
+        {
+          "letter": "E",
+          "text": "A matriz energética engloba todas as fontes de energia (incluindo combustíveis para transportes), enquanto a matriz elétrica trata apenas da geração de eletricidade, setor em que o Brasil supera 80% de fontes renováveis.",
+          "distractorAnalysis": "Correta. Estabelece rigorosamente a distinção conceitual da EPE e retrata o perfil renovável do Brasil."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A matriz energética abrange toda a energia produzida e consumida (inclusive transportes), e a matriz elétrica restringe-se à geração de eletricidade — na qual o Brasil destaca-se com mais de 80% de fontes renováveis."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-060",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01", "GEO-FIS-01"],
+      "questionNumber": 60,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao longo do Rio São Francisco foi construído um dos maiores complexos hidrelétricos em cascata do Brasil, historicamente vital para a eletrificação da Bahia e de todo o Nordeste. Sobre a Usina Hidrelétrica de Sobradinho (BA) e o Complexo de Paulo Afonso (BA), é correto afirmar que:",
+      "objectiveExplanation": "A UHE de Sobradinho forma um dos maiores lagos artificiais do mundo em espelho d'água e atua como grande reservatório regularizador da vazão do rio para as usinas situadas a jusante, como Itaparica (Luiz Gonzaga), Paulo Afonso e Xingó.",
+      "deepExplanation": "A construção de Sobradinho na década de 1970 (provocando inclusive a submersão das sedes antigas de municípios baianos como Casa Nova, Sento Sé, Remanso e Pilão Arcado, realocados para novas sedes) criou um imenso reservatório plurianual de regularização. Isso permite armazenar água nas cheias e liberá-la gradualmente nas estiagens para manter constante o funcionamento das usinas a jusante (no Submédio/Baixo São Francisco): Luiz Gonzaga/Itaparica (PE/BA), o Complexo Hidrelétrico de Paulo Afonso (BA — pioneiro na integração elétrica nordestina pela Chesf) e Xingó (AL/SE).",
+      "conceptualFoundation": "CHESF / ONS — Sistema hidrelétrico do Rio São Francisco (Sobradinho, Itaparica, Paulo Afonso e Xingó).",
+      "resolutionStrategy": "Diferencie o papel de cada grande obra: Sobradinho = grande lago reservatório/regularizador a montante; Paulo Afonso e Xingó = grande potência instalada a jusante (aproveitamento de quedas/cânions).",
+      "trapAnalysis": "A banca costuma trocar o Rio São Francisco pelo Paraguaçu ao situar Paulo Afonso e Sobradinho, ou ignorar os impactos sociais de deslocamento populacional causados pelo enchimento do lago de Sobradinho.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Usina de Sobradinho é uma pequena central hidrelétrica a fio d'água situada na foz do Rio Paraguaçu, sem impacto social na região.",
+          "distractorAnalysis": "Incorreta. Sobradinho é uma grande usina de reservatório no Rio São Francisco cuja construção submergiu sedes urbanas antigas (como Remanso e Casa Nova), gerando grandes realocações populacionais."
+        },
+        {
+          "letter": "B",
+          "text": "O Complexo de Paulo Afonso foi desativado definitivamente na década de 1990 após o fechamento da CHESF.",
+          "distractorAnalysis": "Incorreta. O Complexo de Paulo Afonso permanece ativo e integrado ao Sistema Interligado Nacional (SIN), sendo um marco histórico da eletrificação nordestina."
+        },
+        {
+          "letter": "C",
+          "text": "O lago artificial de Sobradinho atua como grande reservatório regularizador da vazão do São Francisco, beneficiando a operação das usinas situadas a jusante, como Itaparica, Paulo Afonso e Xingó.",
+          "distractorAnalysis": "Correta. Descreve com precisão a função hidráulica estratégica de Sobradinho para todo o sistema em cascata do Submédio e Baixo São Francisco."
+        },
+        {
+          "letter": "D",
+          "text": "As usinas hidrelétricas do São Francisco utilizam o movimento das marés oceânicas (energia maremotriz) para girar suas turbinas em Paulo Afonso.",
+          "distractorAnalysis": "Incorreta. Paulo Afonso fica no interior semiárido, distante da costa, e gera energia aproveitando o desnível fluvial (energia hidrelétrica) da cachoeira de Paulo Afonso."
+        },
+        {
+          "letter": "E",
+          "text": "A UHE de Itaipu integra o sistema do Rio São Francisco, localizando-se na divisa entre os estados da Bahia e de Alagoas.",
+          "distractorAnalysis": "Incorreta. Itaipu localiza-se no Rio Paraná, na fronteira entre o Brasil (Paraná) e o Paraguai."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O imenso reservatório de Sobradinho regula a vazão do Rio São Francisco para otimizar o abastecimento e a geração elétrica das usinas situadas rio abaixo, como Itaparica, Paulo Afonso e Xingó."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-061",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 61,
+      "questionType": "analise_contemporanea",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Apesar do rápido crescimento da capacidade instalada de geração eólica e solar na Bahia e no Nordeste, especialistas e o Operador Nacional do Sistema Elétrico (ONS) apontam gargalos técnicos para o aproveitamento pleno desse potencial — inclusive levando ao fenômeno dos cortes obrigatórios de geração (curtailment). Esses gargalos envolvem principalmente:",
+      "objectiveExplanation": "A intermitência natural das fontes eólica e solar e o descompasso entre a rápida instalação de parques no interior nordestino e o ritmo de construção de linhas de transmissão de longa distância até os grandes centros consumidores dificultam o escoamento pleno da energia.",
+      "deepExplanation": "A transição energética no Brasil criou uma nova geografia elétrica: enquanto a maior parte do consumo ainda se concentra no Sudeste/Sul, grande parte das novas usinas renováveis (eólicas e solares) brotou no interior da Bahia e de outros estados do Nordeste. Esse crescimento acelerado expôs dois desafios centrais: (1) a intermitência (vento e sol variam conforme hora do dia e clima), exigindo fontes firmes de retaguarda ou armazenamento em baterias; e (2) insuficiência temporal das linhas de transmissão de alta tensão (linhões) para escoar todo o excedente gerado, provocando o *curtailment* (redução forçada da geração). Como alternativa estratégica para consumir essa eletricidade limpa localmente, ganham força os projetos de **hidrogênio verde** (produzido por eletrólise da água usando energia renovável) em polos portuários e industriais do Nordeste e da Bahia (como Camaçari).",
+      "conceptualFoundation": "ONS / EPE — Transição energética, linhas de transmissão, curtailment e hidrogênio verde na Bahia/Nordeste.",
+      "resolutionStrategy": "Identifique o gargalo logístico e físico real das renováveis variáveis: intermitência natural + necessidade de linhas de transmissão para conectar a geração nordestina ao consumo nacional.",
+      "trapAnalysis": "A banca costuma sugerir que o problema é 'falta de sol/vento no Nordeste' ou 'esgotamento do minério de urânio', o que não tem relação com a transmissão eólica/solar.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A intermitência natural dessas fontes e a necessidade de expansão das linhas de transmissão para escoar a energia produzida no interior nordestino até os grandes centros consumidores.",
+          "distractorAnalysis": "Correta. Aponta com exatidão os dois maiores desafios estruturais enfrentados hoje pela expansão renovável baiana e nordestina."
+        },
+        {
+          "letter": "B",
+          "text": "A escassez absoluta de radiação solar na Caatinga e a ausência total de ventos durante os meses de julho a setembro.",
+          "distractorAnalysis": "Incorreta. É exatamente o oposto: a irradiação solar é altíssima e os ventos atingem justamente sua maior força ('safra dos ventos') no inverno/primavera."
+        },
+        {
+          "letter": "C",
+          "text": "A proibição constitucional de interligar usinas renováveis nordestinas ao Sistema Interligado Nacional (SIN).",
+          "distractorAnalysis": "Incorreta. O SIN conecta justamente as diferentes regiões brasileiras para viabilizar o intercâmbio de energia entre bacias e fontes."
+        },
+        {
+          "letter": "D",
+          "text": "A dependência obrigatória de importação de gás natural liquefeito da Rússia para acionar painéis fotovoltaicos.",
+          "distractorAnalysis": "Incorreta. Painéis fotovoltaicos funcionam exclusivamente a partir da energia luminosa do sol, sem gás natural."
+        },
+        {
+          "letter": "E",
+          "text": "O fato de que a geração eólica emite volumes maiores de gás carbônico por megawatt-hora do que usinas a óleo combustível.",
+          "distractorAnalysis": "Incorreta. A energia eólica é uma das fontes de menor pegada de carbono de todo o ciclo de vida elétrico, muito inferior aos combustíveis fósseis."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Os principais gargalos da expansão eólica e solar no Nordeste/Bahia são a variabilidade (intermitência) climática e o atraso ou limitação nas linhas de transmissão até os principais polos consumidores."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-062",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 62,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A industrialização da Bahia teve marcos estruturantes na Região Metropolitana de Salvador (RMS) a partir da segunda metade do século XX, especialmente com a antiga Refinaria Landulpho Alves/Mataripe (hoje Refinaria de Mataripe, em São Francisco do Conde), o Centro Industrial de Aratu (CIA) e o Polo Petroquímico de Camaçari. Sobre a evolução industrial baiana recente, assinale a alternativa correta.",
+      "objectiveExplanation": "Após a crise e saída da montadora Ford da planta de Camaçari em 2021, a estrutura automotiva local foi assumida pela fabricante chinesa BYD para produção de veículos eletrificados, marcando uma nova etapa na indústria baiana e mantendo o papel de destaque de Camaçari na RMS.",
+      "deepExplanation": "A industrialização moderna baiana baseou-se fortemente na cadeia de petróleo, gás e petroquímica na RMS (Camaçari, inaugurado em 1978; Aratu; Refinaria de Mataripe, inaugurada em 1950 como primeira refinaria nacional e posteriormente privatizada em 2021). Na década de 2000, o setor automotivo ganhou peso com a Ford em Camaçari. Em 2021, a Ford encerrou a produção fabril no Brasil, gerando forte impacto no emprego industrial local; porém, o complexo começou a ser reconvertido com a instalação da montadora chinesa BYD (veículos elétricos e híbridos). Fora da RMS, a indústria baiana também se interiorizou em segmentos como celulose (Extremo Sul), calçados (Jequié, Itapetinga, Cruz das Almas, Serrinha), agroindústria (Oeste/Feira de Santana) e mineração/energia.",
+      "conceptualFoundation": "Industrialização da Bahia: Polo de Camaçari, Aratu, Refinaria de Mataripe e reestruturação automotiva recente (BYD).",
+      "resolutionStrategy": "Relacione os polos clássicos da RMS (Mataripe/refino, Aratu, Camaçari/petroquímica e automotivo) às transformações recentes (reconversão automotiva e interiorização industrial).",
+      "trapAnalysis": "A banca costuma colocar o Polo de Camaçari no interior (ex.: Oeste ou Sul da Bahia) ou ignorar o papel histórico da Refinaria de Mataripe no Recôncavo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Polo Petroquímico de Camaçari foi construído no município de Juazeiro para aproveitar o transporte hidroviário da soja.",
+          "distractorAnalysis": "Incorreta. Camaçari situa-se na Região Metropolitana de Salvador, e seu polo é petroquímico/industrial (com foco químico, plásticos, borracha, celulose, automotivo etc.), não ligado ao transporte de soja em Juazeiro."
+        },
+        {
+          "letter": "B",
+          "text": "A Bahia jamais contou com refinarias de petróleo em seu território, importando 100% dos combustíveis refinados do Rio Grande do Sul.",
+          "distractorAnalysis": "Incorreta. A Refinaria de Mataripe (antiga RLAM), em São Francisco do Conde (Recôncavo Baiano), foi a primeira refinaria do Brasil, operando desde 1950."
+        },
+        {
+          "letter": "C",
+          "text": "A indústria baiana atual permanece 100% proibida de se instalar fora da cidade de Salvador, inexistindo indústrias no interior do estado.",
+          "distractorAnalysis": "Incorreta. Há importantes polos industriais no interior baiano, como papel/celulose no Extremo Sul, agroindústrias no Oeste e Feira de Santana, e calçadistas em municípios interioranos."
+        },
+        {
+          "letter": "D",
+          "text": "Camaçari mantém centralidade industrial na RMS (com petroquímica e transição automotiva após a saída da Ford e chegada da BYD), enquanto indústrias como celulose, calçados e agroindústrias se distribuem pelo interior.",
+          "distractorAnalysis": "Correta. Integra os marcos históricos da RMS às transformações econômicas recentes e à interiorização industrial baiana."
+        },
+        {
+          "letter": "E",
+          "text": "O Centro Industrial de Aratu (CIA) localiza-se na Chapada Diamantina, dedicado exclusivamente ao beneficiamento de diamantes.",
+          "distractorAnalysis": "Incorreta. O CIA localiza-se na Região Metropolitana de Salvador (Simões Filho/Candeias), ligado ao Porto de Aratu."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Camaçari segue sendo o grande eixo industrial da RMS (petroquímica e reconversão automotiva de Ford para BYD), coexistindo com ramos interiorizados como celulose (Extremo Sul), agroindústria (Oeste/Feira) e calçados."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-063",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 63,
+      "questionType": "classificacao_teorica",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A divisão regional oficial do Brasil em cinco grandes regiões (Norte, Nordeste, Centro-Oeste, Sudeste e Sul), elaborada pelo Instituto Brasileiro de Geografia e Estatística (IBGE), possui como característica metodológica fundamental o fato de:",
+      "objectiveExplanation": "A regionalização oficial do IBGE respeita rigorosamente os limites político-administrativos dos estados (unidades da federação), agrupando-os segundo critérios naturais, demográficos, econômicos e socioculturais para fins estatísticos e de planejamento público.",
+      "deepExplanation": "A primeira divisão oficial do IBGE surgiu em 1942 (com forte ênfase em aspectos naturais); a versão atual vigora desde 1969/1970 (com ajustes da Constituição de 1988, como a criação do Tocantins no Norte e incorporação de territórios federais como estados — Roraima, Amapá — além de Fernando de Noronha anexado a PE). Seu traço prático indispensável é **respeitar integralmente as fronteiras estaduais**, permitindo a agregação limpa de dados censitários e estatísticas oficiais (por exemplo, toda a Bahia pertence ao Nordeste e todo o Maranhão pertence ao Nordeste). Ela se diferencia dos Complexos Regionais de Pedro Pinchas Geiger, que atravessam divisas estaduais.",
+      "conceptualFoundation": "IBGE — Divisão Regional Oficial do Brasil (1970 / pós-Constituição de 1988).",
+      "resolutionStrategy": "Lembre a diferença clássica: IBGE = 5 regiões, RESPEITA limites estaduais (fins estatísticos). Geiger = 3 complexos, NÃO respeita limites estaduais.",
+      "trapAnalysis": "A banca costuma trocar os critérios do IBGE pelos de Geiger, afirmando que o IBGE divide o norte de Minas Gerais e o oeste do Maranhão em regiões separadas do restante de seus estados.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Desconsiderar totalmente os limites estaduais, dividindo Minas Gerais e Maranhão ao meio conforme o tipo de vegetação.",
+          "distractorAnalysis": "Incorreta. Quem atravessa os limites estaduais (como dividir Minas Gerais entre Nordeste e Centro-Sul, ou Maranhão entre Amazônia e Nordeste) é a proposta dos Complexos Regionais de Pedro Pinchas Geiger."
+        },
+        {
+          "letter": "B",
+          "text": "Respeitar os limites político-administrativos dos estados, facilitando a coleta e a organização de estatísticas oficiais e políticas federais.",
+          "distractorAnalysis": "Correta. Expressa o princípio operacional central da regionalização oficial do IBGE em cinco macrorregiões."
+        },
+        {
+          "letter": "C",
+          "text": "Classificar a Bahia na Região Sudeste desde a Constituição de 1988 devido ao avanço do Polo de Camaçari.",
+          "distractorAnalysis": "Incorreta. A Bahia integra oficialmente a Região Nordeste (que possui nove estados)."
+        },
+        {
+          "letter": "D",
+          "text": "Agrupar os municípios brasileiros exclusivamente em 27 Territórios de Identidade, substituindo os estados pela União.",
+          "distractorAnalysis": "Incorreta. Os 27 Territórios de Identidade são uma política de planejamento do governo do estado da Bahia, não a regionalização do IBGE para o Brasil."
+        },
+        {
+          "letter": "E",
+          "text": "Utilizar como único critério o fuso horário adotado nas capitais estaduais.",
+          "distractorAnalysis": "Incorreta. O IBGE combina critérios naturais, econômicos, sociais e demográficos, não fusos horários."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A divisão regional oficial do IBGE em cinco macrorregiões respeita integralmente as divisas estaduais, permitindo organizar dados censitários e planejamento estatal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-064",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 64,
+      "questionType": "classificacao_teorica",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 1967, o geógrafo Pedro Pinchas Geiger propôs uma regionalização alternativa à oficial do IBGE, dividindo o Brasil em três grandes Complexos Regionais (ou regiões geoeconômicas): Amazônia, Nordeste e Centro-Sul. Sobre essa proposta, assinale a alternativa correta.",
+      "objectiveExplanation": "Os Complexos Regionais de Geiger adotam critérios histórico-econômicos e NÃO respeitam os limites político-administrativos dos estados — por exemplo, o extremo norte de Minas Gerais integra o Nordeste, o oeste do Maranhão integra a Amazônia e o sul do Tocantins integra o Centro-Sul.",
+      "deepExplanation": "Diferentemente da divisão oficial do IBGE (5 regiões), Pedro Pinchas Geiger criou três regiões geoeconômicas refletindo o processo histórico de formação territorial e integração econômica do Brasil: (1) **Amazônia** (fronteira de ocupação recente, baixa densidade demográfica, predomínio da floresta equatorial e recursos naturais); (2) **Nordeste** (ocupação mais antiga, fortes traços socioeconômicos históricos, contrastes entre costa úmida e sertão semiárido); e (3) **Centro-Sul** (coração econômico, industrial, urbano e agroindustrial moderno do país). Por privilegiar critérios socioeconômicos e históricos, as fronteiras dos complexos cortam estados: o oeste maranhense vai para a Amazônia; o norte mineiro vai para o Nordeste; o sul de Mato Grosso e de Tocantins entram no Centro-Sul.",
+      "conceptualFoundation": "Regionalização geoeconômica do Brasil — Complexos Regionais de Pedro Pinchas Geiger (1967).",
+      "resolutionStrategy": "Identifique os dois traços definidores de Geiger: 3 complexos (Amazônia, Nordeste, Centro-Sul) + NÃO respeita limites estaduais (critério histórico-econômico).",
+      "trapAnalysis": "A banca costuma trocar o número (dizendo 'quatro regiões') ou afirmar que Geiger respeita rigorosamente as fronteiras estaduais — confundindo-o com o IBGE.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É a divisão oficial adotada atualmente pelo IBGE para divulgar os resultados do Censo Demográfico por unidade federativa.",
+          "distractorAnalysis": "Incorreta. O IBGE adota a divisão em cinco grandes regiões (Norte, Nordeste, Centro-Oeste, Sudeste e Sul), não os três Complexos Regionais de Geiger."
+        },
+        {
+          "letter": "B",
+          "text": "Divide o país em quatro regiões denominadas Região Concentrada, Nordeste, Centro-Oeste e Amazônia.",
+          "distractorAnalysis": "Incorreta. Essa proposta dos 'Quatro Brasis' foi formulada por Milton Santos e Maria Laura Silveira, e não por Pedro Pinchas Geiger."
+        },
+        {
+          "letter": "C",
+          "text": "Respeita rigorosamente as fronteiras estaduais, mantendo o norte de Minas Gerais e todo o Maranhão inteiramente no Centro-Sul.",
+          "distractorAnalysis": "Incorreta. Geiger não segue divisas estaduais: inclui o norte de MG no Nordeste e o oeste do MA na Amazônia."
+        },
+        {
+          "letter": "D",
+          "text": "Baseia-se exclusivamente nos tipos de clima definidos por Köppen, ignorando processos históricos ou econômicos.",
+          "distractorAnalysis": "Incorreta. Os Complexos Regionais têm como critério central a formação histórico-econômica do território brasileiro."
+        },
+        {
+          "letter": "E",
+          "text": "Estrutura o país a partir de critérios histórico-econômicos sem respeitar os limites estaduais, incluindo o norte de Minas Gerais no Nordeste e o oeste do Maranhão na Amazônia.",
+          "distractorAnalysis": "Correta. Descreve com rigor a lógica geoeconômica e os exemplos clássicos de corte interestadual na proposta de Geiger."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Pedro Pinchas Geiger propôs três Complexos Regionais (Amazônia, Nordeste e Centro-Sul) com base em critérios histórico-econômicos, ultrapassando os limites estaduais (ex.: norte de MG no Nordeste e oeste do MA na Amazônia)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-065",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 65,
+      "questionType": "classificacao_teorica",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Os geógrafos Milton Santos e Maria Laura Silveira propuseram, na obra 'O Brasil: território e sociedade no início do século XXI', a regionalização conhecida como os 'Quatro Brasis', adotando como critério a difusão desigual do meio técnico-científico-informacional. Nessa classificação, os estados das regiões Sudeste e Sul do IBGE foram agrupados em uma única unidade denominada:",
+      "objectiveExplanation": "Na regionalização de Milton Santos e Maria Laura Silveira, o Brasil divide-se em Região Concentrada (Sudeste + Sul, com maior densidade técnica, científica e informacional), Região Nordeste, Região Centro-Oeste e Região Amazônica.",
+      "deepExplanation": "Milton Santos (grande geógrafo baiano nascido em Brotas de Macaúbas!) e Maria Laura Silveira analisaram o território brasileiro segundo a densidade de infraestrutura, ciência, tecnologia, fluxos de informação, finanças e redes logísticas — isto é, o **meio técnico-científico-informacional**. Disso resultaram os 'Quatro Brasis': (1) **Região Concentrada** (SP, RJ, MG, ES, PR, SC e RS) — unifica Sudeste e Sul por concentrarem a maior densidade de indústrias, capitais, telecomunicações e modernidade técnica; (2) **Nordeste** (região de povoamento antigo e modernização seletiva/desigual); (3) **Centro-Oeste** (área de modernização recente associada ao agronegócio globalizado, incluindo o Tocantins nessa proposta); e (4) **Amazônia** (baixa densidade técnica e informacional, grandes vazios e presença de natureza ainda marcante). Atenção: diferente de Geiger, os 'Quatro Brasis' respeitam os limites estaduais!",
+      "conceptualFoundation": "Milton Santos & Maria Laura Silveira — O Brasil: território e sociedade no início do século XXI (2001): os 'Quatro Brasis'.",
+      "resolutionStrategy": "Lembre a grande novidade dessa proposta (de autoria do baiano Milton Santos!): união de Sudeste + Sul na chamada REGIÃO CONCENTRADA (maior meio técnico-científico-informacional).",
+      "trapAnalysis": "A banca costuma trocar 'Região Concentrada' por 'Centro-Sul' (nome da proposta de Geiger!) ou afirmar que a Bahia faz parte da Região Concentrada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Complexo Centro-Sul.",
+          "distractorAnalysis": "Incorreta. 'Centro-Sul' é a denominação utilizada por Pedro Pinchas Geiger (1967), e não por Milton Santos e Maria Laura Silveira."
+        },
+        {
+          "letter": "B",
+          "text": "Macrorregião Platina.",
+          "distractorAnalysis": "Incorreta. Não existe 'Macrorregião Platina' na regionalização dos Quatro Brasis."
+        },
+        {
+          "letter": "C",
+          "text": "Região Concentrada.",
+          "distractorAnalysis": "Correta. É exatamente o termo cunhado por Milton Santos e Maria Laura Silveira para designar a integração de Sudeste e Sul com maior densidade do meio técnico-científico-informacional."
+        },
+        {
+          "letter": "D",
+          "text": "Amazônia Legal.",
+          "distractorAnalysis": "Incorreta. Amazônia Legal é uma região de planejamento governamental instituída por lei federal para a área amazônica, não o Sudeste e Sul."
+        },
+        {
+          "letter": "E",
+          "text": "Zona da Mata Industrial.",
+          "distractorAnalysis": "Incorreta. Trata-se de expressão inexistente na proposta de Milton Santos; Zona da Mata refere-se à sub-região litorânea úmida do Nordeste."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Nos 'Quatro Brasis' de Milton Santos e Maria Laura Silveira, Sudeste e Sul formam a Região Concentrada, marcada pela maior densidade do meio técnico-científico-informacional."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-066",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01", "GEO-FIS-01"],
+      "questionNumber": 66,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Região Nordeste do Brasil costuma ser dividida em quatro sub-regiões tradicionais — Zona da Mata, Agreste, Sertão e Meio-Norte —, refletindo transições climáticas, vegetacionais e econômicas do litoral em direção ao interior e à Amazônia. Sobre essas sub-regiões, assinale a alternativa correta.",
+      "objectiveExplanation": "O Agreste funciona como faixa de transição climática e socioeconômica entre a úmida Zona da Mata litorânea e o seco Sertão interiorano, caracterizando-se historicamente pelo predomínio da policultura e da pecuária leiteira em pequenas e médias propriedades (com polos como Feira de Santana, Caruaru e Campina Grande).",
+      "deepExplanation": "As quatro sub-regiões nordestinas são um clássico da Geografia do Brasil: (1) **Zona da Mata** (faixa litorânea leste, clima tropical úmido, Mata Atlântica, ocupação mais antiga, cana-de-açúcar, cacau no sul baiano e grandes capitais/portos); (2) **Agreste** (faixa de transição entre Zona da Mata e Sertão, clima menos seco que o sertão, presença de brejos de altitude, pequenas/médias propriedades, policultura e pecuária leiteira — abrangendo trechos da Bahia como Feira de Santana, Serrinha e Vitória da Conquista em classificações amplas); (3) **Sertão** (a maior das quatro em área, clima semiárido, Caatinga, pecuária extensiva, polos irrigados e mineração); (4) **Meio-Norte** (faixa de transição entre o Sertão e a Amazônia — MA e oeste do PI —, marcada pela Mata dos Cocais: babaçu e carnaúba).",
+      "conceptualFoundation": "Sub-regiões do Nordeste brasileiro: Zona da Mata, Agreste, Sertão e Meio-Norte.",
+      "resolutionStrategy": "Ordene de leste para oeste: Zona da Mata (úmida, litoral) → Agreste (transição, policultura) → Sertão (semiárido, maior área) → Meio-Norte (transição amazônica, Mata dos Cocais).",
+      "trapAnalysis": "A banca costuma trocar o 'Agreste' pelo 'Meio-Norte', dizendo que a Mata dos Cocais está no Agreste ou que o Agreste é a maior sub-região nordestina em área.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Agreste atua como faixa de transição entre a Zona da Mata úmida e o Sertão semiárido, destacando-se pela policultura em pequenas e médias propriedades e por centros comerciais regionais.",
+          "distractorAnalysis": "Correta. Descreve com rigor a posição geográfica, o caráter transicional e o perfil agrário tradicional do Agreste nordestino."
+        },
+        {
+          "letter": "B",
+          "text": "O Meio-Norte situa-se no extremo sul da Bahia, sendo caracterizado pela monocultura cacaueira e pelo clima subtropical com geadas.",
+          "distractorAnalysis": "Incorreta. O Meio-Norte abrange o Maranhão e o oeste do Piauí (transição para a Amazônia, Mata dos Cocais), e não o sul da Bahia."
+        },
+        {
+          "letter": "C",
+          "text": "A Zona da Mata apresenta o clima mais seco do Brasil e abriga as maiores áreas de Caatinga e desertificação do Nordeste.",
+          "distractorAnalysis": "Incorreta. A Zona da Mata é a faixa litorânea úmida (originalmente Mata Atlântica); o clima mais seco caracteriza o Sertão."
+        },
+        {
+          "letter": "D",
+          "text": "O Sertão é a menor sub-região em extensão territorial, restringindo-se a uma estreita faixa costeira entre Salvador e Recife.",
+          "distractorAnalysis": "Incorreta. O Sertão é a maior das quatro sub-regiões nordestinas em área, ocupando a maior parte do interior."
+        },
+        {
+          "letter": "E",
+          "text": "A Mata dos Cocais (rica em babaçu e carnaúba) é exclusiva do litoral sul da Bahia e do Espírito Santo.",
+          "distractorAnalysis": "Incorreta. A Mata dos Cocais é formação de transição típica do Meio-Norte (Maranhão e Piauí)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O Agreste constitui a faixa de transição entre a Zona da Mata e o Sertão, caracterizado por policultura em pequenas/médias propriedades e relevantes polos comerciais regionais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-067",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 67,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Substituindo a antiga regionalização baiana em 15 Regiões Econômicas, o Governo do Estado da Bahia adotou os Territórios de Identidade (institucionalizados pela Lei Estadual nº 13.214/2014 e atualizados por normas correlatas) como unidades de planejamento e gestão das políticas públicas. Sobre essa regionalização estadual, é correto afirmar que:",
+      "objectiveExplanation": "A Bahia é dividida atualmente em 27 Territórios de Identidade, definidos com base em critérios de sentimento de pertencimento cultural, socioeconômico e ambiental, buscando promover o desenvolvimento regional sustentável e participativo.",
+      "deepExplanation": "Diferentemente das antigas Regiões Econômicas (mais centralizadas no aspecto puramente econômico), a política de **Territórios de Identidade da Bahia** surgiu nos anos 2000 (inicialmente 26 territórios, depois ampliados para **27** com a criação da Costa do Descobrimento) e foi institucionalizada pela **Lei Estadual nº 13.214/2014**, que estabelece os princípios, diretrizes e objetivos da Política de Desenvolvimento Territorial do Estado da Bahia. Seu critério central é o **sentimento de pertencimento** compartilhado pela população (identidade cultural, geoambiental, socioeconômica e laços históricos), agrupando os 417 municípios baianos em espaços de participação social (Colegiados Territoriais) para elaboração do PPA (Plano Plurianual) estadual.",
+      "conceptualFoundation": "Lei Estadual da Bahia nº 13.214/2014; SEI / SEPLAN-BA — Divisão em 27 Territórios de Identidade.",
+      "resolutionStrategy": "Grave os três pilares dos Territórios de Identidade da Bahia: 27 territórios + Lei Estadual 13.214/2014 + critério de pertencimento cultural/socioeconômico/ambiental (participação social).",
+      "trapAnalysis": "A banca costuma trocar o número '27' por '15' (antigas Regiões Econômicas) ou por '7' (mesorregiões antigas do IBGE), ou afirmar que os territórios servem apenas para divisão judiciária.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É composta por 15 Territórios de Identidade criados exclusivamente pela Constituição Federal de 1988 para substituir os 417 municípios baianos.",
+          "distractorAnalysis": "Incorreta. São 27 Territórios de Identidade (não 15; 15 era o número das antigas Regiões Econômicas), foram instituídos por lei estadual (13.214/2014) e não extinguem os 417 municípios."
+        },
+        {
+          "letter": "B",
+          "text": "Adota como único critério a arrecadação tributária industrial, desconsiderando laços culturais, ambientais ou históricos da população local.",
+          "distractorAnalysis": "Incorreta. O diferencial dos Territórios de Identidade é justamente valorizar o sentimento de pertencimento, a cultura, a história e os aspectos geoambientais."
+        },
+        {
+          "letter": "C",
+          "text": "Foi elaborada pelo IBGE para substituir oficialmente as Regiões Geográficas Imediatas e Intermediárias em todo o Brasil.",
+          "distractorAnalysis": "Incorreta. Trata-se de uma regionalização estadual específica do Governo da Bahia (SEPLAN/SEI), distinta das Regiões Geográficas do IBGE."
+        },
+        {
+          "letter": "D",
+          "text": "Organiza os 417 municípios baianos em 27 Territórios de Identidade com base em critérios identitários, culturais, socioeconômicos e ambientais, orientando o planejamento territorial participativo.",
+          "distractorAnalysis": "Correta. Apresenta corretamente o número de territórios (27), a abrangência (417 municípios), os critérios e a finalidade de planejamento participativo."
+        },
+        {
+          "letter": "E",
+          "text": "Abrange apenas os municípios do litoral e do Recôncavo Baiano, deixando o semiárido e o Extremo Oeste fora das políticas de planejamento territorial.",
+          "distractorAnalysis": "Incorreta. Os 27 Territórios de Identidade cobrem integralmente todo o território estadual, abrangendo os 417 municípios da Bahia."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A Bahia adota 27 Territórios de Identidade (Lei Estadual nº 13.214/2014), agrupando os 417 municípios segundo critérios de pertencimento cultural, socioeconômico e ambiental para o planejamento participativo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-068",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 68,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "association",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre os 27 Territórios de Identidade da Bahia, cada unidade reúne municípios com características geoambientais e econômicas compartilhadas. Assinale a alternativa que associa corretamente um Território de Identidade da Bahia a municípios que o integram e à sua dinâmica característica.",
+      "objectiveExplanation": "O Território de Identidade Bacia do Rio Grande situa-se no Extremo Oeste baiano (abrangendo Barreiras e Luís Eduardo Magalhães), destacando-se nacionalmente na produção mecanizada de grãos e algodão no Cerrado.",
+      "deepExplanation": "Em concursos da Bahia (PMBA, PCBA, SEFAZ), é valioso conhecer alguns Territórios de Identidade icônicos: **Metropolitano de Salvador** (Salvador, Lauro de Freitas, Camaçari etc.); **Bacia do Rio Grande** (Barreiras, Luís Eduardo Magalhães, São Desidério — coração baiano do Matopiba); **Sertão do São Francisco** (Juazeiro, Casa Nova, Sento Sé, Sobradinho — fruticultura irrigada, energia eólica/solar); **Litoral Sul** (Ilhéus, Itabuna, Itacaré — cacau, cabruca, turismo); **Sisal** (Conceição do Coité, Serrinha, Valente); **Vitória da Conquista** (antigo Sudoeste Baiano — café de altitude, serviços); **Extremo Sul** (Teixeira de Freitas, Alcobaça, Caravelas — celulose, pecuária, Abrolhos); e **Costa do Descobrimento** (Porto Seguro, Eunápolis, Santa Cruz Cabrália — turismo histórico e celulose).",
+      "conceptualFoundation": "SEPLAN-BA / SEI — Mapa oficial dos 27 Territórios de Identidade da Bahia.",
+      "resolutionStrategy": "Faça a checagem de pertencimento real município–território e vocação produtiva em cada alternativa.",
+      "trapAnalysis": "A banca costuma misturar municípios de territórios opostos do estado (ex.: pôr Juazeiro no Extremo Sul ou Porto Seguro na Chapada Diamantina).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Território do Sisal — abrange Ilhéus e Itabuna, destacando-se na cultura do cacau sob Mata Atlântica.",
+          "distractorAnalysis": "Incorreta. Ilhéus e Itabuna pertencem ao Território de Identidade Litoral Sul; o Território do Sisal fica no semiárido nordestino baiano (Serrinha, Conceição do Coité, Valente)."
+        },
+        {
+          "letter": "B",
+          "text": "Território Bacia do Rio Grande — situa-se no Extremo Oeste baiano, abrangendo Barreiras e Luís Eduardo Magalhães, com forte destaque no agronegócio mecanizado de grãos e fibras.",
+          "distractorAnalysis": "Correta. Identifica exatamente o território, os municípios-polo e a especialização produtiva no Oeste da Bahia."
+        },
+        {
+          "letter": "C",
+          "text": "Território da Chapada Diamantina — localizado na divisa com Sergipe e Alagoas, abrangendo Paulo Afonso e Glória.",
+          "distractorAnalysis": "Incorreta. Paulo Afonso e Glória pertencem ao Território Itaparica (divisa com AL/PE), longe da Chapada Diamantina."
+        },
+        {
+          "letter": "D",
+          "text": "Território Costa do Descobrimento — abrange Juazeiro e Sobradinho, voltado principalmente à fruticultura irrigada do Rio São Francisco.",
+          "distractorAnalysis": "Incorreta. Juazeiro e Sobradinho pertencem ao Território Sertão do São Francisco; a Costa do Descobrimento reúne Porto Seguro, Santa Cruz Cabrália e Eunápolis."
+        },
+        {
+          "letter": "E",
+          "text": "Território Metropolitano de Salvador — reúne Vitória da Conquista e Barra do Choça, destacando-se pela produção de café arábica de altitude.",
+          "distractorAnalysis": "Incorreta. Vitória da Conquista e Barra do Choça integram o Território Vitória da Conquista (Sudoeste), não a Região Metropolitana de Salvador."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O Território de Identidade Bacia do Rio Grande engloba municípios do Extremo Oeste baiano, como Barreiras e Luís Eduardo Magalhães, polo de soja, milho e algodão."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-069",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01", "GEO-FIS-01"],
+      "questionNumber": 69,
+      "questionType": "classificacao_teorica",
+      "commandType": "except",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Instituída originalmente em 1953 para orientar políticas de planejamento econômico e integração territorial (vinculadas à antiga SPVEA e à atual Sudam), a Amazônia Legal não se confunde exatamente com o bioma Amazônia nem com a Região Norte do IBGE. Sobre a Amazônia Legal, todas as afirmações abaixo estão corretas, EXCETO:",
+      "objectiveExplanation": "A exceção (afirmação incorreta) diz que a Amazônia Legal inclui apenas os sete estados da Região Norte; na verdade, ela abrange nove estados brasileiros (os 7 do Norte + Mato Grosso + parte do Maranhão situada a oeste do meridiano 44° W).",
+      "deepExplanation": "Criada pela Lei nº 1.806/1953 e redefinida com a Constituição de 1988/Lei Complementar nº 124/2007, a Amazônia Legal é uma região de **planejamento econômico e socioambiental** que abrange cerca de 59% do território brasileiro. Engloba **9 estados**: todos os 7 da Região Norte (AC, AM, AP, PA, RO, RR e TO), o estado inteiro de **Mato Grosso** (Centro-Oeste) e a parcela do **Maranhão** situada a oeste do meridiano 44° W (Nordeste). Assim, ela inclui não apenas trechos do bioma Amazônia, mas também grandes áreas do bioma Cerrado e porções do Pantanal (no Mato Grosso).",
+      "conceptualFoundation": "IBGE — Amazônia Legal (Lei nº 1.806/1953 e LC nº 124/2007): conceito de planejamento regional.",
+      "resolutionStrategy": "Atenção ao comando 'EXCETO'. Busque o erro factual clássico que restringe a Amazônia Legal apenas aos 7 estados da Região Norte (esquecendo MT e parte do MA).",
+      "trapAnalysis": "As bancas adoram explorar os três recortes distintos: Bioma Amazônia (critério ecológico), Região Norte (7 estados — IBGE) e Amazônia Legal (9 estados: Norte + MT + oeste do MA).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Abrange cerca de 59% da área territorial do Brasil, sendo uma unidade espacial criada originalmente para planejamento econômico e desenvolvimento regional.",
+          "distractorAnalysis": "Verdadeira sobre a Amazônia Legal (não é a exceção). Foi criada pela Lei nº 1.806/1953 com finalidade de planejamento regional."
+        },
+        {
+          "letter": "B",
+          "text": "Engloba áreas pertencentes não apenas ao bioma Amazônia, mas também porções significativas de outros biomas, como o Cerrado e o Pantanal.",
+          "distractorAnalysis": "Verdadeira sobre a Amazônia Legal. Ao abranger Tocantins, Mato Grosso e parte do Maranhão, inclui amplas áreas de Cerrado e parcela do Pantanal mato-grossense."
+        },
+        {
+          "letter": "C",
+          "text": "Compreende os estados de Mato Grosso (Centro-Oeste) e a porção do Maranhão situada a oeste do meridiano 44° W (Nordeste), além da Região Norte.",
+          "distractorAnalysis": "Verdadeira sobre a Amazônia Legal. Esse é justamente o recorte oficial que totaliza os 9 estados da Amazônia Legal."
+        },
+        {
+          "letter": "D",
+          "text": "Serve de referência para atuação de órgãos federais de desenvolvimento e fiscalização, como a Superintendência do Desenvolvimento da Amazônia (Sudam).",
+          "distractorAnalysis": "Verdadeira sobre a Amazônia Legal. A área de atuação da Sudam coincide com a delimitação legal da Amazônia Legal."
+        },
+        {
+          "letter": "E",
+          "text": "Restringe-se rigorosamente aos sete estados da Região Norte do IBGE, excluindo completamente o Mato Grosso, o Maranhão e o estado da Bahia.",
+          "distractorAnalysis": "Correta (é a EXCEÇÃO pedida no comando). A Bahia de fato está excluída, mas Mato Grosso e o oeste do Maranhão INTEGRAM a Amazônia Legal (totalizando 9 estados, não 7)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A afirmação incorreta (exceção) restringe a Amazônia Legal aos sete estados do Norte; na realidade ela abrange nove estados: os 7 do Norte, Mato Grosso e a porção do Maranhão a oeste do meridiano 44° W."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-070",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-HUM-01"],
+      "questionNumber": 70,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A integração logística e os corredores de transporte desempenham papel decisivo na competitividade econômica do Brasil e da Bahia. Considerando o predomínio histórico do modal rodoviário e os projetos estratégicos de transporte em território baiano, assinale a alternativa correta.",
+      "objectiveExplanation": "A matriz de transportes brasileira é fortemente dependente do modal rodoviário (mais custoso e poluente para longas distâncias). Na Bahia, o projeto estruturante da Ferrovia de Integração Oeste-Leste (FIOL) visa escoar minérios (como o ferro de Caetité) e grãos do Oeste baiano até o Porto Sul, em Ilhéus.",
+      "deepExplanation": "Desde o governo JK na década de 1950, o Brasil consolidou uma matriz de transportes desequilibrada, centrada no modal rodoviário (mais de 60% do transporte de cargas) — eficiente para curtas/médias distâncias e porta a porta, mas caro em combustível, manutenção e emissões de CO₂ para grandes volumes e longas distâncias (onde ferrovias e hidrovias são muito mais competitivas). Na Bahia, cruzam-se rodovias troncais essenciais (BR-116 e BR-101 no sentido norte-sul; BR-242 no sentido leste-oeste). Como alternativa para reduzir o 'custo Bahia/Brasil', avança o corredor estruturante **FIOL (Ferrovia de Integração Oeste-Leste)**, conectando Barreiras/Oeste e Caetité (minério de ferro) ao futuro **Porto Sul** (Ilhéus) e conectando-se também à Ferrovia Norte-Sul em Figueirópolis (TO).",
+      "conceptualFoundation": "Infraestrutura e logística de transportes no Brasil e na Bahia: matriz modal, BR-116/101/242, FIOL e Porto Sul.",
+      "resolutionStrategy": "Relacione o problema estrutural nacional (dependência rodoviária excessiva) ao projeto ferroviário baiano emblemático (FIOL + Porto Sul em Ilhéus).",
+      "trapAnalysis": "A banca costuma trocar o destino portuário da FIOL (colocando Juazeiro ou Vitória da Conquista como porto marítimo) ou dizer que o Brasil transporta mais de 70% de suas cargas por ferrovias.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Brasil possui uma matriz de transportes majoritariamente ferroviária e hidroviária, apresentando o menor custo logístico por tonelada da América Latina.",
+          "distractorAnalysis": "Incorreta. A matriz brasileira é fortemente concentrada no modal rodoviário, gerando custos logísticos elevados para cargas pesadas de longa distância."
+        },
+        {
+          "letter": "B",
+          "text": "A rodovia BR-116 atravessa exclusivamente o Oeste baiano no sentido leste-oeste, ligando Salvador ao estado do Amazonas.",
+          "distractorAnalysis": "Incorreta. A BR-116 é uma rodovia longitudinal (sentido norte-sul) que cruza cidades como Feira de Santana, Jequié e Vitória da Conquista; a rodovia transversal leste-oeste baiana é a BR-242."
+        },
+        {
+          "letter": "C",
+          "text": "Apesar do predomínio rodoviário nacional, a Bahia busca ampliar a multimodalidade por meio da Ferrovia de Integração Oeste-Leste (FIOL), destinada a escoar minérios e grãos até o Porto Sul, em Ilhéus.",
+          "distractorAnalysis": "Correta. Integra o diagnóstico da matriz modal brasileira à principal obra ferroviária e portuária estruturante da Bahia."
+        },
+        {
+          "letter": "D",
+          "text": "O projeto Porto Sul localiza-se na foz do Rio São Francisco, entre Alagoas e Sergipe, sem qualquer ligação com a produção mineral de Caetité.",
+          "distractorAnalysis": "Incorreta. O Porto Sul está localizado no município baiano de Ilhéus (Litoral Sul), justamente para escoar o minério de ferro de Caetité e cargas do oeste via FIOL."
+        },
+        {
+          "letter": "E",
+          "text": "As hidrovias e ferrovias apresentam maior custo por tonelada transportada e maiores emissões de carbono em longas distâncias do que o transporte rodoviário por caminhões.",
+          "distractorAnalysis": "Incorreta. Em longas distâncias e grandes volumes (grãos e minérios), os modais hidroviário e ferroviário são significativamente mais baratos e menos poluentes por tonelada-quilômetro do que o rodoviário."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Diante da forte dependência rodoviária brasileira, a FIOL surge como corredor ferroviário estratégico na Bahia para conectar a produção mineral (como Caetité) e de grãos (Oeste) ao Porto Sul, em Ilhéus."
+      }
+    }
+  ]
+}

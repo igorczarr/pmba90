@@ -1,0 +1,2263 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Língua Portuguesa)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-PORT-091",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 91,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a concordância verbal está inteiramente de acordo com a norma padrão da língua portuguesa, considerando o emprego da partícula \"se\".",
+      "objectiveExplanation": "Na alternativa A, o verbo \"apurar\" é transitivo direto e está acompanhado do pronome apassivador \"se\"; por isso, concorda no plural com o sujeito paciente \"todas as ocorrências registradas no turno noturno\".",
+      "deepExplanation": "Quando o pronome \"se\" acompanha verbo transitivo direto (VTD) ou transitivo direto e indireto (VTDI) sem preposição antes do termo associado, configura-se a voz passiva sintética. Nesse caso, o termo que parece objeto direto é, na verdade, sujeito paciente e impõe concordância ao verbo (\"Apuram-se as ocorrências\" = \"As ocorrências são apuradas\"). Já com verbos transitivos indiretos (VTI), intransitivos (VI) ou de ligação (VL), o \"se\" atua como índice de indeterminação do sujeito, mantendo o verbo obrigatoriamente na 3ª pessoa do singular.",
+      "conceptualFoundation": "Concordância verbal na voz passiva sintética (VTD/VTDI + pronome apassivador \"se\") versus sujeito indeterminado (VTI/VI/VL + índice de indeterminação \"se\").",
+      "resolutionStrategy": "1. Identifique a transitividade do verbo associado ao \"se\". 2. Se for VTD ou VTDI, passe a frase para a voz passiva analítica (\"ser + particípio\"). 3. Faça o verbo concordar com o sujeito paciente. 4. Se houver preposição regida pelo verbo (VTI), trave o verbo no singular.",
+      "trapAnalysis": "A banca mistura na mesma questão frases com \"se\" apassivador e \"se\" indeterminador, induzindo o candidato a deixar no singular verbos como \"apurar\" e \"revisar\" ou a flexionar indevidamente \"precisar de\", \"tratar-se de\" e \"obedecer a\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apuram-se, com rigor técnico, todas as ocorrências registradas no turno noturno do batalhão.",
+          "distractorAnalysis": "Correta. \"Apurar\" é VTD; \"se\" é pronome apassivador; e \"todas as ocorrências registradas no turno noturno\" é sujeito paciente plural, exigindo \"Apuram-se\"."
+        },
+        {
+          "letter": "B",
+          "text": "Precisam-se de novas viaturas equipadas para ampliar o patrulhamento nos bairros periféricos.",
+          "distractorAnalysis": "Incorreta. \"Precisar de\" é VTI (exige preposição \"de\"). Logo, o \"se\" é índice de indeterminação do sujeito e o verbo deve permanecer no singular: \"Precisa-se de novas viaturas\"."
+        },
+        {
+          "letter": "C",
+          "text": "Tratam-se de denúncias anônimas cuja veracidade ainda depende de verificação em campo.",
+          "distractorAnalysis": "Incorreta. Na acepção de \"dizer respeito a\", o verbo \"tratar-se de\" é VTI com sujeito indeterminado, ficando invariavelmente no singular: \"Trata-se de denúncias anônimas\"."
+        },
+        {
+          "letter": "D",
+          "text": "Obedecem-se, durante as operações integradas, aos protocolos estaduais de uso progressivo da força.",
+          "distractorAnalysis": "Incorreta. \"Obedecer\" é VTI regido pela preposição \"a\" (aos protocolos). Por isso, o \"se\" indetermina o sujeito e o correto é \"Obedece-se aos protocolos\"."
+        },
+        {
+          "letter": "E",
+          "text": "Não se revisou, até o encerramento da escala, os relatórios enviados pelas companhias do interior.",
+          "distractorAnalysis": "Incorreta. \"Revisar\" é VTD; \"os relatórios\" é sujeito paciente plural (\"Os relatórios não foram revisados\"), exigindo a forma plural \"Não se revisaram\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente a alternativa A respeita a concordância do verbo transitivo direto apassivado pelo pronome \"se\" com o sujeito paciente no plural."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-092",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 92,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No que se refere à impessoalidade e à concordância do verbo \"haver\" e de seus equivalentes semânticos, assinale a opção correta.",
+      "objectiveExplanation": "Na alternativa B, o verbo \"haver\" está empregado no sentido de \"existir\" (oração sem sujeito) e permaneceu corretamente no singular (\"Havia\"), enquanto \"existir\" é pessoal e concorda com seu sujeito plural (\"existiam\").",
+      "deepExplanation": "O verbo \"haver\" é impessoal — logo, permanece na 3ª pessoa do singular — quando significa \"existir\", \"ocorrer\", \"acontecer\" ou indica tempo decorrido. Nesses casos, o termo subsequente funciona como objeto direto, nunca como sujeito. Quando \"haver\" é verbo auxiliar (\"Eles haviam chegado\"), flexiona normalmente. Por sua vez, \"existir\", \"ocorrer\" e \"acontecer\" são sempre pessoais e concordam com o sujeito, mesmo que posposto.",
+      "conceptualFoundation": "Oração sem sujeito com verbo \"haver\" impessoal versus concordância dos verbos pessoais \"existir\", \"ocorrer\" e \"acontecer\" e do verbo auxiliar \"haver\".",
+      "resolutionStrategy": "1. Substitua mentalmente \"haver\" por \"existir\" ou \"ocorrer\". 2. Se couber, \"haver\" é impessoal e fica no singular (inclusive o auxiliar de sua locução). 3. Se o verbo escrito for \"existir\", \"ocorrer\" ou \"acontecer\", encontre o sujeito e flexione o verbo de acordo com ele.",
+      "trapAnalysis": "A banca costuma trocar o comportamento de \"haver\" pelo de \"existir\" e vice-versa, ou explorar locuções como \"devem haver\" (incorreta) e \"haviam concluído\" (correta, pois \"haver\" é auxiliar).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Houveram diversas falhas na comunicação via rádio durante o deslocamento da guarnição.",
+          "distractorAnalysis": "Incorreta. \"Haver\" no sentido de \"ocorrer/existir\" é impessoal e não tem sujeito, devendo ficar no singular: \"Houve diversas falhas\"."
+        },
+        {
+          "letter": "B",
+          "text": "Havia indícios suficientes para a abordagem, embora não existissem testemunhas oculares no local.",
+          "distractorAnalysis": "Correta. \"Havia\" (impessoal, equivale a \"existiam\") permanece no singular, e \"existissem\" (verbo pessoal) concorda com o sujeito plural \"testemunhas oculares\"."
+        },
+        {
+          "letter": "C",
+          "text": "Devem haver motivos relevantes para que a reunião extraordinária tenha sido antecipada.",
+          "distractorAnalysis": "Incorreta. Em locução verbal com \"haver\" impessoal como verbo principal, a impessoalidade se transmite ao auxiliar: \"Deve haver motivos relevantes\"."
+        },
+        {
+          "letter": "D",
+          "text": "Os soldados já havia concluído a vistoria do perímetro quando a equipe de apoio chegou.",
+          "distractorAnalysis": "Incorreta. Aqui \"haver\" é verbo auxiliar de \"concluir\" (equivale a \"tinham concluído\"), portanto é pessoal e concorda com o sujeito \"Os soldados\": \"haviam concluído\"."
+        },
+        {
+          "letter": "E",
+          "text": "Existe, naquela região do recôncavo, dois postos comunitários em funcionamento permanente.",
+          "distractorAnalysis": "Incorreta. \"Existir\" é verbo pessoal; seu sujeito é \"dois postos comunitários\" (plural), impondo a flexão \"Existem\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Apenas B emprega corretamente a impessoalidade de \"haver\" (singular) e a concordância pessoal de \"existir\" com seu sujeito plural."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-093",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 93,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego do verbo \"fazer\" (e de suas locuções verbais) obedece rigorosamente às regras de concordância da norma culta.",
+      "objectiveExplanation": "Na alternativa C, o verbo \"fazer\" indica tempo decorrido e atua como verbo principal da locução \"vai fazer\"; por isso, sua impessoalidade é transferida ao auxiliar \"ir\", ambos permanecendo corretamente no singular.",
+      "deepExplanation": "O verbo \"fazer\" é impessoal quando exprime tempo decorrido (\"Faz dois anos\") ou fenômenos climáticos/condições meteorológicas (\"Fazia noites muito frias\"). Nessas acepções, não possui sujeito e permanece na 3ª pessoa do singular, inclusive quando acompanhado de verbo auxiliar (\"Deve fazer dez dias\", \"Vai fazer cinco meses\"). Em contrapartida, quando indica ação realizada por um agente (\"Os técnicos fizeram os laudos\") ou completar idade com sujeito explícito (\"A corporação fará duzentos anos\"), é pessoal e concorda com o sujeito.",
+      "conceptualFoundation": "Verbo \"fazer\" impessoal (tempo decorrido e clima) e contaminação da impessoalidade em locuções verbais.",
+      "resolutionStrategy": "1. Verifique o sentido de \"fazer\": tempo decorrido ou clima? 2. Em caso positivo, mantenha no singular tanto \"fazer\" quanto o verbo auxiliar (dever, ir, poder, costumar). 3. Se houver sujeito agente, flexione normalmente.",
+      "trapAnalysis": "As bancas inserem expressões plurais logo após \"fazer\" (\"três semanas\", \"manhãs úmidas\", \"quinze dias\") para que o candidato as confunda com sujeito e flexione o verbo ou seu auxiliar.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Faziam três semanas que o equipamento de leitura de placas aguardava manutenção preventiva.",
+          "distractorAnalysis": "Incorreta. \"Fazer\" indica tempo decorrido, sendo impessoal; deve ficar no singular: \"Fazia três semanas\"."
+        },
+        {
+          "letter": "B",
+          "text": "Naquela estação, costumam fazer manhãs úmidas e neblina intensa nas rodovias estaduais.",
+          "distractorAnalysis": "Incorreta. Indicando condição meteorológica, \"fazer\" é impessoal e transmite a impessoalidade ao auxiliar \"costumar\": \"costuma fazer manhãs úmidas\"."
+        },
+        {
+          "letter": "C",
+          "text": "Vai fazer dois anos que o novo sistema de despacho eletrônico entrou em operação plena.",
+          "distractorAnalysis": "Correta. Expressando tempo decorrido, \"fazer\" é impessoal e obriga o verbo auxiliar \"ir\" a permanecer também na 3ª pessoa do singular: \"Vai fazer dois anos\"."
+        },
+        {
+          "letter": "D",
+          "text": "O comando estima que devem fazer pelo menos quinze dias desde o último registro de ocorrência.",
+          "distractorAnalysis": "Incorreta. Como \"fazer\" indica tempo decorrido, o verbo auxiliar \"dever\" não pode ir para o plural; a forma correta é \"deve fazer\"."
+        },
+        {
+          "letter": "E",
+          "text": "Aquele sargento e o cabo já fazia a ronda no setor central desde o início da madrugada.",
+          "distractorAnalysis": "Incorreta. Aqui \"fazer\" exprime ação praticada pelo sujeito composto \"Aquele sargento e o cabo\"; deve flexionar no plural: \"já faziam\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Em C, \"Vai fazer\" respeita a impessoalidade do verbo \"fazer\" no sentido de tempo decorrido, mantendo ambos os verbos no singular."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-094",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 94,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o verbo concorda corretamente com o sujeito posposto, em conformidade com a norma padrão.",
+      "objectiveExplanation": "Na alternativa D, o sujeito paciente \"os dados atualizados da frota estadual\" está posposto ao verbo transitivo direto \"divulgaram\" acompanhado de \"se\" apassivador, justificando o plural \"Divulgaram-se\".",
+      "deepExplanation": "A ordem inversa (verbo antes do sujeito) é recurso recorrente em provas da FCC e da IBFC para mascarar o verdadeiro sujeito. Mesmo quando a oração se inicia por um adjunto adverbial ou termo preposicionado no singular (\"No relatório\", \"Ao corregedor\"), o verbo deve concordar com o núcleo do sujeito posposto. Ocorrem desvios clássicos com verbos como \"chegar\", \"faltar\", \"restar\", \"surgir\", \"caber\" e verbos na voz passiva sintética.",
+      "conceptualFoundation": "Concordância verbal com sujeito simples posposto ao verbo (ordem inversa da oração).",
+      "resolutionStrategy": "1. Pergunte \"o que\" ou \"quem\" antes do verbo para localizar o sujeito, ignorando adjuntos adverbiais ou objetos preposicionados deslocados. 2. Reordene mentalmente a frase na ordem direta (Sujeito + Verbo). 3. Verifique se o número do verbo corresponde ao núcleo do sujeito.",
+      "trapAnalysis": "Termos no singular antes do verbo (como \"Ao corregedor\", \"ainda\") funcionam como isca visual para manter o verbo no singular, mesmo diante de um sujeito plural logo adiante.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chegou à sede do comando, ainda no fim da tarde, as novas instruções sobre o curso de reciclagem.",
+          "distractorAnalysis": "Incorreta. O sujeito é \"as novas instruções sobre o curso de reciclagem\" (núcleo plural \"instruções\"), exigindo o verbo no plural: \"Chegaram\"."
+        },
+        {
+          "letter": "B",
+          "text": "Falta ainda cerca de quatro etapas decisivas para a conclusão do processo seletivo interno.",
+          "distractorAnalysis": "Incorreta. O sujeito é \"cerca de quatro etapas decisivas\" (plural), o que obriga a flexão verbal para \"Faltam ainda cerca de quatro etapas\"."
+        },
+        {
+          "letter": "C",
+          "text": "Ao corregedor não coube as decisões preliminares relativas ao arquivamento da sindicância.",
+          "distractorAnalysis": "Incorreta. \"Ao corregedor\" é objeto indireto; o sujeito de \"caber\" é \"as decisões preliminares\" (plural), exigindo \"não couberam\"."
+        },
+        {
+          "letter": "D",
+          "text": "Divulgaram-se, após conferência da diretoria administrativa, os dados atualizados da frota estadual.",
+          "distractorAnalysis": "Correta. O termo \"os dados atualizados da frota estadual\" exerce a função de sujeito paciente plural, concordando perfeitamente com \"Divulgaram-se\"."
+        },
+        {
+          "letter": "E",
+          "text": "Restou apenas duas vagas disponíveis para a turma matutina de atendimento pré-hospitalar.",
+          "distractorAnalysis": "Incorreta. O sujeito posposto é \"apenas duas vagas disponíveis\" (núcleo plural \"vagas\"); o verbo deve ser flexionado: \"Restaram\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D o verbo no plural concorda corretamente com o sujeito posposto \"os dados atualizados da frota estadual\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-095",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 95,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando as regras de concordância com sujeito composto anteposto ou posposto ao verbo, assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa E, o sujeito composto \"os capitães responsáveis pelo setor oeste e o tenente da reserva\" está posposto ao verbo; a norma padrão exige ou admite o plural gramatical (\"Participaram\"), que também coincide com o primeiro núcleo no plural.",
+      "deepExplanation": "Com sujeito composto anteposto ao verbo, a regra geral é o plural (\"O sargento e o cabo saíram\"), salvo casos especiais como núcleos sinônimos, gradação ou aposto resumitivo. Já com sujeito composto posposto ao verbo, a norma culta faculta duas opções: a concordância lógica/gramatical (plural, somando os núcleos) ou a concordância atrativa (com o núcleo mais próximo). Entretanto, se o verbo exprimir reciprocidade (\"agrediram-se\", \"abraçaram-se\"), o plural é obrigatório mesmo na posposição.",
+      "conceptualFoundation": "Concordância verbal com sujeito composto anteposto versus posposto, incluindo verbos de ação recíproca.",
+      "resolutionStrategy": "1. Identifique todos os núcleos do sujeito e observe sua posição em relação ao verbo. 2. Se anteposto, aplique o plural (salvo exceções consagradas). 3. Se posposto, verifique se há ideia de reciprocidade (plural obrigatório) ou não (plural ou concordância atrativa com o primeiro núcleo).",
+      "trapAnalysis": "A banca costuma pôr um núcleo singular próximo ao verbo no sujeito composto anteposto ou usar o verbo no singular em caso de ação recíproca posposta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O comandante do pelotão e os seus auxiliares imediatos apresentou o plano tático ao conselho.",
+          "distractorAnalysis": "Incorreta. Sujeito composto anteposto ao verbo exige, em regra, concordância no plural: \"apresentaram\"."
+        },
+        {
+          "letter": "B",
+          "text": "Agrediu-se verbalmente, durante a assembleia do bairro, os dois moradores envolvidos na disputa.",
+          "distractorAnalysis": "Incorreta. Há ideia de reciprocidade (agrediram um ao outro), o que torna obrigatório o plural mesmo com sujeito posposto: \"Agrediram-se\"."
+        },
+        {
+          "letter": "C",
+          "text": "Tanto o edital quanto o cronograma retificado prevê provas objetivas no turno vespertino.",
+          "distractorAnalysis": "Incorreta. Com sujeito composto anteposto unido pela correlação \"tanto... quanto\", a norma culta exige o verbo no plural: \"preveem\"."
+        },
+        {
+          "letter": "D",
+          "text": "Nem a neblina densa nem o tráfego intenso impediu o avanço seguro das equipes de resgate.",
+          "distractorAnalysis": "Incorreta. Quando a conjunção \"nem... nem\" liga núcleos que se somam e não se excluem mutuamente, o sujeito composto anteposto impõe o plural: \"impediram\"."
+        },
+        {
+          "letter": "E",
+          "text": "Participaram da inspeção trimestral os capitães responsáveis pelo setor oeste e o tenente da reserva.",
+          "distractorAnalysis": "Correta. Diante do sujeito composto posposto, o verbo concorda corretamente no plural tanto pela regra gramatical (soma dos núcleos) quanto pela atração ao primeiro núcleo (\"os capitães\")."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A alternativa E aplica corretamente a concordância no plural com sujeito composto posposto, enquanto as demais violam regras obrigatórias de sujeito composto ou reciprocidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-096",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 96,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A respeito da concordância verbal com expressões percentuais, assinale a alternativa que atende à norma padrão.",
+      "objectiveExplanation": "Na alternativa B, não há determinante anteposto ao numeral e existe o especificador no singular \"do efetivo disponível\"; assim, o verbo concorda adequadamente no singular com o especificador (\"permaneceu\").",
+      "deepExplanation": "Nas expressões com porcentagem: (1) se houver determinante anteposto ao numeral (\"Os 12%\", \"Esse 1%\"), o verbo concorda obrigatoriamente com esse determinante; (2) sem determinante, quando há especificador, o verbo pode concordar com o numeral (plural a partir de 2) ou com o especificador; (3) sem especificador nem determinante, o verbo concorda com a parte inteira do numeral (1%, 1,8% e 0,9% → singular; 2%, 2,3% → plural).",
+      "conceptualFoundation": "Concordância verbal com porcentagens: determinante anteposto, parte inteira do numeral e termo especificador.",
+      "resolutionStrategy": "1. Procure artigo ou pronome antes da porcentagem; se houver, ele comanda a concordância. 2. Sem determinante, verifique se existe especificador (\"de...\"). 3. Sem especificador, observe apenas a parte inteira do número (menor que 2 = singular; 2 ou mais = plural).",
+      "trapAnalysis": "A FCC e a IBFC cobram porcentagens fracionárias abaixo de 2% (como 1,8% e 0,9%) e determinantes explícitos antes da porcentagem (\"Os 12%\", \"Esse 1%\") para induzir erro de concordância por atração visual.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os 12% da verba estadual destinada à segurança foi aplicada na compra de coletes balísticos.",
+          "distractorAnalysis": "Incorreta. Há artigo plural anteposto ao percentual (\"Os 12%\"), o que obriga o verbo e o particípio a concordarem no plural: \"foram aplicados\"."
+        },
+        {
+          "letter": "B",
+          "text": "Apenas 15% do efetivo disponível permaneceu de sobreaviso durante o feriado prolongado.",
+          "distractorAnalysis": "Correta. Sem determinante plural antes de \"15%\", a norma padrão aceita plenamente a concordância do verbo no singular com o especificador \"do efetivo disponível\"."
+        },
+        {
+          "letter": "C",
+          "text": "Cerca de 1,8% registraram atraso na entrega dos formulários obrigatórios de recadastramento.",
+          "distractorAnalysis": "Incorreta. Sem especificador nem determinante, a concordância segue a parte inteira do número (1,8% tem parte inteira 1, menor que 2), impondo o singular: \"registrou\"."
+        },
+        {
+          "letter": "D",
+          "text": "Esse 1% dos candidatos inscritos foram eliminados logo na conferência documental inicial.",
+          "distractorAnalysis": "Incorreta. O determinante singular \"Esse\" anteposto ao percentual \"1%\" comanda obrigatoriamente a concordância no singular: \"foi eliminado\"."
+        },
+        {
+          "letter": "E",
+          "text": "Cerca de 0,9% não concluíram o módulo introdutório dentro do prazo regulamentar previsto.",
+          "distractorAnalysis": "Incorreta. Sem termo especificador, \"0,9%\" tem parte inteira zero (menor que 2), exigindo o verbo no singular: \"não concluiu\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Em B, sem determinante anteposto, o verbo concorda corretamente com o especificador no singular \"do efetivo disponível\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-097",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 97,
+      "questionType": "concordancia",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a concordância verbal com expressão partitiva ou coletiva especificada está INCORRETA segundo a norma padrão.",
+      "objectiveExplanation": "A alternativa D está incorreta porque, ao optar pela concordância plural no verbo (\"demonstraram\") com o especificador da expressão partitiva \"A maioria dos recrutas aprovados\", o predicativo do sujeito também deve ir para o plural (\"satisfeitos\").",
+      "deepExplanation": "Nas expressões partitivas (\"a maioria de\", \"grande parte de\", \"a metade de\", \"boa parcela de\") seguidas de determinante no plural, a norma culta admite tanto o verbo no singular (concordando com o núcleo partitivo) quanto no plural (concordando com o especificador). Contudo, exige-se coerência interna de concordância ao longo da oração: se o verbo vai para o plural em concordância com o especificador plural, o adjetivo predicativo também deve ir para o plural; se o verbo fica no singular, o predicativo acompanha o singular. Além disso, quando não há especificador plural, o verbo fica obrigatoriamente no singular.",
+      "conceptualFoundation": "Concordância verbal e coerência de número com expressões partitivas seguidas de termo no plural (e proibição de concordância híbrida/incoerente entre verbo e predicativo).",
+      "resolutionStrategy": "1. Identifique a expressão partitiva e seu especificador. 2. Lembre-se de que singular e plural verbais são ambos válidos quando há especificador plural. 3. Confira se o particípio, o pronome e o adjetivo predicativo mantêm a mesma opção de número e gênero do verbo!",
+      "trapAnalysis": "A banca costuma testar a falsa regra de que \"a maioria dos...\" só aceita singular — na verdade aceita ambos — e depois esconde o erro real na falta de paralelismo entre verbo (plural) e predicativo (singular) ou na ausência de especificador plural.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Grande parte dos policiais designados para o evento compareceu ao briefing ainda de manhã.",
+          "distractorAnalysis": "Correta (portanto não responde ao comando INCORRETA). O verbo no singular \"compareceu\" concorda perfeitamente com o núcleo partitivo \"Grande parte\"."
+        },
+        {
+          "letter": "B",
+          "text": "A maioria das viaturas inspecionadas pela oficina apresentou desgaste acentuado nos pneus.",
+          "distractorAnalysis": "Correta. O verbo no singular \"apresentou\" estabelece concordância gramatical regular com o núcleo \"A maioria\"."
+        },
+        {
+          "letter": "C",
+          "text": "Boa parcela dos moradores da localidade relataram melhoria significativa na iluminação pública.",
+          "distractorAnalysis": "Correta. Com expressão partitiva seguida de especificador plural (\"dos moradores\"), a norma culta admite a concordância atrativa no plural (\"relataram\")."
+        },
+        {
+          "letter": "D",
+          "text": "A maioria dos recrutas aprovados na etapa física demonstraram estar satisfeito com o treinamento.",
+          "distractorAnalysis": "Incorreta (gabarito). Ao optar pelo plural no verbo \"demonstraram\" (em concordância com \"dos recrutas aprovados\"), é obrigatório manter o plural também no predicativo: \"satisfeitos\". O choque plural/singular viola a coerência sintática da concordância."
+        },
+        {
+          "letter": "E",
+          "text": "A metade das equipes destacadas para o litoral recebeu o novo kit de comunicação satelital.",
+          "distractorAnalysis": "Correta. O verbo \"recebeu\" concorda adequadamente no singular com o núcleo \"A metade\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A alternativa D incorre em incoerência de concordância ao combinar verbo no plural (\"demonstraram\") com predicativo do sujeito no singular (\"satisfeito\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-098",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 98,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a concordância verbal com expressões do tipo \"um dos que\" ou \"uma das que\" está rigorosamente adequada à norma padrão e à coerência semântica do enunciado.",
+      "objectiveExplanation": "Na alternativa A, o verbo \"participaram\" está no plural em concordância com \"os oficiais\", atendendo à norma padrão para a estrutura \"um dos que\" sem restrição semântica de exclusividade.",
+      "deepExplanation": "Na construção \"um dos que\" (ou \"uma das que\"), a regra geral admite o verbo no singular ou no plural (preferência clássica pelo plural, referindo-se ao grupo). Entretanto, quando o sentido da frase impõe exclusividade (ex.: \"foi um dos poucos que obteve a nota máxima individual\" em caso de prêmio único, ou \"foi o único dos que compareceram que assinou\"), o singular se torna exigível. Em contrapartida, quando o sentido exige ação coletiva ou mútua (\"um dos que se abraçaram\", \"um dos que se entreolharam\"), apenas o plural é aceitável — jamais o singular!",
+      "conceptualFoundation": "Concordância verbal com a expressão \"um dos que\" e restrição semântica por reciprocidade ou exclusividade.",
+      "resolutionStrategy": "1. Verifique se a ação pode ser praticada individualmente ou exige pluralidade (ex.: reciprocidade, concorrência). 2. Confira a coerência entre os demais termos do período e o número escolhido. 3. Elimine alternativas com erro de concordância em outro verbo da frase.",
+      "trapAnalysis": "A banca combina a expressão \"um dos que\" com verbos recíprocos (\"se despediram\", \"se cumprimentaram\") ou insere erros de concordância numérica/verbal em uma segunda oração para despistar o candidato.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O instrutor foi um dos oficiais que participaram da elaboração do manual de policiamento comunitário.",
+          "distractorAnalysis": "Correta. Na construção \"um dos que\" com ação partilhada pelo grupo, o plural \"participaram\" é a forma preferencial e plenamente correta na norma culta."
+        },
+        {
+          "letter": "B",
+          "text": "O tenente foi um dos dois comandantes que se abraçou longamente ao término da cerimônia de passagem.",
+          "distractorAnalysis": "Incorreta. A ação de abraçar-se mutuamente (reciprocidade entre os dois comandantes) exige obrigatoriamente o verbo no plural: \"se abraçaram\"."
+        },
+        {
+          "letter": "C",
+          "text": "Salvador figura entre uma das capitais brasileiras que mais recebeu investimentos em videomonitoramento este ano.",
+          "distractorAnalysis": "Incorreta. Além da redundância estilística \"entre uma das\", o verbo \"recebeu\" cria ambiguidade indevida e o correto para concordância com \"capitais\" seria \"receberam\" (além de \"é uma das capitais\" ou \"figura entre as capitais\")."
+        },
+        {
+          "letter": "D",
+          "text": "Aquele sargento foi o único dos militares presentes que se dispuseram a permanecer no plantão extra.",
+          "distractorAnalysis": "Incorreta. Com a expressão \"o único dos... que\", o antecedente lógico de \"que\" é o termo exclusivo \"o único\", exigindo obrigatoriamente o verbo no singular: \"que se dispôs\"."
+        },
+        {
+          "letter": "E",
+          "text": "Ela foi uma das candidatas que concluiu todas as etapas práticas e foram aprovadas na turma inaugural.",
+          "distractorAnalysis": "Incorreta. Há quebra inadmissível de paralelismo/concordância dentro do mesmo sujeito relativo \"que\": \"concluiu\" (singular) combinado com \"foram aprovadas\" (plural)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente a alternativa A respeita plenamente a concordância e o paralelismo sintático da construção \"um dos que\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-099",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 99,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando as regras especiais de concordância do verbo \"ser\", assinale a alternativa CORRETA segundo a norma padrão.",
+      "objectiveExplanation": "Na alternativa E, na indicação de horas sem sujeito explícito, o verbo \"ser\" concorda corretamente com o numeral \"duas\" (\"Eram exatamente duas horas\"), e na indicação de distância unitária permanece corretamente no singular (\"é apenas um quilômetro\").",
+      "deepExplanation": "O verbo \"ser\" apresenta regras peculiares de concordância: (1) na indicação de horas, datas e distâncias sem sujeito explícito, concorda com o numeral (\"São duas horas\", \"É uma hora\", \"Hoje são quinze de maio\" ou \"Hoje é dia quinze de maio\"); (2) diante das expressões quantitativas \"é muito\", \"é pouco\", \"é suficiente\", \"é bastante\" indicando medida, preço ou quantidade global, permanece invariável no singular (\"Dois quilômetros é pouco\"); (3) quando o sujeito é pessoa (\"O comandante\") e o predicativo é coisa no plural, prevalece a concordância com a pessoa (\"O comandante era só elogios\").",
+      "conceptualFoundation": "Concordância especial do verbo \"ser\" (horas, datas, quantidades globais e sujeito personativo).",
+      "resolutionStrategy": "1. Identifique se \"ser\" indica hora, data, distância ou quantidade global. 2. Em datas sem a palavra \"dia\", concorde com o numeral; com \"dia\" explícito, concorde no singular. 3. Em expressões de suficiência/excesso (\"é pouco\", \"é demais\", \"é muito\"), trave no singular.",
+      "trapAnalysis": "A banca costuma colocar \"Hoje é quinze\", \"São meio-dia\", \"Cinquenta reais são pouco\" ou \"São três quilômetros de caminhada, o que são muito\" para capturar o leitor pelo som coloquial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Já era quase duas horas da madrugada quando a central recebeu o chamado de emergência.",
+          "distractorAnalysis": "Incorreta. Na indicação de horas sem sujeito explícito, o verbo \"ser\" concorda com o numeral: \"Já eram quase duas horas\"."
+        },
+        {
+          "letter": "B",
+          "text": "Hoje são dia 12 de março, data prevista para o encerramento das inscrições no curso.",
+          "distractorAnalysis": "Incorreta. Estando explícita a palavra \"dia\" (no singular), o verbo \"ser\" concorda com ela: \"Hoje é dia 12 de março\"."
+        },
+        {
+          "letter": "C",
+          "text": "Quinhentos metros de isolamento preventivo são pouco diante da dimensão da área atingida.",
+          "distractorAnalysis": "Incorreta. Diante de expressão indicando quantidade/suficiência tomada como unidade global (\"é pouco\", \"é muito\", \"é suficiente\"), o verbo \"ser\" fica no singular: \"é pouco\"."
+        },
+        {
+          "letter": "D",
+          "text": "O instrutor-chefe eram as esperanças da turma para revisar o conteúdo antes da avaliação.",
+          "distractorAnalysis": "Incorreta. Quando o sujeito designa pessoa (\"O instrutor-chefe\") e o predicativo é substantivo comum plural, a concordância recai sobre a pessoa: \"era as esperanças\"."
+        },
+        {
+          "letter": "E",
+          "text": "Eram exatamente duas horas quando o turno foi encerrado, e da sede até o posto é apenas um quilômetro.",
+          "distractorAnalysis": "Correta. \"Eram\" concorda com o numeral \"duas horas\", e \"é\" concorda corretamente com \"apenas um quilômetro\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A alternativa E observa com exatidão a concordância do verbo \"ser\" tanto na expressão de hora (plural) quanto na indicação de distância unitária (singular)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-100",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 100,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a concordância verbal com o pronome relativo \"que\" ou \"quem\" respeita integralmente a norma padrão.",
+      "objectiveExplanation": "Na alternativa C, o sujeito é o pronome relativo \"que\", cujo antecedente é \"nós\"; portanto, o verbo concorda corretamente na 1ª pessoa do plural (\"identificamos\").",
+      "deepExplanation": "Quando o sujeito da oração adjetiva é o pronome relativo \"que\", o verbo concorda em pessoa e número com o antecedente desse pronome (\"Fomos nós que fizemos\", \"Fui eu que vi\"). Quando o sujeito é o pronome relativo \"quem\", a concordância rigorosa e preferencial se faz na 3ª pessoa do singular (\"Fui eu quem viu\", \"Fomos nós quem resolveu\"), embora alguns gramáticos aceitem também concordância com o antecedente (\"Fui eu quem vi\"). Entretanto, a combinação de \"que\" com pessoa verbal incompatível com o antecedente (\"Fui eu que realizou\") constitui erro grave.",
+      "conceptualFoundation": "Concordância verbal com os pronomes relativos \"que\" e \"quem\" em função de sujeito.",
+      "resolutionStrategy": "1. Identifique se o relativo é \"que\" ou \"quem\". 2. Para \"que\", localize exatamente seu antecedente e ajuste pessoa e número do verbo a ele. 3. Para \"quem\", prefira sempre a 3ª pessoa do singular (ou, excepcionalmente, o antecedente — nunca uma 3ª pessoa do plural se o antecedente for \"nós\" ou \"eu\"!).",
+      "trapAnalysis": "A banca costuma trocar a pessoa verbal logo após \"que\" (\"Fui eu que redigiu\", \"Fomos nós que assumiu\") explorando o hábito da oralidade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fui eu que elaborou o primeiro esboço do relatório circunstanciado de serviço.",
+          "distractorAnalysis": "Incorreta. O antecedente do pronome relativo \"que\" é \"eu\" (1ª pessoa do singular), exigindo o verbo \"elaborei\": \"Fui eu que elaborei\"."
+        },
+        {
+          "letter": "B",
+          "text": "Não seremos nós que vai recuar diante das exigências técnicas da operação integrada.",
+          "distractorAnalysis": "Incorreta. O antecedente de \"que\" é \"nós\" (1ª pessoa do plural), impondo a forma verbal \"vamos\" (ou \"iremos\"), nunca \"vai\"."
+        },
+        {
+          "letter": "C",
+          "text": "Fomos nós que identificamos a falha elétrica no sistema de iluminação do pátio.",
+          "distractorAnalysis": "Correta. O pronome relativo \"que\" retoma o antecedente \"nós\", levando o verbo \"identificamos\" perfeitamente à 1ª pessoa do plural."
+        },
+        {
+          "letter": "D",
+          "text": "Foi você quem protocolaram os requerimentos atrasados no setor de recursos humanos.",
+          "distractorAnalysis": "Incorreta. Com o antecedente \"você\" (singular) e o relativo \"quem\", o verbo jamais pode ir para a 3ª pessoa do plural; o correto é \"protocolou\"."
+        },
+        {
+          "letter": "E",
+          "text": "Serão os novos agentes que assumirá a triagem das chamadas durante a madrugada.",
+          "distractorAnalysis": "Incorreta. O antecedente de \"que\" é \"os novos agentes\" (plural), obrigando a flexão verbal \"assumirão\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Apenas em C o verbo concorda adequadamente em pessoa e número com o antecedente do pronome relativo \"que\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-101",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 101,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a concordância verbal com as expressões \"mais de um\", \"menos de dois\", \"cerca de\" ou \"perto de\" está em conformidade com a norma culta.",
+      "objectiveExplanation": "Na alternativa C, a expressão \"Mais de um\" está associada a verbo que indica reciprocidade (\"se culparam\"), caso em que o plural é obrigatório segundo a norma padrão.",
+      "deepExplanation": "A expressão \"mais de um\" leva, em regra, o verbo ao singular (\"Mais de um policial compareceu\"). Contudo, o plural torna-se obrigatório em duas hipóteses clássicas de prova: (1) quando a expressão vem repetida (\"Mais de um policial, mais de um agente compareceram\") e (2) quando o verbo exprime reciprocidade (\"Mais de um motorista se agrediram\"). Já \"cerca de\", \"perto de\" e \"menos de dois\" levam o verbo a concordar com o numeral subsequente (\"Menos de dois veículos chegaram\").",
+      "conceptualFoundation": "Concordância verbal com expressões aproximativas (\"mais de um\", \"menos de dois\", \"cerca de\", \"perto de\") e exceções de repetição e reciprocidade.",
+      "resolutionStrategy": "1. Diante de \"mais de um\", procure dois sinais de plural obrigatório: repetição da expressão ou ação recíproca (\"um ao outro\"). 2. Sem esses sinais, mantenha no singular. 3. Para \"menos de dois\" e \"cerca de\", olhe o número: \"dois\" exige plural; \"um\" exige singular.",
+      "trapAnalysis": "A banca explora o contraste entre a regra geral (\"Mais de um\" = singular) e a exceção de reciprocidade/repetição (= plural), além de confundir o candidato com \"menos de dois\" (que soa singular, mas exige plural porque concorda com \"dois\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mais de um agente de trânsito receberam a mesma advertência por escrito naquele mês.",
+          "distractorAnalysis": "Incorreta. Não há repetição nem reciprocidade (receber advertência não é ação mútua entre si); pela regra geral, o verbo fica no singular: \"recebeu\"."
+        },
+        {
+          "letter": "B",
+          "text": "Menos de dois pelotões permaneceu disponível para atender às ocorrências da zona norte.",
+          "distractorAnalysis": "Incorreta. A expressão \"Menos de dois\" concorda com o numeral \"dois\" (plural), exigindo \"permaneceram disponíveis\"."
+        },
+        {
+          "letter": "C",
+          "text": "Mais de um condutor envolvido na colisão se culparam mutuamente antes da chegada da perícia.",
+          "distractorAnalysis": "Correta. O verbo \"culpar-se\" acompanhado de \"mutuamente\" exprime reciprocidade clara, tornando obrigatório o verbo no plural: \"se culparam\"."
+        },
+        {
+          "letter": "D",
+          "text": "Mais de um comandante, mais de um instrutor subscreveu o documento de solicitação de reforço.",
+          "distractorAnalysis": "Incorreta. Quando a expressão \"mais de um\" é repetida no sujeito, o verbo deve ir obrigatoriamente para o plural: \"subscreveram\"."
+        },
+        {
+          "letter": "E",
+          "text": "Cerca de oitenta mil candidatos se inscreveu na edição anterior do certame estadual.",
+          "distractorAnalysis": "Incorreta. Em \"Cerca de oitenta mil candidatos\", o verbo concorda com o numeral plural \"oitenta mil candidatos\": \"se inscreveram\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Em C, a ideia de reciprocidade expressa por \"se culparam mutuamente\" exige obrigatoriamente o plural mesmo com \"Mais de um\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-102",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 102,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a concordância verbal com sujeito oracional está inteiramente correta.",
+      "objectiveExplanation": "Na alternativa E, o sujeito do verbo \"convém\" é a oração substantiva subjetiva \"que se revisem todos os laudos técnicos\", impondo obrigatoriamente a 3ª pessoa do singular a \"convém\" (enquanto \"revisem\" concorda no plural com \"todos os laudos técnicos\").",
+      "deepExplanation": "Sempre que o sujeito de um verbo for uma oração inteira (oração subordinada substantiva subjetiva, desenvolvida com \"que/se\" ou reduzida de infinitivo), o verbo da oração principal permanece invariavelmente na 3ª pessoa do singular. O teste prático é substituir toda a oração sujeito pelo pronome \"ISSO\": se \"ISSO convém / falta / cabe / basta\" soar natural, o verbo principal jamais poderá ir para o plural — mesmo que existam termos no plural dentro da oração subordinada.",
+      "conceptualFoundation": "Concordância verbal com sujeito oracional (oração subordinada substantiva subjetiva).",
+      "resolutionStrategy": "1. Substitua a oração subordinada (ou o infinitivo + complementos) pela palavra \"ISSO\". 2. Mantenha o verbo principal na 3ª pessoa do singular (\"ISSO convém\", \"ISSO basta\"). 3. Depois, confira separadamente a concordância interna da própria oração subordinada.",
+      "trapAnalysis": "A banca enche a oração subordinada de substantivos no plural (\"todos os procedimentos\", \"novas viaturas\", \"as testemunhas\") para tentar atrair o verbo principal para o plural.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ainda faltam apurar as circunstâncias exatas que provocaram o acidente no trevo rodoviário.",
+          "distractorAnalysis": "Incorreta. O sujeito de \"faltar\" é a oração \"apurar as circunstâncias exatas\" (= ISSO falta). Logo, o correto é \"Ainda falta apurar\"."
+        },
+        {
+          "letter": "B",
+          "text": "Cabem aos órgãos fiscalizadores conferir os registros eletrônicos de entrada e saída.",
+          "distractorAnalysis": "Incorreta. O sujeito de \"caber\" é a oração \"conferir os registros eletrônicos\" (= ISSO cabe). O verbo principal fica no singular: \"Cabe aos órgãos fiscalizadores\"."
+        },
+        {
+          "letter": "C",
+          "text": "Não bastam que sejam apresentadas justificativas genéricas sem comprovação documental.",
+          "distractorAnalysis": "Incorreta. O sujeito de \"bastar\" é a oração \"que sejam apresentadas justificativas genéricas\" (= ISSO não basta), exigindo o singular: \"Não basta\"."
+        },
+        {
+          "letter": "D",
+          "text": "Parecem imprescindíveis reforçar a vigilância nas áreas escolares durante o horário de saída.",
+          "distractorAnalysis": "Incorreta. O sujeito de \"parecer imprescindível\" é a oração \"reforçar a vigilância\" (= ISSO parece imprescindível); logo, \"Parece imprescindível\"."
+        },
+        {
+          "letter": "E",
+          "text": "Convém que se revisem todos os laudos técnicos emitidos antes da consolidação do relatório final.",
+          "distractorAnalysis": "Correta. \"Convém\" fica no singular por ter sujeito oracional (\"ISSO convém\"), e \"revisem\" concorda no plural com seu sujeito paciente \"todos os laudos técnicos\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente E mantém no singular o verbo principal de sujeito oracional (\"Convém\") e flexiona corretamente o verbo apassivado da oração subordinada (\"se revisem\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-103",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 103,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No tocante à concordância verbal com nomes próprios ou títulos de forma plural, assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa B, \"Os Estados Unidos\" vem antecedido de artigo definido no plural, o que impõe obrigatoriamente o verbo no plural (\"ampliaram\"), enquanto \"Minas Gerais\" sem artigo exige o singular.",
+      "deepExplanation": "Com topônimos, gentílicos ou títulos de obras em forma plural (Estados Unidos, Alagoas, Minas Gerais, Campinas, Os Lusíadas): se o nome vier precedido de artigo no plural, o verbo vai obrigatoriamente para o plural; se não houver artigo (ou se o artigo for singular, como \"O Amazonas\"), o verbo fica obrigatoriamente no singular. No caso específico de títulos de obras precedidos de artigo plural, admite-se também o singular quando se pensa na obra como unidade (\"Os Sertões é uma obra-prima\"), mas com topônimos sem artigo o plural é sempre incorreto.",
+      "conceptualFoundation": "Concordância verbal com nomes próprios de forma plural, determinada pela presença ou ausência de artigo definido plural.",
+      "resolutionStrategy": "1. Observe se há artigo definido plural (\"os/as\") imediatamente antes do nome próprio plural. 2. Se houver artigo plural em topônimo, flexione o verbo no plural. 3. Se não houver artigo, mantenha o verbo no singular.",
+      "trapAnalysis": "A banca costuma retirar o artigo de \"Estados Unidos\" e manter o verbo no plural, ou colocar o artigo \"As Alagoas / Os Estados Unidos\" e deixar o verbo no singular.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Estados Unidos firmaram novo acordo de cooperação técnica em segurança cibernética.",
+          "distractorAnalysis": "Incorreta. Sem o artigo definido plural antes do topônimo, o verbo deve ficar no singular: \"Estados Unidos firmou\" (para usar plural, exige-se \"Os Estados Unidos\")."
+        },
+        {
+          "letter": "B",
+          "text": "Os Estados Unidos ampliaram o intercâmbio policial, enquanto Minas Gerais manteve o programa estadual.",
+          "distractorAnalysis": "Correta. \"Os Estados Unidos\" (com artigo plural) exige o plural \"ampliaram\"; \"Minas Gerais\" (sem artigo) exige o singular \"manteve\"."
+        },
+        {
+          "letter": "C",
+          "text": "Alagoas registraram redução significativa nos índices de criminalidade violenta em 2025.",
+          "distractorAnalysis": "Incorreta. Sem artigo plural anteposto, \"Alagoas\" leva o verbo obrigatoriamente ao singular: \"Alagoas registrou\"."
+        },
+        {
+          "letter": "D",
+          "text": "Campinas sediaram, na semana passada, o congresso nacional de polícia comunitária.",
+          "distractorAnalysis": "Incorreta. Topônimo plural sem artigo definido exige concordância no singular: \"Campinas sediou\"."
+        },
+        {
+          "letter": "E",
+          "text": "Os Andes separa geograficamente a faixa costeira ocidental do restante da América do Sul.",
+          "distractorAnalysis": "Incorreta. Precedido do artigo plural \"Os\", o topônimo impõe o verbo no plural: \"Os Andes separam\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente a alternativa B respeita a regra do artigo definido plural para topônimos de forma plural (com artigo → plural; sem artigo → singular)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-104",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 104,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que todas as formas verbais estão corretamente flexionadas quanto à concordância, segundo a norma padrão.",
+      "objectiveExplanation": "Na alternativa A, \"trata-se de\" permanece corretamente no singular (sujeito indeterminado), e \"deverá haver\" transmite corretamente a impessoalidade de \"haver\" (sentido de existir) ao auxiliar \"deverá\".",
+      "deepExplanation": "Esta questão integra dois pontos críticos de concordância verbal em provas policiais: os verbos que se mantêm sempre no singular em construções impessoais ou de sujeito indeterminado (\"trata-se de\", \"basta de\", \"deve haver\", \"pode haver\", \"há de haver\") e os verbos pessoais equivalentes (\"pode existir\", \"podem existir\", \"sobram\"). Atenção especial à locução \"tratar-se de\": jamais se flexiona para \"tratam-se de\" no sentido de \"dizer respeito a\".",
+      "conceptualFoundation": "Construções de sujeito indeterminado (\"tratar-se de\", \"bastar de\") e locuções verbais com verbos impessoais.",
+      "resolutionStrategy": "1. Teste cada verbo isoladamente: há sujeito explícito? 2. Se for \"tratar-se de\" ou \"bastar de\", trave na 3ª pessoa do singular. 3. Se for locução verbal com \"haver\" existencial ou \"fazer\" temporal, trave o auxiliar também no singular.",
+      "trapAnalysis": "A presença de substantivos no plural em sequência (\"medidas urgentes\", \"modificações\", \"recursos\") induz o candidato a pluralizar tanto \"trata-se\" quanto os auxiliares de \"haver\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trata-se de medidas urgentes, e deverá haver fiscalização rigorosa durante todo o período festivo.",
+          "distractorAnalysis": "Correta. \"Trata-se de\" (VTI com índice de indeterminação) fica no singular, e \"deverá haver\" mantém o auxiliar no singular em razão da impessoalidade de \"haver\"."
+        },
+        {
+          "letter": "B",
+          "text": "Basta de desculpas administrativas; poderiam haver soluções imediatas se houvesse planejamento prévio.",
+          "distractorAnalysis": "Incorreta. \"Basta de\" está correto no singular, mas \"poderiam haver\" está errado porque \"haver\" existencial contamina o auxiliar: o correto é \"poderia haver\"."
+        },
+        {
+          "letter": "C",
+          "text": "Ainda não se tratavam de suspeitos confirmados quando as imagens foram compartilhadas em grupo.",
+          "distractorAnalysis": "Incorreta. Na acepção de \"dizer respeito a\", \"tratar-se de\" é invariável no singular: \"não se tratava de suspeitos confirmados\"."
+        },
+        {
+          "letter": "D",
+          "text": "Hão de haver novos concursos nos próximos exercícios para recompor o efetivo regional.",
+          "distractorAnalysis": "Incorreta. Na locução \"haver de haver\", o verbo principal \"haver\" (existir) é impessoal, obrigando o auxiliar a ficar no singular: \"Há de haver\"."
+        },
+        {
+          "letter": "E",
+          "text": "Para conter o problema, devem bastar as advertências formais que já foram lavradas, mas não se precisam de mais relatórios.",
+          "distractorAnalysis": "Incorreta. \"Precisar de\" é VTI acompanhado do índice de indeterminação \"se\", devendo ficar obrigatoriamente no singular: \"não se precisa de mais relatórios\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente a alternativa A respeita corretamente a invariabilidade de \"trata-se de\" e da locução verbal com \"haver\" impessoal (\"deverá haver\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-105",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 105,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a concordância verbal com sujeito composto seguido de aposto resumitivo (ou formado por núcleos em gradação/sinonímia) respeita a norma padrão.",
+      "objectiveExplanation": "Na alternativa D, os núcleos do sujeito composto (\"O rádio, a lanterna tática, o colete balístico\") são resumidos pelo pronome indefinido \"nada\", que impõe obrigatoriamente o verbo no singular (\"faltava\").",
+      "deepExplanation": "Quando um sujeito composto formado por vários substantivos é sintetizado por um aposto resumitivo representado por pronome indefinido no singular (\"tudo\", \"nada\", \"ninguém\", \"nenhum\", \"cada um\"), o verbo concorda obrigatoriamente com esse elemento resumitivo, isto é, na 3ª pessoa do singular. Com núcleos sinônimos ou em gradação ascendente, a norma culta admite tanto o singular (ênfase na unidade conceitual) quanto o plural; porém, com aposto resumitivo \"tudo/nada/ninguém\", o singular é regra rígida cobrada pela FCC e pela IBFC.",
+      "conceptualFoundation": "Concordância verbal com sujeito composto sintetizado por aposto resumitivo (\"tudo\", \"nada\", \"ninguém\").",
+      "resolutionStrategy": "1. Procure palavras resumitivas logo após uma enumeração (\"tudo\", \"nada\", \"ninguém\", \"nenhum\"). 2. Se houver, esqueça a enumeração longa e concorde o verbo diretamente no singular com o aposto resumitivo.",
+      "trapAnalysis": "A longa lista de itens no início da frase (às vezes incluindo substantivos no plural) leva o candidato desatento a colocar o verbo no plural após \"tudo\" ou \"nada\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os ofícios, os pareceres jurídicos e as planilhas de custo, tudo já foram encaminhados à diretoria.",
+          "distractorAnalysis": "Incorreta. O aposto resumitivo \"tudo\" obriga a concordância do verbo e do particípio no singular: \"tudo já foi encaminhado\"."
+        },
+        {
+          "letter": "B",
+          "text": "Os vizinhos, os comerciantes, os transeuntes, ninguém souberam informar a direção do veículo.",
+          "distractorAnalysis": "Incorreta. O pronome indefinido \"ninguém\" resume os núcleos anteriores e impõe o verbo no singular: \"ninguém soube informar\"."
+        },
+        {
+          "letter": "C",
+          "text": "As câmeras, os sensores e os alarmes, nenhum funcionaram durante a queda de energia.",
+          "distractorAnalysis": "Incorreta. O termo resumitivo \"nenhum\" está no singular e exige o verbo na 3ª pessoa do singular: \"nenhum funcionou\"."
+        },
+        {
+          "letter": "D",
+          "text": "O rádio, a lanterna tática e o colete balístico, nada faltava na conferência do material de campo.",
+          "distractorAnalysis": "Correta. O aposto resumitivo \"nada\" sintetiza todos os elementos enumerados e impõe adequadamente o verbo no singular: \"faltava\"."
+        },
+        {
+          "letter": "E",
+          "text": "O sargento, o cabo e o soldado, cada um assumiram um posto específico na barreira policial.",
+          "distractorAnalysis": "Incorreta. A expressão resumitiva \"cada um\" exige obrigatoriamente o verbo no singular: \"cada um assumiu\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D o verbo concorda corretamente no singular com o aposto resumitivo \"nada\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-106",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 106,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando as regras de concordância nominal com expressões do tipo \"é proibido\", \"é necessário\" e \"é bom\", assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa D, o substantivo \"entrada\" vem determinado pelo artigo \"a\" (\"a entrada\"), o que impõe concordância feminina em \"É proibida a entrada\", enquanto \"cautela\" está sem determinante, mantendo \"necessário\" invariável no masculino singular.",
+      "deepExplanation": "Nas construções formadas pelo verbo \"ser\" + adjetivo predicativo (\"é bom\", \"é mau\", \"é necessário\", \"é preciso\", \"é proibido\", \"é permitido\"), a regra depende diretamente da presença ou ausência de determinante (artigo, pronome ou adjetivo) antes do substantivo: (1) sem determinante, o adjetivo fica invariável no masculino singular (\"É proibido entrada\", \"É necessário cautela\"); (2) com determinante, o adjetivo concorda em gênero e número com o substantivo (\"É proibida a entrada\", \"São necessárias novas cautelas\").",
+      "conceptualFoundation": "Concordância nominal das expressões predicativas \"é proibido\", \"é necessário\", \"é bom\" e \"é preciso\" conforme a determinação do substantivo.",
+      "resolutionStrategy": "1. Localize o substantivo sujeito (entrada, cautela, paciência, permanência). 2. Verifique se há artigo ou pronome imediatamente antes dele. 3. Se houver, flexione o adjetivo; se não houver, deixe-o no masculino singular.",
+      "trapAnalysis": "A banca costuma colocar um substantivo feminino sem artigo seguido de adjetivo no feminino (\"É necessária atenção\") ou um substantivo feminino com artigo seguido de adjetivo no masculino (\"É proibido a entrada\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É proibido a permanência de veículos particulares no estacionamento reservado às viaturas.",
+          "distractorAnalysis": "Incorreta. Como \"permanência\" vem determinada pelo artigo feminino \"a\", a expressão deve concordar no feminino: \"É proibida a permanência\"."
+        },
+        {
+          "letter": "B",
+          "text": "Para conduzir a abordagem noturna com segurança, é necessária cautela e atenção constantes.",
+          "distractorAnalysis": "Incorreta. Sem artigo ou determinante anteposto ao substantivo feminino \"cautela\" (tomado em sentido genérico), a expressão predicativa deve permanecer invariável no masculino singular: \"é necessário cautela\"."
+        },
+        {
+          "letter": "C",
+          "text": "Água potável é boa para manter o desempenho físico durante o treinamento operacional.",
+          "distractorAnalysis": "Incorreta. Sem artigo ou determinante anteposto ao substantivo \"água\", o predicativo permanece invariável no masculino singular: \"Água potável é bom\"."
+        },
+        {
+          "letter": "D",
+          "text": "É proibida a entrada sem identificação, pois é necessário cautela redobrada na guarita.",
+          "distractorAnalysis": "Correta. \"É proibida a entrada\" flexiona corretamente por causa do artigo \"a\", e \"é necessário cautela\" fica invariável no masculino singular pela ausência de determinante antes de \"cautela\"."
+        },
+        {
+          "letter": "E",
+          "text": "Paciência e serenidade durante o atendimento ao público são sempre necessárias.",
+          "distractorAnalysis": "Incorreta. Sem artigo determinando os substantivos femininos tomados genericamente, o adjetivo fica no masculino singular: \"é sempre necessário\" (ou, caso concordasse em número, ainda assim sem artigo \"são necessárias\" diverge da regra clássica de generalização)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente D aplica corretamente os dois polos da regra: flexão com determinante (\"É proibida a entrada\") e invariabilidade sem determinante (\"é necessário cautela\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-107",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 107,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a concordância nominal das palavras \"anexo\", \"em anexo\", \"incluso\", \"quite\", \"obrigado\" ou \"mesmo\" está de acordo com a norma padrão.",
+      "objectiveExplanation": "Na alternativa A, \"anexas\" concorda corretamente no feminino plural com \"as certidões funcionais\", e \"obrigada\" concorda corretamente com a pessoa que fala (a escrivã).",
+      "deepExplanation": "As palavras \"anexo\", \"incluso\", \"quite\", \"obrigado\", \"próprio\" e \"mesmo\" (quando significam \"em pessoa/próprio\") funcionam como adjetivos e concordam obrigatoriamente em gênero e número com o substantivo ou pronome a que se referem. Por outro lado, a locução adverbial \"em anexo\" é sempre invariável. Já \"mesmo\" no sentido de \"realmente/de fato\" é advérbio e também permanece invariável.",
+      "conceptualFoundation": "Concordância nominal dos adjetivos \"anexo\", \"incluso\", \"quite\", \"obrigado\", \"próprio/mesmo\" versus locução adverbial invariável \"em anexo\".",
+      "resolutionStrategy": "1. Substitua \"anexo/incluso\" por \"junto/incluído\" para testar a flexão. 2. Lembre-se de que \"em anexo\" não varia nunca. 3. Para \"obrigado\", pergunte quem está falando (homem = obrigado; mulher = obrigada; mulheres = obrigadas). 4. Para \"quite\", ajuste apenas ao número (quite/quites).",
+      "trapAnalysis": "A banca costuma trocar \"em anexas\", \"anexo às cartas\", \"obrigado\" dito por mulher, e \"quite\" no singular com sujeito plural.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Seguem anexas as certidões funcionais solicitadas; a escrivã disse muito obrigada ao mensageiro.",
+          "distractorAnalysis": "Correta. \"Anexas\" concorda com o substantivo feminino plural \"as certidões funcionais\", e \"obrigada\" concorda com o emissor feminino \"a escrivã\"."
+        },
+        {
+          "letter": "B",
+          "text": "Encaminho, em anexas, as planilhas de frequência referentes ao primeiro trimestre letivo.",
+          "distractorAnalysis": "Incorreta. A locução adverbial \"em anexo\" é invariável, não admitindo plural nem feminino; o correto é \"em anexo\"."
+        },
+        {
+          "letter": "C",
+          "text": "Os soldados declararam que já estavam quite com todas as obrigações da tesouraria interna.",
+          "distractorAnalysis": "Incorreta. O adjetivo \"quite\" varia em número para concordar com o sujeito plural \"Os soldados\": \"já estavam quites\"."
+        },
+        {
+          "letter": "D",
+          "text": "As comandantes de pelotão afirmaram que elas mesmo entregariam o ofício ao gabinete.",
+          "distractorAnalysis": "Incorreta. No sentido de \"próprias\", a palavra \"mesmo\" é adjetivo/pronome demonstrativo e deve concordar em gênero e número: \"elas mesmas\"."
+        },
+        {
+          "letter": "E",
+          "text": "Incluso no processo seguem as fotografias periciais e o croqui preliminar da ocorrência.",
+          "distractorAnalysis": "Incorreta. Diante de sujeito composto que inclui substantivo feminino plural (\"as fotografias periciais e o croqui preliminar\"), \"incluso\" deve ir para o plural: \"Inclusos\" (ou concordar com \"fotografias\": \"Inclusas\")."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente a alternativa A apresenta concordância exata tanto para o adjetivo \"anexas\" quanto para \"obrigada\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-108",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 108,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que os vocábulos \"bastante\", \"meio\", \"caro\" ou \"barato\" estão flexionados corretamente segundo a norma padrão.",
+      "objectiveExplanation": "Na alternativa E, \"bastantes\" funciona como pronome/adjetivo equivalente a \"muitos\" (flexiona com \"motivos\") e \"meio\" atua como advérbio de intensidade modificando o adjetivo \"apreensiva\" (permanece invariável).",
+      "deepExplanation": "Esses vocábulos variam ou não conforme a classe gramatical que exercem: (1) \"bastante\" é adjetivo/pronome indefinido (= muitos) e varia antes de substantivo (\"bastantes motivos\"), mas é advérbio (= muito) e não varia antes de adjetivo, verbo ou outro advérbio (\"bastante preparados\"); (2) \"meio\" é numeral/adjetivo (= metade) e varia antes de substantivo (\"meia hora\"), mas é advérbio (= um pouco) e não varia antes de adjetivo (\"meio nervosa\"); (3) \"caro\" e \"barato\" variam quando adjetivos (\"viaturas caras\"), mas ficam invariáveis quando advérbios de preço ligados a verbos como \"custar\" ou \"vender\" (\"custaram caro\").",
+      "conceptualFoundation": "Concordância nominal de palavras que alternam entre função adjetiva (variável) e função adverbial (invariável): \"bastante\", \"meio\", \"caro\", \"barato\".",
+      "resolutionStrategy": "1. Para \"bastante\", tente trocar por \"muito(s)\" (se virar \"muitos\", use \"bastantes\"). 2. Para \"meio\", tente trocar por \"um pouco\" (se couber, use sempre \"meio\"). 3. Para \"caro/barato\", veja se modifica um substantivo (varia) ou um verbo (invariável).",
+      "trapAnalysis": "A banca explora o erro oral \"estou meia cansada\" e a falsa ideia de que \"bastante\" nunca tem plural, além de flexionar \"caro\" junto a verbos como \"custar\" e \"pagar\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os equipamentos de proteção individual custaram muito caros no último pregão eletrônico.",
+          "distractorAnalysis": "Incorreta. Modificando o verbo \"custar\" (valor adverbial de preço), \"caro\" permanece invariável: \"custaram muito caro\"."
+        },
+        {
+          "letter": "B",
+          "text": "A cabo ficou meia preocupada com o atraso na entrega das munições de instrução.",
+          "distractorAnalysis": "Incorreta. Antes do adjetivo \"preocupada\", \"meio\" equivale a \"um pouco\" (advérbio), ficando invariável: \"meio preocupada\"."
+        },
+        {
+          "letter": "C",
+          "text": "A equipe chegou exatamente ao meio-dia e meio para iniciar o isolamento da avenida.",
+          "distractorAnalysis": "Incorreta. \"Meio-dia e meia\" refere-se a \"meia hora\" (substantivo feminino elíptico); logo, exige o feminino: \"meio-dia e meia\"."
+        },
+        {
+          "letter": "D",
+          "text": "Os recrutas demonstraram estar bastantes aptos para o exercício simulado em área aberta.",
+          "distractorAnalysis": "Incorreta. Modificando o adjetivo \"aptos\", \"bastante\" é advérbio (= muito) e permanece invariável: \"bastante aptos\"."
+        },
+        {
+          "letter": "E",
+          "text": "Havia bastantes motivos para o alerta, e a testemunha pareceu meio apreensiva durante o depoimento.",
+          "distractorAnalysis": "Correta. \"Bastantes\" (= muitos) concorda com o substantivo plural \"motivos\", e \"meio\" (= um pouco) fica invariável antes do adjetivo \"apreensiva\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Apenas em E os termos \"bastantes\" (pronome/adjetivo) e \"meio\" (advérbio) estão empregados e flexionados conforme sua classe gramatical."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-109",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 109,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a concordância dos vocábulos \"alerta\", \"menos\", \"pseudo\", \"só/sós\" ou \"a sós\" está em conformidade com a norma culta.",
+      "objectiveExplanation": "Na alternativa C, \"sós\" funciona como adjetivo equivalente a \"sozinhas\" e concorda corretamente no plural com \"As duas sentinelas\", enquanto \"menos\" é advérbio invariável.",
+      "deepExplanation": "Em concursos FCC e IBFC, quatro regras são recorrentes: (1) \"menos\" e o prefixo \"pseudo\" são SEMPRE invariáveis (\"menos ocorrências\", jamais \"menas\"); (2) \"alerta\", na acepção adverbial ligada a verbos como \"estar/ficar/permanecer\", é invariável segundo a gramática tradicional rigorosa (\"ficaram alerta\" = atentamente); (3) \"só\" varia quando adjetivo equivalente a \"sozinho\" (\"eles ficaram sós\"), mas não varia quando advérbio equivalente a \"somente/apenas\" (\"eles só estudaram\"); (4) a locução \"a sós\" é sempre invariável.",
+      "conceptualFoundation": "Concordância nominal de \"menos\", \"pseudo\", \"alerta\", \"só/sós\" e da locução \"a sós\".",
+      "resolutionStrategy": "1. Elimine imediatamente \"menas\" ou flexões de \"pseudo\". 2. Substitua \"só\" por \"apenas\" (invariável) ou \"sozinho(s)\" (variável em número). 3. Em \"alerta\", observe o uso adverbial clássico (\"em estado de alerta\" / \"permanecer alerta\").",
+      "trapAnalysis": "A banca explora o erro grosseiro \"menas\", a pluralização indevida de \"alerta\" e \"pseudo\", e a confusão entre \"só\" (= apenas) e \"sós\" (= sozinhos).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As equipes registraram menas ocorrências graves durante a operação especial de carnaval.",
+          "distractorAnalysis": "Incorreta. A palavra \"menos\" é absolutamente invariável, não existindo a forma feminina \"menas\" na norma padrão."
+        },
+        {
+          "letter": "B",
+          "text": "Durante a madrugada, todos os sentinelas permaneceram alertas junto ao portão principal.",
+          "distractorAnalysis": "Incorreta. Na tradição gramatical normativa cobrada por bancas como FCC e IBFC, \"alerta\" com sentido de \"atentamente/em prontidão\" é advérbio invariável: \"permaneceram alerta\"."
+        },
+        {
+          "letter": "C",
+          "text": "As duas sentinelas não foram deixadas sós no posto, pois houve menos movimento que o previsto.",
+          "distractorAnalysis": "Correta. \"Sós\" equivale a \"sozinhas\" (adjetivo variável no plural), e \"menos\" permanece invariável diante do substantivo masculino \"movimento\"."
+        },
+        {
+          "letter": "D",
+          "text": "Os policiais só aceitaram conversar a só com o responsável técnico pela vistoria predial.",
+          "distractorAnalysis": "Incorreta. A locução adverbial de companhia solitária é sempre pluralizada e invariável: \"a sós\" (nunca \"a só\")."
+        },
+        {
+          "letter": "E",
+          "text": "Aquela pseudo-testemunha e suas pseudas aliadas foram ouvidas em separado pelo delegado.",
+          "distractorAnalysis": "Incorreta. O elemento prefixal \"pseudo\" é invariável em gênero e número (e, após o Acordo Ortográfico, escreve-se sem hífen antes de consoante que não seja \"r\" ou \"s\"): \"pseudotestemunha\" e \"pseudoaliadas\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C tanto o adjetivo \"sós\" (= sozinhas) quanto o vocábulo invariável \"menos\" atendem à norma padrão."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-110",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 110,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a concordância nominal do adjetivo em relação aos substantivos modificados está inteiramente de acordo com a norma padrão.",
+      "objectiveExplanation": "Na alternativa B, o adjetivo anteposto a dois substantivos de gêneros diferentes (\"nova diretriz e regulamento\") concorda corretamente por atração com o substantivo mais próximo (\"diretriz\", feminino singular).",
+      "deepExplanation": "Na concordância do adjetivo com mais de um substantivo: (1) adjetivo ANTEPOSTO em função de adjunto adnominal concorda, em regra, com o substantivo mais próximo (\"nova diretoria e regulamento\" ou \"novo regulamento e diretoria\"); (2) adjetivo POSPOSTO em função de adjunto adnominal pode concordar com o mais próximo ou ir para o plural (prevalecendo o masculino se houver gêneros diferentes: \"diretoria e regulamento novos\"); (3) adjetivo em função de PREDICATIVO do sujeito anteposto aceita o mais próximo ou plural; se posposto, vai obrigatoriamente para o plural masculino diante de gêneros distintos (\"A diretoria e o regulamento foram aprovados\").",
+      "conceptualFoundation": "Concordância nominal do adjetivo adjunto adnominal e predicativo com substantivos de gêneros e números distintos.",
+      "resolutionStrategy": "1. Determine se o adjetivo é adjunto adnominal (junto aos substantivos) ou predicativo (ligado por verbo). 2. Verifique se está antes ou depois dos substantivos. 3. Aplique a regra correspondente: anteposto adjunto → mais próximo; posposto predicativo → plural (masculino se houver gêneros mistos).",
+      "trapAnalysis": "A banca costuma colocar adjetivo no masculino plural antes de substantivos (\"novos diretoria e regulamento\") ou adjetivo feminino após substantivos de gêneros distintos em função de predicativo (\"O relatório e a ata foram assinadas\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O relatório preliminar e a ata circunstanciada foram devidamente assinadas pelo oficial de dia.",
+          "distractorAnalysis": "Incorreta. Como predicativo do sujeito composto com substantivos de gêneros diferentes (\"relatório\" masculino e \"ata\" feminino), o particípio deve ir para o masculino plural: \"assinados\"."
+        },
+        {
+          "letter": "B",
+          "text": "A comissão técnica publicou nova diretriz e regulamento para o uso das câmeras corporais.",
+          "distractorAnalysis": "Correta. O adjetivo anteposto \"nova\" (adjunto adnominal) concorda perfeitamente por atração com o substantivo mais próximo, \"diretriz\" (feminino singular)."
+        },
+        {
+          "letter": "C",
+          "text": "Foram adquiridos pela corporação viatura e equipamento tático moderna para as rondas rurais.",
+          "distractorAnalysis": "Incorreta. Posposto a substantivo masculino singular (\"equipamento tático\"), o adjetivo não pode concordar no feminino com \"viatura\": deve ser \"moderno\" (atrativa) ou \"modernos\" (gramatical)."
+        },
+        {
+          "letter": "D",
+          "text": "A corporação investiu em programas de segurança pública municipal e estaduais no último biênio.",
+          "distractorAnalysis": "Incorreta. Com um substantivo plural (\"programas\") modificado por dois adjetivos distintos sem repetição do artigo, deve-se manter o paralelismo lógico com \"municipal e estadual\" (singular cada qual, referindo-se a tipos distintos de programa) ou usar \"os programas municipal e estadual\"; usar \"municipal e estaduais\" gera incoerência numérica."
+        },
+        {
+          "letter": "E",
+          "text": "Novos diretoria e departamento assumiram a coordenação das operações integradas no interior.",
+          "distractorAnalysis": "Incorreta. Anteposto em função de adjunto adnominal a substantivos no singular, o adjetivo não deve ir para o plural; o correto é concordar com o mais próximo: \"Nova diretoria e departamento\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Em B, o adjetivo anteposto \"nova\" concorda corretamente com o núcleo mais próximo (\"diretriz\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-111",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 111,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego de \"possível\" em expressão superlativa, bem como das expressões \"tal qual\" e \"haja vista\", atende rigorosamente à norma padrão.",
+      "objectiveExplanation": "Na alternativa E, \"possíveis\" concorda no plural com o artigo plural de \"os mais claros possíveis\", respeitando a regra de concordância do adjetivo \"possível\" em superlativos relativos.",
+      "deepExplanation": "Três expressões clássicas de nível difícil na FCC: (1) \"o mais... possível\" fica no singular quando o artigo é singular (\"relatórios o mais claros possível\"), e vai para o plural quando o artigo é plural (\"os relatórios mais claros possíveis\" / \"as medidas as mais rígidas possíveis\"); (2) em \"tal qual\", \"tal\" concorda com o termo anterior e \"qual\" concorda com o termo posterior (\"Os filhos são tais qual o pai\"); (3) em \"haja vista\", o verbo \"haja\" não varia, e \"vista\" também permanece invariável (embora parte da doutrina registre \"hajam vista\" sem preposição, a forma clássica segura em concurso é sempre \"haja vista\").",
+      "conceptualFoundation": "Concordância nominal especial de \"possível\" em construções superlativas, \"tal qual\" e \"haja vista\".",
+      "resolutionStrategy": "1. Em \"o mais... possível\", olhe diretamente para o artigo que antecede \"mais\": \"o/a\" → possível; \"os/as\" → possíveis. 2. Em \"tal qual\", flexione \"tal\" pelo termo da esquerda e \"qual\" pelo termo da direita. 3. Em \"haja vista\", mantenha \"haja vista\" invariável (nunca \"haja visto\").",
+      "trapAnalysis": "A banca costuma trocar o artigo plural com \"possível\" no singular (\"as mais rápidas possível\"), usar \"haja visto\" por falsa concordância com substantivo masculino, e inverter os referentes de \"tal qual\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os relatórios foram redigidos com termos os mais objetivos possível para evitar interpretações dúbias.",
+          "distractorAnalysis": "Incorreta. Como o artigo anteposto a \"mais\" está no plural (\"os mais\"), o adjetivo deve ir também para o plural: \"os mais objetivos possíveis\"."
+        },
+        {
+          "letter": "B",
+          "text": "Haja visto os altos índices de aprovação na etapa física, a academia ampliará o cronograma de aulas.",
+          "distractorAnalysis": "Incorreta. A expressão consagrada é \"haja vista\" (invariável no feminino \"vista\"); não existe a forma \"haja visto\"."
+        },
+        {
+          "letter": "C",
+          "text": "Os novos soldados agiram tal quais o instrutor orientara durante o estágio de adaptação.",
+          "distractorAnalysis": "Incorreta. Em \"tal qual\", \"tal\" concorda com \"Os novos soldados\" (plural → \"tais\") e \"qual\" concorda com \"o instrutor\" (singular → \"qual\"): \"tais qual o instrutor\"."
+        },
+        {
+          "letter": "D",
+          "text": "O comandante exigiu explicações o mais claras possíveis sobre o atraso no envio da escala.",
+          "distractorAnalysis": "Incorreta. Diante do artigo singular \"o\" em \"o mais\", a concordância correta é no singular: \"o mais claras possível\"."
+        },
+        {
+          "letter": "E",
+          "text": "A corregedoria adotou as medidas as mais céleres possíveis para concluir o procedimento disciplinar.",
+          "distractorAnalysis": "Correta. Havendo artigo no plural (\"as mais\"), o vocábulo \"possíveis\" concorda adequadamente no plural."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E há correspondência exata entre o artigo plural (\"as mais\") e a flexão plural de \"possíveis\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-112",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01"],
+      "questionNumber": 112,
+      "questionType": "concordancia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que TODAS as regras de concordância verbal e nominal são rigorosamente respeitadas no período, no estilo de reescrita cobrado pela FCC.",
+      "objectiveExplanation": "Na alternativa C, o sujeito paciente \"todas as demandas prioritárias\" concorda com \"Foram encaminhadas\", o predicativo \"anexo\" mantém-se invariável na locução \"em anexo\" e o verbo impessoal \"haver\" permanece corretamente no singular (\"havia\").",
+      "deepExplanation": "Questões integradas no padrão FCC reúnem no mesmo período três ou mais armadilhas clássicas de concordância verbal e nominal. O método seguro é auditar cada verbo e cada palavra variável (adjetivo, particípio, pronome) isoladamente, identificando o sujeito de cada oração e verificando impessoalidade, voz passiva sintética e expressões fixas.",
+      "conceptualFoundation": "Revisão integrada de concordância verbal (impessoalidade, passiva sintética, sujeito oracional) e concordância nominal (\"anexo/em anexo\", \"bastante\", \"é necessário\").",
+      "resolutionStrategy": "1. Sublinhe mentalmente todos os verbos da alternativa e ligue cada um ao seu sujeito. 2. Verifique termos-gatilho: \"haver\", \"fazer\", \"se\", \"em anexo\", \"bastante\", \"é necessário\". 3. Descarte a alternativa assim que encontrar o primeiro erro inequívoco.",
+      "trapAnalysis": "A banca costuma deixar os dois primeiros terços da frase perfeitos para cansar o candidato e esconder o desvio no último verbo ou adjetivo do período.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Houveram reclamações recorrentes na ouvidoria, mas já se encaminhou em anexo os pareceres técnicos finais.",
+          "distractorAnalysis": "Incorreta. Há dois erros: \"Houveram\" (deve ser \"Houve\", impessoal) e \"se encaminhou\" (deve ser \"se encaminharam\", concordando com o sujeito paciente plural \"os pareceres técnicos finais\")."
+        },
+        {
+          "letter": "B",
+          "text": "É necessário paciência durante a triagem, pois ainda faltam revisar diversos documentos em anexos.",
+          "distractorAnalysis": "Incorreta. \"É necessário paciência\" está certo, mas \"faltam revisar\" tem sujeito oracional (correto: \"falta revisar\") e \"em anexos\" é errado (a locução \"em anexo\" é invariável)."
+        },
+        {
+          "letter": "C",
+          "text": "Foram encaminhadas, em anexo, todas as demandas prioritárias acerca das quais não havia registros anteriores.",
+          "distractorAnalysis": "Correta. \"Foram encaminhadas\" concorda com \"todas as demandas prioritárias\"; \"em anexo\" é invariável; e \"havia\" (sentido de existir) permanece no singular."
+        },
+        {
+          "letter": "D",
+          "text": "Fazem dois meses que se iniciou as obras de ampliação, embora existam bastantes obstáculos logísticos.",
+          "distractorAnalysis": "Incorreta. \"Fazem dois meses\" viola a impessoalidade de \"fazer\" temporal (correto: \"Faz\"), e \"se iniciou\" deve concordar com \"as obras de ampliação\" (correto: \"se iniciaram\")."
+        },
+        {
+          "letter": "E",
+          "text": "Devem haver alternativas viáveis para o caso, mas a equipe julgou necessária cautela na divulgação dos dados.",
+          "distractorAnalysis": "Incorreta. \"Devem haver\" transmite erroneamente plural ao auxiliar de \"haver\" impessoal (correto: \"Deve haver\")."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Apenas em C todas as concordâncias verbais e nominais do período atendem rigorosamente à norma padrão."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-113",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 113,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando a regência verbal do verbo \"aspirar\" na norma padrão, assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa D, \"aspirar\" está no sentido de \"almejar/desejar\" (verbo transitivo indireto exigindo a preposição \"a\") e é corretamente retomado por \"a ele\", já que o verbo não admite o pronome \"lhe\".",
+      "deepExplanation": "O verbo \"aspirar\" muda de transitividade conforme o sentido: (1) no sentido de \"inalar, sorver, respirar\", é transitivo direto (VTD): \"Aspirou o ar puro da serra\" / \"Aspirou-o\"; (2) no sentido de \"almejar, pretender, desejar\", é transitivo indireto (VTI) regido pela preposição \"a\": \"Aspira ao cargo de oficial\". Atenção à regra cobrada exaustivamente pela FCC/IBFC: no sentido de desejar, \"aspirar\" NÃO admite o pronome oblíquo \"lhe/lhes\" como complemento, devendo-se usar \"a ele(s)/a ela(s)\".",
+      "conceptualFoundation": "Regência do verbo \"aspirar\" (VTD no sentido de inalar; VTI regido por \"a\" no sentido de almejar, vedado o uso de \"lhe\").",
+      "resolutionStrategy": "1. Substitua \"aspirar\" por \"inalar\" (sem preposição) ou \"desejar/almejar\" (com preposição \"a\"). 2. Se estiver pronominalizado no sentido de desejar, descarte \"o/a/lhe\" e procure \"a ele/a ela\".",
+      "trapAnalysis": "A banca costuma trocar o pronome \"a ele\" por \"lhe\" (\"aspirava-lhe\") ou omitir a preposição \"a\" quando \"aspirar\" significa almejar (\"aspirava o cargo\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Todos os candidatos dedicados aspiram o cargo de soldado da Polícia Militar da Bahia.",
+          "distractorAnalysis": "Incorreta. No sentido de \"almejar/desejar\", \"aspirar\" é VTI e exige preposição \"a\": \"aspiram ao cargo\"."
+        },
+        {
+          "letter": "B",
+          "text": "A promoção funcional era justa, e o cabo lhe aspirava havia vários anos de serviço ativo.",
+          "distractorAnalysis": "Incorreta. No sentido de \"desejar\", o verbo \"aspirar\" rejeita o pronome \"lhe\"; a substituição adequada é \"aspirava a ela\"."
+        },
+        {
+          "letter": "C",
+          "text": "Após o incêndio no depósito, os bombeiros aspiraram à fumaça tóxica antes de colocar as máscaras.",
+          "distractorAnalysis": "Incorreta. No sentido de \"inalar\", \"aspirar\" é VTD e não aceita preposição nem crase: \"aspiraram a fumaça tóxica\"."
+        },
+        {
+          "letter": "D",
+          "text": "O cargo de coordenação exige experiência comprovada; por isso, poucos aspiram a ele atualmente.",
+          "distractorAnalysis": "Correta. Empregando \"aspirar\" no sentido de \"almejar\", a norma culta exige a preposição \"a\" e proíbe \"lhe\", legitimando \"aspiram a ele\"."
+        },
+        {
+          "letter": "E",
+          "text": "O militar sempre aspirou uma carreira sólida pautada pela hierarquia e pela disciplina.",
+          "distractorAnalysis": "Incorreta. Significando \"desejar\", \"aspirar\" é VTI com preposição \"a\": \"aspirou a uma carreira sólida\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D o verbo \"aspirar\" (sentido de almejar) traz corretamente a preposição \"a\" e a forma pronominal \"a ele\", evitando o uso indevido de \"lhe\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-114",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 114,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a regência do verbo \"visar\" está rigorosamente adequada à norma padrão.",
+      "objectiveExplanation": "Na alternativa B, \"visar\" no sentido de \"almejar/ter como objetivo\" está empregado corretamente como transitivo indireto regido pela preposição \"a\" (\"visa à redução gradual dos índices\").",
+      "deepExplanation": "O verbo \"visar\" apresenta três acepções distintas quanto à transitividade: (1) \"mirar/apontar\" → VTD (\"O atirador visou o alvo\"); (2) \"pôr visto/rubricar documento\" → VTD (\"O diretor visou o cheque / os passaportes\"); (3) \"almejar/ter por objetivo\" → VTI com preposição \"a\" (\"O plano visa à eficiência\"). Quando pronominalizado nessa última acepção, também repele \"lhe\" e exige \"a ele/a ela\". Diante de verbo no infinitivo (\"visa reduzir / visa a reduzir\"), parte da gramática admite omitir a preposição \"a\" por eufonia.",
+      "conceptualFoundation": "Regência do verbo \"visar\": VTD (\"mirar\", \"assinar/pôr visto\") versus VTI com \"a\" (\"objetivar/almejar\").",
+      "resolutionStrategy": "1. Determine o sentido exato de \"visar\" na frase. 2. Se for \"mirar\" ou \"rubricar\", retire qualquer preposição \"a\". 3. Se for \"objetivar/almejar\", exija a preposição \"a\" (com acento grave antes de termo feminino determinado).",
+      "trapAnalysis": "A banca costuma omitir a preposição \"a\" em \"visar o cargo / visar a estabilidade\" ou pôr preposição indevida em \"visou ao documento\" (quando significa rubricar).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O novo protocolo operacional visa a otimização do tempo de resposta nas ocorrências urgentes.",
+          "distractorAnalysis": "Incorreta. No sentido de \"ter como objetivo\", \"visar\" rege a preposição \"a\"; diante do substantivo feminino determinado \"a otimização\", impõe-se a crase: \"visa à otimização\"."
+        },
+        {
+          "letter": "B",
+          "text": "O programa estadual visa à redução gradual dos índices de furtos em áreas comerciais.",
+          "distractorAnalysis": "Correta. \"Visar\" (ter por objetivo) exige preposição \"a\", que se funde com o artigo \"a\" antes de \"redução\", produzindo \"visa à redução\"."
+        },
+        {
+          "letter": "C",
+          "text": "O oficial responsável já visou a todas as guias de recolhimento apresentadas pela logística.",
+          "distractorAnalysis": "Incorreta. No sentido de \"pôr visto/rubricar\", o verbo \"visar\" é VTD e rejeita preposição: \"visou todas as guias\"."
+        },
+        {
+          "letter": "D",
+          "text": "A estabilidade financeira era sua meta, e ele lhe visava desde o ingresso na academia.",
+          "distractorAnalysis": "Incorreta. No sentido de \"almejar\", \"visar\" não aceita o pronome \"lhe\" como objeto indireto; o correto é \"visava a ela\"."
+        },
+        {
+          "letter": "E",
+          "text": "Durante o treino de tiro, o aluno visou ao centro do alvo com extrema concentração.",
+          "distractorAnalysis": "Incorreta. Na acepção de \"mirar\", \"visar\" é VTD (sem preposição): \"visou o centro do alvo\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B o verbo \"visar\" no sentido de \"objetivar\" recebe corretamente a preposição \"a\" com crase diante de \"a redução\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-115",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 115,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a regência do verbo \"assistir\" está de acordo com a norma padrão da língua portuguesa.",
+      "objectiveExplanation": "Na alternativa A, \"assistir\" significa \"caber/pertencer direito\" (verbo transitivo indireto com preposição \"a\") e admite corretamente o pronome oblíquo \"lhe\" (\"não lhe assiste\", ou seja, \"não cabe ao servidor\").",
+      "deepExplanation": "O verbo \"assistir\" possui quatro acepções cobradas com frequência em concursos: (1) \"ver, presenciar, comparecer\" → VTI regido por \"a\" (\"assistir ao filme\", \"assistir à aula\", proibido usar \"lhe\" e proibido ir para a voz passiva); (2) \"prestar auxílio, ajudar, socorrer\" → VTD (preferencial na tradição clássica: \"O socorrista assistiu a vítima\" / \"assistiu-a\") ou VTI (\"assistir à vítima\"); (3) \"caber, pertencer direito\" → VTI com \"a\" (aceita \"lhe\": \"Esse direito lhe assiste\"); (4) \"morar, residir\" → VI com preposição \"em\" (\"assiste em Salvador\").",
+      "conceptualFoundation": "Regência múltipla do verbo \"assistir\" (ver/presenciar, ajudar, caber direito e residir) e restrição do pronome \"lhe\" e da voz passiva.",
+      "resolutionStrategy": "1. Substitua \"assistir\" por \"presenciar\", \"ajudar\", \"caber\" ou \"morar\". 2. Se for \"presenciar\", exija \"a\" (sem \"lhe\" e sem voz passiva!). 3. Se for \"caber\", exija \"a\" (aceita \"lhe\"). 4. Se for \"morar\", exija \"em\".",
+      "trapAnalysis": "A banca costuma colocar \"assistiu o jogo\", \"o filme foi assistido por todos\", \"assistir a ele\" trocado por \"assistir-lhe\" (sentido de ver), e \"assiste à capital\" no sentido de residir.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ao servidor punido sem ampla defesa assiste o direito de recorrer, mas não lhe assiste o direito de desrespeitar a hierarquia.",
+          "distractorAnalysis": "Correta. Na acepção de \"caber/pertencer\", \"assistir\" é VTI regido pela preposição \"a\" e admite normalmente o pronome \"lhe\" referindo-se a pessoa."
+        },
+        {
+          "letter": "B",
+          "text": "A palestra sobre direitos humanos foi assistida por toda a turma de formação de soldados.",
+          "distractorAnalysis": "Incorreta. No sentido de \"ver/presenciar\", \"assistir\" é VTI e, portanto, não admite voz passiva (não há objeto direto que vire sujeito paciente)."
+        },
+        {
+          "letter": "C",
+          "text": "O comandante assistiu o desfile cívico da tribuna principal junto às autoridades estaduais.",
+          "distractorAnalysis": "Incorreta. Significando \"presenciar\", \"assistir\" exige preposição \"a\": \"assistiu ao desfile cívico\"."
+        },
+        {
+          "letter": "D",
+          "text": "A cerimônia de formatura foi emocionante, e muitos familiares lhe assistiram à distância.",
+          "distractorAnalysis": "Incorreta. No sentido de \"presenciar\", \"assistir\" não admite o pronome \"lhe\"; o correto é \"assistiram a ela\"."
+        },
+        {
+          "letter": "E",
+          "text": "Há mais de dez anos o sargento da reserva assiste a uma tranquila cidade do interior baiano.",
+          "distractorAnalysis": "Incorreta. No sentido de \"morar/residir\", \"assistir\" é verbo intransitivo acompanhado da preposição \"em\": \"assiste em uma tranquila cidade\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Apenas em A o verbo \"assistir\" (no sentido de \"caber/pertencer direito\") respeita a transitividade indireta com preposição \"a\" e o emprego legítimo de \"lhe\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-116",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 116,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No que concerne à regência dos verbos \"obedecer\" e \"desobedecer\", assinale a alternativa CORRETA segundo a norma padrão.",
+      "objectiveExplanation": "Na alternativa A, o verbo \"obedecer\" é corretamente empregado como transitivo indireto regido pela preposição \"a\", fundida com o artigo feminino de \"determinações\" (\"às determinações\"), e \"desobedecer\" recebe o pronome \"lhe\" retomando pessoa.",
+      "deepExplanation": "Na norma culta, \"obedecer\" e \"desobedecer\" são verbos transitivos indiretos regidos pela preposição \"a\" (\"obedecer ao regulamento\", \"desobedecer às ordens\"). Como complemento pronominal, aceitam \"lhe/lhes\" (inclusive em referência a normas ou pessoas segundo uso consagrado, embora alguns autores restrinjam \"lhe\" a pessoas — aqui claramente ligado ao superior). Em contrapartida, omitir a preposição \"a\" ou usar \"o/a\" como objeto direto constitui erro frequente nas bancas IBFC e FCC.",
+      "conceptualFoundation": "Regência de \"obedecer\" e \"desobedecer\" como verbos transitivos indiretos exigindo preposição \"a\".",
+      "resolutionStrategy": "1. Toda vez que aparecer \"obedecer\" ou \"desobedecer\", procure imediatamente a preposição \"a\" (ao, à, aos, às, a). 2. Elimine construções com objeto direto (\"obedeceu o regulamento\", \"obedecê-lo\").",
+      "trapAnalysis": "A fala cotidiana consagrou \"obedecer o código\" sem preposição, o que leva muitos candidatos a julgar corretas construções como \"obedecer a sinalização\" (sem crase) ou \"obedecê-las\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O agente obedeceu às determinações legais do comando e jamais lhe desobedeceu em serviço.",
+          "distractorAnalysis": "Correta. \"Obedecer\" rege a preposição \"a\" (crase em \"às determinações\"), e \"desobedecer\" admite perfeitamente o objeto indireto pronominal \"lhe\"."
+        },
+        {
+          "letter": "B",
+          "text": "Quem desobedece o regimento interno fica sujeito às sanções previstas no estatuto disciplinar.",
+          "distractorAnalysis": "Incorreta. \"Desobedecer\" é VTI e exige a preposição \"a\": \"desobedece ao regimento interno\"."
+        },
+        {
+          "letter": "C",
+          "text": "As normas de segurança eram rígidas, mas toda a equipe procurou obedecê-las rigorosamente.",
+          "distractorAnalysis": "Incorreta. O pronome \"las\" exerce função de objeto direto; como \"obedecer\" é VTI, a forma adequada é \"obedecer a elas\" (ou \"lhes obedecer\", segundo parte da doutrina)."
+        },
+        {
+          "letter": "D",
+          "text": "Durante a blitz, o condutor não obedeceu a ordem de parada emitida pela guarnição rodoviária.",
+          "distractorAnalysis": "Incorreta. \"Obedecer\" exige preposição \"a\" que se contrai com o artigo \"a\" de \"ordem\", obrigando o sinal de crase: \"obedeceu à ordem de parada\"."
+        },
+        {
+          "letter": "E",
+          "text": "Não convém desobedecer os prazos fixados pela corregedoria para entrega de defesa escrita.",
+          "distractorAnalysis": "Incorreta. Falta a preposição \"a\" regida por \"desobedecer\": o correto é \"desobedecer aos prazos fixados\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A os verbos \"obedecer\" e \"desobedecer\" trazem corretamente o objeto indireto regido pela preposição \"a\" / \"lhe\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-117",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 117,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a regência do verbo \"preferir\" está rigorosamente de acordo com a norma culta.",
+      "objectiveExplanation": "Na alternativa D, \"preferir\" é empregado como transitivo direto e indireto (\"preferir [algo] a [algo]\"), sem intensificadores redundantes como \"mais\", \"antes\" ou \"do que\".",
+      "deepExplanation": "Na norma padrão exigida por FCC e IBFC, o verbo \"preferir\" (quando compara duas opções) é transitivo direto e indireto: prefere-se UMA COISA (objeto direto) A OUTRA (objeto indireto regido por \"a\"). Em razão da própria semântica comparativa do verbo, são considerados desvios normativos: (1) usar \"do que\" ou \"que\" no lugar de \"a\"; (2) antepor advérbios de reforço redundantes como \"mais\", \"antes\" ou \"muito mais\" (\"prefiro mais...\", \"prefiro antes...\").",
+      "conceptualFoundation": "Regência do verbo \"preferir\" (VTDI: algo a algo) e proibição de reforço comparativo redundante (\"mais\", \"antes\", \"do que\").",
+      "resolutionStrategy": "1. Elimine imediatamente qualquer alternativa com \"do que\", \"que\" comparativo, \"mais\", \"muito mais\" ou \"antes\" junto a \"preferir\". 2. Confira a preposição \"a\" ligando o primeiro ao segundo termo (com atenção ao paralelismo de artigo e crase!).",
+      "trapAnalysis": "A coloquialidade \"prefiro mais estudar do que dormir\" aparece disfarçada em frases formais longas, inclusive misturando apenas um dos vícios (\"prefiro estudar do que dormir\" ou \"prefiro mais estudar a dormir\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O comando prefere a prevenção integrada do que a resposta tardia às ocorrências urbanas.",
+          "distractorAnalysis": "Incorreta. \"Preferir\" rege a preposição \"a\" no segundo termo, nunca \"do que\": \"prefere a prevenção integrada à resposta tardia\"."
+        },
+        {
+          "letter": "B",
+          "text": "Muitos candidatos preferem mais resolver simulados impressos a estudar por resumos extensos.",
+          "distractorAnalysis": "Incorreta. O advérbio \"mais\" é pleonástico/redundante com o verbo \"preferir\"; deve ser suprimido: \"preferem resolver simulados impressos a estudar\"."
+        },
+        {
+          "letter": "C",
+          "text": "Naquela unidade, os instrutores preferem antes a prática supervisionada à teoria isolada.",
+          "distractorAnalysis": "Incorreta. A palavra \"antes\" constitui reforço comparativo indevido com \"preferir\" na norma culta; o correto é \"preferem a prática supervisionada à teoria isolada\"."
+        },
+        {
+          "letter": "D",
+          "text": "A corporação prefere investir em capacitação contínua a ampliar gastos emergenciais sem planejamento.",
+          "distractorAnalysis": "Correta. \"Preferir\" liga corretamente o objeto direto oracional \"investir em capacitação contínua\" ao objeto indireto oracional regido por \"a\" (\"a ampliar gastos emergenciais\"), sem redundâncias."
+        },
+        {
+          "letter": "E",
+          "text": "Os agentes preferiram aguardar reforço tático que avançar isoladamente pela área sem iluminação.",
+          "distractorAnalysis": "Incorreta. Falta a preposição \"a\" em substituição à conjunção \"que\": \"preferiram aguardar reforço tático a avançar\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D o verbo \"preferir\" respeita a estrutura VTDI (algo a algo) sem emprego de \"do que\", \"que\", \"mais\" ou \"antes\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-118",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 118,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando as diferentes acepções e regências do verbo \"implicar\", assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa C, \"implicar\" significa \"acarretar, trazer como consequência\", acepção em que é verbo transitivo direto (sem a preposição \"em\"): \"implica perda temporária\".",
+      "deepExplanation": "O verbo \"implicar\" apresenta três regências clássicas: (1) \"acarretar, produzir como consequência\" → VTD, SEM preposição \"em\" (\"O descumprimento implica penalidade\"); (2) \"ter implicância, antipatia, aborrecer\" → VTI com preposição \"com\" (\"Ele implica com o colega\"); (3) \"envolver(-se), comprometer(-se)\" → VTDI com preposição \"em\" (\"Implicaram o réu no crime\" / \"Implicou-se em fraude\"). O erro mais cobrado em concursos é colocar a preposição \"em\" quando o verbo significa \"acarretar\".",
+      "conceptualFoundation": "Regência do verbo \"implicar\": VTD (\"acarretar\"), VTI com \"com\" (\"ter implicância\") e VTDI com \"em\" (\"envolver alguém em algo\").",
+      "resolutionStrategy": "1. Troque \"implicar\" por \"acarretar/gerar\". 2. Se couber, corte imediatamente a preposição \"em\". 3. Se significar \"envolver-se\", mantenha \"em\"; se significar \"embirrar\", use \"com\".",
+      "trapAnalysis": "Na linguagem cotidiana e até jurídica descuidada, diz-se muito \"implica em nulidade\", \"implica em atraso\". FCC e IBFC exploram exatamente essa falsa preposição \"em\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O descumprimento reiterado dos horários de apresentação implica em advertência disciplinar.",
+          "distractorAnalysis": "Incorreta. No sentido de \"acarretar/resultar\", \"implicar\" é VTD e rejeita a preposição \"em\": \"implica advertência disciplinar\"."
+        },
+        {
+          "letter": "B",
+          "text": "A adoção do novo turno de trabalho implicará na ampliação imediata do efetivo disponível.",
+          "distractorAnalysis": "Incorreta. Significando \"acarretar\", \"implicar\" não rege \"em\" (nem \"na\" = em + a): o correto é \"implicará a ampliação imediata\"."
+        },
+        {
+          "letter": "C",
+          "text": "A ausência injustificada ao curso de reciclagem implica perda temporária do adicional funcional.",
+          "distractorAnalysis": "Correta. Empregando \"implicar\" no sentido de \"acarretar\", o verbo atua corretamente como transitivo direto, sem preposição \"em\"."
+        },
+        {
+          "letter": "D",
+          "text": "O supervisor vivia implicando no método adotado pelos novos agentes recém-formados.",
+          "distractorAnalysis": "Incorreta. No sentido de \"ter implicância/embirrar\", \"implicar\" rege a preposição \"com\": \"implicando com o método\"."
+        },
+        {
+          "letter": "E",
+          "text": "A lentidão na análise do processo implicou em prejuízos concretos para ambas as partes.",
+          "distractorAnalysis": "Incorreta. Como \"implicar\" significa \"acarretar\", a preposição \"em\" é indevida: \"implicou prejuízos concretos\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente C emprega o verbo \"implicar\" (sentido de acarretar) como transitivo direto, sem a preposição espúria \"em\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-119",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 119,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que os verbos \"esquecer\" e \"lembrar\" (bem como suas formas pronominais) obedecem à regência culta.",
+      "objectiveExplanation": "Na alternativa B, \"esqueceu-se\" está na forma pronominal e exige corretamente a preposição \"de\" (\"do prazo\"), enquanto \"lembrou\" não é pronominal e vem corretamente sem preposição (\"o detalhe decisivo\").",
+      "deepExplanation": "A regra de ouro dos verbos \"esquecer\" e \"lembrar\" é simétrica: (1) SEM pronome oblíquo átono (me, te, se, nos, vos) → são transitivos diretos (VTD), SEM preposição \"de\" (\"Esqueci a chave\", \"Lembrou o número\"); (2) COM pronome oblíquo átono → são transitivos indiretos (VTI), EXIGINDO obrigatoriamente a preposição \"de\" (\"Esqueci-me da chave\", \"Lembrou-se do número\"). Atenção também à construção impessoal de \"lembrar\" (= ocorrer à mente): \"Lembrou-me o endereço\" (o endereço = sujeito; me = OI).",
+      "conceptualFoundation": "Regência simétrica dos verbos \"esquecer/esquecer-se\" e \"lembrar/lembrar-se\" conforme a presença ou ausência do pronome.",
+      "resolutionStrategy": "1. Cheque se há pronome (\"me, te, se, nos, vos\") junto ao verbo. 2. Tem pronome? Tem que ter \"de\"! 3. Não tem pronome? Proibido ter \"de\"!",
+      "trapAnalysis": "As bancas misturam as duas formas na mesma frase: verbo sem pronome acompanhado de \"de\" (\"esqueci da senha\") ou verbo com pronome sem \"de\" (\"lembrou-se o nome\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O motorista esqueceu da carteira funcional sobre o painel da viatura no fim do expediente.",
+          "distractorAnalysis": "Incorreta. Sem pronome oblíquo (\"se\"), \"esquecer\" é VTD e rejeita a preposição \"de\": \"esqueceu a carteira funcional\"."
+        },
+        {
+          "letter": "B",
+          "text": "O soldado esqueceu-se do prazo de inscrição, mas felizmente lembrou o detalhe decisivo do edital.",
+          "distractorAnalysis": "Correta. \"Esqueceu-se\" (pronominal) rege corretamente a preposição \"de\" (\"do prazo\"), e \"lembrou\" (não pronominal) traz corretamente objeto direto sem preposição (\"o detalhe decisivo\")."
+        },
+        {
+          "letter": "C",
+          "text": "Durante a acareação, a testemunha não se lembrou o nome exato do estabelecimento comercial.",
+          "distractorAnalysis": "Incorreta. Pronominal (\"se lembrou\"), o verbo exige a preposição \"de\": \"não se lembrou do nome exato\"."
+        },
+        {
+          "letter": "D",
+          "text": "Nunca nos esquecemos as orientações recebidas no estágio inicial de formação militar.",
+          "distractorAnalysis": "Incorreta. Com o pronome \"nos\", o verbo \"esquecer-se\" exige preposição \"de\": \"Nunca nos esquecemos das orientações\"."
+        },
+        {
+          "letter": "E",
+          "text": "O inspetor lembrou de todas as recomendações de segurança antes de iniciar a escolta.",
+          "distractorAnalysis": "Incorreta. Sem pronome oblíquo, \"lembrar\" é VTD e não aceita preposição \"de\": \"lembrou todas as recomendações\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente B respeita a simetria normativa: pronominal com preposição \"de\" e não pronominal sem preposição."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-120",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 120,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando a regência dos verbos \"informar\", \"avisar\", \"certificar\", \"notificar\" e \"prevenir\", assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa E, \"informar\" é corretamente empregado como VTDI com objeto direto de pessoa (\"os candidatos\") e objeto indireto de coisa regido pela preposição \"de\" (\"de que o horário...\").",
+      "deepExplanation": "Esses verbos são transitivos diretos e indiretos (VTDI) e admitem DUAS construções igualmente corretas: (1) informar ALGUÉM (OD) DE/SOBRE ALGO (OI); ou (2) informar ALGO (OD) A ALGUÉM (OI). O erro clássico cobrado pela FCC e pela IBFC é usar DOIS objetos diretos (\"informei os alunos o resultado\") ou DOIS objetos indiretos (\"informei aos alunos do resultado\"). Atenção redobrada com pronomes: se o pronome é \"lhe\", ele já é OI (então o outro complemento não pode ter preposição \"de\"); se é \"o/a/os/as\", ele é OD (então o outro complemento exige \"de/sobre\").",
+      "conceptualFoundation": "Regência dos verbos bitransitivos \"informar\", \"avisar\", \"certificar\", \"notificar\" e \"cientificar\" (vedação a dois OD ou dois OI).",
+      "resolutionStrategy": "1. Separe os dois complementos do verbo (quem recebe a informação e qual é a informação). 2. Verifique se exatamente UM deles está preposicionado e o OUTRO está sem preposição. 3. Se ambos tiverem preposição ou ambos não tiverem, a frase está errada!",
+      "trapAnalysis": "A frase \"Informei-lhe de que...\" e \"Avisamos aos servidores sobre o corte\" soam extremamente naturais, mas contêm dois objetos indiretos, erro clássico da FCC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A comissão notificou aos candidatos da alteração no local de aplicação das provas práticas.",
+          "distractorAnalysis": "Incorreta. Há dois objetos indiretos (\"aos candidatos\" e \"da alteração\"). O correto seria \"notificou os candidatos da alteração\" ou \"notificou aos candidatos a alteração\"."
+        },
+        {
+          "letter": "B",
+          "text": "O setor pessoal avisou os militares que o novo sistema de escala entrará em vigor amanhã.",
+          "distractorAnalysis": "Incorreta. Há dois objetos diretos (\"os militares\" e a oração \"que o novo sistema...\"). Deve-se dizer \"avisou os militares de que...\" ou \"avisou aos militares que...\"."
+        },
+        {
+          "letter": "C",
+          "text": "Já lhe informei de que a documentação complementar deve ser protocolada até sexta-feira.",
+          "distractorAnalysis": "Incorreta. \"Lhe\" já é objeto indireto; logo, a oração substantiva deve ser objeto direto (sem \"de\"): \"Já lhe informei que a documentação...\"."
+        },
+        {
+          "letter": "D",
+          "text": "A diretoria certificou aos aprovados sobre a necessidade de apresentar o laudo médico atualizado.",
+          "distractorAnalysis": "Incorreta. Emprega dois objetos indiretos (\"aos aprovados\" e \"sobre a necessidade\"). Corrigindo: \"certificou os aprovados sobre a necessidade\" ou \"certificou aos aprovados a necessidade\"."
+        },
+        {
+          "letter": "E",
+          "text": "O edital informou os candidatos de que o horário de fechamento dos portões será rigorosamente cumprido.",
+          "distractorAnalysis": "Correta. Equilíbrio exato de VTDI: \"os candidatos\" (OD, sem preposição) e \"de que o horário... será rigorosamente cumprido\" (OI, com preposição \"de\")."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E o verbo \"informar\" combina corretamente um objeto direto (\"os candidatos\") com um objeto indireto oracional (\"de que...\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-121",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 121,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a regência dos verbos \"pagar\" e \"perdoar\" está inteiramente de acordo com a norma padrão.",
+      "objectiveExplanation": "Na alternativa B, o verbo \"pagar\" traz corretamente o objeto direto de coisa (\"as diárias atrasadas\") e o objeto indireto de pessoa regido pela preposição \"a\" (\"aos instrutores\").",
+      "deepExplanation": "Os verbos \"pagar\", \"perdoar\" e \"agradecer\" seguem regra idêntica na norma culta: quando têm por complemento uma COISA (algo inanimado), são transitivos diretos (\"pagou a conta\", \"perdoou o erro\", \"agradeceu o apoio\"); quando têm por complemento uma PESSOA (ou entidade personificada), são transitivos indiretos regidos pela preposição \"a\" (\"pagou ao fornecedor\", \"perdoou ao infrator\", \"agradeceu à equipe\"). Quando ambos aparecem juntos, atuam como VTDI (\"pagou as diárias aos instrutores\").",
+      "conceptualFoundation": "Regência dos verbos \"pagar\", \"perdoar\" e \"agradecer\" (OD para coisa; OI com \"a\" para pessoa).",
+      "resolutionStrategy": "1. Separe o que é \"coisa\" e o que é \"pessoa\" após o verbo. 2. Antes de coisa → sem preposição (ou pronome \"o/a/os/as\"). 3. Antes de pessoa → preposição \"a\" (ou pronome \"lhe/lhes\").",
+      "trapAnalysis": "Na fala comum, omite-se a preposição antes de pessoa (\"paguei o mecânico\", \"perdoei meu amigo\") ou usa-se pronome direto (\"agradecê-lo\") em vez de indireto (\"agradecer-lhe\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O setor financeiro já pagou os fornecedores responsáveis pela entrega dos uniformes operacionais.",
+          "distractorAnalysis": "Incorreta. \"Os fornecedores\" refere-se a pessoas/entidades; na norma culta, \"pagar\" rege preposição \"a\" diante de pessoa: \"pagou aos fornecedores\"."
+        },
+        {
+          "letter": "B",
+          "text": "A tesouraria pagou as diárias atrasadas aos instrutores que atuaram no curso do interior.",
+          "distractorAnalysis": "Correta. \"As diárias atrasadas\" (coisa) exerce função de objeto direto, e \"aos instrutores\" (pessoa) exerce função de objeto indireto regido por \"a\"."
+        },
+        {
+          "letter": "C",
+          "text": "Embora a falha fosse grave, a administração perdoou o servidor responsável pelo atraso.",
+          "distractorAnalysis": "Incorreta. Diante de pessoa (\"o servidor\"), o verbo \"perdoar\" exige preposição \"a\": \"perdoou ao servidor\"."
+        },
+        {
+          "letter": "D",
+          "text": "O comandante chamou a equipe e agradeceu-a publicamente pelo empenho na operação.",
+          "distractorAnalysis": "Incorreta. Como \"a equipe\" tem valor personativo (pessoas), o pronome adequado é o objeto indireto \"lhe\": \"agradeceu-lhe publicamente\"."
+        },
+        {
+          "letter": "E",
+          "text": "As dívidas pendentes eram antigas, mas a cooperativa resolveu perdoar-lhes integralmente.",
+          "distractorAnalysis": "Incorreta. \"As dívidas\" refere-se a coisa (OD), não a pessoa; o pronome correto é \"perdoá-las\", e não \"perdoar-lhes\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B o verbo \"pagar\" distingue adequadamente coisa (OD) e pessoa (OI regido por \"a\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-122",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 122,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o verbo \"proceder\" está empregado em total conformidade com a regência da norma culta.",
+      "objectiveExplanation": "Na alternativa E, \"proceder\" significa \"realizar, dar início/andamento\", acepção em que é transitivo indireto regido pela preposição \"a\", fundida ao artigo feminino de \"averiguação\" (\"à averiguação\").",
+      "deepExplanation": "O verbo \"proceder\" assume três regências importantes em concursos públicos: (1) \"ter fundamento, ser procedente, portar-se\" → verbo intransitivo (\"A acusação não procede\"; \"Procedeu bem\"); (2) \"realizar, executar, dar início a\" → VTI regido pela preposição \"a\" (\"proceder ao inventário\", \"proceder à vistoria\"); (3) \"originar-se, provir\" → VTI regido pela preposição \"de\" (\"O alerta procedeu da central\").",
+      "conceptualFoundation": "Regência do verbo \"proceder\": VI (ter fundamento), VTI com \"a\" (realizar/dar início) e VTI com \"de\" (originar-se).",
+      "resolutionStrategy": "1. Substitua \"proceder\" por \"ter fundamento\", \"realizar\" ou \"originar-se\". 2. Quando equivaler a \"realizar/fazer\", confira a presença obrigatória da preposição \"a\" (e da crase diante de substantivo feminino determinado).",
+      "trapAnalysis": "A banca explora sobretudo a omissão da preposição \"a\" (ou do acento grave) na acepção burocrático-policial \"proceder a vistoria / proceder o interrogatório\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os peritos criminais procederam o levantamento fotográfico da área isolada ainda na madrugada.",
+          "distractorAnalysis": "Incorreta. No sentido de \"realizar\", \"proceder\" exige a preposição \"a\": \"procederam ao levantamento fotográfico\"."
+        },
+        {
+          "letter": "B",
+          "text": "A comissão de sindicância procedeu a oitiva das testemunhas arroladas na defesa prévia.",
+          "distractorAnalysis": "Incorreta. Falta o acento indicativo de crase exigido pela fusão da preposição \"a\" (regida por \"proceder\") com o artigo \"a\" antes de \"oitiva\": \"procedeu à oitiva\"."
+        },
+        {
+          "letter": "C",
+          "text": "Os agentes procederam na inspeção minuciosa das instalações elétricas antes de liberar o acesso.",
+          "distractorAnalysis": "Incorreta. No sentido de \"realizar\", o verbo \"proceder\" exige a preposição \"a\" (crase em \"à inspeção\"), e não a preposição \"em\" (\"na inspeção\")."
+        },
+        {
+          "letter": "D",
+          "text": "A guarnição rodoviária procedeu com a abordagem preventiva de todos os veículos de carga.",
+          "distractorAnalysis": "Incorreta. No sentido de \"realizar\", \"proceder\" rege a preposição \"a\", não \"com\": \"procedeu à abordagem preventiva\"."
+        },
+        {
+          "letter": "E",
+          "text": "A corregedoria procedeu à averiguação preliminar dos fatos narrados no boletim reservado.",
+          "distractorAnalysis": "Correta. \"Proceder\" no sentido de \"realizar/efetuar\" exige corretamente a preposição \"a\", que se contrai com o artigo \"a\" de \"averiguação\" (crase obrigatória)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E o verbo \"proceder\" respeita rigorosamente a regência da norma culta com preposição \"a\" e crase."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-123",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 123,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com a norma padrão da língua portuguesa, assinale a alternativa em que a regência dos verbos indicadores de movimento (\"chegar\", \"ir\", \"voltar\", \"comparecer\") está CORRETA.",
+      "objectiveExplanation": "Na alternativa D, o verbo \"chegar\" vem acompanhado corretamente da preposição \"a\" (\"chegaram ao local\"), indicando destino em conformidade com a norma culta.",
+      "deepExplanation": "Na norma padrão prescritiva cobrada pelas bancas FCC e IBFC, os verbos que expressam movimento ou destino físico (\"ir\", \"chegar\", \"voltar\", \"dirigir-se\", \"comparecer\", \"retornar\") exigem a preposição \"a\" — e NÃO a preposição \"em\" — para introduzir o adjunto adverbial de lugar aonde (\"chegou à delegacia\", \"foi ao batalhão\", \"compareceu à audiência\"). A preposição \"em\" é reservada a verbos estáticos (\"estar em\", \"permanecer em\", \"morar em\", \"residir em\").",
+      "conceptualFoundation": "Regência de verbos de movimento/destino (\"ir\", \"chegar\", \"voltar\", \"comparecer\" + preposição \"a\") versus verbos estáticos (\"morar\", \"residir\", \"estar\" + preposição \"em\").",
+      "resolutionStrategy": "1. Classifique o verbo: indica deslocamento até um destino ou permanência em um lugar? 2. Se indica destino (chegar, ir, comparecer), troque \"no/na/em\" por \"ao/à/a\".",
+      "trapAnalysis": "Na linguagem coloquial brasileira predomina \"chegou no serviço\", \"foi na delegacia\", \"compareceu no evento\", formas invariavelmente condenadas pelas bancas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os recrutas chegaram na academia antes do nascer do sol para a formatura matinal.",
+          "distractorAnalysis": "Incorreta. Verbo de movimento (\"chegar\") exige preposição \"a\", resultando em crase antes de \"academia\": \"chegaram à academia\"."
+        },
+        {
+          "letter": "B",
+          "text": "Todos os candidatos convocados deverão comparecer no auditório central até as nove horas.",
+          "distractorAnalysis": "Incorreta. \"Comparecer\" indica deslocamento para um local e exige preposição \"a\": \"comparecer ao auditório central\"."
+        },
+        {
+          "letter": "C",
+          "text": "A viatura retornou na base operacional após concluir o atendimento na rodovia estadual.",
+          "distractorAnalysis": "Incorreta. \"Retornar\" exige preposição \"a\" indicando destino: \"retornou à base operacional\"."
+        },
+        {
+          "letter": "D",
+          "text": "As equipes de reforço chegaram ao local da ocorrência em menos de sete minutos.",
+          "distractorAnalysis": "Correta. O verbo \"chegar\" rege corretamente a preposição \"a\", contraída com o artigo \"o\" em \"ao local\"."
+        },
+        {
+          "letter": "E",
+          "text": "O perito precisou ir no depósito anexo para recolher os vestígios catalogados na véspera.",
+          "distractorAnalysis": "Incorreta. \"Ir\" com sentido de destino requer preposição \"a\": \"ir ao depósito anexo\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D o verbo de movimento (\"chegar\") rege corretamente a preposição \"a\" (\"ao local\")."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-124",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 124,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a regência dos verbos \"simpatizar\", \"antipatizar\", \"namorar\" e \"morar/residir\" obedece à norma padrão.",
+      "objectiveExplanation": "Na alternativa A, \"simpatizou\" é usado sem pronome oblíquo e regido corretamente pela preposição \"com\" (\"com a proposta\"), respeitando o caráter não pronominal do verbo.",
+      "deepExplanation": "Quatro desvios coloquiais extremamente explorados por FCC e IBFC: (1) \"simpatizar\" e \"antipatizar\" NÃO são pronominais na norma culta (não se diz \"simpatizei-me com ele\", e sim \"simpatizei com ele\") e regem a preposição \"com\"; (2) \"namorar\" é transitivo direto (\"namora a colega\", nunca \"namora com a colega\"); (3) \"morar\", \"residir\" e \"situar-se\" exigem a preposição \"em\" (\"reside na Rua das Flores\", nunca \"reside à Rua das Flores\").",
+      "conceptualFoundation": "Regência culta de verbos não pronominais (\"simpatizar/antipatizar com\"), VTD (\"namorar\") e estáticos locativos (\"morar/residir em\").",
+      "resolutionStrategy": "1. Risque qualquer pronome \"me/te/se\" colado a \"simpatizar\" ou \"antipatizar\". 2. Risque \"com\" depois de \"namorar\". 3. Troque \"a/à\" por \"em/na/no\" depois de \"morar\", \"residir\" e \"situar-se\".",
+      "trapAnalysis": "A banca explora expressões de endereço formal (\"reside à Avenida Sete\"), muito comuns em boletins antigos, mas condenadas pela gramática normativa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A maior parte dos moradores simpatizou imediatamente com a proposta de policiamento de proximidade.",
+          "distractorAnalysis": "Correta. \"Simpatizar\" não admite pronome reflexivo e rege corretamente a preposição \"com\" (\"simpatizou com a proposta\")."
+        },
+        {
+          "letter": "B",
+          "text": "O comandante simpaticamente se simpatizou com o projeto apresentado pelos alunos do curso.",
+          "distractorAnalysis": "Incorreta. \"Simpatizar\" não é verbo pronominal na norma culta; o correto é \"simpatizou com o projeto\"."
+        },
+        {
+          "letter": "C",
+          "text": "O policial militar reside à Rua das Palmeiras, próximo ao posto de atendimento comunitário.",
+          "distractorAnalysis": "Incorreta. O verbo \"residir\" é estático e exige a preposição \"em\", nunca \"a\": \"reside na Rua das Palmeiras\"."
+        },
+        {
+          "letter": "D",
+          "text": "O novo posto avançado situa-se à Avenida Paralela, facilitando o acesso rápido às rodovias.",
+          "distractorAnalysis": "Incorreta. \"Situar-se\" exige a preposição \"em\" (\"na Avenida Paralela\"), sendo incorreto o emprego da preposição \"a\" com crase."
+        },
+        {
+          "letter": "E",
+          "text": "Desde o curso preparatório, o candidato namorava com a colega da turma vespertina.",
+          "distractorAnalysis": "Incorreta. Na norma padrão, \"namorar\" é verbo transitivo direto e rejeita a preposição \"com\": \"namorava a colega\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A o verbo \"simpatizar\" é empregado sem pronome reflexivo e com a preposição \"com\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-125",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 125,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando a regência dos verbos \"custar\", \"responder\" e \"chamar\" na norma culta, assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa C, \"custar\" no sentido de \"ser difícil/custoso\" tem como sujeito a oração infinitiva \"memorizar todos os prazos\" (ficando corretamente na 3ª pessoa do singular) e objeto indireto \"ao candidato\".",
+      "deepExplanation": "Três verbos que geram grandes confusões em provas da FCC: (1) \"custar\" no sentido de \"ser difícil/custoso\" NÃO aceita sujeito pessoal! O correto é \"Custou-me crer\" / \"Custou ao candidato entender\" (o sujeito é a oração infinitiva, e a pessoa é OI com \"a\" ou \"me/lhe\"); (2) \"responder\" é VTI com \"a\" quando significa \"dar resposta a algo ou alguém\" (\"respondeu ao questionamento\", nunca \"respondeu o questionamento\"); (3) \"chamar\" no sentido de \"convocar\" é VTD (\"chamaram o soldado\"), e no sentido de \"apelidar/qualificar\" aceita \"de\" facultativo no predicativo (\"chamaram-no de herói\" ou \"chamaram-lhe herói\").",
+      "conceptualFoundation": "Regência culta de \"custar\" (ser difícil, sujeito oracional), \"responder\" (VTI com \"a\") e \"chamar\" (convocar versus apelidar).",
+      "resolutionStrategy": "1. Em \"custar\" (= ser difícil), nunca deixe a pessoa como sujeito (\"Eu custei a entender\" é errado!). Transforme em \"Custou-me entender\". 2. Em \"responder\", coloque sempre \"a\" antes da pergunta ou pessoa respondida.",
+      "trapAnalysis": "A construção coloquial \"Os alunos custaram a entender\" e \"Ele respondeu o ofício\" são distratores favoritos em concursos de nível médio e superior.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os recrutas custaram a compreender as etapas do novo sistema eletrônico de registro de rondas.",
+          "distractorAnalysis": "Incorreta. No sentido de \"ser difícil\", \"custar\" não aceita sujeito pessoal; o correto é \"Custou aos recrutas compreender as etapas\"."
+        },
+        {
+          "letter": "B",
+          "text": "A diretoria ainda não respondeu o ofício encaminhado pelo comando regional na semana passada.",
+          "distractorAnalysis": "Incorreta. \"Responder\" no sentido de dar resposta exige a preposição \"a\": \"não respondeu ao ofício\"."
+        },
+        {
+          "letter": "C",
+          "text": "Custou ao candidato memorizar todos os prazos administrativos previstos no edital de abertura.",
+          "distractorAnalysis": "Correta. \"Custou\" fica no singular concordando com o sujeito oracional \"memorizar todos os prazos administrativos\", e \"ao candidato\" atua corretamente como objeto indireto."
+        },
+        {
+          "letter": "D",
+          "text": "Eu custei para aceitar a transferência para o destacamento localizado no extremo oeste.",
+          "distractorAnalysis": "Incorreta. Viola a regência culta de \"custar\" (sujeito pessoal \"Eu\" e preposição \"para\"); a forma correta é \"Custou-me aceitar a transferência\"."
+        },
+        {
+          "letter": "E",
+          "text": "O agente respondeu prontamente as indagações técnicas formuladas pela banca examinadora.",
+          "distractorAnalysis": "Incorreta. \"Responder\" exige preposição \"a\", gerando crase diante do artigo \"as\": \"respondeu prontamente às indagações\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C o verbo \"custar\" (sentido de ser difícil) respeita a estrutura com sujeito oracional no singular e objeto indireto preposicionado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-126",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 126,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No que diz respeito à regência verbal combinada com o emprego de pronomes relativos (\"que\", \"qual\", \"onde\"), assinale a alternativa CORRETA.",
+      "objectiveExplanation": "Na alternativa C, o verbo \"obedecer\" rege a preposição \"a\", que aparece corretamente deslocada antes do pronome relativo \"que\" (\"a que todos devem obedecer\").",
+      "deepExplanation": "Sempre que o verbo ou nome da oração adjetiva exigir uma preposição, ela deve ser obrigatoriamente deslocada para ANTES do pronome relativo (\"o código a que obedecemos\", \"a cidade em que residimos\", \"o cargo a que aspiramos\", \"os fatos de que discordamos\"). Quanto ao relativo \"onde\", só deve ser usado quando retoma lugar físico concreto e sem ideia de movimento (\"a sede onde trabalhamos\"); para movimento usa-se \"aonde\" (\"o local aonde vamos\"), e para tempo/ideia abstrata usa-se \"em que\" (\"o momento em que chegamos\").",
+      "conceptualFoundation": "Regência verbal e nominal com pronomes relativos e uso normativo de \"onde\", \"aonde\" e \"em que\".",
+      "resolutionStrategy": "1. Leia a oração adjetiva isoladamente e descubra qual preposição o verbo pede. 2. Coloque essa preposição imediatamente antes do pronome relativo (\"que\", \"o qual\", \"quem\"). 3. Teste \"onde\": só vale para lugar físico fixo; para abstrações, troque por \"em que\".",
+      "trapAnalysis": "A banca costuma suprimir a preposição antes de \"que\" (\"o regulamento que obedecemos\") ou empregar \"onde\" retomando conceitos abstratos (\"a situação onde ele se encontrava\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O regulamento disciplinar que todos os soldados devem obedecer foi atualizado neste semestre.",
+          "distractorAnalysis": "Incorreta. \"Obedecer\" rege a preposição \"a\", que deve anteceder o pronome relativo: \"a que todos devem obedecer\"."
+        },
+        {
+          "letter": "B",
+          "text": "A situação complexa onde a guarnição se viu envolvida exigiu atuação técnica coordenada.",
+          "distractorAnalysis": "Incorreta. \"Situação\" é conceito abstrato, não lugar físico; não se admite \"onde\", e sim \"em que\" (ou \"na qual\")."
+        },
+        {
+          "letter": "C",
+          "text": "Os princípios legais a que todos os agentes devem obedecer constam expressamente do estatuto.",
+          "distractorAnalysis": "Correta. O verbo \"obedecer\" exige preposição \"a\", corretamente posicionada antes do pronome relativo \"que\" (\"a que\")."
+        },
+        {
+          "letter": "D",
+          "text": "O cargo de oficial que o candidato mais aspirava exigia curso superior completo.",
+          "distractorAnalysis": "Incorreta. \"Aspirar\" (no sentido de almejar) rege a preposição \"a\", faltante antes do relativo: \"a que o candidato mais aspirava\"."
+        },
+        {
+          "letter": "E",
+          "text": "O bairro histórico onde nos dirigimos ontem à noite conta com reforço permanente de patrulha.",
+          "distractorAnalysis": "Incorreta. \"Dirigir-se\" indica movimento (destino) e exige preposição \"a\", impondo \"aonde\" (ou \"ao qual\"), nunca \"onde\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C a preposição exigida pela regência verbal (\"a\" de \"obedecer\") está corretamente anteposta ao pronome relativo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-127",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 127,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o pronome relativo \"cujo\" (e suas flexões) está empregado corretamente em combinação com a regência verbal ou nominal exigida no período.",
+      "objectiveExplanation": "Na alternativa A, o verbo \"desconfiar\" rege a preposição \"de\" (\"desconfiamos de seus freios\"), corretamente anteposta ao relativo \"cujos\", que concorda em gênero e número com \"freios\" e não admite artigo posposto.",
+      "deepExplanation": "O pronome relativo \"cujo(a/s)\" exige três checagens rigorosas nas bancas FCC e IBFC: (1) indica posse/relação entre o substantivo anterior e o posterior (\"a viatura cujos freios\"); (2) concorda em gênero e número APENAS com o substantivo seguinte (\"cujos freios\", nunca \"cuja freios\"); (3) JAMAIS admite artigo depois de si (é proibido \"cujo o\", \"cuja a\"); (4) se o verbo ou nome da oração exigir preposição, esta deve vir ANTES de \"cujo\" (\"de cujos\", \"a cujas\", \"em cujo\").",
+      "conceptualFoundation": "Emprego normativo do pronome relativo \"cujo\": valor possessivo, concordância com o consequente, vedação ao artigo posposto e regência anteposta.",
+      "resolutionStrategy": "1. Inverta a oração adjetiva usando \"de\": \"desconfiamos [de] seus freios\". 2. Transfira a preposição identificada para antes de \"cujo\". 3. Cheque se há artigo colado depois de \"cujo\" (se houver, descarte!). 4. Confira gênero e número de \"cujo\" com o substantivo seguinte.",
+      "trapAnalysis": "Os distratores combinam três erros clássicos: ausência da preposição exigida pelo verbo, inclusão de artigo após \"cujo\" (\"cujo o relatório\") e uso indevido de \"que\" ou \"de quem\" com sentido possessivo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A viatura de cujos freios o mecânico desconfiou foi imediatamente recolhida à garagem.",
+          "distractorAnalysis": "Correta. \"Desconfiar\" rege a preposição \"de\" (deslocada antes de \"cujos\"), \"cujos\" concorda corretamente com \"freios\" (masculino plural) e não há artigo após o relativo."
+        },
+        {
+          "letter": "B",
+          "text": "O oficial a cujas as ordens todos nos submetemos assumirá o comando do batalhão.",
+          "distractorAnalysis": "Incorreta. Há artigo definido \"as\" indevidamente posposto ao pronome relativo \"cujas\"; o correto é \"a cujas ordens\"."
+        },
+        {
+          "letter": "C",
+          "text": "O candidato cujo histórico escolar os examinadores se referiram entregou as certidões originais.",
+          "distractorAnalysis": "Incorreta. \"Referir-se\" exige a preposição \"a\", que precisa preceder o relativo: \"a cujo histórico escolar\"."
+        },
+        {
+          "letter": "D",
+          "text": "A comunidade cuja segurança o estado deve zelar recebeu uma nova base comunitária.",
+          "distractorAnalysis": "Incorreta. O verbo \"zelar\" (no sentido de cuidar/proteger) rege a preposição \"por\": \"por cuja segurança o estado deve zelar\"."
+        },
+        {
+          "letter": "E",
+          "text": "A testemunha cuja o depoimento confirmou a versão da equipe foi dispensada após assinatura.",
+          "distractorAnalysis": "Incorreta. Duplo erro: concordância feminina inadequada com \"depoimento\" (masculino) e presença proibida do artigo \"o\" após \"cujo\". Correto: \"cujo depoimento\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A \"cujos\" traz a preposição exigida por \"desconfiar\" (\"de\"), concorda com \"freios\" e dispensa artigo posposto."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-128",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 128,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a regência dos verbos \"querer\", \"agradar\" e \"presidir\" está inteiramente de acordo com a norma padrão.",
+      "objectiveExplanation": "Na alternativa B, \"querer\" no sentido de \"estimar/ter afeto\" está empregado corretamente como transitivo indireto regido pela preposição \"a\" (\"quer muito a seus subordinados\").",
+      "deepExplanation": "Três verbos com dupla regência segundo o sentido: (1) \"querer\": VTD no sentido de \"desejar\" (\"quero a vaga\"), e VTI com \"a\" no sentido de \"estimar/amar\" (\"quero muito a meus colegas\"); (2) \"agradar\": VTD no sentido de \"fazer afagos/acariciar\" (\"agradou o cão\"), e VTI com \"a\" no sentido de \"satisfazer/ser agradável\" (\"a proposta agradou ao comando\"); (3) \"presidir\": aceita VTD (\"presidiu a sessão\") ou VTI com \"a\" (\"presidiu à sessão\"), ambas consagradas, mas não aceita \"em\" nem \"sobre\".",
+      "conceptualFoundation": "Regência segundo o sentido dos verbos \"querer\" (desejar vs. estimar), \"agradar\" (acariciar vs. satisfazer) e \"presidir\".",
+      "resolutionStrategy": "1. Troque \"querer\" por \"desejar\" (sem preposição) ou \"estimar\" (com \"a\"). 2. Troque \"agradar\" por \"acariciar\" (sem preposição) ou \"satisfazer\" (com \"a\"). 3. Para \"presidir\", elimine preposições estranhas como \"sobre\" ou \"em\".",
+      "trapAnalysis": "A banca costuma trocar \"agradou aos presentes\" por \"agradou os presentes\" (como se estivesse acariciando as pessoas!) e \"querer a alguém\" por \"querer alguém\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O novo plano de reestruturação das escalas agradou os policiais lotados nas companhias rurais.",
+          "distractorAnalysis": "Incorreta. No sentido de \"satisfazer/ser bem recebido\", \"agradar\" é VTI com preposição \"a\": \"agradou aos policiais\"."
+        },
+        {
+          "letter": "B",
+          "text": "O instrutor quer muito a seus subordinados e acompanha de perto o desempenho de cada turma.",
+          "distractorAnalysis": "Correta. Na acepção de \"estimar/ter afeto\", o verbo \"querer\" é corretamente empregado como VTI regido pela preposição \"a\" (\"a seus subordinados\")."
+        },
+        {
+          "letter": "C",
+          "text": "A comissão permanente presidiu sobre a sessão solene de entrega de medalhas por mérito.",
+          "distractorAnalysis": "Incorreta. O verbo \"presidir\" admite objeto direto ou preposição \"a\" (\"presidiu a sessão\" ou \"presidiu à sessão\"), jamais \"sobre\"."
+        },
+        {
+          "letter": "D",
+          "text": "As orientações claras do edital agradaram a maioria dos candidatos que iniciaram os estudos.",
+          "distractorAnalysis": "Incorreta. No sentido de \"satisfazer\", \"agradar\" rege a preposição \"a\", fundindo-se com o artigo \"a\" de \"maioria\": \"agradaram à maioria\"."
+        },
+        {
+          "letter": "E",
+          "text": "A candidata revelou ao entrevistador que quer a vaga com afinco, mas não lhe almeja a qualquer custo.",
+          "distractorAnalysis": "Incorreta. \"Almejar\" é VTD (e não admite \"lhe\" no sentido de desejar coisa); o correto seria \"não a almeja\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente em B o verbo \"querer\" no sentido de \"estimar\" apresenta corretamente a preposição \"a\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-129",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 129,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a regência dos verbos \"deparar\", \"renunciar\" e \"abdicar\" respeita integralmente a norma padrão.",
+      "objectiveExplanation": "Na alternativa E, \"depararam-se\" está corretamente acompanhado da preposição \"com\" (\"com um bloqueio improvisado\"), e \"renunciar\" rege corretamente a preposição \"a\" (\"às suas prerrogativas\").",
+      "deepExplanation": "Verbos frequentemente cobrados em textos formais: (1) \"deparar\" (no sentido de encontrar por acaso) exige a preposição \"com\" — podendo ser pronominal ou não (\"deparar com o obstáculo\" ou \"deparar-se com o obstáculo\"; na tradição rigorosa evita-se \"deparar um obstáculo\" sem \"com\" quando o sujeito é quem encontra); (2) \"renunciar\" rege a preposição \"a\" (\"renunciar ao cargo\", \"renunciar às vantagens\"); (3) \"abdicar\" rege a preposição \"de\" (\"abdicar do posto\", embora também se registre uso intransitivo).",
+      "conceptualFoundation": "Regência dos verbos \"deparar(-se) com\", \"renunciar a\" e \"abdicar de\".",
+      "resolutionStrategy": "1. Associe cada verbo à sua preposição fixa: deparar → com; renunciar → a; abdicar → de. 2. Elimine construções sem preposição ou com preposição trocada.",
+      "trapAnalysis": "A banca costuma trocar as preposições entre \"renunciar\" e \"abdicar\" (colocando \"renunciar do cargo\" ou \"abdicar ao cargo\") e omitir \"com\" em \"deparar-se\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Após semanas de apuração, o servidor resolveu renunciar do cargo de chefia imediata.",
+          "distractorAnalysis": "Incorreta. \"Renunciar\" exige a preposição \"a\", não \"de\": \"renunciar ao cargo\"."
+        },
+        {
+          "letter": "B",
+          "text": "A patrulha noturna se deparou um veículo abandonado próximo ao acesso da rodovia.",
+          "distractorAnalysis": "Incorreta. Falta a preposição \"com\" exigida pelo verbo pronominal \"deparar-se\": \"se deparou com um veículo abandonado\"."
+        },
+        {
+          "letter": "C",
+          "text": "Mesmo diante das dificuldades, o oficial jamais abdicaria ao compromisso ético assumido.",
+          "distractorAnalysis": "Incorreta. \"Abdicar\" rege a preposição \"de\", não \"a\": \"abdicaria do compromisso ético\"."
+        },
+        {
+          "letter": "D",
+          "text": "Os agentes depararam-se diante de uma barreira improvisada no trecho de curva acentuada.",
+          "distractorAnalysis": "Incorreta. \"Deparar-se\" exige a preposição \"com\" (\"com uma barreira\"), e não a locução \"diante de\"."
+        },
+        {
+          "letter": "E",
+          "text": "Os policiais depararam-se com um bloqueio inesperado, mas não renunciaram às suas prerrogativas legais.",
+          "distractorAnalysis": "Correta. \"Deparar-se\" rege adequadamente a preposição \"com\", e \"renunciar\" rege corretamente a preposição \"a\" (com crase em \"às suas prerrogativas\")."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E tanto \"deparar-se com\" quanto \"renunciar a\" exibem as preposições prescritas pela norma padrão."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-130",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 130,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a regência NOMINAL está inteiramente de acordo com a norma padrão da língua portuguesa.",
+      "objectiveExplanation": "Na alternativa D, todos os nomes regem corretamente suas preposições específicas: \"compatível com\" e \"passível de\".",
+      "deepExplanation": "A regência nominal verifica a preposição exigida por substantivos, adjetivos e advérbios: \"análogo a\", \"alheio a\", \"compatível com\", \"incompatível com\", \"passível de\", \"ávido de/por\", \"desejoso de\", \"apto a/para\", \"atento a\", \"capaz de\", \"favorável a\", \"referente a\". Bancas como FCC e IBFC adoram cruzar preposições vizinhas (por exemplo, \"compatível a\", \"passível a\", \"análogo com\", \"alheio de\").",
+      "conceptualFoundation": "Regência nominal de adjetivos usuais em textos administrativos e jurídicos (\"análogo a\", \"alheio a\", \"compatível com\", \"passível de\", \"ávido de/por\").",
+      "resolutionStrategy": "1. Identifique o adjetivo ou substantivo que pede complemento. 2. Lembre-se da preposição padrão do par (ex.: passível DE punição, compatível COM a lei, análogo A outro caso, alheio A questões pessoais).",
+      "trapAnalysis": "A banca costuma trocar \"passível de\" por \"passível a\" (erro frequentíssimo até em textos jurídicos apressados) e \"compatível com\" por \"compatível a\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O comportamento descrito no relatório é passível à punição disciplinar prevista no regulamento.",
+          "distractorAnalysis": "Incorreta. O adjetivo \"passível\" exige a preposição \"de\", jamais \"a\": \"passível de punição disciplinar\"."
+        },
+        {
+          "letter": "B",
+          "text": "A nova diretriz operacional é plenamente compatível ao plano estadual de segurança pública.",
+          "distractorAnalysis": "Incorreta. \"Compatível\" exige a preposição \"com\": \"compatível com o plano estadual\"."
+        },
+        {
+          "letter": "C",
+          "text": "O servidor mostrou-se completamente alheio de qualquer discussão paralela sobre a escala.",
+          "distractorAnalysis": "Incorreta. \"Alheio\" rege a preposição \"a\": \"alheio a qualquer discussão\"."
+        },
+        {
+          "letter": "D",
+          "text": "A conduta adotada mostrou-se compatível com a norma técnica, não sendo passível de sanção.",
+          "distractorAnalysis": "Correta. Tanto \"compatível com\" quanto \"passível de\" trazem exatamente as preposições exigidas pela norma padrão."
+        },
+        {
+          "letter": "E",
+          "text": "O caso analisado pela comissão é análogo com aquele julgado no ano anterior pelo conselho.",
+          "distractorAnalysis": "Incorreta. O adjetivo \"análogo\" rege a preposição \"a\", não \"com\": \"análogo àquele julgado\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente em D ambas as regências nominais (\"compatível com\" e \"passível de\") estão corretas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-131",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 131,
+      "questionType": "regencia",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que há ERRO de regência nominal segundo a norma padrão.",
+      "objectiveExplanation": "Na alternativa D, o substantivo \"acesso\" não rege a preposição \"em\"; a regência culta correta é \"acesso a\" (\"acesso às informações\").",
+      "deepExplanation": "Alguns substantivos e adjetivos aceitam mais de uma preposição legítima na norma culta (como \"aversão a/por\", \"respeito a/por/para com\", \"imune a/de\"), enquanto outros são rígidos (\"acesso a\", \"entendido em\", \"acostumado a/com\", \"aptidão para\", \"obediência a\"). Questões de comando INCORRETA testam justamente o conhecimento da preposição vedada (\"acesso no/em\").",
+      "conceptualFoundation": "Regência nominal de \"acesso a\", \"aversão a/por\", \"entendido em\", \"respeito a/por\" e \"imune a/de\".",
+      "resolutionStrategy": "1. Leia com atenção o comando (INCORRETA!). 2. Teste cada par nome + preposição, lembrando-se de que \"aversão\" e \"respeito\" admitem variação, mas \"acesso\" e \"entendido\" exigem preposições específicas (\"a\" e \"em\", respectivamente).",
+      "trapAnalysis": "A expressão coloquial \"acesso no sistema\" ou \"acesso nas informações\" passa despercebida por imitar a ideia locativa de \"entrar em\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A comissão demonstrou profundo respeito por todas as normas garantidoras da ampla defesa.",
+          "distractorAnalysis": "Correta (não é o gabarito). O substantivo \"respeito\" admite as preposições \"a\", \"por\" ou \"para com\"."
+        },
+        {
+          "letter": "B",
+          "text": "O perito escolhido era reconhecidamente entendido em análise de vestígios balísticos.",
+          "distractorAnalysis": "Correta. O adjetivo \"entendido\" rege corretamente a preposição \"em\"."
+        },
+        {
+          "letter": "C",
+          "text": "A testemunha declarou ter aversão a ambientes fechados e sem ventilação adequada.",
+          "distractorAnalysis": "Correta. \"Aversão\" admite corretamente a preposição \"a\" (ou \"por\")."
+        },
+        {
+          "letter": "D",
+          "text": "Apenas servidores credenciados possuem acesso nas informações sigilosas do banco estadual.",
+          "distractorAnalysis": "Incorreta (gabarito). O substantivo \"acesso\" exige a preposição \"a\", nunca \"em\"; a forma correta é \"acesso às informações sigilosas\"."
+        },
+        {
+          "letter": "E",
+          "text": "Nenhuma autoridade administrativa é imune à fiscalização exercida pelos órgãos de controle.",
+          "distractorAnalysis": "Correta. \"Imune\" rege corretamente a preposição \"a\" (com crase diante de \"a fiscalização\"); também admite \"de\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Apenas D apresenta desvio de regência nominal ao empregar \"acesso em/nas\" em vez de \"acesso a/às\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-132",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 132,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a regência dos adjetivos \"contíguo\", \"equivalente\", \"desfavorável\", \"indiferente\" e da locução \"junto a\" obedece à norma padrão.",
+      "objectiveExplanation": "Na alternativa E, \"contíguo\" rege corretamente a preposição \"a\" (\"ao pátio de instrução\") e \"indiferente\" rege corretamente a preposição \"a\" (\"às demandas\").",
+      "deepExplanation": "Os adjetivos \"contíguo\", \"equivalente\", \"desfavorável\", \"favorável\", \"indiferente\", \"inerente\" e \"próximo\" exigem a preposição \"a\" (\"contíguo ao prédio\", \"equivalente ao valor\", \"indiferente ao risco\"). A locução prepositiva \"junto a\" significa \"perto de\" ou \"perante\" (\"protocolar junto ao comando\"); entretanto, não se deve usar \"junto a\" no lugar da preposição simples \"de\" ou \"com\" quando não há sentido de proximidade ou órgão público (evitar \"adquirir junto ao fornecedor\" em excesso; aqui contrastamos o erro grosseiro \"contíguo com\", \"equivalente de\", \"indiferente para\", \"desfavorável com\").",
+      "conceptualFoundation": "Regência nominal de adjetivos com preposição obrigatória \"a\" (\"contíguo\", \"equivalente\", \"desfavorável\", \"indiferente\").",
+      "resolutionStrategy": "1. Memorize o grupo de adjetivos relacionais/comparativos que regem sempre \"a\". 2. Verifique se a preposição \"a\" foi substituída indevidamente por \"com\", \"de\" ou \"em\".",
+      "trapAnalysis": "A banca costuma trocar \"contíguo a\" por \"contíguo de/com\" e \"equivalente a\" por \"equivalente com/em\".",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O terreno contíguo com o estacionamento da unidade será utilizado para treinos práticos.",
+          "distractorAnalysis": "Incorreta. \"Contíguo\" (= adjacente/vizinho) exige a preposição \"a\": \"contíguo ao estacionamento\"."
+        },
+        {
+          "letter": "B",
+          "text": "O parecer técnico foi desfavorável com a ampliação imediata do perímetro de segurança.",
+          "distractorAnalysis": "Incorreta. \"Desfavorável\" exige a preposição \"a\", não \"com\": \"desfavorável à ampliação imediata\"."
+        },
+        {
+          "letter": "C",
+          "text": "O valor estimado para a manutenção é equivalente do montante previsto no orçamento passado.",
+          "distractorAnalysis": "Incorreta. \"Equivalente\" rege a preposição \"a\": \"equivalente ao montante previsto\"."
+        },
+        {
+          "letter": "D",
+          "text": "O órgão de controle não pode permanecer indiferente sobre os relatos de falha estrutural.",
+          "distractorAnalysis": "Incorreta. \"Indiferente\" exige a preposição \"a\": \"indiferente aos relatos de falha estrutural\"."
+        },
+        {
+          "letter": "E",
+          "text": "O alojamento é contíguo ao pátio de instrução, e o comando não se mostrou indiferente às demandas.",
+          "distractorAnalysis": "Correta. Tanto \"contíguo a\" (\"ao pátio\") quanto \"indiferente a\" (\"às demandas\") respeitam rigorosamente a norma culta."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Somente em E os adjetivos \"contíguo\" e \"indiferente\" apresentam a preposição obrigatória \"a\"."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-133",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01", "PORT-PONT-01"],
+      "questionNumber": 133,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o trecho extraído de um hipotético boletim administrativo apresenta plena correção de regência verbal e nominal.",
+      "objectiveExplanation": "Na alternativa A, \"visar\" (sentido de almejar) rege \"a\" (\"à melhoria\"), \"obedecer\" rege \"a\" (\"às diretrizes\") e \"inerente\" rege \"a\" (\"à atividade policial\").",
+      "deepExplanation": "Em textos institucionais e relatórios policiais cobrados por FCC/IBFC, erros de regência costumam acumular-se em verbos de objetivo (\"visar\", \"aspirar\"), verbos de conduta (\"obedecer\", \"implicar\", \"proceder\") e adjetivos técnicos (\"inerente\", \"passível\", \"compatível\"). Auditar cada regente em separado garante acerto seguro mesmo em períodos extensos.",
+      "conceptualFoundation": "Auditoria integrada de regência verbal e nominal em texto oficial/administrativo (\"visar a\", \"obedecer a\", \"inerente a\", \"implicar\", \"passível de\").",
+      "resolutionStrategy": "1. Quebre o período nos seus núcleos regentes (verbos e adjetivos). 2. Confira se a preposição exigida está presente e corretamente contraída (crase quando couber). 3. Elimine a alternativa ao primeiro erro encontrado.",
+      "trapAnalysis": "Todos os enunciados imitam a linguagem jurídica-policial formal para mascarar omissões de crase e preposições trocadas (\"implicar em\", \"passível a\", \"obedecer o\", \"inerente na\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As medidas visam à melhoria do atendimento, obedecem às diretrizes estaduais e respeitam o rigor inerente à atividade policial.",
+          "distractorAnalysis": "Correta. \"Visam à melhoria\" (VTI + crase), \"obedecem às diretrizes\" (VTI + crase) e \"inerente à atividade\" (regência nominal + crase) estão inteiramente corretos."
+        },
+        {
+          "letter": "B",
+          "text": "A portaria implica em novas obrigações aos agentes e visa o fortalecimento do policiamento preventivo.",
+          "distractorAnalysis": "Incorreta. Há dois erros: \"implica em\" (correto: \"implica novas obrigações\", VTD) e \"visa o fortalecimento\" (correto: \"visa ao fortalecimento\", VTI)."
+        },
+        {
+          "letter": "C",
+          "text": "O servidor deve obedecer o código disciplinar, sob pena de conduta passível a sanção administrativa.",
+          "distractorAnalysis": "Incorreta. Dois erros: \"obedecer o\" (correto: \"obedecer ao\") e \"passível a\" (correto: \"passível de\")."
+        },
+        {
+          "letter": "D",
+          "text": "O boletim procedeu o registro detalhado dos fatos e informou aos interessados sobre a data da perícia.",
+          "distractorAnalysis": "Incorreta. Dois erros: \"procedeu o registro\" (correto: \"procedeu ao registro\") e \"informou aos interessados sobre\" (dois OI; correto: \"informou os interessados sobre\" ou \"informou aos interessados a data\")."
+        },
+        {
+          "letter": "E",
+          "text": "O novo plano assiste ao direito dos cidadãos e é inerente na gestão moderna da segurança pública.",
+          "distractorAnalysis": "Incorreta. \"Inerente\" exige preposição \"a\", não \"em\" (correto: \"inerente à gestão moderna\"); além disso, \"o novo plano assiste ao direito\" distorce a regência de \"assistir\" (= caber direito a alguém)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente em A todas as regências verbais e nominais, bem como as respectivas crases, obedecem à norma padrão."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-134",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-REG-01"],
+      "questionNumber": 134,
+      "questionType": "regencia",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em relação à proibição de dar um único complemento a verbos ou nomes com regências diferentes, assinale a alternativa CORRETA segundo a norma padrão.",
+      "objectiveExplanation": "Na alternativa C, os verbos \"entrar\" (que exige \"em\") e \"sair\" (que exige \"de\") estão corretamente atendidos por complementos distintos (\"na sala\" e \"dela\"), preservando a regência própria de cada um.",
+      "deepExplanation": "Um erro sutil e muito cobrado pela FCC é vincular um mesmo complemento (com apenas uma preposição ou sem preposição) a dois verbos ou nomes que exigem regências diferentes — por exemplo, \"Li e gostei do livro\" (errado, pois \"ler\" é VTD e \"gostar\" é VTI com \"de\"; correto: \"Li o livro e gostei dele\") ou \"Entrou e saiu da sala\" (errado, pois \"entrar\" rege \"em\" e \"sair\" rege \"de\"). A solução normativa é explicitar o complemento do primeiro verbo e retomá-lo com pronome preposicionado adequado no segundo.",
+      "conceptualFoundation": "Regência de verbos e nomes coordenados com transitividades distintas (vedação ao zeugma de complemento incompatível).",
+      "resolutionStrategy": "1. Quando houver dois verbos (ou nomes) ligados por \"e/ou/mas\" antes de um único termo, teste cada um separadamente com esse termo. 2. Se pedirem preposições diferentes (ou um pedir preposição e o outro não), marque a frase como errada!",
+      "trapAnalysis": "Construções como \"ouvi e concordei com o relato\", \"entrou e saiu do prédio\" e \"favorável e interessado na medida\" são cotidianas e muito elegantes à primeira vista, mas incorretas na norma rigorosa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O oficial leu e gostou muito do parecer jurídico elaborado pela assessoria da corporação.",
+          "distractorAnalysis": "Incorreta. \"Ler\" é VTD (\"leu o parecer\") e \"gostar\" é VTI com \"de\" (\"gostou do parecer\"). O correto seria: \"leu o parecer jurídico e gostou muito dele\"."
+        },
+        {
+          "letter": "B",
+          "text": "O suspeito entrou e saiu rapidamente da agência bancária antes da chegada da viatura.",
+          "distractorAnalysis": "Incorreta. \"Entrar\" exige \"em\" (\"entrou na agência\") e \"sair\" exige \"de\" (\"saiu da agência\"); não se podem fundir as duas regências num único complemento \"da agência\"."
+        },
+        {
+          "letter": "C",
+          "text": "O instrutor entrou na sala de aula com serenidade e saiu dela apenas após responder às dúvidas.",
+          "distractorAnalysis": "Correta. Cada verbo recebe seu complemento com a preposição adequada: \"entrou na sala\" (em + a) e \"saiu dela\" (de + ela), além de \"responder às dúvidas\"."
+        },
+        {
+          "letter": "D",
+          "text": "A comissão conhecia e obedecia rigorosamente aos artigos do estatuto disciplinar estadual.",
+          "distractorAnalysis": "Incorreta. \"Conhecer\" é VTD (\"conhecia os artigos\"), enquanto \"obedecer\" é VTI com \"a\" (\"obedecia aos artigos\"). Correto: \"conhecia os artigos e obedecia rigorosamente a eles\"."
+        },
+        {
+          "letter": "E",
+          "text": "Os agentes permaneceram atentos e interessados nas instruções divulgadas pelo comando.",
+          "distractorAnalysis": "Incorreta. \"Atento\" rege \"a\" (\"atentos às instruções\"), enquanto \"interessado\" rege \"em\" (\"interessados nas instruções\"). Não se pode omitir a preposição \"a\" do primeiro adjetivo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Somente em C verbos de regências distintas (\"entrar em\" e \"sair de\") recebem separadamente os complementos com suas preposições próprias."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-135",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": ["PORT-CONC-01", "PORT-REG-01"],
+      "questionNumber": 135,
+      "questionType": "concordancia",
+      "commandType": "complete",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que preenche correta e respectivamente as lacunas do período a seguir, conforme a norma padrão:\n\n\"______ dois anos que não ______ falhas graves no sistema, pois as equipes ______ fielmente ______ diretrizes técnicas e ______ ampliação do serviço.\"",
+      "objectiveExplanation": "Na alternativa B, \"Faz\" (tempo decorrido, impessoal) e \"há\" (sentido de existir, impessoal) ficam no singular; \"obedecem\" concorda com \"as equipes\" e rege \"às\" (com crase); e \"visam à\" rege corretamente \"a\" + \"a\" antes de \"ampliação\".",
+      "deepExplanation": "A questão articula cinco pontos clássicos cobrados simultaneamente pela IBFC e pela FCC: (1) \"fazer\" impessoal indicando tempo decorrido (singular: \"Faz\"); (2) \"haver\" impessoal no sentido de existir (singular: \"há\"); (3) concordância de \"obedecer\" com sujeito plural \"as equipes\" + regência \"a\" com crase diante de \"diretrizes\" (\"obedecem ... às\"); (4) \"visar\" no sentido de objetivar + preposição \"a\" com crase diante de \"ampliação\" (\"visam à\").",
+      "conceptualFoundation": "Integração de verbos impessoais (\"fazer\" temporal e \"haver\" existencial) com concordância verbal e regência com crase (\"obedecer a\" e \"visar a\").",
+      "resolutionStrategy": "1. Resolva lacuna por lacuna testando impessoalidade (\"Faz\" / \"há\"). 2. Elimine imediatamente alternativas com \"Fazem\" ou \"hão\". 3. Na sequência, cheque \"obedecer a\" (exige crase antes de \"diretrizes\") e \"visar a\" (exige crase antes de \"ampliação\").",
+      "trapAnalysis": "A banca oferece variantes que acertam as duas primeiras lacunas, mas deixam de colocar o acento grave em \"as diretrizes\" ou \"a ampliação\" (ou trocam \"visam à\" por \"visam a\" / \"visam pela\").",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fazem – há – obedecem – às – visam a",
+          "distractorAnalysis": "Incorreta. \"Fazem dois anos\" viola a impessoalidade de \"fazer\" temporal (deve ser \"Faz\"), e falta a crase em \"visam a\" (\"visam à ampliação\")."
+        },
+        {
+          "letter": "B",
+          "text": "Faz – há – obedecem – às – visam à",
+          "distractorAnalysis": "Correta. \"Faz\" e \"há\" respeitam a impessoalidade; \"obedecem\" concorda com \"as equipes\" e rege \"às diretrizes\"; e \"visam à\" cumpre a regência de \"visar\" com crase antes de \"ampliação\"."
+        },
+        {
+          "letter": "C",
+          "text": "Faz – existem – obedecem – as – visam à",
+          "distractorAnalysis": "Incorreta. Embora \"existem\" concorde com \"falhas graves\", falta a preposição \"a\" com crase exigida por \"obedecer\" antes de \"diretrizes\" (\"às diretrizes\")."
+        },
+        {
+          "letter": "D",
+          "text": "Fazem – existem – obedece – às – visam pela",
+          "distractorAnalysis": "Incorreta. Erra \"Fazem\" (deve ser \"Faz\"), erra \"obedece\" (deve ser \"obedecem\" com \"as equipes\") e erra \"visam pela\" (\"visar\" rege \"a\", não \"por\")."
+        },
+        {
+          "letter": "E",
+          "text": "Faz – há – obedecem – às – visam na",
+          "distractorAnalysis": "Incorreta. As quatro primeiras formas estão certas, mas \"visam na\" viola a regência de \"visar\" (sentido de objetivar exige \"a\", nunca \"em\"): o correto é \"visam à\"."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Apenas a sequência B preenche corretamente todas as lacunas respeitando impessoalidade, concordância verbal, regência e crase."
+      }
+    }
+  ]
+}

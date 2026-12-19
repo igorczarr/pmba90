@@ -1,0 +1,2263 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Direito Constitucional)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-DCON-001",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 1,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma operação de policiamento ostensivo no Pelourinho, em Salvador, um turista estrangeiro em trânsito pelo Brasil foi vítima de furto de passaporte e carteira. Ao solicitar providências, um transeunte afirmou que a Constituição Federal garante direitos fundamentais apenas a brasileiros e estrangeiros residentes no País. À luz do caput do art. 5º da Constituição Federal de 1988 e da interpretação consolidada do Supremo Tribunal Federal, é correto afirmar que:",
+      "objectiveExplanation": "Embora a literalidade do caput do art. 5º mencione apenas 'brasileiros e estrangeiros residentes no País', o STF consolidou interpretação extensiva assegurando os direitos fundamentais compatíveis também aos estrangeiros em trânsito (não residentes), turistas, apátridas e pessoas jurídicas.",
+      "deepExplanation": "O caput do art. 5º da CF/88 dispõe que 'todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade'. A interpretação literal restritiva criaria um vácuo incompatível com a dignidade da pessoa humana (art. 1º, III) e com a prevalência dos direitos humanos (art. 4º, II). Por isso, o STF reconhece que estrangeiros não residentes (como turistas) são titulares dos direitos individuais e garantias processuais, salvo aqueles intrinsecamente vinculados à condição de nacional ou residente (como voto, ação popular e determinados benefícios sociais restritos em lei).",
+      "legalFoundation": "CF/88, art. 5º, caput e inciso I; art. 1º, III; art. 4º, II (interpretação extensiva pacificada no STF).",
+      "resolutionStrategy": "1. Separe a leitura literal ('residentes') da interpretação sistemática do STF. 2. Lembre que garantias básicas de vida, segurança, propriedade e devido processo valem para qualquer ser humano em território brasileiro. 3. Elimine alternativas que excluam turistas ou condicionem direitos individuais à reciprocidade diplomática.",
+      "trapAnalysis": "A banca explora a literalidade restritiva do caput do art. 5º ('estrangeiros residentes no País') para induzir o candidato a negar direitos básicos a turistas e não residentes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o turista estrangeiro não é titular dos direitos do art. 5º da CF/88, dependendo de tratado bilateral específico para acionar a polícia ou o Judiciário brasileiro.",
+          "distractorAnalysis": "Errada. Os direitos fundamentais essenciais não dependem de tratado bilateral específico; qualquer pessoa em território nacional faz jus à proteção policial e ao acesso à Justiça."
+        },
+        {
+          "letter": "B",
+          "text": "apenas estrangeiros naturalizados e residentes permanentes gozam da inviolabilidade do direito à vida e à propriedade em território nacional.",
+          "distractorAnalysis": "Errada. A restrição literal não prevalece no STF; tanto residentes quanto não residentes em trânsito têm resguardados direitos como vida, liberdade, igualdade, segurança e propriedade."
+        },
+        {
+          "letter": "C",
+          "text": "o STF confere interpretação extensiva ao caput do art. 5º, estendendo os direitos e garantias fundamentais compatíveis também aos estrangeiros em trânsito, apátridas e pessoas jurídicas.",
+          "distractorAnalysis": "Correta. Expressa com precisão a orientação consolidada do Supremo Tribunal Federal sobre a titularidade abrangente dos direitos fundamentais."
+        },
+        {
+          "letter": "D",
+          "text": "a garantia constitucional de igualdade prevista no art. 5º abrange exclusivamente pessoas físicas, não podendo ser invocada por pessoas jurídicas de direito privado.",
+          "distractorAnalysis": "Errada. Pessoas jurídicas são titulares de direitos fundamentais compatíveis com sua natureza, como devido processo legal, inviolabilidade de domicílio (sede), honra objetiva e propriedade."
+        },
+        {
+          "letter": "E",
+          "text": "somente mediante concessão de visto permanente ou pedido de refúgio formalmente deferido o estrangeiro passa a ter direito à liberdade e à segurança no Brasil.",
+          "distractorAnalysis": "Errada. Não há exigência de visto permanente ou deferimento de refúgio para que alguém em solo brasileiro seja protegido em sua vida, liberdade e segurança."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conforme interpretação extensiva do STF ao art. 5º, caput, da CF/88, estrangeiros não residentes (em trânsito), apátridas e pessoas jurídicas também são titulares dos direitos fundamentais compatíveis com sua condição."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-002",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 2,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta acerca do princípio da legalidade (art. 5º, II, da CF/88) e da vedação constitucional à tortura (art. 5º, III, da CF/88).",
+      "objectiveExplanation": "Pelo art. 5º, II, ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei; pelo art. 5º, III, ninguém será submetido a tortura nem a tratamento desumano ou degradante, vedação absoluta que não admite exceções nem em estado de sítio ou guerra.",
+      "deepExplanation": "Na esfera privada, vige a autonomia da vontade sob o princípio da legalidade ampla (art. 5º, II): o particular pode fazer tudo o que a lei não proíbe. Já na esfera administrativa (art. 37, caput), vige a legalidade estrita: o agente público só pode agir conforme o que a lei autoriza ou determina. Diferencia-se ainda legalidade (sentido amplo, abrangendo atos normativos primários) de reserva legal (matérias que a Constituição exige que sejam tratadas por lei formal, ordinária ou complementar). Quanto ao art. 5º, III, a proibição de tortura e de tratamento desumano ou degradante é absoluta, insuscetível de relativização mesmo em situações de crise institucional ou combate ao crime organizado.",
+      "legalFoundation": "CF/88, art. 5º, incisos II e III (em contraste sistemático com o art. 37, caput).",
+      "resolutionStrategy": "1. Diferencie legalidade para o particular ('senão em virtude de lei') da legalidade administrativa. 2. Recorde que o inciso III impõe proibição absoluta à tortura e ao tratamento degradante. 3. Rejeite alternativas que admitam decreto autônomo criando obrigações ou tortura em situações excepcionais.",
+      "trapAnalysis": "A banca costuma misturar 'em virtude de lei' com 'decreto regulamentar' ou criar falsas exceções à vedação à tortura em casos de terrorismo ou perigo público iminente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Enquanto ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei, a vedação à tortura e ao tratamento desumano ou degradante possui caráter absoluto, não comportando exceção sequer em situações de calamidade.",
+          "distractorAnalysis": "Correta. Reproduz fielmente o art. 5º, II, e reconhece o caráter absoluto da proibição insculpida no art. 5º, III, da CF/88."
+        },
+        {
+          "letter": "B",
+          "text": "Para o particular, o princípio da legalidade impede a prática de qualquer conduta não expressamente autorizada por lei formal em sentido estrito.",
+          "distractorAnalysis": "Errada. Essa definição corresponde à legalidade estrita aplicável à Administração Pública (art. 37, caput). Ao particular é lícito tudo o que a lei não proíbe."
+        },
+        {
+          "letter": "C",
+          "text": "Decretos regulamentares do Poder Executivo podem instituir obrigações inéditas aos cidadãos sempre que invocada a eficiência da segurança pública.",
+          "distractorAnalysis": "Errada. Decretos regulamentares destinam-se à fiel execução das leis (art. 84, IV), não podendo criar obrigações primárias ao cidadão sem base legal."
+        },
+        {
+          "letter": "D",
+          "text": "A Constituição veda a tortura, mas admite tratamento degradante temporário quando decretado estado de defesa pelo Presidente da República.",
+          "distractorAnalysis": "Errada. Tanto a tortura quanto o tratamento desumano ou degradante são absolutamente proibidos, inclusive durante estado de defesa ou de sítio (arts. 136 e 139)."
+        },
+        {
+          "letter": "E",
+          "text": "Os princípios da legalidade e da reserva legal são sinônimos perfeitos no texto constitucional, ambos abrangendo portarias e resoluções ministeriais.",
+          "distractorAnalysis": "Errada. Reserva legal exige lei em sentido formal (votada pelo Legislativo) para matérias específicas indicadas pela Constituição; portarias e resoluções não são atos normativos primários."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 5º, II, exige lei para impor deveres de fazer ou não fazer, e o art. 5º, III, proíbe de modo absoluto a tortura e o tratamento desumano ou degradante."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-003",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 3,
+      "questionType": "literalidade_normativa",
+      "commandType": "incorrect",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a livre manifestação do pensamento, o anonimato e o direito de resposta, previstos no art. 5º, incisos IV e V, da Constituição Federal, assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "A indenização constitucional pelo agravo não se limita ao dano moral, abrangendo expressamente o dano material, moral ou à imagem (art. 5º, V). Afirmar exclusividade do dano moral torna a alternativa E incorreta.",
+      "deepExplanation": "O art. 5º, IV, assegura ser 'livre a manifestação do pensamento, sendo vedado o anonimato'. A vedação ao anonimato tem dupla função: permitir a responsabilização civil e penal por excessos (calúnia, injúria, difamação) e viabilizar o exercício do direito de resposta. O art. 5º, V, completa esse sistema ao assegurar 'o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem'. Trata-se de garantias cumuláveis: o ofendido pode exercer o direito de resposta e pleitear cumulativamente reparação material, moral e à imagem. Quanto às denúncias anônimas, o STF e o STJ admitem que sejam utilizadas como ponto de partida para averiguações preliminares, vedando a instauração direta de persecução ou medida invasiva sem corroboração prévia.",
+      "legalFoundation": "CF/88, art. 5º, incisos IV e V.",
+      "resolutionStrategy": "1. Atenção ao comando 'INCORRETA'. 2. Compare cada assertiva com a literalidade dos incisos IV e V. 3. Localize a restrição indevida que exclui o dano material e o dano à imagem.",
+      "trapAnalysis": "A palavra 'exclusivamente' costuma denunciar o erro em questões de literalidade constitucional que enumeram três espécies de dano (material, moral ou à imagem).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É livre a manifestação do pensamento no ordenamento constitucional brasileiro, sendo expressamente vedado o anonimato.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Reproduz literalmente o art. 5º, IV, da CF/88."
+        },
+        {
+          "letter": "B",
+          "text": "A vedação ao anonimato não impede que a polícia realize diligências preliminares discretas para verificar a plausibilidade de denúncia apócrifa antes de instaurar procedimento formal.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Reflete o entendimento pacificado do STF e do STJ sobre a necessidade de averiguação preliminar de notícia anônima."
+        },
+        {
+          "letter": "C",
+          "text": "O direito de resposta assegurado constitucionalmente deve ser proporcional ao agravo sofrido pelo ofendido.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Corresponde exatamente à primeira parte do art. 5º, V, da CF/88."
+        },
+        {
+          "letter": "D",
+          "text": "O exercício do direito de resposta não exclui a possibilidade de o ofendido pleitear indenização pelos prejuízos sofridos em razão da manifestação ofensiva.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). A expressão 'além da indenização' no art. 5º, V, consagra a cumulatividade."
+        },
+        {
+          "letter": "E",
+          "text": "A indenização decorrente da ofensa à honra ou à manifestação abusiva restringe-se exclusivamente aos danos morais, excluindo a reparação por dano material ou à imagem.",
+          "distractorAnalysis": "Correta (é a alternativa incorreta pedida). O art. 5º, V, garante expressamente indenização por dano material, moral ou à imagem, cumuláveis entre si."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 5º, V, da CF/88 assegura indenização por dano material, moral ou à imagem, e não exclusivamente por dano moral."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-004",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 4,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Determinado cidadão brasileiro, convicto de princípios religiosos pacifistas, recusou-se a cumprir obrigação legal a todos imposta, bem como recusou-se a cumprir a prestação alternativa fixada em lei pelo Estado. Segundo o art. 5º, inciso VIII, da Constituição Federal, essa dupla recusa acarretará:",
+      "objectiveExplanation": "A chamada escusa de consciência protege o cidadão que recusa obrigação a todos imposta por motivo de crença religiosa ou convicção filosófica/política. Contudo, a recusa em cumprir também a prestação alternativa fixada em lei acarreta a privação de direitos (perda ou suspensão de direitos políticos, nos termos do art. 15, IV).",
+      "deepExplanation": "O art. 5º, VIII, da CF/88 dispõe que 'ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa, fixada em lei'. Perceba que a simples invocação de crença ou convicção não gera perda de direitos; é indispensável a cumulatividade de dois fatores: (1) recusar obrigação legal geral e (2) recusar a prestação alternativa prevista em lei. Essa regra dialoga diretamente com o art. 15, IV (que trata da recusa de cumprir obrigação a todos imposta ou prestação alternativa como hipótese de perda/suspensão de direitos políticos) e com o art. 143, § 1º (serviço alternativo para serviço militar obrigatório).",
+      "legalFoundation": "CF/88, art. 5º, inciso VIII, c/c art. 15, inciso IV, e art. 143, § 1º.",
+      "resolutionStrategy": "1. Identifique a hipótese de escusa (imperativo) de consciência. 2. Verifique se houve recusa apenas da obrigação principal ou também da prestação alternativa. 3. Havendo dupla recusa, há privação de direitos — jamais prisão perpétua, multa penal ou perda da nacionalidade.",
+      "trapAnalysis": "As bancas costumam confundir a consequência jurídica da dupla recusa, trocando 'privação de direitos' por 'perda da nacionalidade brasileira', 'banimento' ou 'prisão administrativa imediata'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a perda imediata da nacionalidade brasileira, por violação do dever cívico fundamental.",
+          "distractorAnalysis": "Errada. As hipóteses de perda da nacionalidade são taxativas no art. 12, § 4º (pós-EC 131/2023), não abrangendo escusa de consciência."
+        },
+        {
+          "letter": "B",
+          "text": "a privação de direitos, por se configurar a exceção constitucional à escusa de consciência prevista no art. 5º, VIII.",
+          "distractorAnalysis": "Correta. O art. 5º, VIII, autoriza a privação de direitos quando há recusa cumulativa da obrigação geral e da prestação alternativa legal."
+        },
+        {
+          "letter": "C",
+          "text": "nenhuma consequência jurídica, pois a liberdade de consciência impede o Estado de instituir qualquer prestação alternativa obrigatória.",
+          "distractorAnalysis": "Errada. A Constituição permite expressamente a imposição de prestação alternativa fixada em lei (art. 5º, VIII, e art. 143, § 1º)."
+        },
+        {
+          "letter": "D",
+          "text": "a prisão civil por dívida cívica até que o cidadão cumpra voluntariamente a obrigação legal originária.",
+          "distractorAnalysis": "Errada. A única prisão civil constitucionalmente admitida na prática (SV 25 do STF) é a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia."
+        },
+        {
+          "letter": "E",
+          "text": "a aplicação de pena restritiva de liberdade por crime hediondo contra a ordem constitucional.",
+          "distractorAnalysis": "Errada. Recusar prestação alternativa não constitui crime hediondo; o rol de hediondos encontra-se na Lei nº 8.072/1990."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Conforme o art. 5º, VIII, da CF/88, ocorre privação de direitos apenas quando o indivíduo invoca crença ou convicção para se eximir de obrigação a todos imposta e também recusa a prestação alternativa fixada em lei."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-005",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 5,
+      "questionType": "itens_i_ii_iii",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Analise as afirmativas a seguir à luz dos incisos IX e X do art. 5º da Constituição Federal:\n\nI. É livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença.\nII. São invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação.\nIII. A publicação de obra artística ou matéria jornalística que aborde figuras públicas depende de prévia licença administrativa estatal para resguardar a honra dos envolvidos.\n\nEstá correto o que se afirma em:",
+      "objectiveExplanation": "Os itens I e II reproduzem literalmente os incisos IX e X do art. 5º da CF/88. O item III está incorreto porque é vedada a censura ou exigência de licença prévia estatal, devendo eventuais abusos ser reparados posteriormente via indenização ou direito de resposta.",
+      "deepExplanation": "A Constituição de 1988 rompeu com regimes de censura prévia ao consagrar, no art. 5º, IX, a liberdade de expressão intelectual, artística, científica e de comunicação 'independentemente de censura ou licença'. O equilíbrio com os direitos da personalidade (intimidade, vida privada, honra e imagem — art. 5º, X) dá-se a posteriori, mediante responsabilização civil (dano material ou moral) e penal, além do direito de resposta. No julgamento da ADI 4.815 (biografias não autorizadas), o STF reforçou que exigir autorização prévia do biografado configuraria censura incompatível com a CF/88.",
+      "legalFoundation": "CF/88, art. 5º, incisos IX e X.",
+      "resolutionStrategy": "1. Confira o item I contra o art. 5º, IX ('independentemente de censura ou licença'). 2. Confira o item II contra o art. 5º, X ('dano material ou moral'). 3. Note no item III a exigência inconstitucional de 'prévia licença administrativa'.",
+      "trapAnalysis": "Muitos candidatos aceitam a ideia de 'licença prévia' para proteger figuras públicas, confundindo controle judicial posterior com censura prévia vedada pela Constituição.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, apenas.",
+          "distractorAnalysis": "Errada. O item II também é integralmente verdadeiro conforme a literalidade do art. 5º, X."
+        },
+        {
+          "letter": "B",
+          "text": "II, apenas.",
+          "distractorAnalysis": "Errada. O item I também está correto segundo o art. 5º, IX."
+        },
+        {
+          "letter": "C",
+          "text": "I e III, apenas.",
+          "distractorAnalysis": "Errada. O item III é falso porque a CF/88 proíbe censura e exigência de licença prévia."
+        },
+        {
+          "letter": "D",
+          "text": "I e II, apenas.",
+          "distractorAnalysis": "Correta. Os itens I e II correspondem literalmente aos incisos IX e X do art. 5º, enquanto o item III ofende a vedação à censura prévia."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III.",
+          "distractorAnalysis": "Errada. O item III contradiz diretamente o art. 5º, IX, que dispensa censura ou licença."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente I e II reproduzem os incisos IX e X do art. 5º da CF/88; o item III é inconstitucional por impor censura/licença prévia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-006",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 6,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Às 23h30, uma guarnição da PMBA recebeu ordem judicial de busca e apreensão expedida naquela tarde por juiz criminal competente para ingresso em residência suspeita de abrigar bens roubados. Não havia situação de flagrante delito, desastre ou pedido de socorro no local, tampouco consentimento do morador. Diante do art. 5º, XI, da Constituição Federal, a conduta constitucionalmente adequada da guarnição é:",
+      "objectiveExplanation": "Por determinação judicial, o ingresso em casa alheia sem consentimento do morador só é permitido DURANTE O DIA (art. 5º, XI). À noite (23h30), sem flagrante, desastre ou socorro, o cumprimento do mandado viola o domicílio.",
+      "deepExplanation": "O art. 5º, XI, estabelece que 'a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial'. Assim, as exceções dividem-se em: (a) qualquer hora (dia ou noite): consentimento do morador, flagrante delito, desastre ou prestação de socorro; (b) somente durante o dia: determinação judicial. No caso narrado, sendo 23h30 e ausentes flagrante, desastre, socorro ou consentimento, os policiais devem aguardar o dia para executar o mandado, podendo preservar o perímetro externo sem ingressar no imóvel.",
+      "legalFoundation": "CF/88, art. 5º, inciso XI.",
+      "resolutionStrategy": "1. Separe as hipóteses de ingresso a qualquer hora (C-F-D-S: consentimento, flagrante, desastre, socorro) da única hipótese exclusiva do dia (ordem judicial). 2. Verifique o horário do caso (23h30 = noite). 3. Conclua que a ordem judicial não autoriza ingresso noturno.",
+      "trapAnalysis": "A pegadinha clássica policial consiste em sugerir que mandado judicial urgente ou assinado por juiz criminal substitui a restrição temporal 'durante o dia'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "abster-se de ingressar no imóvel durante a noite, aguardando o amanhecer (durante o dia) para cumprir a determinação judicial.",
+          "distractorAnalysis": "Correta. Respeita rigorosamente a cláusula 'durante o dia, por determinação judicial' prevista no art. 5º, XI, da CF/88."
+        },
+        {
+          "letter": "B",
+          "text": "ingressar imediatamente no imóvel, pois ordem judicial criminal prevalece sobre o limite temporal noturno.",
+          "distractorAnalysis": "Errada. Ordem judicial, mesmo criminal, só autoriza a entrada forçada em domicílio durante o dia."
+        },
+        {
+          "letter": "C",
+          "text": "solicitar autorização ao delegado de plantão para suprir a vedação constitucional ao ingresso noturno.",
+          "distractorAnalysis": "Errada. Autoridade policial não tem competência para autorizar ingresso domiciliar fora das exceções constitucionais."
+        },
+        {
+          "letter": "D",
+          "text": "entrar no imóvel usando força moderada, visto que a mera suspeita de guarda de bens roubados caracteriza estado de desastre.",
+          "distractorAnalysis": "Errada. Suspeita vaga não configura flagrante delito nem desastre; o STF exige fundadas razões justificáveis a posteriori em caso de flagrante (RE 603.616)."
+        },
+        {
+          "letter": "E",
+          "text": "ingressar sem consentimento apenas se o proprietário estiver presente, dispensada a restrição horária.",
+          "distractorAnalysis": "Errada. A presença do morador não autoriza o cumprimento noturno de mandado judicial sem o seu consentimento."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Nos termos do art. 5º, XI, da CF/88, sem consentimento, flagrante delito, desastre ou socorro, a determinação judicial só autoriza o ingresso no domicílio durante o dia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-007",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 7,
+      "questionType": "distincao_conceitual",
+      "commandType": "except",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A jurisprudência do Supremo Tribunal Federal adota conceito amplo de 'casa' para fins de proteção da inviolabilidade domiciliar (art. 5º, XI, da CF/88). Todos os locais abaixo são abrangidos por essa proteção constitucional, EXCETO:",
+      "objectiveExplanation": "A área comum e o salão de bar ou restaurante abertos ao público durante o horário de funcionamento não gozam de inviolabilidade domiciliar por não constituírem espaço reservado à intimidade ou ao exercício profissional privado.",
+      "deepExplanation": "Segundo o STF (e o art. 150, § 4º, do Código Penal, usado como parâmetro complementar), o conceito constitucional de 'casa' abrange todo espaço habitado ou destinado ao exercício reservado de profissão ou atividade privada, como: residências, apartamentos, quartos de hotel ou motel ocupados, escritórios de advocacia ou consultórios (mesmo sem pernoite), e a boleia (cabine) de caminhão equipada como local de repouso do motorista. Por outro lado, locais abertos ao público em geral durante o atendimento (como salão de bar, área de consumo de restaurante, loja aberta ao público) não se qualificam como domicílio inviolável.",
+      "legalFoundation": "CF/88, art. 5º, inciso XI; interpretação ampliativa do STF (ex.: HC 82.788 e RHC 90.376).",
+      "resolutionStrategy": "1. Teste cada opção quanto ao acesso público versus privacidade/intimidade reservada. 2. Lembre que escritório profissional, quarto de hotel ocupado e boleia de caminhão são protegidos. 3. Aponte o estabelecimento de acesso livre ao público em funcionamento como exceção.",
+      "trapAnalysis": "A banca costuma colocar a boleia do caminhão ou quarto de hotel como supostas exceções para confundir quem pensa apenas em 'casa de alvenaria'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quarto de hotel ou pousada regularmente ocupado por hóspede.",
+          "distractorAnalysis": "Errada para o comando (é protegido). O STF equipara o quarto de hotel ocupado à residência para fins de inviolabilidade domiciliar."
+        },
+        {
+          "letter": "B",
+          "text": "Escritório de advocacia ou consultório médico não aberto livremente ao público.",
+          "distractorAnalysis": "Errada para o comando (é protegido). Compartimentos privados onde alguém exerce profissão ou atividade integram o conceito constitucional de casa."
+        },
+        {
+          "letter": "C",
+          "text": "Boleia (cabine) de caminhão dotada de leito e utilizada como moradia provisória pelo motorista.",
+          "distractorAnalysis": "Errada para o comando (é protegido). O STJ e o STF reconhecem proteção domiciliar à cabine de caminhão usada como espaço íntimo de repouso."
+        },
+        {
+          "letter": "D",
+          "text": "Salão principal de bar ou restaurante durante o horário de atendimento aberto ao público em geral.",
+          "distractorAnalysis": "Correta (é a exceção pedida). Estabelecimento de acesso livre ao público em funcionamento não constitui espaço de privacidade resguardado como casa."
+        },
+        {
+          "letter": "E",
+          "text": "Trailer ou motor-home habitado temporariamente por uma família.",
+          "distractorAnalysis": "Errada para o comando (é protegido). Ainda que móvel, o espaço utilizado como habitação goza da inviolabilidade do art. 5º, XI."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O conceito amplo de 'casa' no art. 5º, XI, não abrange áreas abertas livremente ao público durante o horário de funcionamento, como o salão principal de um bar."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-008",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 8,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 5º, inciso XII, da Constituição Federal, é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de:",
+      "objectiveExplanation": "A interceptação das comunicações telefônicas (último caso do inciso XII) exige ordem judicial, nos termos da lei (Lei nº 9.296/1996), exclusivamente para fins de investigação criminal ou instrução processual penal — nunca para processo civil, administrativo ou fiscal.",
+      "deepExplanation": "O art. 5º, XII, contém a chamada cláusula de reserva de jurisdição para a interceptação telefônica: somente juiz (nem CPI, nem Ministério Público, nem delegado) pode determiná-la, e exclusivamente para investigação criminal ou instrução processual penal. Atenção à diferença entre interceptação telefônica (gravação do fluxo da conversa por terceiro, exige ordem judicial penal) e quebra de sigilo de dados telefônicos/registros de chamadas (que também pode ser requisitada por CPI no exercício de poderes próprios de autoridade judicial, conforme art. 58, § 3º). No tocante à 'correspondência', embora o texto mencione 'salvo, no último caso', o STF consolidou que nenhum direito é absoluto (ex.: cartas de presidiários por razões de segurança pública).",
+      "legalFoundation": "CF/88, art. 5º, inciso XII (regulamentado pela Lei nº 9.296/1996).",
+      "resolutionStrategy": "1. Memorize os três requisitos cumulativos da interceptação telefônica: ordem judicial + forma da lei + investigação criminal ou instrução processual penal. 2. Descarte opções que incluam processo administrativo, cível ou autorização de CPI.",
+      "trapAnalysis": "A banca costuma trocar 'instrução processual penal' por 'processo civil ou administrativo' ou atribuir a competência da interceptação a delegados, promotores ou CPIs.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "investigação criminal, instrução processual penal ou apuração disciplinar em processo administrativo.",
+          "distractorAnalysis": "Errada. A apuração em processo administrativo disciplinar (PAD) não autoriza a decretação de interceptação telefônica (admite-se, em certas condições, prova emprestada de processo penal)."
+        },
+        {
+          "letter": "B",
+          "text": "investigação criminal ou instrução processual penal.",
+          "distractorAnalysis": "Correta. Reproduz literalmente a parte final do art. 5º, XII, da CF/88."
+        },
+        {
+          "letter": "C",
+          "text": "investigação conduzida por Comissão Parlamentar de Inquérito (CPI) ou instrução processual cível.",
+          "distractorAnalysis": "Errada. CPI pode quebrar sigilo fiscal, bancário e de dados telefônicos (registros), mas NÃO tem poder para determinar interceptação telefônica (reserva de jurisdição)."
+        },
+        {
+          "letter": "D",
+          "text": "requisição direta do Ministério Público em inquérito civil público ou procedimento fiscalizatório.",
+          "distractorAnalysis": "Errada. O MP não pode determinar interceptação telefônica diretamente, nem é cabível em inquérito civil público."
+        },
+        {
+          "letter": "E",
+          "text": "inquérito policial militar instaurado mediante determinação exclusiva da autoridade militar encarregada.",
+          "distractorAnalysis": "Errada. Mesmo no âmbito militar, a interceptação telefônica depende de prévia ordem judicial competente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 5º, XII, restringe a quebra do sigilo das comunicações telefônicas à ordem judicial, na forma da lei, exclusivamente para fins de investigação criminal ou instrução processual penal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-009",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 9,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quanto à eficácia das normas constitucionais e ao disposto nos incisos XIII e XIV do art. 5º da Constituição Federal (liberdade profissional e acesso à informação), assinale a alternativa correta.",
+      "objectiveExplanation": "A liberdade de exercício profissional (art. 5º, XIII) é norma constitucional de eficácia contida (restringível por lei que fixe qualificações profissionais). Já o inciso XIV assegura a todos o acesso à informação, resguardando o sigilo da fonte quando necessário ao exercício profissional.",
+      "deepExplanation": "De acordo com a clássica classificação de José Afonso da Silva, o art. 5º, XIII ('é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer') é exemplo paradigmático de norma de eficácia contida: produz efeitos plenos imediatamente, mas pode ter seu alcance reduzido por lei ordinária superveniente que exija formação ou registro técnico — desde que haja risco coletivo ou justificativa razoável (como medicina, advocacia e engenharia; o STF afastou a exigência de diploma para jornalismo no RE 511.961). O inciso XIV assegura o acesso à informação e protege o sigilo da fonte quando necessário ao exercício profissional (como jornalistas).",
+      "legalFoundation": "CF/88, art. 5º, incisos XIII e XIV.",
+      "resolutionStrategy": "1. Classifique o art. 5º, XIII: eficácia contida (nasce plena, lei pode restringir). 2. Verifique o art. 5º, XIV: acesso à informação + sigilo da fonte quando necessário ao exercício profissional. 3. Elimine opções que falem em eficácia limitada ou extensão do sigilo da fonte a qualquer cidadão comum para anonimato.",
+      "trapAnalysis": "A banca costuma trocar 'eficácia contida' por 'eficácia limitada', ou estender a proteção do sigilo da fonte (profissional) para justificar mensagens anônimas vedadas pelo inciso IV.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O art. 5º, XIII, é norma de eficácia limitada, impedindo o exercício de qualquer profissão enquanto o Congresso Nacional não editar lei específica regulamentando-a.",
+          "distractorAnalysis": "Errada. Trata-se de norma de eficácia contida: na ausência de lei restritiva, o exercício da profissão é plenamente livre."
+        },
+        {
+          "letter": "B",
+          "text": "O sigilo da fonte assegurado no art. 5º, XIV, autoriza qualquer cidadão a divulgar notícias falsas anonimamente, revogando a vedação ao anonimato.",
+          "distractorAnalysis": "Errada. O sigilo da fonte não se confunde com anonimato: o jornalista identifica-se e responde por eventual abuso, mantendo sob sigilo apenas quem lhe forneceu a informação."
+        },
+        {
+          "letter": "C",
+          "text": "O acesso à informação previsto no art. 5º, XIV, é restrito exclusivamente aos profissionais da imprensa cadastrados no Ministério do Trabalho.",
+          "distractorAnalysis": "Errada. O dispositivo assegura 'a todos' o acesso à informação, não apenas a jornalistas."
+        },
+        {
+          "letter": "D",
+          "text": "A Constituição impede que lei federal estabeleça qualquer exigência de diploma ou exame técnico para profissões ligadas à saúde e à advocacia.",
+          "distractorAnalysis": "Errada. O art. 5º, XIII, autoriza expressamente que a lei estabeleça qualificações profissionais; no caso de profissões que envolvem risco ou relevância social (medicina, advocacia), o STF valida a exigência."
+        },
+        {
+          "letter": "E",
+          "text": "A lei ordinária pode estabelecer qualificações profissionais para o exercício de determinados ofícios apenas quando razoáveis e voltadas à proteção do interesse público, restringindo a norma de eficácia contida.",
+          "distractorAnalysis": "Correta. O art. 5º, XIII, é norma de eficácia contida: vigora plenamente desde logo, mas admite restrição proporcional por lei quando houver interesse público ou risco coletivo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 5º, XIII, é norma de eficácia contida, admitindo restrição proporcional por lei voltada ao interesse público e segurança coletiva."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-010",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 10,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um grupo de servidores civis organizou manifestação pacífica e sem armas na praça central de Feira de Santana, sem frustrar outra reunião anteriormente convocada para o mesmo local. Os organizadores divulgaram amplamente o ato nas redes sociais e jornais locais, mas deixaram de protocolar aviso formal em papel no comando da polícia. Segundo o art. 5º, XVI, da Constituição Federal e o entendimento do STF (RE 806.339), é correto afirmar que:",
+      "objectiveExplanation": "O direito de reunião exige fins pacíficos, ausência de armas, não frustração de reunião anterior e prévio aviso — mas dispensa autorização. Segundo o STF (Tema 855, RE 806.339), a exigência de prévio aviso é satisfeita pela divulgação pública que permita ao poder público zelar pela segurança, não se exigindo notificação formal por ofício.",
+      "deepExplanation": "O art. 5º, XVI, garante que 'todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente'. No Tema 855 da repercussão geral (RE 806.339), o STF fixou que a exigência constitucional de prévio aviso não pressupõe notificação formal obrigatória em papel, sendo cumprida quando há veiculação de informações suficientes para que o Poder Público organize o trânsito e a segurança coletiva. Trata-se de direito tutelado por mandado de segurança (e não habeas corpus, pois não envolve diretamente a liberdade de locomoção física individual stricto sensu).",
+      "legalFoundation": "CF/88, art. 5º, inciso XVI; STF, RE 806.339 (Tema 855 da repercussão geral).",
+      "resolutionStrategy": "1. Lembre os requisitos do direito de reunião: pacífica + sem armas + não frustrar outra anterior + prévio aviso + SEM autorização. 2. Aplique o Tema 855 do STF: divulgação pública suficiente supre a falta de protocolo formal. 3. Elimine alternativas que exijam licença ou autorizem dissolução policial imediata.",
+      "trapAnalysis": "A banca costuma trocar 'prévio aviso' por 'prévia autorização' ou exigir protocolo formal cartorário como condição absoluta para impedir a manifestação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a reunião é ilegal e deve ser imediatamente dispersada pela polícia, pois o exercício do direito exige autorização prévia da prefeitura.",
+          "distractorAnalysis": "Errada. O art. 5º, XVI, dispensa expressamente qualquer autorização prévia."
+        },
+        {
+          "letter": "B",
+          "text": "a ausência de ofício protocolado em papel torna a reunião inconstitucional, ainda que as autoridades tenham tido ciência pela ampla divulgação midiática.",
+          "distractorAnalysis": "Errada. O STF (Tema 855) decidiu que a falta de aviso formal não torna ilegal a reunião quando há divulgação suficiente para conhecimento do Poder Público."
+        },
+        {
+          "letter": "C",
+          "text": "a reunião é constitucionalmente legítima, pois independe de autorização e, segundo o STF, a exigência de prévio aviso é atendida quando há veiculação pública que permita ao Poder Público organizar a segurança.",
+          "distractorAnalysis": "Correta. Alinha o texto do art. 5º, XVI, à tese firmada pelo STF no Tema 855 (RE 806.339)."
+        },
+        {
+          "letter": "D",
+          "text": "eventual proibição arbitrária de reunião em praça pública deve ser combatida exclusivamente por habeas data.",
+          "distractorAnalysis": "Errada. Habeas data destina-se ao acesso ou retificação de dados pessoais; o direito de reunião é tutelado por mandado de segurança."
+        },
+        {
+          "letter": "E",
+          "text": "a Constituição admite o porte ostensivo de armas de fogo em reuniões políticas pacíficas, desde que os manifestantes tenham autorização administrativa.",
+          "distractorAnalysis": "Errada. O art. 5º, XVI, exige expressamente reunião pacífica e SEM armas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 5º, XVI, garante reunião pacífica e sem armas independentemente de autorização, e o STF (Tema 855) entende cumprido o prévio aviso quando a divulgação pública possibilita a atuação estatal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-011",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 11,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a liberdade de associação prevista no art. 5º, incisos XVII a XXI, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "A suspensão das atividades de uma associação exige decisão judicial (não necessariamente transitada em julgado), enquanto a dissolução compulsória exige decisão judicial COM trânsito em julgado (art. 5º, XIX).",
+      "deepExplanation": "O regime constitucional das associações abrange cinco incisos muito cobrados em provas policiais: XVII (liberdade para fins lícitos, vedada a de caráter paramilitar); XVIII (criação independente de autorização, vedada interferência estatal no funcionamento); XIX (dissolução compulsória somente por decisão judicial transitada em julgado; suspensão de atividades por decisão judicial — basta cautelar/liminar); XX (ninguém pode ser compelido a associar-se ou a permanecer associado); XXI (entidades associativas, quando expressamente autorizadas, têm legitimidade para representar seus filiados judicial ou extrajudicialmente — exigindo autorização específica ou assemblear, conforme o STF no RE 573.232, diferentemente do MS coletivo).",
+      "legalFoundation": "CF/88, art. 5º, incisos XVII a XXI.",
+      "resolutionStrategy": "1. Memorize a tabela do inciso XIX: SUSPENSÃO = decisão judicial simples; DISSOLUÇÃO = decisão judicial transitada em julgado. 2. Lembre da vedação paramilitar (XVII) e da necessidade de autorização expressa para representação (XXI).",
+      "trapAnalysis": "A banca quase sempre inverte as exigências do inciso XIX (colocando trânsito em julgado para suspensão, ou decisão administrativa para dissolução) ou confunde representação (autorização expressa) com substituição processual no MS coletivo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A criação de associações civis depende de prévia autorização da Secretaria de Justiça estadual, embora seja vedada interferência posterior em seu funcionamento.",
+          "distractorAnalysis": "Errada. O art. 5º, XVIII, determina que a criação de associações independe de autorização."
+        },
+        {
+          "letter": "B",
+          "text": "O Governador do Estado pode, por decreto fundamentado, dissolver compulsoriamente associação suspeita de irregularidade contábil.",
+          "distractorAnalysis": "Errada. A dissolução compulsória só pode ocorrer por decisão judicial transitada em julgado (art. 5º, XIX)."
+        },
+        {
+          "letter": "C",
+          "text": "É permitida a criação de associações de caráter paramilitar, desde que possuam estatuto registrado em cartório e finalidades comunitárias.",
+          "distractorAnalysis": "Errada. O art. 5º, XVII, veda expressamente qualquer associação de caráter paramilitar."
+        },
+        {
+          "letter": "D",
+          "text": "As entidades associativas podem representar seus filiados em ação judicial ordinária independentemente de autorização expressa dos associados.",
+          "distractorAnalysis": "Errada. Na representação processual do art. 5º, XXI, exige-se autorização expressa (salvo no caso de substituição processual em MS coletivo, art. 5º, LXX)."
+        },
+        {
+          "letter": "E",
+          "text": "As associações só poderão ser compulsoriamente dissolvidas por decisão judicial transitada em julgado, ao passo que a suspensão de suas atividades exige decisão judicial, dispensado o trânsito em julgado.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão a distinção traçada pelo art. 5º, XIX, da Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme o art. 5º, XIX, da CF/88, tanto a suspensão quanto a dissolução compulsória dependem de decisão judicial, mas apenas a dissolução exige trânsito em julgado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-012",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 12,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em razão de um grave desmoronamento e enchente que isolaram bairros inteiros na Região Metropolitana de Salvador, uma autoridade competente utilizou temporariamente o galpão de uma empresa privada para abrigar desabrigados e armazenar viaturas de resgate e doações, sem necessidade de transferência definitiva de propriedade. À luz do art. 5º, inciso XXV, da Constituição Federal, esse instituto denomina-se:",
+      "objectiveExplanation": "A utilização transitória de propriedade particular pela autoridade competente em caso de iminente perigo público denomina-se requisição administrativa, assegurando-se ao proprietário indenização ulterior, se houver dano.",
+      "deepExplanation": "A Constituição prevê dois institutos muito comparados: (1) Desapropriação (art. 5º, XXIV): transferência definitiva da propriedade por necessidade ou utilidade pública, ou por interesse social, mediante justa e prévia indenização em dinheiro (ressalvados casos previstos na Constituição, como reforma agrária em TDA — art. 184 — e urbanística em TDP — art. 182, § 4º, III); (2) Requisição administrativa (art. 5º, XXV): uso temporário de propriedade particular em caso de iminente perigo público, sem perda definitiva do domínio, assegurada indenização ULTERIOR, apenas SE HOUVER DANO.",
+      "legalFoundation": "CF/88, art. 5º, inciso XXV (em contraste com o inciso XXIV).",
+      "resolutionStrategy": "1. Procure as palavras-chave: 'iminente perigo público' + 'uso temporário' + 'indenização ulterior se houver dano'. 2. Identifique a requisição administrativa (inciso XXV). 3. Rejeite confusão com desapropriação, tombamento ou servidão.",
+      "trapAnalysis": "A banca explora o contraste entre 'justa e prévia indenização em dinheiro' (desapropriação) e 'indenização ulterior, se houver dano' (requisição administrativa).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "requisição administrativa, assegurada ao proprietário indenização ulterior, se houver dano.",
+          "distractorAnalysis": "Correta. Descreve exatamente o instituto previsto no art. 5º, XXV, da CF/88."
+        },
+        {
+          "letter": "B",
+          "text": "desapropriação por interesse social, condicionada à prévia e justa indenização em dinheiro.",
+          "distractorAnalysis": "Errada. A desapropriação transfere definitivamente a propriedade e exige indenização prévia (art. 5º, XXIV), não se tratando de uso temporário emergencial."
+        },
+        {
+          "letter": "C",
+          "text": "confisco de bem particular, sem direito a qualquer espécie de ressarcimento ao proprietário.",
+          "distractorAnalysis": "Errada. O confisco (expropriação sem indenização) restringe-se às hipóteses do art. 243 (culturas ilegais de plantas psicotrópicas ou trabalho escravo)."
+        },
+        {
+          "letter": "D",
+          "text": "desapropriação-sanção, mediante pagamento em títulos da dívida pública com resgate em até dez anos.",
+          "distractorAnalysis": "Errada. Desapropriação-sanção urbana refere-se ao descumprimento da função social do solo urbano (art. 182, § 4º, III), não a desastres naturais."
+        },
+        {
+          "letter": "E",
+          "text": "requisição administrativa, exigindo-se indenização prévia e obrigatória em dinheiro, independentemente da existência de dano.",
+          "distractorAnalysis": "Errada. Na requisição administrativa, a indenização é ulterior (posterior) e condicionada à efetiva comprovação de dano."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Conforme o art. 5º, XXV, em caso de iminente perigo público, a autoridade competente pode usar propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-013",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 13,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Segundo o art. 5º, inciso XXVI, da Constituição Federal, a pequena propriedade rural, assim definida em lei, desde que trabalhada pela família, não será objeto de penhora para pagamento de débitos decorrentes de sua atividade produtiva, dispondo a lei sobre os meios de financiar o seu desenvolvimento. Diante desse dispositivo, assinale a alternativa correta.",
+      "objectiveExplanation": "A impenhorabilidade da pequena propriedade rural trabalhada pela família protege o imóvel rural contra dívidas ligadas à atividade produtiva; é norma de ordem pública, e a lei disporá sobre os meios de financiar seu desenvolvimento.",
+      "deepExplanation": "O art. 5º, XXVI, tutela a dignidade do agricultor familiar e a função social da terra. Cumpridos dois requisitos — (1) enquadramento legal como pequena propriedade rural e (2) exploração mediante trabalho familiar —, o imóvel torna-se impenhorável para saldar débitos decorrentes de sua atividade produtiva (mesmo que ofertado voluntariamente em garantia real, segundo o entendimento do STF no ARE 1.038.507, Tema 961). Todavia, a proteção não alcança débitos estranhos à atividade produtiva não abrangidos por outras leis protetivas, como obrigações trabalhistas ou pensão alimentícia decorrentes da lei civil.",
+      "legalFoundation": "CF/88, art. 5º, inciso XXVI.",
+      "resolutionStrategy": "1. Verifique os requisitos cumulativos: pequena propriedade rural (definida em lei) + trabalhada pela família. 2. Identifique a natureza dos débitos alcançados: decorrentes da atividade produtiva. 3. Elimine alternativas que estendam a imunidade a grandes fazendas ou dispensam o trabalho familiar.",
+      "trapAnalysis": "A banca costuma substituir 'pequena propriedade rural' por 'média propriedade produtiva' ou ampliar a impenhorabilidade para dívidas de qualquer natureza sem vínculo com a atividade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A proteção constitucional alcança médias e grandes propriedades rurais, desde que possuam registro regular no cartório de imóveis.",
+          "distractorAnalysis": "Errada. O benefício do art. 5º, XXVI, é restrito à pequena propriedade rural, assim definida em lei."
+        },
+        {
+          "letter": "B",
+          "text": "A garantia exige que a pequena propriedade rural seja trabalhada pela família e protege o bem contra penhora por débitos decorrentes de sua atividade produtiva.",
+          "distractorAnalysis": "Correta. Expressa fielmente os dois requisitos e o alcance previstos no art. 5º, XXVI, da CF/88."
+        },
+        {
+          "letter": "C",
+          "text": "Mesmo quando arrendada integralmente a terceiros e sem trabalho familiar, a pequena propriedade mantém a impenhorabilidade constitucional.",
+          "distractorAnalysis": "Errada. A Constituição exige expressamente que a pequena propriedade rural seja 'trabalhada pela família'."
+        },
+        {
+          "letter": "D",
+          "text": "A Constituição proíbe que a lei disponha sobre linhas de financiamento para o desenvolvimento da pequena propriedade rural familiar.",
+          "distractorAnalysis": "Errada. A parte final do inciso XXVI determina que a lei disporá sobre os meios de financiar o seu desenvolvimento."
+        },
+        {
+          "letter": "E",
+          "text": "O dispositivo impede a desapropriação por interesse social mesmo que o imóvel urbano de mesmo proprietário descumpra o plano diretor.",
+          "distractorAnalysis": "Errada. O inciso XXVI trata de impenhorabilidade da pequena propriedade rural por dívidas produtivas, não conferindo imunidade a imóvel urbano."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 5º, XXVI, estabelece impenhorabilidade da pequena propriedade rural trabalhada pela família para pagamento de débitos decorrentes de sua atividade produtiva."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-014",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 14,
+      "questionType": "literalidade_normativa",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca da proteção aos direitos autorais e à propriedade industrial, prevista no art. 5º, incisos XXVII, XXVIII e XXIX, da Constituição Federal, assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "Os direitos autorais (inciso XXVII) são transmissíveis aos herdeiros pelo tempo que a lei fixar — e não intransmissíveis nem eternos. Já a propriedade industrial (inciso XXIX) assegura privilégio temporário para utilização de inventos industriais.",
+      "deepExplanation": "A Constituição diferencia nitidamente: (a) Direitos autorais (inciso XXVII): pertencem exclusivamente ao autor para utilização, publicação ou reprodução de suas obras, sendo transmissíveis aos herdeiros pelo tempo que a lei fixar (no Brasil, regra geral da Lei nº 9.610/1998: 70 anos após a morte do autor). (b) Participações individuais em obras coletivas (inciso XXVIII): incluem proteção à reprodução da imagem e voz humanas, inclusive nas atividades desportivas, bem como fiscalização do aproveitamento econômico das obras pelos criadores/intérpretes e respectivos sindicatos/associações. (c) Propriedade industrial (inciso XXIX): a lei assegurará aos autores de inventos industriais privilégio temporário para sua utilização, além de proteção às criações industriais, propriedade das marcas, nomes de empresas e outros signos distintivos, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País.",
+      "legalFoundation": "CF/88, art. 5º, incisos XXVII, XXVIII e XXIX.",
+      "resolutionStrategy": "1. Atente para o comando 'INCORRETA'. 2. Separe direito autoral (transmissível aos herdeiros pelo prazo legal) de privilégio industrial (temporário). 3. Localize a afirmação que torna o direito autoral perpétuo ou intransmissível.",
+      "trapAnalysis": "Bancas costumam trocar 'transmissível pelo tempo que a lei fixar' por 'vitalício e intransmissível aos herdeiros' ou 'perpétuo'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aos autores pertence o direito exclusivo de utilização, publicação ou reprodução de suas obras.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Reproduz literalmente a primeira parte do art. 5º, XXVII."
+        },
+        {
+          "letter": "B",
+          "text": "A lei assegura proteção às participações individuais em obras coletivas e à reprodução da imagem e voz humanas, inclusive nas atividades desportivas.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Corresponde literalmente ao art. 5º, XXVIII, alínea 'a'."
+        },
+        {
+          "letter": "C",
+          "text": "A proteção à propriedade das marcas e aos nomes de empresas leva em conta o interesse social e o desenvolvimento tecnológico e econômico do País.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Reflete o texto do art. 5º, XXIX, da CF/88."
+        },
+        {
+          "letter": "D",
+          "text": "O direito exclusivo de reprodução das obras autorais é estritamente personalíssimo e intransmissível aos herdeiros, extinguindo-se imediatamente com a morte do autor.",
+          "distractorAnalysis": "Correta (é a alternativa incorreta pedida). O art. 5º, XXVII, dispõe expressamente que o direito é 'transmissível aos herdeiros pelo tempo que a lei fixar'."
+        },
+        {
+          "letter": "E",
+          "text": "Aos autores de inventos industriais a lei assegura privilégio temporário para sua utilização.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Corresponde exatamente ao comando inicial do art. 5º, XXIX."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 5º, XXVII, determina que os direitos patrimoniais de autor são transmissíveis aos herdeiros pelo tempo que a lei fixar, não se extinguindo imediatamente com o óbito."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-015",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 15,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um cidadão estrangeiro, casado com brasileira e pai de dois filhos brasileiros, faleceu deixando dois imóveis localizados na cidade de Ilhéus (BA). A lei do país de origem do falecido é mais restritiva aos direitos sucessórios do cônjuge sobrevivente do que a legislação brasileira. Nos termos do art. 5º, incisos XXX e XXXI, da Constituição Federal, a sucessão desses bens será regulada:",
+      "objectiveExplanation": "Pelo art. 5º, XXXI, a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do de cujus.",
+      "deepExplanation": "A Constituição assegura o direito de herança (art. 5º, XXX) e estabelece regra específica de direito internacional privado constitucional (art. 5º, XXXI): tratando-se de bens de estrangeiros situados no Brasil, aplica-se a lei brasileira em benefício do cônjuge ou dos filhos brasileiros, SALVO se a lei pessoal do falecido (lei do país de origem/domicílio) for mais favorável a eles. Trata-se de cláusula protetiva dos sucessores brasileiros — prevalece sempre a norma mais benéfica (entre a brasileira e a pessoal do de cujus).",
+      "legalFoundation": "CF/88, art. 5º, incisos XXX e XXXI.",
+      "resolutionStrategy": "1. Identifique os elementos: bens situados no Brasil + falecido estrangeiro + cônjuge/filhos brasileiros. 2. Compare as leis: aplica-se a MAIS FAVORÁVEL ao cônjuge ou filhos brasileiros. 3. Como a lei estrangeira é mais restritiva, prevalece a lei brasileira.",
+      "trapAnalysis": "A banca costuma afirmar que se aplica obrigatoriamente a lei estrangeira (por causa da nacionalidade do falecido) ou exclusivamente a lei brasileira mesmo quando a estrangeira for mais benéfica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "exclusivamente pela lei do país de origem do falecido, em observância à soberania da nacionalidade estrangeira.",
+          "distractorAnalysis": "Errada. A lei estrangeira só incide quando for mais favorável ao cônjuge ou aos filhos brasileiros."
+        },
+        {
+          "letter": "B",
+          "text": "por tratado internacional obrigatório celebrado entre o Brasil e a nação de origem, afastada a incidência da lei civil nacional.",
+          "distractorAnalysis": "Errada. A CF/88 traz a regra de solução diretamente no art. 5º, XXXI, sem exigir tratado específico."
+        },
+        {
+          "letter": "C",
+          "text": "pela lei brasileira, pois ela é mais favorável ao cônjuge e aos filhos brasileiros do que a lei pessoal do falecido.",
+          "distractorAnalysis": "Correta. Aplica diretamente a regra protetiva do art. 5º, XXXI, da CF/88."
+        },
+        {
+          "letter": "D",
+          "text": "pela metade conforme a lei brasileira e pela metade conforme a lei estrangeira, em regime de condomínio normativo.",
+          "distractorAnalysis": "Errada. Não existe divisão fracionada entre ordenamentos jurídicos nessa hipótese."
+        },
+        {
+          "letter": "E",
+          "text": "pelo juízo do país de origem, sendo os imóveis automaticamente revertidos ao patrimônio da União ante o conflito de leis.",
+          "distractorAnalysis": "Errada. Não há reversão à União; o direito de herança é expressamente garantido pelo art. 5º, XXX."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Nos termos do art. 5º, XXXI, da CF/88, a sucessão de bens de estrangeiros situados no Brasil segue a lei brasileira em benefício do cônjuge ou dos filhos brasileiros, salvo se a lei pessoal do de cujus for mais favorável."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-016",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 16,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o direito de acesso à informação dos órgãos públicos, o direito de petição e a obtenção de certidões em repartições públicas (art. 5º, incisos XXXIII e XXXIV, da CF/88), assinale a alternativa correta.",
+      "objectiveExplanation": "Tanto o direito de petição quanto a obtenção de certidões em repartições públicas são assegurados a todos, independentemente do pagamento de taxas (art. 5º, XXXIV, 'a' e 'b').",
+      "deepExplanation": "O art. 5º, XXXIII, assegura a todos o direito de receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado. Já o art. 5º, XXXIV, garante a todos, independentemente do pagamento de taxas: (a) o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder; (b) a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal. Note a diferença sutil em concursos: certidão recusada enseja mandado de segurança (não habeas data, salvo se for informação personalíssima do requerente em banco de dados público).",
+      "legalFoundation": "CF/88, art. 5º, incisos XXXIII e XXXIV, alíneas 'a' e 'b'.",
+      "resolutionStrategy": "1. Memorize a gratuidade expressa ('independentemente do pagamento de taxas') do inciso XXXIV. 2. Recorde a exceção do inciso XXXIII (sigilo imprescindível à segurança da sociedade e do Estado). 3. Descarte alternativas que cobrem taxa ou restrinjam o direito apenas a cidadãos quites com a Justiça Eleitoral.",
+      "trapAnalysis": "A banca costuma substituir 'independentemente do pagamento de taxas' por 'mediante recolhimento de taxa administrativa' ou restringir a titularidade apenas a brasileiros natos/eleitores (confundindo com Ação Popular).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O direito de petição aos Poderes Públicos depende do recolhimento prévio de taxa administrativa fixada por decreto estadual.",
+          "distractorAnalysis": "Errada. O art. 5º, XXXIV, assegura o direito de petição independentemente do pagamento de taxas."
+        },
+        {
+          "letter": "B",
+          "text": "A obtenção de certidões em repartições públicas para defesa de direitos e esclarecimento de situações de interesse pessoal é assegurada a todos, independentemente do pagamento de taxas.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o disposto no art. 5º, XXXIV, alínea 'b', da CF/88."
+        },
+        {
+          "letter": "C",
+          "text": "O acesso a informações de interesse coletivo ou geral nos órgãos públicos é absoluto, não admitindo sigilo sequer quando imprescindível à segurança da sociedade e do Estado.",
+          "distractorAnalysis": "Errada. O art. 5º, XXXIII, ressalva expressamente as informações cujo sigilo seja imprescindível à segurança da sociedade e do Estado."
+        },
+        {
+          "letter": "D",
+          "text": "Apenas cidadãos no pleno gozo dos direitos políticos podem exercer o direito de petição contra abuso de poder.",
+          "distractorAnalysis": "Errada. O inciso XXXIV garante o direito 'a todos' (inclusive estrangeiros e pessoas jurídicas), diferentemente da ação popular (cidadão)."
+        },
+        {
+          "letter": "E",
+          "text": "A Constituição dispensa qualquer responsabilidade do servidor que negar injustificadamente informação pública de interesse particular dentro do prazo legal.",
+          "distractorAnalysis": "Errada. O inciso XXXIII prevê expressamente que as informações serão prestadas no prazo da lei, 'sob pena de responsabilidade'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Conforme o art. 5º, XXXIV, 'b', da CF/88, são assegurados a todos, independentemente do pagamento de taxas, o direito de petição e a obtenção de certidões para defesa de direitos e esclarecimento de situações de interesse pessoal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-017",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 17,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta acerca do princípio da inafastabilidade da jurisdição (art. 5º, XXXV) e da proteção ao direito adquirido, ato jurídico perfeito e coisa julgada (art. 5º, XXXVI), ambos previstos na Constituição Federal.",
+      "objectiveExplanation": "A lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito (art. 5º, XXXV), consagrando o sistema inglês de jurisdição una; e a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada (art. 5º, XXXVI).",
+      "deepExplanation": "O art. 5º, XXXV, adota o princípio da inafastabilidade do controle jurisdicional (jurisdição una), impedindo, em regra, a exigência de prévio esgotamento da via administrativa (instância administrativa de curso forçado). Há exceções constitucionais pontuais: a Justiça Desportiva (art. 217, § 1º — esgotamento ou prazo de 60 dias) e, em plano jurisprudencial/legal, a exigência de prévio requerimento administrativo no INSS (STF, RE 631.240) e no habeas data (Súmula 2 do STJ), para caracterizar o interesse de agir. Já o art. 5º, XXXVI, impõe limite às leis infraconstitucionais (irretroatividade qualificada), que não podem retroagir para atingir direito adquirido, ato jurídico perfeito ou coisa julgada.",
+      "legalFoundation": "CF/88, art. 5º, incisos XXXV e XXXVI (contraste com art. 217, § 1º).",
+      "resolutionStrategy": "1. Lembre que o Brasil adota a jurisdição una (regra: sem obrigação de esgotar via administrativa). 2. Lembre a exceção constitucional da Justiça Desportiva. 3. Confira os três institutos protegidos contra a lei nova: direito adquirido, ato jurídico perfeito e coisa julgada.",
+      "trapAnalysis": "A banca costuma trocar 'lesão ou ameaça a direito' por apenas 'lesão consumada', ou afirmar que o esgotamento administrativo é obrigatório para todas as ações cíveis e policiais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Brasil adotou o sistema francês do contencioso administrativo, no qual decisões definitivas da Administração Pública não podem ser revistas pelo Judiciário.",
+          "distractorAnalysis": "Errada. O Brasil adota o sistema inglês (jurisdição una), em que apenas o Judiciário decide definitivamente com força de coisa julgada."
+        },
+        {
+          "letter": "B",
+          "text": "A garantia de acesso ao Judiciário abrange apenas lesão já consumada a direito, não alcançando mera ameaça a direito.",
+          "distractorAnalysis": "Errada. O art. 5º, XXXV, protege expressamente contra 'lesão ou ameaça a direito' (tutela preventiva/inibitória)."
+        },
+        {
+          "letter": "C",
+          "text": "Lei ordinária posterior pode desconstituir livremente ato jurídico perfeito celebrado segundo a lei vigente à época, mediante justificativa fiscal.",
+          "distractorAnalysis": "Errada. O art. 5º, XXXVI, proíbe que a lei prejudique o ato jurídico perfeito, o direito adquirido e a coisa julgada."
+        },
+        {
+          "letter": "D",
+          "text": "Para impugnar punição disciplinar ilegal de servidor público em juízo, exige-se invariavelmente o esgotamento prévio de todas as instâncias administrativas.",
+          "distractorAnalysis": "Errada. A Constituição não exige exaurimento administrativo como regra geral para acesso ao Judiciário (exceção constitucional expressa apenas para ações relativas à disciplina e às competições desportivas — art. 217, § 1º)."
+        },
+        {
+          "letter": "E",
+          "text": "A lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito, nem prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada.",
+          "distractorAnalysis": "Correta. Combina literalmente os incisos XXXV e XXXVI do art. 5º da Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Expressa literalmente o teor dos incisos XXXV e XXXVI do art. 5º da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-018",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 18,
+      "questionType": "itens_i_ii_iii",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a instituição do júri (art. 5º, XXXVIII, da CF/88) e a vedação aos tribunais de exceção (art. 5º, XXXVII), julgue os itens a seguir:\n\nI. Não haverá juízo ou tribunal de exceção.\nII. É reconhecida a instituição do júri, assegurando-se, entre outros princípios, a plenitude de defesa, o sigilo das votações e a soberania dos veredictos.\nIII. A competência do Tribunal do Júri abrange o julgamento dos crimes dolosos e culposos contra a vida.\n\nEstá correto o que se afirma em:",
+      "objectiveExplanation": "Os itens I e II reproduzem os incisos XXXVII e XXXVIII do art. 5º. O item III está errado porque o Tribunal do Júri julga apenas crimes DOLOSOS contra a vida (excluídos os culposos e o latrocínio, que é crime contra o patrimônio — Súmula 603 do STF).",
+      "deepExplanation": "A vedação a juízos ou tribunais de exceção (art. 5º, XXXVII) impede a criação de órgãos julgadores após o fato para julgar caso específico, garantindo o juiz natural (inciso LIII). No art. 5º, XXXVIII, são quatro garantias do Tribunal do Júri: (a) plenitude de defesa (mais ampla que a ampla defesa técnica); (b) sigilo das votações; (c) soberania dos veredictos (impedindo tribunal togado de substituir diretamente a decisão de mérito dos jurados, salvo novo júri); e (d) competência para o julgamento dos crimes DOLOSOS contra a vida (consumados ou tentados, além dos conexos). Crimes culposos contra a vida e latrocínio (art. 157, § 3º, II, CP) NÃO vão a júri.",
+      "legalFoundation": "CF/88, art. 5º, incisos XXXVII e XXXVIII, alíneas 'a' a 'd'.",
+      "resolutionStrategy": "1. Memorize os 4 pilares do Júri: Plenitude + Sigilo + Soberania + Dolosos contra a vida. 2. Identifique a palavra 'culposos' no item III e descarte-o imediatamente.",
+      "trapAnalysis": "A banca costuma trocar 'plenitude de defesa' por 'ampla defesa', 'sigilo das votações' por 'publicidade das votações' ou acrescentar 'crimes culposos contra a vida'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, apenas.",
+          "distractorAnalysis": "Errada. O item II também está integralmente correto conforme o art. 5º, XXXVIII."
+        },
+        {
+          "letter": "B",
+          "text": "II e III, apenas.",
+          "distractorAnalysis": "Errada. O item I é verdadeiro e o item III é falso (crimes culposos contra a vida não vão a júri)."
+        },
+        {
+          "letter": "C",
+          "text": "I e II, apenas.",
+          "distractorAnalysis": "Correta. Os itens I e II correspondem aos incisos XXXVII e XXXVIII; o item III erra ao incluir crimes culposos contra a vida."
+        },
+        {
+          "letter": "D",
+          "text": "I e III, apenas.",
+          "distractorAnalysis": "Errada. O item III é falso e o item II é verdadeiro."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III.",
+          "distractorAnalysis": "Errada. O Tribunal do Júri tem competência constitucional mínima restrita aos crimes dolosos contra a vida."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conforme o art. 5º, XXXVIII, 'd', a competência do Tribunal do Júri restringe-se aos crimes dolosos contra a vida, não abrangendo os culposos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-019",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 19,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em março de 2025, Caio praticou um fato típico cuja pena prevista era de 2 a 6 anos de reclusão. Durante o curso do processo penal, entrou em vigor uma nova lei que reduziu a pena desse crime para 1 a 3 anos de reclusão. À luz dos incisos XXXIX e XL do art. 5º da Constituição Federal, a nova lei:",
+      "objectiveExplanation": "A regra geral é a irretroatividade da lei penal, SALVO para beneficiar o réu (art. 5º, XL). Como a nova lei cominou pena mais branda (novatio legis in mellius), ela retroagirá para beneficiar Caio.",
+      "deepExplanation": "O art. 5º, XXXIX, consagra a legalidade e a anterioridade penal ('não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal'). O art. 5º, XL, estabelece que 'a lei penal não retroagirá, salvo para beneficiar o réu'. Esse princípio aplica-se inclusive após o trânsito em julgado da sentença condenatória (art. 2º, parágrafo único, do Código Penal), seja para abolir o crime (abolitio criminis), seja para reduzir ou suavizar a pena (novatio legis in mellius).",
+      "legalFoundation": "CF/88, art. 5º, incisos XXXIX e XL.",
+      "resolutionStrategy": "1. Avalie se a lei nova é mais severa (in pejus) ou mais benéfica (in mellius). 2. Lei mais benéfica SEMPRE retroage para beneficiar o réu. 3. Rejeite alternativas que condicionem a retroatividade à ausência de denúncia ou trânsito em julgado.",
+      "trapAnalysis": "A banca costuma inventar exceções à retroatividade benéfica, como exigir que o processo ainda não tenha sentença ou invocar respeito à coisa julgada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "retroagirá para beneficiar Caio, pois a lei penal mais favorável ao réu excepciona a regra geral da irretroatividade.",
+          "distractorAnalysis": "Correta. Aplica diretamente a ressalva do art. 5º, XL, da CF/88."
+        },
+        {
+          "letter": "B",
+          "text": "não se aplicará a Caio, porque a Constituição adota a irretroatividade absoluta da lei penal.",
+          "distractorAnalysis": "Errada. A irretroatividade penal não é absoluta; ela cede quando a lei nova beneficia o réu."
+        },
+        {
+          "letter": "C",
+          "text": "só se aplicará se ainda não houver sido oferecida denúncia pelo Ministério Público.",
+          "distractorAnalysis": "Errada. A lei penal mais benéfica retroage em qualquer fase processual e até mesmo após o trânsito em julgado."
+        },
+        {
+          "letter": "D",
+          "text": "poderá retroagir apenas se Caio for réu primário e não tiver antecedentes criminais.",
+          "distractorAnalysis": "Errada. O art. 5º, XL, não condiciona a retroatividade benéfica à primariedade do agente."
+        },
+        {
+          "letter": "E",
+          "text": "será afastada em favor da lei do tempo do crime, uma vez que a pena anterior integrava o ato jurídico perfeito estatal.",
+          "distractorAnalysis": "Errada. O jus puniendi não cria ato jurídico perfeito contra o réu para impedir aplicação de lei penal mais branda."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Conforme o art. 5º, XL, da CF/88, a lei penal não retroagirá, salvo para beneficiar o réu."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-020",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 20,
+      "questionType": "atualizacao_legislativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em conformidade com o art. 5º, inciso XLII, da Constituição Federal, com a jurisprudência consolidada do STF (HC 154.248) e com as alterações promovidas pela Lei nº 14.532/2023 na Lei nº 7.716/1989, é correto afirmar que a prática do racismo e a injúria racial:",
+      "objectiveExplanation": "Pelo art. 5º, XLII, o racismo é crime inafiançável e imprescritível, sujeito à pena de reclusão. Após o HC 154.248 do STF e a Lei nº 14.532/2023 (que inseriu o art. 2º-A na Lei nº 7.716/89), a injúria racial constitui espécie do gênero racismo, sendo igualmente imprescritível e inafiançável.",
+      "deepExplanation": "O art. 5º, XLII, dispõe que 'a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei'. Durante anos houve divergência sobre a injúria racial (antes prevista no art. 140, § 3º, do Código Penal). No julgamento do HC 154.248 (2021), o STF equiparou a injúria racial ao racismo para torná-la imprescritível. Em janeiro de 2023, a Lei nº 14.532/2023 deslocou a injúria racial (injuriar alguém ofendendo-lhe a dignidade ou o decoro em razão de raça, cor, etnia ou procedência nacional) para o art. 2º-A da Lei nº 7.716/1989 (Lei de Racismo), consolidando sua natureza de crime inafiançável e imprescritível, punido com reclusão. Note ainda que o crime de racismo NÃO é insuscetível de graça ou anistia no texto constitucional do inciso XLII (essa restrição é expressa no inciso XLIII para 3T + hediondos).",
+      "legalFoundation": "CF/88, art. 5º, inciso XLII; Lei nº 7.716/1989 (art. 2º-A, incluído pela Lei nº 14.532/2023); STF, HC 154.248.",
+      "resolutionStrategy": "1. Memorize o mnemônico R-A-C-I-S-M-O: Inafiançável + Imprescritível + Reclusão (NÃO tem 'detenção', NÃO está no rol constitucional de insuscetível de graça/anistia). 2. Lembre da Lei 14.532/2023: injúria racial agora está na Lei 7.716/89 e segue o mesmo regime.",
+      "trapAnalysis": "A banca costuma trocar 'reclusão' por 'detenção', ou afirmar que a injúria racial permanece prescritível e afiançável no art. 140, § 3º, do CP (pegadinha de legislação desatualizada).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "são ambas crimes afiançáveis e prescritíveis, punidos exclusivamente com pena de detenção.",
+          "distractorAnalysis": "Errada. Racismo e injúria racial são inafiançáveis, imprescritíveis e punidos com pena de reclusão."
+        },
+        {
+          "letter": "B",
+          "text": "divergem no regime constitucional, pois a Lei nº 14.532/2023 manteve a injúria racial como crime prescritível no Código Penal.",
+          "distractorAnalysis": "Errada. A Lei nº 14.532/2023 tipificou a injúria racial no art. 2º-A da Lei nº 7.716/1989, consolidando a jurisprudência do STF quanto à imprescritibilidade e inafiançabilidade."
+        },
+        {
+          "letter": "C",
+          "text": "estão sujeitas à pena de detenção ou multa alternativa, vedada a aplicação de pena de reclusão.",
+          "distractorAnalysis": "Errada. O art. 5º, XLII, comina expressamente pena de reclusão para a prática do racismo."
+        },
+        {
+          "letter": "D",
+          "text": "têm natureza de crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei.",
+          "distractorAnalysis": "Correta. Reflete o art. 5º, XLII, da CF/88, o entendimento do STF (HC 154.248) e a redação vigente da Lei nº 7.716/1989 pós-Lei nº 14.532/2023."
+        },
+        {
+          "letter": "E",
+          "text": "submetem-se ao mesmo rol literal de infrações afiançáveis que a lesão corporal culposa e o furto simples.",
+          "distractorAnalysis": "Errada. O racismo e a injúria racial são expressamente inafiançáveis pela Constituição e legislação correlata."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 5º, XLII, define o racismo como inafiançável, imprescritível e sujeito a reclusão; o STF (HC 154.248) e a Lei nº 14.532/2023 enquadram a injúria racial nessa mesma categoria."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-021",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 21,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 5º, inciso XLIII, da Constituição Federal, a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos. Por tais crimes respondem:",
+      "objectiveExplanation": "Pelo art. 5º, XLIII, respondem os mandantes, os executores e os que, podendo evitá-los, se omitirem. Note que esses crimes são inafiançáveis e insuscetíveis de graça ou anistia, MAS SÃO PRESCRITÍVEIS (diferentemente de racismo e ação de grupos armados).",
+      "deepExplanation": "O inciso XLIII consagra o regime constitucional dos chamados crimes hediondos e equiparados (mnemônico 3T + H: Tortura, Tráfico ilícito de drogas, Terrorismo e Hediondos). Características constitucionais: (1) inafiançáveis; (2) insuscetíveis de graça ou anistia (a Lei nº 8.072/1990 acrescenta também o indulto); (3) PRESCRITÍVEIS — a Constituição NÃO tornou esses crimes imprescritíveis! Quanto à autoria/responsabilização, a parte final do inciso estabelece que por eles respondem: os mandantes, os executores e os que, podendo evitá-los, se omitirem.",
+      "legalFoundation": "CF/88, art. 5º, inciso XLIII.",
+      "resolutionStrategy": "1. Separe o rol imprescritível (RAÇÃO: Racismo + Ação de grupos armados) do rol 3T+H (inafiançável + insuscetível de graça/anistia, MAS prescritível). 2. Lembre os três sujeitos responsabilizados: mandantes, executores e omitentes que podiam evitar.",
+      "trapAnalysis": "A pegadinha mais clássica de todas em Direito Constitucional policial: incluir 'imprescritível' para crimes hediondos, tortura, tráfico e terrorismo!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "apenas os executores diretos, sendo isentos os mandantes e aqueles que se omitirem.",
+          "distractorAnalysis": "Errada. O dispositivo responsabiliza expressamente os mandantes, os executores e os que, podendo evitá-los, se omitirem."
+        },
+        {
+          "letter": "B",
+          "text": "os mandantes, os executores e os que, podendo evitá-los, se omitirem, não lhes sendo atribuída imprescritibilidade pela literalidade do texto constitucional.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão a parte final do art. 5º, XLIII, e destaca que o texto constitucional não os tornou imprescritíveis."
+        },
+        {
+          "letter": "C",
+          "text": "exclusivamente os executores e mandantes, tornando-se esses crimes imprescritíveis pela literalidade do inciso XLIII.",
+          "distractorAnalysis": "Errada. Além de excluir os omitentes, atribui erroneamente imprescritibilidade ao rol do inciso XLIII."
+        },
+        {
+          "letter": "D",
+          "text": "apenas os agentes públicos envolvidos, por serem crimes que admitem graça e anistia mediante decreto presidencial.",
+          "distractorAnalysis": "Errada. Não se restringem a agentes públicos e são expressamente insuscetíveis de graça ou anistia."
+        },
+        {
+          "letter": "E",
+          "text": "os mandantes e os executores, sendo o tráfico de drogas e a tortura crimes afiançáveis quando o réu for primário.",
+          "distractorAnalysis": "Errada. Tanto o tráfico quanto a tortura são constitucionalmente inafiançáveis, independentemente da primariedade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 5º, XLIII, estabelece que pelos crimes 3T + H (inafiançáveis e insuscetíveis de graça ou anistia, mas prescritíveis) respondem os mandantes, os executores e os que, podendo evitá-los, se omitirem."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-022",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 22,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Constitui crime inafiançável e imprescritível, nos termos do art. 5º, inciso XLIV, da Constituição Federal:",
+      "objectiveExplanation": "Apenas duas condutas são declaradas expressamente imprescritíveis e inafiançáveis na CF/88: a prática do racismo (XLII) e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático (XLIV).",
+      "deepExplanation": "O art. 5º, XLIV, dispõe: 'constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático'. Junto ao racismo (inciso XLII), forma o célebre par mnemônico RA-ÇÃO (Racismo e Ação de grupos armados) — os únicos crimes expressamente imprescritíveis no texto da Constituição Federal.",
+      "legalFoundation": "CF/88, art. 5º, inciso XLIV.",
+      "resolutionStrategy": "1. Use o mnemônico RA-ÇÃO (imprescritíveis + inafiançáveis): Racismo (XLII) + Ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático (XLIV). 2. Descarte tortura, terrorismo, tráfico, latrocínio e crimes militares comuns.",
+      "trapAnalysis": "A banca costuma restringir a ação a 'grupos civis' (omitindo 'militares') ou inserir terrorismo e homicídio qualificado como se fossem do inciso XLIV.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o terrorismo praticado com uso de explosivos em repartições públicas.",
+          "distractorAnalysis": "Errada. O terrorismo está previsto no inciso XLIII (inafiançável e insuscetível de graça/anistia), não no rol expresso de imprescritíveis."
+        },
+        {
+          "letter": "B",
+          "text": "a prática de tortura por agente policial no exercício de função pública.",
+          "distractorAnalysis": "Errada. A tortura está no inciso XLIII (prescritível segundo a literalidade constitucional)."
+        },
+        {
+          "letter": "C",
+          "text": "exclusivamente a ação de grupos armados civis contra a ordem econômica nacional.",
+          "distractorAnalysis": "Errada. O dispositivo abrange grupos armados CIVIS OU MILITARES contra a ordem constitucional e o Estado Democrático."
+        },
+        {
+          "letter": "D",
+          "text": "o crime de latrocínio e o tráfico internacional de entorpecentes.",
+          "distractorAnalysis": "Errada. São crimes hediondo e equiparado (inciso XLIII), não imprescritíveis."
+        },
+        {
+          "letter": "E",
+          "text": "a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o art. 5º, XLIV, da Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 5º, XLIV, tipifica como inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-023",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 23,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Marcos foi definitivamente condenado por peculato à pena de 6 anos de reclusão e à obrigação de reparar o dano de R$ 200.000,00 causado ao erário. Durante o cumprimento da pena, Marcos faleceu, deixando aos seus dois filhos um patrimônio líquido transferido no valor total de R$ 80.000,00. Nos termos do art. 5º, inciso XLV, da Constituição Federal:",
+      "objectiveExplanation": "Pelo princípio da intranscendência da pena (art. 5º, XLV), nenhuma pena passará da pessoa do condenado, mas a obrigação de reparar o dano e a decretação do perdimento de bens podem ser estendidas aos sucessores e contra eles executadas, ATÉ O LIMITE do valor do patrimônio transferido (R$ 80.000,00).",
+      "deepExplanation": "O art. 5º, XLV, consagra o princípio da pessoalidade ou intranscendência da pena: a sanção penal (privativa de liberdade, restritiva de direitos e, segundo doutrina/jurisprudência majoritária, também a pena de multa penal) extingue-se com a morte do agente. Contudo, os efeitos civis da condenação (obrigação de reparar o dano e perdimento de bens) transmitem-se aos sucessores, nos termos da lei, limitados estritamente ao valor do patrimônio efetivamente herdado — preservando os bens próprios dos herdeiros.",
+      "legalFoundation": "CF/88, art. 5º, inciso XLV.",
+      "resolutionStrategy": "1. Separe a PENA (não passa da pessoa do condenado) da REPARAÇÃO DO DANO / PERDIMENTO (pode atingir os sucessores). 2. Aplique o teto: limite do valor do patrimônio transferido (R$ 80.000,00). 3. Descarte alternativas que cobrem o saldo de R$ 120.000,00 dos bens pessoais dos filhos.",
+      "trapAnalysis": "A banca costuma incluir a cobrança integral do dano (R$ 200.000,00) usando bens próprios dos herdeiros, ou afirmar que a morte extingue até mesmo a obrigação patrimonial de reparação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a pena privativa de liberdade não passa aos filhos, mas a obrigação de reparar o dano poderá ser executada contra os sucessores até o limite de R$ 80.000,00.",
+          "distractorAnalysis": "Correta. Aplica fielmente o princípio da intranscendência e o limite patrimonial previsto no art. 5º, XLV."
+        },
+        {
+          "letter": "B",
+          "text": "os filhos deverão quitar integralmente os R$ 200.000,00, respondendo com seu patrimônio pessoal pelo saldo remanescente de R$ 120.000,00.",
+          "distractorAnalysis": "Errada. A execução contra os sucessores é estritamente limitada ao valor do patrimônio transferido (R$ 80.000,00)."
+        },
+        {
+          "letter": "C",
+          "text": "com a morte de Marcos, extinguem-se tanto a pena privativa de liberdade quanto a obrigação de reparar o dano sobre a herança.",
+          "distractorAnalysis": "Errada. A obrigação de reparar o dano e o perdimento de bens podem ser estendidos aos sucessores dentro do limite da herança."
+        },
+        {
+          "letter": "D",
+          "text": "o filho mais velho poderá ser obrigado a cumprir o restante da pena privativa de liberdade em regime aberto.",
+          "distractorAnalysis": "Errada. Viola frontalmente a regra de que 'nenhuma pena passará da pessoa do condenado'."
+        },
+        {
+          "letter": "E",
+          "text": "a obrigação de reparar o dano estende-se apenas em crimes hediondos, não alcançando crimes contra a Administração Pública.",
+          "distractorAnalysis": "Errada. O art. 5º, XLV, não restringe a extensão patrimonial da reparação a crimes hediondos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Conforme o art. 5º, XLV, nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e o perdimento de bens ser executados contra os sucessores até o limite do patrimônio transferido."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-024",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 24,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 5º, inciso XLVII, da Constituição Federal, NÃO haverá penas de diversas naturezas ali elencadas. Assinale a alternativa que apresenta uma espécie de pena expressamente ADMITIDA pela Constituição Federal no inciso XLVI:",
+      "objectiveExplanation": "O art. 5º, XLVII, proíbe morte (salvo guerra declarada), caráter perpétuo, trabalhos forçados, banimento e cruéis. Já a suspensão ou interdição de direitos é expressamente admitida pelo inciso XLVI, alínea 'e'.",
+      "deepExplanation": "O contraste entre os incisos XLVI (penas admitidas) e XLVII (penas vedadas) é recorrente em provas FCC e IBFC. São penas expressamente admitidas pelo art. 5º, XLVI (rol exemplificativo): (a) privação ou restrição da liberdade; (b) perda de bens; (c) multa; (d) prestação social alternativa; (e) suspensão ou interdição de direitos. São penas expressamente proibidas pelo art. 5º, XLVII: (a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX; (b) de caráter perpétuo; (c) de trabalhos forçados; (d) de banimento; (e) cruéis.",
+      "legalFoundation": "CF/88, art. 5º, incisos XLVI e XLVII.",
+      "resolutionStrategy": "1. Memorize as 5 proibidas: Morte (salvo guerra), Perpétua, Trabalhos forçados, Banimento, Cruéis. 2. Identifique a única que faz parte do inciso XLVI ('suspensão ou interdição de direitos').",
+      "trapAnalysis": "A banca costuma misturar 'prestação social alternativa' (permitida) com 'trabalhos forçados' (proibida), ou 'perda de bens' com 'banimento'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pena de banimento do território nacional.",
+          "distractorAnalysis": "Errada. O banimento é expressamente proibido pelo art. 5º, XLVII, alínea 'd'."
+        },
+        {
+          "letter": "B",
+          "text": "Pena de trabalhos forçados em presídios agrícolas.",
+          "distractorAnalysis": "Errada. A pena de trabalhos forçados é vedada pelo art. 5º, XLVII, alínea 'c' (não se confunde com o trabalho educativo/remunerado do preso)."
+        },
+        {
+          "letter": "C",
+          "text": "Pena de caráter perpétuo para autores de crimes hediondos.",
+          "distractorAnalysis": "Errada. A prisão perpétua é vedada em qualquer hipótese pelo art. 5º, XLVII, alínea 'b'."
+        },
+        {
+          "letter": "D",
+          "text": "Pena de suspensão ou interdição de direitos.",
+          "distractorAnalysis": "Correta. É uma das espécies expressamente previstas e admitidas no art. 5º, XLVI, alínea 'e', da CF/88."
+        },
+        {
+          "letter": "E",
+          "text": "Pena de morte para crimes de terrorismo em tempo de paz.",
+          "distractorAnalysis": "Errada. A pena de morte só é admitida em caso de guerra declarada, nos termos do art. 84, XIX (art. 5º, XLVII, 'a')."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 5º, XLVI, 'e', da CF/88 prevê expressamente a suspensão ou interdição de direitos como espécie de pena admitida; as demais alternativas constam do rol de vedações do inciso XLVII."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-025",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 25,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca das garantias constitucionais asseguradas às pessoas presas no art. 5º, incisos XLVIII, XLIX e L, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "A pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado (XLVIII); é assegurado aos presos o respeito à integridade física e moral (XLIX); e às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação (L).",
+      "deepExplanation": "Os incisos XLVIII a L concretizam o princípio da dignidade da pessoa humana no sistema prisional: (XLVIII) critérios de separação: natureza do delito + idade + sexo (não inclui nível escolar nem renda econômica no texto constitucional!); (XLIX) respeito à integridade física e moral — fundamento inclusive da responsabilidade civil objetiva do Estado pela morte de detento sob sua custódia (STF, RE 841.526); (L) garantia específica às presidiárias para permanecerem com seus filhos durante o período de amamentação.",
+      "legalFoundation": "CF/88, art. 5º, incisos XLVIII, XLIX e L.",
+      "resolutionStrategy": "1. Confira os três critérios exatos do inciso XLVIII: natureza do delito, idade e sexo. 2. Confira a garantia do inciso L: período de amamentação (não até 18 anos ou maioridade). 3. Rejeite critérios elitistas (grau de instrução/renda).",
+      "trapAnalysis": "A banca costuma trocar 'natureza do delito, idade e sexo' por 'renda e instrução' ou ampliar o período da garantia das presidiárias para toda a infância.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A separação dos apenados em estabelecimentos distintos deve observar exclusivamente o grau de instrução escolar e a situação econômica.",
+          "distractorAnalysis": "Errada. O art. 5º, XLVIII, estabelece três critérios: natureza do delito, idade e sexo do apenado."
+        },
+        {
+          "letter": "B",
+          "text": "Às presidiárias são asseguradas condições para permanecerem com seus filhos até que estes completem a maioridade civil.",
+          "distractorAnalysis": "Errada. O art. 5º, L, assegura a permanência durante o período de amamentação."
+        },
+        {
+          "letter": "C",
+          "text": "A pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado, sendo assegurado aos presos o respeito à integridade física e moral.",
+          "distractorAnalysis": "Correta. Reproduz fielmente os incisos XLVIII e XLIX do art. 5º da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "O respeito à integridade física e moral aplica-se apenas aos presos definitivos, não se estendendo aos presos provisórios.",
+          "distractorAnalysis": "Errada. O art. 5º, XLIX, assegura o respeito à integridade física e moral a todos os presos, provisórios ou definitivos."
+        },
+        {
+          "letter": "E",
+          "text": "O direito de permanecer com os filhos durante a amamentação é condicionado à natureza afiançável do crime cometido pela detenta.",
+          "distractorAnalysis": "Errada. O inciso L não cria nenhuma restrição em razão da natureza ou gravidade do delito."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Reflete literalmente os incisos XLVIII e XLIX do art. 5º da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-026",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 26,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Três pedidos de extradição foram encaminhados ao Supremo Tribunal Federal: (1) de um brasileiro nato acusado de crime comum no exterior; (2) de um brasileiro naturalizado por tráfico ilícito de entorpecentes praticado após a naturalização; e (3) de um estrangeiro acusado de crime de opinião em seu país de origem. À luz do art. 5º, incisos LI e LII, da Constituição Federal, a extradição será admitida em:",
+      "objectiveExplanation": "Apenas a situação (2) admite extradição: o brasileiro nato jamais é extraditado (art. 5º, LI), o estrangeiro não é extraditado por crime político ou de opinião (art. 5º, LII), mas o brasileiro naturalizado pode ser extraditado por comprovado envolvimento em tráfico ilícito de entorpecentes praticado antes ou após a naturalização (art. 5º, LI).",
+      "deepExplanation": "Atenção absoluta ao art. 5º, LI: 'nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado ANTES da naturalização, OU de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei'. Portanto: (1) brasileiro nato: JAMAIS pode ser extraditado; (2) brasileiro naturalizado: em caso de tráfico ilícito de drogas, pode ser extraditado independentemente de o fato ter ocorrido antes ou depois da naturalização (exige-se 'comprovado envolvimento'); (3) estrangeiro: NÃO será concedida extradição por crime político ou de opinião (art. 5º, LII). Assim, apenas a situação (2) admite extradição!",
+      "legalFoundation": "CF/88, art. 5º, incisos LI e LII.",
+      "resolutionStrategy": "1. Brasileiro nato = NUNCA. 2. Naturalizado = Crime comum ANTES da naturalização OU Tráfico ilícito de drogas (A QUALQUER TEMPO, comprovado envolvimento). 3. Estrangeiro = vedada por crime político ou de opinião.",
+      "trapAnalysis": "A maior pegadinha do inciso LI é achar que a restrição temporal 'antes da naturalização' também se aplica ao tráfico de drogas — ela se aplica apenas ao crime comum!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "nenhuma das três situações.",
+          "distractorAnalysis": "Errada. O brasileiro naturalizado pode ser extraditado por comprovado envolvimento em tráfico ilícito de entorpecentes, mesmo praticado após a naturalização."
+        },
+        {
+          "letter": "B",
+          "text": "(1) e (2), apenas.",
+          "distractorAnalysis": "Errada. O brasileiro nato jamais pode ser extraditado (art. 5º, LI)."
+        },
+        {
+          "letter": "C",
+          "text": "(2) e (3), apenas.",
+          "distractorAnalysis": "Errada. Não se concede extradição de estrangeiro por crime político ou de opinião (art. 5º, LII)."
+        },
+        {
+          "letter": "D",
+          "text": "(3), apenas.",
+          "distractorAnalysis": "Errada. O inciso LII veda expressamente a extradição de estrangeiro por crime político ou de opinião."
+        },
+        {
+          "letter": "E",
+          "text": "(2), apenas, desde que haja comprovado envolvimento no tráfico ilícito de entorpecentes.",
+          "distractorAnalysis": "Correta. O art. 5º, LI, autoriza a extradição do naturalizado por comprovado envolvimento em tráfico ilícito de drogas a qualquer tempo (antes ou depois da naturalização)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme o art. 5º, LI e LII, o brasileiro nato nunca é extraditado, o estrangeiro não é extraditado por crime político ou de opinião, e o naturalizado pode ser extraditado por comprovado envolvimento em tráfico ilícito de entorpecentes praticado antes ou após a naturalização."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-027",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 27,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta à luz do art. 5º, incisos LIII, LIV e LV, da Constituição Federal, que disciplinam o juiz natural, o devido processo legal, o contraditório e a ampla defesa.",
+      "objectiveExplanation": "O contraditório e a ampla defesa são assegurados aos litigantes em processo judicial ou administrativo, e aos acusados em geral (art. 5º, LV). Note que a Súmula Vinculante 5 do STF estabelece que a falta de defesa técnica por advogado no PAD não ofende a Constituição.",
+      "deepExplanation": "O art. 5º reúne garantias processuais basilares: (LIII) Juiz natural ('ninguém será processado nem sentenciado senão pela autoridade competente'); (LIV) Devido processo legal ('ninguém será privado da liberdade ou de seus bens sem o devido processo legal'); (LV) Contraditório e ampla defesa ('aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes'). No processo administrativo disciplinar (PAD), segundo a Súmula Vinculante 5 do STF, a falta de defesa técnica por advogado não ofende a Constituição (embora o acusado possa constituí-lo se desejar).",
+      "legalFoundation": "CF/88, art. 5º, incisos LIII, LIV e LV; Súmula Vinculante nº 5 do STF.",
+      "resolutionStrategy": "1. Verifique o alcance do inciso LV: processo JUDICIAL E ADMINISTRATIVO. 2. Confira a SV 5 do STF quanto ao PAD. 3. Elimine alternativas que restrinjam ampla defesa ao juízo criminal.",
+      "trapAnalysis": "A banca frequentemente exclui o processo administrativo do âmbito do contraditório e da ampla defesa, ou afirma ser obrigatória a presença de advogado no PAD (contrariando a SV 5).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O contraditório e a ampla defesa aplicam-se exclusivamente aos processos judiciais criminais, sendo dispensáveis nos processos administrativos disciplinares.",
+          "distractorAnalysis": "Errada. O art. 5º, LV, assegura expressamente o contraditório e a ampla defesa em processo judicial OU administrativo."
+        },
+        {
+          "letter": "B",
+          "text": "Aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o art. 5º, LV, da Constituição Federal."
+        },
+        {
+          "letter": "C",
+          "text": "Segundo a Súmula Vinculante nº 5 do STF, a ausência de advogado constituído em processo administrativo disciplinar gera nulidade absoluta imediata.",
+          "distractorAnalysis": "Errada. A Súmula Vinculante nº 5 afirma justamente o contrário: a falta de defesa técnica por advogado no PAD não ofende a Constituição."
+        },
+        {
+          "letter": "D",
+          "text": "O princípio do devido processo legal impede a perda de liberdade, mas não se aplica a restrições ou privação de bens patrimoniais.",
+          "distractorAnalysis": "Errada. O art. 5º, LIV, refere-se expressamente à privação 'da liberdade ou de seus bens'."
+        },
+        {
+          "letter": "E",
+          "text": "A garantia do juiz natural proíbe o julgamento pela autoridade competente quando houver interesse administrativo do Estado.",
+          "distractorAnalysis": "Errada. O inciso LIII exige justamente que o processamento e o julgamento ocorram pela autoridade competente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Corresponde exatamente à redação do art. 5º, LV, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-028",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 28,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca da inadmissibilidade das provas ilícitas (art. 5º, LVI) e do princípio da presunção de inocência ou não culpabilidade (art. 5º, LVII), assinale a alternativa correta.",
+      "objectiveExplanation": "São inadmissíveis, no processo, as provas obtidas por meios ilícitos (LVI), e ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória (LVII) — o que não impede a decretação de prisão cautelar fundamentada.",
+      "deepExplanation": "O art. 5º, LVI, proíbe no processo o uso de provas obtidas por meios ilícitos (além das derivadas — teoria dos frutos da árvore envenenada, adotada no art. 157, § 1º, do CPP, ressalvada a fonte independente e a descoberta inevitável). Ressalta-se que, em casos excepcionais, admite-se prova ilícita pro reo (em favor do réu) por ponderação com o direito à liberdade e à inocência. Já o art. 5º, LVII, veda considerar alguém culpado antes do trânsito em julgado de sentença penal condenatória. Contudo, a presunção de inocência não impede prisões processuais/cautelares (como flagrante, temporária e preventiva) quando presentes os requisitos legais, desde que fundamentadas.",
+      "legalFoundation": "CF/88, art. 5º, incisos LVI e LVII.",
+      "resolutionStrategy": "1. Recorde o marco temporal da não culpabilidade: trânsito em julgado da sentença penal condenatória (não mera sentença de 1º grau nem acórdão de 2º grau). 2. Diferencie pena definitiva de prisão cautelar. 3. Confira a vedação às provas ilícitas.",
+      "trapAnalysis": "A banca costuma trocar 'trânsito em julgado' por 'condenação em segunda instância', ou afirmar que a presunção de inocência proíbe prisão preventiva ou em flagrante.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As provas obtidas por meios ilícitos são admitidas no processo sempre que forem indispensáveis para condenar o autor de crime grave.",
+          "distractorAnalysis": "Errada. O art. 5º, LVI, declara inadmissíveis no processo as provas obtidas por meios ilícitos, não admitindo relativização em prejuízo do réu."
+        },
+        {
+          "letter": "B",
+          "text": "A Constituição autoriza considerar o réu culpado logo após a confirmação da sentença condenatória por órgão colegiado de segunda instância.",
+          "distractorAnalysis": "Errada. O art. 5º, LVII, exige expressamente o trânsito em julgado de sentença penal condenatória (conforme reafirmado pelo STF nas ADCs 43, 44 e 54)."
+        },
+        {
+          "letter": "C",
+          "text": "O princípio da presunção de inocência impede que o acusado seja considerado culpado antes do trânsito em julgado, mas não veda a decretação de prisão cautelar fundamentada quando presentes os requisitos legais.",
+          "distractorAnalysis": "Correta. Harmoniza o art. 5º, LVII, com a constitucionalidade das prisões cautelares (flagrante, preventiva e temporária)."
+        },
+        {
+          "letter": "D",
+          "text": "A vedação às provas ilícitas aplica-se exclusivamente à fase de instrução judicial, não alcançando inquéritos policiais ou processos administrativos.",
+          "distractorAnalysis": "Errada. O texto constitucional veda provas ilícitas 'no processo', alcançando processos judiciais e administrativos."
+        },
+        {
+          "letter": "E",
+          "text": "Em decorrência da não culpabilidade, nenhuma pessoa pode ser presa em flagrante delito antes da sentença condenatória definitiva.",
+          "distractorAnalysis": "Errada. O próprio art. 5º, LXI, autoriza expressamente a prisão em flagrante delito."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 5º, LVII, exige o trânsito em julgado para o reconhecimento definitivo da culpa, sem impedir a adoção de medidas cautelares pessoais devidamente fundamentadas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-029",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 29,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com o art. 5º, incisos LVIII, LIX e LX, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "O civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei (LVIII); admite-se ação privada nos crimes de ação pública se esta não for intentada no prazo legal (LIX); e a lei só pode restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem (LX).",
+      "deepExplanation": "Três incisos muito explorados em certames policiais: (LVIII) Identificação criminal (datiloscópica e fotográfica): a regra é que o civilmente identificado não se submete a ela, salvo exceções legais (Lei nº 12.037/2009 — ex.: documento com rasura, divergência ou essencial à investigação). (LIX) Ação penal privada subsidiária da pública: cabível quando há inércia do Ministério Público no prazo legal (não quando o MP pede arquivamento fundamentado!). (LX) Publicidade dos atos processuais: é a regra; só pode ser restringida por lei quando a defesa da intimidade ou o interesse social o exigirem.",
+      "legalFoundation": "CF/88, art. 5º, incisos LVIII, LIX e LX.",
+      "resolutionStrategy": "1. Confira as duas hipóteses de restrição à publicidade: defesa da intimidade ou interesse social. 2. Confira a ação privada subsidiária: somente se a pública não for intentada no prazo legal. 3. Confira a identificação criminal: exceção prevista em lei.",
+      "trapAnalysis": "A banca costuma trocar 'defesa da intimidade ou interesse social' por 'conveniência da autoridade policial', ou permitir ação privada subsidiária mesmo após pedido regular de arquivamento pelo MP.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o art. 5º, LVIII, da Constituição Federal."
+        },
+        {
+          "letter": "B",
+          "text": "Qualquer cidadão civilmente identificado deve ser submetido obrigatoriamente a identificação datiloscópica e fotográfica quando abordado em blitz policial.",
+          "distractorAnalysis": "Errada. Contraria frontalmente a regra geral do art. 5º, LVIII."
+        },
+        {
+          "letter": "C",
+          "text": "Nos crimes de ação penal pública, é cabível ação privada subsidiária ainda que o Ministério Público tenha promovido o arquivamento fundamentado dentro do prazo legal.",
+          "distractorAnalysis": "Errada. Segundo o art. 5º, LIX, e a jurisprudência pacífica, a ação privada subsidiária exige inércia do MP no prazo legal."
+        },
+        {
+          "letter": "D",
+          "text": "O juiz pode restringir a publicidade de todos os processos penais mediante discricionariedade ampla, mesmo sem previsão de defesa da intimidade ou interesse social.",
+          "distractorAnalysis": "Errada. O art. 5º, LX, restringe a sigilação apenas à defesa da intimidade ou ao interesse social."
+        },
+        {
+          "letter": "E",
+          "text": "A exceção à regra da identificação criminal pode ser criada por portaria interna da Secretaria de Segurança Pública.",
+          "distractorAnalysis": "Errada. O inciso LVIII exige expressamente 'hipóteses previstas em lei' (reserva legal, disciplinada pela Lei nº 12.037/2009)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Corresponde literalmente ao disposto no art. 5º, LVIII, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-030",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 30,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 5º, incisos LXI e LXII, da Constituição Federal, ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de:",
+      "objectiveExplanation": "A Constituição ressalva expressamente os casos de transgressão militar ou crime propriamente militar, definidos em lei (art. 5º, LXI). Além disso, a prisão e o local onde o preso se encontre devem ser comunicados imediatamente ao juiz competente e à família ou pessoa por ele indicada (LXII).",
+      "deepExplanation": "O art. 5º, LXI, é um dos incisos mais cobrados em concursos da Polícia Militar! A regra exige flagrante delito OU ordem escrita e fundamentada de autoridade judiciária competente (note: não cabe prisão administrativa determinada por delegado ou prefeito). As únicas exceções previstas nesse inciso são: (1) transgressão militar; e (2) crime propriamente militar, definidos em lei (por exemplo, deserção, prevista no art. 187 do CPM, permitindo prisão independente de mandado ou flagrante estrito). O inciso LXII determina a comunicação imediata ao juiz competente e à família do preso ou à pessoa por ele indicada.",
+      "legalFoundation": "CF/88, art. 5º, incisos LXI e LXII.",
+      "resolutionStrategy": "1. Memorize a exceção do inciso LXI: transgressão militar ou crime PROPRIAMENTE militar definidos em lei. 2. Elimine alternativas que mencionem 'crime militar impróprio', 'ordem de delegado' ou 'transgressão civil'.",
+      "trapAnalysis": "A banca frequentemente troca 'crime propriamente militar' por 'crime militar impróprio' ou 'qualquer crime militar', além de substituir 'juiz competente' por 'delegado de polícia' na comunicação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "infração administrativa civil ou crime contra o patrimônio público, mediante portaria do delegado de polícia.",
+          "distractorAnalysis": "Errada. Não existe prisão administrativa civil por portaria policial no ordenamento vigente pós-1988."
+        },
+        {
+          "letter": "B",
+          "text": "transgressão funcional de servidor civil ou crime comum afiançável.",
+          "distractorAnalysis": "Errada. A ressalva constitucional é restrita ao âmbito militar (transgressão militar ou crime propriamente militar)."
+        },
+        {
+          "letter": "C",
+          "text": "crime impropriamente militar ou contravenção penal cometida em repartições públicas.",
+          "distractorAnalysis": "Errada. O inciso LXI refere-se expressamente a 'crime propriamente militar', e não a crime impropriamente militar."
+        },
+        {
+          "letter": "D",
+          "text": "transgressão militar ou crime propriamente militar, definidos em lei.",
+          "distractorAnalysis": "Correta. Reproduz literalmente a exceção constante da parte final do art. 5º, LXI, da CF/88."
+        },
+        {
+          "letter": "E",
+          "text": "ordem verbal de autoridade policial superior, dispensada a comunicação imediata à família do preso.",
+          "distractorAnalysis": "Errada. Exige-se ordem escrita e fundamentada da autoridade judiciária competente, bem como comunicação imediata ao juiz e à família/pessoa indicada (art. 5º, LXII)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 5º, LXI, excepciona expressamente os casos de transgressão militar ou crime propriamente militar, definidos em lei."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-031",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 31,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao efetuar a prisão em flagrante de um suspeito de roubo, os policiais militares o interrogaram informalmente dentro da viatura sem informá-lo sobre o seu direito ao silêncio e recusaram-se a fornecer os nomes dos responsáveis pela prisão ao advogado que acompanhou o autuado na delegacia. À luz do art. 5º, incisos LXIII e LXIV, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "O preso deve ser informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado (LXIII); além disso, tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial (LXIV).",
+      "deepExplanation": "Os incisos LXIII e LXIV consagram garantias essenciais no momento da prisão (o equivalente brasileiro ao 'aviso de Miranda'). O direito ao silêncio (nemo tenetur se detegere) exige advertência expressa sob pena de nulidade da confissão informal colhida à revelia dessa garantia (conforme entendimento do STF no RE 1.177.984/SP). O preso tem também assegurada a assistência da família e de advogado, além do direito expresso de conhecer a identidade dos agentes responsáveis por sua captura e por seu interrogatório policial.",
+      "legalFoundation": "CF/88, art. 5º, incisos LXIII e LXIV.",
+      "resolutionStrategy": "1. Identifique as duas violações no caso: falta de aviso sobre o direito ao silêncio (LXIII) + recusa de identificação dos responsáveis pela prisão (LXIV). 2. Selecione a opção que aponta ambas as ilegalidades constitucionais.",
+      "trapAnalysis": "A banca costuma sugerir que a obrigação de informar o direito ao silêncio só nasce na audiência judicial ou que o policial pode omitir sua identidade para segurança própria mesmo após a prisão formal.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os policiais agiram regularmente, pois o direito ao silêncio só deve ser informado pelo juiz na audiência de instrução e julgamento.",
+          "distractorAnalysis": "Errada. O direito ao silêncio aplica-se desde o momento da prisão e da abordagem policial (art. 5º, LXIII)."
+        },
+        {
+          "letter": "B",
+          "text": "Apenas a recusa de informar os responsáveis pela prisão violou a Constituição, sendo lícito o interrogatório informal sem aviso do direito ao silêncio.",
+          "distractorAnalysis": "Errada. Ambas as condutas violaram expressamente a Constituição Federal (incisos LXIII e LXIV)."
+        },
+        {
+          "letter": "C",
+          "text": "O preso tem direito à assistência de advogado apenas se puder custeá-lo, não possuindo direito à assistência da família.",
+          "distractorAnalysis": "Errada. O art. 5º, LXIII, garante expressamente a assistência da família e de advogado (além da assistência jurídica gratuita aos necessitados, inciso LXXIV)."
+        },
+        {
+          "letter": "D",
+          "text": "Ambas as condutas violaram a Constituição, pois o preso deve ser informado do direito ao silêncio e tem direito à identificação dos responsáveis por sua prisão e por seu interrogatório policial.",
+          "distractorAnalysis": "Correta. Expressa fielmente as garantias conjugadas dos incisos LXIII e LXIV do art. 5º da CF/88."
+        },
+        {
+          "letter": "E",
+          "text": "A identificação dos policiais responsáveis pelo interrogatório é facultativa, devendo ser revelada apenas em caso de condenação definitiva.",
+          "distractorAnalysis": "Errada. O art. 5º, LXIV, confere ao preso o direito imediato à identificação dos responsáveis pela prisão ou interrogatório policial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "As duas condutas infringem diretamente os incisos LXIII (aviso do direito ao silêncio) e LXIV (identificação dos responsáveis pela prisão e interrogatório policial) do art. 5º da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-032",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 32,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando as regras constitucionais sobre relaxamento de prisão, liberdade provisória e prisão civil por dívida (art. 5º, incisos LXV, LXVI e LXVII, da CF/88), bem como a Súmula Vinculante nº 25 do STF, assinale a alternativa correta.",
+      "objectiveExplanation": "A prisão ilegal será imediatamente relaxada pela autoridade judiciária (LXV); ninguém será levado à prisão ou nela mantido quando a lei admitir liberdade provisória, com ou sem fiança (LXVI); e, por força da Súmula Vinculante nº 25 do STF, é ilícita a prisão civil de depositário infiel, restando apenas a prisão por inadimplemento voluntário e inescusável de obrigação alimentícia.",
+      "deepExplanation": "Três pontos cruciais: (1) Relaxamento vs. revogação: prisão ILEGAL é RELAXADA pela autoridade judiciária (art. 5º, LXV); prisão legal cuja necessidade cessou é revogada. (2) Liberdade provisória: pode ser concedida com ou sem fiança (LXVI). (3) Prisão civil por dívida (LXVII): a literalidade da CF/88 menciona duas exceções (alimentos e depositário infiel). Todavia, após a adesão do Brasil ao Pacto de São José da Costa Rica (status supralegal — RE 466.343), o STF editou a Súmula Vinculante nº 25: 'É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade de depósito'. Na prática, apenas o devedor de alimentos (inadimplemento voluntário e inescusável) pode sofrer prisão civil.",
+      "legalFoundation": "CF/88, art. 5º, incisos LXV, LXVI e LXVII; Súmula Vinculante nº 25 do STF.",
+      "resolutionStrategy": "1. Verifique quem relaxa prisão ilegal: autoridade judiciária (não delegado/MP). 2. Lembre a SV 25: depositário infiel NÃO pode ser preso civilmente. 3. Confira os requisitos da pensão alimentícia: inadimplemento voluntário e inescusável.",
+      "trapAnalysis": "A banca costuma colocar que a prisão civil de depositário infiel permanece válida por estar escrita literalmente na CF/88, ignorando a SV 25 do STF e o Pacto de São José da Costa Rica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A prisão civil do depositário infiel continua sendo regularmente executada no Brasil por prevalecer a literalidade constitucional sobre os tratados de direitos humanos.",
+          "distractorAnalysis": "Errada. Conforme a Súmula Vinculante nº 25 do STF e o status supralegal do Pacto de São José da Costa Rica, é ilícita a prisão civil de depositário infiel."
+        },
+        {
+          "letter": "B",
+          "text": "A prisão ilegal será imediatamente relaxada pela autoridade judiciária, e, no plano da prisão civil por dívida, é ilícita a prisão do depositário infiel, qualquer que seja a modalidade do depósito.",
+          "distractorAnalysis": "Correta. Combina corretamente o art. 5º, LXV, da CF/88 com a Súmula Vinculante nº 25 do STF."
+        },
+        {
+          "letter": "C",
+          "text": "A liberdade provisória somente pode ser concedida mediante pagamento prévio de fiança, sendo vedada sua concessão sem fiança.",
+          "distractorAnalysis": "Errada. O art. 5º, LXVI, prevê expressamente liberdade provisória 'com ou sem fiança'."
+        },
+        {
+          "letter": "D",
+          "text": "O devedor de pensão alimentícia pode sofrer prisão civil mesmo quando comprovar inadimplemento involuntário e escusável por grave motivo de saúde.",
+          "distractorAnalysis": "Errada. O inciso LXVII exige inadimplemento VOLUNTÁRIO e INESCUSÁVEL de obrigação alimentícia."
+        },
+        {
+          "letter": "E",
+          "text": "O delegado de polícia e o comandante de batalhão têm competência constitucional para relaxar diretamente prisão ilegal determinada por juiz.",
+          "distractorAnalysis": "Errada. O art. 5º, LXV, atribui o relaxamento da prisão ilegal à autoridade judiciária."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Conforme o art. 5º, LXV, a prisão ilegal será imediatamente relaxada pela autoridade judiciária; e, segundo a SV 25 do STF, é ilícita a prisão civil de depositário infiel."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-033",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 33,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o habeas corpus (art. 5º, LXVIII, e art. 142, § 2º, da CF/88), remédio constitucional clássico contra violências à liberdade de locomoção, assinale a alternativa correta.",
+      "objectiveExplanation": "O habeas corpus é gratuito (art. 5º, LXXVII), pode ser impetrado por qualquer pessoa (dispensando advogado) e inclusive em favor de terceiro; quanto às punições disciplinares militares, embora o art. 142, § 2º, proíba HC sobre o mérito disciplinar, o STF admite HC para analisar os pressupostos de LEGALIDADE do ato (competência, hierarquia, forma e devido processo).",
+      "deepExplanation": "O habeas corpus protege a liberdade de locomoção (ir, vir e permanecer) contra ilegalidade ou abuso de poder, tanto na modalidade repressiva (quando já há lesão) quanto preventiva (salvo-conduto, diante de ameaça iminente). É ação gratuita (art. 5º, LXXVII), que dispensa capacidade postulatória (não exige advogado, nem custas) e pode ser impetrada por brasileiro, estrangeiro, menor ou até pessoa jurídica (em favor de pessoa física). Atenção redobrada para concursos policiais: o art. 142, § 2º, dispõe que 'não caberá habeas corpus em relação a punições disciplinares militares', mas o STF e o STJ entendem que essa vedação alcança apenas o MÉRITO administrativo (justiça/conveniência da punição), sendo perfeitamente cabível HC para controle da LEGALIDADE (competência, hierarquia, previsão legal e observância das garantias formais).",
+      "legalFoundation": "CF/88, art. 5º, incisos LXVIII e LXXVII; art. 142, § 2º.",
+      "resolutionStrategy": "1. Verifique a gratuidade e dispensa de advogado no HC. 2. Aplique a distinção essencial para a PMBA: art. 142, § 2º veda HC sobre o MÉRITO da punição disciplinar militar, NÃO sobre a LEGALIDADE.",
+      "trapAnalysis": "A banca costuma afirmar que o HC exige advogado ou custas, ou que o art. 142, § 2º impede de forma absoluta o HC contra punição disciplinar militar eivada de ilegalidade formal.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É ação gratuita que dispensa advogado, cabendo inclusive contra punição disciplinar militar quando voltado exclusivamente ao exame dos pressupostos de legalidade do ato, embora vedado quanto ao mérito disciplinar.",
+          "distractorAnalysis": "Correta. Une as regras dos arts. 5º, LXVIII e LXXVII, com a interpretação pacífica do STF ao art. 142, § 2º, da CF/88."
+        },
+        {
+          "letter": "B",
+          "text": "Exige obrigatoriamente a representação por advogado regularmente inscrito na OAB e recolhimento prévio de custas judiciais.",
+          "distractorAnalysis": "Errada. O HC dispensa advogado (jus postulandi amplo) e é constitucionalmente gratuito (art. 5º, LXXVII)."
+        },
+        {
+          "letter": "C",
+          "text": "Não pode ser impetrado de forma preventiva, sendo cabível apenas após a efetiva consumação da prisão do paciente.",
+          "distractorAnalysis": "Errada. O art. 5º, LXVIII, abrange lesão ou ameaça (modalidade preventiva / salvo-conduto)."
+        },
+        {
+          "letter": "D",
+          "text": "É o remédio adequado para discutir a aplicação de pena de multa isolada ou perda de cargo público sem risco à liberdade de locomoção.",
+          "distractorAnalysis": "Errada. Conforme a Súmula 693 do STF, não cabe HC contra decisão condenatória a pena de multa ou quando não há risco direto/indireto à liberdade de locomoção."
+        },
+        {
+          "letter": "E",
+          "text": "Impede de maneira absoluta que o Poder Judiciário analise até mesmo a incompetência da autoridade militar que aplicou sanção disciplinar restritiva de liberdade.",
+          "distractorAnalysis": "Errada. A vedação do art. 142, § 2º, restringe-se ao mérito da punição; vícios de legalidade (como incompetência ou abuso de forma) são sindicáveis via HC."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O HC é gratuito (art. 5º, LXXVII), dispensa advogado e, segundo o STF, pode ser impetrado contra punição disciplinar militar para aferir sua legalidade, sendo vedado apenas o reexame do mérito disciplinar (art. 142, § 2º)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-034",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 34,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta acerca do mandado de segurança individual, previsto no art. 5º, inciso LXIX, da Constituição Federal.",
+      "objectiveExplanation": "Concede-se mandado de segurança para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público.",
+      "deepExplanation": "O mandado de segurança (MS) tem caráter residual em relação ao habeas corpus e ao habeas data. Seus requisitos constitucionais (art. 5º, LXIX) são: (1) direito líquido e certo (comprovado de plano por prova pré-constituída, sem dilação probatória); (2) ilegalidade ou abuso de poder; (3) autoridade coatora = autoridade pública OU agente de pessoa jurídica no exercício de atribuições do Poder Público (como diretor de faculdade privada ou concessionária de serviço público). Ao contrário do HC e HD, o MS NÃO é gratuito e EXIGE advogado. Conforme a Lei nº 12.016/2009 (art. 23), o prazo decadencial para impetração é de 120 dias contados da ciência do ato impugnado.",
+      "legalFoundation": "CF/88, art. 5º, inciso LXIX (regulamentado pela Lei nº 12.016/2009).",
+      "resolutionStrategy": "1. Confira o caráter residual: NÃO amparado por HC ou HD. 2. Confira o polo passivo: autoridade pública OU agente de PJ no exercício de atribuições do Poder Público. 3. Lembre: MS não é gratuito, exige advogado e não admite dilação probatória.",
+      "trapAnalysis": "A banca costuma incluir 'gratuidade constitucional' no MS (só HC e HD são gratuitos pelo LXXVII), exigir dilação probatória ou afirmar que o MS substitui o habeas data.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É constitucionalmente gratuito e dispensa a atuação de advogado, podendo ser impetrado por qualquer cidadão sem capacidade postulatória.",
+          "distractorAnalysis": "Errada. Diferentemente do HC e do HD, o mandado de segurança exige advogado e não goza da gratuidade automática do art. 5º, LXXVII."
+        },
+        {
+          "letter": "B",
+          "text": "Admite ampla fase instrutória com oitiva de testemunhas e perícia técnica para comprovar o direito alegado no curso do processo.",
+          "distractorAnalysis": "Errada. Direito líquido e certo exige prova documental pré-constituída, não admitindo dilação probatória."
+        },
+        {
+          "letter": "C",
+          "text": "É cabível exclusivamente contra atos de servidores estatutários da Administração direta, não alcançando agentes de pessoas jurídicas privadas em função delegada.",
+          "distractorAnalysis": "Errada. O art. 5º, LXIX, inclui expressamente 'agente de pessoa jurídica no exercício de atribuições do Poder Público'."
+        },
+        {
+          "letter": "D",
+          "text": "Deve ser utilizado prioritariamente quando o direito violado envolver a liberdade física de locomoção do indivíduo.",
+          "distractorAnalysis": "Errada. Violação à liberdade de locomoção é amparada por habeas corpus; o MS possui caráter residual."
+        },
+        {
+          "letter": "E",
+          "text": "Protege direito líquido e certo não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o art. 5º, LXIX, da Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Expressa integral e literalmente a hipótese constitucional de cabimento do mandado de segurança prevista no art. 5º, LXIX, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-035",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 35,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que indica corretamente os legitimados ativos para impetrar mandado de segurança coletivo, nos termos do art. 5º, inciso LXX, da Constituição Federal.",
+      "objectiveExplanation": "São legitimados para o MS coletivo: (a) partido político com representação no Congresso Nacional; e (b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados.",
+      "deepExplanation": "Atenção aos detalhes clássicos cobrados pela FCC e IBFC no art. 5º, LXX: (1) Partido político: exige representação no CONGRESSO NACIONAL (basta um deputado federal OU um senador!); NÃO basta ter representação apenas em Assembleia Legislativa ou Câmara Municipal. (2) Organização sindical, entidade de classe ou associação: o requisito temporal de 'legalmente constituída e em funcionamento há pelo menos 1 ano' aplica-se, segundo interpretação literal e jurisprudencial (STF), apenas às ASSOCIAÇÕES (não aos sindicatos e entidades de classe). (3) O Ministério Público e a Defensoria Pública NÃO constam do rol literal do art. 5º, LXX. (4) Trata-se de substituição processual (legitimação extraordinária), dispensando autorização expressa dos associados (Súmula 629 do STF).",
+      "legalFoundation": "CF/88, art. 5º, inciso LXX, alíneas 'a' e 'b'; Súmula 629 do STF.",
+      "resolutionStrategy": "1. Confira o requisito do partido: representação no CONGRESSO NACIONAL (não apenas Assembleia/Câmara). 2. Confira o prazo da associação: pelo menos 1 ano (não 2 anos, não 5 anos). 3. Elimine opções que incluam Ministério Público, cidadão comum ou associação recém-criada.",
+      "trapAnalysis": "A banca costuma trocar 'Congresso Nacional' por 'Assembleia Legislativa' ou '2 anos', além de colocar o Ministério Público como legitimado literal do inciso LXX.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Qualquer cidadão em gozo dos direitos políticos e o Ministério Público estadual.",
+          "distractorAnalysis": "Errada. O cidadão é legitimado para ação popular (LXXIII), não para MS coletivo; e o MP não consta do rol do art. 5º, LXX."
+        },
+        {
+          "letter": "B",
+          "text": "Partido político registrado no TSE, mesmo sem representação no Congresso Nacional, e associação constituída há pelo menos dois anos.",
+          "distractorAnalysis": "Errada. O partido precisa ter representação no Congresso Nacional, e o prazo mínimo exigido da associação é de 1 ano (não 2)."
+        },
+        {
+          "letter": "C",
+          "text": "Partido político com representação no Congresso Nacional e organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados.",
+          "distractorAnalysis": "Correta. Reproduz integralmente as alíneas 'a' e 'b' do art. 5º, LXX, da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "Partido político com representação exclusivamente em Câmara Municipal e Defensoria Pública da União.",
+          "distractorAnalysis": "Errada. Exige-se representação no Congresso Nacional (Câmara dos Deputados ou Senado), e a Defensoria Pública não consta do inciso LXX."
+        },
+        {
+          "letter": "E",
+          "text": "Qualquer associação civil independentemente do tempo de funcionamento, desde que apresente autorização individual assinada por todos os associados.",
+          "distractorAnalysis": "Errada. As associações exigem funcionamento há pelo menos 1 ano, e o MS coletivo dispensa autorização expressa dos associados (Súmula 629 do STF)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Corresponde literalmente ao rol de legitimados previsto no art. 5º, LXX, alíneas 'a' e 'b', da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-036",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 36,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quando a falta de norma regulamentadora torna inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania, o remédio constitucional cabível é:",
+      "objectiveExplanation": "Trata-se exatamente da hipótese constitucional de cabimento do mandado de injunção (art. 5º, LXXI), instrumento de controle concreto/incidental da omissão normativa inconstitucional.",
+      "deepExplanation": "O mandado de injunção (MI — art. 5º, LXXI, regulamentado pela Lei nº 13.300/2016) serve para combater a chamada síndrome de inefetividade das normas constitucionais de eficácia limitada. Quando o Poder Público deixa de editar lei/norma regulamentadora, inviabilizando direitos/liberdades constitucionais ou prerrogativas inerentes à nacionalidade, soberania e cidadania, o prejudicado pode impetrar MI. Um exemplo célebre envolvendo servidores públicos foi a aposentadoria especial (Súmula Vinculante nº 33 do STF). Atenção: o MI diferencia-se da Ação Direta de Inconstitucionalidade por Omissão (ADO — art. 103, § 2º), pois o MI é instrumento subjetivo/concreto acessível ao particular, enquanto a ADO integra o controle concentrado/abstrato.",
+      "legalFoundation": "CF/88, art. 5º, inciso LXXI (regulamentado pela Lei nº 13.300/2016).",
+      "resolutionStrategy": "1. Associe 'falta de norma regulamentadora' + 'direitos/liberdades constitucionais' + 'nacionalidade, soberania e cidadania' ao Mandado de Injunção. 2. Elimine habeas data (dados pessoais), ação popular (patrimônio público) e mandado de segurança (direito líquido e certo).",
+      "trapAnalysis": "A banca costuma trocar 'mandado de injunção' por 'mandado de segurança' ou 'ação popular', aproveitando a semelhança lexical entre os remédios.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o mandado de segurança preventivo.",
+          "distractorAnalysis": "Errada. O MS tutela direito líquido e certo contra ilegalidade ou abuso de poder, não omissão legislativa inviabilizadora de norma de eficácia limitada."
+        },
+        {
+          "letter": "B",
+          "text": "o habeas data.",
+          "distractorAnalysis": "Errada. O HD destina-se a conhecer ou retificar informações relativas à pessoa do impetrante em registros públicos ou governamentais."
+        },
+        {
+          "letter": "C",
+          "text": "a ação popular.",
+          "distractorAnalysis": "Errada. A ação popular visa anular ato lesivo ao patrimônio público, moralidade administrativa, meio ambiente ou patrimônio histórico e cultural."
+        },
+        {
+          "letter": "D",
+          "text": "o mandado de injunção.",
+          "distractorAnalysis": "Correta. Corresponde literalmente ao previsto no art. 5º, LXXI, da Constituição Federal."
+        },
+        {
+          "letter": "E",
+          "text": "o habeas corpus liberatório.",
+          "distractorAnalysis": "Errada. O HC protege exclusivamente a liberdade de locomoção contra violência ou coação ilegal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 5º, LXXI, prevê o mandado de injunção sempre que a falta de norma regulamentadora inviabilize direitos e liberdades constitucionais e prerrogativas inerentes à nacionalidade, à soberania e à cidadania."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-037",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 37,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "João descobriu que o cadastro público mantido por uma autarquia estadual registra erroneamente informações pessoais a seu respeito. Ele protocolou requerimento administrativo formal solicitando a retificação dos dados, mas o órgão recusou expressamente o pedido sem fundamento. Para corrigir tais informações, o remédio constitucional adequado e gratuito a ser manejado por João é:",
+      "objectiveExplanation": "O habeas data (art. 5º, LXXII) destina-se a assegurar o conhecimento ou a retificação de informações relativas à PESSOA DO IMPETRANTE em registros ou bancos de dados de entidades governamentais ou de caráter público, sendo gratuito (art. 5º, LXXVII). Conforme a Súmula 2 do STJ, exige recusa administrativa prévia.",
+      "deepExplanation": "O habeas data tem caráter personalíssimo (em regra, só pode ser impetrado para acessar ou retificar dados da própria pessoa do impetrante — admitindo-se, excepcionalmente, por herdeiros de falecido para proteção da honra). A Lei nº 9.507/1997 acrescentou uma terceira finalidade: anotação nos assentamentos do interessado de contestação ou explicação sobre dado verdadeiro, mas justificável e sob pendência judicial ou amigável. Atenção à Súmula 2 do STJ: 'Não cabe o habeas data se não houve recusa de informações por parte da autoridade administrativa'. Também é essencial lembrar que o HD é GRATUITO (art. 5º, LXXVII), mas EXIGE advogado!",
+      "legalFoundation": "CF/88, art. 5º, incisos LXXII e LXXVII; Lei nº 9.507/1997; Súmula nº 2 do STJ.",
+      "resolutionStrategy": "1. Identifique o objeto: retificação de dados PESSOAIS do próprio impetrante em banco de dados governamental. 2. Confirme o requisito prévio: houve recusa administrativa (Súmula 2 do STJ). 3. Selecione o Habeas Data gratuito.",
+      "trapAnalysis": "A banca costuma oferecer 'mandado de segurança' para quem esquece a especialidade do habeas data, ou dizer que o HD serve para acessar dados sigilosos de terceiros.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o habeas data, ação constitucional gratuita que, conforme entendimento do STJ, pressupõe a prévia recusa administrativa do pedido.",
+          "distractorAnalysis": "Correta. Une as regras do art. 5º, LXXII e LXXVII, da CF/88 à Súmula nº 2 do STJ."
+        },
+        {
+          "letter": "B",
+          "text": "o mandado de segurança individual, pois o habeas data presta-se apenas ao conhecimento de dados, e não à sua retificação.",
+          "distractorAnalysis": "Errada. O art. 5º, LXXII, alínea 'b', prevê expressamente o HD 'para a retificação de dados'."
+        },
+        {
+          "letter": "C",
+          "text": "a ação popular, uma vez que todo banco de dados estadual integra o patrimônio público imaterial.",
+          "distractorAnalysis": "Errada. Ação popular protege interesses difusos/coletivos (patrimônio público, moralidade, meio ambiente), não retificação de dados individuais."
+        },
+        {
+          "letter": "D",
+          "text": "o habeas data, o qual pode ser impetrado mesmo para obter informações sigilosas relativas exclusivamente a terceiros estranhos ao impetrante.",
+          "distractorAnalysis": "Errada. O HD é personalíssimo e abrange informações relativas à pessoa do próprio impetrante."
+        },
+        {
+          "letter": "E",
+          "text": "o mandado de injunção, pois não há lei regulamentando o acesso aos cadastros de autarquias estaduais.",
+          "distractorAnalysis": "Errada. O caso trata de recusa administrativa de retificação de dado pessoal, e não de ausência de norma regulamentadora."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Conforme o art. 5º, LXXII, 'b', e LXXVII, o habeas data é gratuito e cabe para retificação de dados pessoais do impetrante em bancos públicos, exigindo-se recusa administrativa prévia (Súmula 2 do STJ)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-038",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 38,
+      "questionType": "literalidade_normativa",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A respeito da ação popular, prevista no art. 5º, inciso LXXIII, da Constituição Federal, assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "A isenção de custas judiciais e do ônus da sucumbência na ação popular NÃO é absoluta: ela é afastada em caso de comprovada MÁ-FÉ do autor (art. 5º, LXXIII). Além disso, somente o CIDADÃO (pessoa física com direitos políticos ativos — eleitor) tem legitimidade ativa (Súmula 365 do STF impede pessoa jurídica).",
+      "deepExplanation": "O art. 5º, LXXIII, dispõe: 'qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência'. Pontos de prova: (1) Legitimado ativo: apenas o CIDADÃO (eleitor em gozo de direitos políticos — inclusive jovem entre 16 e 18 anos alistado!); NÃO cabe a estrangeiro, pessoa jurídica (Súmula 365 do STF) ou Ministério Público (que atua como custos legis e pode prosseguir se o autor desistir). (2) Objeto (PM-MH): Patrimônio público, Moralidade administrativa, Meio ambiente e patrimônio Histórico e cultural. (3) Custas/sucumbência: isento, SALVO comprovada má-fé.",
+      "legalFoundation": "CF/88, art. 5º, inciso LXXIII; Súmula nº 365 do STF.",
+      "resolutionStrategy": "1. Atenção ao comando 'INCORRETA'. 2. Verifique cada regra: apenas cidadão, 4 bens protegidos, isenção SALVO comprovada má-fé. 3. Localize a afirmação que confere legitimidade a pessoa jurídica ou ignora a ressalva da má-fé.",
+      "trapAnalysis": "Bancas frequentemente trocam 'cidadão' por 'qualquer pessoa jurídica ou estrangeiro' ou suprimem a exceção 'salvo comprovada má-fé'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Visa anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Reproduz literalmente os bens tutelados pelo art. 5º, LXXIII."
+        },
+        {
+          "letter": "B",
+          "text": "Possui legitimidade ativa restrita ao cidadão, entendido como a pessoa física no gozo dos direitos políticos.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Somente o cidadão (eleitor) pode ajuizar ação popular."
+        },
+        {
+          "letter": "C",
+          "text": "Não pode ser proposta por pessoa jurídica, conforme entendimento sumulado pelo Supremo Tribunal Federal.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Trata-se exatamente do teor da Súmula nº 365 do STF."
+        },
+        {
+          "letter": "D",
+          "text": "Em regra, isenta o autor do pagamento de custas judiciais e do ônus da sucumbência, salvo se comprovada má-fé.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira). Reflete literalmente a ressalva prevista no art. 5º, LXXIII."
+        },
+        {
+          "letter": "E",
+          "text": "É isenta de custas judiciais e do ônus da sucumbência de forma absoluta, não respondendo o autor por esses encargos mesmo quando comprovada má-fé.",
+          "distractorAnalysis": "Correta (é a alternativa incorreta pedida). A Constituição ressalva expressamente a 'comprovada má-fé', hipótese em que o autor perde a isenção."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 5º, LXXIII, prevê a isenção de custas e ônus da sucumbência 'salvo comprovada má-fé', não se tratando de isenção absoluta."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-039",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 39,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta com base no art. 5º, incisos LXXIV, LXXV e LXXVI, da Constituição Federal.",
+      "objectiveExplanation": "O Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos (LXXIV); indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença (LXXV); e assegura gratuidade de registro civil de nascimento e certidão de óbito aos reconhecidamente pobres (LXXVI).",
+      "deepExplanation": "Três incisos frequentemente cobrados em conjunto pela IBFC e FCC: (LXXIV) Assistência jurídica integral e gratuita (defendida precipuamente pela Defensoria Pública, art. 134): exige comprovação de insuficiência de recursos. (LXXV) Indenização estatal por erro judiciário ou prisão além do tempo fixado na sentença (responsabilidade civil objetiva do Estado). (LXXVI) Gratuidade para os reconhecidamente pobres, na forma da lei: (a) registro civil de nascimento; (b) certidão de óbito (a lei infraconstitucional ampliou a gratuidade da 1ª via a todos, mas no texto constitucional a menção é expressa aos 'reconhecidamente pobres'). Note que certidão de casamento NÃO consta no texto do inciso LXXVI!",
+      "legalFoundation": "CF/88, art. 5º, incisos LXXIV, LXXV e LXXVI.",
+      "resolutionStrategy": "1. Confira os dois atos gratuitos do inciso LXXVI: nascimento e óbito (descarte casamento!). 2. Confira o requisito do inciso LXXIV: comprovação de insuficiência de recursos. 3. Confira as duas hipóteses indenizáveis do inciso LXXV: erro judiciário e prisão além do tempo.",
+      "trapAnalysis": "A banca costuma inserir 'certidão de casamento' ou 'escritura de compra e venda' no inciso LXXVI, ou restringir o erro judiciário à existência de dolo do juiz.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A indenização por erro judiciário depende da comprovação de dolo pessoal do magistrado sentenciante.",
+          "distractorAnalysis": "Errada. O art. 5º, LXXV, impõe diretamente ao Estado o dever de indenizar, independentemente da comprovação de dolo judicial."
+        },
+        {
+          "letter": "B",
+          "text": "São expressamente gratuitos aos reconhecidamente pobres, pelo texto do art. 5º, LXXVI, o registro civil de nascimento, a certidão de casamento e a certidão de óbito.",
+          "distractorAnalysis": "Errada. A Constituição menciona apenas o registro civil de nascimento e a certidão de óbito; a certidão de casamento não consta do inciso LXXVI."
+        },
+        {
+          "letter": "C",
+          "text": "O Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença.",
+          "distractorAnalysis": "Correta. Reproduz integral e literalmente o art. 5º, LXXV, da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "A assistência jurídica integral e gratuita é prestada a todos os cidadãos, independentemente da comprovação de insuficiência de recursos.",
+          "distractorAnalysis": "Errada. O art. 5º, LXXIV, restringe a assistência jurídica gratuita 'aos que comprovarem insuficiência de recursos'."
+        },
+        {
+          "letter": "E",
+          "text": "A pessoa mantida presa além do tempo fixado na sentença tem direito apenas a pedido de desculpas formal, vedada indenização pecuniária.",
+          "distractorAnalysis": "Errada. O inciso LXXV assegura expressamente o dever de indenização estatal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Expressa literalmente a garantia indenizatória prevista no art. 5º, LXXV, da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-040",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 40,
+      "questionType": "atualizacao_legislativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca dos incisos LXXVII, LXXVIII e LXXIX do art. 5º da Constituição Federal — sendo o último incluído pela Emenda Constitucional nº 115/2022 —, assinale a alternativa correta.",
+      "objectiveExplanation": "A EC nº 115/2022 incluiu o inciso LXXIX no art. 5º, assegurando, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais. Já o LXXVII declara gratuitas as ações de HC e HD, e o LXXVIII assegura a razoável duração do processo no âmbito judicial e administrativo.",
+      "deepExplanation": "Três garantias modernas e muito cobradas após 2022: (LXXVII) Gratuidade de habeas corpus, habeas data e, na forma da lei, dos atos necessários ao exercício da cidadania. (LXXVIII — EC nº 45/2004) A todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação. (LXXIX — EC nº 115/2022) É assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais (constitucionalizando os princípios da LGPD — Lei nº 13.709/2018 e atribuindo à União competência privativa para legislar sobre o tema — art. 22, XXX).",
+      "legalFoundation": "CF/88, art. 5º, incisos LXXVII, LXXVIII (EC 45/2004) e LXXIX (EC 115/2022).",
+      "resolutionStrategy": "1. Associe a EC 115/2022 ao inciso LXXIX: proteção dos dados pessoais, INCLUSIVE nos meios digitais. 2. Confira o alcance do inciso LXXVIII: âmbito judicial E administrativo. 3. Confira as ações gratuitas do LXXVII: apenas HC e HD.",
+      "trapAnalysis": "A banca costuma dizer que a proteção de dados pessoais só vale para meios digitais (omitindo 'inclusive'), ou que a razoável duração do processo só se aplica ao Poder Judiciário.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Emenda Constitucional nº 115/2022 assegurou o direito à proteção dos dados pessoais exclusivamente nos meios digitais, excluindo arquivos físicos.",
+          "distractorAnalysis": "Errada. A expressão constitucional é 'inclusive nos meios digitais', abrangendo tanto bancos de dados físicos quanto digitais."
+        },
+        {
+          "letter": "B",
+          "text": "É assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais, bem como a razoável duração do processo no âmbito judicial e administrativo.",
+          "distractorAnalysis": "Correta. Combina com precisão o inciso LXXIX (incluído pela EC nº 115/2022) e o inciso LXXVIII (incluído pela EC nº 45/2004)."
+        },
+        {
+          "letter": "C",
+          "text": "A garantia de razoável duração do processo aplica-se exclusivamente ao Poder Judiciário, não vinculando processos administrativos disciplinares.",
+          "distractorAnalysis": "Errada. O inciso LXXVIII abrange expressamente o âmbito 'judicial e administrativo'."
+        },
+        {
+          "letter": "D",
+          "text": "Pelo inciso LXXVII, são gratuitas todas as ações constitucionais previstas no art. 5º, incluindo mandado de segurança e mandado de injunção.",
+          "distractorAnalysis": "Errada. O inciso LXXVII refere-se expressamente a habeas corpus, habeas data e atos necessários ao exercício da cidadania na forma da lei."
+        },
+        {
+          "letter": "E",
+          "text": "A competência para legislar sobre proteção e tratamento de dados pessoais foi atribuída concorrentemente aos Municípios pela EC nº 115/2022.",
+          "distractorAnalysis": "Errada. A EC nº 115/2022 inseriu o inciso XXX no art. 22, tornando a competência privativa da União."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Reflete exatamente o texto dos incisos LXXVIII (EC 45/2004) e LXXIX (EC 115/2022) do art. 5º da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-041",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 41,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca dos parágrafos 1º e 2º do art. 5º da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "Pelo § 1º, as normas definidoras dos direitos e garantias fundamentais têm aplicação imediata; pelo § 2º, os direitos e garantias expressos na Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.",
+      "deepExplanation": "O art. 5º, § 1º, estabelece uma diretriz hermenêutica de máxima efetividade: direitos e garantias fundamentais possuem aplicação imediata (embora a doutrina e o STF reconheçam que normas de eficácia limitada contidas no Título II ainda necessitam de legislação integrativa para plena fruição). Já o § 2º consagra a cláusula de abertura material (não taxatividade) do rol de direitos fundamentais: existem direitos fundamentais fora do art. 5º (por exemplo, princípio da anterioridade tributária no art. 150, III, 'b', reconhecido como direito/garantia individual pelo STF na ADI 939), bem como direitos provenientes de tratados internacionais ratificados pelo Brasil.",
+      "legalFoundation": "CF/88, art. 5º, §§ 1º e 2º.",
+      "resolutionStrategy": "1. Memorize: § 1º = aplicação IMEDIATA; § 2º = rol EXEMPLIFICATIVO (não taxativo), aberto a princípios e tratados internacionais. 2. Rejeite alternativas que qualifiquem o rol do art. 5º como exaustivo ou taxativo.",
+      "trapAnalysis": "A banca costuma trocar 'não excluem outros' por 'rol taxativo', ou exigir lei complementar prévia para eficácia de todas as normas de direitos fundamentais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O rol de direitos e garantias fundamentais do art. 5º é estritamente taxativo, impedindo o reconhecimento de garantias individuais em outros títulos da Constituição.",
+          "distractorAnalysis": "Errada. O § 2º consagra a cláusula de abertura: o rol do art. 5º é exemplificativo (não exclui outros direitos decorrentes da CF ou de tratados)."
+        },
+        {
+          "letter": "B",
+          "text": "Todas as normas definidoras de direitos e garantias fundamentais dependem de prévia regulamentação por lei complementar para produzir efeitos.",
+          "distractorAnalysis": "Errada. O § 1º estabelece que tais normas têm aplicação imediata."
+        },
+        {
+          "letter": "C",
+          "text": "Os tratados internacionais de direitos humanos dos quais o Brasil faça parte não podem ampliar o catálogo de direitos fundamentais internos.",
+          "distractorAnalysis": "Errada. O § 2º menciona expressamente os tratados internacionais em que a República Federativa do Brasil seja parte como fonte complementar."
+        },
+        {
+          "letter": "D",
+          "text": "A aplicação imediata prevista no § 1º refere-se exclusivamente aos direitos políticos, não alcançando os direitos individuais.",
+          "distractorAnalysis": "Errada. O § 1º abrange todas as normas definidoras dos direitos e garantias fundamentais."
+        },
+        {
+          "letter": "E",
+          "text": "As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata, e os direitos expressos na Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados ou dos tratados internacionais em que o Brasil seja parte.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão os §§ 1º e 2º do art. 5º da Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Expressa literalmente o conteúdo dos §§ 1º e 2º do art. 5º da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-042",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 42,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 5º, §§ 3º e 4º, da Constituição Federal (acrescentados pela Emenda Constitucional nº 45/2004), assinale a alternativa correta sobre tratados internacionais de direitos humanos e o Tribunal Penal Internacional.",
+      "objectiveExplanation": "Os tratados e convenções internacionais sobre direitos humanos aprovados em cada Casa do Congresso Nacional, em dois turnos, por três quintos (3/5) dos votos dos respectivos membros, serão equivalentes às emendas constitucionais (§ 3º). Além disso, o Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão (§ 4º).",
+      "deepExplanation": "Hierarquia dos tratados internacionais no Brasil segundo o STF (RE 466.343): (1) Tratados de direitos humanos aprovados pelo rito do § 3º (2 turnos, 2 Casas, 3/5 dos votos): status de EMENDA CONSTITUCIONAL (ex.: Convenção de Nova York sobre Pessoas com Deficiência, Tratado de Marraquexe e Convenção Interamericana contra o Racismo). (2) Tratados de direitos humanos aprovados pelo rito ordinário (ou anteriores à EC 45/2004): status SUPRALEGAL (acima das leis, abaixo da Constituição — ex.: Pacto de São José da Costa Rica). (3) Tratados comuns (não versam sobre direitos humanos): status de LEI ORDINÁRIA. O § 4º dispõe expressamente que o Brasil se submete à jurisdição do Tribunal Penal Internacional (TPI — Estatuto de Roma) a cuja criação tenha manifestado adesão.",
+      "legalFoundation": "CF/88, art. 5º, §§ 3º e 4º (incluídos pela EC nº 45/2004).",
+      "resolutionStrategy": "1. Memorize o quórum do § 3º: 2 Casas + 2 turnos + 3/5 dos votos (= rito de emenda constitucional!). 2. Confira o § 4º: submissão ao TPI a cuja criação o Brasil tenha manifestado adesão. 3. Descarte quóruns falsos (maioria absoluta, 2/3, turno único).",
+      "trapAnalysis": "A banca costuma trocar '3/5' por '2/3' ou 'maioria absoluta', 'dois turnos' por 'turno único', ou afirmar que o tratado tem status supralegal quando aprovado pelo rito qualificado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os tratados de direitos humanos aprovados por maioria absoluta em turno único no Congresso Nacional equivalem às emendas constitucionais.",
+          "distractorAnalysis": "Errada. O § 3º exige aprovação em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros."
+        },
+        {
+          "letter": "B",
+          "text": "Serão equivalentes às emendas constitucionais os tratados internacionais sobre direitos humanos aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, submetendo-se o Brasil à jurisdição do Tribunal Penal Internacional a cuja criação tenha manifestado adesão.",
+          "distractorAnalysis": "Correta. Reproduz fielmente os §§ 3º e 4º do art. 5º da Constituição Federal."
+        },
+        {
+          "letter": "C",
+          "text": "A aprovação pelo rito qualificado do § 3º confere ao tratado de direitos humanos apenas status de lei complementar federal.",
+          "distractorAnalysis": "Errada. O status atribuído é equivalente ao de emenda constitucional."
+        },
+        {
+          "letter": "D",
+          "text": "Qualquer tratado comercial ou tributário aprovado por 3/5 em dois turnos também adquire status de emenda constitucional pelo art. 5º, § 3º.",
+          "distractorAnalysis": "Errada. O rito especial do § 3º é exclusivo para tratados e convenções internacionais sobre DIREITOS HUMANOS."
+        },
+        {
+          "letter": "E",
+          "text": "A Constituição veda expressamente a submissão do Brasil à jurisdição de qualquer Tribunal Penal Internacional por violação à soberania nacional.",
+          "distractorAnalysis": "Errada. O art. 5º, § 4º, afirma justamente o oposto: o Brasil se submete à jurisdição de TPI a cuja criação tenha manifestado adesão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Corresponde literalmente ao disposto nos §§ 3º e 4º do art. 5º da CF/88 (incluídos pela EC nº 45/2004)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-043",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 43,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 160,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em patrulhamento noturno baseado apenas em denúncia anônima não corroborada, policiais arrombaram a porta da residência de Roberto sem mandado judicial, sem consentimento, sem situação de flagrante delito, desastre ou pedido de socorro. No interior da casa, apreenderam um caderno de anotações e colheram confissão verbal de Roberto sem adverti-lo acerca do direito ao silêncio. À luz do art. 5º, incisos XI, LVI e LXIII, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "A entrada forçada baseada apenas em denúncia anônima sem fundadas razões viola o art. 5º, XI; a colheita de confissão sem prévio aviso do direito ao silêncio viola o art. 5º, LXIII; logo, tanto o ingresso quanto as provas diretamente obtidas e derivadas são ilícitos e inadmissíveis no processo (art. 5º, LVI).",
+      "deepExplanation": "Questão integrada de alto nível no padrão FCC/IBFC para carreira policial. O STF (RE 603.616, Tema 280) decidiu que a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem ocorrência de flagrante delito. A mera denúncia anônima desacompanhada de investigação prévia ou elementos objetivos NÃO autoriza o ingresso. Somada à ausência de aviso do direito ao silêncio (art. 5º, LXIII), toda a diligência é eivada de nulidade, tornando inadmissíveis no processo as provas obtidas por meios ilícitos e suas derivadas (art. 5º, LVI).",
+      "legalFoundation": "CF/88, art. 5º, incisos XI, LVI e LXIII; STF, RE 603.616 (Tema 280).",
+      "resolutionStrategy": "1. Teste o ingresso domiciliar: denúncia anônima isolada ≠ fundada razão / flagrante -> viola o inciso XI. 2. Teste a confissão: sem aviso do direito ao silêncio -> viola o inciso LXIII. 3. Teste a consequência probatória: prova ilícita e derivada -> inadmissível no processo (inciso LVI).",
+      "trapAnalysis": "A banca costuma convalidar a apreensão usando o argumento 'os fins justificam os meios' (encontrou o caderno incriminador), o que é rechaçado pelo STF.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A diligência violou a inviolabilidade domiciliar e o direito ao silêncio, sendo inadmissíveis no processo as provas obtidas por meios ilícitos e as dela derivadas.",
+          "distractorAnalysis": "Correta. Aplica harmonicamente os incisos XI, LVI e LXIII do art. 5º e a tese do STF no Tema 280."
+        },
+        {
+          "letter": "B",
+          "text": "O achado posterior do caderno de anotações convalida retroativamente o ingresso noturno fundado apenas em denúncia anônima.",
+          "distractorAnalysis": "Errada. O STF veda a validação ex post facto de invasão domiciliar baseada exclusivamente em denúncia anônima sem fundadas razões prévias."
+        },
+        {
+          "letter": "C",
+          "text": "Embora irregular o arrombamento, a confissão verbal sem aviso do direito ao silêncio é plenamente válida como prova isolada para condenação.",
+          "distractorAnalysis": "Errada. A confissão colhida em violação ao direito ao silêncio (inciso LXIII) e decorrente de invasão domiciliar ilícita é imprestável."
+        },
+        {
+          "letter": "D",
+          "text": "A denúncia anônima tem força constitucional equivalente a mandado judicial para permitir ingresso noturno em residência.",
+          "distractorAnalysis": "Errada. Nem mesmo mandado judicial autoriza ingresso noturno sem flagrante/desastre/socorro/consentimento, quanto mais denúncia apócrifa."
+        },
+        {
+          "letter": "E",
+          "text": "Apenas se o crime investigado for afiançável incidirá a inadmissibilidade das provas obtidas por meios ilícitos.",
+          "distractorAnalysis": "Errada. A vedação do art. 5º, LVI, aplica-se indistintamente a qualquer processo e independentemente da natureza afiançável ou não do crime."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O ingresso domiciliar com base apenas em denúncia anônima violou o art. 5º, XI; a falta de advertência do direito ao silêncio violou o art. 5º, LXIII; e o art. 5º, LVI torna inadmissíveis as provas ilícitas obtidas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-044",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 44,
+      "questionType": "itens_i_ii_iii",
+      "commandType": "judge",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o regime constitucional de inafiançabilidade, imprescritibilidade e vedação de graça ou anistia (art. 5º, incisos XLII, XLIII e XLIV, da CF/88), analise as afirmativas:\n\nI. A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão.\nII. A ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático constitui crime inafiançável e imprescritível.\nIII. A tortura, o tráfico ilícito de entorpecentes, o terrorismo e os crimes hediondos são expressamente declarados imprescritíveis pelo art. 5º, inciso XLIII.\n\nEstá correto o que se afirma em:",
+      "objectiveExplanation": "Apenas I e II estão corretos. O item III é falso porque o inciso XLIII declara o rol 3T+H inafiançável e insuscetível de graça ou anistia, MAS NÃO imprescritível.",
+      "deepExplanation": "Quadro comparativo definitivo para a PMBA:\n- INAfiançáveis + IMprescritíveis (RA-ÇÃO): Racismo (XLII, sujeito a reclusão) e Ação de grupos armados civis ou militares contra a ordem constitucional e o Estado Democrático (XLIV).\n- INAfiançáveis + Insuscetíveis de graça ou anistia (3T+H): Tortura, Tráfico ilícito de entorpecentes e drogas afins, Terrorismo e Hediondos (XLIII) — porém PRESCRITÍVEIS segundo a Constituição.\nDominar essa distinção garante acerto rápido nas questões mais cobradas por FCC e IBFC.",
+      "legalFoundation": "CF/88, art. 5º, incisos XLII, XLIII e XLIV.",
+      "resolutionStrategy": "1. Item I: Racismo = inafiançável + imprescritível + reclusão (Verdadeiro). 2. Item II: Ação de grupos armados = inafiançável + imprescritível (Verdadeiro). 3. Item III: 3T+H = NÃO são imprescritíveis no texto constitucional (Falso).",
+      "trapAnalysis": "Este é o clássico teste de precisão terminológica: trocar 'insuscetíveis de graça ou anistia' por 'imprescritíveis' no inciso XLIII.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, apenas.",
+          "distractorAnalysis": "Errada. O item II também é integralmente verdadeiro (art. 5º, XLIV)."
+        },
+        {
+          "letter": "B",
+          "text": "II e III, apenas.",
+          "distractorAnalysis": "Errada. O item I é verdadeiro e o item III é falso."
+        },
+        {
+          "letter": "C",
+          "text": "I e III, apenas.",
+          "distractorAnalysis": "Errada. O item III é falso porque o inciso XLIII não prevê imprescritibilidade."
+        },
+        {
+          "letter": "D",
+          "text": "I e II, apenas.",
+          "distractorAnalysis": "Correta. Somente racismo (XLII) e ação de grupos armados (XLIV) são expressamente declarados imprescritíveis no art. 5º da CF/88."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III.",
+          "distractorAnalysis": "Errada. Os crimes do inciso XLIII (3T + H) não são declarados imprescritíveis pela Constituição."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente I (XLII) e II (XLIV) são crimes imprescritíveis no texto constitucional; o inciso XLIII torna os crimes 3T + H inafiançáveis e insuscetíveis de graça ou anistia, mas não imprescritíveis."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-045",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 45,
+      "questionType": "associacao_remedios",
+      "commandType": "except",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em revisão comparativa sobre os remédios constitucionais previstos no art. 5º da Constituição Federal, todas as correlações entre remédio, legitimidade/requisito e objeto estão corretas, EXCETO:",
+      "objectiveExplanation": "O mandado de injunção não é gratuito automaticamente pelo inciso LXXVII (que declara gratuitas apenas as ações de HC e HD) e não se destina à retificação de dados pessoais — esse é o objeto do habeas data!",
+      "deepExplanation": "Quadro comparativo rápido dos 5 principais remédios do art. 5º:\n- HC (LXVIII): liberdade de locomoção | gratuito | dispensa advogado | qualquer pessoa.\n- HD (LXXII): conhecer/retificar dados pessoais | gratuito | exige advogado | personalíssimo.\n- MS individual (LXIX): direito líquido e certo (residual) | pago (custas) | exige advogado | titular do direito.\n- MS coletivo (LXX): direitos coletivos/individuais homogêneos | pago | exige advogado | partido no CN, sindicato, entidade de classe, associação >= 1 ano.\n- MI (LXXI): falta de norma regulamentadora | pago | exige advogado | titular inviabilizado.\n- Ação Popular (LXXIII): anular ato lesivo (PM-MH) | isento salvo má-fé | exige advogado | apenas cidadão.",
+      "legalFoundation": "CF/88, art. 5º, incisos LXVIII, LXIX, LXX, LXXI, LXXII, LXXIII e LXXVII.",
+      "resolutionStrategy": "1. Leia cada par com lupa (Remédio <-> Objeto <-> Custas/Legitimidade). 2. Detecte imediatamente a troca clássica entre o objeto do HD (retificação de dados pessoais) e o do MI (omissão normativa).",
+      "trapAnalysis": "Trocar o objeto do mandado de injunção pelo do habeas data (ou atribuir gratuidade irrestrita a ambos) é técnica clássica em questões de síntese da FCC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Habeas corpus — tutela da liberdade de locomoção — ação constitucional gratuita que dispensa advogado.",
+          "distractorAnalysis": "Errada para o comando (correlação correta). Corresponde aos incisos LXVIII e LXXVII do art. 5º."
+        },
+        {
+          "letter": "B",
+          "text": "Habeas data — conhecimento ou retificação de dados pessoais do impetrante em bancos governamentais ou de caráter público — ação constitucional gratuita.",
+          "distractorAnalysis": "Errada para o comando (correlação correta). Corresponde aos incisos LXXII e LXXVII do art. 5º."
+        },
+        {
+          "letter": "C",
+          "text": "Mandado de injunção — retificação de dados pessoais em bancos públicos — ação constitucional gratuita prevista no inciso LXXVII.",
+          "distractorAnalysis": "Correta (é a exceção incorreta pedida). Retificação de dados pessoais e gratuidade do inciso LXXVII pertencem ao habeas data, não ao mandado de injunção (falta de norma regulamentadora)."
+        },
+        {
+          "letter": "D",
+          "text": "Mandado de segurança — proteção de direito líquido e certo não amparado por HC ou HD — ato de autoridade pública ou agente de PJ em atribuições do Poder Público.",
+          "distractorAnalysis": "Errada para o comando (correlação correta). Corresponde exatamente ao inciso LXIX do art. 5º."
+        },
+        {
+          "letter": "E",
+          "text": "Ação popular — anulação de ato lesivo ao patrimônio público, moralidade administrativa, meio ambiente e patrimônio histórico/cultural — legitimidade restrita ao cidadão.",
+          "distractorAnalysis": "Errada para o comando (correlação correta). Corresponde exatamente ao inciso LXXIII do art. 5º."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O mandado de injunção (art. 5º, LXXI) combate a falta de norma regulamentadora e não consta no rol de ações gratuitas do inciso LXXVII; a retificação de dados pessoais é objeto do habeas data (LXXII)."
+      }
+    }
+  ]
+}

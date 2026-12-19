@@ -1,0 +1,1763 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Direitos Humanos)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-DHUM-036",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 36,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 1º da Convenção Americana sobre Direitos Humanos — Pacto de San José da Costa Rica (Decreto nº 678/1992) —, os Estados-partes comprometem-se a respeitar os direitos e liberdades nela reconhecidos e a garantir seu livre e pleno exercício a toda pessoa sujeita à sua jurisdição, sem qualquer discriminação. Para os efeitos expressos dessa Convenção, define-se \"pessoa\" como:",
+      "objectiveExplanation": "O art. 1º, § 2º, da Convenção Americana sobre Direitos Humanos define expressamente 'pessoa' como 'todo ser humano', sem qualquer restrição de nacionalidade, cidadania ou capacidade civil.",
+      "deepExplanation": "Diferentemente de textos internos que às vezes distinguem brasileiros e estrangeiros residentes ou maiores e menores, a CADH consagra no art. 1º, § 2º, a definição mais ampla e inclusiva possível: 'Para os efeitos desta Convenção, pessoa é todo ser humano'. Ademais, no art. 2º, a Convenção determina que, se o exercício dos direitos ainda não estiver garantido por disposições legislativas ou de outra natureza, os Estados-partes obrigam-se a adotar as medidas necessárias para tornar efetivos tais direitos (dever de adequação do direito interno).",
+      "legalFoundation": "Arts. 1º (§§ 1º e 2º) e 2º da Convenção Americana sobre Direitos Humanos — CADH (Decreto nº 678/1992).",
+      "resolutionStrategy": "1. Memorize a fórmula enxuta e literal do art. 1º, § 2º, da CADH: 'pessoa é todo ser humano'. 2. Descarte alternativas que limitem a proteção a cidadãos natos, pessoas jurídicas ou residentes permanentes.",
+      "trapAnalysis": "A banca frequentemente tenta incluir pessoas jurídicas (empresas/ONGs) na titularidade direta de 'pessoa' no art. 1º, § 2º, da CADH — o que a Corte IDH rejeita (Opinião Consultiva OC-22/16, ressalvando sindicatos/comunidades em hipóteses específicas).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "exclusivamente o cidadão nacional no pleno gozo de seus direitos políticos perante o Estado-parte.",
+          "distractorAnalysis": "Errada. A CADH protege qualquer ser humano sob a jurisdição do Estado, inclusive estrangeiros, apátridas e menores de idade."
+        },
+        {
+          "letter": "B",
+          "text": "qualquer pessoa natural residente legalmente no território, bem como pessoas jurídicas constituídas segundo a legislação interna.",
+          "distractorAnalysis": "Errada. A CADH não condiciona a proteção à residência legal e não define pessoa jurídica como 'pessoa' no art. 1º, § 2º."
+        },
+        {
+          "letter": "C",
+          "text": "apenas o indivíduo dotado de capacidade civil plena a partir da maioridade legal de cada país.",
+          "distractorAnalysis": "Errada. Crianças e adolescentes são expressamente protegidos pela CADH (arts. 1º e 19), independentemente da capacidade civil."
+        },
+        {
+          "letter": "D",
+          "text": "todo ser humano, abrangendo qualquer indivíduo sujeito à jurisdição do Estado-parte, sem discriminação.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o art. 1º, § 2º, da Convenção Americana sobre Direitos Humanos ('pessoa é todo ser humano')."
+        },
+        {
+          "letter": "E",
+          "text": "exclusivamente o indivíduo nascido com vida e registrado em cartório civil no território de um Estado membro da OEA.",
+          "distractorAnalysis": "Errada. O registro civil não é requisito para reconhecimento da qualidade de pessoa humana sob a jurisdição do Estado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 1º, § 2º, da CADH dispõe expressamente que, para os efeitos da Convenção, pessoa é todo ser humano."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-037",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 37,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em comparação com o PIDCP, a Convenção Americana sobre Direitos Humanos (CADH — Decreto nº 678/1992) impõe restrições ainda mais severas ao direito à vida e à pena de morte em seu art. 4º. Sobre esse dispositivo, assinale a alternativa correta:",
+      "objectiveExplanation": "O art. 4º da CADH protege a vida em geral desde o momento da concepção, proíbe restabelecer a pena de morte nos Estados que a aboliram, veda sua aplicação a delitos políticos ou comuns conexos e proíbe impô-la a menores de 18 anos, maiores de 70 anos e gestantes.",
+      "deepExplanation": "O art. 4º da CADH traz regras muito específicas cobradas pela FCC/IBFC: (1) direito à vida protegido por lei e, em geral, desde o momento da concepção (art. 4º, 1); (2) proibição de estender a pena de morte a novos delitos (art. 4º, 2) e de restabelecê-la nos Estados que a tenham abolido (art. 4º, 3); (3) proibição em delitos políticos ou comuns conexos com delitos políticos (art. 4º, 4); (4) proibição de impor a pena de morte a quem, no momento da perpetração do delito, for menor de 18 anos ou maior de 70 anos, e de aplicá-la à mulher em estado de gravidez (art. 4º, 5). Note a diferença frente ao PIDCP: a CADH inclui expressamente os maiores de 70 anos e os crimes políticos/conexos!",
+      "legalFoundation": "Art. 4º, §§ 1º a 6º, da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992).",
+      "resolutionStrategy": "1. Memorize o pacote ampliado da CADH sobre pena de morte: (a) não estender; (b) não restabelecer; (c) vedada para crimes políticos/conexos; (d) vedada para < 18, > 70 e gestantes. 2. Confira a expressão 'em geral, desde o momento da concepção'.",
+      "trapAnalysis": "Armadilha clássica: omitir os 'maiores de 70 anos' (copiando o PIDCP), autorizar restabelecimento da pena de morte por plebiscito interno ou admitir pena capital para crimes políticos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "não se deve restabelecer a pena de morte nos Estados que a tenham abolido, nem impô-la por delitos políticos ou comuns conexos, nem a menores de 18 anos, maiores de 70 anos ou mulheres em estado de gravidez.",
+          "distractorAnalysis": "Correta. Consolida com absoluta precisão os §§ 3º, 4º e 5º do art. 4º da Convenção Americana sobre Direitos Humanos."
+        },
+        {
+          "letter": "B",
+          "text": "os Estados que aboliram a pena de morte podem restabelecê-la a qualquer tempo mediante simples emenda constitucional ou lei complementar.",
+          "distractorAnalysis": "Errada. O art. 4º, § 3º, proíbe taxativamente restabelecer a pena de morte nos Estados que a tenham abolido."
+        },
+        {
+          "letter": "C",
+          "text": "assim como o PIDCP, a CADH não fixa qualquer idade máxima para a imposição da pena de morte.",
+          "distractorAnalysis": "Errada. Diferentemente do PIDCP, a CADH veda expressamente a imposição da pena de morte a maiores de 70 anos no momento da prática do delito (art. 4º, § 5º)."
+        },
+        {
+          "letter": "D",
+          "text": "a CADH autoriza expressamente a pena de morte para delitos políticos quando atentarem contra a soberania do governo em exercício.",
+          "distractorAnalysis": "Errada. O art. 4º, § 4º, proíbe a aplicação da pena de morte a delitos políticos ou comuns conexos com delitos políticos."
+        },
+        {
+          "letter": "E",
+          "text": "o direito à vida previsto no art. 4º, § 1º, passa a ser protegido apenas após o nascimento com vida, não mencionando o momento da concepção.",
+          "distractorAnalysis": "Errada. A CADH dispõe expressamente que o direito à vida deve ser protegido pela lei e, em geral, desde o momento da concepção."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 4º, §§ 3º a 5º, da CADH proíbe restabelecer a pena de morte, aplicá-la a delitos políticos/conexos e impô-la a menores de 18, maiores de 70 anos ou gestantes."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-038",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 38,
+      "questionType": "literalidade_normativa",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o direito à integridade pessoal previsto no art. 5º da Convenção Americana sobre Direitos Humanos (Pacto de San José da Costa Rica — Decreto nº 678/1992), assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "É incorreto afirmar que a pena pode passar da pessoa do delinquente; o art. 5º, § 3º, da CADH consagra expressamente o princípio da intranscendência (pessoalidade) da pena.",
+      "deepExplanation": "O art. 5º da CADH protege a integridade física, psíquica e moral de toda pessoa (§ 1º) e proíbe torturas e penas/tratamentos cruéis, desumanos ou degradantes (§ 2º). No § 3º, dispõe categoricamente: 'A pena não pode passar da pessoa do delinquente' (intranscendência/pessoalidade). Nos §§ 4º e 5º, impõe a separação entre processados e condenados e entre menores e adultos (com julgamento por tribunais especializados). E no § 6º, estabelece que as penas privativas da liberdade devem ter por finalidade essencial a reforma e a readaptação social dos condenados.",
+      "legalFoundation": "Art. 5º, §§ 1º a 6º, da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992); art. 5º, XLV, da CF/88.",
+      "resolutionStrategy": "1. Atenção ao comando INCORRETA. 2. Revise os 6 parágrafos do art. 5º da CADH (integridade física/psíquica/moral, vedação à tortura, intranscendência, separação de processados e menores, readaptação social). 3. Identifique a violação à pessoalidade da pena.",
+      "trapAnalysis": "A banca costuma disfarçar a violação à intranscendência da pena como medida 'eficaz contra o crime organizado', estendendo pena privativa de liberdade a familiares do condenado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Toda pessoa tem o direito de que se respeite sua integridade física, psíquica e moral.",
+          "distractorAnalysis": "Correta conforme a CADH. Reproduz literalmente o art. 5º, § 1º."
+        },
+        {
+          "letter": "B",
+          "text": "Os processados devem ficar separados dos condenados, salvo em circunstâncias excepcionais, e ser submetidos a tratamento adequado à sua condição de pessoas não condenadas.",
+          "distractorAnalysis": "Correta conforme a CADH. Reproduz fielmente o art. 5º, § 4º."
+        },
+        {
+          "letter": "C",
+          "text": "Os menores, quando puderem ser processados, devem ser separados dos adultos e conduzidos a tribunal especializado, com a maior rapidez possível, para seu tratamento.",
+          "distractorAnalysis": "Correta conforme a CADH. Corresponde literalmente ao art. 5º, § 5º."
+        },
+        {
+          "letter": "D",
+          "text": "As penas privativas da liberdade devem ter por finalidade essencial a reforma e a readaptação social dos condenados.",
+          "distractorAnalysis": "Correta conforme a CADH. Reflete exatamente o art. 5º, § 6º."
+        },
+        {
+          "letter": "E",
+          "text": "A pena privativa de liberdade poderá passar da pessoa do delinquente para seus ascendentes ou descendentes em caso de organização criminosa comprovada.",
+          "distractorAnalysis": "Incorreta (gabarito). Afronta diretamente o art. 5º, § 3º, da CADH, segundo o qual 'a pena não pode passar da pessoa do delinquente'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 5º, § 3º, da CADH estabelece de modo absoluto que a pena não pode passar da pessoa do delinquente (princípio da intranscendência)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-039",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 39,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a prisão civil por dívida e a audiência de custódia no art. 7º da Convenção Americana sobre Direitos Humanos (CADH — Decreto nº 678/1992), em diálogo com a Constituição Federal de 1988, é correto afirmar que:",
+      "objectiveExplanation": "O art. 7º, § 7º, da CADH proíbe a prisão por dívida, salvo os mandados de autoridade judiciária competente expedidos em virtude de inadimplemento de obrigação alimentar — fundamento pelo qual o STF paralisou a prisão do depositário infiel.",
+      "deepExplanation": "O art. 7º da CADH tutela o direito à liberdade pessoal. No § 5º, dispõe que toda pessoa detida ou retida deve ser conduzida, sem demora, à presença de um juiz ou outra autoridade autorizada por lei a exercer funções judiciais (base convencional da audiência de custódia no Brasil). No § 7º, traz a famosa regra sobre dívidas: 'Ninguém deve ser detido por dívidas. Este princípio não limita os mandados de autoridade judiciária competente expedidos em virtude de inadimplemento de obrigação alimentar'. Confrontando esse texto com o art. 5º, LXVII, da CF/88, o STF (RE 466.343/SP e SV 25) concluiu que subsiste apenas a prisão civil do devedor voluntário e inescusável de alimentos, tornando ilícita a prisão civil do depositário infiel.",
+      "legalFoundation": "Art. 7º, §§ 5º e 7º, da CADH (Decreto nº 678/1992); art. 5º, LXVII, da CF/88; Súmula Vinculante nº 25 do STF.",
+      "resolutionStrategy": "1. Compare os três diplomas sobre prisão por dívida: PIDCP (proíbe obrigação contratual), CADH (proíbe dívida, SALVO alimentos), CF/88 (alimentos + depositário infiel, este último paralisado pelo STF). 2. Lembre também da audiência de custódia ('sem demora à presença de juiz').",
+      "trapAnalysis": "A banca costuma incluir o depositário infiel ou a dívida trabalhista/tributária como exceções válidas no art. 7º, § 7º, da CADH.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a CADH admite expressamente a prisão civil tanto do devedor de alimentos quanto do depositário infiel de contrato de alienação fiduciária.",
+          "distractorAnalysis": "Errada. A CADH excepciona exclusivamente o inadimplemento de obrigação alimentar; foi justamente por isso que o STF editou a SV 25 vedando a prisão do depositário infiel."
+        },
+        {
+          "letter": "B",
+          "text": "ninguém deve ser detido por dívidas, ressalvados os mandados judiciais expedidos em virtude de inadimplemento de obrigação alimentar, além de ser assegurada a apresentação sem demora do preso à presença de um juiz.",
+          "distractorAnalysis": "Correta. Reproduz fielmente as disposições dos §§ 5º e 7º do art. 7º da Convenção Americana sobre Direitos Humanos."
+        },
+        {
+          "letter": "C",
+          "text": "o art. 7º proíbe inclusive a prisão civil do devedor de obrigação alimentar, não admitindo exceção de qualquer natureza.",
+          "distractorAnalysis": "Errada. O art. 7º, § 7º, parte final, ressalva expressamente o inadimplemento de obrigação alimentar mediante mandado judicial."
+        },
+        {
+          "letter": "D",
+          "text": "a condução sem demora do detido à presença de autoridade judicial restringe-se aos casos de prisão preventiva, não abrangendo a prisão em flagrante.",
+          "distractorAnalysis": "Errada. O art. 7º, § 5º, alcança 'toda pessoa detida ou retida', abrangendo prisões em flagrante (audiência de custódia)."
+        },
+        {
+          "letter": "E",
+          "text": "a prisão por dívida fiscal tributária é autorizada expressamente pelo Pacto de San José como medida coercitiva preferencial.",
+          "distractorAnalysis": "Errada. Não existe exceção para dívidas tributárias no art. 7º, § 7º, da CADH."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 7º, § 7º, da CADH proíbe prisão por dívida ressalvando apenas obrigação alimentar por mandado judicial, e o § 5º exige condução sem demora à presença de juiz."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-040",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 40,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 8º da Convenção Americana sobre Direitos Humanos (CADH) enumera um conjunto robusto de garantias judiciais aplicáveis à pessoa acusada de delito. A respeito da confissão do acusado e do direito irrenunciável de defesa previstos no art. 8º, é correto afirmar que:",
+      "objectiveExplanation": "Conforme o art. 8º, § 3º, da CADH, a confissão do acusado só é válida se feita sem coação de nenhuma natureza; e, pelo § 2º, 'e', o acusado tem direito irrenunciável de ser assistido por um defensor proporcionado pelo Estado, caso não se defenda por si mesmo ou não nomeie defensor no prazo legal.",
+      "deepExplanation": "O art. 8º da CADH prevê: prazo razoável e juiz competente, independente e imparcial (§ 1º); presunção de inocência e garantias mínimas (§ 2º), incluindo o direito irrenunciável de ser assistido por defensor proporcionado pelo Estado, remunerado ou não segundo a legislação interna, se o acusado não se defender por si mesmo nem nomear defensor no prazo legal ('e'), bem como o direito de não ser obrigado a depor contra si mesmo nem declarar-se culpado ('g'); validade da confissão condicionada à ausência de coação de qualquer natureza (§ 3º); e vedação ao ne bis in idem após sentença absolutória transitada em julgado (§ 4º — atenção: note que a CADH fala em acusado *absolvido* por sentença passada em julgado, enquanto o PIDCP fala em absolvido *ou condenado*!).",
+      "legalFoundation": "Art. 8º, §§ 2º ('e' e 'g'), 3º e 4º, da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992).",
+      "resolutionStrategy": "1. Foque no rigor literal do art. 8º, § 3º: confissão só vale 'sem coação de nenhuma natureza'. 2. Confirme o caráter irrenunciável da assistência por defensor estatal quando o réu não se defende nem constitui advogado.",
+      "trapAnalysis": "A banca costuma dizer que a confissão obtida sob coação psicológica leve continua válida se corroborada por testemunhas, ou que o réu pode renunciar totalmente à defesa técnica mesmo sem autodefesa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a confissão obtida mediante coação psicológica leve é válida se posteriormente confirmada por duas testemunhas em juízo.",
+          "distractorAnalysis": "Errada. O art. 8º, § 3º, exige ausência de coação 'de nenhuma natureza' (física, psíquica ou moral) para validade da confissão."
+        },
+        {
+          "letter": "B",
+          "text": "o direito ao defensor proporcionado pelo Estado é facultativo e depende de renúncia prévia expressa ao direito ao silêncio.",
+          "distractorAnalysis": "Errada. Trata-se de direito irrenunciável (art. 8º, § 2º, 'e') e jamais condicionado à renúncia ao direito ao silêncio."
+        },
+        {
+          "letter": "C",
+          "text": "a confissão do acusado só é válida se feita sem coação de nenhuma natureza, sendo irrenunciável o direito de ser assistido por defensor proporcionado pelo Estado caso não se defenda por si mesmo nem nomeie defensor.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão o art. 8º, § 3º, e o art. 8º, § 2º, alínea 'e', da CADH."
+        },
+        {
+          "letter": "D",
+          "text": "o processo penal deve tramitar sempre em caráter sigiloso absoluto, vedada publicidade mesmo quando não exigida pela preservação dos interesses da justiça.",
+          "distractorAnalysis": "Errada. O art. 8º, § 5º, estabelece que o processo penal deve ser público, salvo no que for necessário para preservar os interesses da justiça."
+        },
+        {
+          "letter": "E",
+          "text": "o acusado pode ser compelido a declarar-se culpado se houver indícios suficientes de autoria no auto de prisão em flagrante.",
+          "distractorAnalysis": "Errada. O art. 8º, § 2º, 'g', garante o direito de não ser obrigado a depor contra si mesmo nem a declarar-se culpado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 8º da CADH exige confissão livre de coação de nenhuma natureza (§ 3º) e consagra o direito irrenunciável à assistência por defensor estatal (§ 2º, 'e')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-041",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 41,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Convenção Americana sobre Direitos Humanos (CADH) disciplina nos arts. 9º e 10, respectivamente, o princípio da legalidade/retroatividade penal e o direito à indenização por erro judiciário. Conforme esses dispositivos, é correto afirmar que:",
+      "objectiveExplanation": "O art. 9º da CADH assegura que, se depois da perpetração do delito a lei dispuser a imposição de pena mais leve, o delinquente será por isso beneficiado (retroatividade benéfica); e o art. 10 prevê direito de ser indenizado conforme a lei em caso de condenação por sentença passada em julgado por erro judiciário.",
+      "deepExplanation": "Diferentemente da DUDH (que apenas veda a pena mais forte no art. 11, 2), a CADH explicita expressamente a retroatividade benéfica da lei penal mais branda no art. 9º: 'Se depois da perpetração do delito a lei dispuser a imposição de pena mais leve, o delinquente será por isso beneficiado.' Já o art. 10 garante o direito de indenização conforme a lei para toda pessoa condenada por sentença transitada em julgado em virtude de erro judiciário — em plena harmonia com o art. 5º, LXXV, da CF/88.",
+      "legalFoundation": "Arts. 9º e 10 da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992); art. 5º, XL e LXXV, da CF/88.",
+      "resolutionStrategy": "1. No art. 9º, verifique a regra dupla: proibição de pena mais grave + obrigatoriedade de aplicar pena mais leve superveniente. 2. No art. 10, confirme a indenização por sentença condenatória transitada em julgado decorrente de erro judiciário.",
+      "trapAnalysis": "A banca costuma trocar 'pena mais leve' por 'irretroatividade absoluta, mesmo quando benéfica' ou restringir a indenização do art. 10 aos casos de pena de morte.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a lei penal é absolutamente irretroativa na CADH, não beneficiando o condenado mesmo quando cominar pena mais leve posteriormente.",
+          "distractorAnalysis": "Errada. O art. 9º parte final impõe expressamente a aplicação retroativa da lei posterior que impuser pena mais leve."
+        },
+        {
+          "letter": "B",
+          "text": "o direito à indenização por erro judiciário aplica-se exclusivamente aos processos julgados perante a Corte Interamericana.",
+          "distractorAnalysis": "Errada. Trata-se de garantia devida no âmbito interno por sentença condenatória transitada em julgado proferida por erro judiciário."
+        },
+        {
+          "letter": "C",
+          "text": "somente se indeniza o condenado por erro judiciário que tenha sido submetido a prisão provisória superior a cinco anos.",
+          "distractorAnalysis": "Errada. O art. 10 não estabelece prazo mínimo de cinco anos de prisão para configurar o direito à indenização."
+        },
+        {
+          "letter": "D",
+          "text": "se depois da perpetração do delito a lei dispuser pena mais leve, o delinquente será beneficiado, e toda pessoa condenada definitivamente por erro judiciário tem direito de ser indenizada conforme a lei.",
+          "distractorAnalysis": "Correta. Sintetiza com rigor literal os arts. 9º e 10 da Convenção Americana sobre Direitos Humanos."
+        },
+        {
+          "letter": "E",
+          "text": "o art. 9º autoriza a imposição de pena mais grave do que a vigente na época do delito quando a gravidade social do crime justificar.",
+          "distractorAnalysis": "Errada. O art. 9º proíbe expressamente impor pena mais grave do que a aplicável no momento da perpetração do delito."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 9º da CADH impõe a retroatividade da lei penal mais leve, e o art. 10 garante indenização conforme a lei nos casos de condenação transitada em julgado por erro judiciário."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-042",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 42,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 13 da Convenção Americana sobre Direitos Humanos (CADH) garante a liberdade de pensamento e de expressão, vedando expressamente a censura prévia e prevendo responsabilidades ulteriores fixadas em lei. Contudo, o § 4º do art. 13 contempla uma única hipótese excepcional de censura prévia admitida pelo tratado, que diz respeito:",
+      "objectiveExplanation": "O art. 13, § 4º, da CADH estabelece que os espetáculos públicos podem ser submetidos por lei a censura prévia, com o objetivo exclusivo de regular o acesso a eles, para proteção moral da infância e da adolescência.",
+      "deepExplanation": "Em regra, o art. 13, § 2º, da CADH proíbe a censura prévia, sujeitando eventuais abusos apenas a responsabilidades ulteriores expressamente fixadas em lei. Entretanto, o § 4º traz uma exceção específica e estrita — muito explorada por bancas como FCC —: espetáculos públicos podem ser submetidos por lei a censura prévia, **exclusivamente para regular o acesso a eles, objetivando a proteção moral da infância e da adolescência**. Já o § 5º determina que a lei deve proibir propaganda em favor da guerra e apologia ao ódio nacional, racial ou religioso que incite à violência.",
+      "legalFoundation": "Art. 13, §§ 2º, 4º e 5º, da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992).",
+      "resolutionStrategy": "1. Memorize a exceção singular do art. 13, § 4º: censura prévia permitida SOMENTE para espetáculos públicos + regular acesso + proteção moral da infância e adolescência. 2. Descarte censura política, religiosa ou de imprensa escrita.",
+      "trapAnalysis": "A banca costuma trocar 'espetáculos públicos para proteção da infância' por 'publicações jornalísticas para proteção da segurança nacional' ou negar que haja qualquer exceção no texto da CADH.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "aos espetáculos públicos, submetidos por lei a censura prévia com o objetivo exclusivo de regular o acesso a eles, para proteção moral da infância e da adolescência.",
+          "distractorAnalysis": "Correta. Reproduz literalmente a exceção expressa contida no art. 13, § 4º, da Convenção Americana sobre Direitos Humanos."
+        },
+        {
+          "letter": "B",
+          "text": "aos jornais impressos e portais digitais que publiquem críticas às Forças Armadas ou ao Poder Executivo.",
+          "distractorAnalysis": "Errada. A imprensa crítica não pode sofrer censura prévia; eventuais excessos ensejam apenas responsabilidade ulterior prevista em lei."
+        },
+        {
+          "letter": "C",
+          "text": "às obras literárias e científicas que contrariem dogmas religiosos adotados pela maioria da população.",
+          "distractorAnalysis": "Errada. Não existe previsão de censura prévia para obras literárias ou científicas por motivação religiosa na CADH."
+        },
+        {
+          "letter": "D",
+          "text": "às emissoras de rádio e televisão durante o período de campanha eleitoral, mediante decisão discricionária do Ministério da Justiça.",
+          "distractorAnalysis": "Errada. O art. 13, § 3º, proíbe restringir o direito de expressão por vias ou meios indiretos abusivos."
+        },
+        {
+          "letter": "E",
+          "text": "à proibição irrestrita da censura prévia, pois o art. 13 da CADH não admite sequer exceção para proteção de crianças e adolescentes em espetáculos públicos.",
+          "distractorAnalysis": "Errada. Embora a regra seja a proibição absoluta, o § 4º traz literalmente a exceção relativa ao acesso a espetáculos públicos para proteção moral da infância e da adolescência."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 13, § 4º, da CADH permite, exclusivamente por lei, censura prévia de espetáculos públicos com o fim único de regular o acesso para proteção moral da infância e da adolescência."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-043",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 43,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No âmbito do direito de circulação e residência (art. 22 da Convenção Americana sobre Direitos Humanos — CADH), assinale a alternativa que reflete corretamente as vedações relacionadas à expulsão de estrangeiros e ao princípio do non-refoulement (não devolução):",
+      "objectiveExplanation": "O art. 22 da CADH proíbe a expulsão coletiva de estrangeiros (§ 9º) e veda a expulsão ou devolução do estrangeiro para outro país — seja ou não o seu de origem — onde seu direito à vida ou à liberdade pessoal esteja em risco de violação em razão de raça, nacionalidade, religião, condição social ou opiniões políticas (§ 8º).",
+      "deepExplanation": "O art. 22 da CADH protege tanto nacionais quanto estrangeiros em circulação: ninguém pode ser expulso do território do Estado do qual for nacional, nem privado do direito de nele entrar (§ 5º); o estrangeiro que se ache legalmente no território só pode ser expulso em cumprimento de decisão adotada de acordo com a lei (§ 6º); é assegurado o direito de buscar e receber asilo em caso de perseguição por delitos políticos ou comuns conexos (§ 7º); consagra-se expressamente o princípio do non-refoulement (§ 8º); e é proibida de modo absoluto a expulsão coletiva de estrangeiros (§ 9º).",
+      "legalFoundation": "Art. 22, §§ 5º a 9º, da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992).",
+      "resolutionStrategy": "1. Separe as duas regras de ouro do art. 22: (a) proibição de expulsão coletiva (§ 9º); (b) non-refoulement quando houver risco à vida ou liberdade pessoal por raça/nacionalidade/religião/condição social/opinião política (§ 8º). 2. Elimine exceções arbitrárias.",
+      "trapAnalysis": "A banca costuma trocar 'proibida a expulsão coletiva' por 'admitida em crises econômicas' ou restringir a não devolução apenas ao país de origem do estrangeiro.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "é admitida a expulsão coletiva de estrangeiros em situação migratória irregular mediante ato administrativo simplificado do chefe de polícia.",
+          "distractorAnalysis": "Errada. O art. 22, § 9º, proíbe taxativamente a expulsão coletiva de estrangeiros."
+        },
+        {
+          "letter": "B",
+          "text": "o Estado-parte pode expulsar o próprio cidadão nacional para o exterior como pena acessória em crimes de tráfico internacional.",
+          "distractorAnalysis": "Errada. O art. 22, § 5º, proíbe expulsar alguém do território do Estado do qual for nacional."
+        },
+        {
+          "letter": "C",
+          "text": "a proibição de devolução (non-refoulement) aplica-se apenas ao retorno do estrangeiro ao seu país de origem, não impedindo seu envio a terceiro país onde corra risco de vida.",
+          "distractorAnalysis": "Errada. O art. 22, § 8º, veda o envio a outro país, 'seja ou não de origem', onde o direito à vida ou à liberdade pessoal esteja em risco de violação."
+        },
+        {
+          "letter": "D",
+          "text": "o estrangeiro legalmente residente no território pode ser expulso por simples decisão verbal, independentemente de processo previsto em lei.",
+          "distractorAnalysis": "Errada. O art. 22, § 6º, exige decisão adotada de acordo com a lei para expulsão de estrangeiro em situação legal."
+        },
+        {
+          "letter": "E",
+          "text": "é proibida a expulsão coletiva de estrangeiros, e em nenhum caso o estrangeiro pode ser expulso ou entregue a outro país — seja ou não de origem — onde seu direito à vida ou à liberdade pessoal esteja em risco de violação por raça, nacionalidade, religião, condição social ou opiniões políticas.",
+          "distractorAnalysis": "Correta. Reproduz com precisão literal os §§ 8º e 9º do art. 22 da Convenção Americana sobre Direitos Humanos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Os §§ 8º e 9º do art. 22 da CADH consagram a proibição de expulsão coletiva de estrangeiros e o princípio do non-refoulement contra risco à vida ou liberdade pessoal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-044",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 44,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 165,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em situação de guerra, perigo público ou outra emergência que ameace a independência ou segurança do Estado-parte, o art. 27 da Convenção Americana sobre Direitos Humanos (CADH) admite a suspensão temporária de algumas obrigações. Comparando o núcleo de direitos inderrogáveis do art. 27, § 2º, da CADH com o do art. 4º, § 2º, do PIDCP, é correto afirmar que a CADH possui um rol mais amplo, pois inclui expressamente como inderrogáveis:",
+      "objectiveExplanation": "Diferentemente do PIDCP, a CADH inclui expressamente entre os direitos inderrogáveis os direitos da criança (art. 19), o direito à nacionalidade (art. 20), a proteção da família (art. 17), o direito ao nome (art. 18), os direitos políticos (art. 23) e as garantias judiciais indispensáveis para a proteção de tais direitos.",
+      "deepExplanation": "Uma das questões mais clássicas e sofisticadas da FCC é o contraste entre os inderrogáveis do PIDCP (7 direitos) e os da CADH (11 direitos + garantias judiciais indispensáveis)! Na CADH (art. 27, § 2º), não podem ser suspensos: art. 3º (personalidade jurídica); art. 4º (vida); art. 5º (integridade pessoal); art. 6º (proibição da escravidão e servidão); art. 9º (legalidade e retroatividade); art. 12 (liberdade de consciência e religião); **art. 17 (proteção da família); art. 18 (direito ao nome); art. 19 (direitos da criança); art. 20 (direito à nacionalidade); art. 23 (direitos políticos); e as garantias judiciais indispensáveis para a proteção de tais direitos** (como habeas corpus e amparo, conforme OC-8/87 e OC-9/87 da Corte IDH). Atenção: liberdade de expressão (art. 13), reunião (art. 15) e circulação (art. 22) não estão nessa lista!",
+      "legalFoundation": "Art. 27, §§ 1º e 2º, da CADH (Decreto nº 678/1992) em comparação com art. 4º, § 2º, do PIDCP (Decreto nº 592/1992); Opiniões Consultivas OC-8/87 e OC-9/87 da Corte IDH.",
+      "resolutionStrategy": "1. Memorize os 'exclusivos' da CADH que NÃO constam como inderrogáveis no PIDCP: Família, Nome, Criança, Nacionalidade, Direitos Políticos + Garantias Judiciais indispensáveis. 2. Elimine expressão, reunião, circulação e propriedade.",
+      "trapAnalysis": "Armadilha de alto nível: colocar 'direitos políticos' como se fossem suspensíveis (quando na verdade são inderrogáveis na CADH!) ou colocar 'liberdade de reunião e circulação' como inderrogáveis.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o direito de propriedade privada, a liberdade de reunião pacífica e o direito de greve.",
+          "distractorAnalysis": "Errada. Propriedade privada (art. 21) e reunião (art. 15) não integram o rol inderrogável do art. 27, § 2º, da CADH."
+        },
+        {
+          "letter": "B",
+          "text": "os direitos políticos, o direito à nacionalidade, os direitos da criança, a proteção da família, o direito ao nome e as garantias judiciais indispensáveis para a proteção desses direitos.",
+          "distractorAnalysis": "Correta. Lista exatamente os direitos e garantias que ampliam o núcleo inderrogável da CADH em relação ao PIDCP."
+        },
+        {
+          "letter": "C",
+          "text": "a liberdade de circulação entre Estados e a liberdade de pensamento e expressão sem qualquer limite.",
+          "distractorAnalysis": "Errada. Circulação (art. 22) e expressão (art. 13) não constam no art. 27, § 2º, podendo sofrer restrições temporárias proporcionais em guerra ou emergência."
+        },
+        {
+          "letter": "D",
+          "text": "apenas os direitos à vida e à proibição da tortura, sendo o rol da CADH mais restrito que o do PIDCP.",
+          "distractorAnalysis": "Errada. O rol da CADH é significativamente mais amplo do que o do PIDCP, abrangendo onze artigos expressos e as garantias judiciais indispensáveis."
+        },
+        {
+          "letter": "E",
+          "text": "a proibição da prisão por dívida alimentar e o direito ao asilo político irrestrito.",
+          "distractorAnalysis": "Errada. A prisão por dívida alimentar é exceção permitida (não proibida), e o asilo político (art. 22, § 7º) não integra o rol inderrogável do art. 27, § 2º."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 27, § 2º, da CADH inclui expressamente família, nome, criança, nacionalidade, direitos políticos e garantias judiciais indispensáveis além dos direitos já previstos no PIDCP."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-045",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 45,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em um Estado federativo como o Brasil, imagine que agentes policiais estaduais pratiquem grave violação à Convenção Americana sobre Direitos Humanos (CADH) durante operação de segurança pública. Diante do disposto na cláusula federal do art. 28 da CADH, a responsabilidade internacional recai:",
+      "objectiveExplanation": "Pelo art. 28 da CADH (cláusula federal), o governo nacional deve cumprir todas as disposições da Convenção relacionadas com as matérias sobre as quais exerce jurisdição e tomar as medidas pertinentes para que as unidades federativas cumpram o tratado — respondendo internacionalmente pela República como um todo.",
+      "deepExplanation": "No plano internacional, apenas o Estado soberano (República Federativa do Brasil) possui personalidade jurídica internacional plena. Assim, mesmo que a violação decorra de atuação da Polícia Militar de um Estado-membro, o Estado brasileiro não pode alegar sua organização federativa ou autonomia estadual para esquivar-se da responsabilidade perante a Comissão ou a Corte Interamericana de Direitos Humanos. O art. 28 estabelece esse dever de cumprimento uniforme em toda a Federação.",
+      "legalFoundation": "Art. 28 da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992); art. 27 da Convenção de Viena sobre o Direito dos Tratados (Decreto nº 7.030/2009).",
+      "resolutionStrategy": "1. Lembre da regra básica do Direito Internacional: Estados federados (Bahia, São Paulo, etc.) não respondem diretamente perante a Corte IDH — quem responde é a União/República Federativa do Brasil. 2. Elimine alternativas que isentem o Brasil ou responsabilizem apenas o governador.",
+      "trapAnalysis": "A banca explora o erro de imaginar que a autonomia administrativa das polícias estaduais transfere a legitimidade passiva internacional para o Estado-membro ou isenta a União.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "exclusivamente sobre o Estado-membro federado, que deverá ser citado diretamente como réu perante a Corte Interamericana de Direitos Humanos.",
+          "distractorAnalysis": "Errada. Unidades federativas internas não possuem legitimidade passiva autônoma perante a Corte IDH; apenas o Estado soberano parte do tratado responde."
+        },
+        {
+          "letter": "B",
+          "text": "unicamente sobre o policial infrator na esfera criminal internacional, ficando o Estado brasileiro isento por tratar-se de ente federativo autônomo.",
+          "distractorAnalysis": "Errada. A Corte IDH não julga indivíduos criminalmente, mas sim a responsabilidade internacional do Estado soberano."
+        },
+        {
+          "letter": "C",
+          "text": "sobre o governo nacional do Estado-parte, que não pode invocar a autonomia federativa para eximir-se do cumprimento da Convenção em todo o território.",
+          "distractorAnalysis": "Correta. Expressa exatamente a lógica da cláusula federal (art. 28 da CADH) e da unidade da responsabilidade internacional do Estado."
+        },
+        {
+          "letter": "D",
+          "text": "apenas se o governador do Estado-membro tiver assinado um termo próprio de adesão ao Pacto de San José da Costa Rica.",
+          "distractorAnalysis": "Errada. Apenas o Estado soberano ratifica tratados internacionais; seus efeitos vinculam automaticamente todas as unidades federativas."
+        },
+        {
+          "letter": "E",
+          "text": "somente sobre o Conselho Nacional de Justiça, órgão responsável pelas polícias militares no sistema interamericano.",
+          "distractorAnalysis": "Errada. O CNJ não controla as polícias militares nem substitui o Estado brasileiro perante os órgãos interamericanos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conforme a cláusula federal do art. 28 da CADH, o Estado soberano responde internacionalmente pelas violações cometidas por quaisquer entes federativos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-046",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 46,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a Comissão Interamericana de Direitos Humanos (CIDH), órgão do sistema interamericano previsto na Convenção Americana (arts. 34 a 51), sua composição e os requisitos de admissibilidade das petições individuais, assinale a alternativa correta:",
+      "objectiveExplanation": "A CIDH compõe-se de 7 membros (eleitos pela Assembleia Geral da OEA), pode receber petições de qualquer pessoa, grupo de pessoas ou ONG legalmente reconhecida (art. 44) e exige, em regra, o esgotamento prévio dos recursos internos e o prazo de 6 meses a partir da notificação da decisão definitiva (art. 46).",
+      "deepExplanation": "A arquitetura do sistema interamericano possui dois órgãos: a **Comissão (CIDH)**, sediada em Washington D.C. (órgão quase judicial/administrativo da OEA e da CADH, 7 membros, mandato de 4 anos), e a **Corte (Corte IDH)**, sediada em San José da Costa Rica (órgão judicial, 7 juízes, mandato de 6 anos). Qualquer pessoa, grupo ou entidade não governamental legalmente reconhecida pode peticionar diretamente à CIDH (art. 44). Entre os requisitos de admissibilidade (art. 46), destacam-se o prévio esgotamento dos recursos da jurisdição interna (salvo exceções como demora injustificada ou inexistência de devido processo) e a apresentação no prazo de **6 meses** a contar da data em que o presumido prejudicado foi notificado da decisão definitiva.",
+      "legalFoundation": "Arts. 34, 36, 44 e 46 da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992).",
+      "resolutionStrategy": "1. Memorize os dados-chave da CIDH: 7 membros, sede em Washington, recebe petições de pessoa/grupo/ONG, exige esgotamento interno e prazo de 6 meses. 2. Não confunda com a Corte IDH (não recebe petição direta do indivíduo).",
+      "trapAnalysis": "A banca costuma trocar o prazo de admissibilidade (6 meses por 1 ano ou 90 dias), restringir petições apenas a Estados ou confundir a sede da CIDH (Washington) com a da Corte (San José).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "composta por 7 membros, pode receber petições de qualquer pessoa, grupo de pessoas ou entidade não governamental legalmente reconhecida, exigindo-se, em regra, o esgotamento prévio dos recursos internos e o prazo de 6 meses da notificação da decisão definitiva.",
+          "distractorAnalysis": "Correta. Reúne com rigor os elementos estruturais previstos nos arts. 34, 44 e 46 da CADH."
+        },
+        {
+          "letter": "B",
+          "text": "integrada por 18 juízes vitalícios, recebe exclusivamente queixas formuladas por Estados-partes, sendo vedado o peticionamento individual ou de ONGs.",
+          "distractorAnalysis": "Errada. Confunde o número com o do Comitê do PIDCP e ignora o art. 44 da CADH, que assegura ampla legitimidade a pessoas, grupos e ONGs."
+        },
+        {
+          "letter": "C",
+          "text": "o prazo para apresentação da petição após a notificação da decisão interna definitiva é de 2 anos, improrrogáveis em qualquer hipótese.",
+          "distractorAnalysis": "Errada. O art. 46, § 1º, 'b', fixa expressamente o prazo de 6 meses (e não 2 anos)."
+        },
+        {
+          "letter": "D",
+          "text": "o requisito de esgotamento prévio dos recursos internos é absoluto, não admitindo exceção nem mesmo em caso de demora injustificada da Justiça nacional.",
+          "distractorAnalysis": "Errada. O art. 46, § 2º, excepciona expressamente o esgotamento em caso de inexistência de devido processo, impedimento de acesso ou demora injustificada."
+        },
+        {
+          "letter": "E",
+          "text": "a CIDH profere sentenças judiciais definitivas e inapeláveis que condenam o Estado ao pagamento de indenização pecuniária diretamente executável.",
+          "distractorAnalysis": "Errada. Quem profere sentenças judiciais definitivas e inapeláveis é a Corte Interamericana (art. 67), não a Comissão (que emite relatórios e recomendações)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Nos termos dos arts. 34, 44 e 46 da CADH, a CIDH tem 7 membros, recebe petições de pessoas/grupos/ONGs e exige, em regra, esgotamento interno e prazo de 6 meses."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-047",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 47,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca da Corte Interamericana de Direitos Humanos (Corte IDH), cuja jurisdição contenciosa foi reconhecida pelo Brasil em 1998 (Decreto Legislativo nº 89/1998 e Decreto nº 4.463/2002), assinale a alternativa correta:",
+      "objectiveExplanation": "Apenas os Estados-partes e a Comissão Interamericana (CIDH) têm direito de submeter um caso à decisão da Corte IDH (art. 61); sua sentença é definitiva e inapelável, cabendo pedido de interpretação em até 90 dias da notificação (art. 67).",
+      "deepExplanation": "Pontos decisivos sobre a Corte IDH em concursos policiais: (1) Compõe-se de 7 juízes nacionais dos Estados membros da OEA (eleitos por 6 anos, permitida uma reeleição); (2) Exerce função contenciosa (julga violações da CADH por Estados que aceitaram sua jurisdição) e função consultiva (interpreta a CADH e outros tratados a pedido de Estados membros da OEA ou órgãos previstos); (3) **O indivíduo NÃO tem acesso direto (jus standi) para submeter caso à Corte** — somente os Estados-partes e a CIDH podem fazê-lo (art. 61); (4) As sentenças são definitivas e inapeláveis, cabendo apenas pedido de interpretação no prazo de **90 dias** a contar da notificação (art. 67); (5) A parte indenizatória pode ser executada internamente pelo processo interno vigente para execução de sentenças contra o Estado (art. 68, § 2º).",
+      "legalFoundation": "Arts. 52, 61, 64, 67 e 68 da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992); Decreto nº 4.463/2002.",
+      "resolutionStrategy": "1. Regra de ouro: indivíduo peticiona à CIDH, NÃO diretamente à Corte IDH! 2. Sentença da Corte = definitiva e inapelável (recurso de apelação NÃO existe; apenas pedido de interpretação em 90 dias). 3. Rejeite afirmação de que a Corte só julga se o STF autorizar.",
+      "trapAnalysis": "A banca explora o erro mais comum: afirmar que qualquer cidadão pode propor ação diretamente perante a Corte IDH ou que cabe recurso de apelação ao Tribunal Penal Internacional.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "qualquer indivíduo vítima de violação policial pode ajuizar ação diretamente na Corte IDH, dispensada qualquer atuação prévia da Comissão Interamericana.",
+          "distractorAnalysis": "Errada. Pelo art. 61, § 1º, da CADH, somente os Estados-partes e a Comissão têm direito de submeter um caso à decisão da Corte IDH."
+        },
+        {
+          "letter": "B",
+          "text": "a sentença condenatória da Corte IDH é passível de apelação perante a Assembleia Geral da ONU no prazo de 30 dias.",
+          "distractorAnalysis": "Errada. Pelo art. 67, a sentença da Corte é definitiva e inapelável; admite-se apenas pedido de interpretação em até 90 dias."
+        },
+        {
+          "letter": "C",
+          "text": "a Corte IDH possui exclusivamente função contenciosa, não dispondo de competência consultiva para interpretar tratados de direitos humanos.",
+          "distractorAnalysis": "Errada. O art. 64 atribui expressamente à Corte função consultiva para interpretar a Convenção ou outros tratados concernentes à proteção dos direitos humanos nos Estados americanos."
+        },
+        {
+          "letter": "D",
+          "text": "somente os Estados-partes e a Comissão Interamericana podem submeter um caso à decisão da Corte, sendo sua sentença definitiva e inapelável, cabendo pedido de interpretação no prazo de 90 dias.",
+          "distractorAnalysis": "Correta. Expressa com total fidelidade os arts. 61, § 1º, e 67 da Convenção Americana sobre Direitos Humanos."
+        },
+        {
+          "letter": "E",
+          "text": "a execução da parte indenizatória das sentenças da Corte exige homologação prévia pelo Superior Tribunal de Justiça por se tratar de sentença estrangeira.",
+          "distractorAnalysis": "Errada. Por ser sentença internacional (emanada de tribunal cuja jurisdição o Brasil reconheceu), dispensa homologação do STJ (art. 68, § 2º, da CADH)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Conforme os arts. 61, § 1º, e 67 da CADH, apenas Estados-partes e CIDH submetem casos à Corte IDH, cujas sentenças são definitivas e inapeláveis (cabendo interpretação em 90 dias)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-048",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 48,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A jurisprudência contenciosa da Corte Interamericana de Direitos Humanos (Corte IDH) já condenou o Estado brasileiro em casos emblemáticos com impacto direto sobre a atuação policial e a justiça criminal. Assinale a alternativa que relaciona corretamente o caso julgado à sua tese jurídica central:",
+      "objectiveExplanation": "No caso Favela Nova Brasília vs. Brasil (2017), a Corte IDH condenou o Brasil pela falha em investigar com independência e imparcialidade mortes e atos de violência sexual ocorridos em incursões policiais, vedando que a investigação de mortes causadas pela polícia fique a cargo de órgão policial diretamente envolvido ou vinculado sem independência.",
+      "deepExplanation": "Três casos fundamentais do Brasil na Corte IDH costumam cair em provas policiais: (1) **Ximenes Lopes vs. Brasil (2006)**: primeira condenação do Brasil na Corte IDH; tratou de morte em clínica psiquiátrica privada conveniada ao SUS (dever estatal de fiscalização e proteção à vida/integridade de pessoas com deficiência mental); (2) **Gomes Lund e outros vs. Brasil (2010 — Guerrilha do Araguaia)**: declarou incompatível com a CADH a interpretação da Lei de Anistia para impedir investigação e punição de graves violações de direitos humanos (desaparecimento forçado); (3) **Favela Nova Brasília vs. Brasil (2017)**: fixou diretrizes rígidas para investigação independente e imparcial de mortes e violências sexuais decorrentes de operações policiais, exigindo também a abolição da expressão 'auto de resistência' em registros oficiais.",
+      "legalFoundation": "Corte IDH: Caso Ximenes Lopes vs. Brasil (2006), Caso Gomes Lund vs. Brasil (2010) e Caso Favela Nova Brasília vs. Brasil (2017); arts. 4º, 5º, 8º e 25 da CADH.",
+      "resolutionStrategy": "1. Associe cada caso ao seu tema central: Ximenes Lopes = primeira condenação/clínica psiquiátrica; Gomes Lund = Guerrilha do Araguaia/Lei de Anistia; Favela Nova Brasília = operações policiais/investigação independente. 2. Elimine trocas entre esses casos.",
+      "trapAnalysis": "A banca frequentemente embaralha os fatos dos casos — atribuindo a primeira condenação do Brasil a Favela Nova Brasília ou dizendo que Gomes Lund tratou de violência obstétrica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ximenes Lopes vs. Brasil: tratou exclusivamente da demarcação de terras indígenas na região amazônica e não resultou em condenação do país.",
+          "distractorAnalysis": "Errada. Ximenes Lopes foi a primeira condenação do Brasil na Corte IDH e tratou de morte e maus-tratos em clínica psiquiátrica conveniada ao SUS."
+        },
+        {
+          "letter": "B",
+          "text": "Gomes Lund vs. Brasil (Guerrilha do Araguaia): validou integralmente o uso da Lei de Anistia para arquivar investigações sobre desaparecimentos forçados.",
+          "distractorAnalysis": "Errada. A Corte IDH decidiu exatamente o oposto, considerando a interpretação da Lei de Anistia incompatível com a CADH no tocante a graves violações."
+        },
+        {
+          "letter": "C",
+          "text": "Favela Nova Brasília vs. Brasil: decidiu que a investigação de mortes causadas por agentes de segurança pode ser conduzida exclusivamente pelo mesmo comando envolvido na operação.",
+          "distractorAnalysis": "Errada. A Corte determinou investigação independente, imparcial e por órgão separado dos envolvidos no fato."
+        },
+        {
+          "letter": "D",
+          "text": "Ximenes Lopes vs. Brasil: isentou o Estado brasileiro de qualquer responsabilidade por se tratar de violação praticada em clínica privada.",
+          "distractorAnalysis": "Errada. A Corte condenou o Brasil justamente pelo dever estatal de regulamentar, fiscalizar e proteger a saúde e integridade de pessoas atendidas em instituição privada conveniada ao sistema público."
+        },
+        {
+          "letter": "E",
+          "text": "Favela Nova Brasília vs. Brasil: condenou o Estado pela ausência de investigação independente e imparcial sobre mortes e violência sexual em operações policiais, determinando mecanismos autônomos de apuração.",
+          "distractorAnalysis": "Correta. Sintetiza fielmente a condenação imposta ao Brasil em 2017 e seus desdobramentos diretos para o controle da atividade policial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "No caso Favela Nova Brasília vs. Brasil (2017), a Corte IDH condenou o país pela falha na investigação independente e imparcial de mortes e violência sexual em incursões policiais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-049",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 49,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 1º da Convenção da ONU contra a Tortura e Outros Tratamentos ou Penas Cruéis, Desumanos ou Degradantes (1984 — Decreto nº 40/1991), para que um ato seja qualificado como tortura no plano do tratado internacional, exige-se:",
+      "objectiveExplanation": "O art. 1º da Convenção da ONU define tortura como qualquer ato pelo qual dores ou sofrimentos agudos (físicos ou mentais) são infligidos intencionalmente com finalidade específica (informação/confissão, castigo, intimidação/coação ou discriminação), por um funcionário público ou outra pessoa no exercício de funções públicas, ou por sua instigação ou com seu consentimento ou aquiescência.",
+      "deepExplanation": "Diferentemente da Lei nº 9.455/1997 (que tipifica a tortura brasileira em regra como crime comum), a Convenção da ONU de 1984 exige **vínculo com o poder público** (crime próprio): a dor ou sofrimento agudo deve ser infligido intencionalmente por funcionário público, por pessoa no exercício de funções públicas, por sua instigação ou com seu consentimento ou aquiescência. Além disso, o próprio art. 1º exclui expressamente as dores ou sofrimentos que sejam consequência unicamente de sanções legítimas, ou que sejam inerentes a tais sanções ou delas decorram.",
+      "legalFoundation": "Art. 1º, § 1º, da Convenção contra a Tortura e Outros Tratamentos ou Penas Cruéis, Desumanos ou Degradantes (Decreto nº 40/1991).",
+      "resolutionStrategy": "1. Memorize os 4 requisitos do art. 1º da Convenção da ONU: (a) dor/sofrimento agudo físico ou mental; (b) intencionalidade (dolo); (c) finalidade específica (informação, confissão, castigo, intimidação, discriminação); (d) vínculo com agente público (direto, instigação, consentimento ou aquiescência). 2. Confira a exclusão de sanções legítimas.",
+      "trapAnalysis": "Armadilha recorrente: dizer que a Convenção da ONU considera tortura culposa ou que dispensa qualquer vínculo direto ou indireto com funcionário público.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "sofrimento físico ou mental ainda que causado culposamente por particular, sem qualquer participação ou ciência de agente público.",
+          "distractorAnalysis": "Errada. A Convenção exige ato intencional (doloso) e vínculo com funcionário público ou pessoa no exercício de funções públicas (inclusive por instigação, consentimento ou aquiescência)."
+        },
+        {
+          "letter": "B",
+          "text": "ato intencional que inflija dores ou sofrimentos agudos (físicos ou mentais) com finalidade específica, praticado por funcionário público, pessoa em função pública, ou por sua instigação, consentimento ou aquiescência, excluídas sanções legítimas.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão os elementos essenciais do conceito internacional de tortura previsto no art. 1º, § 1º, da Convenção da ONU."
+        },
+        {
+          "letter": "C",
+          "text": "exclusivamente sofrimento físico grave, ficando o sofrimento psicológico ou mental fora da definição adotada pelo art. 1º da Convenção.",
+          "distractorAnalysis": "Errada. O art. 1º abrange expressamente tanto dores ou sofrimentos físicos quanto mentais."
+        },
+        {
+          "letter": "D",
+          "text": "qualquer restrição de liberdade decorrente de sentença penal condenatória transitada em julgado, por gerar desconforto inerente à sanção.",
+          "distractorAnalysis": "Errada. O art. 1º exclui expressamente as dores ou sofrimentos consequentes unicamente de sanções legítimas ou a elas inerentes."
+        },
+        {
+          "letter": "E",
+          "text": "prática que vise exclusivamente à obtenção de confissão criminal, não abarcando atos de intimidação, coação ou discriminação.",
+          "distractorAnalysis": "Errada. O art. 1º contempla também castigo, intimidação, coação e qualquer motivo baseado em discriminação de qualquer natureza."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 1º, § 1º, da Convenção da ONU exige dolo, dor/sofrimento agudo físico ou mental, finalidade específica e vínculo com agente público, excluindo sanções legítimas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-050",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 50,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em conformidade com os artigos 2º e 3º da Convenção da ONU contra a Tortura (Decreto nº 40/1991), que consagram respectivamente a proibição absoluta da tortura e o princípio do non-refoulement (não devolução), é correto afirmar que:",
+      "objectiveExplanation": "O art. 2º proíbe invocar estado de guerra, ameaça de guerra, instabilidade política interna, emergência pública ou ordem de funcionário superior ou autoridade pública como justificativa para a tortura; e o art. 3º veda expulsar, devolver ou extraditar pessoa para outro Estado onde haja motivos substanciais para crer que corra perigo de ser submetida a tortura.",
+      "deepExplanation": "A Convenção da ONU fecha qualquer brecha jurídica para legitimar a tortura: (1) **art. 2º, § 2º** — nenhuma circunstância excepcional (guerra, ameaça de guerra, instabilidade política interna ou qualquer outra emergência pública) pode justificar a tortura; (2) **art. 2º, § 3º** — a ordem de um funcionário superior ou de uma autoridade pública **não** poderá invocar-se como justificativa para a tortura; (3) **art. 3º** — proíbe-se a expulsão, devolução ou extradição (non-refoulement) para Estado onde haja razões substanciais para acreditar que a pessoa corre perigo de tortura, devendo as autoridades considerar inclusive um quadro consistente de violações graves, flagrantes ou maciças de direitos humanos no Estado de destino.",
+      "legalFoundation": "Arts. 2º (§§ 2º e 3º) e 3º (§§ 1º e 2º) da Convenção da ONU contra a Tortura (Decreto nº 40/1991).",
+      "resolutionStrategy": "1. Lembre que a vedação à tortura é absoluta: nem guerra, nem terrorismo, nem ordem de superior hierárquico justificam. 2. No art. 3º, confirme que a vedação abrange expulsão, devolução E extradição.",
+      "trapAnalysis": "Bancas policiais testam com frequência a 'obediência hierárquica' como excludente de responsabilidade na tortura — expressamente proibida pelo art. 2º, § 3º.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a ordem escrita de superior hierárquico militar constitui justificativa legítima para afastar o caráter ilícito da tortura em operações especiais.",
+          "distractorAnalysis": "Errada. O art. 2º, § 3º, determina categoricamente que a ordem de funcionário superior ou autoridade pública nunca justifica a tortura."
+        },
+        {
+          "letter": "B",
+          "text": "em caso de guerra declarada ou grave ameaça terrorista, admite-se a relativização proporcional da proibição de tortura pelo Estado-parte.",
+          "distractorAnalysis": "Errada. O art. 2º, § 2º, proíbe invocar estado de guerra ou qualquer outra emergência pública como justificativa para a tortura."
+        },
+        {
+          "letter": "C",
+          "text": "nem circunstâncias excepcionais nem ordem de autoridade superior justificam a tortura, e nenhum Estado pode expulsar, devolver ou extraditar pessoa para país onde haja motivos substanciais de risco de tortura.",
+          "distractorAnalysis": "Correta. Sintetiza com exatidão as vedações absolutas dos arts. 2º (§§ 2º e 3º) e 3º (§ 1º) da Convenção da ONU contra a Tortura."
+        },
+        {
+          "letter": "D",
+          "text": "o art. 3º proíbe apenas a expulsão de refugiados, mas não impede a extradição de criminosos comuns para países que pratiquem tortura sistemática.",
+          "distractorAnalysis": "Errada. O art. 3º abrange expressamente expulsão, devolução (refoulement) e extradição."
+        },
+        {
+          "letter": "E",
+          "text": "para aferir o risco de tortura no Estado de destino, é vedado considerar a existência de violações flagrantes ou maciças de direitos humanos naquele país.",
+          "distractorAnalysis": "Errada. O art. 3º, § 2º, determina expressamente que as autoridades devem levar em conta todas as considerações pertinentes, inclusive um quadro consistente de violações graves, flagrantes ou maciças."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Os arts. 2º e 3º da Convenção contra a Tortura vedam qualquer justificativa (inclusive ordem superior ou guerra) e proíbem expulsar, devolver ou extraditar pessoa diante de risco substancial de tortura."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-051",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 51,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a inadmissibilidade probatória de declarações obtidas mediante tortura, o art. 15 da Convenção da ONU contra a Tortura (Decreto nº 40/1991) estabelece regra expressa com UMA única exceção. Segundo esse artigo, qualquer declaração que se demonstre ter sido obtida como resultado de tortura NÃO poderá ser invocada como prova em nenhum processo, SALVO:",
+      "objectiveExplanation": "O art. 15 da Convenção da ONU proíbe usar declaração obtida mediante tortura como prova em qualquer processo, salvo contra uma pessoa acusada de tortura, como prova de que a declaração foi prestada.",
+      "deepExplanation": "A lógica do art. 15 é cristalina e muito cobrada pela FCC: impede-se que o Estado se beneficie da tortura para condenar a vítima ou terceiros. A única exceção admitida é usar a própria declaração **contra o acusado do crime de tortura**, unicamente para provar que tal declaração foi efetivamente prestada sob tortura — reforçando assim a responsabilização do torturador.",
+      "legalFoundation": "Art. 15 da Convenção da ONU contra a Tortura e Outros Tratamentos ou Penas Cruéis, Desumanos ou Degradantes (Decreto nº 40/1991); art. 5º, LVI, da CF/88.",
+      "resolutionStrategy": "1. Memorize a exceção cirúrgica do art. 15: a prova ilícita da tortura só entra em juízo CONTRA o torturador, para demonstrar que a declaração foi prestada. 2. Elimine uso contra a vítima, corréus ou em processos administrativos comuns.",
+      "trapAnalysis": "A banca costuma trocar 'contra a pessoa acusada de tortura' por 'em processos envolvendo crimes hediondos/terrorismo' ou dizer que a exceção serve para condenar o próprio torturado por outro crime.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "contra uma pessoa acusada de tortura, como prova de que a declaração foi prestada.",
+          "distractorAnalysis": "Correta. Reproduz literalmente a única exceção prevista no art. 15 da Convenção da ONU contra a Tortura."
+        },
+        {
+          "letter": "B",
+          "text": "em processos criminais por terrorismo ou tráfico internacional, desde que confirmada pela autoridade policial.",
+          "distractorAnalysis": "Errada. A proibição do art. 15 não admite flexibilização em razão da gravidade do delito imputado à vítima."
+        },
+        {
+          "letter": "C",
+          "text": "em processos civis ou administrativos disciplinares, por se aplicar a restrição exclusivamente ao processo penal.",
+          "distractorAnalysis": "Errada. O art. 15 determina expressamente que a declaração não pode ser invocada como prova 'em nenhum processo'."
+        },
+        {
+          "letter": "D",
+          "text": "contra terceiros corréus mencionados no depoimento, ainda que inadmissível contra a própria vítima torturada.",
+          "distractorAnalysis": "Errada. A declaração obtida por tortura é inadmissível inclusive contra terceiros — só serve contra o acusado de tortura."
+        },
+        {
+          "letter": "E",
+          "text": "quando a confissão obtida sob tortura conduzir à descoberta de provas materiais de alta periculosidade, convalidando-se o ato.",
+          "distractorAnalysis": "Errada. O art. 15 não convalida a declaração ilícita pela descoberta posterior de provas materiais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 15 da Convenção contra a Tortura excepciona exclusivamente o uso da declaração contra pessoa acusada de tortura, como prova de que a declaração foi prestada."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-052",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 52,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao comparar a definição de tortura da Convenção da ONU contra a Tortura (1984 — Decreto nº 40/1991) com a tipificação penal adotada no Brasil pela Lei nº 9.455/1997, verifica-se relevante diferença quanto ao sujeito ativo do crime. Assinale a alternativa correta:",
+      "objectiveExplanation": "Enquanto a Convenção da ONU exige vínculo com funcionário público (crime próprio), a Lei nº 9.455/1997 tipifica as modalidades do art. 1º, I (tortura-prova, tortura-crime e tortura discriminatória), como crimes comuns, podendo ser praticadas por qualquer pessoa — sendo a qualidade de agente público causa de aumento de pena (§ 4º, I).",
+      "deepExplanation": "O legislador brasileiro optou por uma tutela mais ampla do que o piso mínimo exigido pela Convenção da ONU: (1) na **Convenção da ONU (art. 1º)**, só há tortura quando praticada por agente público, ou por sua instigação, consentimento ou aquiescência; (2) na **Lei nº 9.455/1997**, as modalidades do **art. 1º, I** (prova/informação, prática de crime, discriminação racial ou religiosa) são **crimes comuns** — qualquer cidadão pode ser sujeito ativo (e se for agente público, incide a majorante de 1/6 a 1/3 do § 4º, I). Por outro lado, são **crimes próprios** na Lei 9.455/1997: a tortura-castigo (art. 1º, II — exige guarda, poder ou autoridade), a tortura de pessoa presa/medida de segurança (art. 1º, § 1º — própria quanto ao sujeito passivo) e a tortura-omissão (art. 1º, § 2º — exige dever de evitar ou apurar).",
+      "legalFoundation": "Art. 1º da Convenção da ONU contra a Tortura (Decreto nº 40/1991) e art. 1º, I, II, §§ 1º, 2º e 4º, I, da Lei nº 9.455/1997.",
+      "resolutionStrategy": "1. Contraste: Convenção ONU = vínculo público obrigatório (sempre própria). 2. Lei 9.455/97 = regra geral é crime comum no art. 1º, I (agente público vira causa de aumento de 1/6 a 1/3); exceções próprias são art. 1º, II (guarda/poder/autoridade) e § 2º (dever de evitar/apurar).",
+      "trapAnalysis": "A banca costuma afirmar que a Lei nº 9.455/1997 só alcança policiais e agentes penitenciários (erro clássico ao transpor cegamente o art. 1º da Convenção da ONU).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ambos os diplomas exigem exclusivamente que o sujeito ativo seja policial militar ou civil no exercício regular da função.",
+          "distractorAnalysis": "Errada. Nem a Convenção restringe o conceito a policiais, nem a Lei nº 9.455/1997 exige condição de agente público para o art. 1º, I."
+        },
+        {
+          "letter": "B",
+          "text": "a Lei nº 9.455/1997 é mais restritiva que a Convenção da ONU, exigindo sempre ordem expressa de autoridade estatal para configurar tortura.",
+          "distractorAnalysis": "Errada. A Lei nº 9.455/1997 é mais ampla (protetiva) que a Convenção, pois pune inclusive particulares no art. 1º, I e II."
+        },
+        {
+          "letter": "C",
+          "text": "na Lei nº 9.455/1997, a condição de agente público é elementar obrigatória em todas as modalidades do art. 1º, sob pena de atipicidade.",
+          "distractorAnalysis": "Errada. No art. 1º, I, a condição de agente público não é elementar, mas sim causa de aumento de pena de 1/6 a 1/3 (§ 4º, I)."
+        },
+        {
+          "letter": "D",
+          "text": "enquanto a Convenção da ONU exige vínculo com funcionário público ou pessoa em função pública, a Lei nº 9.455/1997 admite que qualquer pessoa pratique as modalidades do art. 1º, I (crime comum), funcionando a condição de agente público como causa de aumento de pena.",
+          "distractorAnalysis": "Correta. Estabelece exatamente a distinção clássica entre o tratado internacional e a lei penal brasileira vigente."
+        },
+        {
+          "letter": "E",
+          "text": "a tortura-castigo (art. 1º, II) e a tortura-omissão (§ 2º) também são crimes comuns, podendo ser praticadas por qualquer transeunte sem vínculo jurídico com a vítima.",
+          "distractorAnalysis": "Errada. A tortura-castigo exige guarda, poder ou autoridade (crime próprio), e a tortura-omissão exige o dever de evitar ou apurar as condutas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A Convenção da ONU exige vínculo com agente público, ao passo que a Lei nº 9.455/1997 tipifica o art. 1º, I, como crime comum, com majorante de 1/6 a 1/3 se cometido por agente público (§ 4º, I)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-053",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 53,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Dois particulares, inconformados com o furto de uma motocicleta, capturam o suspeito, amarram-no em um galpão e aplicam-lhe descargas elétricas e ameaças graves com o objetivo específico de fazê-lo confessar onde escondeu o veículo, causando-lhe intenso sofrimento físico e mental. Segundo a Lei nº 9.455/1997, a conduta dos particulares configura:",
+      "objectiveExplanation": "A conduta tipifica o crime de tortura-prova (art. 1º, I, 'a', da Lei nº 9.455/1997), pois houve constrangimento mediante violência ou grave ameaça, causando sofrimento físico ou mental, com o fim de obter informação, declaração ou confissão da vítima.",
+      "deepExplanation": "A tortura prevista no art. 1º, I, da Lei nº 9.455/1997 exige: (1) constranger alguém com emprego de violência ou grave ameaça; (2) causando-lhe sofrimento físico ou mental; (3) com uma das três finalidades específicas (dolo específico): **'a' — obter informação, declaração ou confissão da vítima ou de terceira pessoa (tortura-prova)**; **'b' — provocar ação ou omissão de natureza criminosa (tortura-crime)**; **'c' — em razão de discriminação racial ou religiosa (tortura discriminatória)**. Atenção: discriminação de orientação sexual ou política, por si só, não está no texto literal do art. 1º, I, 'c' (embora possa gerar outro tipo penal).",
+      "legalFoundation": "Art. 1º, I, alínea 'a', da Lei nº 9.455/1997.",
+      "resolutionStrategy": "1. Verifique o meio: violência/grave ameaça. 2. Verifique o resultado: sofrimento físico ou mental. 3. Verifique a finalidade: obter confissão sobre o paradeiro da moto -> tortura-prova (art. 1º, I, 'a'). 4. Lembre que é crime comum: particulares respondem normalmente!",
+      "trapAnalysis": "Armadilha clássica: desclassificar a conduta para lesão corporal ou cárcere privado apenas porque os autores não eram policiais ou agentes estatais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "exclusivamente lesão corporal leve e ameaça, porque a Lei nº 9.455/1997 não alcança particulares sem função pública.",
+          "distractorAnalysis": "Errada. O art. 1º, I, 'a', da Lei nº 9.455/1997 é crime comum e alcança plenamente particulares."
+        },
+        {
+          "letter": "B",
+          "text": "tortura-castigo (art. 1º, II), porque os particulares detinham temporariamente a guarda física da vítima no galpão.",
+          "distractorAnalysis": "Errada. A tortura-castigo exige relação prévia e legítima/jurídica de guarda, poder ou autoridade (como pais, professores, tutores ou agentes penitenciários), além do dolo específico de aplicar castigo pessoal."
+        },
+        {
+          "letter": "C",
+          "text": "tortura-crime (art. 1º, I, 'b'), uma vez que os autores visavam forçar a vítima a praticar novo furto.",
+          "distractorAnalysis": "Errada. O objetivo descrito não foi obrigar a vítima a cometer um crime, mas sim obter informação/confissão sobre onde escondeu o veículo."
+        },
+        {
+          "letter": "D",
+          "text": "crime de abuso de autoridade (Lei nº 13.869/2019), com aumento de pena pela prática em concurso de pessoas.",
+          "distractorAnalysis": "Errada. Abuso de autoridade é crime próprio de agente público, não se aplicando a particulares agindo sem vínculo estatal."
+        },
+        {
+          "letter": "E",
+          "text": "tortura-prova (art. 1º, I, 'a'), punível com reclusão de dois a oito anos, pois houve violência e grave ameaça causando sofrimento físico e mental para obter confissão ou informação.",
+          "distractorAnalysis": "Correta. Enquadra perfeitamente todos os elementos objetivos, subjetivos e a pena cominada no art. 1º, I, 'a', da Lei nº 9.455/1997."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Particulares que submetem alguém a intenso sofrimento físico ou mental mediante violência/ameaça para obter confissão ou informação praticam tortura-prova (art. 1º, I, 'a', da Lei nº 9.455/1997)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-054",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 54,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 9.455/1997 também prevê em seu art. 1º, II, a chamada tortura-castigo, e no art. 1º, § 1º, a modalidade específica voltada à proteção de pessoas privadas de liberdade. Assinale a alternativa correta acerca dessas duas figuras típicas:",
+      "objectiveExplanation": "Na tortura-castigo (art. 1º, II), exige-se que o agente submeta alguém sob sua guarda, poder ou autoridade, com emprego de violência ou grave ameaça, a intenso sofrimento físico ou mental, como forma de aplicar castigo pessoal ou medida de caráter preventivo; no § 1º, pune-se na mesma pena quem submete pessoa presa ou sujeita a medida de segurança a sofrimento físico ou mental mediante ato não previsto em lei ou não resultante de medida legal.",
+      "deepExplanation": "Atenção aos detalhes literais que a FCC/IBFC mais cobra: (1) No **art. 1º, I**, o texto diz apenas 'sofrimento físico ou mental'; já no **art. 1º, II (tortura-castigo)**, o legislador acrescentou o adjetivo **'intenso'** ('intenso sofrimento físico ou mental') e exigiu o vínculo de guarda, poder ou autoridade, com a finalidade de castigo pessoal ou medida preventiva! (2) No **art. 1º, § 1º**, não se exige a expressão 'violência ou grave ameaça' nem finalidade específica — basta submeter pessoa presa ou sujeita a medida de segurança a sofrimento físico ou mental pela prática de ato não previsto em lei ou não resultante de medida legal. Ambas têm pena de reclusão, de 2 a 8 anos.",
+      "legalFoundation": "Art. 1º, inciso II e § 1º, da Lei nº 9.455/1997.",
+      "resolutionStrategy": "1. Procure os três diferenciais da tortura-castigo (II): guarda/poder/autoridade + 'intenso' sofrimento + castigo pessoal ou medida preventiva. 2. Confira no § 1º: vítima presa ou em medida de segurança + ato não previsto em lei.",
+      "trapAnalysis": "A banca costuma trocar o art. 1º, II (que exige 'intenso sofrimento' e 'medida de caráter preventivo') por crime culposo ou afirmar que o § 1º só incide após condenação definitiva.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a modalidade do art. 1º, § 1º, protege apenas presos com condenação definitiva transitada em julgado, excluindo presos provisórios ou internados em medida de segurança.",
+          "distractorAnalysis": "Errada. O § 1º tutela expressamente 'pessoa presa ou sujeita a medida de segurança', abrangendo presos provisórios e definitivos."
+        },
+        {
+          "letter": "B",
+          "text": "a tortura-castigo exige que a vítima esteja sob guarda, poder ou autoridade do agente e sofra intenso sofrimento físico ou mental como castigo pessoal ou medida preventiva; o § 1º incide quando se submete pessoa presa ou em medida de segurança a sofrimento por ato não previsto em lei ou não resultante de medida legal.",
+          "distractorAnalysis": "Correta. Reflete com precisão literal todos os elementos constitutivos do inciso II e do § 1º do art. 1º da Lei nº 9.455/1997."
+        },
+        {
+          "letter": "C",
+          "text": "a tortura-castigo admite a modalidade culposa quando os pais ou responsáveis excedem o poder familiar por negligência.",
+          "distractorAnalysis": "Errada. Nenhuma modalidade da Lei nº 9.455/1997 admite forma culposa; todas exigem dolo (excesso culposo pode caracterizar outro crime, como lesão ou maus-tratos se preenchidos os requisitos)."
+        },
+        {
+          "letter": "D",
+          "text": "o crime do art. 1º, § 1º, possui pena significativamente menor (detenção de 1 a 4 anos) que a prevista para a tortura-prova.",
+          "distractorAnalysis": "Errada. A pena de detenção de 1 a 4 anos aplica-se apenas à tortura-omissão (§ 2º). O § 1º comina 'a mesma pena' (reclusão de 2 a 8 anos)."
+        },
+        {
+          "letter": "E",
+          "text": "no art. 1º, § 1º, exige-se comprovação obrigatória de finalidade discriminatória racial ou religiosa para consumação do delito.",
+          "distractorAnalysis": "Errada. A finalidade discriminatória racial ou religiosa pertence ao art. 1º, I, 'c', e não ao § 1º."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 1º, II, exige guarda/poder/autoridade e intenso sofrimento como castigo ou medida preventiva; o § 1º protege pessoa presa ou em medida de segurança contra ato não previsto em lei."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-055",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 55,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um comandante de pelotão toma ciência de que subordinados seus torturaram um preso custodiado no interior da unidade policial na noite anterior e, embora tivesse o dever funcional de apurar o fato, decide propositalmente engavetar a ocorrência e nada fazer. À luz da Lei nº 9.455/1997, a conduta do comandante configura:",
+      "objectiveExplanation": "Aquele que se omite em face dessas condutas, quando tinha o dever de evitá-las ou de apurá-las, incorre na pena de detenção de 1 a 4 anos (tortura-omissão, art. 1º, § 2º, da Lei nº 9.455/1997).",
+      "deepExplanation": "O art. 1º, § 2º, da Lei nº 9.455/1997 pune duas omissões distintas: (a) omitir-se quem tinha o **dever de evitar** a tortura (ex.: policial que presencia colega torturando e não impede, podendo agir); e (b) omitir-se quem tinha o **dever de apurar** a tortura (ex.: superior hierárquico ou delegado que descobre o crime já ocorrido e deixa de adotar providências). Atenção à jurisprudência e à literalidade: a pena é mais branda (**detenção, de 1 a 4 anos**), diferente das demais modalidades (reclusão, de 2 a 8 anos). Segundo o STJ e doutrina majoritária, a tortura-omissão **não** é considerada crime equiparado a hediondo (embora haja debate, predomina o entendimento de que não incide a equiparação hedionda por ter natureza e pena diversas).",
+      "legalFoundation": "Art. 1º, § 2º, da Lei nº 9.455/1997.",
+      "resolutionStrategy": "1. Observe o momento: a tortura ocorreu 'na noite anterior' -> o comandante tinha o dever de APURAR. 2. Identifique o tipo penal: tortura-omissão (art. 1º, § 2º). 3. Confira a espécie e o quantum da pena: DETENÇÃO, de 1 a 4 anos (e não reclusão de 2 a 8).",
+      "trapAnalysis": "A banca costuma aplicar a pena de reclusão de 2 a 8 anos à omissão ou dizer que só responde quem presenciou a tortura em tempo real (excluindo o dever de apurar posterior).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "mero ilícito administrativo disciplinar, pois a Lei nº 9.455/1997 somente tipifica a omissão simultânea ao ato de tortura, e não a omissão posterior no dever de apurar.",
+          "distractorAnalysis": "Errada. O art. 1º, § 2º, tipifica expressamente tanto a omissão no dever de evitar quanto a omissão no dever de apurar."
+        },
+        {
+          "letter": "B",
+          "text": "coautoria direta em tortura-prova, sujeita à mesma pena de reclusão de dois a oito anos com aumento obrigatório de um terço.",
+          "distractorAnalysis": "Errada. Por não ter aderido previamente à execução nem se omitido antes da consumação com vínculo subjetivo para o evento, responde pela figura autônoma do § 2º (detenção de 1 a 4 anos)."
+        },
+        {
+          "letter": "C",
+          "text": "tortura-omissão (art. 1º, § 2º), punida com detenção de um a quatro anos, por ter-se omitido quando tinha o dever de apurar a conduta.",
+          "distractorAnalysis": "Correta. Descreve com precisão o tipo penal aplicável, a espécie de pena (detenção) e a faixa penal (1 a 4 anos) do art. 1º, § 2º."
+        },
+        {
+          "letter": "D",
+          "text": "crime de tortura qualificada pela função, punido com reclusão de quatro a dez anos.",
+          "distractorAnalysis": "Errada. A pena de reclusão de 4 a 10 anos corresponde à forma qualificada pela lesão corporal de natureza grave ou gravíssima (§ 3º)."
+        },
+        {
+          "letter": "E",
+          "text": "conduta penalmente atípica, visto que a responsabilização criminal pela tortura limita-se aos executores materiais diretos.",
+          "distractorAnalysis": "Errada. O § 2º incrimina autonomamente a omissão de quem detém o dever de evitar ou apurar os crimes de tortura."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conforme o art. 1º, § 2º, da Lei nº 9.455/1997, incorre em detenção de 1 a 4 anos aquele que se omite em face da tortura quando tinha o dever de evitá-la ou apurá-la."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-056",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 56,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 1º, § 4º, da Lei nº 9.455/1997, a pena do crime de tortura é aumentada de um sexto até um terço quando o crime é cometido nas hipóteses expressamente arroladas na lei, EXCETO:",
+      "objectiveExplanation": "A majorante etária da Lei nº 9.455/1997 (art. 1º, § 4º, II) alcança criança, gestante, portador de deficiência, adolescente ou maior de 60 anos — NÃO se aplica automaticamente a qualquer vítima maior de 55 anos.",
+      "deepExplanation": "O rol taxativo de causas de aumento de pena (1/6 a 1/3) do art. 1º, § 4º, da Lei nº 9.455/1997 contempla três incisos: **I — se o crime é cometido por agente público; II — se o crime é cometido contra criança, gestante, portador de deficiência, adolescente ou maior de 60 (sessenta) anos; III — se o crime é cometido mediante sequestro**. Note o detalhe frequentemente explorado em provas: o Estatuto da Pessoa Idosa alterou o patamar etário para **maior de 60 anos** (antes da Lei 10.741/2003, falava-se em maior de 65 ou não constava 60 anos) — jamais 55 ou 70 anos!",
+      "legalFoundation": "Art. 1º, § 4º, incisos I, II e III, da Lei nº 9.455/1997 (com redação alterada pela Lei nº 10.741/2003).",
+      "resolutionStrategy": "1. Foque no comando EXCETO. 2. Confira os 3 incisos do § 4º: (I) agente público; (II) criança, gestante, PCD, adolescente, maior de 60 anos; (III) mediante sequestro. 3. Localize a idade errada (maior de 55 anos) ou hipótese ausente.",
+      "trapAnalysis": "A banca altera silenciosamente a faixa etária (trocando 'maior de 60 anos' por 'maior de 55 anos' ou 'maior de 65 anos') ou troca 'sequestro' por 'extorsão'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "se o crime é cometido contra pessoa maior de 55 anos, ainda que saudável e sem deficiência.",
+          "distractorAnalysis": "Exceção correta (gabarito). O art. 1º, § 4º, II, exige vítima maior de 60 anos (não 55 anos)."
+        },
+        {
+          "letter": "B",
+          "text": "se o crime é cometido por agente público.",
+          "distractorAnalysis": "Causa de aumento prevista na lei. Consta literalmente no art. 1º, § 4º, inciso I."
+        },
+        {
+          "letter": "C",
+          "text": "se o crime é cometido contra criança, gestante ou adolescente.",
+          "distractorAnalysis": "Causa de aumento prevista na lei. Consta literalmente no art. 1º, § 4º, inciso II."
+        },
+        {
+          "letter": "D",
+          "text": "se o crime é cometido contra pessoa com deficiência (\"portador de deficiência\", na redação legal).",
+          "distractorAnalysis": "Causa de aumento prevista na lei. Consta expressamente no art. 1º, § 4º, inciso II."
+        },
+        {
+          "letter": "E",
+          "text": "se o crime é cometido mediante sequestro.",
+          "distractorAnalysis": "Causa de aumento prevista na lei. Consta literalmente no art. 1º, § 4º, inciso III."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 1º, § 4º, II, da Lei nº 9.455/1997 fixa o aumento de pena para vítima maior de 60 anos, não prevendo aumento para pessoa maior de 55 anos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-057",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 57,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 155,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre os efeitos da condenação, a fiança, a graça/anistia e o regime inicial de cumprimento de pena na Lei nº 9.455/1997 (art. 1º, §§ 5º, 6º e 7º), considerando a jurisprudência consolidada do Supremo Tribunal Federal, assinale a alternativa correta:",
+      "objectiveExplanation": "A condenação por tortura acarreta perda do cargo, função ou emprego público e interdição para seu exercício pelo dobro do prazo da pena aplicada (efeito automático segundo jurisprudência consolidada do STJ/STF); o crime é inafiançável e insuscetível de graça ou anistia; e, embora o § 7º preveja regime inicial fechado, o STF declarou inconstitucional a obrigatoriedade automática do regime fechado para crimes hediondos e equiparados (HC 111.840/ES).",
+      "deepExplanation": "Três parágrafos de altíssima incidência em provas policiais: (1) **§ 5º**: perda do cargo, função ou emprego público e interdição para seu exercício pelo **dobro do prazo da pena aplicada** — trata-se de efeito **automático** (não exige fundamentação específica na sentença, diferentemente do art. 92, I, do CP); (2) **§ 6º**: o crime de tortura é **inafiançável e insuscetível de graça ou anistia** (e também de indulto, nos termos do art. 5º, XLIII, da CF/88 e da jurisprudência do STF); (3) **§ 7º**: a literalidade diz que o condenado iniciará o cumprimento da pena em regime fechado, **salvo** na hipótese do § 2º (tortura-omissão) — contudo, o **STF (HC 111.840/ES)** declarou inconstitucional a imposição obrigatória de regime inicial fechado com base apenas na natureza hedionda/equiparada do crime, impondo observância da individualização da pena (art. 33 do CP).",
+      "legalFoundation": "Art. 1º, §§ 5º, 6º e 7º, da Lei nº 9.455/1997; art. 5º, XLIII e XLVI, da CF/88; STF, HC 111.840/ES.",
+      "resolutionStrategy": "1. Confira o prazo de interdição do § 5º: DOBRO da pena aplicada (efeito automático!). 2. Confirme inafiançabilidade e vedação a graça/anistia. 3. Lembre a virada do STF (HC 111.840): regime inicial fechado NÃO é mais obrigatório de forma automática.",
+      "trapAnalysis": "A banca costuma trocar 'dobro do prazo' por 'triplo' ou 'perpétua', dizer que a tortura é prescritível? (Cuidado: tortura NÃO é imprescritível na CF/88!), ou afirmar que o STF manteve a obrigatoriedade do regime inicial fechado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a condenação por tortura gera interdição para o exercício de cargo público em caráter perpétuo, além de tornar o crime imprescritível segundo o texto constitucional.",
+          "distractorAnalysis": "Errada. A interdição é pelo dobro do prazo da pena aplicada (não perpétua), e a tortura não é crime imprescritível na CF/88 (os imprescritíveis são racismo e ação de grupos armados)."
+        },
+        {
+          "letter": "B",
+          "text": "o crime de tortura é afiançável na fase policial e suscetível de anistia por lei ordinária estadual.",
+          "distractorAnalysis": "Errada. O art. 1º, § 6º, e o art. 5º, XLIII, da CF/88 estabelecem expressamente que a tortura é inafiançável e insuscetível de graça ou anistia."
+        },
+        {
+          "letter": "C",
+          "text": "segundo a jurisprudência atual do STF, o regime inicial fechado permanece absolutamente obrigatório para todas as hipóteses de tortura, inclusive na modalidade omissiva do § 2º.",
+          "distractorAnalysis": "Errada. O próprio § 7º já excepcionava o § 2º, e o STF (HC 111.840/ES) afastou a obrigatoriedade automática do regime inicial fechado para crimes hediondos e equiparados."
+        },
+        {
+          "letter": "D",
+          "text": "a perda do cargo público prevista no § 5º depende de condenação prévia em ação civil pública de improbidade administrativa, não decorrendo da sentença penal.",
+          "distractorAnalysis": "Errada. A perda do cargo e a interdição decorrem automaticamente da condenação penal transitada em julgado por tortura."
+        },
+        {
+          "letter": "E",
+          "text": "a condenação acarreta perda do cargo, função ou emprego público e interdição pelo dobro do prazo da pena aplicada; o crime é inafiançável e insuscetível de graça ou anistia; e o STF afastou a obrigatoriedade automática do regime inicial fechado.",
+          "distractorAnalysis": "Correta. Reúne com absoluta precisão a disciplina legal vigente (§§ 5º, 6º e 7º) e o entendimento constitucional consolidado pelo STF."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 1º, §§ 5º e 6º, prevê perda do cargo com interdição pelo dobro da pena, inafiançabilidade e vedação a graça/anistia; já o STF (HC 111.840/ES) afastou a imposição automática de regime inicial fechado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-058",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 58,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca das formas qualificadas pelo resultado (art. 1º, § 3º) e da regra de aplicação espacial (art. 2º) previstas na Lei nº 9.455/1997, é correto afirmar que:",
+      "objectiveExplanation": "O art. 1º, § 3º, qualifica a tortura se resultar lesão corporal grave ou gravíssima (reclusão de 4 a 10 anos) ou morte (reclusão de 8 a 16 anos) — em regra crimes preterdolosos; e o art. 2º estabelece extraterritorialidade da lei brasileira mesmo quando o crime não for cometido no território nacional, sendo a vítima brasileira ou encontrando-se o agente em local sob jurisdição brasileira.",
+      "deepExplanation": "Duas regras essenciais da Lei de Tortura: (1) **Formas qualificadas (§ 3º)**: se resulta lesão corporal de natureza grave ou gravíssima, a pena é de reclusão de **4 a 10 anos**; se resulta **morte**, a reclusão é de **8 a 16 anos**. Atenção: se o agente age com *dolo* de matar (usando a tortura como meio), responde por homicídio qualificado pela tortura (art. 121, § 2º, III, do CP), e não pela tortura qualificada pelo resultado morte (que é preterdolosa — dolo na tortura + culpa na morte)! (2) **Extraterritorialidade (art. 2º)**: aplica-se a lei brasileira ainda quando o crime não tenha sido cometido em território nacional, **sendo a vítima brasileira ou encontrando-se o agente em local sob jurisdição brasileira**.",
+      "legalFoundation": "Art. 1º, § 3º, e art. 2º da Lei nº 9.455/1997.",
+      "resolutionStrategy": "1. Memorize as penas qualificadas: grave/gravíssima = 4 a 10 anos; morte = 8 a 16 anos (preterdoloso!). 2. Memorize a extraterritorialidade do art. 2º: vítima brasileira OU agente em local sob jurisdição brasileira.",
+      "trapAnalysis": "A banca costuma trocar 'vítima brasileira ou agente sob jurisdição brasileira' por exigência cumulativa ('e'), ou trocar as penas (dizendo 12 a 30 anos para tortura com resultado morte).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a Lei nº 9.455/1997 aplica-se exclusivamente aos crimes cometidos dentro do território brasileiro, não prevendo hipótese de extraterritorialidade.",
+          "distractorAnalysis": "Errada. O art. 2º consagra expressamente hipótese de extraterritorialidade da lei penal brasileira."
+        },
+        {
+          "letter": "B",
+          "text": "se da tortura resulta lesão grave ou gravíssima, a pena é de reclusão de 4 a 10 anos; se resulta morte, é de reclusão de 8 a 16 anos; e a lei aplica-se mesmo fora do Brasil quando a vítima for brasileira ou o agente estiver em local sob jurisdição brasileira.",
+          "distractorAnalysis": "Correta. Reproduz literalmente as faixas penais do § 3º e a regra de extraterritorialidade alternativa ('ou') do art. 2º."
+        },
+        {
+          "letter": "C",
+          "text": "caso o agente torture a vítima já com dolo direto de matá-la, responde exclusivamente pelo art. 1º, § 3º, da Lei nº 9.455/1997, jamais por homicídio qualificado.",
+          "distractorAnalysis": "Errada. A tortura qualificada pelo resultado morte (§ 3º) é crime preterdoloso; havendo animus necandi (dolo de matar), incide o homicídio qualificado pelo meio (art. 121, § 2º, III, do CP)."
+        },
+        {
+          "letter": "D",
+          "text": "a extraterritorialidade do art. 2º exige, cumulativamente, que a vítima seja brasileira e que o agente seja funcionário público brasileiro.",
+          "distractorAnalysis": "Errada. Os critérios são alternativos ('ou') e não exigem que o agente seja funcionário público brasileiro."
+        },
+        {
+          "letter": "E",
+          "text": "se da tortura resulta morte, a pena cominada no art. 1º, § 3º, é de reclusão de 12 a 30 anos, idêntica à do homicídio qualificado.",
+          "distractorAnalysis": "Errada. A pena da tortura seguida de morte é de reclusão de 8 a 16 anos (e não 12 a 30 anos)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 1º, § 3º, comina reclusão de 4 a 10 anos (lesão grave/gravíssima) e de 8 a 16 anos (morte); o art. 2º fixa extraterritorialidade quando a vítima é brasileira ou o agente está sob jurisdição brasileira."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-059",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01", "DHUM-TRAT-01"],
+      "questionNumber": 59,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na atuação prática e nas provas policiais da Bahia, é fundamental distinguir o crime de tortura-castigo (art. 1º, II, da Lei nº 9.455/1997) do crime de maus-tratos (art. 136 do Código Penal). A principal diferença jurídica entre os dois tipos penais reside:",
+      "objectiveExplanation": "Na tortura-castigo há emprego de violência ou grave ameaça visando infligir intenso sofrimento físico ou mental (dolo de torturar/causar intenso sofrimento para castigo pessoal ou medida preventiva); já nos maus-tratos (art. 136 do CP) há exposição a perigo da vida ou saúde mediante abuso de meios de correção ou disciplina (com dolo de perigo, e não de causar intenso sofrimento).",
+      "deepExplanation": "Ambos os crimes pressupõem relação de autoridade, guarda ou vigilância sobre a vítima (crimes próprios), o que costuma confundir candidatos. O critério diferenciador está no **elemento subjetivo e na gravidade da conduta**: no crime de **maus-tratos (art. 136 do CP)**, o agente visa originalmente à educação, ensino, tratamento ou custódia, mas **abusa dos meios de correção ou disciplina**, expondo a vida ou a saúde a perigo (pena: detenção de 2 meses a 1 ano, ou multa). Na **tortura-castigo (art. 1º, II, da Lei 9.455/97)**, não há excesso educativo moderado, mas sim **dolo de submeter a vítima a intenso sofrimento físico ou mental**, mediante violência ou grave ameaça, como castigo pessoal ou medida preventiva (pena: reclusão de 2 a 8 anos).",
+      "legalFoundation": "Art. 1º, II, da Lei nº 9.455/1997 e art. 136 do Código Penal (Decreto-Lei nº 2.848/1940).",
+      "resolutionStrategy": "1. Identifique a semelhança (ambos têm vínculo de guarda/autoridade). 2. Foque no critério decisivo: intensidade do sofrimento + dolo (maus-tratos = perigo/abuso de correção ou disciplina; tortura-castigo = intenso sofrimento físico/mental como castigo pessoal/preventivo).",
+      "trapAnalysis": "A banca costuma afirmar que a diferença é apenas a idade da vítima ou o fato de um crime exigir agente público e o outro não — ambos podem envolver particulares ou agentes com guarda/autoridade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "na exclusividade do sujeito ativo: apenas policiais praticam maus-tratos, enquanto apenas familiares praticam tortura-castigo.",
+          "distractorAnalysis": "Errada. Tanto familiares quanto agentes responsáveis por custódia podem, em tese, praticar qualquer um dos dois crimes, conforme o dolo e a intensidade da conduta."
+        },
+        {
+          "letter": "B",
+          "text": "no resultado material exigido: os maus-tratos exigem morte ou lesão gravíssima, ao passo que a tortura-castigo é sempre crime de perigo abstrato.",
+          "distractorAnalysis": "Errada. Inverte a lógica: maus-tratos são crime de perigo (expor a vida ou saúde a perigo), e a tortura-castigo exige efetivo intenso sofrimento físico ou mental."
+        },
+        {
+          "letter": "C",
+          "text": "na inexistência de distinção material, tendo o art. 136 do Código Penal sido integralmente revogado pela Lei nº 9.455/1997.",
+          "distractorAnalysis": "Errada. O art. 136 do CP continua plenamente vigente no ordenamento penal brasileiro."
+        },
+        {
+          "letter": "D",
+          "text": "no dolo e na intensidade do sofrimento: nos maus-tratos há abuso dos meios de correção ou disciplina expondo a vida/saúde a perigo, enquanto na tortura-castigo há dolo de infligir intenso sofrimento físico ou mental mediante violência ou grave ameaça.",
+          "distractorAnalysis": "Correta. Expressa com precisão dogmática a distinção adotada pela doutrina e pelos tribunais superiores."
+        },
+        {
+          "letter": "E",
+          "text": "na faixa etária da vítima: o crime de maus-tratos protege apenas crianças menores de 12 anos, enquanto a tortura-castigo alcança apenas adultos.",
+          "distractorAnalysis": "Errada. Nem o art. 136 do CP limita-se a crianças (o aumento de pena para menor de 14 anos é no § 3º), nem a tortura-castigo exclui crianças (pelo contrário, tem causa de aumento no § 4º, II)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Maus-tratos (art. 136 do CP) exigem abuso de correção/disciplina com perigo à vida ou saúde; tortura-castigo (art. 1º, II) requer dolo de causar intenso sofrimento físico ou mental."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-060",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 60,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "As Regras Mínimas das Nações Unidas para o Tratamento de Reclusos, atualizadas em 2015 pela Resolução nº 70/175 da Assembleia Geral da ONU e consagradas como \"Regras de Mandela\", estabelecem princípios básicos aplicáveis a todos os presos. Segundo as Regras 1 a 5, é correto afirmar que:",
+      "objectiveExplanation": "A Regra 1 determina que todos os reclusos devem ser tratados com o respeito devido à sua dignidade inerente como seres humanos, proibindo tortura e maus-tratos; e a Regra 5 prevê que o regime prisional deve procurar minimizar as diferenças entre a vida na prisão e a vida em liberdade que reduzam a responsabilidade dos reclusos ou o respeito devido à sua dignidade.",
+      "deepExplanation": "As cinco primeiras Regras de Mandela condensam a filosofia moderna da execução penal baseada em direitos humanos: **Regra 1** (dignidade inerente, proibição absoluta de tortura e preservação da segurança e proteção de reclusos, funcionários e visitantes); **Regra 2** (aplicação imparcial sem discriminação); **Regra 3** (o encarceramento já constitui a punição pela privação de liberdade — a prisão não deve agravar os sofrimentos inerentes a tal situação); **Regra 4** (finalidade precípua: proteger a sociedade contra a criminalidade e reduzir a reincidência); e **Regra 5** (minimizar as diferenças entre a vida prisional e a vida em liberdade que tendam a diminuir a responsabilidade ou a dignidade).",
+      "legalFoundation": "Regras 1, 2, 3, 4 e 5 das Regras Mínimas das Nações Unidas para o Tratamento de Reclusos — Regras de Mandela (Resolução nº 70/175 da Assembleia Geral da ONU, 2015).",
+      "resolutionStrategy": "1. Associe as Regras de Mandela ao princípio: 'a prisão retira a liberdade, não a dignidade'. 2. Identifique a minimização das diferenças entre prisão e liberdade (Regra 5) e a vedação absoluta de tortura (Regra 1).",
+      "trapAnalysis": "A banca costuma trocar a finalidade ressocializadora e de redução da reincidência por 'agravamento deliberado do sofrimento' ou transformar as Regras de Mandela em normas apenas para condenados definitivos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o sistema prisional deve maximizar o isolamento e agravar o sofrimento inerente ao encarceramento como forma de prevenção geral.",
+          "distractorAnalysis": "Errada. Contraria frontalmente a Regra 3, que afirma que o sistema prisional não deve agravar os sofrimentos inerentes à privação de liberdade."
+        },
+        {
+          "letter": "B",
+          "text": "as Regras de Mandela possuem caráter vinculante formal idêntico ao de emenda constitucional brasileira e aplicam-se apenas a condenados definitivos.",
+          "distractorAnalysis": "Errada. Formalmente constituem soft law (Resolução da AGNU), não emenda constitucional, e alcançam tanto presos provisórios quanto condenados."
+        },
+        {
+          "letter": "C",
+          "text": "todos os reclusos devem ser tratados com respeito à sua dignidade inerente, sem tortura, devendo o regime prisional minimizar as diferenças entre a vida na prisão e a vida em liberdade que reduzam sua responsabilidade ou dignidade.",
+          "distractorAnalysis": "Correta. Sintetiza com fidelidade as diretrizes basilares das Regras 1 e 5 das Regras de Mandela."
+        },
+        {
+          "letter": "D",
+          "text": "a aplicação das Regras de Mandela admite discriminação fundada na natureza do crime ou na opinião política do recluso.",
+          "distractorAnalysis": "Errada. A Regra 2 exige aplicação imparcial e proíbe discriminação por raça, cor, sexo, língua, religião, opinião política, origem ou qualquer outra condição."
+        },
+        {
+          "letter": "E",
+          "text": "a finalidade da pena privativa de liberdade, segundo a Regra 4, é exclusivamente retributiva, sendo vedados programas educativos e profissionalizantes.",
+          "distractorAnalysis": "Errada. A Regra 4 define como objetivo proteger a sociedade e reduzir a reincidência por meio de educação, formação profissional, trabalho e assistência."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "As Regras 1, 3 e 5 das Regras de Mandela exigem respeito à dignidade inerente, proibição de tortura e minimização das diferenças entre a vida prisional e a vida em liberdade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-061",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 61,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com a Regra 11 das Regras de Mandela (2015), as diferentes categorias de reclusos devem ser mantidas em estabelecimentos separados ou em diferentes partes do estabelecimento prisional, levando em consideração sexo, idade, antecedentes criminais, razões legais da detenção e necessidades de tratamento. Nessa linha, exige-se expressamente a separação entre:",
+      "objectiveExplanation": "A Regra 11 determina a separação entre: (a) homens e mulheres; (b) presos preventivos/não julgados e presos condenados; (c) pessoas presas por dívidas e outras pessoas presas civilmente e os condenados por infração penal; (d) jovens reclusos e adultos.",
+      "deepExplanation": "Além da separação de categorias (Regra 11), as Regras 12 a 17 estabelecem padrões mínimos de alojamento: quando houver celas individuais, não devem abrigar mais de um preso (salvo situações temporárias excepcionais como superlotação temporária); todos os locais devem atender exigências de higiene, cubagem de ar, superfície mínima, iluminação natural e ventilação suficiente para leitura e trabalho sem prejuízo à saúde. Note que a separação entre homens e mulheres deve ser rigorosa ('em estabelecimentos inteiramente separados', ou em partes totalmente separadas no mesmo prédio).",
+      "legalFoundation": "Regras 11, 12, 13 e 14 das Regras de Mandela (Resolução nº 70/175 da Assembleia Geral da ONU, 2015).",
+      "resolutionStrategy": "1. Memorize os 4 pares obrigatórios de separação da Regra 11: homens x mulheres; preventivos x condenados; presos civis/por dívida x criminais; jovens x adultos. 2. Elimine critérios discriminatórios como renda ou religião.",
+      "trapAnalysis": "A banca costuma incluir separação obrigatória por raça ou posição econômica (vedada pela Regra 2!) ou misturar presos por dívida alimentar com condenados por crime violento.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "homens e mulheres; presos preventivos e condenados; presos por dívida ou outras razões civis e presos criminais; jovens reclusos e adultos.",
+          "distractorAnalysis": "Correta. Reproduz integralmente as quatro separações obrigatórias estabelecidas na Regra 11 das Regras de Mandela."
+        },
+        {
+          "letter": "B",
+          "text": "reclusos de diferentes religiões, classes econômicas e origens étnicas, como forma de prevenção de conflitos.",
+          "distractorAnalysis": "Errada. A segregação por religião, riqueza ou origem étnica violaria frontalmente o princípio da não discriminação da Regra 2."
+        },
+        {
+          "letter": "C",
+          "text": "exclusivamente homens e mulheres, sendo facultativo o alojamento conjunto entre presos provisórios, condenados e jovens.",
+          "distractorAnalysis": "Errada. A separação de presos provisórios/condenados, civis/criminais e jovens/adultos também é exigência expressa da Regra 11."
+        },
+        {
+          "letter": "D",
+          "text": "presos por dívida alimentar e condenados por delitos contra o patrimônio, que devem dividir celas coletivas sempre que houver déficit de vagas.",
+          "distractorAnalysis": "Errada. A Regra 11, 'c', determina a separação expressa entre presos por dívida/civis e pessoas presas por infrações penais."
+        },
+        {
+          "letter": "E",
+          "text": "apenas reincidentes primários e condenados por crimes políticos, vedando-se qualquer separação por faixa etária.",
+          "distractorAnalysis": "Errada. A separação por idade (jovens reclusos e adultos) está expressamente determinada na Regra 11, 'd'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A Regra 11 das Regras de Mandela exige separação entre homens/mulheres, preventivos/condenados, presos civis/criminais e jovens/adultos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-062",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 62,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma das mais relevantes inovações da revisão de 2015 das Regras de Mandela está nas Regras 43 e 44, que limitam rigorosamente sanções disciplinares para evitar tortura e tratamentos cruéis ou degradantes. Segundo esses dispositivos, é expressamente PROIBIDO o confinamento solitário prolongado, entendido como aquele que exceda:",
+      "objectiveExplanation": "A Regra 43 proíbe confinamento solitário indefinido e confinamento solitário prolongado (bem como cela escura ou constantemente iluminada, castigo corporal e redução de alimento ou água potável). A Regra 44 define confinamento solitário prolongado como período superior a 15 dias consecutivos.",
+      "deepExplanation": "A Regra 43 enumera práticas disciplinares que **em nenhuma hipótese** podem configurar sanção (por equivalerem a tortura ou tratamento cruel/desumano/degradante): (a) confinamento solitário indefinido; (b) **confinamento solitário prolongado**; (c) colocação em cela escura ou constantemente iluminada; (d) castigo corporal ou redução da alimentação ou da água potável; (e) punição coletiva. E a **Regra 44** traz a definição objetiva que despenca em provas policiais: confinamento solitário é o isolamento por **22 horas ou mais por dia** sem contato humano significativo; e confinamento solitário **prolongado** é aquele que dura **mais de 15 dias consecutivos**.",
+      "legalFoundation": "Regras 43 e 44 das Regras de Mandela (Resolução nº 70/175 da Assembleia Geral da ONU, 2015).",
+      "resolutionStrategy": "1. Memorize os dois números mágicos da Regra 44: 22 horas/dia (definição de solitário) e mais de 15 dias consecutivos (definição de prolongado = proibido!). 2. Não confunda com os 30 dias da antiga LEP/RDD brasileiro antes da revisão.",
+      "trapAnalysis": "Armadilha clássica: colocar '30 dias' ou '60 dias' (prazos do direito interno brasileiro em sanções disciplinares) em vez do limite exato de 15 dias consecutivos das Regras de Mandela.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "60 dias consecutivos, sendo permitida a redução de água potável pela metade em casos de falta grave.",
+          "distractorAnalysis": "Errada. O limite das Regras de Mandela é de 15 dias consecutivos, e a redução de alimentação ou água potável é expressamente proibida pela Regra 43."
+        },
+        {
+          "letter": "B",
+          "text": "30 dias consecutivos, admitindo-se, porém, a utilização de cela escura por até 7 dias para contenção de motins.",
+          "distractorAnalysis": "Errada. O teto para não caracterizar confinamento prolongado é 15 dias consecutivos (e não 30), sendo a cela escura ou constantemente iluminada vedada em absoluto."
+        },
+        {
+          "letter": "C",
+          "text": "90 dias consecutivos, admitindo-se punição coletiva de toda a ala quando não identificado o autor da infração disciplinar.",
+          "distractorAnalysis": "Errada. Tanto o prazo de 90 dias quanto a punição coletiva são proibidos expressamente pela Regra 43."
+        },
+        {
+          "letter": "D",
+          "text": "7 dias consecutivos, caracterizando-se o confinamento solitário apenas quando ultrapassar 12 horas diárias de isolamento.",
+          "distractorAnalysis": "Errada. A Regra 44 define o isolamento solitário como 22 horas ou mais por dia, e o prolongado como superior a 15 dias consecutivos."
+        },
+        {
+          "letter": "E",
+          "text": "15 dias consecutivos, entendendo-se por confinamento solitário o isolamento do recluso por 22 horas ou mais por dia sem contato humano significativo.",
+          "distractorAnalysis": "Correta. Reproduz literalmente os parâmetros quantitativos estabelecidos na Regra 44 das Regras de Mandela."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "As Regras 43 e 44 das Regras de Mandela proíbem o confinamento solitário prolongado, definido como isolamento por 22h ou mais/dia por período superior a 15 dias consecutivos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-063",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 63,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o uso de instrumentos de coerção física (tais como algemas, correntes e ferros) em pessoas privadas de liberdade, as Regras 47 e 48 das Regras de Mandela (2015) dispõem expressamente que:",
+      "objectiveExplanation": "A Regra 47 proíbe o uso de correntes, ferros e outros instrumentos inerentemente degradantes ou dolorosos; e a Regra 48 determina que instrumentos de coerção jamais devem ser aplicados como sanção nem em mulheres durante o trabalho de parto, o parto e imediatamente após.",
+      "deepExplanation": "Em plena sintonia com a Súmula Vinculante nº 11 do STF e o art. 292, parágrafo único, do CPP brasileiro, as Regras de Mandela disciplinam com rigor o uso de algemas e meios de contenção: **Regra 47** — são proibidos correntes, ferros e outros instrumentos de coerção inerentemente degradantes ou dolorosos; outros instrumentos (como algemas) só podem ser usados quando autorizados por lei e como precaução contra fuga em transferência ou por motivos médicos/segurança quando métodos menos intrusivos falharem. **Regra 48** — os instrumentos de coerção **nunca devem ser utilizados em mulheres durante o trabalho de parto, durante o parto e imediatamente após**; tampouco podem ser impostos como punição disciplinar.",
+      "legalFoundation": "Regras 47, 48 e 49 das Regras de Mandela (2015); Súmula Vinculante nº 11 do STF; art. 292, parágrafo único, do CPP (Lei nº 13.434/2017).",
+      "resolutionStrategy": "1. Separe os proibidos em absoluto (correntes/ferros degradantes ou dolorosos) dos permitidos sob estrita necessidade (algemas). 2. Lembre a proteção expressa às parturientes (durante o trabalho de parto, o parto e imediatamente após) e a proibição de uso como punição.",
+      "trapAnalysis": "A banca costuma permitir algemas 'para exemplificar disciplina' ou autorizar uso durante o parto em caso de presa reincidente — ambas expressamente proibidas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o uso de algemas é recomendado como sanção disciplinar leve para reclusos reincidentes que recusem trabalho interno.",
+          "distractorAnalysis": "Errada. Os instrumentos de coerção jamais podem ser aplicados como forma de sanção disciplinar (Regra 43, § 2º, e Regra 47)."
+        },
+        {
+          "letter": "B",
+          "text": "é proibido o uso de correntes, ferros e instrumentos inerentemente degradantes ou dolorosos, bem como o emprego de instrumentos de coerção em mulheres durante o trabalho de parto, o parto e imediatamente após.",
+          "distractorAnalysis": "Correta. Consolida com rigor literal as vedações previstas nas Regras 47 e 48, item 2, das Regras de Mandela."
+        },
+        {
+          "letter": "C",
+          "text": "admite-se o uso de algemas durante o parto sempre que a gestante estiver condenada por crime doloso grave.",
+          "distractorAnalysis": "Errada. A Regra 48, item 2, proíbe sem exceção o uso de instrumentos de coerção em mulheres durante o trabalho de parto, o parto e imediatamente após."
+        },
+        {
+          "letter": "D",
+          "text": "os agentes penitenciários podem manter presos algemados permanentemente dentro da cela durante toda a execução penal.",
+          "distractorAnalysis": "Errada. A Regra 48 exige que o uso se dê pelo menor tempo necessário, apenas quando métodos menos intrusivos falharem, devendo ser removido assim que cessar o risco."
+        },
+        {
+          "letter": "E",
+          "text": "correntes e ferros nos pés são expressamente autorizados pelas Regras de Mandela em transferências interestaduais de alta periculosidade.",
+          "distractorAnalysis": "Errada. Correntes e ferros são classificados pela Regra 47, § 1º, como instrumentos inerentemente degradantes ou dolorosos e estão terminantemente proibidos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "As Regras 47 e 48 das Regras de Mandela vedam correntes/ferros degradantes ou dolorosos e proíbem instrumentos de coerção em mulheres durante trabalho de parto, parto e imediatamente após."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-064",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 64,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos das Regras 50 a 52 das Regras de Mandela (2015), que disciplinam revistas corporais e inspeções em cavidades corporais de reclusos e visitantes, assinale a alternativa correta:",
+      "objectiveExplanation": "As revistas não podem ser utilizadas para assediar, intimidar ou invadir desnecessariamente a privacidade (Regra 50); e as revistas intrusivas (inclusive inspeção de cavidades corporais) só podem ser realizadas quando absolutamente necessárias, em privado e por profissional de saúde qualificado (ou pessoal devidamente treinado, conforme regra) com respeito à dignidade humana (Regra 52).",
+      "deepExplanation": "Um ponto extremamente sensível na rotina policial e penitenciária é a revista íntima e invasiva. A **Regra 50** fixa os princípios da proporcionalidade e necessidade: revistas devem respeitar a dignidade e a privacidade, nunca sendo usadas para assediar ou intimidar. A **Regra 52** determina que revistas intrusivas (revistas com desnudamento e de cavidades corporais) sejam feitas somente quando absolutamente necessárias, devendo ser encorajadas alternativas adequadas (como scanners corporais). As **revistas de cavidades corporais** devem ser realizadas **apenas por profissionais de saúde qualificados** — não sendo realizadas por agentes penitenciários/policiais comuns —, em local privado e por pessoa do mesmo sexo (quando aplicável).",
+      "legalFoundation": "Regras 50, 51 e 52 das Regras Mínimas das Nações Unidas para o Tratamento de Reclusos — Regras de Mandela (2015).",
+      "resolutionStrategy": "1. Regra 50: proibido usar revista para humilhar/intimidar. 2. Regra 52: revistas intrusivas apenas em absoluta necessidade; incentivo a alternativas (scanner); inspeção de cavidades corporais apenas por profissionais de saúde qualificados.",
+      "trapAnalysis": "A banca costuma autorizar revista de cavidades corporais por qualquer policial de plantão como medida de rotina para todos os visitantes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "as revistas de cavidades corporais podem ser realizadas rotineiramente por qualquer agente de segurança, ainda que sem treinamento médico, em área comum de circulação.",
+          "distractorAnalysis": "Errada. A Regra 52, item 2, estabelece que a revista de cavidades corporais deve ser realizada somente por profissionais de saúde qualificados (ou pessoal treinado pela equipe médica) e em local privado."
+        },
+        {
+          "letter": "B",
+          "text": "as Regras de Mandela recomendam substituir equipamentos eletrônicos de inspeção por revistas íntimas manuais com desnudamento obrigatório em todas as visitas.",
+          "distractorAnalysis": "Errada. A Regra 52 determina exatamente o oposto: deve-se encorajar o desenvolvimento e uso de métodos alternativos adequados (como scanners), evitando revistas intrusivas."
+        },
+        {
+          "letter": "C",
+          "text": "o uso da revista corporal como técnica para intimidar reclusos desobedientes é admitido pela Regra 50 como sanção disciplinar preventiva.",
+          "distractorAnalysis": "Errada. A Regra 50 proíbe expressamente usar revistas para assediar, intimidar ou invadir desnecessariamente a privacidade do recluso."
+        },
+        {
+          "letter": "D",
+          "text": "as revistas intrusivas devem ser realizadas somente quando absolutamente necessárias, em privado, estimulando-se métodos alternativos, e a inspeção de cavidades corporais deve caber apenas a profissionais de saúde qualificados.",
+          "distractorAnalysis": "Correta. Expressa com rigor as diretrizes de proteção à dignidade e privacidade previstas nas Regras 50 e 52 das Regras de Mandela."
+        },
+        {
+          "letter": "E",
+          "text": "os registros escritos das revistas intrusivas são expressamente proibidos pela Regra 51 para proteger o sigilo administrativo da unidade prisional.",
+          "distractorAnalysis": "Errada. A Regra 51 exige exatamente que a administração mantenha registros apropriados das revistas realizadas (especialmente com desnudamento e de cavidades), indicando razões, identidade do executor e resultado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "As Regras 50 e 52 das Regras de Mandela restringem revistas intrusivas à absoluta necessidade, em privado, e reservam inspeções de cavidades corporais a profissionais de saúde qualificados."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-065",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 65,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Segundo as Regras de Mandela (2015), sempre que ocorrer morte sob custódia, desaparecimento, lesão grave ou indício de tortura de um recluso, a Regra 71 determina que a direção do estabelecimento prisional deve:",
+      "objectiveExplanation": "A Regra 71 exige que qualquer morte sob custódia, desaparecimento, lesão grave ou suspeita razoável de tortura/maus-tratos seja comunicada imediatamente a uma autoridade judicial ou outra autoridade independente competente para conduzir investigação imediata, imparcial e eficaz.",
+      "deepExplanation": "A transparência e a fiscalização externa são pilares da revisão de 2015 das Regras de Mandela: além de assegurar o direito de o preso comunicar imediatamente sua família sobre sua detenção, transferência, doença grave ou morte (Regras 68 a 70), a **Regra 71** determina que, independentemente de inquérito interno, toda morte sob custódia, desaparecimento, lesão grave ou alegação/indício de tortura ou tratamento cruel deve ser **notificado imediatamente a uma autoridade judicial ou outra autoridade competente independente** da administração prisional, assegurando-se investigação rápida, imparcial e eficaz.",
+      "legalFoundation": "Regras 68, 69, 70 e 71 das Regras Mínimas das Nações Unidas para o Tratamento de Reclusos — Regras de Mandela (Resolução nº 70/175 da AGNU, 2015).",
+      "resolutionStrategy": "1. Foque na exigência de independência investigativa (Regra 71): autoridade judicial ou independente da administração prisional. 2. Elimine apurações puramente sigilosas/internas sem comunicação externa ou que aguardem reclamação formal da família.",
+      "trapAnalysis": "A banca costuma restringir a investigação à corregedoria interna do próprio presídio ou exigir que a família protocole reclamação escrita para só então apurar o óbito.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "conduzir apuração estritamente interna e sigilosa, comunicando o óbito aos familiares apenas após a conclusão do processo administrativo.",
+          "distractorAnalysis": "Errada. Viola tanto o dever de notificação imediata à família (Regra 69) quanto a exigência de comunicação imediata a autoridade independente (Regra 71)."
+        },
+        {
+          "letter": "B",
+          "text": "aguardar provocação escrita dos familiares ou de advogado constituído para então solicitar perícia oficial sobre a morte.",
+          "distractorAnalysis": "Errada. O dever de comunicação e investigação é imediato e de ofício (ex officio), independentemente de provocação da família."
+        },
+        {
+          "letter": "C",
+          "text": "notificar imediatamente uma autoridade judicial ou outra autoridade competente independente da administração prisional, para instauração de investigação imediata, imparcial e eficaz.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão a obrigação de controle externo e transparência imposta pela Regra 71 das Regras de Mandela."
+        },
+        {
+          "letter": "D",
+          "text": "registrar apenas o óbito como causa natural caso não haja testemunhas oculares além dos agentes de plantão.",
+          "distractorAnalysis": "Errada. Toda morte sob custódia — e não apenas aquelas com testemunhas externas — deve ser imediatamente notificada e investigada de forma imparcial."
+        },
+        {
+          "letter": "E",
+          "text": "transferir imediatamente os demais detentos da cela para outro estado sem preservá-los como possíveis testemunhas da investigação.",
+          "distractorAnalysis": "Errada. A Regra 71 impõe medidas para assegurar a integridade das provas e das testemunhas durante a investigação independente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A Regra 71 das Regras de Mandela impõe a comunicação imediata de morte sob custódia, desaparecimento, lesão grave ou indício de tortura a autoridade judicial ou independente competente."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-066",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 66,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei (adotado pela Assembleia Geral da ONU na Resolução nº 34/169, de 17 de dezembro de 1979) orienta diretamente a atividade policial em Estados democráticos. Segundo os artigos 1º e 2º do referido Código:",
+      "objectiveExplanation": "O art. 1º impõe aos funcionários responsáveis pela aplicação da lei o dever de cumprir a lei, servindo a comunidade e protegendo todas as pessoas contra atos ilegais; e o art. 2º determina que, no cumprimento do dever, respeitem e protejam a dignidade humana, mantendo e defendendo os direitos humanos de todas as pessoas.",
+      "deepExplanation": "Com apenas 8 artigos objetivos e seus respectivos comentários oficiais, o Código de Conduta da ONU (1979) é leitura indispensável para candidatos à PMBA. O art. 1º destaca a função de serviço comunitário e proteção legal — e seu comentário explica que a expressão 'funcionários responsáveis pela aplicação da lei' abrange todos os agentes da lei, nomeados ou eleitos, que exercem poderes policiais, especialmente poderes de prisão ou detenção (inclusive forças militares que exerçam polícia ostensiva). O art. 2º conecta diretamente a segurança pública aos direitos humanos, exigindo que o policial respeite e proteja a dignidade humana de todas as pessoas.",
+      "legalFoundation": "Arts. 1º e 2º (e respectivos Comentários) do Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei (Resolução nº 34/169 da AGNU, 1979).",
+      "resolutionStrategy": "1. Lembre o escopo amplo de 'funcionários responsáveis pela aplicação da lei': inclui polícias civis, militares ou qualquer agente com poder de prisão/detenção. 2. Confirme a dupla missão dos arts. 1º e 2º: servir à comunidade/proteger contra atos ilegais + respeitar e proteger dignidade e direitos humanos.",
+      "trapAnalysis": "A banca costuma restringir o Código apenas a policiais civis/federais (excluindo policiais militares) ou afirmar que o combate à criminalidade autoriza suspender os direitos humanos de suspeitos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "tais funcionários devem servir a comunidade e proteger todas as pessoas contra atos ilegais, bem como respeitar e proteger a dignidade humana, mantendo e defendendo os direitos humanos de todas as pessoas.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão o núcleo normativo dos arts. 1º e 2º do Código de Conduta da ONU (Resolução nº 34/169/1979)."
+        },
+        {
+          "letter": "B",
+          "text": "as diretrizes do Código aplicam-se exclusivamente a delegados civis e magistrados, excluindo expressamente policiais militares que exerçam policiamento ostensivo.",
+          "distractorAnalysis": "Errada. O Comentário ao art. 1º inclui expressamente todos os agentes que exercem poderes de polícia (prisão/detenção), sejam autoridades civis ou militares."
+        },
+        {
+          "letter": "C",
+          "text": "no desempenho do dever, o agente policial deve proteger os direitos humanos exclusivamente das vítimas, podendo desconsiderar a dignidade humana dos suspeitos presos em flagrante.",
+          "distractorAnalysis": "Errada. O art. 2º impõe manter e defender os direitos humanos de 'todas as pessoas', sem excluir investigados, suspeitos ou presos."
+        },
+        {
+          "letter": "D",
+          "text": "o dever principal previsto no art. 1º consiste em obedecer cegamente às diretrizes do governo em exercício, ainda que contrárias à lei vigente.",
+          "distractorAnalysis": "Errada. O art. 1º impõe cumprir a lei — e não ordens políticas ilegais — em serviço à comunidade."
+        },
+        {
+          "letter": "E",
+          "text": "o Código da ONU tem aplicação restrita aos períodos de guerra armada internacional, não regendo o policiamento urbano cotidiano.",
+          "distractorAnalysis": "Errada. O Código foi elaborado justamente para reger a atuação policial cotidiana em favor da comunidade e da legalidade democrática."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Os arts. 1º e 2º do Código de Conduta da ONU obrigam os agentes da lei a servir a comunidade, proteger contra atos ilegais e defender a dignidade e os direitos humanos de todos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-067",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 67,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma ocorrência de tentativa de furto sem violência, o suspeito desarmado foge correndo por uma praça movimentada. Um policial militar considera efetuar disparo letal pelas costas exclusivamente para impedir a fuga. À luz do art. 3º (e seu Comentário) do Código de Conduta da ONU para Funcionários Responsáveis pela Aplicação da Lei (1979), o uso da força e de armas de fogo nessa situação é:",
+      "objectiveExplanation": "Pelo art. 3º, a força só pode ser usada quando estritamente necessária e na medida exigida para o cumprimento do dever; e seu Comentário classifica o emprego de arma de fogo como medida extrema, não devendo ser usada contra fugitivo desarmado que não ofereça resistência armada nem risco à vida de outrem.",
+      "deepExplanation": "O art. 3º do Código de Conduta da ONU consagra os princípios da **necessidade** e da **proporcionalidade**: 'Os funcionários responsáveis pela aplicação da lei só podem empregar a força quando estritamente necessária e na medida exigida para o cumprimento do seu dever.' O Comentário oficial destaca ainda que o **uso de armas de fogo é considerado uma medida extrema** — deve-se evitar seu uso, em particular contra crianças, e, de modo geral, **não deve ser empregado exceto quando um suspeito oferece resistência armada ou de outro modo põe em perigo a vida de outrem** e medidas menos extremas se revelam insuficientes. Sempre que utilizada, a assistência médica e o aviso à família devem ser providenciados prontamente.",
+      "legalFoundation": "Art. 3º (e Comentário) do Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei (Resolução nº 34/169 da AGNU, 1979).",
+      "resolutionStrategy": "1. Avalie o risco real: suspeito DESARMADO em furto sem violência + praça movimentada. 2. Aplique o art. 3º e seu Comentário: arma de fogo = medida extrema, restrita a resistência armada ou risco à vida. 3. Conclua pela ilegalidade/desproporcionalidade do disparo letal.",
+      "trapAnalysis": "A banca costuma sugerir que a simples fuga ('resistência passiva') ou a suspeita de crime patrimonial autoriza disparo letal para assegurar a captura.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "legítimo e obrigatório, pois qualquer fuga policial autoriza automaticamente o disparo letal para assegurar a efetividade da prisão.",
+          "distractorAnalysis": "Errada. A simples fuga de suspeito desarmado em crime sem violência não justifica o uso de força letal, violando necessidade e proporcionalidade."
+        },
+        {
+          "letter": "B",
+          "text": "autorizado pelo art. 3º sempre que o policial não dispuser de viatura para perseguir o suspeito a pé.",
+          "distractorAnalysis": "Errada. Falta de logística ou dificuldade de perseguição jamais autoriza o emprego de arma de fogo contra pessoa desarmada que não põe vidas em perigo."
+        },
+        {
+          "letter": "C",
+          "text": "vedado apenas se o suspeito for menor de 18 anos, sendo plenamente permitido caso se trate de adulto suspeito de furto.",
+          "distractorAnalysis": "Errada. Embora o Comentário recomende atenção especial para evitar uso contra crianças, a restrição de medida extrema protege igualmente adultos desarmados."
+        },
+        {
+          "letter": "D",
+          "text": "admitido desde que o policial efetue previamente um único disparo para o alto em meio à praça movimentada.",
+          "distractorAnalysis": "Errada. Em praça movimentada, disparo para o alto ou disparo letal sem risco iminente à vida expõe terceiros inocentes a perigo gravíssimo e desproporcional."
+        },
+        {
+          "letter": "E",
+          "text": "vedado, pois a força só pode ser empregada quando estritamente necessária e na medida exigida pelo dever, sendo a arma de fogo medida extrema reservada a casos de resistência armada ou risco à vida de outrem.",
+          "distractorAnalysis": "Correta. Aplica fielmente o art. 3º e seu Comentário oficial, vedando o disparo letal contra suspeito desarmado em fuga sem risco à vida."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme o art. 3º e seu Comentário, o uso de força exige estrita necessidade e proporcionalidade, sendo a arma de fogo medida extrema restrita à resistência armada ou risco à vida."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-068",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 68,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No exercício de suas funções, policiais frequentemente obtêm acesso a dados pessoais sensíveis, informações sobre vítimas e elementos sigilosos de investigações. Conforme o art. 4º do Código de Conduta da ONU para Funcionários Responsáveis pela Aplicação da Lei (1979), os assuntos de natureza confidencial em seu poder devem ser mantidos em sigilo, a menos que:",
+      "objectiveExplanation": "O art. 4º do Código de Conduta da ONU determina que os assuntos de natureza confidencial devem ser mantidos em sigilo, 'a não ser que o cumprimento do dever ou as necessidades da justiça estritamente exijam o contrário'.",
+      "deepExplanation": "A proteção à intimidade, honra e privacidade (art. 12 da DUDH) reflete-se diretamente no dever policial de confidencialidade previsto no art. 4º do Código de Conduta da ONU. O agente não pode divulgar, vazar ou comercializar informações de vítimas, testemunhas ou investigados para a imprensa, redes sociais ou terceiros curiosos. A exceção é dupla e restrita ('estritamente'): **o cumprimento do dever** ou **as necessidades da justiça**.",
+      "legalFoundation": "Art. 4º (e Comentário) do Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei (Resolução nº 34/169 da AGNU, 1979).",
+      "resolutionStrategy": "1. Memorize a exceção exata do art. 4º: 'cumprimento do dever' OU 'necessidades da justiça' (sempre de modo estrito!). 2. Descarte divulgação à mídia por interesse de audiência ou redes sociais.",
+      "trapAnalysis": "A banca costuma trocar 'necessidades da justiça' por 'interesse da imprensa', 'curiosidade popular' ou 'divulgação preventiva em redes sociais da corporação'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a imprensa solicite tais informações para ampliação de audiência em casos de repercussão policial.",
+          "distractorAnalysis": "Errada. O interesse comercial ou de audiência da mídia não autoriza o policial a quebrar o sigilo de assuntos confidenciais."
+        },
+        {
+          "letter": "B",
+          "text": "o cumprimento do dever ou as necessidades da justiça estritamente exijam o contrário.",
+          "distractorAnalysis": "Correta. Reproduz literalmente a exceção estrita estabelecida no art. 4º do Código de Conduta da ONU."
+        },
+        {
+          "letter": "C",
+          "text": "o suspeito já possua antecedentes criminais por delitos patrimoniais registrados em outro Estado.",
+          "distractorAnalysis": "Errada. Antecedentes criminais não afastam o dever geral de sigilo quanto a dados pessoais e informações confidenciais sob guarda policial."
+        },
+        {
+          "letter": "D",
+          "text": "se trate de operação ostensiva filmada por populares, hipótese em que todo o conteúdo do boletim passa a ser divulgável em redes sociais pessoais do policial.",
+          "distractorAnalysis": "Errada. Ainda que a abordagem ocorra em via pública, informações confidenciais e dados pessoais obtidos em razão da função permanecem sob dever de sigilo."
+        },
+        {
+          "letter": "E",
+          "text": "o superior hierárquico autorize verbalmente o compartilhamento com terceiros particulares para fins comerciais.",
+          "distractorAnalysis": "Errada. A utilização ou divulgação para fins comerciais ou privados estranhos ao dever e à justiça viola frontalmente o art. 4º."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 4º do Código de Conduta da ONU impõe sigilo sobre assuntos confidenciais, salvo se o cumprimento do dever ou as necessidades da justiça estritamente exigirem o contrário."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-069",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 69,
+      "questionType": "literalidade_normativa",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando os artigos 5º e 6º do Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei (Resolução nº 34/169/1979 da ONU), que tratam respectivamente da vedação à tortura e da proteção à saúde das pessoas sob custódia, assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "É incorreto afirmar que o policial pode tolerar tortura ou negar assistência médica imediata quando o preso estiver detido por crime grave; os arts. 5º e 6º proíbem infligir, instigar ou tolerar tortura sob qualquer pretexto e impõem o dever de assegurar plena proteção à saúde e atenção médica imediata sempre que necessário.",
+      "deepExplanation": "O **art. 5º** do Código proíbe o policial de infligir, instigar ou tolerar qualquer ato de tortura ou tratamento cruel, desumano ou degradante — ressaltando expressamente que **nenhuma circunstância excepcional** (ameaça de guerra, ameaça à segurança nacional, instabilidade política interna ou ordem de superior) pode justificá-lo. Já o **art. 6º** estabelece dever positivo de cuidado: os funcionários devem assegurar plena proteção à saúde das pessoas sob sua custódia e, em particular, **tomar medidas imediatas para assegurar atenção médica sempre que necessário**.",
+      "legalFoundation": "Arts. 5º e 6º do Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei (Resolução nº 34/169 da AGNU, 1979).",
+      "resolutionStrategy": "1. Foque no comando INCORRETA. 2. Revise: art. 5º (não infligir, não instigar, não tolerar tortura — zero exceções); art. 6º (proteção à saúde e atenção médica imediata). 3. Localize a exceção de 'segurança nacional' ou 'negação de atendimento médico'.",
+      "trapAnalysis": "A banca costuma trocar 'ordem de superior não justifica' por 'ordem de superior atenua ou justifica em ameaça à segurança nacional' ou restringir atendimento médico aos casos de risco de morte imediato.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nenhum funcionário responsável pela aplicação da lei pode infligir, instigar ou tolerar qualquer ato de tortura ou outro tratamento ou pena cruel, desumano ou degradante.",
+          "distractorAnalysis": "Correta conforme o Código. Reproduz literalmente a parte inicial do art. 5º."
+        },
+        {
+          "letter": "B",
+          "text": "Nenhuma ameaça de guerra, instabilidade política interna ou outra emergência pública pode ser invocada como justificativa para a tortura.",
+          "distractorAnalysis": "Correta conforme o Código. Reflete literalmente o art. 5º, parte final."
+        },
+        {
+          "letter": "C",
+          "text": "Os funcionários responsáveis pela aplicação da lei devem assegurar plena proteção da saúde das pessoas sob sua custódia.",
+          "distractorAnalysis": "Correta conforme o Código. Reproduz fielmente a primeira parte do art. 6º."
+        },
+        {
+          "letter": "D",
+          "text": "O policial poderá invocar ordem de superior hierárquico ou ameaça à segurança nacional para tolerar ato de tortura, bem como adiar atenção médica do custodiado até a conclusão do inquérito.",
+          "distractorAnalysis": "Incorreta (gabarito). Viola diretamente ambos os artigos: o art. 5º proíbe invocar ordem superior ou segurança nacional para tolerar tortura, e o art. 6º exige medidas imediatas de atenção médica."
+        },
+        {
+          "letter": "E",
+          "text": "Em particular, o agente deve tomar medidas imediatas para assegurar atenção médica à pessoa custodiada sempre que necessário.",
+          "distractorAnalysis": "Correta conforme o Código. Reproduz literalmente a segunda parte do art. 6º."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Os arts. 5º e 6º do Código da ONU proíbem tolerar tortura mesmo sob ordem superior ou ameaça à segurança nacional e impõem atenção médica imediata sempre que necessário."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-070",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 70,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante patrulhamento ostensivo, um soldado da PMBA presencia outro integrante da guarnição exigindo vantagem indevida de um comerciante em troca de omitir a lavratura de ocorrência legal (ato de corrupção). À luz dos artigos 7º e 8º do Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei (ONU, 1979), a conduta exigida do soldado que presenciou o fato é:",
+      "objectiveExplanation": "Pelo art. 7º, os agentes devem opor-se rigorosamente a qualquer ato de corrupção e combatê-lo; e pelo art. 8º, quando tiverem motivos para crer que ocorreu ou está para ocorrer violação do Código, devem informar o assunto às autoridades superiores e, se necessário, a outras autoridades apropriadas com poderes de revisão ou reparação.",
+      "deepExplanation": "Os dois artigos finais do Código de Conduta da ONU fecham o ciclo ético da atividade policial: o **art. 7º** determina que nenhum funcionário cometerá qualquer ato de corrupção, devendo ainda opor-se rigorosamente a tais atos e combatê-los. Já o **art. 8º** consagra o dever de lealdade à lei (e não ao erro corporativo): os agentes devem respeitar a lei e o Código, prevenir violações e, quando tiverem motivos para acreditar que **ocorreu ou está para ocorrer** uma violação, devem **comunicar imediatamente o fato às suas autoridades superiores e, quando necessário, a outras autoridades apropriadas ou órgãos dotados de poderes de revisão ou reparação** (como Ministério Público ou Corregedoria).",
+      "legalFoundation": "Arts. 7º e 8º do Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei (Resolução nº 34/169 da AGNU, 1979).",
+      "resolutionStrategy": "1. Identifique a violação: ato de corrupção (art. 7º). 2. Aplique o dever de reação do art. 8º: não basta não participar — é obrigatório opor-se e comunicar às autoridades superiores e, se necessário, a órgãos apropriados de controle.",
+      "trapAnalysis": "A banca explora o falso 'espírito de corpo', sugerindo que o policial deve silenciar, apenas advertir verbalmente o colega ou aguardar autorização do próprio infrator para reportar o crime.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "silenciar em respeito ao espírito de corpo da guarnição, desde que não aceite parte da vantagem financeira exigida.",
+          "distractorAnalysis": "Errada. O art. 7º exige oposição rigorosa e combate ativo à corrupção, e o art. 8º impõe o dever de comunicar a violação."
+        },
+        {
+          "letter": "B",
+          "text": "advertir verbalmente o colega em particular e encerrar o assunto, pois o art. 8º veda comunicar desvios de conduta a superiores hierárquicos.",
+          "distractorAnalysis": "Errada. O art. 8º ordena exatamente o oposto: comunicar imediatamente o fato às autoridades superiores e, se necessário, a outros órgãos apropriados."
+        },
+        {
+          "letter": "C",
+          "text": "opor-se rigorosamente ao ato de corrupção e informar o fato às autoridades superiores e, quando necessário, a outros órgãos apropriados com poderes de revisão ou reparação.",
+          "distractorAnalysis": "Correta. Expressa com exatidão os deveres cumulativos impostos pelos arts. 7º e 8º do Código de Conduta da ONU."
+        },
+        {
+          "letter": "D",
+          "text": "aguardar o término do estágio probatório ou a iniciativa exclusiva da vítima para só então registrar denúncia anônima.",
+          "distractorAnalysis": "Errada. O dever de prevenção e comunicação do art. 8º é imediato e independe de reclamação da vítima ou de tempo de serviço do policial."
+        },
+        {
+          "letter": "E",
+          "text": "abster-se de comunicar a órgãos externos mesmo que os superiores hierárquicos sejam coniventes com a prática de corrupção.",
+          "distractorAnalysis": "Errada. O art. 8º prevê expressamente que a comunicação deve ser dirigida também a outras autoridades ou órgãos apropriados dotados de poderes de revisão ou reparação quando necessário."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Os arts. 7º e 8º do Código de Conduta da ONU impõem combate rigoroso à corrupção e comunicação imediata às autoridades superiores e, se necessário, a outros órgãos apropriados de revisão ou reparação."
+      }
+    }
+  ]
+}

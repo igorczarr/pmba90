@@ -1,0 +1,3446 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "user_archive",
+    "title": "Simulado Acervo PMBA 2017 (SimuladosBR — 80q)",
+    "boardName": "IBFC-REF",
+    "examYear": 2017,
+    "documentFilename": "Simulado-Gratis-Concurso-PMBA-2017-Soldado.pdf",
+    "licenseNotes": "Simulado do acervo em storage/ com gabarito extraído da página final do PDF.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "SIM-2017-PMBA-Q001",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 1,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "As palavras área, distúrbio, método e próprias são acentuadas, respectivamente, pelas regras de",
+      "sourcePage": 2,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "proparoxítona, proparoxítona, proparoxítona e paroxítona."
+        },
+        {
+          "letter": "B",
+          "text": "proparoxítona, paroxítona, proparoxítona e proparoxítona."
+        },
+        {
+          "letter": "C",
+          "text": "oxítona, proparoxítona, paroxítona e proparoxítona."
+        },
+        {
+          "letter": "D",
+          "text": "paroxítona, paroxítona, proparoxítona e paroxítona."
+        },
+        {
+          "letter": "E",
+          "text": "oxítona, paroxítona, proparoxítona e proparoxítona."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q002",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 2,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A opção em que todas as palavras recebem acento gráfico pela mesma regra é:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ninguém – próprio – tríplice."
+        },
+        {
+          "letter": "B",
+          "text": "pirâmides – Éden – ninguém."
+        },
+        {
+          "letter": "C",
+          "text": "história – matemático – Éden."
+        },
+        {
+          "letter": "D",
+          "text": "tríplice – pirâmides – matemático."
+        },
+        {
+          "letter": "E",
+          "text": "próprio – história – superá-las."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q003",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-REG-01"
+      ],
+      "questionNumber": 3,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A única oração que admite uso de crase é:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O dia a dia dela é intenso."
+        },
+        {
+          "letter": "B",
+          "text": "Isso passará a ser regra de agora em diante."
+        },
+        {
+          "letter": "C",
+          "text": "O setor funciona de segunda a sábado."
+        },
+        {
+          "letter": "D",
+          "text": "Estão todos rindo a toa com o aumento de salário."
+        },
+        {
+          "letter": "E",
+          "text": "O recado será repassado a todos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q004",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 4,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinalar a alternativa que apresenta o verbo empregado no mesmo tempo e modo verbal que o verbo sublinhado em “Era essa a decoração de apenas um dos...”:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "“... passou o poder de mãe para filha...”"
+        },
+        {
+          "letter": "B",
+          "text": "“... que fica no núcleo celular...”"
+        },
+        {
+          "letter": "C",
+          "text": "“... motivo pelo qual não se conhecia...”"
+        },
+        {
+          "letter": "D",
+          "text": "“... teria aumentado a erosão do solo...”"
+        },
+        {
+          "letter": "E",
+          "text": "“... que cada ‘condomínio’ desses fosse dominado...”"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q005",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-CONC-01"
+      ],
+      "questionNumber": 5,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a única alternativa que apresenta equívoco quanto à concordância nominal:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Seguem apensas aos documentos várias observações."
+        },
+        {
+          "letter": "B",
+          "text": "Por ter recebido um belo ramalhete de flores a professora agradeceu com um muito obrigado."
+        },
+        {
+          "letter": "C",
+          "text": "Havia bastantes crianças naquela festa."
+        },
+        {
+          "letter": "D",
+          "text": "Os primos João e Paulo são amigos desde a infância."
+        },
+        {
+          "letter": "E",
+          "text": "Carne é bom para a saúde."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q006",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 6,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em “Essa doença, normalmente, não aparece do nada.”, o verbo destacado exerce a função sintática de:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "verbo intransitivo."
+        },
+        {
+          "letter": "B",
+          "text": "verbo transitivo indireto."
+        },
+        {
+          "letter": "C",
+          "text": "verbo transitivo direto."
+        },
+        {
+          "letter": "D",
+          "text": "verbo transitivo direto e indireto."
+        },
+        {
+          "letter": "E",
+          "text": "verbo de ligação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q007",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 7,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Transpondo para a voz passiva analítica a frase “Ele fazia piadas de cunho sexual o tempo todo”, a alternativa correta é:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "piadas de cunho sexual eram feitas por ele."
+        },
+        {
+          "letter": "B",
+          "text": "piadas de cunho sexual foram feitas por ele."
+        },
+        {
+          "letter": "C",
+          "text": "fizeram-se piadas de cunho sexual."
+        },
+        {
+          "letter": "D",
+          "text": "fez-se piadas de cunho sexual."
+        },
+        {
+          "letter": "E",
+          "text": "piadas de cunho sexual por ele seriam feitas. Texto I (Questões 8 a10) O problema de São Paulo, dizia o Vinicius, “é que você anda, anda, anda e nunca chega a Ipanema”. Se tomarmos “Ipanema” ao pé da letra, a frase é absurda e cômica. Tomando “Ipanema” como um símbolo, no entanto, como um exemplo de alívio, promessa de alegria em meio à vida dura da cidade, a frase passa a ser de um triste realismo: o problema de São Paulo é que você anda, anda, anda e nunca chega a alívio algum. O Ibirapuera, o parque do Estado, o Jardim da Luz são uns raros respiros perdidos entre o mar de asfalto, a floresta de lajes batidas e os Corcovados de concreto armado. O paulistano, contudo, não é de jogar a toalha – prefere estendê-la e se deitar em cima, caso lhe concedam dois metros quadrados de chão. É o que vemos nas avenidas abertas aos pedestres, nos fins de semana: basta liberarem um pedacinho do cinza e surgem revoadas de patinadores, maracatus, big bands, corredores evangélicos, góticos satanistas, praticantes de ioga, dançarinos de tango, barraquinhas de yakissoba e barris de cerveja artesanal. Tenho estado atento às agruras e oportunidades da cidade porque, depois de cinco anos vivendo na Granja Viana, vim morar em Higienópolis. Lá em Cotia, no fim da tarde, eu corria em volta de um lago, desviando de patos e assustando jacus. Agora, aos domingos, corro pela Paulista ou Minhocão e, durante a semana, venho testando diferentes percursos. Corri em volta do parque Buenos Aires e do cemitério da Consolação, ziguezagueei por Santa Cecília e pelas encostas do Sumaré, até que, na última terça, sem querer, descobri um insuspeito parque noturno com bastante gente, quase nenhum carro e propício a todo tipo de atividades: o estacionamento do estádio do Pacaembu."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q008",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 8,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "É correto afirmar que, do ponto de vista do autor, o paulistano",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "busca em Ipanema o contato com a natureza exuberante que não consegue achar em sua cidade."
+        },
+        {
+          "letter": "B",
+          "text": "sabe como vencer a rudeza da paisagem de São Paulo, encontrando nesta espaços para o lazer."
+        },
+        {
+          "letter": "C",
+          "text": "se vê impedido de realizar atividades esportivas, no mar de asfalto que é São Paulo."
+        },
+        {
+          "letter": "D",
+          "text": "tem feito críticas à cidade, porque ela não oferece atividades recreativas a seus habitantes."
+        },
+        {
+          "letter": "E",
+          "text": "toma Ipanema como um símbolo daquilo que se pode alcançar, apesar de muito andar e andar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q009",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-CONC-01"
+      ],
+      "questionNumber": 9,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que dá nova redação à passagem – O paulistano, contudo, não é de jogar a toalha – prefere estendê-la e se deitar em cima, caso lhe concedam dois metros quadrados de chão. – atendendo à norma- padrão de concordância.",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cem por cento dos paulistanos não joga a toalha – acha preferível estendê-la para que se deite sobre elas, caso seja dado a eles dois metros quadrados de chão."
+        },
+        {
+          "letter": "B",
+          "text": "Os paulistanos não jogam a toalha – acham preferíveis estendê-la e se deitar em cima, caso lhes deem dois metros quadrados de chão."
+        },
+        {
+          "letter": "C",
+          "text": "Mais de um paulistano não são de jogar a toalha – acham preferíveis estendê-la e se deitarem em cima, caso se dê a eles dois metros de chão."
+        },
+        {
+          "letter": "D",
+          "text": "Para os paulistanos, não se joga a toalha – é preferível que seja estendida, para que possam deitar-se sobre ela, caso lhes sejam dados dois metros quadrados de chão."
+        },
+        {
+          "letter": "E",
+          "text": "A maior parte dos paulistanos, contudo, não são de jogarem a toalha – acha preferível elas serem estendidas e deitar-se em cima, caso lhe seja dado dois metros de chão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q010",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 10,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa cuja frase contém palavras empregadas em sentido figurado, no contexto em que se encontram.",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Corri em volta do parque Buenos Aires e do cemitério da Consolação..."
+        },
+        {
+          "letter": "B",
+          "text": "O Ibirapuera, o parque do Estado, o Jardim da Luz são uns raros respiros perdidos entre o mar de asfalto..."
+        },
+        {
+          "letter": "C",
+          "text": "... parque noturno com bastante gente, quase nenhum carro e propício a todo tipo de atividades..."
+        },
+        {
+          "letter": "D",
+          "text": "Lá em Cotia, no fim da tarde, eu corria em volta de um lago, desviando de patos..."
+        },
+        {
+          "letter": "E",
+          "text": "É o que vemos nas avenidas abertas aos pedestres, nos fins de semana..."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q011",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 11,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Dos 26 funcionários de um departamento numa instituição de ensino, 18 são mulheres. Qual é a probabilidade de, num sorteio de uma coleção de livros realizado pelo departamento, o sorteado ser homem?",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aproximadamente 30%"
+        },
+        {
+          "letter": "B",
+          "text": "Aproximadamente 31%"
+        },
+        {
+          "letter": "C",
+          "text": "Aproximadamente 20%"
+        },
+        {
+          "letter": "D",
+          "text": "Aproximadamente 21%"
+        },
+        {
+          "letter": "E",
+          "text": "Aproximadamente 40%"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q012",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 12,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Observe a sequência numérica: 3, 7, 16, 35, 74, ... É correto afirmar que o sétimo termo dessa sequência corresponde a:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "133"
+        },
+        {
+          "letter": "B",
+          "text": "153"
+        },
+        {
+          "letter": "C",
+          "text": "204"
+        },
+        {
+          "letter": "D",
+          "text": "312"
+        },
+        {
+          "letter": "E",
+          "text": "188."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q013",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 13,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O salário de Marcos é R$ 840,00 (oitocentos e quarenta reais). Desse valor, ele gastou 1/4 com vestimenta; 2/5 do salário com aluguel e 3/10 do salário com mercado. Nessas condições, o valor que ainda lhe restou do salário foi:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 168,00 (cento e sessenta e oito reais)"
+        },
+        {
+          "letter": "B",
+          "text": "R$ 84,00 (oitenta e quatro reais)"
+        },
+        {
+          "letter": "C",
+          "text": "R$ 126,00 (cento e vinte e seis reais)"
+        },
+        {
+          "letter": "D",
+          "text": "R$ 42,00 (quarenta e dois reais)"
+        },
+        {
+          "letter": "E",
+          "text": "R$ 252,00 (duzentos e cinquenta e dois reais)"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q014",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 14,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com a equivalência lógica, a negação da frase “Ana é dentista ou não fez universidade” é:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ana não é dentista ou fez universidade"
+        },
+        {
+          "letter": "B",
+          "text": "Ana não é dentista e não fez universidade"
+        },
+        {
+          "letter": "C",
+          "text": "Ana não é dentista e fez universidade"
+        },
+        {
+          "letter": "D",
+          "text": "Ana é dentista ou fez universidade"
+        },
+        {
+          "letter": "E",
+          "text": "Se Ana é dentista, então não fez universidade"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q015",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 15,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A negação lógica da afirmação: “Corro bastante e não tomo chuva” é",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Não corro bastante e tomo chuva."
+        },
+        {
+          "letter": "B",
+          "text": "Tomo chuva ou não corro bastante."
+        },
+        {
+          "letter": "C",
+          "text": "Tomo chuva porque não corro bastante."
+        },
+        {
+          "letter": "D",
+          "text": "Se eu corro bastante, então não tomo chuva."
+        },
+        {
+          "letter": "E",
+          "text": "Corro bastante ou tomo chuva."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q016",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-REP-01"
+      ],
+      "questionNumber": 16,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante o governo ditatorial do presidente Getúlio Vargas entre 1937 e 1945, o governo brasileiro oficializou uma política de ocupação da região norte do país ao ver na Amazônia uma importância estratégica. A marcha para o oeste, como ficou conhecida a iniciativa do governo varguista, foi possível graças aos incentivos financeiros do estado brasileiro, visando à exploração econômica da região. Em relação à política varguista de ocupação dessa área do país, é correto destacar:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a imediata definição do território dos indígenas sem que houvesse problemas nesse processo;"
+        },
+        {
+          "letter": "B",
+          "text": "a ausência de preocupação oficial do governo com a preservação do bioma da região norte;"
+        },
+        {
+          "letter": "C",
+          "text": "a presença do capital externo como exclusivo investidor na exploração da região norte;"
+        },
+        {
+          "letter": "D",
+          "text": "a opção do governo varguista na criação da indústria de base na região norte;"
+        },
+        {
+          "letter": "E",
+          "text": "a presença do capital privado nacional no desenvolvimento do transporte da região norte."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q017",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-REP-01"
+      ],
+      "questionNumber": 17,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No início da Primeira República (1889-1930), a oligarquia governante teve que enfrentar, no sertão baiano, um movimento social denominado:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cabanagem."
+        },
+        {
+          "letter": "B",
+          "text": "Campanha Civilista."
+        },
+        {
+          "letter": "C",
+          "text": "Levante do Contestado."
+        },
+        {
+          "letter": "D",
+          "text": "Revolta de Canudos."
+        },
+        {
+          "letter": "E",
+          "text": "Revolução Farroupilha."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q018",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 18,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em relação à participação do Brasil na 2.ª Guerra Mundial, é correto afirmar que o país",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "manteve neutralidade política, não participando do conflito."
+        },
+        {
+          "letter": "B",
+          "text": "enviou apenas um corpo médico para o conflito, e não soldados."
+        },
+        {
+          "letter": "C",
+          "text": "lutou ao lado dos Aliados: Inglaterra, França, Estados Unidos e União Soviética."
+        },
+        {
+          "letter": "D",
+          "text": "lutou ao lado do Eixo: Itália, Alemanha e Japão."
+        },
+        {
+          "letter": "E",
+          "text": "participou do conflito, do início ao fim da guerra (1939- 1945)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q019",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-REP-01"
+      ],
+      "questionNumber": 19,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O processo de abertura política no Brasil, ao final do período de regime militar, foi marcado",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "pela denominada “teoria dos dois demônios”, discurso oficial que culpava os grupos guerrilheiros e o imperialismo soviético pelo endurecimento do autoritarismo no Brasil e nos países vizinhos."
+        },
+        {
+          "letter": "B",
+          "text": "pelo chamado “entulho autoritário”, pois a Constituição outorgada em 1967 continuou vigente, mantiveram-se os cargos “biônicos” e persistiu prática da decretação de Atos Institucionais durante a década de 1980."
+        },
+        {
+          "letter": "C",
+          "text": "pela lógica do “ajuste de contas”, pois, ainda que o governo encampasse uma abertura “lenta, gradual e irrestrita”, os setores populares organizaram greves nacionais que culminaram na realização de eleições diretas para presidente em 1985."
+        },
+        {
+          "letter": "D",
+          "text": "pelo caráter de “transição negociada”, uma vez que prevaleceram pressões por parte dos setores afinados com o regime e concessões dos movimentos pela democratização, em um complexo jogo político que se estendeu pelos anos 1980."
+        },
+        {
+          "letter": "E",
+          "text": "pela busca da “conciliação nacional” ao se instituírem as Comissões da Verdade que conseguiram, com o aval do primeiro governo civil pós-ditadura, atender as demandas por “verdade, justiça e reparação” da sociedade brasileira."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q020",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-BA-01"
+      ],
+      "questionNumber": 20,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Bahia é o coração histórico do Brasil. É a terra onde pisaram os primeiros europeus, e o local dos primeiros povoados, da primeira cidade e da primeira capital do Brasil. A Bahia foi por muito tempo o centro político, comercial e cultural do País, sendo também o local do primeiro grande porto e da primeira grande casa de espetáculos. A Bahia foi a primeira sede da Corte, em 1808, e também o palco das principais lutas pela Independência do Brasil. No final do século XVIII, a Bahia foi o palco de uma revolução social, que buscava a proclamação de uma República Bahinense, com igualdade de direitos para todos. Esse movimento recebeu o nome de",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Balaiada."
+        },
+        {
+          "letter": "B",
+          "text": "Sabinada."
+        },
+        {
+          "letter": "C",
+          "text": "Cabanada."
+        },
+        {
+          "letter": "D",
+          "text": "Conjuração Baiana."
+        },
+        {
+          "letter": "E",
+          "text": "Inconfidência Baiana."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q021",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 21,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "É uma forma de relevo plana ou pouco inclinada, pouco acidentada, predominando a acumulação de sedimentos. Podem ser costeira, quando resulta do levantamento da plataforma continental, aluviais, resultado da acumulação de sedimentos feitos pelos rios e de piemonte, quando é formada na parte baixa entre as montanhas. O conceito acima refere- se a forma de relevo denominado(a) de:",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Planalto."
+        },
+        {
+          "letter": "B",
+          "text": "Planície."
+        },
+        {
+          "letter": "C",
+          "text": "Depressão."
+        },
+        {
+          "letter": "D",
+          "text": "Montanha."
+        },
+        {
+          "letter": "E",
+          "text": "Chapada."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q022",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-HUM-01"
+      ],
+      "questionNumber": 22,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O seringueiro Chico Mendes, assassinado em 1988, defendia a integridade da floresta amazônica e a regularização da situação fundiária das populações remanescentes do ciclo da borracha em pleno momento de disputas pela posse de terras que haviam tomado as décadas de 1970 e 1980 no Acre. Essas disputas ocorreram, entre outros motivos, pela iniciativa de conversão da floresta em grandes projetos empresariais de:",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "produção apicultora"
+        },
+        {
+          "letter": "B",
+          "text": "exploração de ouro."
+        },
+        {
+          "letter": "C",
+          "text": "complexos industriais."
+        },
+        {
+          "letter": "D",
+          "text": "exploração da ranicultura"
+        },
+        {
+          "letter": "E",
+          "text": "produção pecuária"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q023",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 23,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quando uma nuvem (neblina) penetra numa floresta, as gotículas de água que caem no solo são depositadas e se acumulam na folhagem. Essas gotículas são:",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "descarga de condensação;"
+        },
+        {
+          "letter": "B",
+          "text": "sobrecarga hídrica;"
+        },
+        {
+          "letter": "C",
+          "text": "chuva residual;"
+        },
+        {
+          "letter": "D",
+          "text": "cabeça d’água;"
+        },
+        {
+          "letter": "E",
+          "text": "precipitação oculta."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q024",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 24,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Observe estas três afirmações sobre o Estado da Bahia: I – A Bahia é o quinto maior estado brasileiro em extensão territorial. II – A Bahia é o Estado que tem o maior número de divisas com outros estados. III – O rio mais importante da Bahia é o São Francisco, que cruza o estado do sul para o norte. Quantas dessas afirmações estão corretas?",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Todas as três."
+        },
+        {
+          "letter": "B",
+          "text": "Nenhuma das três."
+        },
+        {
+          "letter": "C",
+          "text": "Apenas as duas últimas."
+        },
+        {
+          "letter": "D",
+          "text": "Apenas as duas primeiras."
+        },
+        {
+          "letter": "E",
+          "text": "Apenas a primeira e a terceira."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q025",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 25,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a opção em que todos os estados apresentados pertencem à região Nordeste do Brasil.",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pernambuco, Sergipe e Ceará."
+        },
+        {
+          "letter": "B",
+          "text": "Alagoas, Pará e Bahia."
+        },
+        {
+          "letter": "C",
+          "text": "Ceará, Fernando de Noronha e Maranhão."
+        },
+        {
+          "letter": "D",
+          "text": "Paraíba, Espírito Santo e Rio Grande do Norte."
+        },
+        {
+          "letter": "E",
+          "text": "Mato Grosso do Sul, Acre e Roraima."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q026",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 26,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O ministro (...) foi escolhido para ser o novo relator dos processos da Operação Lava Jato no STF (Supremo Tribunal Federal), em sorteio realizado nesta quinta-feira (02.02) por determinação da presidente da Corte, ministra Cármen Lúcia. O ministro vai herdar os processos ligados à operação que estavam com o ministro Teori Zavaski, morto num acidente aéreo em janeiro. Estavam sob a relatoria de Teori 16 denúncias e outros 58 inquéritos relacionados à Lava Jato. O novo relator escolhido por sorteio é o ministro",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Alexandre de Moraes."
+        },
+        {
+          "letter": "B",
+          "text": "Dias Toffoli."
+        },
+        {
+          "letter": "C",
+          "text": "Edson Fachin."
+        },
+        {
+          "letter": "D",
+          "text": "Gilmar Mendes."
+        },
+        {
+          "letter": "E",
+          "text": "Luiz Fux."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q027",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 27,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Preencha a lacuna do texto a seguir com a alternativa correta. Donald John Trump é um empresário e personalidade americana. Ele se tornou o 45º presidente dos Estados Unidos na eleição de 2016, eleito pelo Hillary Clinton.",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Partido Cristão"
+        },
+        {
+          "letter": "B",
+          "text": "Partido Conservador Anglicano"
+        },
+        {
+          "letter": "C",
+          "text": "Partido Republicano"
+        },
+        {
+          "letter": "D",
+          "text": "Partido Democrata"
+        },
+        {
+          "letter": "E",
+          "text": "Partido Ateu"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q028",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 28,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Observa-se no cenário mundial da atualidade a crescente busca por fontes alternativas de energia que tenham impacto cada vez menor para o meio ambiente. As chamadas energias limpas são caracterizadas por não emitirem poluentes na atmosfera nem liberarem, durante seu processo de produção ou consumo, gases ou resíduos que contribuam para o aumento do efeito estufa e do aquecimento global. Qual alternativa NÃO pode ser considerada um tipo de energia limpa?",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Maremotriz."
+        },
+        {
+          "letter": "B",
+          "text": "Biomassa."
+        },
+        {
+          "letter": "C",
+          "text": "Geotérmica."
+        },
+        {
+          "letter": "D",
+          "text": "Hidráulica."
+        },
+        {
+          "letter": "E",
+          "text": "Térmica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q029",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 29,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O presidente Michel Temer sancionou na noite desta sexta-feira o projeto de lei que regulamenta a terceirização no país. A iniciativa foi publicada em edição extra do “Diário Oficial da União” e inclui vetos parciais a três pontos da proposta.",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "isenta as empresas contratantes e contratadas dos serviços terceirizados de qualquer ação no âmbito da Justiça do Trabalho e determina que todos os trabalhadores terceirizados devem se constituir em microempresários, dessa forma responsáveis pelos tributos relacionados ao trabalho."
+        },
+        {
+          "letter": "B",
+          "text": "determina que todas as empresas privadas podem terceirizar qualquer atividade profissional, desde que todos os direitos trabalhistas sejam respeitados, e veta a utilização de trabalho terceirizado para as empresas de economia mista e a administração pública, com exceção para a área de saúde."
+        },
+        {
+          "letter": "C",
+          "text": "limita a terceirização do trabalhador à denominada atividade-meio e, em caso de litígio trabalhista, as empresas contratadas e contratantes devem ser acionadas conjuntamente na Justiça do Trabalho e dividirão os custos das indenizações relacionadas a tais processos."
+        },
+        {
+          "letter": "D",
+          "text": "impede que a empresa de terceirização subcontrate outras empresas, prática denominada de quarteirização, e amplia os direitos trabalhistas dos funcionários das empresas de terceirização, por exemplo o aumento da multa sobre o valor dos depósitos do FGTS em caso de demissão sem justa causa."
+        },
+        {
+          "letter": "E",
+          "text": "permite a terceirização de todas as atividades e autoriza a empresa de terceirização a subcontratar outras empresas para realizar serviços de contratação, remuneração e direção do trabalho e atribui à empresa terceirizada, em casos de ações trabalhistas, o pagamento dos direitos questionados na Justiça, se houver condenação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q030",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 30,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Colômbia e guerrilheiros assinam acordo que põe fim a mais de 50 anos de conflito armado, que, ao longo desses anos, deixou um saldo negativo de mais de 200 mil mortos. Todo esse conflito começou com reinvindicação de reforma agrária e ao longo do tempo a causa se transformou. Apontado como principal articulador para que esse acordo acontecesse, o presidente de Cuba, Raúl Castro, celebra em Havana o ato de assinatura, juntamente com o presidente colombiano, Juan Manuel Santos, e pelo principal chefe guerrilheiro, Rodrigo Londoño Echeverry, conhecido como \"Timochenko\". Esse grupo de guerrilheiros é conhecido pelo nome de:",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ASFARC"
+        },
+        {
+          "letter": "B",
+          "text": "FACC"
+        },
+        {
+          "letter": "C",
+          "text": "FARC"
+        },
+        {
+          "letter": "D",
+          "text": "ANFASQUE"
+        },
+        {
+          "letter": "E",
+          "text": "FARQUE"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q031",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 31,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A cerca dos instrumentos de tutela das liberdades, previstos na CRFB/88, afirma-se corretamente:",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Direito de petição e direito de ação são expressões sinônimas, segundo o entendimento do STF."
+        },
+        {
+          "letter": "B",
+          "text": "O pagamento de custas judiciais e do ônus da sucumbência é devido em sede de habeas corpus."
+        },
+        {
+          "letter": "C",
+          "text": "A repartição pública que obstruir o direito de certidão deverá ser compelida, mediante habeas data, a concedê-lo, sob pena de os seus titulares serem responsabilizados civil e criminalmente."
+        },
+        {
+          "letter": "D",
+          "text": "O mandado de injunção pode ser ajuizado coletivamente, embora inexista previsão expressa na CRFB/88."
+        },
+        {
+          "letter": "E",
+          "text": "Os brasileiros naturalizados não possuem legitimidade ativa para propor ação popular, direito este resguardado somente aos brasileiros natos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q032",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 32,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ressalvados os casos previstos na Constituição Federal, a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "títulos da dívida pública."
+        },
+        {
+          "letter": "B",
+          "text": "justa e prévia indenização em dinheiro."
+        },
+        {
+          "letter": "C",
+          "text": "títulos da dívida agrária."
+        },
+        {
+          "letter": "D",
+          "text": "precatórios judiciais."
+        },
+        {
+          "letter": "E",
+          "text": "ordens de pagamento do Tesouro."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q033",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 33,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos da Constituição Federal, os policiais militares estaduais têm, entre suas funções,",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a segurança nacional, se o caso."
+        },
+        {
+          "letter": "B",
+          "text": "a garantia dos poderes constitucionais."
+        },
+        {
+          "letter": "C",
+          "text": "a preservação da ordem pública."
+        },
+        {
+          "letter": "D",
+          "text": "a de polícia judiciária."
+        },
+        {
+          "letter": "E",
+          "text": "a apuração de infrações penais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q034",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-SEG-01"
+      ],
+      "questionNumber": 34,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Constituição de 1988 atribuiu a diversos órgãos o dever de zelar pela segurança pública. A respeito da divisão de competências entre esses órgãos, é correto afirmar que:",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a polícia federal deve realizar o patrulhamento ostensivo das rodovias federais;"
+        },
+        {
+          "letter": "B",
+          "text": "a polícia marítima federal é responsável pelas funções de polícia portuária;"
+        },
+        {
+          "letter": "C",
+          "text": "a polícia aeronáutica federal é responsável pelas funções de polícia aeroportuária;"
+        },
+        {
+          "letter": "D",
+          "text": "à guarda municipal incumbe a preservação da incolumidade das pessoas e do seu patrimônio;"
+        },
+        {
+          "letter": "E",
+          "text": "as polícias militares realizam a polícia ostensiva e a preservação da ordem pública."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q035",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 35,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com a CF, ao juiz",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "é garantida a inamovibilidade, ainda que haja motivo de interesse público que recomende sua remoção."
+        },
+        {
+          "letter": "B",
+          "text": "é permitido dedicar-se à atividade político- partidária, desde que ele esteja em disponibilidade."
+        },
+        {
+          "letter": "C",
+          "text": "que esteja em disponibilidade é permitido exercer qualquer outro cargo público."
+        },
+        {
+          "letter": "D",
+          "text": "é permitido receber custas em processo judicial, desde que ele esteja em disponibilidade."
+        },
+        {
+          "letter": "E",
+          "text": "é garantida a vitaliciedade, que, no primeiro grau, será adquirida após dois anos de exercício."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q036",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 36,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Poder Judiciário é organizado em harmonia com as diretrizes estabelecidas pela Constituição da República Federativa do Brasil, incluindo o modo de ingresso na carreira e os critérios de promoção. A esse respeito, é correto afirmar que:",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o acesso ao cargo de Desembargador do Tribunal de Justiça ocorre, exclusivamente, a partir de promoção na carreira;"
+        },
+        {
+          "letter": "B",
+          "text": "a promoção na carreira é definida, exclusivamente, pelo critério de merecimento;"
+        },
+        {
+          "letter": "C",
+          "text": "a unidade do Poder Judiciário permite que juízes vinculados aos Estados sejam transferidos para a União;"
+        },
+        {
+          "letter": "D",
+          "text": "os juízes comissionados são nomeados pelo Governador a partir de lista tríplice formada pelo Tribunal de Justiça;"
+        },
+        {
+          "letter": "E",
+          "text": "a promoção de juízes para o Tribunal de Justiça deve seguir, alternadamente, os critérios de antiguidade e merecimento."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q037",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 37,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Bartholomeu, dois meses antes de se eleger a deputado federal, cometeu crime de homicídio contra seu desafeto. O crime, no entanto, só foi descoberto após a diplomação. À luz das imunidades parlamentares, Bartholomeu:",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "não terá imunidade formal em relação ao processo, mas haverá deslocamento de competência para o STF."
+        },
+        {
+          "letter": "B",
+          "text": "terá imunidade formal em relação ao processo sendo sustada a ação penal."
+        },
+        {
+          "letter": "C",
+          "text": "não terá imunidade formal em relação ao processo, sendo julgado pela justiça de primeiro grau."
+        },
+        {
+          "letter": "D",
+          "text": "terá imunidade formal em relação ao processo, mas não em relação à prisão."
+        },
+        {
+          "letter": "E",
+          "text": "terá imunidade formal em relação ao processo, considerando que o crime fora descoberto após a diplomação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q038",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 38,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Compete privativamente à Câmara dos Deputados",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "processar e julgar os ministros do Supremo Tribunal Federal, nos crimes de responsabilidade."
+        },
+        {
+          "letter": "B",
+          "text": "elaborar o regimento interno do Senado Federal."
+        },
+        {
+          "letter": "C",
+          "text": "aprovar, previamente, a escolha de ministros do Tribunal de Contas da União."
+        },
+        {
+          "letter": "D",
+          "text": "autorizar a instauração de processo contra o presidente da República."
+        },
+        {
+          "letter": "E",
+          "text": "processar e julgar o presidente e o vice- presidente da República nos crimes de responsabilidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q039",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 39,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Tribunal de Contas do Estado da Bahia:",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Integra o Poder Judiciário estadual."
+        },
+        {
+          "letter": "B",
+          "text": "Não pode quebrar o sigilo bancário dos gestores cujas contas estejam submetidas a seu julgamento."
+        },
+        {
+          "letter": "C",
+          "text": "Tem competência para declarar a inelegibilidade dos candidatos cujas contas sejam por ele julgadas."
+        },
+        {
+          "letter": "D",
+          "text": "Possui um quinto de seus integrantes escolhidos entre advogados e membros do Ministério Público, alternadamente."
+        },
+        {
+          "letter": "E",
+          "text": "Fiscaliza a aplicação de recursos repassados pela União, mediante convênio, acordo, ajuste ou outros instrumentos congêneres para o Estado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q040",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 40,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos da Constituição do Estado da Bahia, é correto afirmar:",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É responsabilidade do Estado estabelecer política de combate e prevenção à violência contra a mulher negra, crianças, idosos e outros grupos socialmente vulneráveis."
+        },
+        {
+          "letter": "B",
+          "text": "A sociedade baiana é cultural e historicamente marcada pela presença da comunidade afro- brasileira vítima do racismo como forma de exclusão social."
+        },
+        {
+          "letter": "C",
+          "text": "O Estado da Bahia não pode manter relações internacionais com países que mantenham política oficial de discriminação racial."
+        },
+        {
+          "letter": "D",
+          "text": "A rede estadual de ensino e os cursos de formação e aperfeiçoamento do servidor público incluirão em seus programas disciplina que valorize a participação do negro na formação histórica da sociedade brasileira."
+        },
+        {
+          "letter": "E",
+          "text": "É dever da sociedade baiana integrar os povos indígenas à sua cultura, não prejudicar o ecossistema das terras indígenas originárias e reconhecer as lideranças indicadas pela Fundação Nacional do Índio - FUNAI."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q041",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 41,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em relação à Organização Internacional do Trabalho (OIT), assinale a opção correta.",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Como o trabalho constitui a única mercadoria de que dispõem os empregados para assegurar uma vida digna para si e para os seus dependentes, é dever fundamental da OIT assegurar a justa remuneração pelo trabalho."
+        },
+        {
+          "letter": "B",
+          "text": "A liberdade de expressão, apesar de não constar expressamente no atual documento constitutivo da OIT, é um dos princípios fundamentais da liberdade associativa dos empregadores."
+        },
+        {
+          "letter": "C",
+          "text": "Entre as obrigações da OIT inclui-se a de prestar auxílio na execução de programas destinados a proporcionar emprego integral para todos."
+        },
+        {
+          "letter": "D",
+          "text": "A estrutura da OIT, do tipo bipartida, é composta da Conferência Geral, competente para aprovar ou rejeitar as convenções e recomendações propostas, e da Diretoria-Geral, incumbida da presidência e da administração dos trabalhos da organização."
+        },
+        {
+          "letter": "E",
+          "text": "A Conferência Geral é integrada por delegados que representam, de forma paritária, empregados e empregadores de cada Estado-membro, sendo vedada a participação de representantes do governo na Conferência, ainda que sob a forma de indicação de candidatos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q042",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 42,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma pessoa de baixa visão tentou ingressar em repartição pública com o seu cão- guia. Entretanto, o atendente, mesmo depois de alertado que se tratava de um cão-guia, de forma educada, afirmou que a pessoa poderia entrar, mas animais não eram permitidos no local. Neste caso, o atendente",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "praticou ato de discriminação, mas este ato não pode ensejar a aplicação de multa."
+        },
+        {
+          "letter": "B",
+          "text": "praticou ato de discriminação, que inclusive pode ensejar a aplicação de multa."
+        },
+        {
+          "letter": "C",
+          "text": "não praticou ato de discriminação, porque a lei não assegura o direito de ingressar em prédios públicos com animais."
+        },
+        {
+          "letter": "D",
+          "text": "não praticou ato de discriminação, porque permitiu o ingresso da pessoa, apenas impediu que o animal ingressasse em área pública."
+        },
+        {
+          "letter": "E",
+          "text": "não praticou ato de discriminação, porque agiu educadamente e orientou a pessoa sobre as normas do prédio público."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q044",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 44,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O direito à busca da felicidade, verdadeiro postulado constitucional implícito e expressão de uma ideia-força, consoante decisão do Supremo Tribunal Federal, deriva do princípio da:",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "livre concorrência."
+        },
+        {
+          "letter": "B",
+          "text": "igualdade jurídica."
+        },
+        {
+          "letter": "C",
+          "text": "cidadania."
+        },
+        {
+          "letter": "D",
+          "text": "dignidade da pessoa humana."
+        },
+        {
+          "letter": "E",
+          "text": "soberania."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q045",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TRAT-01"
+      ],
+      "questionNumber": 45,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Declaração Americana dos Direitos e Deveres do Homem, também conhecido como Pacto de San Jose da Costa Rica, estabelece que",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "os direitos essenciais do homem derivam do fato de ele ser nacional de um determinado Estado e, por isso, merecem proteção no âmbito interno de cada país respectivamente."
+        },
+        {
+          "letter": "B",
+          "text": "os Estados-Partes, signatários da Convenção, obrigam-se a respeitar os direitos e liberdades nela reconhecidos e a garantir seu livre e pleno exercício, sem discriminação alguma, aos seus cidadãos nacionais."
+        },
+        {
+          "letter": "C",
+          "text": "os países que ainda não aboliram a pena de morte somente poderão impô-la aos delitos mais graves, tais como os crimes políticos, em cumprimento de sentença final de tribunal competente."
+        },
+        {
+          "letter": "D",
+          "text": "toda pessoa tem direito a ser indenizada por erro judiciário, no caso de haver sido condenada em sentença passada em julgado, conforme a lei estabelecer."
+        },
+        {
+          "letter": "E",
+          "text": "toda pessoa que for acusada de um delito tem direito a que se presuma sua inocência enquanto não se comprove legalmente sua culpa, mas, quando o delito em questão disser respeito à segurança nacional, a acusação formulada permanecerá sob sigilo, tendo acesso a ela apenas o Ministério Público."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q046",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 46,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O poder de polícia",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "é indelegável."
+        },
+        {
+          "letter": "B",
+          "text": "é delegável no âmbito da própria administração pública, em todas as suas dimensões, a pessoas jurídicas de direito privado e, também, a particulares."
+        },
+        {
+          "letter": "C",
+          "text": "é suscetível de delegação no âmbito da própria administração pública, desde que o delegatário não seja pessoa jurídica de direito privado."
+        },
+        {
+          "letter": "D",
+          "text": "pode ser delegado em sua dimensão fiscalizatória a pessoa jurídica de direito privado integrante da administração pública."
+        },
+        {
+          "letter": "E",
+          "text": "pode ser delegado em suas dimensões legislativa e sancionadora a pessoa jurídica de direito privado integrante da administração pública."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q047",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 47,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a opção correta com relação ao poder hierárquico.",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decorre do poder hierárquico o poder de revisão, por superior, dos atos praticados por subordinado."
+        },
+        {
+          "letter": "B",
+          "text": "A disciplina funcional guarda relação com o poder disciplinar, não se ligando ao poder hierárquico."
+        },
+        {
+          "letter": "C",
+          "text": "A avocação é regra ampla e geral cuja difusão deve ser estimulada em prol da eficiência."
+        },
+        {
+          "letter": "D",
+          "text": "A hierarquia administrativa é restrita ao Poder Executivo."
+        },
+        {
+          "letter": "E",
+          "text": "Subordinação e vinculação, como decorrências do poder hierárquico, são institutos que se confundem e que se caracterizam pelo controle que se dá no âmbito de um mesmo ente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q048",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 48,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Os servidores públicos estão sujeitos à hierarquia no exercício de suas atividades funcionais. Considerando esse aspecto,",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o poder disciplinar a que estão sujeitos é decorrente dessa hierarquia, visto que guarda relação com o vínculo funcional existente e observa a estrutura organizacional da Administração pública para identificação da autoridade competente para apuração e punição por infrações disciplinares."
+        },
+        {
+          "letter": "B",
+          "text": "submetem-se ao poder de tutela da Administração, que projeta efeitos internos, sobre órgãos e servidores, e externos, atingindo relações jurídicas contratuais travadas com terceiros."
+        },
+        {
+          "letter": "C",
+          "text": "conclui-se que o poder hierárquico é premissa para o poder disciplinar, ou seja, este somente tem lugar onde se identificam relações jurídicas hierarquizadas, funcional ou contratualmente, neste caso, em relação à prestação de serviços terceirizados."
+        },
+        {
+          "letter": "D",
+          "text": "o poder hierárquico autoriza a edição de atos normativos de caráter autônomo, com força de lei, no que se refere à disciplina jurídica dos direitos e deveres dos servidores públicos."
+        },
+        {
+          "letter": "E",
+          "text": "somente o poder hierárquico e o poder disciplinar produzem efeitos internos na Administração pública, tendo em vista que o poder de polícia e o poder regulamentar visam à produção de efeitos na esfera jurídica de direito privado, não podendo atingir a atuação de servidores públicos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q049",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 49,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Enquanto os requisitos dos atos administrativos constituem condições que devem ser observadas para sua válida edição, os atributos podem ser entendidos como as características inerentes aos atos administrativos. O atributo pelo qual o Poder Público exerce com agilidade suas atribuições, sendo este seu principal fundamento tendo em conta a defesa do interesse público, denomina- se:",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Presunção de legitimidade."
+        },
+        {
+          "letter": "B",
+          "text": "Tipicidade."
+        },
+        {
+          "letter": "C",
+          "text": "Imperatividade."
+        },
+        {
+          "letter": "D",
+          "text": "Autoexecutoriedade."
+        },
+        {
+          "letter": "E",
+          "text": "Discricionariedade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q050",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 50,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A extinção do ato administrativo quando o seu beneficiário deixa de cumprir os requisitos que deveria permanecer atendendo, como exigência para a manutenção do ato e de seus efeitos, funcionando, no mais das vezes, como uma sanção para aquele particular que deixou de cumprir as condições exigidas para a manutenção de um determinado ato, denomina-se:",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Revogação."
+        },
+        {
+          "letter": "B",
+          "text": "Cassação."
+        },
+        {
+          "letter": "C",
+          "text": "Caducidade."
+        },
+        {
+          "letter": "D",
+          "text": "Convalidação."
+        },
+        {
+          "letter": "E",
+          "text": "Anulação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q051",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 51,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Prefeito de determinado Município concedeu licença por motivo de doença em pessoa da família a servidor público municipal já falecido. Nesse caso, o ato administrativo citado apresenta vício de",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "objeto."
+        },
+        {
+          "letter": "B",
+          "text": "motivo."
+        },
+        {
+          "letter": "C",
+          "text": "forma."
+        },
+        {
+          "letter": "D",
+          "text": "sujeito."
+        },
+        {
+          "letter": "E",
+          "text": "finalidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q052",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 52,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quanto à classificação dos atos administrativos, é correto afirmar que os avisos, as admissões e os pareceres são, respectivamente, atos",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "negocial, ordinatório e normativo."
+        },
+        {
+          "letter": "B",
+          "text": "enunciativo, ordinatório e punitivo."
+        },
+        {
+          "letter": "C",
+          "text": "ordinatório, negocial e enunciativo."
+        },
+        {
+          "letter": "D",
+          "text": "punitivo, normativo e jurídico."
+        },
+        {
+          "letter": "E",
+          "text": "normativo, enunciativo e ordinatório."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q053",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 53,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A quem compete, no Estado da Bahia, julgar ação judicial contra ato disciplinar que tenha excluído policial militar da Corporação, a bem do serviço público?",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ao Conselho de Justiça."
+        },
+        {
+          "letter": "B",
+          "text": "Ao Tribunal de Justiça Militar."
+        },
+        {
+          "letter": "C",
+          "text": "Ao juiz de direito da Vara de Auditoria Militar."
+        },
+        {
+          "letter": "D",
+          "text": "Ao juiz de direito de Vara da Fazenda Pública."
+        },
+        {
+          "letter": "E",
+          "text": "Ao juiz federal da Vara Federal competente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q054",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 54,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quanto aos temas órgão público, Estado, Governo e Administração Pública, é correto afirmar que:",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o órgão público é desprovido de personalidade jurídica. Assim, eventual prejuízo causado pela Assembleia Legislativa do Estado do Acre deve ser imputado ao Estado do Acre."
+        },
+        {
+          "letter": "B",
+          "text": "governo democraticamente eleito e Estado são noções intercambiáveis para o Direito Administrativo."
+        },
+        {
+          "letter": "C",
+          "text": "fala-se em Administração Pública Extroversa para frisar a relação existente entre Administração Pública e seu corpo de agentes públicos."
+        },
+        {
+          "letter": "D",
+          "text": "a Administração Pública, sob o enfoque funcional, é representada pelos agentes públicos e seus bens."
+        },
+        {
+          "letter": "E",
+          "text": "um órgão público estadual pode ser criado por meio de Decreto do Chefe do Poder Executivo Estadual ou por meio de Portaria de Secretário de Estado, desde que editada por delegação do Governador."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q056",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 56,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos previstos no Código Penal, é correto afirmar que",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "se considera praticado o crime no momento do resultado."
+        },
+        {
+          "letter": "B",
+          "text": "a lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, salvo se decididos por sentença condenatória transitada em julgado."
+        },
+        {
+          "letter": "C",
+          "text": "o dia do começo deve ser excluído no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum."
+        },
+        {
+          "letter": "D",
+          "text": "o funcionário público que se apropria, por negligência, de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou o desvia, em proveito próprio, comete o crime de peculato- culposo."
+        },
+        {
+          "letter": "E",
+          "text": "exigir, para outrem, indiretamente, fora da função mas em razão dela, vantagem indevida caracteriza o crime de concussão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q057",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 57,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com relação à aplicação da lei penal, é INCORRETO afirmar:",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal."
+        },
+        {
+          "letter": "B",
+          "text": "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência."
+        },
+        {
+          "letter": "C",
+          "text": "Pode-se ser punido por fato que lei posterior deixe de considerar crime, se já houver sentença penal definitiva."
+        },
+        {
+          "letter": "D",
+          "text": "A pena cumprida no estrangeiro atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas."
+        },
+        {
+          "letter": "E",
+          "text": "Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento de seu resultado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q058",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 58,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Paulo, sabendo que seu desafeto Pedro não sabia nadar e desejando matá-lo, jogou-o nas águas, durante a travessia de um braço de mar. Todavia, ficou com pena da vítima, mergulhou e a retirou, antes que se afogasse. Nesse caso, ocorreu",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "crime putativo."
+        },
+        {
+          "letter": "B",
+          "text": "crime impossível."
+        },
+        {
+          "letter": "C",
+          "text": "desistência voluntária."
+        },
+        {
+          "letter": "D",
+          "text": "arrependimento eficaz."
+        },
+        {
+          "letter": "E",
+          "text": "crime tentado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q059",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 59,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Se o agente, para a prática de estelionato, utiliza-se de documento falsificado de forma grosseira, inidôneo para iludir a vítima, caracteriza-se",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "crime impossível."
+        },
+        {
+          "letter": "B",
+          "text": "crime provocado."
+        },
+        {
+          "letter": "C",
+          "text": "erro sobre elementos do tipo."
+        },
+        {
+          "letter": "D",
+          "text": "crime putativo."
+        },
+        {
+          "letter": "E",
+          "text": "tentativa de crime."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q060",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 60,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Terêncio, em razão da condição de sexo feminino, efetua disparo de arma de fogo contra sua esposa Efigênia, perceptivelmente grávida, todavia atingindo, por falta de habilidade no manejo da arma, Nereu, um vizinho, que morre imediatamente. Desconsiderando os tipos penais previstos no Estatuto do Desarmamento e levando em conta apenas as informações contidas no enunciado, é correto afirmar que Terêncio praticou crime(s)de:",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "feminicídio majorado."
+        },
+        {
+          "letter": "B",
+          "text": "aborto, na forma tentada, e homicídio."
+        },
+        {
+          "letter": "C",
+          "text": "homicídio culposo, feminicídio majorado, na forma tentada, e aborto, na forma tentada."
+        },
+        {
+          "letter": "D",
+          "text": "aborto, na forma tentada, e feminicídio majorado."
+        },
+        {
+          "letter": "E",
+          "text": "homicídio culposo e aborto, na forma tentada."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q061",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 61,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quanto ao crime de rixa previsto no artigo 137 do Código Penal (participar de rixa, salvo para separar os contendores), é correto afirmar que:",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "é crime comum, de dano, comissivo por omissão, coletivo, não transeunte como regra, unissubsistente, instantâneo."
+        },
+        {
+          "letter": "B",
+          "text": "é crime comum, de perigo, comissivo, coletivo, não transeunte como regra, plurissubsistente, instantâneo."
+        },
+        {
+          "letter": "C",
+          "text": "é crime próprio, de dano, comissivo, plurissubjetivo, transeunte como regra, plurissubsistente, permanente."
+        },
+        {
+          "letter": "D",
+          "text": "é crime próprio, de perigo, comissivo por omissão, monossubjetivo, não transeunte como regra, unissubsistente, permanente."
+        },
+        {
+          "letter": "E",
+          "text": "é crime comum, de perigo, comissivo, monossubjetivo, transeunte como regra, plurissubsistente, instantâneo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q062",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 62,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O crime de estupro de vulnerável (art. 217-A do CP):",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "pode ser praticado mediante conjunção carnal ou ato libidinoso diverso."
+        },
+        {
+          "letter": "B",
+          "text": "pressupõe violência ou grave e ameaça como meios executórios."
+        },
+        {
+          "letter": "C",
+          "text": "exige que a vítima seja mulher."
+        },
+        {
+          "letter": "D",
+          "text": "é subsidiário ao estupro (art. 213 ao CP)."
+        },
+        {
+          "letter": "E",
+          "text": "é uma hipótese de lenocínio."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q063",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 63,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Alaor, consciente sobre todas as circunstâncias do caso concreto, mediante grave ameaça, obrigou Brenda, criança de 12 anos de idade, a masturbá-lo. Alaor praticou crime de:",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "corrupção de menores."
+        },
+        {
+          "letter": "B",
+          "text": "constrangimento ilegal."
+        },
+        {
+          "letter": "C",
+          "text": "ameaça."
+        },
+        {
+          "letter": "D",
+          "text": "estupro de vulnerável."
+        },
+        {
+          "letter": "E",
+          "text": "estupro."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q064",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 64,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Tício subtrai coisa alheia móvel de Mélvio e, logo depois de subtraída a coisa, emprega violência ou grave ameaça contra Mélvio, a fim de assegurar a impunidade do crime ou a detenção da coisa para si. O crime cometido por Tício foi:",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Extorsão."
+        },
+        {
+          "letter": "B",
+          "text": "Furto."
+        },
+        {
+          "letter": "C",
+          "text": "Extorsão indireta."
+        },
+        {
+          "letter": "D",
+          "text": "Roubo."
+        },
+        {
+          "letter": "E",
+          "text": "Lesão corporal grave."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q065",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 65,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Consoante a Lei de Tortura (Lei n° 9.455/1997), assinale a alternativa correta.",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Lei de Tortura aplica-se ainda quando o crime não tenha sido cometido em território nacional, sendo a vítima brasileira ou encontrando-se o agente em local sobjurisdição brasileira."
+        },
+        {
+          "letter": "B",
+          "text": "Se o crime é cometido contra criança, gestante, portador de deficiência, adolescente ou maior de 70 (setenta) anos, aumenta-se a pena um sexto até a metade."
+        },
+        {
+          "letter": "C",
+          "text": "O crime de tortura é inafiançável e suscetível de graça ou anistia."
+        },
+        {
+          "letter": "D",
+          "text": "A condenação pela prática do crime de tortura acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo triplo do prazo da pena aplicada."
+        },
+        {
+          "letter": "E",
+          "text": "O condenado por crime previsto na Lei de Tortura, via de regra, iniciará o cumprimento da pena em regime semiaberto."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q066",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 66,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos preconizados pela Lei no 7.716/1989, que define os crimes de preconceito de raça ou de cor, constitui efeito da condenação, por um dos crimes definidos nesta lei, devendo ser motivadamente declarado na sentença, a",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "suspensão do exercício do cargo ou função pública, para o servidor público, pelo prazo de 6 meses, e a suspensão do funcionamento do estabelecimento particular por prazo não superior a três anos."
+        },
+        {
+          "letter": "B",
+          "text": "perda do cargo ou função pública, para o servidor público, e o fechamento do estabelecimento particular."
+        },
+        {
+          "letter": "C",
+          "text": "suspensão do exercício do cargo ou função pública, para o servidor público, pelo prazo de três meses, e a suspensão do funcionamento do estabelecimento particular no mesmo prazo."
+        },
+        {
+          "letter": "D",
+          "text": "perda do cargo ou função pública, para o servidor público, e a suspensão do funcionamento do estabelecimento particular por prazo não superior a seis meses."
+        },
+        {
+          "letter": "E",
+          "text": "perda do cargo ou função pública, para o servidor público, e a suspensão do funcionamento do estabelecimento particular por prazo não superior a três meses."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q067",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 67,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta sobre a espécie de violência que a Lei Federal nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha) indica, em termos expressos e precisos, como qualquer conduta contra a mulher que lhe cause dano emocional e diminuição da autoestima, que lhe prejudique e perturbe o pleno desenvolvimento, que vise degradar ou controlar suas ações, comportamentos, crenças e decisões, mediante ameaça.",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Violência psicológica"
+        },
+        {
+          "letter": "B",
+          "text": "Violência moral"
+        },
+        {
+          "letter": "C",
+          "text": "Violência imaterial"
+        },
+        {
+          "letter": "D",
+          "text": "Violência uxória"
+        },
+        {
+          "letter": "E",
+          "text": "Violência extra corporal"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q068",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 68,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 1º da Constituição estabelece que a República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos, dentre outros:",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a dignidade da pessoa humana;"
+        },
+        {
+          "letter": "B",
+          "text": "o voto direto e secreto, obrigatório para os maiores de dezoito anos e facultativo para os maiores de sessenta anos;"
+        },
+        {
+          "letter": "C",
+          "text": "a defesa dos direitos do consumidor;"
+        },
+        {
+          "letter": "D",
+          "text": "o federalismo vertical hierarquizado entre União, Estados, Distrito Federal e Municípios;"
+        },
+        {
+          "letter": "E",
+          "text": "a supremacia do Poder Executivo"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q069",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 69,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Encaminhar uma mensagem de texto a um policial civil que se encontra em outro município, xingando-o de ladrão, configura crime de:",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "injúria."
+        },
+        {
+          "letter": "B",
+          "text": "difamação"
+        },
+        {
+          "letter": "C",
+          "text": "desacato"
+        },
+        {
+          "letter": "D",
+          "text": "denunciação caluniosa"
+        },
+        {
+          "letter": "E",
+          "text": "calúnia."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q070",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 70,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei Federal n° 11.340/2006, conhecida como Lei Maria da Penha, cria mecanismos para coibir e prevenir a violência contra a mulher, dispõe sobre a criação de juizados especiais para atendimento à mulher violentada e estabelece medidas de assistência e proteção às mulheres em situação de violência. Os mecanismos a que se refere essa lei visam protegera mulher que sofra violência:",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "no âmbito religioso."
+        },
+        {
+          "letter": "B",
+          "text": "no âmbito profissional."
+        },
+        {
+          "letter": "C",
+          "text": "em qualquer âmbito."
+        },
+        {
+          "letter": "D",
+          "text": "no âmbito doméstico e familiar."
+        },
+        {
+          "letter": "E",
+          "text": "no âmbito escolar ou universitário."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q071",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 71,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta a assertiva correta.",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Desrespeitar um superior hierárquico diante de um civil caracteriza o crime militar de desrespeito a superior."
+        },
+        {
+          "letter": "B",
+          "text": "O despojamento, apenas por menosprezo, de uniforme militar por parte do militar não caracteriza crime militar."
+        },
+        {
+          "letter": "C",
+          "text": "O militar que critica publicamente em rede social na internet uma resolução do Governo pratica o crime militar de publicação ou crítica indevida."
+        },
+        {
+          "letter": "D",
+          "text": "O crime militar de desrespeito a símbolo nacional se caracteriza com base no ato ultrajante praticado pelo militar ao símbolo nacional independentemente do lugar ou diante de quem o ato for praticado."
+        },
+        {
+          "letter": "E",
+          "text": "Pratica o crime militar de deserção o militar que se ausenta, sem licença, da unidade em que serve, ou do lugar em que deve permanecer, por mais de dois dias."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q072",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 72,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "É correto afirmar que",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o crime militar de dormir em serviço exige o dolo do autor para a sua caracterização."
+        },
+        {
+          "letter": "B",
+          "text": "a ingestão de álcool pelo militar durante o serviço caracteriza o crime militar de embriaguez em serviço."
+        },
+        {
+          "letter": "C",
+          "text": "o simples concerto para deserção não é crime militar."
+        },
+        {
+          "letter": "D",
+          "text": "pratica o crime militar de exercício de comércio a praça que toma parte na administração ou gerência de sociedade comercial."
+        },
+        {
+          "letter": "E",
+          "text": "o militar que usa indevidamente uniforme, distintivo ou insígnia de posto ou graduação superior somente cometerá crime militar se obtiver alguma vantagem desse uso."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q073",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 73,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com relação aos crimes contra a Administração Militar e contra a Administração da Justiça Militar, é correto afirmar que:",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "desacatar superior, ofendendo-lhe a dignidade ou o decoro, ou procurando deprimir-lhe a autoridade só tipificará o crime militar de desacato a superior se for praticado diante de outro militar."
+        },
+        {
+          "letter": "B",
+          "text": "o militar que pratica, indevidamente, ato de ofício, contra expressa disposição de lei, para satisfazer interesse ou sentimento pessoal, comete o crime militar de prevaricação."
+        },
+        {
+          "letter": "C",
+          "text": "aquele que patrocina, direta ou indiretamente, interesse privado perante a administração militar, valendo-se da qualidade de funcionário ou de militar só cometerá crime militar se o interesse for ilegítimo."
+        },
+        {
+          "letter": "D",
+          "text": "fraudar o cumprimento de decisão da Justiça Militar caracteriza o crime militar de fraude processual."
+        },
+        {
+          "letter": "E",
+          "text": "provocar a ação da autoridade, comunicando- lhe a ocorrência de crime sujeito à jurisdição militar, que sabe não se ter verificado, caracteriza o crime militar de denunciação caluniosa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q074",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-ESP-01"
+      ],
+      "questionNumber": 74,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com o Código Penal Militar, constitui-se crime de motim, quando",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "militares ou assemelhados se reunirem, agindo contra ordem de superior, mas não se negando a cumpri-la."
+        },
+        {
+          "letter": "B",
+          "text": "militares ou assemelhados se reunirem, recusando obediência a superior, quando estejam praticando violência."
+        },
+        {
+          "letter": "C",
+          "text": "militares, mas não seus assemelhados, se reunirem, recusando obediência a superior, quando estejam agindo sem ordem."
+        },
+        {
+          "letter": "D",
+          "text": "militares ou assemelhados assentirem em recusa individual de obediência, ou em resistência ou violência contra superior."
+        },
+        {
+          "letter": "E",
+          "text": "militares ou assemelhados ocuparem quartel, fortaleza, arsenal, fábrica ou estabelecimento militar, ou dependência de qualquer deles, hangar, aeródromo ou aeronave, navio ou viatura militar, para qualquer finalidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q075",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 75,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "São crimes propriamente militares, previstos no Código Penal Militar.",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Motim, violência contra superior, desacato, recusa de obediência."
+        },
+        {
+          "letter": "B",
+          "text": "Motim, desacato a superior, deserção, abandono de posto."
+        },
+        {
+          "letter": "C",
+          "text": "Motim, desacato a superior, desacato, desobediência."
+        },
+        {
+          "letter": "D",
+          "text": "Motim, deserção, desacato, embriaguez em serviço."
+        },
+        {
+          "letter": "E",
+          "text": "Motim, desacato, embriaguez em serviço, abandono de posto."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q076",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 76,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "“Apropriar-se de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse ou detenção, em razão do cargo ou comissão, ou desviá-lo em proveito próprio ou alheio” constitui o seguinte crime previsto no Código Penal Militar:",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Peculato-furto."
+        },
+        {
+          "letter": "B",
+          "text": "Desvio."
+        },
+        {
+          "letter": "C",
+          "text": "Corrupção passiva."
+        },
+        {
+          "letter": "D",
+          "text": "Corrupção ativa."
+        },
+        {
+          "letter": "E",
+          "text": "Peculato."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q077",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-ESP-01"
+      ],
+      "questionNumber": 77,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em relação ao crime de abandono de posto é correto afirmar:",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "é um crime de perigo. Consuma-se com a ocorrência de fatos lesivos à Organização Militar."
+        },
+        {
+          "letter": "B",
+          "text": "a prisão pode se efetivar, independentemente de ordem fundamentada de autoridade judiciária competente."
+        },
+        {
+          "letter": "C",
+          "text": "a alegação do pequeno lapso temporal de afastamento do posto é suficiente para elidir a ideia de ocorrência do crime."
+        },
+        {
+          "letter": "D",
+          "text": "é um crime material. Consuma-se com a simples criação de perigo para o bem jurídico protegido, sem produzir dano efetivo."
+        },
+        {
+          "letter": "E",
+          "text": "não há distinção entre posto e lugar de serviço. Ambos configuram um local amplo, onde o militar deve permanecer no exercício de qualquer função militar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q078",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 78,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O crime militar de prevaricação consiste em",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra expressa disposição de lei, para satisfazer interesse ou sentimento pessoal."
+        },
+        {
+          "letter": "B",
+          "text": "violar, em qualquer negócio de que tenha sido incumbido pela administração militar, seu dever funcional para obter especulativamente vantagem pessoal, para si ou para outrem."
+        },
+        {
+          "letter": "C",
+          "text": "deixar de responsabilizar subordinado que comete infração no exercício do cargo, ou não levar o fato ao conhecimento da autoridade competente."
+        },
+        {
+          "letter": "D",
+          "text": "deixar, no exercício de função, de observar lei, regulamento ou instrução, dando causa direta à prática de ato prejudicial à administração militar."
+        },
+        {
+          "letter": "E",
+          "text": "entrar no exercício de posto ou função militar, ou de cargo ou função em repartição militar, antes de satisfeitas as exigências legais, ou continuar o exercício, sem autorização."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q079",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 79,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em relação às regras estabelecidas pelo Código Penal Militar, é CORRETO afirmar que constitui crime contra a autoridade e a disciplina militar, a/o",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "insubmissão."
+        },
+        {
+          "letter": "B",
+          "text": "homicídio."
+        },
+        {
+          "letter": "C",
+          "text": "conspiração."
+        },
+        {
+          "letter": "D",
+          "text": "deserção."
+        },
+        {
+          "letter": "E",
+          "text": "descumprimento da missão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    },
+    {
+      "externalCode": "SIM-2017-PMBA-Q080",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 80,
+      "questionType": "historico_ibfc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Caso o militar se ausente, sem licença, da unidade em que serve, ou do lugar em que deve permanecer, por mais de oito dias, este incorrerá na prática do crime de:",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "omissão de oficial."
+        },
+        {
+          "letter": "B",
+          "text": "abandono de posto."
+        },
+        {
+          "letter": "C",
+          "text": "omissão de socorro."
+        },
+        {
+          "letter": "D",
+          "text": "deserção."
+        },
+        {
+          "letter": "E",
+          "text": "descumprimento de missão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC-REF 2017)."
+      }
+    }
+  ]
+}

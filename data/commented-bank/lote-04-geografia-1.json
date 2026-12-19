@@ -1,0 +1,1763 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Geografia do Brasil)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-GEO-001",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 1,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ocupando grande extensão do território baiano e constituindo o único bioma exclusivamente brasileiro, a Caatinga apresenta adaptações morfofisiológicas diretamente associadas ao regime climático semiárido. Assinale a alternativa que caracteriza corretamente esse bioma.",
+      "objectiveExplanation": "A Caatinga apresenta vegetação xerófita e caducifólia adaptada ao déficit hídrico, com elevada biodiversidade e numerosas espécies endêmicas, além de solos frequentemente rasos e pedregosos sobre embasamento cristalino.",
+      "deepExplanation": "A Caatinga ocupa cerca de 10% do território nacional e abrange mais de 50% do estado da Bahia. Ao contrário do senso comum que a descreve como 'pobre em vida', trata-se do bioma semiárido mais biodiverso do planeta, abrigando espécies endêmicas como a arara-azul-de-lear (no Raso da Catarina, Bahia). Suas plantas adotam estratégias xeromórficas: folhas transformadas em espinhos (cactáceas), queda das folhas na estação seca (caducifolia) para reduzir a evapotranspiração, caules suculentos e raízes profundas ou superficiais extensas para captação rápida da chuva. Predominam solos rasos, pedregosos, mas quimicamente férteis em muitos trechos (como os Neossolos litólicos), limitados sobretudo pela escassez e irregularidade hídrica.",
+      "conceptualFoundation": "IBGE — Mapa de Biomas do Brasil; Aziz Ab'Sáber — Domínios de Natureza no Brasil (Domínio das Caatingas).",
+      "resolutionStrategy": "Identifique o atributo exclusivo e cientificamente correto da Caatinga: exclusividade territorial brasileira + vegetação xerófila/caducifólia + alto endemismo + solos rasos sobre cristalino.",
+      "trapAnalysis": "A banca costuma explorar o mito da 'pobreza biológica' da Caatinga ou confundir seus solos rasos e férteis com os solos ácidos e profundos típicos do Cerrado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É compartilhado com países vizinhos da América do Sul, como Paraguai e Argentina, onde recebe a denominação local de Chaco Seco.",
+          "distractorAnalysis": "Incorreta. A Caatinga é o único bioma exclusivamente brasileiro; o Chaco Seco é uma formação distinta presente no Paraguai, Bolívia e Argentina, enquanto o Pantanal e o Pampa é que são compartilhados com vizinhos sul-americanos."
+        },
+        {
+          "letter": "B",
+          "text": "Apresenta solos predominantemente muito profundos, ácidos e pobres em minerais, exigindo intensa calagem agrícola em toda a Depressão Sertaneja.",
+          "distractorAnalysis": "Incorreta. Solos profundos, ácidos e com elevada concentração de alumínio (Latossolos) caracterizam o Cerrado, e não a Caatinga, onde predominam solos rasos, pedregosos e frequentemente mais férteis quimicamente."
+        },
+        {
+          "letter": "C",
+          "text": "Reúne vegetação xerófila e caducifólia, com elevado índice de endemismo e espécies adaptadas à rápida recomposição foliar após a chegada das chuvas.",
+          "distractorAnalysis": "Correta. Descreve com precisão o xeromorfismo, a caducifolia (perda de folhas na seca), a resiliência hídrica e o alto grau de endemismo que definem a Caatinga brasileira."
+        },
+        {
+          "letter": "D",
+          "text": "Possui predomínio de rios perenes alimentados por derretimento de neve e por chuvas orográficas constantes oriundas da costa atlântica durante o ano inteiro.",
+          "distractorAnalysis": "Incorreta. Na Caatinga predominam rios intermitentes (temporários), sendo o São Francisco e o Paraguaçu exceções perenes; não há neve na região nem chuvas orográficas constantes no interior semiárido."
+        },
+        {
+          "letter": "E",
+          "text": "É classificado como floresta ombrófila densa de dossel fechado, cuja cobertura vegetal impede a incidência direta de radiação solar sobre o solo.",
+          "distractorAnalysis": "Incorreta. Floresta ombrófila densa de dossel fechado define a Amazônia e a Mata Atlântica, não a Caatinga, cuja fisionomia é arbustiva/arbórea aberta, espinhosa e adaptada à baixa umidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A Caatinga é um bioma exclusivamente brasileiro, caracterizado por vegetação xerófila e caducifólia de elevado endemismo, adaptada ao regime pluviométrico irregular do semiárido."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-002",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 2,
+      "questionType": "literalidade_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No extremo oeste da Bahia, município como Luís Eduardo Magalhães e Barreiras inserem-se no bioma Cerrado, frequentemente denominado 'berço das águas' e reconhecido internacionalmente como um dos hotspots mundiais de biodiversidade. Sobre as características físico-ambientais do Cerrado, é correto afirmar que:",
+      "objectiveExplanation": "O Cerrado possui vegetação tropófila com raízes profundas, cascas grossas e caules tortuosos, sobre solos ácidos e lixiviados (Latossolos), cuja utilização agrícola moderna depende da correção química por calagem.",
+      "deepExplanation": "O Cerrado é o segundo maior bioma do Brasil e ocupa cerca de 27% do território baiano, concentrando-se principalmente no Oeste da Bahia. Sua vegetação é tropófila (adaptada a duas estações bem definidas: verão chuvoso e inverno seco), com troncos tortuosos, casca suberosa (grossa, resistente a queimadas naturais) e raízes pivotantes profundas que alcançam o lençol freático. Como abriga nascentes e recargas de grandes bacias hidrográficas (São Francisco, Tocantins-Araguaia, Paraná/Platina) e do Sistema Aquífero Urucuia, é chamado de 'berço das águas'. Os solos são predominantemente Latossolos antigos, profundos, muito intemperizados, ácidos e pobres em nutrientes — o que levou à técnica da calagem (adição de calcário) para viabilizar a agricultura de grãos em larga escala.",
+      "conceptualFoundation": "Bioma Cerrado: fitofisionomia savânica, pedologia (Latossolos), calagem e papel hidrológico (hotspot global).",
+      "resolutionStrategy": "Associe Cerrado a: duas estações marcantes (tropical típico) + raízes profundas/casca grossa + Latossolos ácidos + calagem + recarga de grandes bacias.",
+      "trapAnalysis": "A banca costuma trocar o conceito de calagem pelo de dessalinização ou atribuir ao Cerrado a característica de baixa perda de área nativa, quando ele é um dos biomas mais pressionados pela fronteira agrícola (Matopiba).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apresenta solos predominantemente ácidos e pobres em nutrientes naturais, cuja produtividade agrícola intensiva foi ampliada por técnicas de correção como a calagem.",
+          "distractorAnalysis": "Correta. Os Latossolos do Cerrado são profundos, bem drenados, porém ácidos e com alumínio tóxico, o que exige correção química (calagem) e adubação fosfatada para a agricultura de larga escala."
+        },
+        {
+          "letter": "B",
+          "text": "Possui vegetação exclusivamente herbácea, desprovida de árvores, adaptada a um clima subtropical com chuvas uniformemente distribuídas ao longo de todos os meses.",
+          "distractorAnalysis": "Incorreta. Essa descrição aproxima-se mais do Pampa (campos sulinos de clima subtropical). O Cerrado é um mosaico savânico com estratos arbóreo, arbustivo e herbáceo sob clima tropical sazonal."
+        },
+        {
+          "letter": "C",
+          "text": "Desenvolve-se prioritariamente em planícies litorâneas de formação quaternária sujeitas à influência cotidiana das marés oceânicas.",
+          "distractorAnalysis": "Incorreta. Planícies litorâneas sob ação das marés abrigam manguezais e restingas (associados à Mata Atlântica), enquanto o Cerrado ocupa predominantemente chapadões e planaltos centrais do interior."
+        },
+        {
+          "letter": "D",
+          "text": "Dispensa adaptações ao fogo natural, pois sua elevada umidade relativa anual impede a ocorrência de queimadas durante a estação de inverno.",
+          "distractorAnalysis": "Incorreta. A estação seca de inverno propicia incêndios naturais, razão pela qual as plantas do Cerrado desenvolveram adaptações evolutivas como cascas grossas (súber) e gemas protegidas."
+        },
+        {
+          "letter": "E",
+          "text": "Caracteriza-se por baixa relevância hidrográfica, uma vez que não contribui para a formação das bacias do São Francisco, do Tocantins-Araguaia ou do Paraná.",
+          "distractorAnalysis": "Incorreta. Pelo contrário, o Cerrado é chamado de 'caixa d'água' ou 'berço das águas' do Brasil justamente por abrigar cabeceiras e áreas de recarga dessas grandes bacias hidrográficas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Os solos do Cerrado (especialmente Latossolos) são ácidos e quimicamente pobres, tendo sua ocupação agrícola moderna viabilizada pela correção da acidez via calagem."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-003",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 3,
+      "questionType": "analise_ambiental",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Mata Atlântica estende-se originalmente por toda a faixa litorânea baiana, do Litoral Norte ao Extremo Sul, incluindo importantes remanescentes na região cacaueira e na Chapada Diamantina. Todas as afirmativas abaixo caracterizam corretamente a Mata Atlântica, EXCETO:",
+      "objectiveExplanation": "A alternativa incorreta (a exceção pedida) afirma que o bioma conserva mais de 70% de sua cobertura vegetal original intacta; na realidade, é um dos biomas mais devastados do país, restando menos de um quarto de cobertura florestal madura/nativa.",
+      "deepExplanation": "A Mata Atlântica originalmente cobria cerca de 15% do território brasileiro, acompanhando a faixa costeira e interiorizando-se em áreas do Sul, Sudeste e partes do Nordeste (incluindo o sistema de cabruca no Sul da Bahia, onde o cacau é sombreado pela mata nativa). Trata-se de um hotspot mundial por combinar altíssima biodiversidade e gravíssima perda de habitat decorrente de cinco séculos de ocupação histórica (pau-brasil, cana-de-açúcar, café, cacau, industrialização e urbanização). Em relação aos ecossistemas associados, inclui restingas, manguezais, florestas estacionais e campos de altitude. Sua fisionomia típica é latifoliada, perenifólia, heterogênea e densa.",
+      "conceptualFoundation": "Lei da Mata Atlântica (Lei nº 11.428/2006) e caracterização fitogeográfica do IBGE.",
+      "resolutionStrategy": "Fique atento ao comando negativo ('EXCETO'). Busque a afirmação factualmente falsa sobre o estado de conservação do bioma.",
+      "trapAnalysis": "Em questões de 'EXCETO', o candidato desatento lê a primeira alternativa correta e a marca. Aqui, a exceção é um dado de conservação absurdamente inflado ('mais de 70% intactos').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É reconhecida como hotspot mundial de biodiversidade devido à combinação de grande riqueza biológica, elevado endemismo e forte pressão antrópica histórica.",
+          "distractorAnalysis": "Verdadeira sobre o bioma (portanto, não é o gabarito do comando EXCETO). A devastação histórica aliada ao endemismo classifica a Mata Atlântica entre os hotspots globais."
+        },
+        {
+          "letter": "B",
+          "text": "Apresenta vegetação predominantemente latifoliada, perenifólia e estratificada, com presença marcante de epífitas como bromélias e orquídeas.",
+          "distractorAnalysis": "Verdadeira sobre o bioma. O clima úmido favorece folhas largas (latifoliadas), manutenção foliar anual (perenifólia) e grande abundância de epífitas."
+        },
+        {
+          "letter": "C",
+          "text": "No Sul da Bahia, associa-se historicamente ao sistema agroflorestal denominado cabruca, no qual o cultivo do cacau se desenvolve sob a sombra de árvores nativas.",
+          "distractorAnalysis": "Verdadeira sobre o bioma. O sistema cabruca, típico da região cacaueira baiana (Ilhéus, Itabuna, Uruçuca), auxilia na conservação de remanescentes florestais."
+        },
+        {
+          "letter": "D",
+          "text": "Engloba ecossistemas associados importantes na zona costeira baiana, como os manguezais da Baía de Todos-os-Santos e as formações de restinga.",
+          "distractorAnalysis": "Verdadeira sobre o bioma. Nos termos da Lei nº 11.428/2006, manguezais e restingas integram os ecossistemas associados ao bioma Mata Atlântica."
+        },
+        {
+          "letter": "E",
+          "text": "Mantém, na atualidade, mais de 70% de sua cobertura florestal primária intacta em razão da baixa densidade demográfica observada historicamente no litoral brasileiro.",
+          "distractorAnalysis": "Correta (é a EXCEÇÃO pedida no enunciado). A faixa litorânea concentra a maior densidade demográfica brasileira e foi o primeiro espaço de exploração econômica, restando pequena fração da floresta primária original."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "É incorreto afirmar que a Mata Atlântica preserva mais de 70% de cobertura primária intacta; trata-se do bioma brasileiro mais historicamente devastado, justamente pela intensa ocupação litorânea."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-004",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 4,
+      "questionType": "relacao_causa_efeito",
+      "commandType": "inference",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Pesquisas climatológicas sobre o fenômeno dos 'rios voadores' demonstram que o desmatamento contínuo da Floresta Amazônica pode comprometer o regime de chuvas em regiões situadas a milhares de quilômetros de distância, inclusive no Centro-Sul do Brasil. Esse mecanismo explica-se principalmente porque a floresta:",
+      "objectiveExplanation": "Por meio da intensa evapotranspiração, a floresta bombeia grande volume de vapor d'água para a atmosfera; esses fluxos úmidos são transportados pelos ventos alísios e desviados pela Cordilheira dos Andes em direção ao Centro-Oeste, Sudeste e Sul do Brasil.",
+      "deepExplanation": "A Amazônia atua como uma gigantesca 'bomba biótica' de umidade. As árvores absorvem água do solo pelas raízes e a devolvem à atmosfera pela transpiração foliar (evapotranspiração), somada à evaporação direta dos rios e do solo úmido. Os ventos alísios de leste levam essa umidade do Atlântico para o interior da bacia, onde ela é reciclada diversas vezes pela floresta. Ao encontrar a barreira física da Cordilheira dos Andes, esse corredor de vapor d'água (os chamados 'rios voadores') é desviado para o sul, alimentando as chuvas no Centro-Oeste, Sudeste e Sul brasileiros (inclusive abastecendo reservatórios hidrelétricos e o agronegócio). A remoção vegetal em larga escala enfraquece essa reciclagem e pode induzir um processo de 'savanização' em setores meridionais da Amazônia.",
+      "conceptualFoundation": "Climatologia Amazônica: evapotranspiração, ventos alísios, efeito orográfico dos Andes e 'rios voadores'.",
+      "resolutionStrategy": "Identifique o processo físico-biológico (evapotranspiração) e a barreira geográfica responsável pelo redirecionamento dos fluxos de umidade (Cordilheira dos Andes).",
+      "trapAnalysis": "Distratores comuns confundem a origem do fenômeno com a ação de frentes frias polares (mPa) ou atribuem o bloqueio atmosférico ao Planalto Central em vez da Cordilheira dos Andes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Retém todo o oxigênio atmosférico produzido na América do Sul, impedindo que massas de ar seco avancem em direção à faixa costeira nordestina.",
+          "distractorAnalysis": "Incorreta. A floresta consome praticamente todo o oxigênio que produz em seu próprio metabolismo (respiração/decomposição), e os rios voadores dizem respeito ao transporte de vapor d'água, não de oxigênio."
+        },
+        {
+          "letter": "B",
+          "text": "Promove intensa evapotranspiração que alimenta corredores de vapor d'água transportados pelos ventos alísios e desviados pela Cordilheira dos Andes rumo ao Centro-Sul.",
+          "distractorAnalysis": "Correta. Sintetiza com rigor o mecanismo dos 'rios voadores': bomba de umidade pela evapotranspiração, transporte pelos alísios e deflexão pela barreira andina em direção às latitudes mais ao sul."
+        },
+        {
+          "letter": "C",
+          "text": "Impede a atuação da Massa Polar Atlântica sobre o litoral baiano ao elevar a pressão atmosférica na linha do Equador durante o inverno austral.",
+          "distractorAnalysis": "Incorreta. A região equatorial é uma zona de baixa pressão (ZCIT), não de alta pressão, e o fenômeno dos rios voadores não tem relação com bloqueio da mPa no litoral baiano."
+        },
+        {
+          "letter": "D",
+          "text": "Atua como barreira orográfica de elevada altitude que provoca chuvas frontais permanentes no interior do semiárido nordestino.",
+          "distractorAnalysis": "Incorreta. A Amazônia situa-se predominantemente em baixas altitudes (planícies e depressões), não constituindo barreira orográfica; além disso, não gera chuvas permanentes no semiárido."
+        },
+        {
+          "letter": "E",
+          "text": "Substitui integralmente a evaporação do Oceano Atlântico, eliminando a influência da Zona de Convergência Intertropical (ZCIT) sobre o Norte do país.",
+          "distractorAnalysis": "Incorreta. A evaporação do Oceano Atlântico continua sendo a fonte primária de umidade levada pelos alísios, e a ZCIT segue sendo decisiva para as chuvas do Norte e norte do Nordeste."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Os 'rios voadores' resultam da intensa evapotranspiração amazônica, somada ao transporte pelos ventos alísios e ao desvio do fluxo úmido pela barreira orográfica dos Andes rumo ao Centro-Sul."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-005",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 5,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Situado principalmente nos estados de Mato Grosso e Mato Grosso do Sul, o bioma Pantanal é considerado a maior planície alagável contínua do planeta. A dinâmica ambiental que estrutura a vida vegetal e animal nesse espaço está diretamente vinculada ao:",
+      "objectiveExplanation": "O Pantanal é regido pelo pulso sazonal de inundação da Bacia do Rio Paraguai, funcionando como grande área de transição (ecótono) entre Amazônia, Cerrado, Mata Atlântica e Chaco.",
+      "deepExplanation": "O Pantanal é uma planície sedimentar de declividade baixíssima drenada pela bacia do Rio Paraguai. Seu funcionamento ecológico depende do chamado 'pulso de inundação': na estação chuvosa de verão, os rios transbordam e inundam vastas áreas; na estiagem de inverno, as águas recuam lentamente, deixando solos enriquecidos por sedimentos orgânicos e favorecendo pastagens naturais e reprodução de peixes e aves. Ademais, trata-se de um bioma de transição (ecótono ou mosaico ecológico) que combina elementos da Amazônia, do Cerrado, da Mata Atlântica e do Chaco paraguaio-boliviano.",
+      "conceptualFoundation": "Bioma Pantanal: geomorfologia de planície sedimentar, pulso de inundação e ecótono.",
+      "resolutionStrategy": "Relacione o Pantanal à sua característica singular: relevo de planície baixíssima + inundações periódicas (Bacia do Paraguai) + fauna/flora de transição.",
+      "trapAnalysis": "A banca costuma trocar a bacia hidrográfica do Pantanal (Paraguai) pela bacia do São Francisco ou do Tocantins, ou afirmar que suas cheias são permanentes durante todo o ano.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Escoamento acelerado de rios planálticos encaixados pertencentes à bacia hidrográfica do Tocantins-Araguaia.",
+          "distractorAnalysis": "Incorreta. Os rios do Pantanal são de planície, sinuosos e de escoamento muito lento, e integram a Bacia do Rio Paraguai (sub-bacia da Platina), não a do Tocantins-Araguaia."
+        },
+        {
+          "letter": "B",
+          "text": "Regime climático semiárido com rios predominantemente intermitentes e vegetação xerófita de baixo porte.",
+          "distractorAnalysis": "Incorreta. Essa descrição corresponde ao bioma Caatinga. O Pantanal apresenta clima tropical com duas estações bem definidas (verão chuvoso e inverno seco)."
+        },
+        {
+          "letter": "C",
+          "text": "Isolamento ecológico total, marcado pela ausência de espécies compartilhadas com os biomas Amazônia, Cerrado e Chaco.",
+          "distractorAnalysis": "Incorreta. O Pantanal é exatamente o oposto: uma área de transição (ecótono) que apresenta grande interação e espécies provenientes dos biomas vizinhos."
+        },
+        {
+          "letter": "D",
+          "text": "Pulso sazonal de inundação associado ao relevo de baixíssima declividade drenado pela bacia hidrográfica do Rio Paraguai.",
+          "distractorAnalysis": "Correta. O pulso alternado de cheias e vazantes sobre uma planície sedimentar de declividade mínima drenada pelo Paraguai e seus afluentes define a dinâmica ecológica do Pantanal."
+        },
+        {
+          "letter": "E",
+          "text": "Predomínio de solos vulcânicos de origem basáltica (terra roxa) e de vegetação arbórea conífera homogênea.",
+          "distractorAnalysis": "Incorreta. Terra roxa é típica do Planalto Meridional (Paraná/São Paulo/MS em áreas de derrame basáltico) e coníferas homogêneas (araucárias) pertencem à Mata de Araucárias na região Sul."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O Pantanal caracteriza-se pela planície sedimentar de baixa declividade e pelo pulso sazonal de cheia e estiagem comandado pela Bacia do Rio Paraguai."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-006",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 6,
+      "questionType": "problema_ambiental",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No extremo sul do Brasil, especialmente no estado do Rio Grande do Sul, o bioma Pampa (Campos Sulinos) apresenta relevo de suaves ondulações chamadas coxilhas e forte vocação agropecuária. Um problema ambiental grave e frequentemente associado ao manejo inadequado dos solos arenosos nessa região é a:",
+      "objectiveExplanation": "A arenização ocorre em áreas de clima úmido (como o sudoeste do Rio Grande do Sul) onde solos arenosos e frágeis perdem a cobertura vegetal por sobrepastejo ou lavoura intensiva, formando extensos bancos de areia.",
+      "deepExplanation": "Diferentemente da desertificação — que ocorre exclusivamente em regiões áridas, semiáridas e subúmidas secas (como trechos do semiárido baiano e pernambucano) —, a arenização é típica de áreas de clima úmido, como o sudoeste do Rio Grande do Sul (bioma Pampa, nas coxilhas da Campanha Gaúcha). O processo combina fragilidade natural de solos arenosos originados de arenitos, regime de chuvas concentradas e remoção da vegetação campestre pelo superpastejo ou expansão da monocultura mecanizada (como soja e silvicultura de eucalipto/pinus), resultando na formação de manchas estéreis de areia sem vegetação.",
+      "conceptualFoundation": "Diferenciação entre arenização (Pampa úmido) e desertificação (Caatinga/semiárido); Convenção das Nações Unidas de Combate à Desertificação.",
+      "resolutionStrategy": "Diferencie clima úmido + solos arenosos (arenização no Pampa) de clima semiárido (desertificação na Caatinga).",
+      "trapAnalysis": "A armadilha clássica de FCC e IBFC é chamar os areais do Pampa gaúcho de 'desertificação', termo reservado tecnicamente a climas áridos, semiáridos e subúmidos secos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Arenização, processo que ocorre em ambiente de clima úmido e resulta no retrabalhamento de solos arenosos pela perda da vegetação protetora.",
+          "distractorAnalysis": "Correta. Define tecnicamente a arenização: formação de bancos de areia em clima subtropical úmido pela ação combinada da erosão hídrica/eólica sobre solos arenosos expostos."
+        },
+        {
+          "letter": "B",
+          "text": "Desertificação clássica de clima hiperárido, decorrente do processo de evaporação em depressões interplanálticas semiáridas.",
+          "distractorAnalysis": "Incorreta. A desertificação ocorre em zonas áridas, semiáridas e subúmidas secas (como o Nordeste semiárido), não no clima subtropical úmido do Pampa."
+        },
+        {
+          "letter": "C",
+          "text": "Savanização equatorial causada pela interrupção do fenômeno dos rios voadores provenientes da Cordilheira dos Andes.",
+          "distractorAnalysis": "Incorreta. A hipótese de savanização aplica-se à borda meridional da Floresta Amazônica, não aos Campos Sulinos."
+        },
+        {
+          "letter": "D",
+          "text": "Salinização marinha provocada pelo avanço diário das marés sobre os manguezais do interior da Campanha Gaúcha.",
+          "distractorAnalysis": "Incorreta. Não há manguezais no interior da Campanha Gaúcha nem atuação de marés oceânicas nas coxilhas interioranas."
+        },
+        {
+          "letter": "E",
+          "text": "Laterização vulcânica ocasionada pelo intemperismo químico de lavas basálticas em altitudes superiores a 2.500 metros.",
+          "distractorAnalysis": "Incorreta. As coxilhas do Pampa têm altitudes modestas (em geral inferiores a 500 m) e a laterização excessiva com crostas ferruginosas é mais associada a climas tropicais quentes alternadamente úmidos e secos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "No bioma Pampa, sob clima subtropical úmido, a degradação dos solos arenosos expostos pelo superpastejo e agricultura gera o fenômeno da arenização, e não desertificação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-007",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 7,
+      "questionType": "classificacao_teorica",
+      "commandType": "association",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O geógrafo Aziz Ab'Sáber propôs a divisão do território brasileiro em seis grandes domínios morfoclimáticos, além das faixas de transição. Considerando essa classificação e sua ocorrência na Bahia, assinale a alternativa que associa corretamente o domínio morfoclimático às suas feições de relevo e vegetação.",
+      "objectiveExplanation": "Os Domínios Morfoclimáticos integram relevo, clima, solo, hidrografia e vegetação. O Domínio dos Mares de Morros associa-se ao relevo mamelonar ('meias-laranjas') sob clima tropical úmido e cobertura original de Mata Atlântica.",
+      "deepExplanation": "Ab'Sáber classificou seis domínios morfoclimáticos no Brasil: Amazônico (terras baixas florestadas), Cerrado (chapadões tropicais interiores), Mares de Morros (áreas mamelonares tropical-atlânticas, originalmente cobertas por Mata Atlântica), Caatingas (depressões interplanálticas semiáridas), Araucárias (planaltos subtropicais) e Pradarias (coxilhas subtropicais). Na Bahia, destacam-se a presença marcante dos domínios das Caatingas, do Cerrado (no Oeste) e dos Mares de Morros (nas faixas litorâneas e encostas atlânticas), além de extensas faixas de transição como o Agreste.",
+      "conceptualFoundation": "Aziz Ab'Sáber — Os Domínios de Natureza no Brasil: potencialidades paisagísticas (2003).",
+      "resolutionStrategy": "Faça o cruzamento exato de cada domínio com sua tríade clássica: relevo + clima + cobertura vegetal original.",
+      "trapAnalysis": "A banca costuma trocar os termos técnicos de Ab'Sáber: 'mamelonar/meias-laranjas' (Mares de Morros), 'depressões interplanálticas' (Caatingas), 'chapadões tropicais' (Cerrado) e 'terras baixas' (Amazônico).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Domínio das Caatingas — planaltos basálticos subtropicais revestidos por matas de coníferas e chuvas distribuídas durante todo o ano.",
+          "distractorAnalysis": "Incorreta. Essa caracterização refere-se ao Domínio das Araucárias, localizado predominantemente na Região Sul do Brasil."
+        },
+        {
+          "letter": "B",
+          "text": "Domínio do Cerrado — depressões interplanálticas semiáridas com solos rasos, rios intermitentes e vegetação estritamente cactácea.",
+          "distractorAnalysis": "Incorreta. Essa descrição pertence ao Domínio das Caatingas; o Cerrado corresponde a chapadões tropicais interiores com duas estações bem definidas."
+        },
+        {
+          "letter": "C",
+          "text": "Domínio dos Mares de Morros — relevo de vertentes arredondadas (mamelonares ou 'meias-laranjas'), clima úmido e cobertura original de Mata Atlântica.",
+          "distractorAnalysis": "Correta. Expressa literalmente o conceito de Aziz Ab'Sáber para o Domínio dos Mares de Morros, presente na fachada atlântica brasileira, inclusive em trechos da Bahia."
+        },
+        {
+          "letter": "D",
+          "text": "Domínio Amazônico — coxilhas suavemente onduladas de clima temperado frio cobertas por vegetação campestre aberta.",
+          "distractorAnalysis": "Incorreta. Coxilhas onduladas com campos abertos correspondem ao Domínio das Pradarias (Pampa), enquanto o Amazônico abrange terras baixas florestadas equatoriais."
+        },
+        {
+          "letter": "E",
+          "text": "Domínio das Pradarias — serras cristalinas elevadas e fortemente dobradas sob clima equatorial superúmido, com densa floresta latifoliada.",
+          "distractorAnalysis": "Incorreta. Não há dobramentos modernos nem clima equatorial superúmido no Domínio das Pradarias, situado no extremo sul sob clima subtropical."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Segundo Aziz Ab'Sáber, o Domínio dos Mares de Morros caracteriza-se pelo relevo mamelonar ('meias-laranjas') esculpido em rochas cristalinas sob clima tropical úmido, originalmente coberto pela Mata Atlântica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-008",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 8,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Chapada Diamantina constitui uma das unidades geomorfológicas mais emblemáticas da Bahia e do Nordeste brasileiro, abrigando os pontos mais elevados do estado, como o Pico do Barbado (2.033 m). Sobre as características físicas dessa região, assinale a alternativa correta.",
+      "objectiveExplanation": "A Chapada Diamantina atua como um importante divisor de águas entre bacias baianas (como Paraguaçu, Contas e afluentes do São Francisco) e apresenta mosaico vegetacional que inclui campos rupestres de altitude, cerrado, caatinga e trechos de mata úmida.",
+      "deepExplanation": "Situada na porção central da Bahia, a Chapada Diamantina (prolongamento meridional da Serra do Espinhaço) caracteriza-se por relevo elevado com topos planos ou tabuliformes (chapadas), escarpas íngremes e vales encaixados em rochas sedimentares e metassedimentares antigas (quartzitos, arenitos e conglomerados). É um notável divisor de águas: ali nascem o Rio Paraguaçu, o Rio de Contas, o Rio Itapicuru (próximo aos setores norte/nordeste da serra) e afluentes da margem direita do Rio São Francisco (como o Paramirim e o Verde). Graças à altitude e ao efeito orográfico na face leste, registra temperaturas mais amenas e maior pluviosidade que a Depressão Sertaneja vizinha, formando um mosaico de ecossistemas (campos rupestres, caatinga, cerrado e matas serranas).",
+      "conceptualFoundation": "Geomorfologia e hidrografia da Bahia — Chapada Diamantina (SEI / IBGE).",
+      "resolutionStrategy": "Lembre dos três papéis centrais da Chapada Diamantina: ponto culminante da Bahia (Pico do Barbado), grande divisor de águas estadual e mosaico vegetacional com influência orográfica.",
+      "trapAnalysis": "A banca costuma situar o Pico do Barbado fora da Bahia ou afirmar que a Chapada é exclusivamente recoberta por Caatinga seca e sem nascentes fluviais relevantes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É formada por dobramentos modernos de idade cenozoica resultantes do choque recente entre as placas Sul-Americana e de Nazca.",
+          "distractorAnalysis": "Incorreta. Os dobramentos modernos cenozoicos formaram os Andes; o relevo brasileiro, inclusive a Chapada Diamantina, é geologicamente antigo (pré-cambriano/paleozoico/mesozoico)."
+        },
+        {
+          "letter": "B",
+          "text": "Apresenta altitude média inferior a 200 metros, inserindo-se na unidade geomorfológica da Planície Costeira Baiana.",
+          "distractorAnalysis": "Incorreta. A Chapada Diamantina situa-se no interior central da Bahia e reúne as maiores altitudes do estado e do Nordeste, superando 2.000 metros no Pico do Barbado."
+        },
+        {
+          "letter": "C",
+          "text": "Exibe homogeneidade climática e vegetacional absoluta, sendo recoberta exclusivamente por manguezais e dunas litorâneas.",
+          "distractorAnalysis": "Incorreta. Manguezais e dunas ocorrem na costa; a Chapada abriga enorme diversidade de paisagens, incluindo campos rupestres, cerrado, caatinga e florestas serranas."
+        },
+        {
+          "letter": "D",
+          "text": "Desempenha papel irrelevante na hidrografia estadual por não abrigar nenhuma nascente de rios perenes que deságuem no Oceano Atlântico.",
+          "distractorAnalysis": "Incorreta. A Chapada Diamantina é um grande divisor de águas baiano, originando rios de relevo estadual como o Paraguaçu e o de Contas, ambos com foz atlântica."
+        },
+        {
+          "letter": "E",
+          "text": "Atua como relevante divisor de águas baiano, concentrando nascentes importantes (como as dos rios Paraguaçu e de Contas) e exibindo mosaico vegetacional com presença de campos rupestres.",
+          "distractorAnalysis": "Correta. Destaca com exatidão a função hidrográfica estratégica e a diversidade fitogeográfica da Chapada Diamantina, inclusive os campos rupestres associados às maiores altitudes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A Chapada Diamantina destaca-se como grande divisor de águas estadual — originando bacias como as dos rios Paraguaçu e de Contas — e possui elevado mosaico vegetacional, incluindo campos rupestres."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-009",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 9,
+      "questionType": "classificacao_teorica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A classificação do relevo brasileiro elaborada pelo geógrafo Jurandyr Ross na década de 1980, com apoio do Projeto Radambrasil, revolucionou a compreensão das macroformas nacionais ao adotar como critério principal os processos morfoclimáticos e morfoestruturais. Segundo essa classificação, o relevo brasileiro é organizado em:",
+      "objectiveExplanation": "Jurandyr Ross estruturou o relevo brasileiro em 28 unidades agrupadas em três grandes categorias: planaltos (onde predomina erosão), depressões (formadas por longos processos erosivos) e planícies (onde predomina sedimentação).",
+      "deepExplanation": "Diferentemente de Aroldo de Azevedo (baseado apenas em cotas altimétricas: >200 m planalto, <200 m planície) e de Aziz Ab'Sáber (que diferenciava planalto e planície pelo predomínio de erosão ou sedimentação, sem destacar as depressões), Jurandyr Ross (1989/1995), utilizando imagens de radar do Projeto Radambrasil, propôs 28 unidades distribuídas em três macroformas: 11 planaltos (erosão > sedimentação), 11 depressões (superfícies mais baixas em relação ao entorno, erodidas por longos períodos, como a Depressão Sertaneja e do São Francisco na Bahia) e 6 planícies (sedimentação > erosão, geralmente litorâneas ou fluviais).",
+      "conceptualFoundation": "Jurandyr Ross — Relevo Brasileiro: uma nova proposta de classificação (1989); Projeto Radambrasil.",
+      "resolutionStrategy": "Identifique o critério e as três categorias de Ross: planaltos + depressões + planícies (totalizando 28 unidades). Na Bahia destaca-se a Depressão Sertaneja e do São Francisco.",
+      "trapAnalysis": "A banca costuma misturar os autores: Azevedo usa apenas o critério de altitude (200 m); Ab'Sáber não criou a categoria 'depressões' como grande classe independente; Ross incluiu as depressões com suporte do radar (Radambrasil).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Planaltos, fossas oceânicas e dobramentos terciários, definidos exclusivamente pela cota altimétrica de 200 metros acima do nível do mar.",
+          "distractorAnalysis": "Incorreta. Não existem dobramentos terciários no Brasil, fossas oceânicas não são unidades continentais e o critério exclusivo de 200 metros pertence à antiga classificação de Aroldo de Azevedo."
+        },
+        {
+          "letter": "B",
+          "text": "Planaltos, depressões e planícies, totalizando 28 unidades definidas conforme a gênese estrutural e o predomínio de processos de erosão ou sedimentação.",
+          "distractorAnalysis": "Correta. Descreve fielmente a metodologia de Jurandyr Ross, que incorporou as depressões (como a Depressão Sertaneja e do São Francisco) às categorias de planalto e planície."
+        },
+        {
+          "letter": "C",
+          "text": "Apenas planaltos e planícies costeiras, ignorando a existência de depressões relativas e absolutas no interior do continente.",
+          "distractorAnalysis": "Incorreta. As grandes contribuições de Ross foram justamente reconhecer e mapear 11 grandes depressões (como a Sertaneja e do São Francisco e a Periférica da Borda Leste da Bacia do Paraná)."
+        },
+        {
+          "letter": "D",
+          "text": "Montanhas jovens de origem vulcânica, chapadões basálticos e planícies glaciais localizadas nas regiões Norte e Nordeste.",
+          "distractorAnalysis": "Incorreta. O Brasil não possui montanhas jovens nem planícies glaciais; suas estruturas geológicas são antigas e bastante desgastadas por erosão."
+        },
+        {
+          "letter": "E",
+          "text": "Seis grandes unidades regionais que correspondem integralmente aos limites políticos dos seis biomas terrestres oficialmente reconhecidos pelo IBGE.",
+          "distractorAnalysis": "Incorreta. Essa afirmação confunde as 28 unidades de relevo de Ross com os 6 domínios morfoclimáticos de Ab'Sáber e os 6 biomas do IBGE."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Com base nas imagens do Projeto Radambrasil, Jurandyr Ross classificou o relevo do Brasil em 28 unidades distribuídas entre planaltos, depressões e planícies."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-010",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 10,
+      "questionType": "relacao_causa_efeito",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre os fatores geográficos que explicam a baixa pluviosidade do Sertão nordestino, destaca-se a interação entre os ventos alísios úmidos provenientes do Oceano Atlântico e uma importante barreira topográfica regional conhecida como Planalto da Borborema. O fenômeno climático gerado nessa situação denomina-se:",
+      "objectiveExplanation": "Os ventos alísios úmidos são forçados a subir na vertente leste (barlavento) do Planalto da Borborema, resfriando-se e precipitando como chuvas orográficas; ao descer para o interior (sotavento), o ar já está seco e aquece-se, gerando a 'sombra de chuva'.",
+      "deepExplanation": "A aridez/semiaridez do Sertão nordestino não resulta de um único fator, mas de uma combinação de elementos: dinâmica anticiclônica/ventos divergentes, irregularidade da ZCIT, influência do El Niño e o efeito orográfico exercido por relevos como o Planalto da Borborema (e, em setores da Bahia, também o efeito local das chapadas e serras sobre a circulação de umidade). Na encosta voltada ao mar (barlavento), a ascensão forçada dos ventos úmidos resfria o ar e provoca chuvas orográficas (ou de relevo), irrigando a Zona da Mata. Na encosta oposta voltada para o interior (sotavento), o ar desce seco, comprimindo-se e aquecendo-se (efeito föehn / sombra de chuva), contribuindo para a menor umidade sertaneja.",
+      "conceptualFoundation": "Climatologia do Nordeste brasileiro: chuvas orográficas, barlavento, sotavento e sombra de chuva.",
+      "resolutionStrategy": "Diferencie barlavento (lado úmido que recebe o vento) de sotavento (lado seco atrás do obstáculo de relevo).",
+      "trapAnalysis": "A banca frequentemente inverte 'barlavento' e 'sotavento', colocando as chuvas do lado voltado para o sertão.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chuva frontal no sotavento, causada pelo encontro de frentes polares glaciais com as águas mornas da foz do Rio São Francisco.",
+          "distractorAnalysis": "Incorreta. A chuva associada à barreira de relevo é orográfica (não frontal), e o lado onde ocorre a precipitação intensa é o barlavento, não o sotavento."
+        },
+        {
+          "letter": "B",
+          "text": "Inversão térmica costeira, responsável por aprisionar poluentes industriais na encosta leste e impedir a formação de nuvens na Zona da Mata.",
+          "distractorAnalysis": "Incorreta. Inversão térmica é um fenômeno atmosférico distinto (comum em cidades do Sudeste e no inverno) e não explica o contraste Zona da Mata x Sertão."
+        },
+        {
+          "letter": "C",
+          "text": "Efeito maritimidade extrema no interior sertanejo, que reduz drasticamente a amplitude térmica diária e eleva a umidade relativa no sertão.",
+          "distractorAnalysis": "Incorreta. O interior sertanejo sofre efeito de continentalidade (não maritimidade), apresentando baixa umidade relativa na seca e maior amplitude térmica que a costa."
+        },
+        {
+          "letter": "D",
+          "text": "Chuva orográfica na vertente a barlavento e sombra de chuva (ar seco) na vertente a sotavento, reforçando a seca no interior sertanejo.",
+          "distractorAnalysis": "Correta. Descreve com precisão o efeito da barreira do Planalto da Borborema sobre os alísios: precipitação a barlavento (leste/litoral) e descida de ar seco a sotavento (oeste/sertão)."
+        },
+        {
+          "letter": "E",
+          "text": "Friagem permanente, provocada pelo deslocamento da corrente marítima fria das Malvinas até o litoral de Pernambuco e da Bahia.",
+          "distractorAnalysis": "Incorreta. A corrente das Malvinas atua apenas mais ao sul (até a altura do litoral sul/sudeste no inverno), não alcançando o Nordeste, onde predomina a corrente quente do Brasil."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O Planalto da Borborema força a subida dos alísios úmidos a barlavento (gerando chuvas orográficas) e produz ar seco a sotavento (sombra de chuva), agravando o semiárido sertanejo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-011",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 11,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Grande parte do interior da Bahia — abrangendo municípios de regiões como Juazeiro, Paulo Afonso, Irecê e Senhor do Bonfim — está inserida no domínio do clima Semiárido (BSh na classificação de Köppen). Qual característica define com maior rigor técnico esse tipo climático?",
+      "objectiveExplanation": "O clima semiárido nordestino define-se pelas temperaturas médias anuais elevadas, pela baixa e sobretudo irregular pluviosidade (concentrada em poucos meses) e por uma taxa de evapotranspiração potencial muito superior à precipitação.",
+      "deepExplanation": "Na Bahia, o clima semiárido caracteriza-se por temperaturas elevadas o ano todo (média anual geralmente acima de 24 °C–26 °C), baixa amplitude térmica anual e precipitação média abaixo de 800 mm/ano. Porém, o traço mais dramático do semiárido brasileiro não é apenas o volume anual baixo, mas a extrema irregularidade espacial e temporal das chuvas (concentradas entre 3 e 5 meses, com variação brusca de um ano para o outro) combinada à altíssima insolação e evapotranspiração potencial — resultando em balanço hídrico negativo na maior parte do ano.",
+      "conceptualFoundation": "Classificação climática de Köppen (BSh); Delimitação oficial do Semiárido Brasileiro (SUDENE).",
+      "resolutionStrategy": "Busque a combinação correta de três elementos: calor elevado + chuvas escassas/mal distribuídas + elevada evapotranspiração (balanço hídrico negativo).",
+      "trapAnalysis": "Muitos candidatos acham que o semiárido 'nunca chove' (como um deserto) ou que apresenta grandes amplitudes térmicas anuais entre verão e inverno (como no Sul).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Temperaturas médias anuais elevadas, chuvas escassas e muito irregulares no tempo e no espaço, além de alta taxa de evapotranspiração.",
+          "distractorAnalysis": "Correta. Captura os critérios climáticos reais adotados inclusive na delimitação oficial do semiárido (precipitação < 800 mm, índice de aridez e déficit hídrico)."
+        },
+        {
+          "letter": "B",
+          "text": "Ausência absoluta de precipitação pluviométrica ao longo de todo o ano, configurando um clima desértico hiperárido idêntico ao Saara.",
+          "distractorAnalysis": "Incorreta. O semiárido brasileiro é um dos semiáridos mais chuvosos do mundo em volume médio (podendo alcançar 400 a 800 mm/ano); o problema central é a irregularidade e a forte evaporação."
+        },
+        {
+          "letter": "C",
+          "text": "Elevada amplitude térmica anual, com invernos rigorosos marcados por geadas frequentes em toda a Depressão Sertaneja do São Francisco.",
+          "distractorAnalysis": "Incorreta. Por estar em baixas latitudes tropicais, o semiárido baiano apresenta baixa amplitude térmica anual e ausência de geadas."
+        },
+        {
+          "letter": "D",
+          "text": "Chuvas bem distribuídas durante os doze meses do ano, com picos acentuados entre junho e agosto devido à passagem constante de ciclones extratropicais.",
+          "distractorAnalysis": "Incorreta. Chuvas bem distribuídas durante o ano definem o clima subtropical (Sul) e trechos do equatorial; ciclones extratropicais não regem o interior semiárido da Bahia."
+        },
+        {
+          "letter": "E",
+          "text": "Predomínio de baixas temperaturas médias anuais (< 15 °C) e elevados índices de umidade relativa do ar superiores a 85%.",
+          "distractorAnalysis": "Incorreta. Essas características são incompatíveis com o clima semiárido quente (BSh), onde predominam calor intenso e baixa umidade relativa do ar na estação seca."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O clima semiárido baiano (BSh) é marcado por médias térmicas altas, chuvas inferiores a 800 mm/ano com forte irregularidade espaço-temporal e elevada evapotranspiração."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-012",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 12,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em contraste com o interior semiárido da Bahia, Salvador e o Recôncavo Baiano vivenciam clima Tropical Litorâneo Úmido, registrando índices pluviométricos anuais frequentemente próximos ou superiores a 1.800–2.000 mm. Um traço marcante do regime de chuvas da capital baiana é a maior concentração pluviométrica no período de outono-inverno (abril a julho), explicada principalmente pela:",
+      "objectiveExplanation": "Na costa leste do Nordeste (incluindo Salvador), as chuvas concentram-se no outono-inverno por conta da intensificação dos ventos alísios de sudeste (Massa Tropical Atlântica), das Ondas de Leste (Distúrbios Ondulatórios de Leste) e de penetrações frontais vindas do sul.",
+      "deepExplanation": "Diferentemente da maior parte do Brasil tropical — cuja estação chuvosa ocorre no verão (outubro a março) —, o litoral leste nordestino (de Natal até Salvador/Sul da Bahia) apresenta máximo pluviométrico no outono e início do inverno (abril a julho). Nesse período, a temperatura das águas superficiais do Atlântico Sul ainda é relativamente alta e intensificam-se os ventos alísios de sudeste carregados de umidade (mTa), somados à propagação dos Distúrbios Ondulatórios de Leste (as chamadas 'Ondas de Leste') e ao avanço ocasional de sistemas frontais (mPa) pelo litoral. Em contrapartida, no auge do verão o litoral leste costuma ter chuvas menores que o interior sudeste/centro-oeste.",
+      "conceptualFoundation": "Climatologia da Bahia: regime pluviométrico do litoral oriental nordestino, Ondas de Leste e atuação da mTa.",
+      "resolutionStrategy": "Diferencie o regime de chuvas de verão (interior do Brasil / Cerrado / Sudeste) do regime de outono-inverno (faixa costeira leste nordestina, incluindo Salvador).",
+      "trapAnalysis": "Muitos candidatos generalizam que 'todo clima tropical brasileiro chove mais no verão'. Salvador é a exceção clássica cobrada por FCC e IBFC em provas na Bahia!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Atuação exclusiva da Massa Equatorial Continental (mEc), que atravessa o sertão baiano no mês de julho provocando chuvas de convecção térmica.",
+          "distractorAnalysis": "Incorreta. A mEc retrai-se no inverno para a Amazônia Ocidental e não é a responsável pelas chuvas de outono-inverno na costa de Salvador."
+        },
+        {
+          "letter": "B",
+          "text": "Influência direta do fenômeno da friagem amazônica, que derruba a temperatura de Salvador para marcas inferiores a 10 °C no inverno.",
+          "distractorAnalysis": "Incorreta. A friagem ocorre na Amazônia Ocidental e Centro-Oeste, não na capital baiana, cujas mínimas de inverno dificilmente descem abaixo de 19–20 °C."
+        },
+        {
+          "letter": "C",
+          "text": "Chegada mais intensa dos ventos alísios úmidos associados à Massa Tropical Atlântica (mTa), às Ondas de Leste e ao avanço esporádico de frentes frias.",
+          "distractorAnalysis": "Correta. Explica com rigor a concentração das chuvas em Salvador e no Recôncavo entre abril e julho (fenômeno típico do litoral leste do Nordeste)."
+        },
+        {
+          "letter": "D",
+          "text": "Formação de chuvas orográficas sobre grandes cadeias montanhosas de altitude superior a 2.000 metros localizadas diretamente na orla da Baía de Todos-os-Santos.",
+          "distractorAnalysis": "Incorreta. O relevo de Salvador é composto por tabuleiros e escarpas de baixa altitude (falha geológica de cerca de 70–80 metros), muito abaixo de 2.000 metros."
+        },
+        {
+          "letter": "E",
+          "text": "Retração da corrente marítima do Brasil e avanço permanente da corrente fria de Humboldt pelo litoral do Atlântico Sul.",
+          "distractorAnalysis": "Incorreta. A corrente fria de Humboldt atua no Oceano Pacífico (costa do Chile e Peru), não no Oceano Atlântico."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "No clima tropical litorâneo úmido de Salvador e do Recôncavo, o pico de chuvas no outono-inverno decorre da intensificação dos alísios (mTa), dos Distúrbios Ondulatórios de Leste e de sistemas frontais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-013",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 13,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre as cinco principais massas de ar que atuam no território brasileiro, há uma única massa de origem continental que, paradoxalmente, apresenta altíssima umidade e provoca chuvas intensas na maior parte do país durante o verão. Trata-se da:",
+      "objectiveExplanation": "A Massa Equatorial Continental (mEc) origina-se na Amazônia Ocidental e, mesmo sendo continental, é quente e superúmida devido à intensa evapotranspiração da Floresta Amazônica e da densa rede hidrográfica.",
+      "deepExplanation": "Em regra geral, massas de ar continentais são secas (como a Massa Tropical Continental — mTc, formada no Chaco/Depressão do Chaco). A grande exceção brasileira e mundial é a Massa Equatorial Continental (mEc): formada na porção ocidental da Amazônia, ela é quente e extremamente úmida graças à colossal evapotranspiração florestal e à vasta superfície líquida da bacia amazônica. No verão, a mEc expande-se pelo Centro-Oeste e Sudeste (alimentando inclusive chuvas de convecção e a ZCAS); no inverno, retrai-se para o noroeste da região Norte.",
+      "conceptualFoundation": "Massas de ar atuantes no Brasil: mEa, mEc, mTa, mTc e mPa.",
+      "resolutionStrategy": "Memorize o paradoxo clássico das provas: mTc = quente e seca; mEc = única continental quente e MUITO úmida.",
+      "trapAnalysis": "A banca costuma trocar mEc por mTc ou por mEa, tentando confundir o candidato quanto ao caráter continental/oceânico e úmido/seco.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Massa Tropical Continental (mTc), formada na Depressão do Chaco e responsável por longos períodos de umidade elevada no Sudeste durante o verão.",
+          "distractorAnalysis": "Incorreta. A mTc forma-se na região do Chaco, mas é uma massa de ar quente e SECA (não úmida)."
+        },
+        {
+          "letter": "B",
+          "text": "Massa Polar Atlântica (mPa), originada no sul do Atlântico e caracterizada por elevar as médias térmicas do sertão baiano em janeiro.",
+          "distractorAnalysis": "Incorreta. A mPa é uma massa de ar fria e úmida de origem oceânica, mais atuante no inverno e responsável por quedas de temperatura."
+        },
+        {
+          "letter": "C",
+          "text": "Massa Equatorial Atlântica (mEa), de origem puramente continental, formada sobre o Cerrado goiano durante a estiagem de inverno.",
+          "distractorAnalysis": "Incorreta. A mEa tem origem oceânica (Atlântico Norte/próximo ao Equador), sendo quente e úmida, e não continental sobre o Cerrado."
+        },
+        {
+          "letter": "D",
+          "text": "Massa Tropical Atlântica (mTa), responsável pelo fenômeno da friagem no Acre e por ventos secos e gélidos na Caatinga.",
+          "distractorAnalysis": "Incorreta. A mTa é quente e úmida, formada no Oceano Atlântico Sul; a friagem no Acre é causada pela atuação da Massa Polar Atlântica (mPa)."
+        },
+        {
+          "letter": "E",
+          "text": "Massa Equatorial Continental (mEc), formada na Amazônia Ocidental e altamente úmida devido à intensa evapotranspiração da floresta.",
+          "distractorAnalysis": "Correta. Identifica exatamente a exceção climática brasileira: uma massa continental superúmida alimentada pela floresta e pela bacia hidrográfica amazônica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A Massa Equatorial Continental (mEc) é a única massa continental brasileira caracterizada por elevada umidade, decorrente da intensa evapotranspiração da Amazônia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-014",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 14,
+      "questionType": "relacao_causa_efeito",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O fenômeno oceânico-atmosférico El Niño provoca alterações relevantes na circulação geral da atmosfera em escala global, impactando diretamente a agropecuária e o abastecimento hídrico em diferentes regiões do Brasil. Durante um episódio clássico de El Niño, tende-se a observar no Brasil:",
+      "objectiveExplanation": "O El Niño (aquecimento anômalo das águas superficiais do Pacífico Equatorial) tende a provocar redução de chuvas e secas mais severas no Norte e no Nordeste (incluindo o semiárido baiano) e aumento de precipitações e enchentes na Região Sul.",
+      "deepExplanation": "O El Niño consiste no aquecimento anômalo das águas superficiais do Oceano Pacífico Equatorial centro-oriental (associado ao enfraquecimento dos ventos alísios de leste). Esse aquecimento altera a Célula de Walker, favorecendo movimentos de ar descendente (subsidência) sobre o Norte e Nordeste do Brasil — o que inibe a formação de nuvens de chuva e agrava secas no semiárido e em parte da Amazônia. Simultaneamente, intensifica a corrente de jato subtropical, bloqueando frentes frias na Região Sul e gerando excesso de chuvas e inundações em estados como Rio Grande do Sul e Santa Catarina. O fenômeno inverso (resfriamento anômalo do Pacífico) é a La Niña, que costuma ampliar as chuvas no Norte/Nordeste e provocar estiagens no Sul.",
+      "conceptualFoundation": "Interação oceano-atmosfera: ENOS (El Niño — Oscilação Sul) e La Niña.",
+      "resolutionStrategy": "Guarde o mnemônico direto: El Niño = Sê no Norte/Nordeste (seca) e Cê no Sul (chuva). La Niña = tende a inverter (mais chuva no N/NE e seca no Sul).",
+      "trapAnalysis": "A armadilha mais clássica é inverter os efeitos regionais de El Niño e La Niña ou localizar o aquecimento do El Niño no Oceano Atlântico Sul em vez do Pacífico Equatorial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Resfriamento anômalo das águas do Oceano Atlântico Sul, gerando nevascas regulares no sertão da Bahia e estiagens prolongadas no Sul.",
+          "distractorAnalysis": "Incorreta. O El Niño origina-se do aquecimento (não resfriamento) do Oceano Pacífico Equatorial (não Atlântico Sul) e não causa nevascas no sertão baiano."
+        },
+        {
+          "letter": "B",
+          "text": "Aumento da frequência e severidade de secas em setores do Norte e do Nordeste, acompanhado de excesso de chuvas na Região Sul do país.",
+          "distractorAnalysis": "Correta. Descreve com exatidão o padrão clássico do El Niño no Brasil: déficit hídrico no Norte/Nordeste e chuvas acima da média na Região Sul."
+        },
+        {
+          "letter": "C",
+          "text": "Fortalecimento intenso da Zona de Convergência Intertropical sobre o Ceará e a Bahia, produzindo enchentes generalizadas no semiárido.",
+          "distractorAnalysis": "Incorreta. Esse cenário aproxima-se mais dos efeitos do fenômeno inverso, a La Niña; durante o El Niño, a ZCIT tende a ficar posicionada mais ao norte, reduzindo as chuvas no NE."
+        },
+        {
+          "letter": "D",
+          "text": "Uniformização absoluta das temperaturas entre todas as regiões brasileiras e desaparecimento das frentes frias no Centro-Sul.",
+          "distractorAnalysis": "Incorreta. As frentes frias não desaparecem; pelo contrário, tendem a ficar bloqueadas mais ao sul, provocando volumes elevados de chuva na Região Sul."
+        },
+        {
+          "letter": "E",
+          "text": "Inversão permanente dos ventos alísios em todo o globo, transformando o clima subtropical brasileiro em clima desértico frio.",
+          "distractorAnalysis": "Incorreta. O El Niño é um evento periódico/anômalo (ocorre a cada 2 a 7 anos) e não transforma o clima subtropical em deserto frio."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O El Niño altera a Célula de Walker a partir do aquecimento do Pacífico Equatorial, tendendo a acentuar estiagens no Norte/Nordeste e intensificar as chuvas na Região Sul."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-015",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 15,
+      "questionType": "caso_hipotetico",
+      "commandType": "inference",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em diversos verões recentes, municípios do Extremo Sul, Sul e Sudoeste da Bahia — como Teixeira de Freitas, Itabuna, Jequié e Medeiros Neto — enfrentaram temporais persistentes por vários dias seguidos, com inundações graves e deslizamentos de encostas. Na meteorologia brasileira, essa banda persistente de nebulosidade orientada de noroeste (Amazônia) para sudeste (Atlântico/Bahia/Minas/ES) corresponde à atuação da:",
+      "objectiveExplanation": "A Zona de Convergência do Atlântico Sul (ZCAS) é um corredor persistente de nuvens carregadas orientado no sentido NW–SE (da Amazônia ao Sudeste e sul da Bahia), típico de primavera e verão, capaz de gerar volumes extremos de chuva acumulada.",
+      "deepExplanation": "A ZCAS é um dos principais sistemas meteorológicos responsáveis por chuvas volumosas e persistentes no verão brasileiro. Estabelece-se quando o fluxo úmido vindo da Amazônia (mEc) encontra frentes frias quase estacionárias sobre o Sudeste, Centro-Oeste ou sul da Bahia, formando uma faixa de nebulosidade convectiva orientada de noroeste para sudeste que dura no mínimo quatro dias consecutivos. Quando sua extremidade oceânica posiciona-se mais ao norte, sobre o sul/sudoeste baiano e norte de Minas/ES (como ocorreu em episódios severos em dezembro de 2021 e em verões subsequentes), provoca cheias de rios como o de Contas, Cachoeira, Pardo, Jequitinhonha e Mucuri.",
+      "conceptualFoundation": "Sistemas meteorológicos produtores de chuva no verão brasileiro: Zona de Convergência do Atlântico Sul (ZCAS) / INMET e CPTEC-INPE.",
+      "resolutionStrategy": "Identifique a geometria espacial descrita: faixa persistente de nuvens NW–SE ligando Amazônia ao Atlântico Sul na altura do Sudeste/sul da Bahia no verão = ZCAS.",
+      "trapAnalysis": "A banca costuma colocar a ZCIT (que atua na faixa equatorial e é orientada no sentido zonal Leste–Oeste) como distrator para confundir com a ZCAS (orientada NW–SE).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Zona de Convergência Intertropical (ZCIT), formada exclusivamente pelo encontro de massas polares do Ártico e da Antártica sobre o paralelo 30° S.",
+          "distractorAnalysis": "Incorreta. A ZCIT resulta da convergência dos alísios de nordeste e sudeste nas proximidades do Equador, não de massas polares sobre o paralelo 30° S."
+        },
+        {
+          "letter": "B",
+          "text": "Alta Subtropical do Atlântico Sul (ASAS), sistema de alta pressão atmosférica que suprime completamente a formação de nuvens carregadas durante o verão.",
+          "distractorAnalysis": "Incorreta. A ASAS, por ser um centro de alta pressão com subsidência do ar, inibe chuvas onde predomina; não é a banda persistente de temporais citada no enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "Depressão do Chaco, que transporta ar gélido e seco diretamente do deserto do Atacama até o litoral sul da Bahia.",
+          "distractorAnalysis": "Incorreta. A Depressão do Chaco é centro de ar quente e seco e não leva ar gélido do Atacama ao litoral baiano."
+        },
+        {
+          "letter": "D",
+          "text": "Zona de Convergência do Atlântico Sul (ZCAS), corredor de umidade e nebulosidade que conecta a Amazônia ao litoral centro-leste brasileiro no verão.",
+          "distractorAnalysis": "Correta. Descreve perfeitamente a orientação noroeste-sudeste e o efeito de chuva persistente sobre o Extremo Sul, Sul e Sudoeste da Bahia."
+        },
+        {
+          "letter": "E",
+          "text": "Correntes marítimas de ressurgência costeira, que congelam a superfície oceânica do litoral de Ilhéus e Porto Seguro durante o mês de dezembro.",
+          "distractorAnalysis": "Incorreta. Não há congelamento oceânico na costa tropical da Bahia; as águas do Atlântico tropical baiano permanecem quentes o ano inteiro."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A banda persistente de nuvens orientada no sentido NW–SE (Amazônia até o sul da Bahia/Sudeste) responsável por temporais prolongados de verão é a Zona de Convergência do Atlântico Sul (ZCAS)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-016",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 16,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Conhecido historicamente como 'Rio da Integração Nacional', o Rio São Francisco atravessa centenas de quilômetros do território baiano, cumprindo papel estratégico para a agricultura irrigada, o abastecimento humano e a geração hidrelétrica. Sobre a hidrografia da Bacia do São Francisco, é correto afirmar que:",
+      "objectiveExplanation": "O São Francisco nasce na Serra da Canastra (MG), percorre o semiárido nordestino mantendo regime perene por ser alimentado por cabeceiras tropicais úmidas e afluentes de áreas mais chuvosas, e deságua no Atlântico entre Alagoas e Sergipe.",
+      "deepExplanation": "Com cerca de 2.863 km de extensão, a Bacia do São Francisco é uma das maiores bacias totalmente brasileiras (exceto considerar divisas). Nasce na Serra da Canastra (Minas Gerais), atravessa a Bahia (onde forma o lago de Sobradinho e recebe afluentes importantes pela margem esquerda oriundos do Cerrado/Aquífero Urucuia, como o Rio Grande e o Corrente), serve de fronteira natural entre Bahia e Pernambuco e, posteriormente, entre Alagoas e Sergipe, onde desemboca no Oceano Atlântico (foz em delta/estuário). Sua perenidade através do semiárido deve-se às nascentes e afluentes situados em zonas de clima tropical úmido e do Cerrado, o que explica também seu alto aproveitamento hidrelétrico (Três Marias, Sobradinho, Itaparica, complexo de Paulo Afonso e Xingó).",
+      "conceptualFoundation": "ANA (Agência Nacional de Águas e Saneamento Básico) — Região Hidrográfica do São Francisco.",
+      "resolutionStrategy": "Verifique os pontos geográficos básicos da bacia: nascente (Serra da Canastra, MG), foz (entre AL e SE), regime (perene) e funções múltiplas.",
+      "trapAnalysis": "A banca costuma trocar a nascente para a Chapada Diamantina (BA) ou a foz para Salvador/Bahia, ou classificar o São Francisco como rio intermitente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nasce na Serra da Canastra (MG), mantém regime perene mesmo ao atravessar o semiárido baiano e possui foz entre os estados de Alagoas e Sergipe.",
+          "distractorAnalysis": "Correta. Apresenta corretamente a nascente, o regime hidrológico perene e a localização da foz do Rio São Francisco."
+        },
+        {
+          "letter": "B",
+          "text": "Nasce na Chapada Diamantina (BA), possui regime temporário durante a estação seca e desemboca na Baía de Todos-os-Santos, em Salvador.",
+          "distractorAnalysis": "Incorreta. Essa mistura descreve parcialmente o Rio Paraguaçu (que nasce na Chapada Diamantina e deságua na Baía de Todos-os-Santos), não o São Francisco."
+        },
+        {
+          "letter": "C",
+          "text": "Possui foz do tipo endorreica, desaparecendo no interior da Depressão Sertaneja sem alcançar o Oceano Atlântico.",
+          "distractorAnalysis": "Incorreta. O São Francisco possui drenagem exorreica (deságua no mar, no Oceano Atlântico)."
+        },
+        {
+          "letter": "D",
+          "text": "Apresenta reduzido potencial hidrelétrico, razão pela qual não existem grandes usinas construídas ao longo de todo o seu curso médio e submédio.",
+          "distractorAnalysis": "Incorreta. O São Francisco abriga uma das maiores cadeias de hidrelétricas do país (Sobradinho, Itaparica/Luiz Gonzaga, Paulo Afonso e Xingó), fundamentais para o sistema elétrico do Nordeste."
+        },
+        {
+          "letter": "E",
+          "text": "É uma bacia internacional compartilhada entre o Brasil, a Bolívia e o Paraguai, servindo como principal eixo fluvial do Mercosul.",
+          "distractorAnalysis": "Incorreta. Trata-se de uma bacia inteiramente nacional; a descrição de bacia internacional ligada ao Mercosul refere-se à Bacia Platina (Paraná/Paraguai/Uruguai)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O Rio São Francisco nasce em Minas Gerais (Serra da Canastra), cruza o semiárido mantendo perenidade graças às nascentes em climas úmidos e deságua no Atlântico entre Alagoas e Sergipe."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-017",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01", "GEO-HUM-01"],
+      "questionNumber": 17,
+      "questionType": "analise_politica_ambiental",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Projeto de Integração do Rio São Francisco com Bacias Hidrográficas do Nordeste Setentrional (conhecido como Transposição do São Francisco) dividiu opiniões técnicas, ambientais e políticas desde a sua concepção. Assinale a alternativa que apresenta corretamente um aspecto central dessa obra.",
+      "objectiveExplanation": "A Transposição capta parte da vazão do São Francisco (Eixos Norte e Leste) para garantir segurança hídrica a estados do Nordeste Setentrional (PE, CE, PB e RN), gerando tanto benefícios de abastecimento quanto alertas ambientais sobre a redução de vazão a jusante.",
+      "deepExplanation": "A Transposição do Rio São Francisco é estruturada em dois eixos principais: o Eixo Norte (que capta água próximo a Cabrobó/PE para levar a Pernambuco, Ceará, Paraíba e Rio Grande do Norte) e o Eixo Leste (que capta água em Itaparica/Floresta-PE para abastecer o Agreste de Pernambuco e da Paraíba). Defensores destacam o combate à sede e a garantia de abastecimento humano/econômico a milhões de pessoas em bacias receptoras deficitárias. Críticos apontam impactos ecológicos no trecho a jusante e no estuário (incluindo avanço da salinização marinha na foz), alto custo energético para bombeamento e risco de apropriação desproporcional da água por grandes empreendimentos em detrimento da agricultura familiar e da revitalização da bacia doadora.",
+      "conceptualFoundation": "Ministério da Integração e Desenvolvimento Regional — Projeto de Integração do Rio São Francisco (Eixos Norte e Leste).",
+      "resolutionStrategy": "Lembre quais são os estados receptores (PE, CE, PB, RN) — atenção: a Bahia NÃO recebe água da transposição, ela é bacia doadora — e pondere prós e contras técnicos.",
+      "trapAnalysis": "A pegadinha favorita das bancas na Bahia é incluir o estado da Bahia (ou o Maranhão/Piauí) entre os estados beneficiários pelos canais principais dos Eixos Norte e Leste.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Seus dois canais principais foram projetados exclusivamente para levar água do rio Paraná até os municípios do extremo sul da Bahia e do norte de Minas Gerais.",
+          "distractorAnalysis": "Incorreta. A captação ocorre no Rio São Francisco (Pernambuco), não no Rio Paraná, e atende bacias do Nordeste Setentrional."
+        },
+        {
+          "letter": "B",
+          "text": "A obra atingiu consenso unânime entre ambientalistas e comitês de bacia, pois comprovou-se que a retirada de água aumenta automaticamente a profundidade do estuário.",
+          "distractorAnalysis": "Incorreta. Houve intenso debate técnico; a retirada de vazão tende a reduzir o volume fluvial na foz, gerando riscos de assoreamento e salinização estuarina."
+        },
+        {
+          "letter": "C",
+          "text": "Estruturada nos Eixos Norte e Leste, busca ampliar a oferta hídrica para bacias do Nordeste Setentrional (PE, CE, PB e RN), suscitando debates sobre custos energéticos e revitalização da bacia.",
+          "distractorAnalysis": "Correta. Sintetiza fielmente os dois eixos, os quatro estados receptores e as principais controvérsias técnicas/ambientais do empreendimento."
+        },
+        {
+          "letter": "D",
+          "text": "Funciona inteiramente por gravidade desde a Serra da Canastra, dispensando qualquer estação de bombeamento ou consumo de energia elétrica.",
+          "distractorAnalysis": "Incorreta. Ambos os eixos exigem grandes estações elevatórias (bombeamento) para transpor divisores de águas de relevo mais elevado, gerando relevante custo energético."
+        },
+        {
+          "letter": "E",
+          "text": "Substituiu integralmente a necessidade de políticas locais de convivência com o semiárido, como cisternas de placas e barragens subterrâneas.",
+          "distractorAnalysis": "Incorreta. Especialistas convergem que grandes adutoras e a transposição não alcançam comunidades rurais dispersas, mantendo a relevância de tecnologias sociais como as cisternas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A Transposição opera por meio dos Eixos Norte e Leste visando abastecer estados do Nordeste Setentrional (PE, CE, PB e RN), mantendo vivo o debate sobre custos operacionais e revitalização da bacia do São Francisco."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-018",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 18,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em provas de concursos realizados na Bahia, destaca-se frequentemente a relevância de uma bacia hidrográfica integralmente baiana cuja água represa na Barragem de Pedra do Cavalo é decisiva para o abastecimento humano da Região Metropolitana de Salvador (RMS) e de Feira de Santana. Essa bacia corresponde ao Rio:",
+      "objectiveExplanation": "A Bacia do Rio Paraguaçu é inteiramente situada no território baiano, nasce na Chapada Diamantina, atravessa áreas de Caatinga e Mata Atlântica e é represada em Pedra do Cavalo antes de desaguar na Baía de Todos-os-Santos.",
+      "deepExplanation": "O Rio Paraguaçu é o maior rio genuinamente baiano (integralmente inserido no estado da Bahia), com cerca de 600 km de extensão. Nasce no Morro do Ouro, na Chapada Diamantina (município de Barra da Estiva), cruza trechos de clima semiárido e subúmido até atingir o Recôncavo Baiano, desaguando na Baía de Todos-os-Santos (próximo a Cachoeira, São Félix e Maragogipe). A Barragem/Usina Hidrelétrica de Pedra do Cavalo, localizada entre Cachoeira e São Félix/Governador Mangabeira, desempenha múltiplas funções vitais: controle de cheias no Recôncavo, geração de energia elétrica e abastecimento da maior parte da população de Salvador, da RMS e de Feira de Santana.",
+      "conceptualFoundation": "INEMA (Instituto do Meio Ambiente e Recursos Hídricos da Bahia) — Região de Planejamento e Gestão das Águas (RPGA) do Paraguaçu.",
+      "resolutionStrategy": "Faça a associação imediata: integralmente baiano + Chapada Diamantina + Pedra do Cavalo + abastecimento de Salvador/RMS e Feira de Santana + foz na Baía de Todos-os-Santos = Paraguaçu.",
+      "trapAnalysis": "A banca costuma colocar o Rio de Contas ou o São Francisco como alternativas para confundir o candidato sobre qual bacia abastece diretamente Salvador via Pedra do Cavalo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "São Francisco, cuja foz localiza-se diretamente na Baía de Todos-os-Santos, junto ao Porto de Aratu.",
+          "distractorAnalysis": "Incorreta. O São Francisco não é integralmente baiano e sua foz fica entre Alagoas e Sergipe, não na Baía de Todos-os-Santos."
+        },
+        {
+          "letter": "B",
+          "text": "Jequitinhonha, que atravessa todo o Recôncavo Baiano após nascer em Minas Gerais.",
+          "distractorAnalysis": "Incorreta. O Jequitinhonha nasce em Minas Gerais e deságua no oceano em Belmonte, no Extremo Sul/Costa do Descobrimento baiano, longe de Salvador e do Recôncavo."
+        },
+        {
+          "letter": "C",
+          "text": "Vaza-Barris, responsável pela geração hidrelétrica principal na região metropolitana de Feira de Santana.",
+          "distractorAnalysis": "Incorreta. O Vaza-Barris nasce na região de Canudos/Uauá (semiárido baiano) e deságua em Sergipe, sem relação com Pedra do Cavalo ou o abastecimento da RMS."
+        },
+        {
+          "letter": "D",
+          "text": "Rio Grande, afluente da margem esquerda do São Francisco que drena a região produtora de soja de Barreiras.",
+          "distractorAnalysis": "Incorreta. O Rio Grande localiza-se no Extremo Oeste da Bahia e integra a bacia do São Francisco."
+        },
+        {
+          "letter": "E",
+          "text": "Paraguaçu, cuja bacia é inteiramente baiana, com nascente na Chapada Diamantina e foz na Baía de Todos-os-Santos.",
+          "distractorAnalysis": "Correta. O Rio Paraguaçu é integralmente baiano, nasce na Chapada Diamantina, forma o lago de Pedra do Cavalo (vital para a RMS e Feira de Santana) e desemboca na Baía de Todos-os-Santos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A Bacia do Rio Paraguaçu é totalmente baiana, nasce na Chapada Diamantina, é represada em Pedra do Cavalo para abastecer a RMS e Feira de Santana, e deságua na Baía de Todos-os-Santos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-019",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 19,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Bacia Hidrográfica do Rio de Contas é outra importante bacia inteiramente inserida no estado da Bahia. Considerando seu percurso da nascente até a foz e os domínios paisagísticos atravessados, é correto afirmar que o Rio de Contas:",
+      "objectiveExplanation": "O Rio de Contas nasce na Chapada Diamantina (em Piatã), percorre áreas de Caatinga e transição no Sudoeste baiano (passando por Jequié) e atravessa a Zona da Mata Atlântica até desaguar no Atlântico, no município de Itacaré.",
+      "deepExplanation": "Totalmente baiano, o Rio de Contas possui grande relevância regional para os territórios de identidade da Chapada Diamantina, Médio Rio de Contas, Vale do Jiquiriçá e Litoral Sul. Nasce na Serra da Tromba (município de Piatã), atravessa a Depressão Sertaneja e o Planalto de Vitória da Conquista/Sudoeste (com destaque para a Barragem da Pedra, em Jequié) e entra na faixa de Mata Atlântica da região cacaueira até desembocar no Oceano Atlântico na cidade turística de Itacaré. Apresenta usos múltiplos: abastecimento público, irrigação, geração de energia (UHE Pedra e UHE Funil) e turismo de aventura/ecoturismo.",
+      "conceptualFoundation": "INEMA — Região de Planejamento e Gestão das Águas (RPGA) do Rio de Contas.",
+      "resolutionStrategy": "Relembre o eixo leste-oeste do Rio de Contas: Piatã (Chapada Diamantina) → Jequié (Barragem da Pedra) → Itacaré (Litoral Sul/Atlântico).",
+      "trapAnalysis": "A banca costuma trocar a foz do Rio de Contas (Itacaré) por Juazeiro ou Porto Seguro, ou confundir seu percurso com o do Paraguaçu (que termina na Baía de Todos-os-Santos).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É um rio exclusivamente de planície litorânea, nascendo nas proximidades de Ilhéus e correndo paralelamente à linha da praia.",
+          "distractorAnalysis": "Incorreta. Ele nasce no alto da Chapada Diamantina (mais de 1.000 m de altitude em Piatã) e percorre centenas de quilômetros do interior até a costa."
+        },
+        {
+          "letter": "B",
+          "text": "Nasce na Chapada Diamantina, atravessa ambientes de Caatinga e Mata Atlântica (passando por Jequié) e deságua no Oceano Atlântico em Itacaré.",
+          "distractorAnalysis": "Correta. Traça com exatidão o curso, os biomas atravessados e a localização da foz do Rio de Contas na Bahia."
+        },
+        {
+          "letter": "C",
+          "text": "É afluente da margem direita do Rio Amazonas, ligando o interior do semiárido baiano à Região Norte do Brasil.",
+          "distractorAnalysis": "Incorreta. Não há qualquer ligação hidrográfica entre o Rio de Contas e a Bacia Amazônica."
+        },
+        {
+          "letter": "D",
+          "text": "Possui regime exclusivamente endorreico, alimentando um lago salgado permanente na divisa entre a Bahia e o Piauí.",
+          "distractorAnalysis": "Incorreta. Sua drenagem é exorreica (deságua no Oceano Atlântico em Itacaré) e não se aproxima da divisa com o Piauí."
+        },
+        {
+          "letter": "E",
+          "text": "Drena apenas o Extremo Oeste baiano, sendo o principal rio responsável pelo abastecimento de áreas de soja em Luís Eduardo Magalhães.",
+          "distractorAnalysis": "Incorreta. O Extremo Oeste baiano (Luís Eduardo Magalhães e Barreiras) é drenado pela sub-bacia do Rio Grande (tributário do São Francisco), não pelo Rio de Contas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O Rio de Contas nasce em Piatã (Chapada Diamantina), cruza áreas semiáridas (como Jequié, onde é represado pela Barragem da Pedra) e regiões de Mata Atlântica até desaguar no Atlântico, em Itacaré."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-020",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 20,
+      "questionType": "comparacao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Brasil possui uma das maiores disponibilidades hídricas superficiais do planeta, porém distribuída de modo desigual em relação à população. Comparando as grandes regiões hidrográficas brasileiras, assinale a alternativa correta.",
+      "objectiveExplanation": "A Bacia do Paraná possui o maior potencial hidrelétrico instalado do país e concentra grande densidade populacional e industrial, enquanto a Bacia Amazônica reúne a maior vazão hídrica superficial e a Bacia do Tocantins-Araguaia é a maior bacia totalmente brasileira.",
+      "deepExplanation": "A distribuição da água no Brasil apresenta forte contraste regional: a Bacia Amazônica detém cerca de 70%–80% da disponibilidade hídrica nacional, porém concentra menos de 5% da população. A Bacia do Tocantins-Araguaia é a maior bacia inteiramente situada em território brasileiro (onde se destaca a UHE de Tucuruí). Já a Bacia do Paraná (parte da Região Platina) concentra a maior potência hidrelétrica instalada (Itaipu e diversas usinas em cascata), atendendo à porção mais industrializada e populosa do Brasil. O regime dos rios brasileiros é predominantemente pluvial (alimentado por chuvas), com exceção parcial do Amazonas, que tem regime misto (pluvial e nival devido ao degelo andino).",
+      "conceptualFoundation": "ANA — Regiões Hidrográficas do Brasil (Resolução CNRH nº 32/2003).",
+      "resolutionStrategy": "Associe cada bacia ao seu recorde clássico: Amazônica (maior vazão/volume); Tocantins-Araguaia (maior 100% brasileira); Paraná (maior potência hidrelétrica instalada/consumo).",
+      "trapAnalysis": "Um distrator muito recorrente é dizer que a Amazônica é a maior bacia 'totalmente brasileira' (falso, pois abrange outros países sul-americanos) ou que possui a maior capacidade hidrelétrica já instalada (falso, perde para o Paraná).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Bacia Amazônica é integralmente brasileira e concentra cerca de 80% da população e do consumo industrial de água no território nacional.",
+          "distractorAnalysis": "Incorreta. A Bacia Amazônica é internacional (compartilhada com países vizinhos como Peru, Colômbia e Bolívia) e apresenta baixa densidade demográfica."
+        },
+        {
+          "letter": "B",
+          "text": "A Bacia do Tocantins-Araguaia é compartilhada com Argentina e Uruguai, apresentando grande vocação para hidrovias voltadas ao mercado do Prata.",
+          "distractorAnalysis": "Incorreta. A Bacia do Tocantins-Araguaia é a maior totalmente brasileira e deságua no Golfão Marajoara/Atlântico Norte; a bacia compartilhada com Argentina e Uruguai é a Platina."
+        },
+        {
+          "letter": "C",
+          "text": "Os rios brasileiros apresentam regime predominantemente nival, alimentados principalmente pelo derretimento de geleiras situadas nos planaltos centrais.",
+          "distractorAnalysis": "Incorreta. Não há geleiras nos planaltos centrais do Brasil. Os rios brasileiros têm regime pluvial (chuvas), com contribuição nival restrita aos formadores andinos do Rio Amazonas."
+        },
+        {
+          "letter": "D",
+          "text": "A Bacia do Paraná destaca-se pela maior potência hidrelétrica instalada no país, enquanto a Bacia do Tocantins-Araguaia é a maior bacia inteiramente brasileira.",
+          "distractorAnalysis": "Correta. Expressa com precisão os papéis estratégicos das bacias do Paraná (maior aproveitamento hidrelétrico instalado) e do Tocantins-Araguaia (maior 100% nacional)."
+        },
+        {
+          "letter": "E",
+          "text": "A Região Hidrográfica do Nordeste Oriental concentra o maior volume de água superficial per capita do Brasil, superando amplamente a região Norte.",
+          "distractorAnalysis": "Incorreta. O Nordeste Oriental e o Atlântico Leste enfrentam as menores disponibilidades hídricas per capita do Brasil, em contraste direto com a Região Hidrográfica Amazônica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A Bacia do Paraná detém o maior potencial hidrelétrico aproveitado do Brasil (como Itaipu) e a Bacia do Tocantins-Araguaia é a maior bacia totalmente situada em território brasileiro."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-021",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 21,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A pedologia (estudo dos solos) ajuda a compreender tanto os ciclos econômicos históricos da Bahia quanto o avanço recente do agronegócio. Comparando o tradicional solo de massapê do Recôncavo Baiano com os Latossolos do Oeste da Bahia, assinale a alternativa correta.",
+      "objectiveExplanation": "O massapê é um solo escuro, argiloso e naturalmente muito fértil (formado pela decomposição de rochas calcárias/gnaisses/folhelhos), que sustentou a economia açucareira colonial do Recôncavo; já os Latossolos do Cerrado baiano são profundos, porosos e ácidos, exigindo correção química para alta produtividade.",
+      "deepExplanation": "O massapê (Vertissolo/solo argiloso escuro de elevada fertilidade natural) foi decisivo na história colonial baiana, viabilizando os engenhos de cana-de-açúcar do Recôncavo Baiano (Santo Amaro, Cachoeira, São Francisco do Conde) e do litoral nordestino. Quando úmido, torna-se pegajoso e de difícil manejo; quando seco, racha. Por sua vez, nos chapadões do Extremo Oeste da Bahia predominam os Latossolos amarelos e vermelhos: muito profundos, bem drenados e topograficamente favoráveis à mecanização intensa, porém naturalmente ácidos e pobres em nutrientes — o que exigiu maciços investimentos em calagem e adubação para transformar a região no polo agrícola de soja, milho e algodão do Matopiba.",
+      "conceptualFoundation": "Solos brasileiros e baianos: Massapê, Latossolos, Terra Roxa e processo de lixiviação.",
+      "resolutionStrategy": "Relacione cada solo ao seu tipo de rocha/fertilidade e ciclo produtivo: massapê (Recôncavo, fértil, cana) x Latossolo (Oeste/Cerrado, ácido, mecanização de grãos com calagem).",
+      "trapAnalysis": "A banca costuma trocar o massapê pela terra roxa (típica do Sul/Sudeste em rocha basáltica) ou afirmar que os Latossolos do Cerrado são naturalmente alcalinos e dispensam adubação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O massapê apresenta elevada fertilidade natural e sustentou a lavoura canavieira do Recôncavo, enquanto os Latossolos do Oeste exigem correção de acidez apesar de favorecerem a mecanização.",
+          "distractorAnalysis": "Correta. Diferencia corretamente a gênese, a fertilidade natural e o uso agrícola histórico e moderno de ambos os solos baianos."
+        },
+        {
+          "letter": "B",
+          "text": "O massapê é originário da decomposição de rochas basálticas vulcânicas do Oeste baiano, sendo conhecido também como terra roxa de Irecê.",
+          "distractorAnalysis": "Incorreta. Terra roxa deriva de basalto vulcânico no Planalto Meridional (Paraná/São Paulo/MS), não sendo o massapê do Recôncavo Baiano."
+        },
+        {
+          "letter": "C",
+          "text": "Os Latossolos do Cerrado baiano são solos extremamente rasos, pedregosos e impermeáveis, o que impede o uso de máquinas colheitadeiras de grande porte.",
+          "distractorAnalysis": "Incorreta. Solos rasos e pedregosos são típicos da Caatinga (Neossolos litólicos). Os Latossolos são profundos, porosos e ideais para a mecanização sobre os chapadões."
+        },
+        {
+          "letter": "D",
+          "text": "O processo de lixiviação em áreas de chuvas intensas tende a enriquecer naturalmente o solo em sais minerais solúveis, eliminando a necessidade de fertilizantes.",
+          "distractorAnalysis": "Incorreta. A lixiviação é justamente a 'lavagem' de nutrientes solúveis pela infiltração intensa da água da chuva, empobrecendo e acidificando o solo."
+        },
+        {
+          "letter": "E",
+          "text": "O massapê é exclusivo de áreas áridas com baixa pluviosidade, tendo sustentado historicamente a pecuária extensiva no Raso da Catarina.",
+          "distractorAnalysis": "Incorreta. O massapê é característico da zona litorânea úmida e subúmida (como o Recôncavo Baiano e a Zona da Mata), não do sertão seco do Raso da Catarina."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O massapê é um solo escuro e naturalmente fértil associado à cana-de-açúcar no Recôncavo Baiano, ao passo que os Latossolos do Oeste baiano são profundos e mecanizáveis, mas ácidos e dependentes de calagem."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-022",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 22,
+      "questionType": "problema_ambiental",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Áreas do semiárido nordestino — incluindo setores do norte da Bahia, como trechos de Abaré, Rodelas, Chorrochó e Juazeiro — figuram em levantamentos oficiais como suscetíveis ou afetadas pelo processo de desertificação. De acordo com os critérios técnico-ambientais internacionais, a desertificação resulta:",
+      "objectiveExplanation": "A desertificação é a degradação da terra em zonas áridas, semiáridas e subúmidas secas resultante de fatores climáticos e, sobretudo, de atividades humanas predatórias (desmatamento, sobrepastejo, queimadas e irrigação mal manejada).",
+      "deepExplanation": "Conforme a Convenção das Nações Unidas de Combate à Desertificação (UNCCD), o fenômeno ocorre apenas em terras secas (áridas, semiáridas e subúmidas secas). Não significa a expansão natural de dunas, mas a perda progressiva da capacidade biológica e produtiva do solo devido à combinação de variabilidade climática e pressão antrópica: supressão da Caatinga para lenha/carvão, pecuária extensiva com excesso de animais (sobrepastejo), compactação do solo e salinização provocada por projetos de irrigação sem drenagem adequada. Os núcleos brasileiros mais graves são Gilbués (PI), Irauçuba (CE), Seridó (RN/PB) e Cabrobó (PE, próximo à divisa norte baiana).",
+      "conceptualFoundation": "UNCCD (Convenção da ONU de Combate à Desertificação) e Programa de Ação Nacional (PAN-Brasil).",
+      "resolutionStrategy": "Foque nos dois critérios da definição oficial: tipo de clima (árido, semiárido ou subúmido seco) + causa combinada (fatores climáticos + ação humana degradadora).",
+      "trapAnalysis": "A banca explora o erro comum de atribuir a desertificação exclusivamente à natureza ('mudança climática natural sem influência humana') ou confundi-la com a arenização do Sul.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Da transformação imediata do clima tropical úmido em deserto polar em função do desvio das correntes marítimas equatoriais.",
+          "distractorAnalysis": "Incorreta. Não há relação entre desertificação no semiárido e deserto polar ou correntes equatoriais."
+        },
+        {
+          "letter": "B",
+          "text": "Exclusivamente do sobrepastejo em planícies de clima subtropical superúmido, como ocorre no sudoeste do Rio Grande do Sul.",
+          "distractorAnalysis": "Incorreta. Em clima subtropical úmido com solos arenosos (sudoeste do RS), o fenômeno denomina-se arenização, não desertificação."
+        },
+        {
+          "letter": "C",
+          "text": "Da degradação dos solos em áreas áridas, semiáridas e subúmidas secas, decorrente da combinação de variações climáticas e manejo antrópico inadequado.",
+          "distractorAnalysis": "Correta. Reproduz com rigor a definição científica e normativa adotada pela ONU e pelo Ministério do Meio Ambiente brasileiro."
+        },
+        {
+          "letter": "D",
+          "text": "Apenas de processos geológicos naturais e inevitáveis, sem qualquer interferência do desmatamento, das queimadas ou da salinização por irrigação.",
+          "distractorAnalysis": "Incorreta. A ação humana (desmatamento para lenha, queimadas, sobrepastejo e salinização) é fator determinante no aceleramento da desertificação."
+        },
+        {
+          "letter": "E",
+          "text": "Da expansão de dunas móveis de areia trazidas pelos ventos alísios diretamente do deserto do Saara através do Oceano Atlântico.",
+          "distractorAnalysis": "Incorreta. Embora poeira mineral saariana atravesse o Atlântico em altitude (nutrindo inclusive a Amazônia), não há transporte de dunas inteiras formando a desertificação no Nordeste."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Desertificação é definida tecnicamente como a degradação da terra em zonas áridas, semiáridas e subúmidas secas resultante de fatores climáticos e de atividades humanas inadequadas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-023",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 23,
+      "questionType": "analise_ambiental",
+      "commandType": "except",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Baía de Todos-os-Santos — a segunda maior baía do mundo e uma das mais importantes paisagens costeiras da Bahia — abriga extensas faixas de manguezais que sustentam comunidades tradicionais de pescadores e marisqueiras. Assinale a alternativa que apresenta uma afirmação INCORRETA (ou seja, a EXCEÇÃO) sobre os ecossistemas de manguezal.",
+      "objectiveExplanation": "Manguezais desenvolvem-se em zonas costeiras abrigadas com encontro de água doce e salgada (salobra), sobre solos lodosos e pobres em oxigênio — e NÃO em altitudes elevadas de planalto com solos rochosos secos e drenados.",
+      "deepExplanation": "Os manguezais são ecossistemas costeiros de transição entre os ambientes terrestre e marinho, típicos de regiões tropicais e subtropicais. Ocorrem em águas salobras (estuários, baías e lagunas protegidas da ação direta das ondas). Seus solos são lodosos, instáveis, salinos e pobres em oxigênio (anóxicos). Para sobreviver, a vegetação (mangue-vermelho, mangue-branco, mangue-preto/siriúba) apresenta raízes escora (para fixação) e pneumatóforos (raízes aéreas para captação de oxigênio), além de glândulas secretoras de sal. Desempenham papel essencial como 'berçário marinho', retenção de sedimentos, proteção contra erosão costeira e estocagem de carbono azul.",
+      "conceptualFoundation": "Ecossistemas costeiros brasileiros; Código Florestal (Lei nº 12.651/2012) — APP de manguezais.",
+      "resolutionStrategy": "Como o comando pede a INCORRETA, identifique a característica oposta ao ambiente estuarino/lodoso/tropical do manguezal.",
+      "trapAnalysis": "A banca costuma misturar adaptações de vegetação halófita (salinidade) e hidrófila/pneumatófora (falta de oxigênio) com vegetação de altitude ou solos secos e bem drenados.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Funcionam como verdadeiro 'berçário natural', oferecendo abrigo e alimento para diversas espécies de peixes, crustáceos e moluscos.",
+          "distractorAnalysis": "Verdadeira sobre os manguezais (não é a resposta pedida). A rica matéria orgânica sustenta cadeias alimentares marinhas essenciais à pesca artesanal."
+        },
+        {
+          "letter": "B",
+          "text": "Desenvolvem-se em ambientes estuarinos abrigados sujeitos à mistura de água doce dos rios e água salgada do mar (águas salobras).",
+          "distractorAnalysis": "Verdadeira sobre os manguezais. A Baía de Todos-os-Santos oferece exatamente esse encontro de águas em ambiente protegido da rebentação violenta."
+        },
+        {
+          "letter": "C",
+          "text": "Exibem raízes adaptadas à instabilidade do solo e à baixa oxigenação, como as raízes-escora e os pneumatóforos (raízes respiratórias).",
+          "distractorAnalysis": "Verdadeira sobre os manguezais. Tais estruturas permitem fixação na lama e captação de oxigênio diretamente da atmosfera."
+        },
+        {
+          "letter": "D",
+          "text": "Ajudam a conter a erosão costeira, a filtrar poluentes e a reter elevados volumes de carbono (o chamado 'carbono azul').",
+          "distractorAnalysis": "Verdadeira sobre os manguezais. São reconhecidos globalmente como um dos ecossistemas mais eficientes no sequestro de carbono e na proteção da linha de costa."
+        },
+        {
+          "letter": "E",
+          "text": "Ocupam predominantemente solos arenosos secos e extremamente bem drenados em altitudes superiores a 800 metros acima do nível do mar.",
+          "distractorAnalysis": "Correta (é a alternativa INCORRETA pedida no comando). Manguezais ocupam solos lodosos, encharcados e salinos ao nível do mar, nunca ambientes secos acima de 800 metros."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Manguezais ocorrem estritamente em zonas costeiras baixas, sob influência das marés, em solos lodosos, salinos e pouco oxigenados — nunca em altitudes acima de 800 m com solos secos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-024",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 24,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Vitória da Conquista, localizada no Sudoeste da Bahia a cerca de 920 metros de altitude (chegando a mais de 1.000 metros em pontos elevados), costuma registrar temperaturas significativamente mais baixas que Salvador ou cidades vizinhas da Depressão Sertaneja situadas em latitudes semelhantes. O fator geográfico determinante para essa diferença térmica é a:",
+      "objectiveExplanation": "A altitude exerce forte controle térmico por meio do gradiente vertical de temperatura: quanto maior a altitude, menor a pressão atmosférica e menor a concentração de gases que retêm calor, diminuindo a temperatura média.",
+      "deepExplanation": "Em latitudes tropicais próximas (como Salvador a ~13° S e Vitória da Conquista a ~14,8° S), a diferença térmica marcante entre a capital quente e úmida (~25 °C–26 °C de média) e o Planalto de Vitória da Conquista (onde as noites de inverno frequentemente caem para 8 °C–12 °C) é determinada primordialmente pela altitude (~920 m a >1.000 m), somada à menor umidade/continentalidade. A temperatura cai em média cerca de 0,6 °C a cada 100 metros de elevação (gradiente térmico vertical), porque o ar mais rarefeito absorve e retém menos radiação infravermelha irradiada pela superfície terrestre. Isso permite também o cultivo de café de altitude no Planalto de Conquista.",
+      "conceptualFoundation": "Fatores climáticos: latitude, altitude, continentalidade e gradiente térmico vertical.",
+      "resolutionStrategy": "Se duas cidades estão em latitudes parecidas, mas uma é muito mais alta e mais fria, o fator principal é a ALTITUDE.",
+      "trapAnalysis": "A banca costuma trocar altitude por latitude (dizendo que Vitória da Conquista é fria por estar 'próxima ao Trópico de Capricórnio ou zona temperada', o que é falso).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Latitude extremamente elevada, uma vez que Vitória da Conquista está situada ao sul do Trópico de Capricórnio, em plena zona temperada.",
+          "distractorAnalysis": "Incorreta. Vitória da Conquista (~14°51' S) situa-se bem ao norte do Trópico de Capricórnio (~23°27' S), dentro da zona intertropical."
+        },
+        {
+          "letter": "B",
+          "text": "Altitude elevada sobre o Planalto de Conquista, que torna o ar mais rarefeito e reduz as temperaturas médias segundo o gradiente térmico vertical.",
+          "distractorAnalysis": "Correta. A altitude acima de 900 m explica o resfriamento sensível do ar em comparação à faixa litorânea ou às áreas baixas da depressão sertaneja."
+        },
+        {
+          "letter": "C",
+          "text": "Atuação de correntes marítimas glaciais que banham permanentemente a costa oeste do Planalto da Conquista.",
+          "distractorAnalysis": "Incorreta. Vitória da Conquista é um município interiorano sem litoral e não é banhada por correntes marítimas."
+        },
+        {
+          "letter": "D",
+          "text": "Presença de vegetação de manguezal de grande porte que bloqueia a radiação solar direta sobre a malha urbana do município.",
+          "distractorAnalysis": "Incorreta. Manguezais são exclusivos do litoral; em Vitória da Conquista predomina o ecossistema de transição Mata de Cipó (entre Caatinga e Mata Atlântica)."
+        },
+        {
+          "letter": "E",
+          "text": "Inexistência de radiação solar direta durante o inverno, período em que o município sofre o fenômeno da noite polar.",
+          "distractorAnalysis": "Incorreta. Noite polar ocorre apenas em latitudes acima dos círculos polares (66°33'), nunca na Bahia."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Apesar de estar na zona intertropical, a elevada altitude do Planalto de Conquista (~920 m) reduz a densidade do ar e diminui as médias térmicas pelo gradiente vertical de temperatura."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-025",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 25,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O fenômeno meteorológico da 'friagem' ocorre periodicamente no inverno em estados da Região Norte (como Acre, Rondônia e sul do Amazonas) e do Centro-Oeste (Mato Grosso), causando quedas bruscas de temperatura por alguns dias e até mortandade de peixes em lagos amazônicos. Esse fenômeno é ocasionado pela:",
+      "objectiveExplanation": "A friagem decorre da incursão excepcional da Massa Polar Atlântica (mPa) pelo corredor de terras baixas interiores (Planalto/Depressão do Chaco e Pantanal), alcançando a Amazônia Ocidental e derrubando a temperatura.",
+      "deepExplanation": "Normalmente associada ao resfriamento do Sul e Sudeste, a Massa Polar Atlântica (mPa) pode, no auge do inverno austral, seguir uma trajetória interiorana continentalizada aproveitando o relevo de baixas altitudes entre a Bacia Platina, a Planície do Pantanal e a Depressão Amazônica (a leste da Cordilheira dos Andes, que canaliza o ar frio para o norte). Quando chega ao Mato Grosso, Rondônia, Acre e sul do Amazonas, essa incursão derruba subitamente temperaturas que costumam superar os 30 °C para cerca de 10 °C–15 °C por 2 a 4 dias: é a chamada friagem.",
+      "conceptualFoundation": "Dinâmica das massas de ar no Brasil: trajetória continental da mPa e corredor topográfico leste-andino.",
+      "resolutionStrategy": "Lembre a associação obrigatória: friagem na Amazônia Ocidental = incursão continental da Massa Polar Atlântica (mPa) canalizada a leste dos Andes.",
+      "trapAnalysis": "A banca costuma trocar mPa por 'ar frio descendo do pico dos Andes' ou dizer que a friagem resulta da Massa Equatorial Continental.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Intensificação da Massa Equatorial Continental (mEc) sobre a linha do Equador durante o mês de dezembro.",
+          "distractorAnalysis": "Incorreta. A mEc é quente e úmida e atua com maior força no verão (dezembro), não causando quedas bruscas de temperatura típicas da friagem."
+        },
+        {
+          "letter": "B",
+          "text": "Subida forçada de ventos oceânicos quentes do Atlântico Norte sobre a Serra da Mantiqueira.",
+          "distractorAnalysis": "Incorreta. Não tem relação geográfica nem física com a friagem na Amazônia Ocidental."
+        },
+        {
+          "letter": "C",
+          "text": "Erupção cíclica de vulcões submarinos no Oceano Pacífico que resfriam a superfície das águas da bacia amazônica.",
+          "distractorAnalysis": "Incorreta. Não há relação entre vulcanismo submarino do Pacífico e a ocorrência regular de friagens na Amazônia."
+        },
+        {
+          "letter": "D",
+          "text": "Penetração de uma frente fria impulsionada pela Massa Polar Atlântica (mPa) pelo interior continental, canalizada pelas terras baixas a leste dos Andes.",
+          "distractorAnalysis": "Correta. Descreve com precisão a trajetória da mPa que gera quedas térmicas repentinas em Mato Grosso, Rondônia, Acre e sul do Amazonas."
+        },
+        {
+          "letter": "E",
+          "text": "Substituição da Floresta Amazônica por campos abertos de araucárias no extremo oeste da Região Norte.",
+          "distractorAnalysis": "Incorreta. Araucárias são típicas do clima subtropical da Região Sul e não ocorrem naturalmente na Amazônia Ocidental."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A friagem resulta da incursão excepcional da Massa Polar Atlântica (mPa) pelo interior da América do Sul, aproveitando o corredor de terras baixas a leste da Cordilheira dos Andes."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-026",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 26,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao longo do litoral do Sul e do Extremo Sul da Bahia — em municípios como Prado, Alcobaça, Porto Seguro e Nova Viçosa — sobressaem-se feições geomorfológicas costeiras conhecidas como falésias, pertencentes à Formação Barreiras. Essas feições têm origem principalmente:",
+      "objectiveExplanation": "As falésias são paredões íngremes esculpidos pela erosão marinha (abrasão marinha) sobre rochas sedimentares mais friáveis dos tabuleiros costeiros (Formação Barreiras).",
+      "deepExplanation": "A Formação Barreiras é constituída por sedimentos terciários (arenitos, siltitos e argilitos avermelhados/alaranjados) que formam os tabuleiros costeiros ao longo de grande parte do litoral do Nordeste e Norte do Brasil. Quando o mar atinge diretamente a base desses tabuleiros, o impacto contínuo das ondas provoca a abrasão marinha (erosão), escavando a base e causando o desmoronamento de blocos superiores, mantendo o paredão íngreme característico denominado falésia viva (ou ativa). Quando o recuo do mar ou a deposição de areia afasta as ondas da base, passa a chamar-se falésia morta (ou inativa).",
+      "conceptualFoundation": "Geomorfologia costeira do Brasil e da Bahia: Formação Barreiras, tabuleiros costeiros e abrasão marinha.",
+      "resolutionStrategy": "Diferencie forma de erosão costeira (falésia) de formas de deposição/acumulação marinha (restinga, praia, cordão arenoso, duna).",
+      "trapAnalysis": "A banca costuma classificar falésias como resultado de 'acumulação de areia' ou atribuir sua origem a terremotos e vulcões recentes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Na ação erosiva contínua das ondas do mar (abrasão marinha) escavando a base dos tabuleiros sedimentares da Formação Barreiras.",
+          "distractorAnalysis": "Correta. Explica corretamente o processo geomorfológico de formação das falésias vivas presentes na Costa do Descobrimento e no Extremo Sul baiano."
+        },
+        {
+          "letter": "B",
+          "text": "No acúmulo recente de sedimentos de lava basáltica emitidos por vulcões ativos situados no litoral de Porto Seguro.",
+          "distractorAnalysis": "Incorreta. Não existem vulcões ativos no Brasil nem rochas basálticas recentes formando as falésias da costa baiana."
+        },
+        {
+          "letter": "C",
+          "text": "Na deposição sedimentar trazida exclusivamente por geleiras costeiras durante o inverno do hemisfério sul.",
+          "distractorAnalysis": "Incorreta. A costa tropical baiana jamais sofre ação de geleiras; trata-se de sedimentos da Formação Barreiras erodidos pelo mar."
+        },
+        {
+          "letter": "D",
+          "text": "Em dobramentos tectônicos recentes provocados pela colisão entre a Placa de Nazca e a margem leste do estado da Bahia.",
+          "distractorAnalysis": "Incorreta. A margem leste brasileira é tectônica e sismicamente estável (margem passiva no meio da Placa Sul-Americana), distante da borda de colisão com a Placa de Nazca."
+        },
+        {
+          "letter": "E",
+          "text": "Na sedimentação fluvial calma típica de pântanos fechados, sem qualquer influência da energia das ondas marinhas.",
+          "distractorAnalysis": "Incorreta. Falésias ativas são justamente feições de erosão causadas pela alta energia das ondas marinhas contra encostas sedimentares."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "As falésias ativas do Sul e Extremo Sul baiano resultam da abrasão marinha (erosão pelas ondas) atuando na base dos sedimentos terciários da Formação Barreiras."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-027",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01", "GEO-HUM-01"],
+      "questionNumber": 27,
+      "questionType": "geografia_economica_mineral",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Brasil destaca-se no cenário global pelas reservas minerais metálicas associadas aos escudos cristalinos pré-cambrianos, e a Bahia ocupa posição de relevo na mineração nacional (com produção diversificada de ouro, cobre, ferro, vanádio, níquel, magnesita e urânio). Assinale a alternativa correta sobre a geografia mineral brasileira e baiana.",
+      "objectiveExplanation": "Na Bahia, destaca-se a única mina de urânio em operação no Brasil, localizada no município de Caetité (Lagoa Real), além de importantes jazidas de ferro em Caetité/Bamin, ouro em Jacobina e cobre na região de Jaguarari/Curaçá.",
+      "deepExplanation": "Em escala nacional, as grandes reservas metálicas (minério de ferro, manganês, bauxita, cobre, níquel, ouro) concentram-se em estruturas geológicas antigas (escudos cristalinos/crátons pré-cambrianos), destacando-se o Quadrilátero Ferrífero (MG), a Serra dos Carajás (PA) e o Maciço do Urucum (MS). Já nas bacias sedimentares concentram-se combustíveis fósseis (petróleo, gás natural, carvão mineral). Na Bahia — estado com geologia muito diversificada — destaca-se o município de Caetité, que abriga a única província uranífera em lavra ativa no país (Unidade de Concentrado de Urânio — INB) e grandes projetos de minério de ferro, além de ouro (Jacobina, Santaluz), vanádio (Maracás) e cobre (Jaguarari).",
+      "conceptualFoundation": "Estrutura geológica e recursos minerais do Brasil (ANM/CPRM) e mineração na Bahia (CBPM).",
+      "resolutionStrategy": "Diferencie o ambiente geológico de cada recurso: metálicos = escudos cristalinos antigos; combustíveis fósseis (petróleo, carvão) = bacias sedimentares. Na Bahia, grave Caetité (urânio/ferro).",
+      "trapAnalysis": "A banca costuma trocar minérios metálicos (em escudos cristalinos) por petróleo/carvão (em bacias sedimentares) ou negar a existência de produção de urânio na Bahia.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As maiores reservas brasileiras de petróleo e gás natural concentram-se exclusivamente em escudos cristalinos antigos do interior da Chapada Diamantina.",
+          "distractorAnalysis": "Incorreta. Petróleo e gás natural formam-se em bacias sedimentares (como Campos, Santos e Recôncavo), nunca em escudos cristalinos antigos."
+        },
+        {
+          "letter": "B",
+          "text": "O Brasil depende integralmente da importação de minério de ferro, pois as jazidas do Quadrilátero Ferrífero e de Carajás encontram-se completamente esgotadas.",
+          "distractorAnalysis": "Incorreta. O Brasil é um dos maiores produtores e exportadores globais de minério de ferro, sendo Carajás (PA) e o Quadrilátero Ferrífero (MG) polos de exportação ativa."
+        },
+        {
+          "letter": "C",
+          "text": "As jazidas metálicas brasileiras vinculam-se predominantemente a terrenos cristalinos antigos; na Bahia, destaca-se Caetité pela exploração de urânio e minério de ferro.",
+          "distractorAnalysis": "Correta. Une a regra geológica fundamental (metálicos em terrenos pré-cambrianos) ao destaque factual da Bahia (Caetité/Lagoa Real na lavra de urânio e projetos de ferro)."
+        },
+        {
+          "letter": "D",
+          "text": "O carvão mineral de alto teor energético ocorre majoritariamente no litoral da Bahia, abastecendo as usinas termelétricas de Salvador desde o século XIX.",
+          "distractorAnalysis": "Incorreta. As principais reservas brasileiras de carvão mineral concentram-se na Região Sul (SC e RS), não no litoral baiano."
+        },
+        {
+          "letter": "E",
+          "text": "A província mineral de Carajás situa-se no sudoeste baiano, sendo a principal responsável pelo escoamento ferroviário do Porto de Ilhéus.",
+          "distractorAnalysis": "Incorreta. Carajás localiza-se no estado do Pará (Região Norte), escoado pela Estrada de Ferro Carajás até o Porto de Itaqui (MA)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Minérios metálicos associam-se a escudos cristalinos pré-cambrianos; na Bahia, o município de Caetité destaca-se nacionalmente pela exploração de urânio (única mina em operação no Brasil) e minério de ferro."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-028",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 28,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao estudar a hidrografia do semiárido baiano, é fundamental distinguir os conceitos relativos à permanência de água no leito dos rios e ao destino final de sua foz. Um curso d'água que seca durante a estação de estiagem, mas cujas águas, quando correm, alcançam o mar, classifica-se respectivamente como:",
+      "objectiveExplanation": "Rio que seca sazonalmente é intermitente (ou temporário); rio que deságua no mar ou oceano possui drenagem exorreica.",
+      "deepExplanation": "Em hidrografia física, há classificações essenciais: quanto à perenidade, os rios dividem-se em perenes (mantêm água o ano inteiro, como o São Francisco e o Paraguaçu), intermitentes/temporários (secam em parte do ano na estiagem, muito comuns na Caatinga baiana) e efêmeros (só correm durante ou logo após chuvas fortes). Quanto ao destino da foz, classificam-se em exorreicos (deságuam no oceano/mar aberto — maioria dos rios brasileiros), endorreicos (deságuam em lagos internos ou depressões continentais), arreicos (desaparecem por evaporação/infiltração sem chegar ao mar) e criptorreicos (subterrâneos, comuns em terrenos cársticos como cavernas de calcário em Iraquara ou Bom Jesus da Lapa).",
+      "conceptualFoundation": "Conceitos básicos de Hidrografia: perenidade fluvial e padrões de drenagem.",
+      "resolutionStrategy": "Quebre o enunciado em duas definições: (1) seca na estiagem = intermitente/temporário; (2) alcança o mar = exorreico.",
+      "trapAnalysis": "A banca explora o erro na inversão dos prefixos gregos: 'exo' (para fora/mar) versus 'endo' (para dentro/continente).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Perene e endorreico.",
+          "distractorAnalysis": "Incorreta. Perene mantém fluxo todo o ano, e endorreico deságua no interior do continente, sem chegar ao mar."
+        },
+        {
+          "letter": "B",
+          "text": "Perene e exorreico.",
+          "distractorAnalysis": "Incorreta. Embora exorreico esteja certo, o rio que seca durante a estiagem não é perene."
+        },
+        {
+          "letter": "C",
+          "text": "Intermitente e endorreico.",
+          "distractorAnalysis": "Incorreta. Intermitente está correto, porém um rio que alcança o oceano é exorreico, não endorreico."
+        },
+        {
+          "letter": "D",
+          "text": "Criptorreico e arreico.",
+          "distractorAnalysis": "Incorreta. Criptorreico refere-se a rios subterrâneos (carste) e arreico a rios que desaparecem por infiltração ou evaporação."
+        },
+        {
+          "letter": "E",
+          "text": "Intermitente (temporário) e exorreico.",
+          "distractorAnalysis": "Correta. Combina corretamente a sazonalidade do leito (seca na estiagem) com a desembocadura no oceano (exorreico)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Rios que cessam seu escoamento superficial durante a estiagem são chamados de intermitentes (ou temporários); os que deságuam no oceano possuem drenagem exorreica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-029",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 29,
+      "questionType": "legislacao_ambiental_geografia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Parque Nacional da Chapada Diamantina, o Parque Nacional de Abrolhos e a Estação Ecológica Raso da Catarina são exemplos relevantes de Unidades de Conservação (UCs) localizadas na Bahia. De acordo com o Sistema Nacional de Unidades de Conservação da Natureza (SNUC — Lei nº 9.985/2000), essas três áreas pertencem ao grupo de:",
+      "objectiveExplanation": "Parques Nacionais e Estações Ecológicas pertencem ao grupo das Unidades de Proteção Integral, cujo objetivo básico é preservar a natureza, admitindo apenas o uso indireto dos seus recursos naturais.",
+      "deepExplanation": "A Lei nº 9.985/2000 (SNUC) divide as UCs em dois grandes grupos: (1) Proteção Integral (5 categorias: Estação Ecológica, Reserva Biológica, Parque Nacional/Estadual/Municipal, Monumento Natural e Refúgio de Vida Silvestre) — admitem apenas uso indireto (pesquisa científica, educação ambiental e turismo ecológico em casos como parques); e (2) Uso Sustentável (7 categorias: APA, ARIE, Floresta Nacional/FLONA, Reserva Extrativista/RESEX, Reserva de Fauna, Reserva de Desenvolvimento Sustentável e RPPN) — compatibilizam conservação com uso sustentável de parcela dos recursos naturais. Os três exemplos baianos citados (PARNA Chapada Diamantina, PARNA Marinho dos Abrolhos e ESEC Raso da Catarina) integram a Proteção Integral.",
+      "conceptualFoundation": "Lei nº 9.985/2000 (SNUC) — Proteção Integral vs. Uso Sustentável.",
+      "resolutionStrategy": "Identifique o tipo nominal: 'Parque Nacional' e 'Estação Ecológica' são sempre categorias de Proteção Integral.",
+      "trapAnalysis": "A banca mistura UCs de Proteção Integral (PARNA, ESEC, REBIO) com UCs de Uso Sustentável (APA, RESEX, FLONA, RPPN), sendo comum o candidato achar que parques permitem moradia e extrativismo comercial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Uso Sustentável, permitindo a instalação livre de projetos de mineração industrial e lavoura mecanizada em seu interior.",
+          "distractorAnalysis": "Incorreta. Nenhuma categoria do SNUC permite mineração industrial e lavoura mecanizada livres; além disso, os exemplos citados são de Proteção Integral."
+        },
+        {
+          "letter": "B",
+          "text": "Proteção Integral, cujo objetivo básico é preservar a natureza, sendo admitido apenas o uso indireto dos recursos naturais.",
+          "distractorAnalysis": "Correta. Classifica rigorosamente Parques Nacionais e Estações Ecológicas segundo a Lei nº 9.985/2000."
+        },
+        {
+          "letter": "C",
+          "text": "Áreas de Proteção Ambiental (APAs), onde é obrigatória a desapropriação imediata de todas as propriedades privadas e o fechamento à visitação.",
+          "distractorAnalysis": "Incorreta. APAs pertencem ao grupo de Uso Sustentável, podem ser formadas por terras públicas ou privadas e não exigem desapropriação nem proibição de visitação."
+        },
+        {
+          "letter": "D",
+          "text": "Reservas Extrativistas (RESEX), criadas exclusivamente para a exploração madeireira em larga escala por empresas multinacionais.",
+          "distractorAnalysis": "Incorreta. RESEX é categoria de Uso Sustentável voltada à proteção dos meios de vida e cultura de populações extrativistas tradicionais."
+        },
+        {
+          "letter": "E",
+          "text": "Zonas de Amortecimento Urbano, destinadas à expansão prioritária de condomínios residenciais e polos petroquímicos litorâneos.",
+          "distractorAnalysis": "Incorreta. Não existe essa categoria no SNUC, e zonas de amortecimento servem para filtrar impactos negativos sobre a UC, não para instalar polos petroquímicos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Conforme a Lei nº 9.985/2000 (SNUC), tanto os Parques Nacionais quanto as Estações Ecológicas compõem o grupo de Proteção Integral, restringindo-se ao uso indireto dos recursos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-030",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 30,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Situada majoritariamente ao sul do Trópico de Capricórnio, a Região Sul do Brasil distingue-se climaticamente das demais macrorregiões do país por apresentar o clima Subtropical (Cfa/Cfb). Uma característica marcante desse tipo climático é a:",
+      "objectiveExplanation": "O clima subtropical brasileiro caracteriza-se pelas quatro estações relativamente bem definidas, pela elevada amplitude térmica anual (verões quentes e invernos frios com geadas e neve ocasional) e pela boa distribuição das chuvas ao longo do ano.",
+      "deepExplanation": "Diferentemente dos climas tropicais e equatoriais do restante do Brasil (com pequena variação térmica anual), o clima Subtropical (encontrado ao sul do Trópico de Capricórnio: RS, SC, PR e parte de SP/MS) é influenciado regularmente tanto por sistemas tropicais quentes quanto por frentes frias impulsionadas pela Massa Polar Atlântica (mPa). Disso resultam a maior amplitude térmica anual do país, estações do ano bem definidas, chuvas bem distribuídas durante os doze meses (sem estação seca pronunciada) e ocorrência de geadas (e ocasionalmente neve nas serras gaúcha e catarinense).",
+      "conceptualFoundation": "Classificação climática brasileira (IBGE / Köppen — Cfa e Cfb).",
+      "resolutionStrategy": "Lembre a dupla assinatura do clima subtropical: maior amplitude térmica anual + chuvas bem distribuídas ao longo de todos os meses.",
+      "trapAnalysis": "A banca costuma trocar a 'boa distribuição de chuvas' por 'verão chuvoso e inverno completamente seco' (que caracteriza o clima Tropical Típico do Centro-Oeste/Sudeste).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Baixíssima amplitude térmica anual e ocorrência de chuvas concentradas apenas nos meses de janeiro a março.",
+          "distractorAnalysis": "Incorreta. Baixa amplitude térmica é típica de regiões equatoriais/tropicais; no Sul, a amplitude térmica anual é a mais elevada do Brasil."
+        },
+        {
+          "letter": "B",
+          "text": "Existência de duas estações extremas idênticas ao Cerrado: verão muito úmido e inverno absolutamente seco sem qualquer frente fria.",
+          "distractorAnalysis": "Incorreta. Isso descreve o clima Tropical Típico (Aw), não o Subtropical, no qual frentes frias atuam intensamente no inverno trazendo chuvas."
+        },
+        {
+          "letter": "C",
+          "text": "Predomínio exclusivo da Massa Equatorial Continental durante o ano inteiro, impedindo a ocorrência de geadas em áreas serranas.",
+          "distractorAnalysis": "Incorreta. A massa determinante para os extremos frios do Sul é a Massa Polar Atlântica (mPa), responsável por geadas frequentes e neve esporádica."
+        },
+        {
+          "letter": "D",
+          "text": "Elevada amplitude térmica anual, estações relativamente bem definidas e boa distribuição pluviométrica ao longo de todo o ano.",
+          "distractorAnalysis": "Correta. Expressa com precisão os atributos térmicos e pluviométricos do clima Subtropical brasileiro."
+        },
+        {
+          "letter": "E",
+          "text": "Média térmica anual superior a 28 °C em todo o território sulista, associada a vegetação nativa de Caatinga arbustiva.",
+          "distractorAnalysis": "Incorreta. O Sul possui as menores médias térmicas anuais do Brasil (frequentemente entre 14 °C e 20 °C) e abriga Mata de Araucárias, Pampa e Mata Atlântica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O clima subtropical da Região Sul destaca-se pela maior amplitude térmica anual do Brasil, estações mais definidas e chuvas bem distribuídas durante todo o ano."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-031",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 31,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Foi na Bacia Sedimentar do Recôncavo Baiano — especificamente no poço de Lobato, em Salvador, no ano de 1939 — que o Brasil descobriu petróleo pela primeira vez em escala histórica relevante. Do ponto de vista geológico, a existência de hidrocarbonetos (petróleo e gás natural) nessa região e a ocorrência de reservas metálicas no interior baiano explicam-se, respectivamente, pela presença de:",
+      "objectiveExplanation": "Hidrocarbonetos (petróleo e gás natural) originam-se da decomposição de matéria orgânica em bacias sedimentares; já os minerais metálicos (ferro, ouro, cobre) ocorrem predominantemente em terrenos cristalinos pré-cambrianos (escudos).",
+      "deepExplanation": "A Bahia é um laboratório geológico completo porque combina três grandes estruturas: (1) terrenos cristalinos pré-cambrianos (Cráton do São Francisco e faixas dobradas antigas), ricos em minerais metálicos como ferro, ouro, cobre, vanádio e manganês; (2) bacias sedimentares fanerozoicas — como a Bacia do Recôncavo (onde surgiu o primeiro campo comercial de petróleo brasileiro, Candeias, em 1941, e o histórico poço do Lobato em 1939) e as bacias costeiras de Camamu-Almada e Jequitinhonha —, propícias à formação de petróleo, gás natural e sal-gema; e (3) coberturas metassedimentares antigas (como na Chapada Diamantina). Lembrando que o Brasil não possui dobramentos modernos (como os Andes).",
+      "conceptualFoundation": "Geologia estrutural da Bahia e gênese dos recursos minerais e energéticos (ANP / CBPM).",
+      "resolutionStrategy": "Aplique a dupla regra de ouro da geologia econômica: combustíveis fósseis = bacias sedimentares; minérios metálicos = escudos cristalinos (pré-cambriano).",
+      "trapAnalysis": "A banca costuma inverter as estruturas geológicas ou inserir 'dobramentos modernos' como origem dos minérios brasileiros.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bacias sedimentares com acúmulo de matéria orgânica soterrada (petróleo) e escudos cristalinos antigos (minerais metálicos).",
+          "distractorAnalysis": "Correta. Estabelece com precisão a associação geológica entre petróleo (bacia sedimentar do Recôncavo) e minerais metálicos (escudos cristalinos pré-cambrianos)."
+        },
+        {
+          "letter": "B",
+          "text": "Escudos cristalinos magmáticos (petróleo) e dobramentos modernos terciários ainda ativos (minerais metálicos).",
+          "distractorAnalysis": "Incorreta. Inverte a gênese do petróleo e cita dobramentos modernos terciários inexistentes no território brasileiro."
+        },
+        {
+          "letter": "C",
+          "text": "Derrames basálticos vulcânicos recentes (petróleo) e planícies aluviais costeiras do período Quaternário (urânio).",
+          "distractorAnalysis": "Incorreta. Derrames basálticos não geram petróleo e as jazidas de urânio (como Caetité) não pertencem às planícies costeiras quaternárias."
+        },
+        {
+          "letter": "D",
+          "text": "Dobramentos alpinos formados no Cenozoico (petróleo) e sedimentos marinhos recentes (minério de ferro).",
+          "distractorAnalysis": "Incorreta. Não há dobramentos alpinos/cenozoicos no Brasil e o minério de ferro está associado a terrenos antigos pré-cambrianos (formações ferríferas bandadas)."
+        },
+        {
+          "letter": "E",
+          "text": "Rochas plutônicas recém-resfriadas no subsolo de Salvador (petróleo) e dunas eólicas litorâneas (cobre e ouro).",
+          "distractorAnalysis": "Incorreta. Rochas plutônicas (magmáticas intrusivas) não contêm matéria orgânica formadora de petróleo, e dunas eólicas não concentram as jazidas metálicas de cobre e ouro."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Hidrocarbonetos como o petróleo do Recôncavo Baiano originam-se em bacias sedimentares, enquanto as jazidas metálicas baianas concentram-se majoritariamente em escudos cristalinos antigos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-032",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 32,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "association",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Além do São Francisco, do Paraguaçu e do Rio de Contas, outras bacias hidrográficas estruturam o território da Bahia, como as dos rios Jequitinhonha e Itapicuru. Sobre essas bacias baianas, assinale a associação correta.",
+      "objectiveExplanation": "O Rio Jequitinhonha é interestadual (nasce em Minas Gerais e deságua em Belmonte, no litoral sul da Bahia); já o Rio Itapicuru nasce na região de Piemonte/Chapada Diamantina norte (próximo a Campo Formoso/Miguel Calmon), atravessa o Nordeste baiano e deságua em Conde (Litoral Norte da Bahia).",
+      "deepExplanation": "Conhecer a geografia fluvial estadual é diferencial decisivo em concursos da PMBA. O Rio Jequitinhonha nasce no norte/nordeste de Minas Gerais (região de Serro/Diamantina), entra na Bahia cortando o Extremo Sul/Costa do Descobrimento (Itapebi, onde há hidrelétrica, Itagimirim, Belmonte) e deságua no Oceano Atlântico em Belmonte. Já o Rio Itapicuru é uma das maiores bacias inteiramente baianas: nasce no norte do estado (Piemonte da Diamantina, serras próximas a Campo Formoso/Pindobaçu/Miguel Calmon), drena áreas semiáridas e de transição passando por Queimadas, Cipó, Itapicuru e Esplanada, e alcança o mar no município de Conde (Sítio do Conde), no Litoral Norte baiano.",
+      "conceptualFoundation": "INEMA — Regiões de Planejamento e Gestão das Águas (RPGAs) da Bahia: Jequitinhonha e Itapicuru.",
+      "resolutionStrategy": "Diferencie: Jequitinhonha = interestadual (MG → BA, foz em Belmonte); Itapicuru = baiano (Nordeste da BA → foz no Conde, Litoral Norte).",
+      "trapAnalysis": "A banca costuma trocar o estado de nascente do Jequitinhonha (colocando na Bahia ou Goiás) ou deslocar o Itapicuru para o Extremo Oeste ou Extremo Sul baiano.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rio Jequitinhonha: nasce no Extremo Oeste da Bahia e deságua no Rio São Francisco na altura de Juazeiro.",
+          "distractorAnalysis": "Incorreta. O Jequitinhonha nasce em Minas Gerais e deságua diretamente no Oceano Atlântico em Belmonte (BA)."
+        },
+        {
+          "letter": "B",
+          "text": "Rio Itapicuru: bacia internacional compartilhada com o Uruguai, utilizada para o escoamento de grãos do Extremo Sul baiano.",
+          "distractorAnalysis": "Incorreta. O Itapicuru é totalmente baiano, situado no centro-norte/nordeste do estado e no Litoral Norte (Conde)."
+        },
+        {
+          "letter": "C",
+          "text": "Rio Jequitinhonha: nasce em Minas Gerais e deságua no Atlântico em Belmonte (BA); Rio Itapicuru: bacia baiana que drena o nordeste do estado até a foz em Conde (Litoral Norte).",
+          "distractorAnalysis": "Correta. Posiciona exatamente a origem interestadual do Jequitinhonha e o percurso estadual do Itapicuru até o Litoral Norte da Bahia."
+        },
+        {
+          "letter": "D",
+          "text": "Rio Jequitinhonha: nasce na Chapada Diamantina e deságua em Salvador; Rio Itapicuru: nasce em Goiás e atravessa Luís Eduardo Magalhães.",
+          "distractorAnalysis": "Incorreta. Inverte e desloca erroneamente ambas as bacias hidrográficas."
+        },
+        {
+          "letter": "E",
+          "text": "Ambas as bacias possuem drenagem arreica, secando integralmente no interior da Depressão Sertaneja antes de se aproximar da faixa costeira.",
+          "distractorAnalysis": "Incorreta. Tanto o Jequitinhonha quanto o Itapicuru são bacias exorreicas que desembocam no Oceano Atlântico."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O Rio Jequitinhonha nasce em MG e deságua no litoral sul baiano (Belmonte), enquanto o Rio Itapicuru é totalmente baiano e deságua no Litoral Norte (Conde)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-033",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01", "GEO-HUM-01"],
+      "questionNumber": 33,
+      "questionType": "clima_urbano",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em grandes centros urbanos e metrópoles brasileiras — como São Paulo, Recife e áreas altamente adensadas de Salvador e Feira de Santana — registra-se frequentemente temperatura sensivelmente superior no centro comercial e em bairros verticalizados do que na periferia arborizada ou zona rural vizinha. Esse fenômeno denomina-se ilha de calor urbana e decorre sobretudo:",
+      "objectiveExplanation": "A ilha de calor urbana resulta do baixo albedo de materiais como asfalto e concreto (que absorvem e irradiam calor), da escassez de áreas verdes (menor evapotranspiração), da verticalização (menor ventilação) e da liberação de calor antrópico (veículos e aparelhos de ar-condicionado).",
+      "deepExplanation": "As ilhas de calor são fenômenos microclimáticos típicos da urbanização intensa. Materiais artificiais escuros (asfalto, telhas, concreto) possuem baixo albedo (refletem pouca luz solar e absorvem muito calor durante o dia, liberando-o lentamente à noite). A impermeabilização do solo e a supressão vegetal reduzem drasticamente a evapotranspiração (processo que naturalmente resfria o ar). Somam-se a barreira dos prédios à circulação dos ventos e o calor liberado diretamente pelo trânsito, pelas indústrias e pelos sistemas de climatização. Esse aquecimento localizado também intensifica movimentos convectivos de ar quente ascendente, favorecendo chuvas torrenciais rápidas em áreas urbanas.",
+      "conceptualFoundation": "Climatologia Urbana: albedo, evapotranspiração, ilhas de calor e chuvas convectivas urbanas.",
+      "resolutionStrategy": "Identifique o pacote causal da ilha de calor: asfalto/concreto (baixo albedo) + menos árvores + menos ventilação + calor de motores/ar-condicionado.",
+      "trapAnalysis": "A banca costuma misturar ilha de calor com 'inversão térmica' (que é o aprisionamento de ar frio próximo ao solo sob camada de ar quente no inverno, agravando poluição).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Da entrada constante de frentes frias oceânicas que empurram o ar quente para o subsolo das estações de metrô.",
+          "distractorAnalysis": "Incorreta. A entrada de frentes frias tende a dissipar ilhas de calor e renovar o ar urbano, não a causá-las."
+        },
+        {
+          "letter": "B",
+          "text": "Do excesso de áreas verdes e parques arborizados no centro das cidades, que elevam o albedo da superfície asfáltica.",
+          "distractorAnalysis": "Incorreta. Áreas verdes e arborização atuam exatamente no sentido contrário, mitigando (reduzindo) o efeito da ilha de calor."
+        },
+        {
+          "letter": "C",
+          "text": "Da camada de ar frio aprisionada próximo à superfície no inverno sob uma camada de ar quente, fenômeno idêntico à chuva ácida.",
+          "distractorAnalysis": "Incorreta. Essa alternativa confunde ilha de calor com inversão térmica e mistura ambos os conceitos com chuva ácida."
+        },
+        {
+          "letter": "D",
+          "text": "Exclusivamente do aquecimento global natural associado às manchas solares, sem relação com o uso e ocupação do solo urbano.",
+          "distractorAnalysis": "Incorreta. A ilha de calor é um fenômeno microclimático diretamente provocado pela transformação humana da paisagem urbana."
+        },
+        {
+          "letter": "E",
+          "text": "Da elevada absorção e retenção de calor por concreto e asfalto, da redução da vegetação e da ventilação, além da emissão de calor por veículos e aparelhos de climatização.",
+          "distractorAnalysis": "Correta. Reúne de maneira precisa os fatores físicos e antrópicos responsáveis pela formação das ilhas de calor urbanas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "As ilhas de calor urbanas resultam da baixa refletividade (albedo) de asfalto e concreto, da redução de áreas verdes/evapotranspiração, da menor circulação de ventos pela verticalização e do calor antrópico."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-034",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 34,
+      "questionType": "geografia_regional_baiana",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A expansão acelerada da fronteira agrícola do Matopiba no Oeste da Bahia intensificou a utilização das águas subterrâneas de um gigantesco reservatório geológico que sustenta a vazão de importantes afluentes da margem esquerda do Rio São Francisco (como os rios Grande, Corrente e Carinhanha). Esse importante sistema aquífero denomina-se:",
+      "objectiveExplanation": "O Sistema Aquífero Urucuia (SAU) localiza-se majoritariamente no Extremo Oeste da Bahia (estendendo-se também a GO, TO, MA, PI e MG) e é vital para a agricultura irrigada e para a manutenção da vazão de base do Rio São Francisco na estação seca.",
+      "deepExplanation": "O Brasil possui aquíferos estratégicos: o Aquífero Guarani (Sul, Sudeste, Centro-Oeste e países do Cone Sul), o Sistema Aquífero Grande Amazônia / Alter do Chão (Norte) e o Sistema Aquífero Urucuia (SAU), cuja maior porção encontra-se no Extremo Oeste da Bahia (municípios como Barreiras, Luís Eduardo Magalhães, São Desidério, Formosa do Rio Preto, Correntina). O Urucuia é uma formação arenítica que armazena água das chuvas no Cerrado e alimenta continuamente rios como Grande, Corrente e Carinhanha — sustentando grande parte da vazão do Rio São Francisco durante a estação seca. Por isso, o avanço desordenado da retirada por pivôs centrais e o desmatamento das áreas de recarga preocupam pesquisadores e comunidades ribeirinhas (gerando conflitos hídricos recentes na região de Correntina).",
+      "conceptualFoundation": "ANA / CPRM — Sistema Aquífero Urucuia (SAU) e segurança hídrica da Bacia do São Francisco.",
+      "resolutionStrategy": "Associe geograficamente os três grandes aquíferos brasileiros: Alter do Chão (Amazônia/Norte), Guarani (Centro-Sul/Cone Sul) e Urucuia (Oeste da Bahia / Matopiba).",
+      "trapAnalysis": "A banca explora o desconhecimento do candidato ao trocar o Aquífero Urucuia pelo Aquífero Guarani (que não chega à Bahia).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sistema Aquífero Guarani, que abrange todo o subsolo do sertão baiano e desemboca diretamente no Rio Paraguaçu.",
+          "distractorAnalysis": "Incorreta. O Aquífero Guarani estende-se pelo Centro-Oeste, Sudeste e Sul do Brasil (além de Paraguai, Uruguai e Argentina), não alcançando o estado da Bahia."
+        },
+        {
+          "letter": "B",
+          "text": "Sistema Aquífero Urucuia, situado em grande parte no Extremo Oeste baiano e fundamental para a recarga dos afluentes da margem esquerda do São Francisco.",
+          "distractorAnalysis": "Correta. Identifica exatamente o aquífero arenítico do Oeste baiano e seu papel hidrológico vital para os rios Grande, Corrente e Carinhanha."
+        },
+        {
+          "letter": "C",
+          "text": "Aquífero Alter do Chão, localizado exclusivamente sob os manguezais da Baía de Todos-os-Santos em Salvador.",
+          "distractorAnalysis": "Incorreta. O Aquífero Alter do Chão (integrante do Sistema Aquífero Grande Amazônia) situa-se na Região Norte, não na Bahia."
+        },
+        {
+          "letter": "D",
+          "text": "Aquífero Pampa, responsável pelo fornecimento de água geotermal às termoelétricas de Ilhéus e Itabuna.",
+          "distractorAnalysis": "Incorreta. Não há 'Aquífero Pampa' abastecendo termelétricas no sul da Bahia."
+        },
+        {
+          "letter": "E",
+          "text": "Aquífero da Borborema, situado em rochas basálticas do litoral norte de Alagoas e sem comunicação com a bacia do São Francisco.",
+          "distractorAnalysis": "Incorreta. O Planalto da Borborema é formado majoritariamente por embasamento cristalino (com pouquíssima capacidade de armazenamento subterrâneo contínuo) e não está no Oeste da Bahia."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O Sistema Aquífero Urucuia concentra-se fortemente no Oeste da Bahia e desempenha papel decisivo na vazão de base dos rios Grande, Corrente e Carinhanha (margem esquerda do São Francisco)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-GEO-035",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": ["GEO-FIS-01"],
+      "questionNumber": 35,
+      "questionType": "distincao_conceitual",
+      "commandType": "complete",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No território brasileiro e no interior da Bahia existem faixas espaciais onde não há predomínio absoluto de um único bioma, mas sim o contato e a mistura gradual de características florísticas, climáticas e pedológicas — como ocorre no contato entre Caatinga e Cerrado no oeste-central baiano ou na Mata de Cipó (entre Caatinga e Mata Atlântica no Sudoeste baiano). Na ecologia e na biogeografia, essas áreas denominam-se ______, destacando-se por apresentar elevada ______ biológica devido ao efeito de borda.",
+      "objectiveExplanation": "As zonas de transição entre biomas denominam-se ecótonos (ou faixas de transição), e costumam exibir elevada biodiversidade/riqueza biológica por reunirem espécies dos ecossistemas adjacentes além de espécies típicas dessa borda.",
+      "deepExplanation": "Ecótonos são regiões de transição ecológica onde duas ou mais comunidades biológicas/biomas se encontram e interagem (como a Mata dos Cocais entre Amazônia, Cerrado e Caatinga; o Agreste entre Zona da Mata e Sertão; e, na Bahia, a Mata de Cipó ou o contato Cerrado-Caatinga). Essa sobreposição tende a gerar o chamado 'efeito de borda', ampliando a diversidade de nichos ecológicos e a biodiversidade (riqueza de espécies) — exatamente por isso, a preservação de áreas de transição como o contato Cerrado-Caatinga baiano e a Mata de Cipó é prioridade científica.",
+      "conceptualFoundation": "Biogeografia: ecótono, efeito de borda e faixas de transição (Ab'Sáber / IBGE).",
+      "resolutionStrategy": "Complete a lacuna 1 com o termo técnico para faixa de transição entre biomas (ecótono) e a lacuna 2 com o impacto do encontro de espécies diferentes (diversidade/riqueza biológica).",
+      "trapAnalysis": "A banca costuma oferecer 'hotspots' ou 'endemismos' como isca para a primeira lacuna, e 'esterilidade' ou 'homogeneidade' como erro conceitual na segunda lacuna.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "arribadas — escassez",
+          "distractorAnalysis": "Incorreta. Nenhum dos dois termos corresponde à biogeografia das zonas de transição entre biomas."
+        },
+        {
+          "letter": "B",
+          "text": "bacias endorreicas — desertificação",
+          "distractorAnalysis": "Incorreta. Bacia endorreica é conceito hidrográfico, não fitogeográfico de transição entre biomas."
+        },
+        {
+          "letter": "C",
+          "text": "áreas anóxicas — homogeneidade",
+          "distractorAnalysis": "Incorreta. Áreas anóxicas são ambientes pobres em oxigênio (como solos de mangue), e transições geram heterogeneidade, não homogeneidade."
+        },
+        {
+          "letter": "D",
+          "text": "ecótonos — diversidade",
+          "distractorAnalysis": "Correta. Ecótono é o conceito técnico para faixas de transição entre biomas, frequentemente marcadas por grande diversidade biológica."
+        },
+        {
+          "letter": "E",
+          "text": "hotspots — extinção",
+          "distractorAnalysis": "Incorreta. Hotspot é área prioritária de conservação com alto endemismo e perda de habitat, não o nome técnico de uma faixa de transição entre dois biomas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "As zonas de transição e contato entre biomas diferentes são denominadas ecótonos, apresentando normalmente elevada diversidade biológica."
+      }
+    }
+  ]
+}

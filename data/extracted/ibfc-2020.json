@@ -1,0 +1,3358 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "official",
+    "title": "Prova Oficial Soldado PMBA 2020 (Edital 02/2019) — IBFC (IBFC_01)",
+    "boardName": "IBFC",
+    "examYear": 2020,
+    "documentFilename": "fd81981b52edd685ea37837e6552bcae.pdf",
+    "licenseNotes": "Prova pública SAEB 02/2019 — IBFC (gabarito pós-recurso oficial aplicado).",
+    "validationLevel": "A"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA-2020-IBFC-Q001",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 1,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "De acordo com o texto, assinale a alternativa correta.",
+      "sourcePage": 3,
+      "objectiveExplanation": "Questão anulada oficialmente após recursos pela banca IBFC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O texto discorre sobre um condomínio que ainda sofre uma série de assaltos por não haver um trabalho eficiente na segurança."
+        },
+        {
+          "letter": "B",
+          "text": "Dois assaltantes entraram no condomínio no banco de trás do carro de um proprietário e remitiram seus bens."
+        },
+        {
+          "letter": "C",
+          "text": "Infere-se do texto que há uma relevante crítica às prestações de serviço de segurança oferecidas em condomínios."
+        },
+        {
+          "letter": "D",
+          "text": "No portão mais ínfero, existiam muitos guardas que controlavam tudo por um circuito fechado de TV."
+        },
+        {
+          "letter": "E",
+          "text": "Os assaltos continuaram no condomínio porque a segurança apresentou um serviço falho e exímio."
+        }
+      ],
+      "answerKey": {
+        "status": "annulled_award_all",
+        "correctLetter": null,
+        "officialReason": "Questão anulada oficialmente pela banca IBFC (pontuação atribuída a todos)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q002",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 2,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A tipologia textual se relaciona com a estrutura e aspectos linguísticos de como um texto se apresenta; já os gêneros textuais são formações advindas de contextos culturais e históricos e possuem função social específica. Quanto ao gênero do texto “Segurança”, assinale a alternativa correta.",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Narração."
+        },
+        {
+          "letter": "B",
+          "text": "Crônica."
+        },
+        {
+          "letter": "C",
+          "text": "Anedota."
+        },
+        {
+          "letter": "D",
+          "text": "Relato."
+        },
+        {
+          "letter": "E",
+          "text": "Fábula."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q003",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 3,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Analise as afirmativas abaixo e assinale a alternativa correta. I. O vocábulo “condomínio” recebe acento agudo porque é uma oxítona terminada em ditongo. II. Já o vocábulo “condômino” recebe acento circunflexo porque todas as proparoxítonas devem receber este acento. III. O vocábulo “possível” recebe acento agudo porque é uma paroxítona terminada em “l”.",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apenas a afirmativa III está correta."
+        },
+        {
+          "letter": "B",
+          "text": "Apenas as afirmativas I e III estão corretas."
+        },
+        {
+          "letter": "C",
+          "text": "Apenas a afirmativa I está correta."
+        },
+        {
+          "letter": "D",
+          "text": "Apenas as afirmativas II e III estão corretas."
+        },
+        {
+          "letter": "E",
+          "text": "Apenas a afirmativa II está correta."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q004",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 4,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A vírgula exerce inúmeras funções na comunicação escrita. Analise as justificativas para o seu uso, nas alternativas abaixo, e assinale a incorreta.",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "“Havia as mais belas casas, os jardins, os playgrounds, as piscinas,” [...] É obrigatório o uso da vírgula para separar termos com funções semelhantes."
+        },
+        {
+          "letter": "B",
+          "text": "“Agora, a segurança é completa”. É facultativo o uso da vírgula para separar adjuntos adverbiais, de pouca extensão, antepostos."
+        },
+        {
+          "letter": "C",
+          "text": "“Houve protestos, mas no fim todos concordaram”. É obrigatório o uso da vírgula para separar orações coordenadas sindéticas adversativas."
+        },
+        {
+          "letter": "D",
+          "text": "“Mesmo se os ladrões ultrapassassem os altos muros, não conseguiriam entrar nas casas”. É recomendável o uso da vírgula para separar orações subordinadas adverbiais condicionais quando vierem antes da principal."
+        },
+        {
+          "letter": "E",
+          "text": "“Se não morresse, atrairia para o local um batalhão de guardas”. É obrigatório o uso da vírgula para separar verbos com tempos e modos diferentes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q005",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 5,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Observe o enunciado extraído do texto: “Nem as babás. Nem os bebês”. Assinale a alternativa que apresenta a correta classificação da conjunção em destaque.",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "coordenativa negativa."
+        },
+        {
+          "letter": "B",
+          "text": "coordenativa explicativa."
+        },
+        {
+          "letter": "C",
+          "text": "coordenativa conclusiva."
+        },
+        {
+          "letter": "D",
+          "text": "coordenativa aditiva."
+        },
+        {
+          "letter": "E",
+          "text": "coordenativa causal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q006",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 6,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O vocábulo “mas” aparece repetidas vezes no texto. Assinale a alternativa que apresenta corretamente sua relação estabelecida dentro do corpo textual.",
+      "sourcePage": 3,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "consequência."
+        },
+        {
+          "letter": "B",
+          "text": "causa."
+        },
+        {
+          "letter": "C",
+          "text": "adversidade. 1"
+        },
+        {
+          "letter": "D",
+          "text": "explicação."
+        },
+        {
+          "letter": "E",
+          "text": "adição."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q007",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 7,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) O texto possui narrador onisciente em 1ª pessoa. ( ) “Toda a área era cercada por um muro alto.” O enunciado anterior está escrito na voz passiva. ( ) O título do texto sugere proteção e isto é refutado ao longo da obra. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "F, F, V."
+        },
+        {
+          "letter": "B",
+          "text": "V, F, F."
+        },
+        {
+          "letter": "C",
+          "text": "F, V, F."
+        },
+        {
+          "letter": "D",
+          "text": "V, V, F."
+        },
+        {
+          "letter": "E",
+          "text": "F, V, V."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q008",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 8,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Quanto às normas para o uso do acento grave, assinale a alternativa correta.",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os médicos atenderão nas salas de 1 à 5."
+        },
+        {
+          "letter": "B",
+          "text": "Desde às duas horas estou no ponto."
+        },
+        {
+          "letter": "C",
+          "text": "Eu assisti à cerimônia do casamento de minha sobrinha."
+        },
+        {
+          "letter": "D",
+          "text": "As encomendas já foram repassadas à todas as escolas."
+        },
+        {
+          "letter": "E",
+          "text": "A moça vai à pé todos os dias para o trabalho."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q009",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 9,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta uma palavra grafada de forma incorreta.",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A mesa de pingue-pongue está desmontada."
+        },
+        {
+          "letter": "B",
+          "text": "Há de ser um super-homem para dar conta de tudo isto."
+        },
+        {
+          "letter": "C",
+          "text": "O exército nacional decidiu contra-atacar."
+        },
+        {
+          "letter": "D",
+          "text": "É preciso ser muito cara-de-pau para fingir tão bem."
+        },
+        {
+          "letter": "E",
+          "text": "Não havia mais lugares no micro-ônibus."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q010",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 10,
+      "questionType": "historico_ibfc",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Observe a charge abaixo e assinale a alternativa que preencha correta e respectivamente as lacunas do enunciado. (Fonte: www.laifi.com) A fala do personagem da esquerda diz respeito ao sinal de _____ que foi abolido com o novo acordo ortográfico, assim como também o _____ das palavras destacadas na fala do personagem da direita.",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "dois pontos / travessão."
+        },
+        {
+          "letter": "B",
+          "text": "trema / hífen."
+        },
+        {
+          "letter": "C",
+          "text": "reticências / traço."
+        },
+        {
+          "letter": "D",
+          "text": "dois pontos / hífen."
+        },
+        {
+          "letter": "E",
+          "text": "reticências / travessão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q011",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 11,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Observe a disjunção: “Marcelo não gosta de futebol ou Bruno não gosta de natação”, assinale a alternativa correta que apresenta a negação dessa disjunção.",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Marcelo gosta de futebol e Bruno não gosta de natação"
+        },
+        {
+          "letter": "B",
+          "text": "Marcelo gosta de futebol se e somente se Bruno gosta de natação"
+        },
+        {
+          "letter": "C",
+          "text": "Ou Marcelo gosta de futebol ou Bruno gosta de natação"
+        },
+        {
+          "letter": "D",
+          "text": "Marcelo gosta de futebol e Bruno gosta de natação"
+        },
+        {
+          "letter": "E",
+          "text": "Marcelo não gosta de futebol e Bruno não gosta de natação"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q012",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 12,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Em uma prateleira de uma biblioteca, deseja-se dispor 4 livros de maneiras distintas. Sabendo que a prateleira possui 10 espaços em que os livros podem ser colocados, assinale a alternativa que apresenta corretamente a quantidade de maneiras que esses livros podem ser dispostos nessa prateleira.",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3628800"
+        },
+        {
+          "letter": "B",
+          "text": "5040"
+        },
+        {
+          "letter": "C",
+          "text": "151200"
+        },
+        {
+          "letter": "D",
+          "text": "720"
+        },
+        {
+          "letter": "E",
+          "text": "24"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q014",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 14,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Considere a proposição: 1 4 d) b) “Todo pesquisador é estudioso.” Assinale a alternativa que não apresenta uma negação da proposição anterior.",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Existe algum pesquisador que não é estudioso"
+        },
+        {
+          "letter": "B",
+          "text": "Algum pesquisador não é estudioso"
+        },
+        {
+          "letter": "C",
+          "text": "Pelo menos um pesquisador não é estudioso"
+        },
+        {
+          "letter": "D",
+          "text": "Existe pesquisador que não é estudioso"
+        },
+        {
+          "letter": "E",
+          "text": "Nenhum pesquisador é estudioso"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q015",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 15,
+      "questionType": "historico_ibfc",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Analise a proposição composta a seguir. “Maria viaja para o Rio de Janeiro se e somente se Fernando viaja para São Paulo”. Assinale a alternativa que apresenta a negação dessa proposição composta.",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão anulada oficialmente após recursos pela banca IBFC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Maria não viaja para o Rio de Janeiro ou Fernando não viaja para São Paulo"
+        },
+        {
+          "letter": "B",
+          "text": "Maria não viaja para o Rio de Janeiro e Fernando não viaja para São Paulo"
+        },
+        {
+          "letter": "C",
+          "text": "Ou Maria viaja para o Rio de Janeiro ou Fernando viaja para São Paulo"
+        },
+        {
+          "letter": "D",
+          "text": "Ou Maria não viaja para o Rio de Janeiro ou Fernando não viaja para São Paulo"
+        },
+        {
+          "letter": "E",
+          "text": "Maria não viaja para o Rio de Janeiro ou Fernando viaja para São Paulo"
+        }
+      ],
+      "answerKey": {
+        "status": "annulled_award_all",
+        "correctLetter": null,
+        "officialReason": "Questão anulada oficialmente pela banca IBFC (pontuação atribuída a todos)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q016",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 16,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Observe as duas proposições P e Q apresentadas a seguir. P: Ana é engenheira. Q: Bianca é arquiteta. Considere que Ana é engenheira somente se Bianca é arquiteta e, assinale a alternativa correta.",
+      "sourcePage": 4,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ana ser engenheira não implica Bianca ser arquiteta"
+        },
+        {
+          "letter": "B",
+          "text": "Ana ser engenheira é condição suficiente para Bianca ser arquiteta"
+        },
+        {
+          "letter": "C",
+          "text": "Uma condição necessária para Bianca ser arquiteta é Ana ser engenheira"
+        },
+        {
+          "letter": "D",
+          "text": "Ana é engenheira se e somente se Bianca não é arquiteta"
+        },
+        {
+          "letter": "E",
+          "text": "Uma condição necessária para Bianca ser arquiteta é Ana não ser engenheira 2"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q017",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 17,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Conjunções são proposições compostas em que há a presença do conectivo “e” e podem ser representadas pelo símbolo “^”. Sendo assim, assinale a alternativa correta.",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se P é verdadeira e Q é verdadeira, então P^Q é falsa"
+        },
+        {
+          "letter": "B",
+          "text": "Se P é verdadeira e Q é falsa, então P^Q é falsa"
+        },
+        {
+          "letter": "C",
+          "text": "Se P é falsa e Q é falsa, então P^Q é verdadeira"
+        },
+        {
+          "letter": "D",
+          "text": "Se P é falsa e Q é verdadeira, então P^Q é verdadeira"
+        },
+        {
+          "letter": "E",
+          "text": "P^Q só será verdadeira se P e Q forem falsas"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q018",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 18,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Considere que os símbolos →, ↔, ^ e v representam os operadores lógicos “se…então”, “se e somente se”, “e” e “ou”, respectivamente. Analise as sentenças abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) (7 – 2 ÷ 2 = 5) v (3 > 2) ( ) (3 + 2 = 4) ↔ (1 > 3) ( ) (3 x 5 + 6 = 21) → (18 ÷ 3 - 1 = 7) ( ) (4 x 4 + 3 = 19) ^ (9 - 2 = 7) Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V, V, F, V"
+        },
+        {
+          "letter": "B",
+          "text": "F, V, F, V"
+        },
+        {
+          "letter": "C",
+          "text": "V, V, V, F"
+        },
+        {
+          "letter": "D",
+          "text": "V, F, F, V"
+        },
+        {
+          "letter": "E",
+          "text": "V, V, F, F"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q019",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 19,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A chegada dos Europeus à América, no século XV, significou o início da destruição da maioria das organizações sociais, culturais e políticas existentes. Os chamados conquistadores confiscaram as terras indígenas, sua liberdade e, muito frequentemente, suas vidas. Mais da metade dos cerca de 80 milhões de ameríndios que então se distribuíam por todo o continente acabaram mortos em pouco menos de um século de colonização (VICENTINO; DORIGO, 1997). A respeito da chegada dos portugueses ao Brasil, assinale a alternativa incorreta.",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Além da submissão à exploração colonial, dos sucessivos confrontos armados e da expulsão de suas terras, os indígenas também foram destruídos pelas doenças trazidas pelos conquistadores"
+        },
+        {
+          "letter": "B",
+          "text": "Os conquistadores europeus, portadores de uma tecnologia superior e dotados da ambição comercial, impuseram um verdadeiro morticínio às populações nativas"
+        },
+        {
+          "letter": "C",
+          "text": "O processo de massacre aos indígenas teve início no período colonial, manteve-se pela fase imperial e continuou pelo período republicano, não sendo raro na atualidade"
+        },
+        {
+          "letter": "D",
+          "text": "Os primeiros séculos de contato entre brancos e índios revestiram-se de alguma amabilidade, pois, os interesses dos colonizadores com o passar do tempo mudaram radicalmente em relação ao dos indígenas"
+        },
+        {
+          "letter": "E",
+          "text": "No início, os índios do Brasil foram atraídos pelo escambo, isto é, troca de produtos nativos por outra mercadoria"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q020",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-REP-01"
+      ],
+      "questionNumber": 20,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "No período de 1968 a 1974, o Brasil viveu um acelerado crescimento econômico, nomeado pelos militares de Milagre Econômico. Esse crescimento, ocorrido no governo do presidente Emílio Médici, foi garantido, entre outros fatores, pelos volumosos investimentos estrangeiros no setor industrial, sobretudo, na indústria de bens de consumo duráveis (CERRI, 2002). COMPARAÇÃO DA DISTRIBUIÇÃO DA RENDA NO BRASIL – 1960-1970-1976 PARTICIPAÇÃO NA RENDA EM % População economicamente 1960 1970 1976 ativa em% 50% mais pobres 18 15 12 30% seguintes 28 23 21 15% seguintes 27 27 28 5% mais ricos 27 35 39 (Fonte: GUIMARÃES, Alberto P.,1981) A respeito do Milagre Econômico e com base na tabela acima, assinale a alternativa correta.",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Assegurou toda a distribuição da riqueza produzida entre os brasileiros"
+        },
+        {
+          "letter": "B",
+          "text": "Possibilitou a diminuição das diferenças econômicas entre as classes sociais"
+        },
+        {
+          "letter": "C",
+          "text": "Permitiu a redução da pobreza e elevou a qualidade de vida de modo igualitário"
+        },
+        {
+          "letter": "D",
+          "text": "Concentrou a renda e acentuou as desigualdades sociais"
+        },
+        {
+          "letter": "E",
+          "text": "Ampliou a capacidade produtiva e consumista do país, que se tornou modelo na América Latina de igualdade e prosperidade"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q021",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-BA-01"
+      ],
+      "questionNumber": 21,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A maior parte dos engenhos aninhava-se na mata, não muito distante dos centros portuários, o que se explica pela maior fertilidade dos terrenos e pela abundância de lenha, necessárias às fornalhas famintas, alimentadas por um trabalho, que às vezes ocupava o dia e a noite, de oito a nove meses, normalmente de julho/agosto de um ano a abril/maio do ano seguinte (DEL PRIORI; VENANCIO, 2010). A respeito dos engenhos de açúcar, leia as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) As primeiras mudas de canas de açúcar foram trazidas da ilha da Madeira para o Brasil por Martim Afonso de Souza que instalou o primeiro engenho da colônia em São Vicente. ( ) A multiplicação dos engenhos pela costa brasileira foi bastante rápida, chegando a mais de 60 em 1570 e 200 no final do século XVI. ( ) Coube a região Nordeste, destacadamente o litoral de Pernambuco e Bahia, o papel de principal produtora de açúcar da colônia. ( ) O engenho, que em alguns casos chegava a ter perto de 5.000 moradores, era constituído por área extensas de florestas, fornecedoras de madeira; plantações de cana; a residência do proprietário conhecida como casa grande, a capela e a senzala. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "sourcePage": 5,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V, F, V, F"
+        },
+        {
+          "letter": "B",
+          "text": "F, F, F, F"
+        },
+        {
+          "letter": "C",
+          "text": "F, F, V, V"
+        },
+        {
+          "letter": "D",
+          "text": "V, V, F, F"
+        },
+        {
+          "letter": "E",
+          "text": "V, V, V, V 3"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q022",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 22,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A descoberta do ouro em Minas Gerais pelos bandeirantes paulistas, em finais do século XVII, atraiu para a região milhares de colonos de outras províncias, além de um grande número de europeus. Julgando-se com direito exclusivo de exploração das minas, os paulistas hostilizaram os forasteiros, que apelidaram de emboabas (em tupi, amô-abá significa “estrangeiro”) (GIANPAOLO, 1997). A respeito da Guerra dos Emboabas, assinale a alternativa correta.",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os emboabas enfrentaram os paulistas em vários combates, entre eles, o mais marcante ocorreu no chamado Capão da traição, no qual 300 paulistas foram cercados pelos emboabas"
+        },
+        {
+          "letter": "B",
+          "text": "O confronto teve como motivo principal a disputa pela exploração do café produzido em grande escala na região de Minas Gerais"
+        },
+        {
+          "letter": "C",
+          "text": "Os paulistas desejavam ter exclusividade nas terras de Minas, pois diziam que tinham descoberto essa região e pretendiam explorá-la para a plantação de açúcar"
+        },
+        {
+          "letter": "D",
+          "text": "Em 1750 o governo português interveio e, a fim de pacificar e melhor administrar a região, juntou a capitania de São Paulo e Minas Gerais com a capitania do Rio de Janeiro"
+        },
+        {
+          "letter": "E",
+          "text": "Após vários conflitos os bandeirantes paulistas partiram em busca de novas explorações na região do Nordeste sob a liderança de Manuel Nunes Viana"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q023",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 23,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O quadro em destaque na imagem abaixo representa uma cena do que conhecemos historicamente como “As Negras do Tabuleiro”. (Fonte: Lavagem do Minério do Ouro, perto do morro do Itacolomi, RUGENDAS, J. M., 1835) A respeito deste período, leia as afirmativas abaixo. I. A mineração era um trabalho pesado, feito principalmente por homens. II. As negras retratadas por Rugendas na figura acima eram, provavelmente, vendedoras ambulantes, que ofereciam comida e bebida aos que trabalhavam na extração do ouro. III. Geralmente essas mulheres eram livres, mas trabalhavam por conta dos mineradores, vigiando os trabalhadores na extração do ouro. IV. Elas transitavam pelas vilas, roças e arraiais, vendendo suas mercadorias para pessoas de todas as condições sociais. Assinale a alternativa correta.",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As afirmativas I, II, III e IV estão corretas"
+        },
+        {
+          "letter": "B",
+          "text": "Apenas as afirmativas I, II e IV estão corretas"
+        },
+        {
+          "letter": "C",
+          "text": "Apenas as afirmativas III e IV estão corretas"
+        },
+        {
+          "letter": "D",
+          "text": "Todas as afirmativas estão incorretas"
+        },
+        {
+          "letter": "E",
+          "text": "Apenas a afirmativa III está correta"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q024",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-BA-01"
+      ],
+      "questionNumber": 24,
+      "questionType": "historico_ibfc",
+      "commandType": "inference",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Ao contrário de Euclides que, antes de rumar para Canudos, permaneceu o mês de agosto praticamente inteiro em Salvador (aí chegou em 7 de agosto de 1897 e só partiu para o sertão no dia 31 do mesmo mês), Manuel Benício parece ter sido enviado diretamente para o campo da batalha. Pelo menos é o que se conclui com base na carta de 4 de julho, a primeira enviada de Canudos, e publicada a 3 de agosto no Jornal do Comércio. Nela, Benício informa que já se encontrava no sertão da Bahia desde 25 de junho, no combate em Cocorobó, entre as forças da 2º Coluna e os jagunços (AZEVEDO, 2002). A respeito da Guerra de Canudos, assinale a alternativa correta.",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Esse movimento refletia a extrema fartura em que viviam as populações do Sertão Nordestino"
+        },
+        {
+          "letter": "B",
+          "text": "A tensão política foi agravada pela expulsão dos ruralistas que atuavam nas revoltas catarinenses e paranaenses"
+        },
+        {
+          "letter": "C",
+          "text": "A região onde foi estabelecido o vilarejo de Canudos, no interior de Pernambuco, era marcada por latifúndios improdutivos, pelas secas cíclicas e pelo desemprego"
+        },
+        {
+          "letter": "D",
+          "text": "Os revoltosos incendiaram Canudos e mataram grande parte do exército, fazendo-os de prisioneiros"
+        },
+        {
+          "letter": "E",
+          "text": "Foi um movimento de resistência da população sertaneja contra a estrutura agrário-latifundiária e as medidas repressivas oficiais"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q025",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-BA-01"
+      ],
+      "questionNumber": 25,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Assim, na manhã quente de 8 de novembro de 1799, segundo o frei, as tropas de linha ocuparam desde cedo a Praça da Liberdade, amplo quadrilátero localizado no centro de Salvador. O povo curioso não parava de chegar [...]. Logo após, os condenados a degredo caminhavam de mãos atadas às costas, precedidos do porteiro do Conselho, com as insígnias do seu cargo, seguido dos quatro réus condenados à pena capital pelo crime de lesa-majestade de primeira cabeça (VALIM, 2009). A respeito da Conjuração Baiana, assinale a alternativa incorreta.",
+      "sourcePage": 6,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Condenados por conspirarem contra a Coroa de Portugal, dois alfaiates e dois soldados foram considerados os réus do movimento qualificado pelas autoridades do Tribunal da Relação da Bahia, em 1799, de “Sedição dos Mulatos”"
+        },
+        {
+          "letter": "B",
+          "text": "Parte dos historiadores que versaram sobre a Conjuração Baiana de 1798, perceberam certo grau de coerência entre a tentativa de participação política dos setores populares e a ideia de república"
+        },
+        {
+          "letter": "C",
+          "text": "Conjuração Baiana foi uma revolta social de caráter burguês, que ocorreu na Bahia em 1798. Recebeu uma importante influência dos ideais do Renascimento Cultural e Revolução Industrial"
+        },
+        {
+          "letter": "D",
+          "text": "A Conjuração Baiana de 1798 deixa de ser um evento de identificação regional, para tornar-se o representante das mais profundas aspirações de amplos setores da sociedade brasileira"
+        },
+        {
+          "letter": "E",
+          "text": "Esse movimento defendia a emancipação política do Brasil, ou seja, o fim do pacto colonial com Portugal e a instauração e implantação da República 4"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q026",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-REP-01"
+      ],
+      "questionNumber": 26,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A República Velha também foi nomeada “República das Oligarquias”, porque era comandada pela aristocracia dos fazendeiros. A respeito deste período da história brasileira, assinale a alternativa incorreta.",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Não havia, da parte das elites, qualquer pretensão de impedir ou retroceder as mudanças ao regime vigente. Era de comum acordo qualquer projeto político substantivamente republicano, isto é, que se alicerçasse numa concepção igualitária, legalista e cívica da Nação"
+        },
+        {
+          "letter": "B",
+          "text": "O conceito de República era, pois, bastante débil. Ele quase não tinha conteúdo próprio, sendo compreendido essencialmente por oposição à monarquia unitária"
+        },
+        {
+          "letter": "C",
+          "text": "O exercício do poder político da Primeira República foi marcado pelo autoritarismo que sucessivamente lhe imprimiram as forças que a instauraram"
+        },
+        {
+          "letter": "D",
+          "text": "O discurso reformista liberal da década de 1870 acabou servindo de fachada, na verdade, para uma reação aristocrática que, esvaziando o poder da Coroa e excluindo as camadas pobres do direito de voto, pretendia instalar um parlamentarismo aristocrático onde apenas as elites estivessem no controle do Estado"
+        },
+        {
+          "letter": "E",
+          "text": "Na busca de outras fórmulas que eliminassem a autonomia do poder monárquico e, com ela, a possibilidade de uma reforma social pelo alto, a aristocracia rural aderiu sucessivamente ao federalismo e ao republicanismo, especialmente depois da Lei Áurea"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q027",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 27,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“Bioma é um conjunto de vida vegetal e animal, constituído pelo agrupamento de tipos de vegetação que são próximos e que podem ser identificados em nível regional, com condições de geologia e clima semelhantes e que, historicamente, sofreram os mesmos processos de formação da paisagem, resultando em uma diversidade de flora e fauna própria” (IBGE, 2019). No que concerne aos biomas que estão presentes no estado da Bahia, assinale a alternativa correta.",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Amazônia, Cerrado e Mata Atlântica"
+        },
+        {
+          "letter": "B",
+          "text": "Amazônia, Caatinga e Pampa"
+        },
+        {
+          "letter": "C",
+          "text": "Amazônia, Mata Atlântica e Pampa"
+        },
+        {
+          "letter": "D",
+          "text": "Cerrado, Caatinga e Mata Atlântica"
+        },
+        {
+          "letter": "E",
+          "text": "Cerrado, Caatinga e Pampa"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q028",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 28,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "No que se refere aos aspectos físicos do estado da Bahia, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) O estado possui relevos com altitudes que podem variar de 0 a 630 metros, sendo que as maiores elevações estão localizadas no Recôncavo Baiano. ( ) A Serra do Espinhaço, a Serra da Canastra, a Chapada Diamantina e a Chapada dos Veadeiros são exemplos de acidentes geográficos localizados no estado. ( ) Grande parte do território do estado é banhado por cursos d’água pertencentes à bacia hidrográfica do rio São Francisco. ( ) A capital do estado, Salvador, está localizada na bacia hidrográfica do rio Jequitinhonha, e Feira de Santana, na bacia do rio Paraná. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "F, F, F, V"
+        },
+        {
+          "letter": "B",
+          "text": "F, V, V, F"
+        },
+        {
+          "letter": "C",
+          "text": "F, F, V, F"
+        },
+        {
+          "letter": "D",
+          "text": "V, V, F, F"
+        },
+        {
+          "letter": "E",
+          "text": "V, F, F, V"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q029",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 29,
+      "questionType": "historico_ibfc",
+      "commandType": "association",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Analise a figura abaixo. (Fonte: Ferreira, 2010) Associe os climas da legenda do mapa com os diferentes tipos de climas da região Nordeste. Analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) O clima 1 é o subtropical. ( ) O clima 2 é o tropical. ( ) O clima 3 é o semiárido. ( ) O clima 4 é o equatorial. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V, F, F, F"
+        },
+        {
+          "letter": "B",
+          "text": "F, V, F, F"
+        },
+        {
+          "letter": "C",
+          "text": "F, F, V, F"
+        },
+        {
+          "letter": "D",
+          "text": "V, F, F, V"
+        },
+        {
+          "letter": "E",
+          "text": "V, V, V, V"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q030",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 30,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“O homem chega, já desfaz a natureza Tira gente, põe represa, diz que tudo vai mudar. O São Francisco lá pra cima da Bahia Diz que dia menos dia vai subir bem devagar. Vai ter barragem no salto do Sobradinho E o povo vai-se embora com medo de se afogar. O sertão vai virar mar, dá no coração O medo que algum dia o mar também vire sertão” Guttemberg Guarabyra A canção Sobradinho, cantada pelo trio Sá, Rodrix e Guarabyra, protesta contra a construção da Usina Hidrelétrica de Sobradinho, que foi instalada na década de 70 no rio São Francisco, no estado da Bahia. Sobre os impactos negativos causados pela construção de grandes barragens, que afetam a sociedade e o meio ambiente, assinale a alternativa incorreta.",
+      "sourcePage": 7,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Desapropriação de propriedades particulares e realocação da população ribeirinha"
+        },
+        {
+          "letter": "B",
+          "text": "Desintegração dos costumes e tradições históricas da população atingida"
+        },
+        {
+          "letter": "C",
+          "text": "Perda de terras agricultáveis devido à elevação do nível da água do rio"
+        },
+        {
+          "letter": "D",
+          "text": "Alteração da dinâmica natural do rio e derrubada de florestas"
+        },
+        {
+          "letter": "E",
+          "text": "Rebaixamento do lençol freático e poluição radioativa do rio 5"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q031",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 31,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "(Fonte: Humor Político) A charge acima é uma crítica ao vazamento de óleo que ocorreu no litoral nordestino e atingiu praias do estado da Bahia, no segundo semestre de 2019. Em relação às possíveis consequências deste vazamento para o meio ambiente, analise as afirmativas abaixo. I. O óleo pode causar a morte de animais marinhos, como tartarugas e peixes. II. O óleo pode alterar a qualidade da água, deixando- a inclusive imprópria para o banho. III. O óleo pode ocasionar a formação de processos erosivos em áreas de mangue, como ravinas e voçorocas. IV. O óleo pode reduzir as emissões de dióxido de carbono na atmosfera, contribuindo assim com o aquecimento global. Assinale a alternativa correta.",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apenas as afirmativas I e II estão corretas"
+        },
+        {
+          "letter": "B",
+          "text": "Apenas as afirmativas I e III estão corretas"
+        },
+        {
+          "letter": "C",
+          "text": "Apenas as afirmativas II e IV estão corretas"
+        },
+        {
+          "letter": "D",
+          "text": "Apenas as afirmativas I, III e IV estão corretas"
+        },
+        {
+          "letter": "E",
+          "text": "As afirmativas I, II, III e IV estão corretas"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q032",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 32,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“São três vozes de uma gente Que assim solta a garganta Quando triste ou se contente Bate o seu tambor e canta. Olodum, te amo! Ilê, te amo! O seu som e a sua cor Didá, te amo! Neguinho, te amo! Amor, amor.” Daniela Mercury / Marcelo Quintanilha A canção acima homenageia entidades carnavalescas que são patrimônio da cultura baiana. Assinale a alternativa correta que indica, respectivamente, um termo que é utilizado para nomear essas entidades e qual sua representatividade.",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bloco Afro, símbolo da resistência e da valorização negra"
+        },
+        {
+          "letter": "B",
+          "text": "Trio Elétrico, palco móvel utilizado pelos artistas"
+        },
+        {
+          "letter": "C",
+          "text": "Escola de Samba, agremiação popular voltada ao samba"
+        },
+        {
+          "letter": "D",
+          "text": "Samba de Roda, propagador da cultura do Recôncavo da Bahia"
+        },
+        {
+          "letter": "E",
+          "text": "Filhos de Gandhy, que difundiu o frevo na Bahia"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q033",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-HUM-01"
+      ],
+      "questionNumber": 33,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“Entre 2012 e 2018, a Bahia foi o único estado em que população que se declara preta cresceu (+35,5%) ao mesmo tempo em que os números de pardos (-3,9%) e brancos diminuíram (-6,9%). No país como um todo e na maior parte dos estados, as pessoas que se declaravam pretas e as pardas cresceram numericamente, enquanto o total das que se declaravam brancas diminuiu” (G1, 2019). Assinale a alternativa correta que apresenta a cor ou raça predominantemente autodeclarada pela população do estado da Bahia, de acordo o Censo Demográfico realizado em 2010 pelo Instituto Brasileiro de Geografia e Estatística (IBGE).",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Amarela"
+        },
+        {
+          "letter": "B",
+          "text": "Parda"
+        },
+        {
+          "letter": "C",
+          "text": "Preta"
+        },
+        {
+          "letter": "D",
+          "text": "Branca"
+        },
+        {
+          "letter": "E",
+          "text": "Indígena"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q034",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 34,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Em relação aos aspectos econômicos e sociais do estado da Bahia, assinale a alternativa correta.",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Produto Interno Bruto (PIB) per capita da Bahia está entre os três maiores do Brasil"
+        },
+        {
+          "letter": "B",
+          "text": "O Produto Interno Bruto (PIB) per capita da Bahia é o menor entre os estados do Brasil"
+        },
+        {
+          "letter": "C",
+          "text": "O Índice de Desenvolvimento Humano (IDH) da Bahia está entre os três maiores do Brasil"
+        },
+        {
+          "letter": "D",
+          "text": "O Índice de Desenvolvimento Humano (IDH) da Bahia é o menor entre os estados do Brasil"
+        },
+        {
+          "letter": "E",
+          "text": "A expectativa de vida do baiano está crescendo, porém ainda está abaixo da média do brasileiro"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q035",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 35,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“A globalização implica que a produção de empresas transnacionais é para o mercado mundial, como podemos ver no caso da indústria automotiva, da aviação, do comércio na internet e da indústria de entretenimento de Hollywood. A produção econômica nacional de açúcar, soja, carne é destinada à exportação”, disse Luiz Alberto Padilla, ex-embaixador da Guatemala (Jornal da USP, 2019). Assinale a alternativa que indica uma característica incorreta do processo de globalização.",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Integração social e econômica"
+        },
+        {
+          "letter": "B",
+          "text": "Surgimento de blocos econômicos"
+        },
+        {
+          "letter": "C",
+          "text": "Ampliação dos recursos tecnológicos"
+        },
+        {
+          "letter": "D",
+          "text": "A instantaneidade e velocidade das informações"
+        },
+        {
+          "letter": "E",
+          "text": "Redução da concorrência e da competitividade de mercado"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q036",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 36,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“Num plebiscito em 23 de junho de 2016, os britânicos foram perguntados se o Reino Unido deveria permanecer ou deixar a União Europeia (UE). A maioria (52% contra 48%) - decidiu que o país deveria deixar o bloco. O plebiscito foi apenas o começo de um processo. Desde então, negociações foram feitas entre o Reino Unido e os outros países da UE. Março de 2019 chegou, mas a separação não aconteceu” (BBC News, 2019). Assinale a alternativa correta que apresenta o termo comumente utilizado quando se fala sobre a decisão do Reino Unido de deixar UE.",
+      "sourcePage": 8,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ukexit"
+        },
+        {
+          "letter": "B",
+          "text": "Outofue"
+        },
+        {
+          "letter": "C",
+          "text": "Brexit"
+        },
+        {
+          "letter": "D",
+          "text": "Brexid"
+        },
+        {
+          "letter": "E",
+          "text": "British-leave 6"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q037",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 37,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“O planeta precisa que as emissões de gases do efeito estufa sejam reduzidas com vigor nos próximos anos, e infelizmente nosso cenário de emissões para 2020 é de aumento”, afirmou Tasso Azevedo, coordenador- técnico do Observatório do Clima [...]. (Metrópoles, 2019). Assinale a alternativa que apresenta, de forma incorreta, uma atitude que pode auxiliar na redução de gases do efeito estufa.",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Produzir menos lixo"
+        },
+        {
+          "letter": "B",
+          "text": "Utilizar o transporte público"
+        },
+        {
+          "letter": "C",
+          "text": "Reduzir a queima de combustíveis fósseis"
+        },
+        {
+          "letter": "D",
+          "text": "Reduzir o consumo de carne bovina"
+        },
+        {
+          "letter": "E",
+          "text": "Evitar produtos fabricados de maneira sustentável"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q038",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 38,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“A Inteligência Artificial (IA) está transformando a maneira como fazemos negócios. A adoção de aprendizado de máquina, Big Data, Analytics e outras novas tecnologias em busca de automação não é mais estritamente uma questão de tecnologia de informação e se tornou um fator chave na tomada de decisões que agora envolve os líderes e objetivos de negócios da empresa” (CIO, 2019). Assinale a alternativa correta que apresenta uma vantagem da inteligência artificial.",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão anulada oficialmente após recursos pela banca IBFC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aumento substancial de erros na produção"
+        },
+        {
+          "letter": "B",
+          "text": "Maior tempo de trabalho e de produção"
+        },
+        {
+          "letter": "C",
+          "text": "Queda na eficiência e na produtividade"
+        },
+        {
+          "letter": "D",
+          "text": "Dificuldade na tomada de decisão e na solução de problemas"
+        },
+        {
+          "letter": "E",
+          "text": "Modernização das etapas de produção"
+        }
+      ],
+      "answerKey": {
+        "status": "annulled_award_all",
+        "correctLetter": null,
+        "officialReason": "Questão anulada oficialmente pela banca IBFC (pontuação atribuída a todos)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q039",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-SOC-01"
+      ],
+      "questionNumber": 39,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“Essas imagens, capturadas pelo Sentinel-1A, mostram que há pequenas quantidades de óleo espalhadas pelo oceano, motivo porque o Brasil precisa estabelecer um monitoramento mais consistente do oceano. Mas a quantidade de petróleo identificada na imagem, próximo à costa da Bahia, é de uma enorme extensão” (ECYCLE, 2019). Instituições de pesquisa utilizaram tecnologia de sensoriamento remoto para explicar a origem e evolução de manchas de óleo que poluíram o litoral Nordeste do Brasil, no segundo semestre de 2019. Assinale a alternativa que indica de maneira correta o tipo de imagem citada no texto acima.",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Imagem de GPS"
+        },
+        {
+          "letter": "B",
+          "text": "Imagem de teodolito"
+        },
+        {
+          "letter": "C",
+          "text": "Imagem de satélite"
+        },
+        {
+          "letter": "D",
+          "text": "Imagem de termômetro"
+        },
+        {
+          "letter": "E",
+          "text": "Imagem de pluviômetro"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q040",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 40,
+      "questionType": "historico_ibfc",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“O Irã anunciou, nesta segunda (4/11/2019), mais uma medida que desrespeita o Acordo Nuclear Internacional [...]. O vice-presidente anunciou que o país começou a operar 30 novas centrífugas para enriquecimento de urânio, que é matéria-prima para energia nuclear [...]. A preocupação mundial é que o enriquecimento de urânio chegue a um nível que permita produção de _____ ” (G1, 2019). Assinale a alternativa que preencha corretamente a lacuna.",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "tanques de guerra"
+        },
+        {
+          "letter": "B",
+          "text": "bombas atômicas"
+        },
+        {
+          "letter": "C",
+          "text": "bombas de gás lacrimogênio"
+        },
+        {
+          "letter": "D",
+          "text": "armas biológicas"
+        },
+        {
+          "letter": "E",
+          "text": "armas de fogo"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q041",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 41,
+      "questionType": "historico_ibfc",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "“O Supremo Tribunal Federal (STF) determinou na quinta-feira, 13 de junho de 2019, que a discriminação por orientação sexual e identidade de gênero passe a ser considerada um crime, [...] por 8 votos a 3, os ministros determinaram que a conduta passe a ser punida pela _____” (BBC, 2019). Assinale a alternativa que preencha corretamente a lacuna.",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lei dos Crimes Hediondos"
+        },
+        {
+          "letter": "B",
+          "text": "Lei Maria da Penha"
+        },
+        {
+          "letter": "C",
+          "text": "Lei de Execução Penal"
+        },
+        {
+          "letter": "D",
+          "text": "Lei de Racismo (define os crimes resultantes de preconceito de raça ou de cor)"
+        },
+        {
+          "letter": "E",
+          "text": "Lei Menino Bernardo"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q042",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-SOC-01"
+      ],
+      "questionNumber": 42,
+      "questionType": "historico_ibfc",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Os relatos de _____ contra brasileiros em Portugal – maior comunidade estrangeira no país – tiveram aumento expressivo: 150% em 12 meses. A _____ contra brasileiros é a terceira principal causa de discriminação em Portugal. Imigrantes em situação irregular costumam ser as vítimas mais vulneráveis, especialmente no ambiente de trabalho (Folha de São Paulo, 2019). Assinale a alternativa com a palavra que preencha corretamente as duas lacunas.",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "xenofobia"
+        },
+        {
+          "letter": "B",
+          "text": "acrofobia"
+        },
+        {
+          "letter": "C",
+          "text": "claustrofobia"
+        },
+        {
+          "letter": "D",
+          "text": "homofobia"
+        },
+        {
+          "letter": "E",
+          "text": "monofobia"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q043",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-PLAN-01"
+      ],
+      "questionNumber": 43,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "No MS Excel 2010, idioma português, configuração padrão, existe uma função que permite arredondar um número até uma quantidade especificada de dígitos. Assinale a alternativa correta que corresponda a esta função.",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ARRED"
+        },
+        {
+          "letter": "B",
+          "text": "ARREDMULTB.PRECISO"
+        },
+        {
+          "letter": "C",
+          "text": "ARREDIG"
+        },
+        {
+          "letter": "D",
+          "text": "ARRED.PRECISO"
+        },
+        {
+          "letter": "E",
+          "text": "ARRUMAR"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q044",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-PLAN-01"
+      ],
+      "questionNumber": 44,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Alessandro precisa montar um relatório no MS Excel 2010, idioma português, configuração padrão, que some o intervalo de células de A1 até A5, somente os valores maiores do que vinte. Assinale a alternativa correta que representa a fórmula que Alessandro irá utilizar.",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "=SOMASE(A1:A5;>20)"
+        },
+        {
+          "letter": "B",
+          "text": "=SE(A1:A5>20;SOMA())"
+        },
+        {
+          "letter": "C",
+          "text": "=SOMA(SE(A1:A5>20))"
+        },
+        {
+          "letter": "D",
+          "text": "=SOMASE(A1^A5;\">20\")"
+        },
+        {
+          "letter": "E",
+          "text": "=SOMASE(A1:A5;\">20\")"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q045",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 45,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Otavio entrou em contato com seu provedor de internet para resolver um problema de conexão com a internet em um computador que utiliza Windows 10, idioma português, configuração padrão. O atendente do suporte técnico solicitou a informação do endereço IP do computador na rede. Assinale a alternativa que apresenta corretamente como obter este endereço em linha de comando.",
+      "sourcePage": 9,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "netsh –a"
+        },
+        {
+          "letter": "B",
+          "text": "ipconfig"
+        },
+        {
+          "letter": "C",
+          "text": "getip -a 7"
+        },
+        {
+          "letter": "D",
+          "text": "ifconfig"
+        },
+        {
+          "letter": "E",
+          "text": "ipaddress"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q046",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 46,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Sobre as Ferramentas de Lixeira do sistema operacional Windows 10, idioma português, configuração padrão, assinale a alternativa incorreta.",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Esvaziar Lixeira"
+        },
+        {
+          "letter": "B",
+          "text": "Propriedades da Lixeira"
+        },
+        {
+          "letter": "C",
+          "text": "Compactar Lixeira"
+        },
+        {
+          "letter": "D",
+          "text": "Restaurar todos os itens"
+        },
+        {
+          "letter": "E",
+          "text": "Restaurar os itens selecionados"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q047",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-PLAN-01"
+      ],
+      "questionNumber": 47,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "No MS Excel 2010, idioma português, configuração padrão, existe a funcionalidade Congelar Painéis. Assinale a alternativa correta sobre o menu no qual encontra-se disponível esta funcionalidade.",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Layout de Página"
+        },
+        {
+          "letter": "B",
+          "text": "Fórmulas"
+        },
+        {
+          "letter": "C",
+          "text": "Dados"
+        },
+        {
+          "letter": "D",
+          "text": "Revisão"
+        },
+        {
+          "letter": "E",
+          "text": "Exibição"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q048",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 48,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Assinale a alternativa correta quanto ao conceito de intranet.",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "rede de propaganda de uma empresa"
+        },
+        {
+          "letter": "B",
+          "text": "sinônimo de internet"
+        },
+        {
+          "letter": "C",
+          "text": "rede de telecom"
+        },
+        {
+          "letter": "D",
+          "text": "rede pública"
+        },
+        {
+          "letter": "E",
+          "text": "rede de uso interno de uma instituição"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q049",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 49,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Eduarda precisa enviar um e-mail com um comunicado geral a vários destinatários, de tal maneira que eles não conheçam uns aos outros. Assinale a alternativa que apresenta corretamente a forma do envio que Eduarda deve utilizar para o comunicado.",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cco"
+        },
+        {
+          "letter": "B",
+          "text": "Coc"
+        },
+        {
+          "letter": "C",
+          "text": "Ccc"
+        },
+        {
+          "letter": "D",
+          "text": "Coo"
+        },
+        {
+          "letter": "E",
+          "text": "Cc"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q050",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 50,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Marcos deseja migrar seu backup de arquivos pessoais, que atualmente encontra-se em seu computador, para nuvem. Assinale a alternativa correta para exemplos de serviços de armazenamento de arquivos em nuvem.",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dropbox e Google Chrome"
+        },
+        {
+          "letter": "B",
+          "text": "Firefox e Mozilla"
+        },
+        {
+          "letter": "C",
+          "text": "Google Arq e Team Viewer"
+        },
+        {
+          "letter": "D",
+          "text": "Dropbox e Google Drive"
+        },
+        {
+          "letter": "E",
+          "text": "Google Arq e Firefox"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q051",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 51,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Quem deve respeitar os direitos e garantias fundamentais? Essa questão refere-se aos sujeitos passivos ou destinatários das obrigações de observância e proteção ativa que decorrem dos direitos e garantias, por mais abstratos e indefinidos que sejam. Sobre os destinatários dos direitos fundamentais, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) Os direitos fundamentais, em regra, destinam-se a proteção dos estrangeiros residentes no país e, também, dos de passagem pelo País. ( ) Os direitos fundamentais destinam-se à proteção dos apátridas. ( ) Os direitos fundamentais destinam-se à proteção das pessoas jurídicas, observadas suas particularidades. ( ) O destinatário principal do dever de respeitar os direitos dos indivíduos é o Estado no sentido mais amplo do termo. Sendo, também, atualmente possível ter como destinatário um particular a partir do reconhecimento do efeito horizontal dos direitos fundamentais. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V, V, V, V"
+        },
+        {
+          "letter": "B",
+          "text": "V, V, F, F"
+        },
+        {
+          "letter": "C",
+          "text": "V, F, F, V"
+        },
+        {
+          "letter": "D",
+          "text": "F, F, V, V"
+        },
+        {
+          "letter": "E",
+          "text": "F, V, V, F"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q052",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 52,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Os direitos sociais, direitos de segunda dimensão, apresentam-se como prestações positivas a serem implementadas pelo Estado (Social de Direito) e tendem a concretizar a perspectiva de uma isonomia substancial e social na busca de melhores e adequadas condições de vida. Sobre a Ordem Social assinale a alternativa correta.",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A educação é direito de todos e dever exclusivo do Estado"
+        },
+        {
+          "letter": "B",
+          "text": "O Estado protegerá as manifestações das culturas populares, indígenas e afro-brasileiras, e das de grupos participantes do processo civilizatório nacional"
+        },
+        {
+          "letter": "C",
+          "text": "As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único, organizado de forma centralizada, com direção única em cada esfera de governo"
+        },
+        {
+          "letter": "D",
+          "text": "É dever do Estado fomentar práticas desportivas formais e não formais, como direito de cada um, observado a destinação de recursos públicos para a promoção prioritária do desporto de alto rendimento"
+        },
+        {
+          "letter": "E",
+          "text": "É livre a manifestação do pensamento, sendo inconstitucional a regulamentação de diversões e espetáculos públicos, mesmo que para a indicação de faixas etárias a que não se recomendem"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q053",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-SEG-01"
+      ],
+      "questionNumber": 53,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio. Considerando sua estrutura, assinale a alternativa que não contém um de seus órgãos.",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Guardas Municipais"
+        },
+        {
+          "letter": "B",
+          "text": "Polícia Federal"
+        },
+        {
+          "letter": "C",
+          "text": "Polícia Rodoviária Federal"
+        },
+        {
+          "letter": "D",
+          "text": "Polícias Civis"
+        },
+        {
+          "letter": "E",
+          "text": "Polícias militares e corpos de bombeiros militares"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q054",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 54,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A Polícia Federal, instituída por lei como órgão permanente, é organizada e mantida pela União e estruturada em carreira. Sobre suas atribuições, assinale a alternativa correta.",
+      "sourcePage": 10,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dirigida por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares"
+        },
+        {
+          "letter": "B",
+          "text": "Cabe a ela o exercício da polícia ostensiva e a preservação da ordem pública"
+        },
+        {
+          "letter": "C",
+          "text": "Destina-se a apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União ou de suas entidades autárquicas e empresas públicas, assim como outras infrações cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, segundo dispuser em lei"
+        },
+        {
+          "letter": "D",
+          "text": "Exerce as funções de polícia marítima e execução de atividade da defesa civil"
+        },
+        {
+          "letter": "E",
+          "text": "Destina-se ao patrulhamento ostensivo das ferrovias federais, bem como prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho 8"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q055",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-SEG-01"
+      ],
+      "questionNumber": 55,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Nos termos da Constituição do Estado da Bahia, analise as afirmativas abaixo quanto às atribuições do Governador de Estado. I. Compete privativamente ao Governador do Estado exercer, com auxílio dos Secretários de Estado, a direção superior da administração estadual. II. Compete privativamente ao Governador do Estado decretar e fazer executar a intervenção no Município, na forma da Constituição do Estadual. III. Compete privativamente ao Governador do Estado decretar as situações de emergência e estado de calamidade pública. IV. Compete privativamente ao Governador do Estado exercer o comando supremo da Polícia Militar e do Corpo de Bombeiros Militar, promover seus oficiais e nomeá-los para os cargos que lhe são privativos. Assinale a alternativa correta. a) Apenas as afirmativas II e IV estão corretas b) Apenas as afirmativas I, II e IV estão corretas c) Apenas a afirmativa II está correta d) As afirmativas I, II, III e IV estão corretas e) Apenas as afirmativas II e III estão corretas 1948 foi elaborada pela extinta Comissão de Unidas. Ela era uma das etapas para uma futura elaboração de um “tratado internacional de direitos humanos” que acabou não acontecendo por conta da Guerra Fria. Procurou colocar a dignidade da pessoa humana como núcleo de todos os direitos humanos. Assim, sobre seu âmbito de proteção, assinale a alternativa correta. a) Nem todo ser humano tem o direito de ser, em todos os lugares, reconhecido como pessoa perante a lei b) O exílio é permitido em determinadas situações c) Reconhece a possibilidade da norma retroagir para prejudicar o réu d) Todo ser humano acusado de um ato delituoso tem o direito de ser presumido inocente até que a sua culpabilidade tenha sido provada de acordo com a lei, em julgamento público no qual lhe tenha sido asseguradas todas as garantias necessárias à sua defesa e) A vontade do povo será a base da autoridade do governo; esta vontade será expressa em eleições periódicas e legítimas, por sufrágio censitário, por voto secreto ou processo equivalente que assegure a liberdade de voto também chamado de Pacto de San José da Costa Rica, foi assinado em 22 de novembro de 1969 e ratificado pelo Brasil em setembro de 1992. Ela busca consolidar entre os países americanos um regime de liberdade pessoal e justiça pessoal, essenciais, independentemente do país onde a pessoa resida ou tenha nascido. Assim, quanto ao seu âmbito de proteção, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) Não existe nenhuma relação entre o Pacto de San Jose da Costa Rica e a Declaração ( ) Sobre os deveres das pessoas, determina que toda pessoa tem deveres para com a família, a comunidade e a humanidade. ( ) Toda pessoa tem direito a um recurso simples e rápido ou a qualquer outro recurso efetivo, perante os juízes ou tribunais competentes, que a proteja contra atos que violem seus direitos fundamentais reconhecidos pela constituição, pela lei ou pela presente Convenção, mesmo quando tal violação seja cometida por pessoas que estejam atuando no exercício de suas funções oficiais. ( ) Algumas disposições do Pacto de San José da Costa Rica podem excluir outros direitos e garantias que são inerentes ao ser humano ou que decorrem da forma democrática representativa de governo. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V, V, V, V"
+        },
+        {
+          "letter": "B",
+          "text": "V, V, F, F"
+        },
+        {
+          "letter": "C",
+          "text": "V, F, F, V"
+        },
+        {
+          "letter": "D",
+          "text": "F, F, V, V"
+        },
+        {
+          "letter": "E",
+          "text": "F, V, V, F"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q058",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TRAT-01"
+      ],
+      "questionNumber": 58,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O Pacto Internacional dos Direitos Econômicos, Sociais e Culturais é caracterizado por veicular normas ditas programáticas, cuja implementação haveria de ser progressiva, eis que preconizavam posturas dispendiosas aos Estados-partes. Sobre os direitos e compromissos previstos no referido Pacto, assinale a alternativa incorreta.",
+      "sourcePage": 11,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A escolha da escola pelos pais, independentemente das indicações das autoridades públicas é um direito"
+        },
+        {
+          "letter": "B",
+          "text": "Determina o compromisso de todo Estado-parte elaborar um plano de ação para implementação progressiva da educação primária obrigatória e gratuita para todos"
+        },
+        {
+          "letter": "C",
+          "text": "O direito à escolha do trabalho é limitado a depender das necessidades momentâneas de determinados profissionais"
+        },
+        {
+          "letter": "D",
+          "text": "A greve é reconhecida como um direito"
+        },
+        {
+          "letter": "E",
+          "text": "A previdência social é reconhecida como um direito 9"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q059",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TRAT-01"
+      ],
+      "questionNumber": 59,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O Pacto Internacional dos Direitos Civis e Políticos Sobre este, assinale a alternativa correta.",
+      "sourcePage": 12,
+      "objectiveExplanation": "Questão anulada oficialmente após recursos pela banca IBFC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os Estados-partes devem enviar ao Comitê, sempre que solicitados, relatórios sobre as medidas por eles adotadas para concretizar os direitos mencionados no Pacto"
+        },
+        {
+          "letter": "B",
+          "text": "O Comitê é composto por 28 membros"
+        },
+        {
+          "letter": "C",
+          "text": "O quorum para instalação dos trabalhos é de 22 membros"
+        },
+        {
+          "letter": "D",
+          "text": "O Comitê é integrado exclusivamente por americanos eleitos"
+        },
+        {
+          "letter": "E",
+          "text": "Os membros do Comitê serão eleitos para um mandato de 2 anos"
+        }
+      ],
+      "answerKey": {
+        "status": "annulled_award_all",
+        "correctLetter": null,
+        "officialReason": "Questão anulada oficialmente pela banca IBFC (pontuação atribuída a todos)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q060",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 60,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A Declaração de Pequim adotada pela Quarta Conferência Mundial sobre as mulheres, reconheceu as aspirações de todas as mulheres do mundo inteiro e levaram em consideração a diversidade das mulheres, suas funções e circunstâncias. Sobre sua apresentação, assinale a alternativa incorreta.",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reafirma o seu compromisso com o reconhecimento da inalienabilidade, integralidade e indivisibilidade de"
+        },
+        {
+          "letter": "B",
+          "text": "Reafirma o compromisso com o reconhecimento do direto de todas as mulheres de controlar todos os aspectos de sua saúde, em particular sua própria fertilidade, exceto no que tange ao aborto, o qual é expressamente proibido"
+        },
+        {
+          "letter": "C",
+          "text": "Reafirma o compromisso com o impulsionamento do consenso e do progresso alcançados nas anteriores Conferências das Nações Unidas, como sobre as Mulheres, em Nairóbi, sobre as Crianças, em New York e, sobre o Meio Ambiente e o Desenvolvimento, no Rio de Janeiro"
+        },
+        {
+          "letter": "D",
+          "text": "Reafirma o compromisso com a determinação que é indispensável formular, implementar e monitorar, com a plena participação das mulheres, políticas e programas efetivos, eficientes e reforçadores do enfoque de gênero, incluindo políticas de desenvolvimento e programas que em todos os níveis busquem o fortalecimento e o avanço das mulheres"
+        },
+        {
+          "letter": "E",
+          "text": "Reafirma o compromisso com a garantia do êxito da Plataforma de Ação em países cujas economias estejam em transição, o que requer continua cooperação e assistência internacional"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q061",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 61,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O artigo 37, parágrafo 1°, da Constituição Federal de 1988 dispõe o seguinte: “§1º A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.” A expressão destacada tem relação com um princípio da Administração Pública encontrado na Constituição Federal. Assinale a alternativa correta que apresenta esse princípio.",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Princípio da especialidade"
+        },
+        {
+          "letter": "B",
+          "text": "Princípio da tutela"
+        },
+        {
+          "letter": "C",
+          "text": "Princípio da impessoalidade"
+        },
+        {
+          "letter": "D",
+          "text": "Princípio da hierarquia"
+        },
+        {
+          "letter": "E",
+          "text": "Princípio da continuidade do interesse público"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q062",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 62,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "No que se refere aos atributos dos atos administrativos, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) A imperatividade é um atributo do ato administrativo. ( ) A autoexecutoriedade é um atributo pelo qual o ato administrativo pode ser posto em execução pela própria Administração Pública, sem necessidade de intervenção do Poder Judiciário. ( ) Para que um ato administrativo esteja em consonância com a lei e seja presumido legítimo é necessário uma intervenção estatal. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V, V, V"
+        },
+        {
+          "letter": "B",
+          "text": "V, V, F"
+        },
+        {
+          "letter": "C",
+          "text": "V, F, V"
+        },
+        {
+          "letter": "D",
+          "text": "F, F, V"
+        },
+        {
+          "letter": "E",
+          "text": "F, V, F"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q063",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 63,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Acerca dos Poderes da Administração Pública, em especial o Poder de Polícia, analise as afirmativas abaixo. I. A polícia administrativa rege-se pelo Direito Administrativo, incidindo sobre bens, direitos ou atividades. II. Costuma-se apontar como atributos do poder de polícia a discricionariedade, a autoexecutoriedade e a coercibilidade. III. A polícia judiciária rege-se pelo Direito Processual Penal, incidindo sobre pessoas. Assinale a alternativa correta.",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As afirmativas I, II e III estão corretas"
+        },
+        {
+          "letter": "B",
+          "text": "Apenas as afirmativas I e II estão corretas"
+        },
+        {
+          "letter": "C",
+          "text": "Apenas as afirmativas II e III estão corretas"
+        },
+        {
+          "letter": "D",
+          "text": "Apenas a afirmativa I está correta"
+        },
+        {
+          "letter": "E",
+          "text": "Apenas a afirmativa II está correta"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q064",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 64,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Acerca das disposições da Constituição Federal de 1988 sobre a Administração Pública e os servidores públicos, assinale a alternativa incorreta.",
+      "sourcePage": 12,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei"
+        },
+        {
+          "letter": "B",
+          "text": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração"
+        },
+        {
+          "letter": "C",
+          "text": "É garantido ao servidor público civil o direito à livre associação sindical"
+        },
+        {
+          "letter": "D",
+          "text": "A Constituição estipula um teto para a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, mas não para os membros de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, dos detentores de mandato eletivo e dos demais agentes políticos"
+        },
+        {
+          "letter": "E",
+          "text": "A lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão 10"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q065",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 65,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Sobre discricionariedade, vinculação e os elementos do ato administrativo, analise as afirmativas abaixo. I. Discricionariedade é sinônimo de arbitrariedade. II. A discricionariedade é verificada quando a lei deixa certa margem de liberdade de decisão diante do caso concreto, de tal modo que a autoridade poderá optar por uma dentre várias soluções possíveis, todas validas perante o direito. III. O exercício da discricionariedade comumente é verificado nos elementos motivo e objeto do ato administrativo. Assinale a alternativa correta.",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As afirmativas I, II e III estão corretas"
+        },
+        {
+          "letter": "B",
+          "text": "Apenas as afirmativas I e II estão corretas"
+        },
+        {
+          "letter": "C",
+          "text": "Apenas as afirmativas II e III estão corretas"
+        },
+        {
+          "letter": "D",
+          "text": "Apenas a afirmativa I está correta"
+        },
+        {
+          "letter": "E",
+          "text": "Apenas a afirmativa II está correta"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q066",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 66,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A entrada em vigor da nova Lei de Drogas, revogando a anterior, fez com que o crime de porte de drogas para consumo pessoal deixasse de prever a aplicação de pena privativa de liberdade, passando a adotar as seguintes como sanções: advertência sobre os efeitos das drogas; prestação de serviços à comunidade e medida educativa de comparecimento a programa ou curso educativo. Nesse sentido, no que tange à pena aplicável ao autor do citado delito, é correto afirmar que a nova lei de drogas constitui um exemplo de:",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "novatio legis não incriminadora"
+        },
+        {
+          "letter": "B",
+          "text": "abolito criminis"
+        },
+        {
+          "letter": "C",
+          "text": "novatio legis in pejus"
+        },
+        {
+          "letter": "D",
+          "text": "novatio legis in mellius"
+        },
+        {
+          "letter": "E",
+          "text": "lei intermediária"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q067",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 67,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Em face do crime de associação criminosa, assinale a alternativa correta.",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a pena aumenta-se até um terço se houver a participação de criança ou adolescente"
+        },
+        {
+          "letter": "B",
+          "text": "trata-se de crime de concurso eventual de agentes"
+        },
+        {
+          "letter": "C",
+          "text": "configura associação criminosa o ato de constituir, organizar ou manter grupo de pessoas com a finalidade de praticar crimes previstos no Código Penal"
+        },
+        {
+          "letter": "D",
+          "text": "a pena aumenta-se até um terço se a associação é armada"
+        },
+        {
+          "letter": "E",
+          "text": "configura associação criminosa o ato de associarem- se 3 (três) ou mais pessoas, para o fim específico de cometer crimes"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q068",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 68,
+      "questionType": "historico_ibfc",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Assinale a alternativa que preencha corretamente a lacuna. Apresenta-se como causa excludente de ilicitude _____.",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa A. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o exercício regular de direito"
+        },
+        {
+          "letter": "B",
+          "text": "a inimputabilidade"
+        },
+        {
+          "letter": "C",
+          "text": "a coação moral irresistível"
+        },
+        {
+          "letter": "D",
+          "text": "a obediência hierárquica"
+        },
+        {
+          "letter": "E",
+          "text": "o erro sobre a ilicitude do fato"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q069",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 69,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Sobre a definição de crime de importunação sexual, assinale a alternativa correta.",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ter conjunção carnal ou praticar outro ato libidinoso com alguém, mediante fraude ou outro meio que impeça ou dificulte a livre manifestação de vontade da vítima"
+        },
+        {
+          "letter": "B",
+          "text": "constranger alguém, mediante violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso"
+        },
+        {
+          "letter": "C",
+          "text": "praticar contra alguém e sem a sua anuência ato libidinoso com o objetivo de satisfazer a própria lascívia ou a de terceiro"
+        },
+        {
+          "letter": "D",
+          "text": "induzir alguém menor de 14 (catorze) anos a satisfazer a lascívia de outrem"
+        },
+        {
+          "letter": "E",
+          "text": "constranger alguém com o intuito de obter vantagem ou favorecimento sexual, prevalecendo- se o agente da sua condição de superior hierárquico ou ascendência inerentes ao exercício de emprego, cargo ou função"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q070",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 70,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Assinale a alternativa correta. Apresenta-se como conduta própria de contravenção penal o ato de:",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil ou qualquer outro meio fraudulento"
+        },
+        {
+          "letter": "B",
+          "text": "recusar à autoridade, quando por esta, justificadamente solicitados ou exigidos, dados ou indicações concernentes à própria identidade, estado, profissão, domicílio e residência"
+        },
+        {
+          "letter": "C",
+          "text": "adquirir, receber ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime, ou influir para que terceiro, de boa-fé, a adquira, receba ou oculte"
+        },
+        {
+          "letter": "D",
+          "text": "destruir, inutilizar ou deteriorar coisa alheia"
+        },
+        {
+          "letter": "E",
+          "text": "apropriar-se de coisa alheia móvel, de que tem a posse ou a detenção"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q072",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 72,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta corretamente órgão de assessoramento imediato ao Presidente da República nas questões sobre Políticas de",
+      "sourcePage": 13,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ministério da Justiça"
+        },
+        {
+          "letter": "B",
+          "text": "Secretaria Especial de Políticas de Promoção"
+        },
+        {
+          "letter": "C",
+          "text": "Secretaria de políticas públicas"
+        },
+        {
+          "letter": "D",
+          "text": "Advogado-Geral da União"
+        },
+        {
+          "letter": "E",
+          "text": "Secretaria Especial da Defensoria Pública 11"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q073",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 73,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A Lei Federal nº 12.288 / 2010, institui o Estatuto população negra a efetivação da igualdade de oportunidades, a defesa dos direitos étnicos individuais, coletivos e difusos e o combate à discriminação e às demais formas de intolerância étnica. Nos termos da lei, assinale a alternativa que indica corretamente o sentido de desigualdade de gênero e raça.",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça usado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou que adotam autodefinição análoga"
+        },
+        {
+          "letter": "B",
+          "text": "toda situação injustificada de diferenciação de acesso e fruição de bens, serviços e oportunidades, nas esferas pública e privada, em virtude de raça, cor, descendência ou origem nacional ou étnica"
+        },
+        {
+          "letter": "C",
+          "text": "toda distinção, exclusão, restrição ou preferência baseada em raça, cor, descendência ou origem nacional ou étnica que tenha por objeto anular ou restringir o reconhecimento, gozo ou exercício, em liberdades fundamentais nos campos político, econômico, social, cultural ou em qualquer outro campo da vida pública ou privada"
+        },
+        {
+          "letter": "D",
+          "text": "Os programas e medidas especiais adotados pelo Estado e pela iniciativa privada para a correção das desigualdades raciais e para a promoção da igualdade de oportunidades"
+        },
+        {
+          "letter": "E",
+          "text": "Assimetria existente no âmbito da sociedade que acentua a distância social entre mulheres negras e os demais segmentos sociais"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q074",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 74,
+      "questionType": "historico_ibfc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A Convenção Internacional sobre a eliminação de todas as formas de discriminação racial considera todos os homens iguais perante a lei e têm o direito à igual proteção contra qualquer discriminação e contra qualquer incitamento à discriminação. Sobre o papel dos Estados Partes, assinale a alternativa incorreta.",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cada Estado Parte compromete-se a efetuar nenhum ato ou prática de discriminação racial contra pessoas, grupos de pessoas ou instituições e fazer com que todas as autoridades públicas nacionais ou locais, se conformem com esta obrigação"
+        },
+        {
+          "letter": "B",
+          "text": "Cada Estado Parte compromete-se a não encorajar, defender ou apoiar a discriminação racial praticada por uma pessoa ou uma organização qualquer"
+        },
+        {
+          "letter": "C",
+          "text": "Cada Estado Parte só não deverá tomar medidas eficazes a fim de rever as politicas governamentais nacionais e locais e para modificar, ab-rogar ou anular qualquer disposição regulamentar que tenha como objetivo criar a discriminação ou perpetra-la onde já existir"
+        },
+        {
+          "letter": "D",
+          "text": "Cada Estado Parte deverá, por todos os meios apropriados, inclusive se as circunstâncias o exigirem, as medidas legislativas, proibir e por fim, a discriminação racial praticadas por pessoa, por grupo ou das organizações"
+        },
+        {
+          "letter": "E",
+          "text": "Cada Estado Parte compromete-se a favorecer, quando for o caso as organizações e movimentos multi-raciais e outros meios próprios a eliminar as barreiras entre as raças e a desencorajar o que tende a fortalecer a divisão racial"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q075",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 75,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O Código Penal prevê, em seu artigo 140, a injúria racial como crime, considerando a ofensa feita a uma determinada pessoa com referência à sua raça, cor, etnia, religião ou origem. Sobre a injúria racial assinale a alternativa correta.",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tem como bem jurídico a dignidade humana da coletividade"
+        },
+        {
+          "letter": "B",
+          "text": "Trata-se de ação penal pública incondicionada"
+        },
+        {
+          "letter": "C",
+          "text": "É imprescritível"
+        },
+        {
+          "letter": "D",
+          "text": "Cabe fiança"
+        },
+        {
+          "letter": "E",
+          "text": "A pena aplicada é detenção, de um a seis meses, ou multa"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q076",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-ESP-01"
+      ],
+      "questionNumber": 76,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Sobre o que constitui a conduta típica de crime militar de motim, assinale a alternativa correta.",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa B. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "reunirem-se dois militares, com armamento de propriedade militar, praticando violência à coisa pública ou particular em lugar não sujeito à administração militar"
+        },
+        {
+          "letter": "B",
+          "text": "reunirem-se militares desarmados agindo contra a ordem recebida de superior, ou negando-se a cumpri-la"
+        },
+        {
+          "letter": "C",
+          "text": "reunirem-se mais de dois militares ou assemelhados, com material bélico de propriedade militar, praticando violência à pessoa em lugar sujeito à administração militar"
+        },
+        {
+          "letter": "D",
+          "text": "deixar o militar de levar ao conhecimento do superior conspiração de cuja preparação teve notícia, ou, estando presente ao ato criminoso, não usar de todos os meios ao seu alcance para impedí-lo"
+        },
+        {
+          "letter": "E",
+          "text": "reunirem-se militares armados, recusando obediência a superior, quando estejam agindo sem ordem ou praticando violência"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q077",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 77,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "Sobre o que configura conduta típica do crime de recusa de obediência, assinale a alternativa correta.",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "desrespeitar superior diante de outro militar"
+        },
+        {
+          "letter": "B",
+          "text": "despojar-se de uniforme, condecoração militar, insígnia ou distintivo, por menosprezo ou vilipêndio"
+        },
+        {
+          "letter": "C",
+          "text": "recusar obedecer a ordem do superior sobre assunto ou matéria de serviço, ou relativamente a dever imposto em lei, regulamento ou instrução"
+        },
+        {
+          "letter": "D",
+          "text": "promover a reunião de militares, ou nela tomar parte, para discussão de ato de superior ou assunto atinente à disciplina militar"
+        },
+        {
+          "letter": "E",
+          "text": "praticar o militar diante da tropa, ou em lugar sujeito à administração militar, ato que se traduza em ultraje a símbolo nacional"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q078",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 78,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "O ato de “retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra expressa disposição de lei, para satisfazer interesse ou sentimento pessoal” configura o crime militar de:",
+      "sourcePage": 14,
+      "objectiveExplanation": "Gabarito oficial: alternativa E. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "abuso de confiança"
+        },
+        {
+          "letter": "B",
+          "text": "condescendência criminosa"
+        },
+        {
+          "letter": "C",
+          "text": "omissão de dever funcional"
+        },
+        {
+          "letter": "D",
+          "text": "retardamento de ato de ofício"
+        },
+        {
+          "letter": "E",
+          "text": "prevaricação 12"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q079",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-ESP-01"
+      ],
+      "questionNumber": 79,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "No que se refere ao crime de deserção, é correto afirmar que:",
+      "sourcePage": 15,
+      "objectiveExplanation": "Gabarito oficial: alternativa D. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "configura exercício regular de direito o ato de evadir-se o militar do poder da escolta, permanecendo ausente por mais de oito dias"
+        },
+        {
+          "letter": "B",
+          "text": "é isento de pena o oficial que deixa de proceder contra desertor, sabendo, ou devendo saber encontrar-se entre os seus comandados"
+        },
+        {
+          "letter": "C",
+          "text": "constitui conduta lícita o ato de dar asilo a desertor ou facilitar-lhe transporte, conhecendo sua particular situação frente às normas militares"
+        },
+        {
+          "letter": "D",
+          "text": "na deserção especial, a pena é aumentada de um terço, se se tratar de sargento, subtenente ou suboficial, e de metade, se oficial"
+        },
+        {
+          "letter": "E",
+          "text": "se a deserção ocorre em unidade estacionada em fronteira ou país estrangeiro, a pena é agravada de metade"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    },
+    {
+      "externalCode": "PMBA-2020-IBFC-Q080",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 80,
+      "questionType": "historico_ibfc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "A",
+      "status": "published",
+      "stem": "A ofensa à dignidade ou ao decoro são elementares que se fazem presentes expressamente no crime militar de:",
+      "sourcePage": 15,
+      "objectiveExplanation": "Gabarito oficial: alternativa C. Comentário detalhado pendente de enriquecimento pedagógico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "desacato a assemelhado ou funcionário"
+        },
+        {
+          "letter": "B",
+          "text": "ingresso clandestino"
+        },
+        {
+          "letter": "C",
+          "text": "desacato a superior"
+        },
+        {
+          "letter": "D",
+          "text": "desobediência"
+        },
+        {
+          "letter": "E",
+          "text": "desacato a militar"
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gabarito definitivo oficial (IBFC 2020)."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1989 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Direito Penal)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-DPEN-001",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 1,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No tocante aos princípios da legalidade e da anterioridade da lei penal, previstos no art. 1º do Código Penal e no art. 5º, XXXIX, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal, exigindo-se lei em sentido estrito editada antes da conduta praticada.",
+      "deepExplanation": "O princípio da legalidade penal desdobra-se em reserva legal (lei em sentido estrito, excluindo medida provisória para criar crimes ou agravar penas, nos termos do art. 62, § 1º, I, 'b', da CF), anterioridade (lei vigente antes do fato), taxatividade (determinação clara e certa da conduta) e proibição da analogia in malam partem. A analogia só é admitida in bonam partem, isto é, em benefício do réu, jamais para criar tipo incriminador ou agravar sanção.",
+      "legalFoundation": "Art. 1º do Código Penal (Decreto-Lei nº 2.848/1940); art. 5º, XXXIX, e art. 62, § 1º, I, 'b', da Constituição Federal.",
+      "resolutionStrategy": "1) Separe os requisitos da legalidade: lei estrita, escrita, certa e anterior. 2) Elimine alternativas que aceitem analogia prejudicial, costume incriminador ou medida provisória para tipificar condutas. 3) Confirme a correspondência literal com o art. 1º do CP.",
+      "trapAnalysis": "As bancas costumam confundir analogia in bonam partem (admitida) com analogia in malam partem (vedada) e sugerir que medidas provisórias podem criar crimes em situações de urgência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Não há crime sem lei em sentido estrito anterior ao fato que o defina, nem pena sem prévia cominação legal, sendo vedada a analogia in malam partem.",
+          "distractorAnalysis": "Correta. Expressa fielmente os princípios da reserva legal e da anterioridade (art. 1º do CP) e afasta a analogia prejudicial ao agente."
+        },
+        {
+          "letter": "B",
+          "text": "Em casos de relevante urgência na segurança pública, admite-se a edição de medida provisória para criar novo tipo penal incriminador.",
+          "distractorAnalysis": "Errada. O art. 62, § 1º, I, 'b', da CF veda expressamente medida provisória sobre matéria de direito penal."
+        },
+        {
+          "letter": "C",
+          "text": "Os costumes regionais podem criar figuras típicas penais quando a conduta causar grave comoção social e não houver previsão legal.",
+          "distractorAnalysis": "Errada. O costume não pode criar crimes nem cominar penas; apenas pode auxiliar na interpretação de normas penais."
+        },
+        {
+          "letter": "D",
+          "text": "A analogia é vedada no Direito Penal tanto em prejuízo quanto em benefício do acusado, por ofensa absoluta à reserva legal.",
+          "distractorAnalysis": "Errada. Apenas a analogia in malam partem é proibida; admite-se a analogia in bonam partem para favorecer o réu."
+        },
+        {
+          "letter": "E",
+          "text": "A lei penal mais severa pode retroagir excepcionalmente se o fato anterior tiver atingido interesse da Administração Pública.",
+          "distractorAnalysis": "Errada. A irretroatividade da lei penal mais gravosa (lex gravior) é absoluta, não comportando exceção pelo bem jurídico tutelado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Art. 1º do CP e art. 5º, XXXIX, da CF consagram a reserva legal estrita e a anterioridade, vedando analogia incriminadora e medida provisória em matéria penal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-002",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 2,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Caio foi condenado, com trânsito em julgado, pelo crime X e cumpria pena privativa de liberdade. Sobreveio nova lei penal que deixou de considerar aquela conduta como crime (abolitio criminis). Diante do art. 2º do Código Penal, a respeito dos efeitos jurídicos dessa lei nova, é correto afirmar que:",
+      "objectiveExplanation": "A abolitio criminis faz cessar a execução da pena e todos os efeitos penais da sentença condenatória, mas subsistem os efeitos extrapenais (como o dever civil de reparar o dano).",
+      "deepExplanation": "Nos termos do art. 2º, caput, do CP, 'ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória'. A abolitio criminis extingue a punibilidade (art. 107, III, do CP), alcançando inclusive sentenças já transitadas em julgado e apagando reincidência e maus antecedentes. Contudo, permanecem íntegros os efeitos civis (obrigação de indenizar a vítima) e eventuais sanções administrativas.",
+      "legalFoundation": "Art. 2º, caput, e art. 107, III, do Código Penal.",
+      "resolutionStrategy": "1) Identifique o instituto: descriminalização posterior = abolitio criminis. 2) Separe efeitos penais (extintos) de efeitos civis/extrapenais (mantidos). 3) Verifique se há respeito à coisa julgada — não há: a lei benéfica supera até o trânsito em julgado.",
+      "trapAnalysis": "Erro recorrente em provas FCC e IBFC: afirmar que a abolitio criminis apaga 'todos os efeitos, inclusive civis' ou que 'não alcança processos com trânsito em julgado'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a lei nova não pode retroagir para beneficiar Caio, pois há coisa julgada material protegida constitucionalmente.",
+          "distractorAnalysis": "Errada. A lei penal benéfica retroage mesmo após o trânsito em julgado (art. 2º, caput e parágrafo único, do CP)."
+        },
+        {
+          "letter": "B",
+          "text": "cessam a execução da pena e os efeitos penais da condenação, subsistindo, porém, os efeitos civis eventualmente decorrentes do fato.",
+          "distractorAnalysis": "Correta. Reproduz exatamente a consequência jurídica da abolitio criminis prevista no art. 2º, caput, do CP."
+        },
+        {
+          "letter": "C",
+          "text": "cessam apenas a execução da pena principal, mantendo-se a condenação para fins de configuração de reincidência futura.",
+          "distractorAnalysis": "Errada. A reincidência é efeito penal da sentença condenatória e é completamente apagada pela abolitio criminis."
+        },
+        {
+          "letter": "D",
+          "text": "apagam-se todos os efeitos da sentença condenatória, tanto os penais quanto a obrigação civil de indenizar o ofendido.",
+          "distractorAnalysis": "Errada. Os efeitos extrapenais, como o dever civil de reparar o dano causado à vítima, permanecem hígidos."
+        },
+        {
+          "letter": "E",
+          "text": "a extinção da punibilidade depende de concordância do Ministério Público em sede de revisão criminal.",
+          "distractorAnalysis": "Errada. A aplicação da abolitio criminis ocorre de ofício pelo juízo da execução penal (Súmula 611 do STF), sem depender de revisão criminal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Conforme art. 2º, caput, do CP, a abolitio criminis extingue a execução e os efeitos penais da condenação, inclusive após o trânsito em julgado, mantendo os efeitos extrapenais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-003",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 3,
+      "questionType": "jurisprudencia_sumulada",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante o cumprimento da pena de Mévio, condenado definitivamente por delito patrimonial, entrou em vigor lei penal nova que reduziu a pena privativa de liberdade, mas aumentou significativamente o valor da pena de multa. Considerando o Código Penal e a jurisprudência consolidada dos Tribunais Superiores, assinale a alternativa correta.",
+      "objectiveExplanation": "É vedada a combinação de leis penais (lex tertia), devendo ser aplicada integralmente a lei que, no caso concreto, for mais favorável ao condenado, competindo a aplicação ao juízo da execução penal.",
+      "deepExplanation": "A Súmula 501 do STJ estabelece que é cabível a aplicação retroativa da Lei nº 11.343/2006 desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu, sendo vedada a combinação de leis (impossibilidade de criar uma 'terceira lei' — lex tertia — colhendo os trechos benéficos de cada diploma). Além disso, transitada em julgado a sentença condenatória, compete ao juízo da execução aplicar a lei mais benigna, nos termos da Súmula 611 do STF.",
+      "legalFoundation": "Art. 2º, parágrafo único, do CP; Súmula 501 do STJ; Súmula 611 do STF.",
+      "resolutionStrategy": "1) Diante de conflito entre duas leis penais parcialmente benéficas, lembre-se da vedação à lex tertia. 2) Identifique o órgão competente após o trânsito em julgado: juízo da execução penal (Súmula 611/STF). 3) Descarte alternativas que falem em revisão criminal obrigatória ou mescla de preceitos.",
+      "trapAnalysis": "Candidatos costumam cair na ideia de 'máxima proteção ao réu' e marcar que o juiz pode juntar a pena menor de uma lei com a multa menor da outra — prática rechaçada pelo STF e STJ.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O juiz deverá combinar os dispositivos mais favoráveis de ambas as leis, aplicando a menor pena de prisão da lei nova e a menor multa da lei antiga.",
+          "distractorAnalysis": "Errada. Os Tribunais Superiores vedam a combinação de leis penais (lex tertia), por usurpar a função legislativa."
+        },
+        {
+          "letter": "B",
+          "text": "Em razão do trânsito em julgado, somente o Tribunal de Justiça, via revisão criminal, poderá apreciar a lei mais benéfica.",
+          "distractorAnalysis": "Errada. Nos termos da Súmula 611 do STF, compete ao juízo da execução penal aplicar a lei mais benigna após o trânsito em julgado."
+        },
+        {
+          "letter": "C",
+          "text": "É vedada a combinação de leis penais, devendo o juízo da execução aplicar integralmente a lei que, analisada em concreto, mostrar-se mais favorável a Mévio.",
+          "distractorAnalysis": "Correta. Alinha-se ao art. 2º, parágrafo único, do CP, à Súmula 501 do STJ e à Súmula 611 do STF."
+        },
+        {
+          "letter": "D",
+          "text": "Como a lei nova aumentou a pena de multa, ela é automaticamente considerada mais gravosa e fica impedida de retroagir em qualquer hipótese.",
+          "distractorAnalysis": "Errada. Deve-se comparar o resultado concreto integral de cada lei; se a redução da pena privativa tornar a lei nova mais favorável no conjunto, ela retroagirá."
+        },
+        {
+          "letter": "E",
+          "text": "Aplica-se sempre a lei vigente na data do crime quando houver divergência parcial entre dois diplomas penais sucessivos.",
+          "distractorAnalysis": "Errada. A regra da irretroatividade cede lugar à retroatividade benéfica (art. 5º, XL, da CF) quando a lei nova é mais favorável ao réu."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Vedada a combinação de leis penais (Súmula 501/STJ), deve ser aplicada na íntegra a lei mais benéfica ao caso concreto pelo juízo da execução penal (Súmula 611/STF)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-004",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 4,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante grave calamidade pública decretada pelo governo, foi promulgada lei penal excepcional criminalizando o desvio especulativo de suprimentos essenciais. Seis meses depois, cessadas as circunstâncias anormais, a lei deixou de vigorar. Um agente que praticou o fato durante a vigência da lei excepcional ainda poderá ser processado e punido após sua cessação? De acordo com o art. 3º do Código Penal:",
+      "objectiveExplanation": "Sim, pois a lei excepcional e a lei temporária possuem ultratividade gravosa: aplicam-se ao fato praticado durante sua vigência, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram.",
+      "deepExplanation": "O art. 3º do CP consagra a ultratividade das leis excepcionais (vinculadas a uma situação anormal, como guerra, epidemia ou calamidade) e temporárias (com prazo certo de vigência). Se deixassem de punir fatos cometidos durante sua vigência logo após expirarem, perderiam toda a eficácia preventiva (bastaria procrastinar o processo até o fim da vigência). Por isso, o legislador determinou que elas continuam regendo os fatos praticados sob seu império.",
+      "legalFoundation": "Art. 3º do Código Penal.",
+      "resolutionStrategy": "1) Diferencie abolitio criminis (lei comum revogada por outra) de lei excepcional/temporária (autorrevogável). 2) Aplique a regra da ultratividade do art. 3º do CP. 3) Exclua alternativas que invoquem extinção da punibilidade pelo fim da calamidade.",
+      "trapAnalysis": "A pegadinha clássica é aplicar automaticamente o raciocínio da abolitio criminis (art. 2º) às leis temporárias e excepcionais, esquecendo a exceção expressa do art. 3º do CP.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Não, porque o encerramento da calamidade opera como abolitio criminis automática e extingue a punibilidade.",
+          "distractorAnalysis": "Errada. A cessação da lei excepcional não gera abolitio criminis em relação aos fatos praticados durante sua vigência."
+        },
+        {
+          "letter": "B",
+          "text": "Não, salvo se a sentença condenatória já houver transitado em julgado antes do fim da situação de calamidade.",
+          "distractorAnalysis": "Errada. Mesmo sem sentença transitada em julgado, o processo prossegue regularmente com base na lei excepcional vigente à época do fato."
+        },
+        {
+          "letter": "C",
+          "text": "Sim, mas exclusivamente para crimes apenados com reclusão e mediante decretação de estado de defesa.",
+          "distractorAnalysis": "Errada. O art. 3º do CP aplica-se a qualquer crime previsto na lei excepcional ou temporária, independentemente da espécie de pena ou de estado de defesa."
+        },
+        {
+          "letter": "D",
+          "text": "Sim, pois a lei excepcional aplica-se ao fato praticado durante sua vigência, mesmo após cessadas as circunstâncias que a determinaram.",
+          "distractorAnalysis": "Correta. Expressa literalmente a ultratividade prevista no art. 3º do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "Sim, mas apenas se outra lei ordinária posterior prorrogar expressamente a vigência dos tipos penais criados na calamidade.",
+          "distractorAnalysis": "Errada. A ultratividade decorre diretamente do art. 3º do CP, não dependendo de nova lei de prorrogação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Pelo art. 3º do CP, leis excepcionais e temporárias são ultrativas, regendo os fatos praticados durante sua vigência mesmo após cessado o período ou a circunstância anormal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-005",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 5,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na véspera de completar 18 anos de idade, Lucas efetuou disparos de arma de fogo contra um desafeto, em Salvador/BA, com intenção de matar. A vítima foi socorrida, permaneceu internada por dez dias e faleceu quando Lucas já havia completado 18 anos. Segundo o art. 4º do Código Penal, quanto à imputabilidade penal de Lucas:",
+      "objectiveExplanation": "Lucas é penalmente inimputável (responderá por ato infracional análogo a homicídio perante o ECA), pois o CP adota a teoria da atividade para o tempo do crime.",
+      "deepExplanation": "O art. 4º do Código Penal determina: 'Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado'. Trata-se da teoria da atividade. Como Lucas tinha 17 anos no instante dos disparos (momento da ação), era penalmente inimputável segundo o critério biológico (art. 27 do CP e art. 228 da CF), sendo irrelevante que a morte tenha ocorrido quando já possuía 18 anos.",
+      "legalFoundation": "Art. 4º e art. 27 do Código Penal; art. 228 da Constituição Federal.",
+      "resolutionStrategy": "1) Identifique o tema: tempo do crime. 2) Use o mnemônico clássico LUTA (Lugar = Ubiquidade; Tempo = Atividade). 3) Verifique a idade do agente no momento da conduta (17 anos), e não no momento do resultado (18 anos).",
+      "trapAnalysis": "Confundir tempo do crime (teoria da atividade, art. 4º) com lugar do crime (teoria da ubiquidade, art. 6º) ou com a regra da prescrição (teoria do resultado para o termo inicial, art. 111, I).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lucas responderá como maior imputável pelo crime de homicídio consumado, pois o Código Penal adota a teoria do resultado para o tempo do crime.",
+          "distractorAnalysis": "Errada. A teoria do resultado é usada para o início da contagem da prescrição (art. 111, I), não para definir o tempo do crime."
+        },
+        {
+          "letter": "B",
+          "text": "Lucas responderá como maior imputável, pois o Código Penal adota a teoria da ubiquidade tanto para o tempo quanto para o lugar do crime.",
+          "distractorAnalysis": "Errada. A teoria da ubiquidade aplica-se exclusivamente ao lugar do crime (art. 6º do CP), não ao tempo do crime."
+        },
+        {
+          "letter": "C",
+          "text": "Lucas responderá na Justiça Comum, porém com a atenuante obrigatória da menoridade relativa.",
+          "distractorAnalysis": "Errada. Como tinha 17 anos na data da conduta, é absolutamente inimputável perante o Direito Penal, submetendo-se ao Estatuto da Criança e do Adolescente."
+        },
+        {
+          "letter": "D",
+          "text": "Lucas ficará isento de qualquer responsabilização estatal, inclusive socioeducativa, em razão do descompasso entre a conduta e a morte.",
+          "distractorAnalysis": "Errada. A inimputabilidade penal afasta a pena criminal, mas o adolescente responde por ato infracional sujeito às medidas socioeducativas do ECA."
+        },
+        {
+          "letter": "E",
+          "text": "Lucas é penalmente inimputável, pois o Código Penal adota a teoria da atividade, considerando-se praticado o crime no momento da ação ou omissão.",
+          "distractorAnalysis": "Correta. No momento dos disparos, Lucas era menor de 18 anos; pelo art. 4º do CP, é esse o momento determinante do tempo do crime."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Pelo art. 4º do CP (teoria da atividade), o crime se considera praticado no momento da conduta; logo, Lucas era menor de 18 anos e inimputável penalmente."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-006",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 6,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um indivíduo, em território uruguaio, disparou um projétil contra um cidadão que se encontrava em território brasileiro, vindo a vítima a falecer já em solo nacional (crime à distância). Quanto à aplicação da lei penal brasileira e ao lugar do crime, conforme o art. 6º do Código Penal, é correto afirmar que:",
+      "objectiveExplanation": "Aplica-se a lei penal brasileira, pois o CP adota a teoria da ubiquidade (ou mista), considerando praticado o crime no lugar em que ocorreu a ação ou omissão, bem como onde se produziu ou deveria produzir-se o resultado.",
+      "deepExplanation": "O art. 6º do Código Penal prevê a teoria da ubiquidade (ou mista) para o lugar do crime nos chamados crimes à distância (que percorrem o território de mais de um país). Assim, tanto o local da conduta (Uruguai) quanto o local do resultado (Brasil) são considerados lugar do crime, atraindo a jurisdição penal brasileira por força da territorialidade (art. 5º do CP). Não confunda com a competência territorial interna do processo penal (art. 70 do CPP), que adota a teoria do resultado.",
+      "legalFoundation": "Art. 5º e art. 6º do Código Penal.",
+      "resolutionStrategy": "1) Perceba que há conflito entre dois países (crime à distância). 2) Aplique a teoria da ubiquidade (LUTA: Lugar = Ubiquidade). 3) Não confunda com a regra do art. 70 do CPP (teoria do resultado para fixação de foro interno).",
+      "trapAnalysis": "Trocar a teoria da ubiquidade (art. 6º do CP — soberania nacional/crimes à distância) pela teoria da atividade (art. 4º do CP) ou pela teoria do resultado (art. 70 do CPP).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A lei penal brasileira é aplicável, pois o Código Penal adota a teoria da ubiquidade, abrangendo tanto o lugar da ação ou omissão quanto o do resultado.",
+          "distractorAnalysis": "Correta. Expressa fielmente o art. 6º do CP, atraindo a aplicação da lei brasileira quando o resultado ocorre no Brasil."
+        },
+        {
+          "letter": "B",
+          "text": "A lei penal brasileira não se aplica, pois o disparo ocorreu no exterior e o Código Penal adota a teoria da atividade para o lugar do crime.",
+          "distractorAnalysis": "Errada. A teoria da atividade vale para o tempo do crime (art. 4º), não para o lugar do crime (art. 6º)."
+        },
+        {
+          "letter": "C",
+          "text": "Aplica-se a lei brasileira apenas em razão da extraterritorialidade condicionada, desde que haja requisição do Ministro da Justiça.",
+          "distractorAnalysis": "Errada. Como o resultado ocorreu em território nacional, a incidência da lei brasileira decorre da própria territorialidade (arts. 5º e 6º), não de extraterritorialidade."
+        },
+        {
+          "letter": "D",
+          "text": "O Brasil somente terá jurisdição se o Uruguai renunciar formalmente ao julgamento, pois prevalece o local da execução.",
+          "distractorAnalysis": "Errada. A teoria da ubiquidade confere jurisdição originária ao Brasil independentemente de renúncia estrangeira."
+        },
+        {
+          "letter": "E",
+          "text": "Por se tratar de crime à distância, prevalece exclusivamente o lugar em que o resultado deveria produzir-se, conforme a teoria estrita do resultado.",
+          "distractorAnalysis": "Errada. O art. 6º do CP adota a teoria mista ou da ubiquidade, e não a teoria estrita do resultado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Pelo art. 6º do CP (teoria da ubiquidade), é lugar do crime tanto o da conduta quanto o do resultado, aplicando-se a lei penal brasileira ao crime à distância."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-007",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 7,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em relação à territorialidade e ao conceito de território nacional por extensão previsto no art. 5º, §§ 1º e 2º, do Código Penal, imagine que um crime de lesão corporal tenha sido praticado a bordo de uma embarcação privada de bandeira brasileira enquanto navegava em alto-mar. Nessa hipótese, aplica-se a lei penal:",
+      "objectiveExplanation": "Brasileira, pois as embarcações e aeronaves brasileiras de propriedade privada que se achem em alto-mar ou no espaço aéreo correspondente são consideradas extensão do território nacional.",
+      "deepExplanation": "Pelo art. 5º, § 1º, do CP, consideram-se extensão do território nacional: (a) as embarcações e aeronaves brasileiras de natureza pública ou a serviço do governo brasileiro onde quer que se encontrem; e (b) as aeronaves e embarcações brasileiras mercantes ou de propriedade privada que se achem, respectivamente, no espaço aéreo correspondente ou em alto-mar. Por outro lado, segundo o § 2º, aplica-se a lei brasileira aos crimes praticados a bordo de aeronaves ou embarcações estrangeiras de propriedade privada, achando-se aquelas em pouso no território nacional ou em voo no espaço aéreo correspondente, e estas em porto ou mar territorial do Brasil.",
+      "legalFoundation": "Art. 5º, caput, §§ 1º e 2º, do Código Penal.",
+      "resolutionStrategy": "1) Classifique a embarcação: pública (território onde quer que esteja) x privada (território em alto-mar). 2) Verifique o local: alto-mar (águas internacionais, sem soberania estrangeira). 3) Conclua pela incidência da lei brasileira pela territorialidade por extensão.",
+      "trapAnalysis": "Misturar a regra da embarcação pública (vale em qualquer lugar, mesmo em porto estrangeiro) com a privada (só é extensão em alto-mar; se estiver em porto estrangeiro, vira extraterritorialidade — art. 7º, II, 'c').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Do país cuja bandeira estiver mais próxima do local do fato, já que alto-mar é área neutra sem lei penal.",
+          "distractorAnalysis": "Errada. Em alto-mar aplica-se a lei do pavilhão (bandeira da embarcação), considerando-se o navio privado brasileiro extensão do território nacional."
+        },
+        {
+          "letter": "B",
+          "text": "Brasileira, porque embarcação brasileira de propriedade privada em alto-mar é considerada extensão do território nacional.",
+          "distractorAnalysis": "Correta. Corresponde literalmente ao disposto no art. 5º, § 1º, parte final, do Código Penal."
+        },
+        {
+          "letter": "C",
+          "text": "Estrangeira, pois apenas embarcações públicas brasileiras são consideradas território por extensão em alto-mar.",
+          "distractorAnalysis": "Errada. Tanto as públicas (em qualquer lugar) quanto as privadas (em alto-mar) integram o território nacional por extensão."
+        },
+        {
+          "letter": "D",
+          "text": "Brasileira, mas somente por força de extraterritorialidade condicionada ao ingresso do agente no território nacional.",
+          "distractorAnalysis": "Errada. Como o navio em alto-mar é território nacional por extensão, a hipótese é de territorialidade, dispensando as condições do art. 7º, § 2º."
+        },
+        {
+          "letter": "E",
+          "text": "Brasileira, exceto se o autor e a vítima forem estrangeiros, hipótese em que incide automaticamente a lei do país da vítima.",
+          "distractorAnalysis": "Errada. Na territorialidade não importa a nacionalidade do agente ou da vítima, ressalvadas convenções e tratados internacionais (art. 5º, caput)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Embarcação brasileira de propriedade privada em alto-mar integra o território nacional por extensão (art. 5º, § 1º, do CP), atraindo a territorialidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-008",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 8,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 155,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 7º do Código Penal disciplina a extraterritorialidade da lei penal brasileira, dividindo-a em incondicionada e condicionada. Assinale a alternativa que apresenta uma hipótese de extraterritorialidade incondicionada, na qual o agente é punido segundo a lei brasileira ainda que absolvido ou condenado no estrangeiro.",
+      "objectiveExplanation": "Crime contra a vida ou a liberdade do Presidente da República, além dos crimes contra o patrimônio ou a fé pública da União e de genocídio (quando o agente for brasileiro ou domiciliado no Brasil).",
+      "deepExplanation": "São hipóteses de extraterritorialidade incondicionada (art. 7º, I, do CP): a) contra a vida ou a liberdade do Presidente da República; b) contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público; c) contra a administração pública, por quem está a seu serviço; d) de genocídio, quando o agente for brasileiro ou domiciliado no Brasil. Nessas hipóteses, conforme o § 1º, o agente é punido segundo a lei brasileira ainda que absolvido ou condenado no estrangeiro (atenuando-se a pena cumprida fora, nos termos do art. 8º).",
+      "legalFoundation": "Art. 7º, I, § 1º, e art. 8º do Código Penal.",
+      "resolutionStrategy": "1) Separe as hipóteses do inciso I (incondicionada: Presidente, patrimônio/fé pública de entes públicos, administração pública por servidor, genocídio) das do inciso II (condicionada: tratados, brasileiro, embarcações/aeronaves privadas em território estrangeiro). 2) Confirme que o crime contra a vida do Presidente dispensa qualquer condição.",
+      "trapAnalysis": "As bancas adoram colocar 'crime praticado por brasileiro no exterior' ou 'crime que, por tratado, o Brasil se obrigou a reprimir' como se fossem incondicionadas — ambas são condicionadas (art. 7º, II).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Qualquer crime praticado por cidadão brasileiro durante viagem de turismo no exterior.",
+          "distractorAnalysis": "Errada. Trata-se de extraterritorialidade condicionada (art. 7º, II, 'b', do CP), sujeita aos requisitos do § 2º."
+        },
+        {
+          "letter": "B",
+          "text": "Crime que, por tratado ou convenção internacional, o Brasil se obrigou a reprimir.",
+          "distractorAnalysis": "Errada. É hipótese de extraterritorialidade condicionada (art. 7º, II, 'a', do CP)."
+        },
+        {
+          "letter": "C",
+          "text": "Crime contra a vida ou a liberdade do Presidente da República.",
+          "distractorAnalysis": "Correta. É hipótese expressa de extraterritorialidade incondicionada (art. 7º, I, 'a', do CP), aplicando-se a lei brasileira mesmo que absolvido ou condenado no exterior (§ 1º)."
+        },
+        {
+          "letter": "D",
+          "text": "Crime praticado em aeronave brasileira de propriedade privada em território estrangeiro, quando ali não for julgado.",
+          "distractorAnalysis": "Errada. Configura extraterritorialidade condicionada (art. 7º, II, 'c', do CP)."
+        },
+        {
+          "letter": "E",
+          "text": "Crime cometido por estrangeiro contra brasileiro fora do Brasil, mediante requisição do Ministro da Justiça.",
+          "distractorAnalysis": "Errada. Trata-se de extraterritorialidade hipercondicionada (art. 7º, § 3º, do CP), que exige ainda as condições do § 2º."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 7º, I, 'a', do CP prevê o crime contra a vida ou liberdade do Presidente da República como hipótese de extraterritorialidade incondicionada."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-009",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 9,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um policial militar efetua a prisão em flagrante de um indivíduo às 23h40 de uma sexta-feira, dia 10 de abril, dando início ao cômputo de um prazo de natureza estritamente penal (como o cumprimento da pena ou o prazo decadencial). De acordo com o art. 10 do Código Penal, como se conta o prazo penal?",
+      "objectiveExplanation": "O dia do começo inclui-se no cômputo do prazo, e os dias, os meses e os anos contam-se pelo calendário comum.",
+      "deepExplanation": "Diferentemente do prazo processual penal (art. 798, § 1º, do CPP, que exclui o dia do começo e inclui o do vencimento, prorrogando se cair em feriado ou fim de semana), o prazo penal (art. 10 do CP) é mais favorável ao réu quanto ao início: inclui o dia do começo no cômputo (mesmo que falte poucos minutos para acabar o dia) e é improrrogável. Contam-se os dias, meses e anos pelo calendário comum (desprezando-se as frações de dia, conforme art. 11).",
+      "legalFoundation": "Art. 10 e art. 11 do Código Penal.",
+      "resolutionStrategy": "1) Verifique a natureza do prazo: penal (direito material: pena, decadência, prescrição) x processual (defesa, recurso). 2) Aplique o art. 10 do CP: inclui o dia do começo e não prorroga.",
+      "trapAnalysis": "A banca coloca a prisão às 23h40 justamente para tentar levar o candidato a achar que 'o dia já acabou' e começar no dia seguinte — pegadinha clássica de prazo penal!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Exclui-se o dia do começo e inclui-se o dia do vencimento, prorrogando-se para o próximo dia útil.",
+          "distractorAnalysis": "Errada. Essa é a regra dos prazos processuais penais (art. 798, § 1º, do CPP), e não dos prazos penais."
+        },
+        {
+          "letter": "B",
+          "text": "Quando o ato ocorrer após as 18 horas, o prazo penal somente começa a correr no primeiro dia útil subsequente.",
+          "distractorAnalysis": "Errada. Não há exceção horária no art. 10 do CP; mesmo faltando poucos minutos para a meia-noite, o dia conta-se integralmente."
+        },
+        {
+          "letter": "C",
+          "text": "O prazo penal conta-se por dias úteis, excluindo-se sábados, domingos e feriados nacionais.",
+          "distractorAnalysis": "Errada. O prazo penal conta-se em dias corridos, pelo calendário comum, sendo fatal e improrrogável."
+        },
+        {
+          "letter": "D",
+          "text": "O dia do começo inclui-se no cômputo do prazo, contando-se os dias, meses e anos pelo calendário comum.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o comando do art. 10 do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "Inclui-se o dia do começo, mas os prazos mensais são sempre fixados em trinta dias exatos, independentemente do mês.",
+          "distractorAnalysis": "Errada. Os meses e anos são contados pelo calendário comum (mês de 28, 29, 30 ou 31 dias), e não fixamente em 30 dias."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Nos termos do art. 10 do CP, no prazo penal inclui-se o dia do começo, contando-se os dias, meses e anos pelo calendário comum."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-010",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 10,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma discussão em via pública, Tales esfaqueia Bruno no abdômen com intenção de matar. Socorrido por uma ambulância, Bruno sofre parada fatal no trajeto porque o veículo foi atingido frontalmente por um caminhão em alta velocidade conduzido por terceiro embriagado, vindo Bruno a morrer em razão exclusiva do traumatismo craniano causado pela colisão. Conforme o art. 13, § 1º, do Código Penal, Tales responderá por:",
+      "objectiveExplanation": "Tentativa de homicídio, pois a colisão da ambulância configura causa relativamente independente superveniente que, por si só, produziu o resultado morte.",
+      "deepExplanation": "O Código Penal adota, como regra, a teoria da equivalência dos antecedentes (conditio sine qua non), prevista no art. 13, caput. Contudo, o § 1º traz exceção adotando a teoria da causalidade adequada para as causas relativamente independentes supervenientes que, por si sós, produzem o resultado: elas rompem o nexo causal em relação ao evento morte. Assim, o agente responde apenas pelos atos já praticados (tentativa de homicídio, já que atuou com animus necandi). Diferente seria se Bruno morresse de infecção hospitalar decorrente da facada (desdobramento natural), caso em que Tales responderia por homicídio consumado.",
+      "legalFoundation": "Art. 13, caput e § 1º, e art. 14, II, do Código Penal.",
+      "resolutionStrategy": "1) Analise se a causa nova decorre do desdobramento físico normal da primeira lesão (infecção = não rompe nexo) ou de linha causal autônoma (colisão de ambulância = rompe nexo). 2) Aplicando o art. 13, § 1º, exclua o resultado morte. 3) Identifique o dolo inicial (matar) -> tentativa de homicídio.",
+      "trapAnalysis": "Dizer que Tales responde por homicídio consumado (usando apenas a eliminação hipotética sem aplicar o § 1º) ou por lesão corporal seguida de morte (esquecendo o dolo de matar).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Homicídio consumado, pois sem a facada Bruno não estaria na ambulância, aplicando-se estritamente a teoria da equivalência dos antecedentes.",
+          "distractorAnalysis": "Errada. Ignora a exceção do art. 13, § 1º, do CP para causa relativamente independente superveniente que por si só produz o resultado."
+        },
+        {
+          "letter": "B",
+          "text": "Lesão corporal seguida de morte, já que houve concausa superveniente imprevisível.",
+          "distractorAnalysis": "Errada. Tales agiu com dolo de matar (animus necandi), o que afasta a lesão corporal seguida de morte (crime preterdoloso)."
+        },
+        {
+          "letter": "C",
+          "text": "Nenhum crime, pois a colisão do caminhão apagou retroativamente a tipicidade da conduta de esfaquear.",
+          "distractorAnalysis": "Errada. Os atos anteriores à causa superveniente continuam sendo imputados ao agente (art. 13, § 1º, parte final)."
+        },
+        {
+          "letter": "D",
+          "text": "Homicídio culposo em concurso formal com o motorista embriagado.",
+          "distractorAnalysis": "Errada. Tales agiu dolosamente e não concorreu culposamente para o acidente causado pelo motorista terceiro."
+        },
+        {
+          "letter": "E",
+          "text": "Tentativa de homicídio, pois a superveniência de causa relativamente independente exclui a imputação do resultado morte quando, por si só, o produziu.",
+          "distractorAnalysis": "Correta. Aplicação exata do art. 13, § 1º, do CP: imputam-se a Tales apenas os atos anteriores (tentativa de homicídio)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Pelo art. 13, § 1º, do CP, a causa relativamente independente superveniente que por si só produz o resultado (colisão) rompe o nexo causal; Tales responde por tentativa de homicídio."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-011",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 11,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Soldado PM Silva, em pleno serviço de patrulhamento ostensivo e podendo agir sem risco pessoal, presenciou um cidadão desarmado agredir violentamente um idoso na calçada, podendo facilmente impedir as lesões graves. Contudo, por preguiça e desdém, permaneceu dentro da viatura observando tudo até que o idoso sofresse fratura exposta. Segundo o art. 13, § 2º, do Código Penal, a conduta do policial configura:",
+      "objectiveExplanation": "Crime comissivo por omissão (omissivo impróprio), respondendo o policial pelo resultado lesão corporal grave, pois tinha o dever legal de agir para evitar o resultado.",
+      "deepExplanation": "Nos termos do art. 13, § 2º, 'a', do CP, a omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado, especialmente quem tem por lei obrigação de cuidado, proteção ou vigilância (posição de garantidor). O policial militar em serviço possui dever legal de garantir a segurança e impedir agressões. Omitindo-se dolosamente podendo agir, responde pelo próprio resultado (crime omissivo impróprio ou comissivo por omissão), e não mera omissão de socorro.",
+      "legalFoundation": "Art. 13, § 2º, 'a', do Código Penal.",
+      "resolutionStrategy": "1) Verifique se o agente é garantidor (dever legal, assunção de responsabilidade ou criação anterior do risco). 2) Confirme que podia agir sem risco pessoal e omitiu-se. 3) Enquadre como omissivo impróprio (responde pelo resultado).",
+      "trapAnalysis": "Trocar omissão imprópria (art. 13, § 2º — garantidor responde pelo resultado) por omissão de socorro própria (art. 135 do CP — aplicável a quem não tem dever jurídico de garantidor).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Crime omissivo impróprio (comissivo por omissão), respondendo pelo resultado lesivo em razão de seu dever legal de agir como garantidor.",
+          "distractorAnalysis": "Correta. O policial em serviço tem obrigação legal de proteção e vigilância (art. 13, § 2º, 'a', do CP), e podendo agir responde pelo resultado."
+        },
+        {
+          "letter": "B",
+          "text": "Simples crime de omissão de socorro (art. 135 do CP), pois o policial não praticou ato físico direto contra o idoso.",
+          "distractorAnalysis": "Errada. O art. 135 é crime omissivo próprio destinado a qualquer pessoa sem posição de garantidor; quem é garantidor responde pelo resultado."
+        },
+        {
+          "letter": "C",
+          "text": "Fato atípico penalmente, sujeito apenas a sanção disciplinar administrativa prevista no Estatuto da PMBA.",
+          "distractorAnalysis": "Errada. A violação dolosa do dever de garantidor possui relevância penal expressa no art. 13, § 2º, do CP."
+        },
+        {
+          "letter": "D",
+          "text": "Crime culposo por negligência, porque o policial permaneceu inerte em vez de acionar o rádio.",
+          "distractorAnalysis": "Errada. Quando o garantidor assiste dolosamente à agressão querendo ou aceitando o resultado, há omissão imprópria dolosa."
+        },
+        {
+          "letter": "E",
+          "text": "Prevaricação imprópria cumulada com omissão de socorro, pois o policial não tem dever de evitar crimes em via pública.",
+          "distractorAnalysis": "Errada. A preservação da ordem pública e integridade das pessoas é missão constitucional e dever legal da Polícia Militar (art. 144, § 5º, CF)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O policial militar em serviço ocupa posição de garantidor por dever legal (art. 13, § 2º, 'a', do CP), respondendo pelo resultado na modalidade omissiva imprópria."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-012",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 12,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A distinção entre dolo eventual e culpa consciente é tema recorrente em provas policiais. Em uma perseguição noturna, um motorista em fuga prevê a possibilidade de atropelar pedestres ao atravessar uma avenida movimentada em altíssima velocidade na contramão e, mentalmente, diz para si mesmo: 'não quero atropelar ninguém, mas se acontecer, que se dane, preciso escapar'. Ocorrendo a morte de um pedestre, o condutor agiu com:",
+      "objectiveExplanation": "Dolo eventual, pois previu o resultado lesivo e assumiu o risco de produzi-lo, mostrando-se indiferente à sua ocorrência.",
+      "deepExplanation": "Tanto no dolo eventual quanto na culpa consciente o agente prevê o resultado. A diferença reside no elemento volitivo/anímico: no dolo eventual (art. 18, I, parte final, do CP), o agente prevê o resultado e assume o risco de produzi-lo, adotando postura de indiferença ('não me importo se ocorrer'). Na culpa consciente, o agente prevê o resultado, mas acredita sinceramente que sua habilidade ou circunstâncias impedirão que ele aconteça, não aceitando sua produção.",
+      "legalFoundation": "Art. 18, I e II, do Código Penal.",
+      "resolutionStrategy": "1) Identifique se há previsão do resultado (elimina culpa inconsciente). 2) Teste a postura psicológica: 'se acontecer, tudo bem/foda-se' = dolo eventual; 'sou bom e não vai acontecer' = culpa consciente.",
+      "trapAnalysis": "A banca às vezes insere 'ele não queria diretamente a morte' para tentar induzir o candidato a marcar 'culpa consciente'; lembre-se de que no dolo eventual o agente também não quer diretamente o resultado, mas o aceita/assume o risco.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Culpa consciente, pois ele não desejava diretamente a morte do pedestre.",
+          "distractorAnalysis": "Errada. Na culpa consciente o agente repudia o resultado e confia sinceramente em evitá-lo; aqui houve indiferença explícita."
+        },
+        {
+          "letter": "B",
+          "text": "Dolo eventual, pois, prevendo o resultado, assumiu o risco de produzi-lo e manteve postura de indiferença quanto à vida alheia.",
+          "distractorAnalysis": "Correta. Expressa precisamente a definição legal do art. 18, I, parte final, do CP ('assumiu o risco de produzi-lo')."
+        },
+        {
+          "letter": "C",
+          "text": "Dolo direto de primeiro grau, pois a fuga na contramão revela intenção exclusiva de matar.",
+          "distractorAnalysis": "Errada. No dolo direto de primeiro grau o resultado é o fim perseguido diretamente pelo agente, o que não ocorre aqui."
+        },
+        {
+          "letter": "D",
+          "text": "Culpa inconsciente, pois a pressa da fuga impediu a reflexão adequada sobre o perigo.",
+          "distractorAnalysis": "Errada. Na culpa inconsciente não há previsão do resultado; no caso, o agente expressamente previu o risco de atropelamento."
+        },
+        {
+          "letter": "E",
+          "text": "Crime preterdoloso, pois houve dolo na fuga e culpa exclusiva na morte.",
+          "distractorAnalysis": "Errada. A fuga em si não é o tipo penal doloso antecedente agravado pelo resultado morte descrito no enunciado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Previsto o resultado e assumido o risco com indiferença ('se acontecer, que se dane'), configura-se dolo eventual nos termos do art. 18, I, parte final, do CP."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-013",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 13,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do crime culposo e da chamada excepcionalidade do tipo culposo, nos termos do art. 18, inciso II e parágrafo único, do Código Penal, assinale a alternativa correta.",
+      "objectiveExplanation": "Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.",
+      "deepExplanation": "O art. 18, parágrafo único, do CP consagra o princípio da excepcionalidade do crime culposo: a regra é a punição somente a título de dolo; a modalidade culposa (por imprudência, negligência ou imperícia) só é punível quando houver previsão legal expressa no tipo penal. Por exemplo, existe dano doloso (art. 163), mas não existe dano culposo no Código Penal.",
+      "legalFoundation": "Art. 18, II e parágrafo único, do Código Penal.",
+      "resolutionStrategy": "1) Lembre-se: todo crime é doloso por padrão; culpa é exceção expressa. 2) Identifique corretamente as três modalidades de culpa: imprudência (fazer), negligência (deixar de fazer) e imperícia (falta de técnica profissional).",
+      "trapAnalysis": "Trocar os conceitos de imprudência, negligência e imperícia ou afirmar que, no silêncio da lei, o juiz pode punir a modalidade culposa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O dano culposo é punido no Código Penal sempre que atingir bem público de alto valor econômico.",
+          "distractorAnalysis": "Errada. Não existe previsão de dano culposo no Código Penal, vigorando a excepcionalidade da culpa."
+        },
+        {
+          "letter": "B",
+          "text": "A imperícia caracteriza-se pela omissão de um cuidado objetivo devido por qualquer cidadão comum em sua residência.",
+          "distractorAnalysis": "Errada. A omissão de cuidado comum é negligência; a imperícia refere-se à falta de aptidão técnica no exercício de profissão, arte ou ofício."
+        },
+        {
+          "letter": "C",
+          "text": "Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.",
+          "distractorAnalysis": "Correta. Transcreve literalmente a regra de excepcionalidade do crime culposo (art. 18, parágrafo único, do CP)."
+        },
+        {
+          "letter": "D",
+          "text": "No silêncio do tipo penal quanto ao elemento subjetivo, presume-se a admissão tanto do dolo quanto da culpa.",
+          "distractorAnalysis": "Errada. No silêncio do legislador, admite-se exclusivamente a forma dolosa."
+        },
+        {
+          "letter": "E",
+          "text": "A imprudência e a negligência são sinônimos que designam exclusivamente condutas omissivas.",
+          "distractorAnalysis": "Errada. A imprudência é um agir precipitado/arriscado (ação positiva), enquanto a negligência é uma falta de cuidado por omissão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 18, parágrafo único, do CP determina que a punição a título culposo depende de previsão legal expressa."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-014",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 14,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma briga de bar, Marcos desfere um forte soco no rosto de Paulo apenas com a intenção de lesioná-lo (sem querer nem assumir o risco de matar). Contudo, em razão do impacto, Paulo cai, bate a cabeça na quina do balcão e morre. De acordo com o art. 19 e o art. 129, § 3º, do Código Penal, trata-se de crime:",
+      "objectiveExplanation": "Preterdoloso (dolo no antecedente e culpa no consequente), exigindo-se que o resultado morte fosse ao menos previsível (culpa) para ser imputado ao agente.",
+      "deepExplanation": "O crime preterdoloso (ou preterintencional) é espécie de crime agravado pelo resultado em que há dolo na conduta antecedente (lesão corporal) e culpa no resultado consequente (morte). Segundo o art. 19 do CP, 'pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente', vedando a responsabilidade penal objetiva.",
+      "legalFoundation": "Art. 19 e art. 129, § 3º, do Código Penal.",
+      "resolutionStrategy": "1) Separe o dolo da conduta inicial (soco = animus laedendi) do resultado final indesejado (morte). 2) Confirme que o resultado agravador exige no mínimo culpa (previsibilidade), segundo o art. 19 do CP. 3) Classifique como preterdoloso (dolo + culpa).",
+      "trapAnalysis": "Afirmar que Marcos responde pela morte mesmo que esta fosse totalmente imprevisível (responsabilidade objetiva, banida pelo art. 19 do CP) ou classificar como tentativa de homicídio.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Culposo simples, porque a ausência de intenção de matar transforma toda a conduta em homicídio culposo.",
+          "distractorAnalysis": "Errada. A conduta inicial (lesão) foi dolosa; há dolo no antecedente e culpa no consequente, configurando lesão corporal seguida de morte."
+        },
+        {
+          "letter": "B",
+          "text": "Complexo, no qual o resultado morte é imputado objetivamente ao agente, mesmo que completamente imprevisível.",
+          "distractorAnalysis": "Errada. O art. 19 do CP veda expressamente a responsabilidade penal objetiva, exigindo ao menos culpa quanto ao resultado agravador."
+        },
+        {
+          "letter": "C",
+          "text": "Qualificado pelo resultado doloso, respondendo Marcos por homicídio qualificado por motivo fútil.",
+          "distractorAnalysis": "Errada. Não houve animus necandi (dolo de matar), requisito indispensável para o homicídio doloso."
+        },
+        {
+          "letter": "D",
+          "text": "Preterdoloso, havendo dolo na lesão corporal e culpa no resultado morte, que só é imputado se houver ao menos previsibilidade.",
+          "distractorAnalysis": "Correta. Define corretamente o crime preterdoloso (art. 129, § 3º) e a exigência subjetiva do art. 19 do CP."
+        },
+        {
+          "letter": "E",
+          "text": "Continuado, em que a pena da lesão corporal é somada à pena do homicídio doloso.",
+          "distractorAnalysis": "Errada. Trata-se de crime único (preterdoloso), não de concurso ou continuidade delitiva entre dois crimes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Na lesão corporal seguida de morte (art. 129, § 3º, CP) há dolo na lesão e culpa na morte, exigindo-se ao menos culpa no resultado agravador (art. 19, CP)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-015",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 15,
+      "questionType": "distincao_conceitual",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A tentativa (art. 14, II, do CP) ocorre quando, iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente. Entre as infrações penais listadas abaixo, todas NÃO admitem a modalidade tentada, EXCETO:",
+      "objectiveExplanation": "Crime de roubo simples (art. 157, caput, do CP), pois é crime material e plurissubsistente que permite o fracionamento do iter criminis.",
+      "deepExplanation": "Não admitem tentativa: (a) crimes culposos (não há vontade de consumar); (b) crimes preterdolosos (o resultado mais grave não é querido); (c) crimes omissivos próprios (basta omitir-se — ou faz ou não faz); (d) crimes unissubsistentes (praticados em um único ato, ex.: injúria verbal); (e) crimes habituais (exigem reiteração); e (f) contravenções penais (art. 4º da LCP: não é punível a tentativa). Já o roubo simples é crime material, doloso e plurissubsistente, admitindo perfeitamente a tentativa quando, após violência ou ameaça, o agente não obtém a posse da res por circunstâncias alheias à sua vontade.",
+      "legalFoundation": "Art. 14, II, do Código Penal; art. 4º do Decreto-Lei nº 3.688/1941 (LCP).",
+      "resolutionStrategy": "1) Como o comando pede EXCETO, procure o único crime que ADMITE tentativa. 2) Elimine culposos, preterdolosos, omissivos próprios e contravenções. 3) Identifique o crime material plurissubsistente doloso (roubo).",
+      "trapAnalysis": "Desatenção ao comando 'EXCETO' e dúvida sobre omissão própria (não admite tentativa) x omissão imprópria (admite tentativa).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Crimes culposos em geral.",
+          "distractorAnalysis": "Errada (não admite tentativa). Não existe tentativa de crime culposo porque o resultado não é desejado pelo agente."
+        },
+        {
+          "letter": "B",
+          "text": "Contravenções penais.",
+          "distractorAnalysis": "Errada (não admite tentativa). O art. 4º da Lei das Contravenções Penais estabelece expressamente que não é punível a tentativa."
+        },
+        {
+          "letter": "C",
+          "text": "Crimes omissivos próprios, como a omissão de socorro.",
+          "distractorAnalysis": "Errada (não admite tentativa). Por se consumarem com a simples inércia no instante em que o agente devia agir, não permitem fracionamento executório."
+        },
+        {
+          "letter": "D",
+          "text": "Crimes preterdolosos, como a lesão corporal seguida de morte.",
+          "distractorAnalysis": "Errada (não admite tentativa). O resultado agravador é culposo, tornando incompatível a figura da tentativa."
+        },
+        {
+          "letter": "E",
+          "text": "Crime de roubo simples.",
+          "distractorAnalysis": "Correta (é a exceção, pois ADMITE tentativa). O roubo é crime doloso plurissubsistente e permite interrupção por circunstâncias alheias durante a execução."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Culposos, preterdolosos, omissivos próprios e contravenções não admitem tentativa; o roubo simples admite (art. 14, II, do CP)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-016",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 16,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Armado com revólver, Renato invadiu uma residência à noite com o intuito de subtrair objetos e, ao se deparar com o morador, efetuou um disparo que atingiu sua perna. Embora ainda restassem cinco munições intactas e Renato pudesse facilmente prosseguir para matar a vítima e garantir a fuga, resolveu parar após ouvir o choro da filha pequena do morador e deixou o local sem nada subtrair. Conforme o art. 15 do Código Penal, trata-se de:",
+      "objectiveExplanation": "Desistência voluntária, respondendo Renato apenas pelos atos já praticados (lesão corporal e violação de domicílio, conforme o caso), e não por tentativa de homicídio ou latrocínio.",
+      "deepExplanation": "Na desistência voluntária (art. 15, primeira parte, do CP), o agente desiste de prosseguir na execução podendo continuar (fórmula de Frank: 'posso prosseguir, mas não quero'). No arrependimento eficaz (art. 15, segunda parte), já esgotados os atos executórios, o agente atua para impedir a consumação (ex.: aplica antídoto após envenenar). Em ambos os institutos — chamados de 'ponte de ouro' — exige-se voluntariedade (decisão livre, sem coação externa), mas NÃO espontaneidade (pode decorrer de apelo ou choro de terceiro). Consequência: responde somente pelos atos já praticados.",
+      "legalFoundation": "Art. 15 do Código Penal.",
+      "resolutionStrategy": "1) Aplique a fórmula de Frank: se 'posso prosseguir, mas não quero', é desistência voluntária (art. 15); se 'quero prosseguir, mas não posso', é tentativa (art. 14, II). 2) Confirme que voluntariedade não exige espontaneidade.",
+      "trapAnalysis": "Bancas adoram dizer que o apelo de terceiro ou o choro de uma criança afastaria a desistência voluntária por 'falta de espontaneidade' — falso! A lei exige apenas voluntariedade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Desistência voluntária, respondendo Renato apenas pelos atos já praticados, pois a voluntariedade não exige espontaneidade.",
+          "distractorAnalysis": "Correta. Renato tinha cinco munições e podia continuar; interrompendo voluntariamente a execução, incide o art. 15 do CP."
+        },
+        {
+          "letter": "B",
+          "text": "Tentativa de homicídio, porque a interrupção foi motivada pelo choro da criança, o que afasta a espontaneidade.",
+          "distractorAnalysis": "Errada. O art. 15 exige apenas voluntariedade (ausência de coação ou impedimento externo), sendo dispensável a espontaneidade."
+        },
+        {
+          "letter": "C",
+          "text": "Arrependimento posterior, que reduz a pena da tentativa de homicídio de um a dois terços.",
+          "distractorAnalysis": "Errada. O arrependimento posterior (art. 16) aplica-se somente a crimes consumados, sem violência ou grave ameaça à pessoa."
+        },
+        {
+          "letter": "D",
+          "text": "Arrependimento eficaz, extinguindo integralmente a punibilidade de todos os atos praticados na residência.",
+          "distractorAnalysis": "Errada. No arrependimento eficaz os atos já se esgotaram e o agente impede o resultado; além disso, nenhum instituto do art. 15 apaga os atos já praticados."
+        },
+        {
+          "letter": "E",
+          "text": "Crime impossível, pela desistência do agente antes do esgotamento dos projéteis.",
+          "distractorAnalysis": "Errada. Crime impossível (art. 17) exige ineficácia absoluta do meio ou impropriedade absoluta do objeto, inexistentes aqui."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Na desistência voluntária (art. 15 do CP), o agente que pode prosseguir mas não quer responde somente pelos atos já praticados, bastando voluntariedade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-017",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 17,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do instituto do arrependimento posterior, previsto no art. 16 do Código Penal, assinale a alternativa que apresenta corretamente todos os seus requisitos legais e sua consequência jurídica.",
+      "objectiveExplanation": "Crime consumado cometido sem violência ou grave ameaça à pessoa, com reparação do dano ou restituição da coisa por ato voluntário do agente até o recebimento da denúncia ou da queixa, gerando redução da pena de um a dois terços.",
+      "deepExplanation": "O arrependimento posterior (art. 16 do CP) é causa obrigatória de diminuição de pena (1/3 a 2/3), também chamada pela doutrina de 'ponte de prata'. Requisitos cumulativos: (1) crime cometido sem violência ou grave ameaça à pessoa (em regra patrimonial, mas admite qualquer crime com dano reparável); (2) reparação integral do dano ou restituição da coisa (STJ exige reparação integral, salvo acordo/aceitação parcial da vítima); (3) ato voluntário do agente (não precisa ser espontâneo); e (4) limite temporal: até o recebimento da denúncia ou da queixa.",
+      "legalFoundation": "Art. 16 do Código Penal.",
+      "resolutionStrategy": "1) Confira os 4 requisitos do art. 16: sem violência/grave ameaça à pessoa + reparação/restituição + voluntariedade + até o recebimento da denúncia/queixa. 2) Confira a fração: redução de 1/3 a 2/3.",
+      "trapAnalysis": "A banca costuma trocar 'recebimento da denúncia' por 'oferecimento da denúncia' ou 'sentença', ou trocar a fração '1/3 a 2/3' por '1/6 a 1/3'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Qualquer crime, inclusive com grave ameaça, reparado até a sentença de primeiro grau, reduzindo a pena de um sexto a um terço.",
+          "distractorAnalysis": "Errada. Exclui crimes com violência ou grave ameaça à pessoa, o prazo é até o recebimento da denúncia e a redução é de um a dois terços."
+        },
+        {
+          "letter": "B",
+          "text": "Crime cometido sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa por ato voluntário até o recebimento da denúncia ou queixa, reduzindo a pena de um a dois terços.",
+          "distractorAnalysis": "Correta. Reproduz integralmente os requisitos e o efeito jurídico do art. 16 do CP."
+        },
+        {
+          "letter": "C",
+          "text": "Crime patrimonial sem violência, desde que a reparação seja espontânea e ocorra antes do oferecimento do inquérito policial.",
+          "distractorAnalysis": "Errada. Exige-se voluntariedade (não espontaneidade) e o marco final é o recebimento da denúncia ou da queixa."
+        },
+        {
+          "letter": "D",
+          "text": "Crime sem violência ou grave ameaça reparado até a audiência de instrução, implicando extinção da punibilidade.",
+          "distractorAnalysis": "Errada. O arrependimento posterior reduz a pena de 1/3 a 2/3; não extingue a punibilidade (diferente do peculato culposo antes da sentença)."
+        },
+        {
+          "letter": "E",
+          "text": "Crime cometido com violência imprópria ou grave ameaça, desde que haja perdão expresso da vítima antes da denúncia.",
+          "distractorAnalysis": "Errada. Crimes com violência ou grave ameaça à pessoa não admitem o benefício do art. 16 do CP."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 16 do CP reduz a pena de 1/3 a 2/3 nos crimes sem violência ou grave ameaça à pessoa com reparação voluntária até o recebimento da denúncia ou queixa."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-018",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 18,
+      "questionType": "jurisprudencia_sumulada",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Mariana entra em um supermercado monitorado por diversas câmeras de segurança e seguranças à paisana, esconde um frasco de perfume na bolsa e tenta sair sem pagar, sendo imediatamente detida antes de transpor os sensores eletrônicos. Sobre a alegação defensiva de crime impossível, à luz do art. 17 do CP e da Súmula 567 do STJ, é correto afirmar que:",
+      "objectiveExplanation": "O sistema de vigilância por monitoramento eletrônico ou por existência de segurança no interior do estabelecimento não torna, por si só, impossível a configuração do crime de furto.",
+      "deepExplanation": "O art. 17 do CP adota a teoria objetiva temperada do crime impossível: não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime (ex.: atirar com arma totalmente quebrada sem chance de disparo ou tentar matar um cadáver). Já segundo a Súmula 567 do STJ, o sistema de vigilância em loja não torna absolutamente impossível a consumação, pois há risco concreto de falha no monitoramento ou na contenção, configurando furto tentado (e não crime impossível).",
+      "legalFoundation": "Art. 17 do Código Penal; Súmula 567 do STJ.",
+      "resolutionStrategy": "1) Diferencie ineficácia/impropriedade ABSOLUTA (crime impossível) de RELATIVA (tentativa punível). 2) Aplique a Súmula 567 do STJ: vigilância/câmera em loja não impede por completo a consumação.",
+      "trapAnalysis": "Confundir vigilância eletrônica com 'ineficácia absoluta do meio' — é uma das súmulas mais cobradas por FCC e IBFC em concursos policiais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Configura-se crime impossível por ineficácia absoluta do meio, devendo Mariana ser absolvida.",
+          "distractorAnalysis": "Errada. Contraria expressamente a Súmula 567 do STJ, pois sistemas de vigilância podem falhar."
+        },
+        {
+          "letter": "B",
+          "text": "Configura-se crime impossível por impropriedade absoluta do objeto, pois o perfume nunca saiu da posse do mercado.",
+          "distractorAnalysis": "Errada. O perfume é objeto absolutamente idôneo para o furto; trata-se de tentativa punível."
+        },
+        {
+          "letter": "C",
+          "text": "Não se configura crime impossível, pois o monitoramento eletrônico ou a segurança no estabelecimento não impede, por si só, a consumação do furto.",
+          "distractorAnalysis": "Correta. Expressa literalmente o entendimento consolidado na Súmula 567 do STJ."
+        },
+        {
+          "letter": "D",
+          "text": "Configura-se crime consumado, já que no furto a simples colocação do bem na bolsa consuma o delito, mesmo sem sair da loja.",
+          "distractorAnalysis": "Errada. Ainda que adotada a teoria da amotio, quando a posse não é mansa ou sequer há subtração consolidada sob vigilância contínua imediata, os tribunais analisam como tentativa."
+        },
+        {
+          "letter": "E",
+          "text": "O Código Penal adota a teoria subjetiva no art. 17, punindo a tentativa mesmo quando o meio for absolutamente ineficaz.",
+          "distractorAnalysis": "Errada. O CP adota a teoria objetiva temperada, deixando de punir quando a ineficácia do meio ou impropriedade do objeto é absoluta."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conforme a Súmula 567 do STJ, sistema de vigilância eletrônica ou segurança no estabelecimento não torna, por si só, impossível o crime de furto."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-019",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 19,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao encerrar uma festa na casa de um colega, Otávio pega um casaco exatamente idêntico ao seu, de mesma marca, cor e tamanho, que estava no cabideiro, e o leva para casa acreditando piamente ser o seu próprio bem. Tratando-se de erro inevitável (escusável) quanto à elementar 'alheia' do tipo penal de furto, consoante o art. 20, caput, do Código Penal:",
+      "objectiveExplanation": "Trata-se de erro de tipo essencial inevitável, que exclui sempre o dolo e também impede a punição a título culposo.",
+      "deepExplanation": "O erro de tipo essencial (art. 20, caput, do CP) recai sobre elementares ou circunstâncias constitutivas do tipo penal (no furto, a elementar 'coisa alheia'). Ele SEMPRE exclui o dolo. Se for inevitável (escusável), exclui também a culpa, tornando o fato atípico. Se for evitável (inescusável), permite a punição por crime culposo, desde que previsto em lei (como o furto não admite forma culposa, mesmo evitável não haveria crime).",
+      "legalFoundation": "Art. 20, caput, do Código Penal.",
+      "resolutionStrategy": "1) Verifique sobre o que recai o erro: sobre um elemento da realidade do fato ('pensei que era meu') = erro de tipo. 2) Aplique o efeito do art. 20: exclui sempre o dolo; se invencível, exclui também a culpa.",
+      "trapAnalysis": "Confundir erro de tipo (não sabe o que faz — exclui dolo, art. 20) com erro de proibição (sabe o que faz, mas pensa que é lícito — exclui culpabilidade/potencial consciência da ilicitude, art. 21).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trata-se de erro de proibição escusável, que exclui a culpabilidade e isenta Otávio de pena.",
+          "distractorAnalysis": "Errada. Otávio não errou quanto à ilicitude de furtar (ele sabe que furtar é proibido); errou quanto à realidade fática (achou que o casaco era seu)."
+        },
+        {
+          "letter": "B",
+          "text": "Trata-se de erro de tipo acidental sobre a coisa, devendo Otávio responder por furto simples atenuado.",
+          "distractorAnalysis": "Errada. O erro recaiu sobre elementar essencial ('alheia'), excluindo o dolo e afastando a tipicidade."
+        },
+        {
+          "letter": "C",
+          "text": "O agente responde por furto culposo, pois deveria ter conferido a etiqueta antes de deixar a festa.",
+          "distractorAnalysis": "Errada. Além de o erro inevitável excluir a culpa, não existe previsão legal de furto culposo no Código Penal."
+        },
+        {
+          "letter": "D",
+          "text": "Trata-se de erro de tipo essencial inevitável, que exclui o dolo e a culpa, afastando o crime.",
+          "distractorAnalysis": "Correta. Aplicação exata do art. 20, caput, do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "Não há exclusão do dolo, mas apenas redução obrigatória da pena de um sexto a um terço.",
+          "distractorAnalysis": "Errada. A redução de 1/6 a 1/3 aplica-se ao erro de proibição evitável (art. 21), não ao erro de tipo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Erro sobre elementar do tipo ('coisa alheia') é erro de tipo essencial (art. 20, caput, CP); sendo inevitável, exclui dolo e culpa."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-020",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 20,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante patrulhamento noturno em área de alto índice de homicídios, o Soldado PM Ribeiro avista seu desafeto antigo correndo em sua direção e levando rapidamente a mão à cintura para sacar um objeto metálico escuro. Acreditando sinceramente estar na iminência de ser alvejado (erro plenamente justificado pelas circunstâncias), o policial efetua disparo letal, mas constata depois que o objeto era apenas uma chave de fenda usada pelo homem para consertar sua bicicleta. De acordo com o art. 20, § 1º, do Código Penal, trata-se de:",
+      "objectiveExplanation": "Descriminante putativa (legítima defesa putativa), ficando o policial isento de pena por erro plenamente justificado pelas circunstâncias.",
+      "deepExplanation": "O art. 20, § 1º, do CP disciplina as descriminantes putativas: 'É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.' No caso, o policial supôs falsamente uma agressão injusta iminente (situação fática). Se o erro foi plenamente justificado (escusável), há isenção de pena; se derivou de culpa (inescusável), responderia por homicídio culposo (culpa imprópria).",
+      "legalFoundation": "Art. 20, § 1º, do Código Penal.",
+      "resolutionStrategy": "1) Note que o agente supôs uma excludente de ilicitude (legítima defesa) inexistente na realidade = descriminante putativa. 2) Cheque se o erro foi escusável (justificado pelas circunstâncias -> isenção de pena) ou inescusável (culpa imprópria).",
+      "trapAnalysis": "Confundir legítima defesa real (art. 25 — há agressão real, exclui ilicitude) com legítima defesa putativa (art. 20, § 1º — a agressão é imaginária, isenta de pena se inevitável).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Legítima defesa real, pois o policial atua sempre acobertado por excludente de ilicitude durante o serviço.",
+          "distractorAnalysis": "Errada. Não houve agressão injusta real; a ameaça foi imaginária, tratando-se de descriminante putativa."
+        },
+        {
+          "letter": "B",
+          "text": "Homicídio doloso qualificado, porque o desafeto não portava arma de fogo.",
+          "distractorAnalysis": "Errada. O policial atuou sob erro fático justificado pelas circunstâncias, afastando a punição por dolo."
+        },
+        {
+          "letter": "C",
+          "text": "Coação moral irresistível, que transfere a responsabilidade penal para a vítima.",
+          "distractorAnalysis": "Errada. Não houve coação moral exercida por terceiro sobre o policial."
+        },
+        {
+          "letter": "D",
+          "text": "Erro de proibição inevitável, pois o policial desconhecia os limites legais da abordagem.",
+          "distractorAnalysis": "Errada. O erro foi sobre a situação fática (supor arma), e não sobre a existência ou alcance da lei."
+        },
+        {
+          "letter": "E",
+          "text": "Descriminante putativa (legítima defesa putativa) escusável, ficando o policial isento de pena.",
+          "distractorAnalysis": "Correta. Aplicação exata do art. 20, § 1º, do Código Penal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Suposição fática escusável de agressão injusta configura descriminante putativa, gerando isenção de pena nos termos do art. 20, § 1º, do CP."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-021",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 21,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com a intenção de matar o próprio pai para ficar com a herança, Gustavo aguarda no estacionamento escuro. Ao ver um homem idoso com a mesma jaqueta entrando no carro do pai, efetua disparos e mata a vítima. Logo descobre ter assassinado o vizinho, que havia pedido o carro emprestado. Nos termos do art. 20, § 3º, do Código Penal (erro sobre a pessoa), é correto afirmar que:",
+      "objectiveExplanation": "Gustavo responde por homicídio com a agravante de crime contra ascendente, pois não se consideram as condições ou qualidades da vítima real, mas sim as da pessoa contra quem o agente queria praticar o crime (vítima virtual).",
+      "deepExplanation": "O art. 20, § 3º, do CP regula o erro quanto à pessoa (error in persona), espécie de erro de tipo acidental que não isenta o agente de pena. A lei determina expressamente: 'Não se consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente queria praticar o crime' (vítima virtual). Assim, mesmo matando o vizinho (vítima real), Gustavo suporta a agravante relativa ao pai (vítima pretendida).",
+      "legalFoundation": "Art. 20, § 3º, e art. 61, II, 'e', do Código Penal.",
+      "resolutionStrategy": "1) Diferencie erro sobre a pessoa (confunde a identidade) de aberratio ictus (erra a pontaria, art. 73). 2) Aplique a regra comum a ambos: consideram-se as condições da VÍTIMA VIRTUAL (quem o agente queria atingir).",
+      "trapAnalysis": "Trocar vítima virtual (pai) por vítima real (vizinho) e afirmar que não incide a agravante — erro clássico cobrado pela IBFC e FCC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Não se consideram as condições da vítima real (vizinho), mas sim as da vítima pretendida (pai), incidindo a agravante de crime contra ascendente.",
+          "distractorAnalysis": "Correta. Expressa literalmente a regra do art. 20, § 3º, do Código Penal."
+        },
+        {
+          "letter": "B",
+          "text": "Gustavo responde por homicídio simples sem agravante, pois a vítima efetivamente morta era apenas o vizinho.",
+          "distractorAnalysis": "Errada. O art. 20, § 3º, afasta a consideração das qualidades da vítima real, impondo as da vítima virtual."
+        },
+        {
+          "letter": "C",
+          "text": "O erro sobre a pessoa exclui o dolo, respondendo Gustavo apenas por homicídio culposo.",
+          "distractorAnalysis": "Errada. Trata-se de erro acidental que não exclui o dolo nem isenta de pena."
+        },
+        {
+          "letter": "D",
+          "text": "Gustavo responde por tentativa de homicídio contra o pai em concurso formal com homicídio culposo contra o vizinho.",
+          "distractorAnalysis": "Errada. Na error in persona não há concurso de crimes; responde por um único homicídio doloso considerando os atributos do pai."
+        },
+        {
+          "letter": "E",
+          "text": "Configura-se crime impossível por impropriedade relativa do objeto.",
+          "distractorAnalysis": "Errada. A vítima é perfeitamente idônea e o homicídio consumou-se normalmente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "No erro sobre a pessoa (art. 20, § 3º, do CP), consideram-se as qualidades da vítima pretendida (virtual), não as da vítima efetivamente atingida."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-022",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 22,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do desconhecimento da lei e do erro sobre a ilicitude do fato (erro de proibição), disciplinados no art. 21 do Código Penal, assinale a alternativa correta.",
+      "objectiveExplanation": "O desconhecimento da lei é inescusável; contudo, o erro sobre a ilicitude do fato, se inevitável, isenta de pena, e se evitável, pode diminuí-la de um sexto a um terço.",
+      "deepExplanation": "O art. 21 do CP estabelece distinção fundamental: ninguém pode se escusar dizendo que não conhecia a lei publicada (desconhecimento da lei é inescusável). Todavia, se o agente conhece os fatos mas, por erro inevitável (escusável), não tinha potencial consciência da ilicitude do seu comportamento, fica isento de pena (exclui a culpabilidade). Se o erro era evitável (inescusável), responde pelo crime com pena reduzida de 1/6 a 1/3.",
+      "legalFoundation": "Art. 21 do Código Penal.",
+      "resolutionStrategy": "1) Separe 'desconhecimento da lei' (sempre inescusável) de 'erro de proibição' (sobre a ilicitude do fato). 2) Grave os efeitos: inevitável = isenta de pena (culpabilidade); evitável = reduz 1/6 a 1/3.",
+      "trapAnalysis": "Misturar a fração de redução do erro de proibição evitável (1/6 a 1/3) com a do arrependimento posterior ou da tentativa (1/3 a 2/3).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O desconhecimento da lei isenta automaticamente de pena o réu primário com baixo grau de escolaridade.",
+          "distractorAnalysis": "Errada. O desconhecimento da lei é expressamente inescusável (art. 21, primeira parte, do CP)."
+        },
+        {
+          "letter": "B",
+          "text": "O desconhecimento da lei é inescusável, mas o erro sobre a ilicitude do fato isenta de pena se inevitável e pode diminuí-la de um sexto a um terço se evitável.",
+          "distractorAnalysis": "Correta. Reproduz fielmente o caput do art. 21 do Código Penal."
+        },
+        {
+          "letter": "C",
+          "text": "O erro de proibição inevitável exclui a tipicidade do fato, enquanto o evitável exclui a ilicitude.",
+          "distractorAnalysis": "Errada. O erro de proibição incide sobre a culpabilidade (potencial consciência da ilicitude), e não sobre a tipicidade ou ilicitude."
+        },
+        {
+          "letter": "D",
+          "text": "No erro de proibição evitável, a pena pode ser diminuída de um a dois terços.",
+          "distractorAnalysis": "Errada. A fração prevista no art. 21 é de um sexto a um terço, e não de um a dois terços."
+        },
+        {
+          "letter": "E",
+          "text": "Considera-se inevitável o erro quando o agente podia alcançar a consciência da ilicitude com esforço ordinário.",
+          "distractorAnalysis": "Errada. Se era possível alcançar a consciência da ilicitude pelas circunstâncias (parágrafo único), o erro é evitável, e não inevitável."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 21 do CP declara o desconhecimento da lei inescusável e fixa isenção de pena para erro de proibição inevitável ou redução de 1/6 a 1/3 para o evitável."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-023",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 23,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um sargento da Polícia Militar, em plena operação, ordena expressamente a um soldado subordinado que torture um suspeito detido para extrair a confissão de onde estavam escondidas armas ilegais. Mesmo diante da ordem direta do superior hierárquico, o soldado obedece. Conforme o art. 22 do Código Penal (obediência hierárquica e coação moral irresistível), o soldado:",
+      "objectiveExplanation": "Responderá pelo crime em concurso com o sargento, pois a ordem para torturar um detido é manifestamente ilegal, não excluindo a culpabilidade.",
+      "deepExplanation": "O art. 22 do CP prevê duas causas supralegais/legais de exclusão da culpabilidade por inexigibilidade de conduta diversa: a coação moral irresistível e a estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico. Quando a ordem é manifestamente ilegal (como torturar ou executar alguém), o subordinado não deve obedecer; se o fizer, responde pelo crime juntamente com o superior (com eventual atenuante genérica do art. 65, III, 'c').",
+      "legalFoundation": "Art. 22 e art. 65, III, 'c', do Código Penal.",
+      "resolutionStrategy": "1) Analise os requisitos da obediência hierárquica: relação de direito público + ordem não manifestamente ilegal + cumprimento estrito. 2) Como torturar detido é flagrantemente ilegal, afasta-se a exclusão da culpabilidade.",
+      "trapAnalysis": "Trocar coação moral irresistível (exclui culpabilidade — art. 22) por coação física irresistível (exclui conduta/tipicidade), ou achar que toda ordem militar deve ser cumprida cegamente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ficará isento de pena, pois o subordinado militar nunca pode questionar ordem de superior hierárquico.",
+          "distractorAnalysis": "Errada. O dever de obediência cessa diante de ordem manifestamente ilegal, como a prática de tortura."
+        },
+        {
+          "letter": "B",
+          "text": "Terá a ilicitude excluída por estrito cumprimento de dever legal.",
+          "distractorAnalysis": "Errada. Não há dever legal que autorize a prática de crime de tortura."
+        },
+        {
+          "letter": "C",
+          "text": "Responderá pelo crime em concurso com o sargento, pois a ordem é manifestamente ilegal e não afasta a culpabilidade.",
+          "distractorAnalysis": "Correta. O art. 22 do CP exige ordem 'não manifestamente ilegal' para isentar o subordinado."
+        },
+        {
+          "letter": "D",
+          "text": "Não responderá penalmente, pois na coação moral irresistível e na obediência hierárquica somente o autor da ordem responde sempre.",
+          "distractorAnalysis": "Errada. Apenas se a ordem NÃO for manifestamente ilegal é que só o autor da ordem responde."
+        },
+        {
+          "letter": "E",
+          "text": "Responderá por crime culposo por excesso no cumprimento da ordem.",
+          "distractorAnalysis": "Errada. A prática de tortura ordenada e executada conscientemente é conduta dolosa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Segundo o art. 22 do CP, a obediência hierárquica só isenta o subordinado quando a ordem não for manifestamente ilegal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-024",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 24,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 23 do Código Penal enumera as causas legais de exclusão da ilicitude (antijuridicidade), prevendo também em seu parágrafo único a punição do excesso. Assinale a alternativa correta acerca desse dispositivo.",
+      "objectiveExplanation": "Não há crime quando o agente pratica o fato em estado de necessidade, legítima defesa, estrito cumprimento de dever legal ou exercício regular de direito, respondendo pelo excesso doloso ou culposo.",
+      "deepExplanation": "As quatro excludentes de ilicitude do art. 23 do CP são: I - estado de necessidade; II - legítima defesa; III - estrito cumprimento de dever legal ou exercício regular de direito. Qualquer pessoa que atue sob essas justificantes, porém ultrapasse os limites necessários (excesso), responderá penalmente pelo excesso, seja ele doloso (consciente) ou culposo (por falta de cuidado), conforme expressa o parágrafo único.",
+      "legalFoundation": "Art. 23, caput e parágrafo único, do Código Penal.",
+      "resolutionStrategy": "1) Separe causas que excluem a ilicitude (art. 23) de causas que excluem a culpabilidade (coação moral irresistível, obediência hierárquica, embriaguez acidental completa, inimputabilidade). 2) Confirme que o excesso punível é doloso ou culposo.",
+      "trapAnalysis": "Incluir 'obediência hierárquica' ou 'coação moral irresistível' no rol das excludentes de ilicitude do art. 23, quando na verdade pertencem à culpabilidade (art. 22).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A coação moral irresistível e a embriaguez fortuita completa são excludentes de ilicitude previstas no art. 23.",
+          "distractorAnalysis": "Errada. Ambas excluem a culpabilidade (arts. 22 e 28, § 1º), e não a ilicitude."
+        },
+        {
+          "letter": "B",
+          "text": "O agente que atua inicialmente sob excludente de ilicitude somente responde pelo excesso se este for doloso.",
+          "distractorAnalysis": "Errada. O parágrafo único do art. 23 determina a punição tanto do excesso doloso quanto do excesso culposo."
+        },
+        {
+          "letter": "C",
+          "text": "O estrito cumprimento de dever legal e o exercício regular de direito excluem a culpabilidade, mas mantêm a ilicitude.",
+          "distractorAnalysis": "Errada. Ambos são expressamente causas de exclusão da ilicitude (art. 23, III)."
+        },
+        {
+          "letter": "D",
+          "text": "As excludentes do art. 23 afastam a ilicitude do fato, mas o agente responde pelo excesso doloso ou culposo.",
+          "distractorAnalysis": "Correta. Expressa literalmente o caput e o parágrafo único do art. 23 do CP."
+        },
+        {
+          "letter": "E",
+          "text": "O Código Penal não admite causas supralegais de exclusão da ilicitude, como o consentimento do ofendido.",
+          "distractorAnalysis": "Errada. A doutrina e a jurisprudência admitem o consentimento do ofendido como causa supralegal de exclusão da ilicitude em bens disponíveis."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 23 do CP elenca estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito, punindo o excesso doloso ou culposo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-025",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 25,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante um incêndio em um edifício residencial, um bombeiro militar de serviço recusa-se a adentrar o local para salvar uma criança presa, alegando estar em 'estado de necessidade' para proteger a própria vida. À luz do art. 24, § 1º, do Código Penal, assinale a alternativa correta.",
+      "objectiveExplanation": "Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.",
+      "deepExplanation": "O estado de necessidade (art. 24) exige perigo atual, não provocado voluntariamente pelo agente, inevitabilidade e proporcionalidade (razoabilidade de sacrifício do direito). Contudo, o § 1º traz restrição expressa: 'Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo' (como bombeiros e policiais militares em atividade), embora não se exija heroísmo suicida quando a morte for absolutamente certa e inútil.",
+      "legalFoundation": "Art. 24, caput, §§ 1º e 2º, do Código Penal.",
+      "resolutionStrategy": "1) Lembre-se da diferença essencial: legítima defesa = agressão humana injusta; estado de necessidade = perigo atual (humano ou natural). 2) Aplique a vedação do § 1º para quem tem dever legal de enfrentar o perigo.",
+      "trapAnalysis": "A banca costuma misturar os requisitos do estado de necessidade com o § 2º (se era razoável exigir o sacrifício, não exclui crime mas pode reduzir a pena de 1/3 a 2/3).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O bombeiro pode alegar normalmente o estado de necessidade, pois a vida própria sempre prevalece sobre qualquer dever profissional.",
+          "distractorAnalysis": "Errada. O art. 24, § 1º, veda expressamente a alegação de estado de necessidade por quem tem o dever legal de enfrentar o perigo."
+        },
+        {
+          "letter": "B",
+          "text": "Aplica-se ao caso a excludente da legítima defesa própria contra o incêndio.",
+          "distractorAnalysis": "Errada. Não existe legítima defesa contra força da natureza ou incêndio fortuito; legítima defesa pressupõe agressão injusta humana."
+        },
+        {
+          "letter": "C",
+          "text": "O estado de necessidade abrange apenas o perigo atual ou iminente.",
+          "distractorAnalysis": "Errada. Diferente da legítima defesa (atual ou iminente), o art. 24 refere-se apenas ao perigo atual."
+        },
+        {
+          "letter": "D",
+          "text": "Reconhecido o dever de sacrificar o direito, o juiz deverá obrigatoriamente reduzir a pena de metade a dois terços.",
+          "distractorAnalysis": "Errada. Quando era razoável exigir o sacrifício (§ 2º), a pena poderá ser reduzida de um a dois terços (não metade a dois terços)."
+        },
+        {
+          "letter": "E",
+          "text": "Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo, conforme vedação expressa do art. 24, § 1º, do Código Penal.",
+          "distractorAnalysis": "Correta. Reproduz literalmente a restrição legal imposta aos agentes com dever legal de enfrentamento."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 24, § 1º, do CP proíbe alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-026",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 26,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 13.964/2019 (Pacote Anticrime) acrescentou o parágrafo único ao art. 25 do Código Penal, tratando da legítima defesa no âmbito da segurança pública. De acordo com essa redação vigente, considera-se também em legítima defesa:",
+      "objectiveExplanation": "O agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes, observados os requisitos do caput.",
+      "deepExplanation": "O art. 25 do CP exige no caput o uso moderado dos meios necessários para repelir injusta agressão, atual ou iminente, a direito seu ou de outrem. O parágrafo único (incluído pela Lei nº 13.964/2019) explicita a legítima defesa de terceiro exercida pelo agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes — não constituindo, segundo a doutrina majoritária, uma 'carta branca', pois continua exigindo moderação e necessidade dos meios.",
+      "legalFoundation": "Art. 25, caput e parágrafo único, do Código Penal (incluído pela Lei nº 13.964/2019).",
+      "resolutionStrategy": "1) Identifique o dispositivo criado pelo Pacote Anticrime no art. 25, parágrafo único. 2) Confirme que exige 'agressão ou risco de agressão a vítima mantida refém durante a prática de crimes' e 'observados os requisitos previstos no caput'.",
+      "trapAnalysis": "As bancas tentam transformar o parágrafo único em uma 'excludente absoluta que dispensa moderação' ou em 'estado de necessidade automático em qualquer abordagem policial'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes, observados os requisitos do caput.",
+          "distractorAnalysis": "Correta. Expressa literalmente o texto do art. 25, parágrafo único, do Código Penal."
+        },
+        {
+          "letter": "B",
+          "text": "O policial militar que atira contra suspeito desarmado em fuga pelas costas para evitar que escape.",
+          "distractorAnalysis": "Errada. Suspeito desarmado em fuga não configura agressão atual ou iminente nem situação de refém."
+        },
+        {
+          "letter": "C",
+          "text": "Qualquer cidadão que pratica vingança privada logo após o encerramento de uma agressão injusta.",
+          "distractorAnalysis": "Errada. Agressão já encerrada caracteriza vingança ou retaliação, não legítima defesa (que exige agressão atual ou iminente)."
+        },
+        {
+          "letter": "D",
+          "text": "O agente de segurança pública que utiliza meios excessivos contra reféns, ficando dispensado da moderação exigida no caput.",
+          "distractorAnalysis": "Errada. O parágrafo único ressalva expressamente 'observados os requisitos previstos no caput', mantendo a exigência de uso moderado."
+        },
+        {
+          "letter": "E",
+          "text": "O agente de segurança que atinge patrimônio de terceiros para afastar perigo natural iminente.",
+          "distractorAnalysis": "Errada. Perigo natural remete a estado de necessidade (art. 24), não a legítima defesa (art. 25)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 25, parágrafo único, do CP abrange o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém, observados os requisitos do caput."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-027",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 27,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em cumprimento regular de mandado judicial de busca e apreensão expedido por juiz competente, uma guarnição da Polícia Militar precisa ingressar na residência alvo durante o dia. Embora o morador se recuse a abrir a porta, os policiais ingressam usando a força estritamente necessária para romper o trinco. Do ponto de vista jurídico-penal, quanto ao crime de violação de domicílio, a conduta dos policiais está amparada por:",
+      "objectiveExplanation": "Estrito cumprimento de dever legal, causa de exclusão da ilicitude prevista no art. 23, III, do Código Penal.",
+      "deepExplanation": "O estrito cumprimento de dever legal (art. 23, III, primeira parte, do CP) ocorre quando o agente público (ou particular em função legalmente imposta) executa uma obrigação prevista em lei, atuando nos limites estritos da ordem ou da norma. Como havia mandado judicial válido para cumprimento diurno (art. 5º, XI, da CF), a entrada forçada estritamente necessária não constitui crime de violação de domicílio.",
+      "legalFoundation": "Art. 23, III, do Código Penal; art. 5º, XI, da Constituição Federal.",
+      "resolutionStrategy": "1) Verifique quem age: agente público cumprindo mandado/dever imposto por lei = estrito cumprimento de dever legal. 2) Diferencie de exercício regular de direito (faculdade exercida por qualquer cidadão, ex.: prisão em flagrante facultativa ou ofendículos).",
+      "trapAnalysis": "Confundir estrito cumprimento de dever legal (obrigação legal) com exercício regular de direito (faculdade autorizada pela lei).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Legítima defesa própria contra o morador.",
+          "distractorAnalysis": "Errada. Não houve agressão injusta contra os policiais; eles apenas cumpriram ordem judicial."
+        },
+        {
+          "letter": "B",
+          "text": "Estrito cumprimento de dever legal, causa de exclusão da ilicitude.",
+          "distractorAnalysis": "Correta. O ingresso diurno mediante mandado judicial e força estritamente necessária decorre de dever legal (art. 23, III, do CP)."
+        },
+        {
+          "letter": "C",
+          "text": "Estado de necessidade, por perigo atual à ordem pública.",
+          "distractorAnalysis": "Errada. Trata-se de execução de ordem judicial formal, e não de situação de perigo fortuito."
+        },
+        {
+          "letter": "D",
+          "text": "Inexigibilidade de conduta diversa, causa de exclusão da culpabilidade.",
+          "distractorAnalysis": "Errada. A conduta é plenamente lícita por força do art. 23, III, dispensando análise de culpabilidade."
+        },
+        {
+          "letter": "E",
+          "text": "Princípio da insignificância, por ser mínimo o dano causado ao trinco.",
+          "distractorAnalysis": "Errada. A exclusão ocorre na esfera da ilicitude (dever legal), não por atipicidade material bagatelar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Policiais que executam mandado judicial diurno com força estritamente necessária agem em estrito cumprimento de dever legal (art. 23, III, do CP)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-028",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 28,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em relação à imputabilidade penal e à embriaguez, disciplinadas nos arts. 26 e 28 do Código Penal, assinale a alternativa correta.",
+      "objectiveExplanation": "A embriaguez voluntária ou culposa pelo álcool ou substância de efeitos análogos não exclui a imputabilidade penal (teoria da actio libera in causa).",
+      "deepExplanation": "Para a doença mental ou desenvolvimento mental incompleto/retardado (art. 26), o CP adota o critério biopsicológico (doença + incapacidade de entender/determinar-se ao tempo do fato). Quanto à embriaguez (art. 28, II), apenas a embriaguez completa proveniente de caso fortuito ou força maior isenta de pena (§ 1º) — e a incompleta reduz a pena de 1/3 a 2/3 (§ 2º). A embriaguez voluntária ou culposa NÃO exclui a imputabilidade, aplicando-se a teoria da actio libera in causa (analisa-se o momento em que o agente livremente ingeriu a substância).",
+      "legalFoundation": "Art. 26 e art. 28, II, §§ 1º e 2º, do Código Penal.",
+      "resolutionStrategy": "1) Cheque o tipo de embriaguez: voluntária/culposa (não exclui) x acidental/caso fortuito/força maior (completa isenta; incompleta reduz 1/3 a 2/3). 2) Confirme o critério do art. 26 (biopsicológico) e da menoridade (biológico).",
+      "trapAnalysis": "Afirmar que qualquer embriaguez completa isenta de pena — falso! Somente a proveniente de caso fortuito ou força maior.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A embriaguez completa, mesmo quando voluntária, sempre isenta o agente de pena por retirar sua capacidade de discernimento.",
+          "distractorAnalysis": "Errada. A embriaguez voluntária ou culposa não exclui a imputabilidade (art. 28, II, do CP)."
+        },
+        {
+          "letter": "B",
+          "text": "Para a doença mental prevista no art. 26, o Código Penal adota exclusivamente o critério biológico puro.",
+          "distractorAnalysis": "Errada. Para a doença mental adota-se o critério biopsicológico (exige doença + incapacidade no tempo da ação ou omissão)."
+        },
+        {
+          "letter": "C",
+          "text": "A embriaguez voluntária ou culposa, pelo álcool ou substância de efeitos análogos, não exclui a imputabilidade penal.",
+          "distractorAnalysis": "Correta. Expressa literalmente o art. 28, II, do Código Penal."
+        },
+        {
+          "letter": "D",
+          "text": "A embriaguez acidental incompleta isenta de pena o acusado primário.",
+          "distractorAnalysis": "Errada. A embriaguez incompleta proveniente de caso fortuito ou força maior apenas reduz a pena de um a dois terços (art. 28, § 2º)."
+        },
+        {
+          "letter": "E",
+          "text": "A embriaguez preordenada (para ganhar coragem e cometer o crime) configura causa especial de diminuição de pena.",
+          "distractorAnalysis": "Errada. Pelo contrário: a embriaguez preordenada é circunstância agravante genérica (art. 61, II, 'l', do CP)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Pelo art. 28, II, do CP, a embriaguez voluntária ou culposa não exclui a imputabilidade penal (teoria da actio libera in causa)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-029",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 29,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A respeito da menoridade penal, da emoção e da paixão no Código Penal brasileiro (arts. 27 e 28, I), é correto afirmar que:",
+      "objectiveExplanation": "Os menores de 18 anos são penalmente inimputáveis (critério biológico puro), e a emoção ou a paixão não excluem a imputabilidade penal.",
+      "deepExplanation": "O art. 27 do CP (em harmonia com o art. 228 da CF) adota o critério biológico puro para a menoridade: basta ter menos de 18 anos no momento da conduta para ser inimputável penalmente, sujeito às normas da legislação especial (ECA), mesmo que emancipado civilmente ou portador de pleno discernimento. Já o art. 28, I, estabelece que a emoção (súbita e passageira) e a paixão (duradoura) não excluem a imputabilidade penal, podendo a violenta emoção atuar como atenuante genérica (art. 65, III, 'c') ou causa de diminuição no homicídio privilegiado (art. 121, § 1º).",
+      "legalFoundation": "Art. 27 e art. 28, I, do Código Penal; art. 228 da Constituição Federal.",
+      "resolutionStrategy": "1) Menoridade = critério biológico puro (< 18 anos). 2) Emoção/paixão = não excluem imputabilidade (mas violenta emoção pode atenuar/privilegiar pena).",
+      "trapAnalysis": "Sugerir que menor emancipado civilmente ou de 'discernimento comprovado' torna-se imputável penalmente — pegadinha frequente em provas de Soldado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O menor de 18 anos emancipado pelo casamento torna-se penalmente imputável.",
+          "distractorAnalysis": "Errada. A emancipação civil não antecipa a maioridade penal (critério biológico puro do art. 27 do CP)."
+        },
+        {
+          "letter": "B",
+          "text": "A paixão patológica e a violenta emoção excluem sempre a imputabilidade penal.",
+          "distractorAnalysis": "Errada. Emoção e paixão não excluem a imputabilidade (art. 28, I), salvo se configurarem verdadeira doença mental (art. 26)."
+        },
+        {
+          "letter": "C",
+          "text": "Para a menoridade penal, o Código Penal adota o critério biopsicológico, devendo o juiz aferir a maturidade do adolescente.",
+          "distractorAnalysis": "Errada. O critério biopsicológico vale para a doença mental (art. 26); para a menoridade vale o critério biológico puro (art. 27)."
+        },
+        {
+          "letter": "D",
+          "text": "Os menores de 18 anos são penalmente inimputáveis, e a emoção ou a paixão não excluem a imputabilidade penal.",
+          "distractorAnalysis": "Correta. Combina com exatidão os arts. 27 e 28, I, do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "A violenta emoção só impede a punição quando o agente atua em estado de surto após ofensa verbal.",
+          "distractorAnalysis": "Errada. A violenta emoção jamais impede a imputação penal por si só; funciona como atenuante ou privilégio legal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Menoridade segue o critério biológico puro (art. 27) e emoção/paixão não excluem a imputabilidade penal (art. 28, I)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-030",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 30,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 155,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "André e Bruno combinam praticar um crime de furto em uma residência aparentemente vazia. Enquanto André fica no portão apenas vigiando para evitar flagrante (ele queria participar somente de um furto), Bruno entra e, ao se deparar com o morador, saca uma arma escondida sem o conhecimento de André e mata a vítima para subtrair o dinheiro (latrocínio). Diante do art. 29, § 2º, do Código Penal (cooperação dolosamente distinta), André responderá por:",
+      "objectiveExplanation": "Furto (crime menos grave que quis praticar), com pena aumentada até a metade se o resultado mais grave fosse previsível.",
+      "deepExplanation": "O Código Penal adota, como regra no concurso de pessoas, a teoria monista (art. 29, caput: todos respondem pelo mesmo crime na medida de sua culpabilidade). Uma importante mitigação é a cooperação dolosamente distinta (desvio subjetivo de condutas, art. 29, § 2º): 'Se algum dos concorrentes quis participar de crime menos grave, ser-lhe-á aplicada a pena deste; essa pena será aumentada até metade, na hipótese de ter sido previsível o resultado mais grave.'",
+      "legalFoundation": "Art. 29, caput, §§ 1º e 2º, do Código Penal.",
+      "resolutionStrategy": "1) Note o desvio subjetivo: combinaram furto, mas um executou latrocínio com arma desconhecida pelo outro. 2) Aplique o § 2º do art. 29 (cooperação dolosamente distinta): responde pelo crime que quis, aumentado até metade se previsível o mais grave.",
+      "trapAnalysis": "Confundir participação de menor importância (§ 1º — mesmo crime, pena reduzida de 1/6 a 1/3) com cooperação dolosamente distinta (§ 2º — crime menos grave pretendido, aumento até metade se previsível o mais grave).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Latrocínio consumado, com pena igual à de Bruno, por força absoluta da teoria monista.",
+          "distractorAnalysis": "Errada. A teoria monista é temperada pelo § 2º do art. 29 quando um concorrente quis participar de crime menos grave."
+        },
+        {
+          "letter": "B",
+          "text": "Latrocínio consumado com redução obrigatória de um sexto a um terço, pela participação de menor importância.",
+          "distractorAnalysis": "Errada. A participação de menor importância (§ 1º) aplica-se quando ambos querem o mesmo crime; aqui houve desvio subjetivo para crime mais grave."
+        },
+        {
+          "letter": "C",
+          "text": "Nenhum crime, pois o latrocínio absorveu o acordo inicial de furto.",
+          "distractorAnalysis": "Errada. André responde pelo crime menos grave que quis praticar (furto)."
+        },
+        {
+          "letter": "D",
+          "text": "Furto qualificado sem qualquer possibilidade de aumento de pena, ainda que o resultado mais grave fosse previsível.",
+          "distractorAnalysis": "Errada. Havendo previsibilidade do resultado mais grave, a pena do crime menos grave é aumentada até a metade."
+        },
+        {
+          "letter": "E",
+          "text": "Pena do furto (crime menos grave que quis praticar), aumentada até a metade caso fosse previsível o resultado mais grave.",
+          "distractorAnalysis": "Correta. Expressa literalmente a regra da cooperação dolosamente distinta do art. 29, § 2º, do CP."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Na cooperação dolosamente distinta (art. 29, § 2º, do CP), quem quis participar de crime menos grave responde pela pena deste, aumentada até metade se previsível o mais grave."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-031",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 31,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um cidadão particular (extraneus), sabendo perfeitamente que seu amigo Sérgio é servidor público municipal, o auxilia dolosamente a desviar R$ 50.000,00 dos cofres da prefeitura, dos quais Sérgio tinha a posse em razão do cargo. De acordo com o art. 30 do Código Penal, o particular responderá por:",
+      "objectiveExplanation": "Peculato (em concurso de pessoas com Sérgio), pois a condição de funcionário público é elementar do crime e comunica-se ao partícipe quando de seu conhecimento.",
+      "deepExplanation": "O art. 30 do CP determina: 'Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares do crime.' Como 'funcionário público' é elementar do tipo penal de peculato (art. 312), ela se comunica ao particular que conhece essa qualidade do coautor/partícipe, fazendo com que ambos respondam pelo crime de peculato. Se o particular não soubesse que o amigo era servidor, responderia por apropriação indébita ou furto (para evitar responsabilidade objetiva).",
+      "legalFoundation": "Art. 30 e art. 312 do Código Penal.",
+      "resolutionStrategy": "1) Classifique 'funcionário público': no peculato é elementar (sem ela, deixa de ser peculato). 2) Confirme se o particular sabia da condição. 3) Sabendo, comunica-se (art. 30, parte final) -> responde por peculato.",
+      "trapAnalysis": "Inverter a regra e dizer que 'circunstâncias e condições pessoais nunca se comunicam' ou que 'agravantes pessoais como reincidência se comunicam' (não se comunicam, pois não são elementares).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Peculato, pois a condição de funcionário público é elementar do tipo e comunica-se ao particular que dela tem conhecimento.",
+          "distractorAnalysis": "Correta. Aplicação direta do art. 30, parte final, do Código Penal."
+        },
+        {
+          "letter": "B",
+          "text": "Apropriação indébita comum, pois condições pessoais jamais se comunicam no concurso de pessoas.",
+          "distractorAnalysis": "Errada. Elas se comunicam expressamente quando forem elementares do crime (ex.: funcionário público no peculato)."
+        },
+        {
+          "letter": "C",
+          "text": "Furto simples, por ser inadmissível que particular responda por crime funcional.",
+          "distractorAnalysis": "Errada. Crimes próprios admitem concurso de pessoas com particulares que tenham ciência da condição especial do autor."
+        },
+        {
+          "letter": "D",
+          "text": "Corrupção ativa em concurso material com estelionato.",
+          "distractorAnalysis": "Errada. Não houve oferta ou promessa de vantagem indevida para prática de ato de ofício, mas sim desvio de verba pública."
+        },
+        {
+          "letter": "E",
+          "text": "Nenhum crime, pois apenas o servidor público pode praticar desvio em detrimento da Administração.",
+          "distractorAnalysis": "Errada. O particular responde penalmente como partícipe ou coautor do peculato."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Por força do art. 30 do CP, a condição pessoal elementar do crime ('funcionário público' no peculato) comunica-se ao particular que dela tiver ciência."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-032",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 32,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Fábio instiga insistentemente seu colega Carlos a furtar a motocicleta de um vizinho e chega a lhe entregar uma chave micha para facilitar a ação. Todavia, Carlos reflete melhor e resolve não iniciar a execução do crime. Segundo o art. 31 do Código Penal, a conduta de Fábio é:",
+      "objectiveExplanation": "Impunível, pois o ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário, não são puníveis se o crime não chega, pelo menos, a ser tentado.",
+      "deepExplanation": "O art. 31 do CP consagra a regra da acessoriedade no concurso de pessoas (casos de impunibilidade): se não houver sequer início de execução (tentativa) do crime principal, o ajuste, a determinação, a instigação e o auxílio não são puníveis, salvo disposição legal expressa em contrário (como no caso de associação criminosa, art. 288, ou incitação ao crime, art. 286, que punem autonomamente atos anteriores).",
+      "legalFoundation": "Art. 31 do Código Penal.",
+      "resolutionStrategy": "1) Verifique se o crime chegou ao menos à tentativa. 2) Como não houve começo de execução, aplique a regra geral do art. 31 (impunibilidade da instigação e do auxílio).",
+      "trapAnalysis": "Confundir instigação/auxílio de crime que não se inicia (impunível, art. 31) com o delito autônomo de incitação pública ao crime (art. 286) ou associação criminosa (art. 288).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Punível como tentativa de furto, pois Fábio praticou todos os atos que lhe cabiam.",
+          "distractorAnalysis": "Errada. Sem início da execução pelo autor principal, não há tentativa punível."
+        },
+        {
+          "letter": "B",
+          "text": "Impunível, pois o ajuste, a instigação e o auxílio não são puníveis se o crime não chega, ao menos, a ser tentado, salvo disposição expressa em contrário.",
+          "distractorAnalysis": "Correta. Expressa literalmente o art. 31 do Código Penal."
+        },
+        {
+          "letter": "C",
+          "text": "Punível como crime consumado de auxílio ao crime, com redução de um a dois terços.",
+          "distractorAnalysis": "Errada. O auxílio somente se torna punível quando o delito principal ingressa na fase de execução."
+        },
+        {
+          "letter": "D",
+          "text": "Punível como desistência voluntária de Fábio, respondendo pela entrega da chave.",
+          "distractorAnalysis": "Errada. A simples entrega de chave micha sem crime iniciado não configura desistência voluntária nem tipo autônomo de furto."
+        },
+        {
+          "letter": "E",
+          "text": "Punível como crime de associação criminosa, bastando o ajuste entre duas pessoas.",
+          "distractorAnalysis": "Errada. A associação criminosa (art. 288) exige a união estável e permanente de três ou mais pessoas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Pelo art. 31 do CP, ajuste, determinação, instigação e auxílio não são puníveis se o crime não chega, pelo menos, a ser tentado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-033",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 33,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca das espécies de pena e dos regimes de cumprimento da pena privativa de liberdade previstos nos arts. 32 e 33 do Código Penal, assinale a alternativa correta.",
+      "objectiveExplanation": "A pena de reclusão deve ser cumprida em regime fechado, semiaberto ou aberto; a de detenção, em regime semiaberto ou aberto, salvo necessidade de transferência a regime fechado.",
+      "deepExplanation": "As penas previstas no art. 32 do CP são: I - privativas de liberdade; II - restritivas de direitos; III - multa. Quanto às privativas de liberdade (art. 33), a reclusão admite início nos regimes fechado, semiaberto ou aberto; já a detenção inicia-se em regime semiaberto ou aberto (não admite regime inicial fechado), admitindo-se o fechado apenas em caso de regressão/transferência durante a execução penal.",
+      "legalFoundation": "Art. 32 e art. 33, caput e § 2º, do Código Penal.",
+      "resolutionStrategy": "1) Compare reclusão (F, SA, A) x detenção (SA, A — salvo regressão ao F). 2) Confirme os limites objetivos de pena para início de regime no § 2º (primário: >8 anos fechado; >4 até 8 semiaberto; ≤4 aberto).",
+      "trapAnalysis": "Afirmar que a pena de detenção admite início em regime fechado quando superior a 8 anos — erro clássico de banca FCC e IBFC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As penas de detenção superiores a oito anos devem iniciar-se obrigatoriamente em regime fechado.",
+          "distractorAnalysis": "Errada. A pena de detenção não admite regime inicial fechado, apenas semiaberto ou aberto (salvo transferência posterior)."
+        },
+        {
+          "letter": "B",
+          "text": "A prisão simples e a perda de bens são as duas únicas modalidades de penas restritivas de liberdade do Código Penal.",
+          "distractorAnalysis": "Errada. Prisão simples é espécie de pena das contravenções penais (LCP), e perda de bens é pena restritiva de direitos."
+        },
+        {
+          "letter": "C",
+          "text": "A pena de reclusão deve ser cumprida em regime fechado, semiaberto ou aberto; a de detenção, em regime semiaberto ou aberto, salvo necessidade de transferência a regime fechado.",
+          "distractorAnalysis": "Correta. Expressa literalmente o art. 33, caput, do Código Penal."
+        },
+        {
+          "letter": "D",
+          "text": "O condenado não reincidente cuja pena de reclusão seja igual a quatro anos deve iniciar o cumprimento em regime semiaberto.",
+          "distractorAnalysis": "Errada. Pelo art. 33, § 2º, 'c', o condenado não reincidente com pena igual ou inferior a quatro anos poderá iniciar em regime aberto."
+        },
+        {
+          "letter": "E",
+          "text": "A pena de multa pode ser convertida em pena privativa de liberdade caso o condenado se recuse a pagá-la.",
+          "distractorAnalysis": "Errada. Pelo art. 51 do CP, a multa não paga é considerada dívida de valor, sendo vedada sua conversão em prisão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 33, caput, do CP determina que reclusão pode cumprir-se em fechado, semiaberto ou aberto; detenção, em semiaberto ou aberto, salvo regressão ao fechado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-034",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 34,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com uma única ação (disparo de explosivo em um restaurante lotado), um criminoso pretendia matar seu rival político e, ao mesmo tempo, aceitou expressamente o risco de matar diversos clientes que ali jantavam (desígnios autônomos), provocando quatro mortes. De acordo com o art. 70, caput, parte final, do Código Penal, trata-se de:",
+      "objectiveExplanation": "Concurso formal impróprio (ou imperfeito), aplicando-se as penas cumulativamente (sistema do cúmulo material).",
+      "deepExplanation": "No concurso formal próprio/perfeito (uma ação/omissão produzindo dois ou mais crimes sem desígnios autônomos), aplica-se a pena do mais grave aumentada de 1/6 até 1/2 (exasperação). No concurso formal impróprio/imperfeito (art. 70, parte final), a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos: nesse caso, as penas são aplicadas CUMULATIVAMENTE (somam-se), exatamente como no concurso material (art. 69).",
+      "legalFoundation": "Art. 69 e art. 70, caput, do Código Penal.",
+      "resolutionStrategy": "1) Conte as ações: 1 ação = concurso formal (ou crime continuado). 2) Verifique se há desígnios autônomos em crime doloso: sim = formal impróprio -> somam-se as penas (cúmulo material).",
+      "trapAnalysis": "Achar que 'uma única ação' sempre gera exasperação da pena (1/6 a 1/2) — esquecendo a parte final do art. 70 quando há desígnios autônomos!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Concurso formal próprio, devendo ser aplicada a pena de um único homicídio aumentada de um sexto até metade.",
+          "distractorAnalysis": "Errada. Havendo desígnios autônomos em ação dolosa, não cabe exasperação; somam-se as penas."
+        },
+        {
+          "letter": "B",
+          "text": "Crime continuado específico, aplicando-se a exasperação até o triplo da pena mais grave.",
+          "distractorAnalysis": "Errada. O crime continuado exige duas ou mais ações/omissões nas mesmas condições de tempo, lugar e maneira de execução (art. 71)."
+        },
+        {
+          "letter": "C",
+          "text": "Concurso material, porque ocorreram quatro resultados distintos em desfavor de quatro vítimas.",
+          "distractorAnalysis": "Errada. O concurso material (art. 69) exige mais de uma ação ou omissão; aqui houve uma única ação (explosivo)."
+        },
+        {
+          "letter": "D",
+          "text": "Concurso formal impróprio, aplicando-se as penas de forma cumulativa (somadas).",
+          "distractorAnalysis": "Correta. Expressa literalmente o art. 70, caput, parte final, do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "Crime único qualificado pelo uso de explosivo, absorvendo os demais resultados.",
+          "distractorAnalysis": "Errada. Os quatro homicídios com desígnios autônomos são punidos cumulativamente, não sendo absorvidos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Uma única ação dolosa com desígnios autônomos caracteriza concurso formal impróprio (art. 70, parte final, CP), com cúmulo material das penas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-035",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 35,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Querendo quebrar a vidraça de uma loja (crime de dano), Jonas arremessa uma pedra, mas erra a mira e acaba atingindo a cabeça de um pedestre que passava na calçada, causando-lhe lesão corporal. Conforme o art. 74 do Código Penal (resultado diverso do pretendido / aberratio criminis), Jonas responderá por:",
+      "objectiveExplanation": "Lesão corporal culposa (se houver previsão da modalidade culposa, como ocorre na lesão corporal).",
+      "deepExplanation": "Diferentemente da aberratio ictus (erro na execução contra pessoa — art. 73, bem jurídico igual: pessoa -> pessoa), na aberratio criminis (resultado diverso do pretendido — art. 74) o agente quer atingir um bem jurídico (coisa/dano) e, por acidente ou erro no uso dos meios de execução, atinge bem jurídico diverso (pessoa/lesão). Regra: responde por culpa, se o fato for previsto como crime culposo (como existe lesão culposa, art. 129, § 6º, responde por ela). Se também ocorrer o resultado pretendido (quebra o vidro E fere a pessoa), aplica-se a regra do concurso formal (art. 70).",
+      "legalFoundation": "Art. 73 e art. 74 do Código Penal.",
+      "resolutionStrategy": "1) Compare o bem jurídico pretendido (vidraça = coisa/patrimônio) com o atingido (pedestre = integridade física/pessoa). 2) Bens diversos = aberratio criminis (art. 74). 3) Como não atingiu a vidraça, responde só pelo crime culposo atingido (lesão culposa).",
+      "trapAnalysis": "Confundir aberratio ictus (art. 73: queria matar A, acertou B -> responde por homicídio doloso) com aberratio criminis (art. 74: queria danificar coisa, acertou pessoa -> responde por lesão culposa).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lesão corporal dolosa, considerando-se as qualidades da vítima real.",
+          "distractorAnalysis": "Errada. Na aberratio criminis (art. 74) não se transfere o dolo de dano para a lesão corporal; responde a título culposo."
+        },
+        {
+          "letter": "B",
+          "text": "Tentativa de dano qualificado, ficando isento quanto ao ferimento do pedestre.",
+          "distractorAnalysis": "Errada. O art. 74 pune expressamente o resultado diverso a título de culpa quando previsto como crime culposo."
+        },
+        {
+          "letter": "C",
+          "text": "Dano consumado em concurso material com tentativa de lesão corporal.",
+          "distractorAnalysis": "Errada. O vidro não foi atingido e a lesão efetiva foi culposa."
+        },
+        {
+          "letter": "D",
+          "text": "Concurso formal entre dano doloso e lesão corporal culposa, já que ocorreu o arremesso.",
+          "distractorAnalysis": "Errada. O concurso formal do art. 74 só incide se ocorrer TAMBÉM o resultado pretendido (vidraça quebrada + pedestre ferido)."
+        },
+        {
+          "letter": "E",
+          "text": "Lesão corporal culposa, por tratar-se de resultado diverso do pretendido (aberratio criminis).",
+          "distractorAnalysis": "Correta. Aplicação exata da primeira parte do art. 74 do Código Penal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Na aberratio criminis (art. 74 do CP), o agente que visa coisa e atinge pessoa por erro responde a título de culpa (lesão corporal culposa)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-036",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 36,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca dos efeitos específicos da condenação penal previstos no art. 92 do Código Penal (como a perda de cargo, função pública ou mandato eletivo), assinale a alternativa correta.",
+      "objectiveExplanation": "Não são automáticos, devendo ser motivadamente declarados na sentença condenatória.",
+      "deepExplanation": "Os efeitos genéricos do art. 91 do CP (tornar certa a obrigação de indenizar, perda de instrumentos/produto do crime) são automáticos. Já os efeitos específicos do art. 92 (perda de cargo/função pública/mandato eletivo, incapacidade para o exercício do poder familiar e inabilitação para dirigir veículo) NÃO são automáticos, devendo ser motivadamente declarados na sentença (parágrafo único do art. 92). Para perda do cargo: pena igual ou superior a 1 ano nos crimes com abuso de poder/violação de dever funcional, ou pena superior a 4 anos nos demais casos.",
+      "legalFoundation": "Art. 91 e art. 92, I e parágrafo único, do Código Penal.",
+      "resolutionStrategy": "1) Separe art. 91 (genéricos = automáticos) de art. 92 (específicos = NÃO automáticos, exigem motivação expressa). 2) Confirme os patamares do art. 92, I: ≥ 1 ano (abuso de poder/dever funcional) ou > 4 anos (demais crimes).",
+      "trapAnalysis": "Trocar 'não são automáticos' por 'decorrem automaticamente do trânsito em julgado' ou inverter os limites de 1 ano / 4 anos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os efeitos específicos do art. 92 não são automáticos, devendo ser motivadamente declarados na sentença.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o parágrafo único do art. 92 do Código Penal."
+        },
+        {
+          "letter": "B",
+          "text": "A perda do cargo público decorre automaticamente de qualquer condenação por crime doloso com pena superior a seis meses.",
+          "distractorAnalysis": "Errada. Além de exigir motivação na sentença, os patamares são ≥ 1 ano (abuso de poder/dever funcional) ou > 4 anos (demais casos)."
+        },
+        {
+          "letter": "C",
+          "text": "A obrigação de indenizar o dano causado pelo crime depende de declaração expressa e motivada na sentença penal.",
+          "distractorAnalysis": "Errada. A obrigação de indenizar é efeito genérico (art. 91, I), portanto automático."
+        },
+        {
+          "letter": "D",
+          "text": "A perda do cargo público ocorre apenas nos crimes funcionais, jamais nos crimes comuns.",
+          "distractorAnalysis": "Errada. O art. 92, I, 'b', prevê perda do cargo nos demais casos quando aplicada pena privativa de liberdade por tempo superior a 4 anos."
+        },
+        {
+          "letter": "E",
+          "text": "A inabilitação para dirigir veículo aplica-se a qualquer crime culposo de trânsito, mesmo sem uso doloso do automóvel.",
+          "distractorAnalysis": "Errada. O art. 92, III, aplica-se quando o veículo for utilizado como meio para a prática de crime DOLOSO."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Pelo art. 92, parágrafo único, do CP, os efeitos específicos da condenação não são automáticos e exigem motivação expressa na sentença."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-037",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 37,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Segundo o art. 100 do Código Penal, a respeito da natureza e da titularidade da ação penal, assinale a alternativa correta.",
+      "objectiveExplanation": "A ação penal é pública, salvo quando a lei expressamente a declara privativa do ofendido; no silêncio da lei, entende-se que a ação é pública incondicionada.",
+      "deepExplanation": "O art. 100 do CP determina que a regra geral é a ação penal pública incondicionada, promovida pelo Ministério Público por meio de denúncia. Para que seja pública condicionada (à representação do ofendido ou requisição do Ministro da Justiça) ou privada (promovida pelo ofendido via queixa-crime), a lei precisa declarar expressamente. Ex.: crimes contra a honra em regra são de ação penal privada (art. 145).",
+      "legalFoundation": "Art. 100, caput e §§ 1º a 4º, e art. 103 do Código Penal.",
+      "resolutionStrategy": "1) No silêncio do tipo penal = ação penal pública incondicionada. 2) Ação condicionada ou privada exige menção expressa na lei ('somente se procede mediante representação/queixa').",
+      "trapAnalysis": "Afirmar que a ação penal privada é promovida pelo Ministério Público ou que o prazo decadencial da representação/queixa é de 1 ano (o correto é 6 meses, art. 103).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "No silêncio da lei penal, presume-se que a ação penal é pública condicionada à representação do ofendido.",
+          "distractorAnalysis": "Errada. No silêncio da lei, a ação penal é pública incondicionada."
+        },
+        {
+          "letter": "B",
+          "text": "A ação penal é pública, salvo quando a lei expressamente a declara privativa do ofendido.",
+          "distractorAnalysis": "Correta. Transcreve literalmente o art. 100, caput, do Código Penal."
+        },
+        {
+          "letter": "C",
+          "text": "A ação penal de iniciativa privada é promovida pelo Ministério Público mediante denúncia assinada pelo ofendido.",
+          "distractorAnalysis": "Errada. A ação privada é promovida pelo ofendido ou seu representante legal, mediante queixa (art. 100, § 2º)."
+        },
+        {
+          "letter": "D",
+          "text": "O ofendido decai do direito de queixa ou de representação se não o exercer no prazo de um ano contado do dia do crime.",
+          "distractorAnalysis": "Errada. Pelo art. 103 do CP, o prazo decadencial é de seis meses contado, em regra, do dia em que veio a saber quem é o autor do crime."
+        },
+        {
+          "letter": "E",
+          "text": "A renúncia ao direito de queixa é ato bilateral e exige aceitação do querelado.",
+          "distractorAnalysis": "Errada. A renúncia é ato unilateral; quem é bilateral e exige aceitação do querelado é o perdão do ofendido (art. 106, III)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 100, caput, do CP estabelece que a ação penal é pública como regra, salvo declaração legal expressa em sentido contrário."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-038",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 38,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 107 do Código Penal enumera causas de extinção da punibilidade. Sobre esses institutos, assinale a alternativa correta.",
+      "objectiveExplanation": "A morte do agente, a anistia, a graça, o indulto, a abolitio criminis e a prescrição extinguem a punibilidade do fato.",
+      "deepExplanation": "São causas extintivas da punibilidade do art. 107 do CP: I - morte do agente; II - anistia, graça ou indulto; III - lei que não mais considera o fato como criminoso; IV - prescrição, decadência ou perempção; V - renúncia ou perdão aceito nos crimes de ação privada; VI - retratação do agente nos casos em que a lei admite; IX - perdão judicial nos casos previstos em lei. Atenção: o perdão do ofendido exige aceitação do réu (ato bilateral) e só cabe na ação privada; já a sentença que concede perdão judicial não será considerada para efeitos de reincidência (art. 120 e Súmula 18 do STJ).",
+      "legalFoundation": "Art. 107, I a IX, e art. 120 do Código Penal; Súmula 18 do STJ.",
+      "resolutionStrategy": "1) Confira cada instituto com o rol do art. 107. 2) Lembre-se de que perdão judicial ≠ perdão do ofendido (o judicial é ato do juiz, independe de aceitação e não gera reincidência). 3) Retratação só cabe quando a lei admite (ex.: calúnia e difamação, não na injúria).",
+      "trapAnalysis": "Confundir graça/indulto (atos do Presidente da República — art. 84, XII, CF) com anistia (lei do Congresso Nacional), ou dizer que retratação cabe na injúria.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O perdão judicial depende de aceitação prévia do réu e é considerado para fins de reincidência futura.",
+          "distractorAnalysis": "Errada. O perdão judicial é ato unilateral do juiz previsto em lei e não é considerado para efeitos de reincidência (art. 120 do CP)."
+        },
+        {
+          "letter": "B",
+          "text": "A retratação do agente extingue a punibilidade em todos os crimes contra a honra, incluindo a injúria.",
+          "distractorAnalysis": "Errada. O art. 143 do CP admite retratação apenas na calúnia e na difamação, nunca na injúria."
+        },
+        {
+          "letter": "C",
+          "text": "A morte do agente, a anistia, a graça, o indulto, a abolitio criminis e a prescrição extinguem a punibilidade.",
+          "distractorAnalysis": "Correta. Todos constam expressamente no rol do art. 107, incisos I, II, III e IV, do Código Penal."
+        },
+        {
+          "letter": "D",
+          "text": "A anistia é concedida por decreto do Presidente da República e apaga apenas os efeitos civis da condenação.",
+          "distractorAnalysis": "Errada. A anistia depende de lei ordinária do Congresso Nacional (art. 48, VIII, CF) e apaga os efeitos penais, mantendo os civis."
+        },
+        {
+          "letter": "E",
+          "text": "O perdão do ofendido aplica-se aos crimes de ação penal pública incondicionada.",
+          "distractorAnalysis": "Errada. O perdão do ofendido cabe exclusivamente na ação penal privada (art. 107, V, do CP)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Morte do agente, anistia, graça, indulto, abolitio criminis e prescrição integram o rol do art. 107 do CP."
+      }
+    }
+  ]
+}

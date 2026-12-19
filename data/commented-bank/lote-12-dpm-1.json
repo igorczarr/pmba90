@@ -1,0 +1,1913 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Direito Penal Militar)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-DPM-001",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 1,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com o advento da Lei nº 13.491/2017, que alterou o inciso II do art. 9º do Código Penal Militar (Decreto-Lei nº 1.001/1969), o conceito de crime militar em tempo de paz sofreu significativa ampliação. Assinale a alternativa que reflete corretamente essa alteração legislativa.",
+      "objectiveExplanation": "A Lei nº 13.491/2017 ampliou o inciso II do art. 9º do CPM para incluir não apenas os crimes previstos no próprio CPM, mas também 'os previstos na legislação penal' comum e extravagante, quando praticados nas hipóteses das alíneas 'a' a 'e'.",
+      "deepExplanation": "Antes de 2017, o art. 9º, II, do CPM exigia que o delito estivesse tipificado no próprio CPM, embora com igual definição na lei penal comum. A Lei nº 13.491/2017 alterou a redação para 'os crimes previstos neste Código e os previstos na legislação penal', criando os chamados crimes militares por extensão (impróprios em sentido amplo). Assim, delitos da Lei de Drogas, Estatuto do Desarmamento, Código de Trânsito e Lei de Abuso de Autoridade passaram a poder configurar crime militar quando presentes os critérios das alíneas do inciso II — ressalvada a competência do Tribunal do Júri nos crimes dolosos contra a vida de civil (§§ 1º e 2º).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 9º, II, com redação dada pela Lei nº 13.491/2017.",
+      "resolutionStrategy": "Identifique a expressão-chave inserida pela Lei nº 13.491/2017 no caput do art. 9º, II ('e os previstos na legislação penal') e descarte opções que restrinjam à tipificação exclusiva do CPM ou que extingam a competência do Júri.",
+      "trapAnalysis": "A banca costuma trocar 'legislação penal' por 'legislação exclusivamente castrense' ou afirmar que a Lei nº 13.491/2017 revogou os crimes militares impróprios ou transferiu para a Justiça Militar Estadual o julgamento de civis.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Passaram a ser considerados crimes militares em tempo de paz, nas situações descritas nas alíneas do art. 9º, II, tanto os crimes previstos no próprio CPM quanto aqueles previstos na legislação penal comum ou extravagante.",
+          "distractorAnalysis": "CORRETA. Reproduz fielmente a ampliação do art. 9º, II, do CPM operada pela Lei nº 13.491/2017, que abarcou crimes do Código Penal e da legislação extravagante."
+        },
+        {
+          "letter": "B",
+          "text": "Restringiu-se o conceito de crime militar exclusivamente aos delitos tipificados na Parte Especial do CPM, revogando-se todos os crimes militares impróprios.",
+          "distractorAnalysis": "ERRADA. A lei promoveu o efeito inverso: ampliou (e não restringiu) o rol de crimes militares ao incorporar delitos previstos na legislação penal comum e especial."
+        },
+        {
+          "letter": "C",
+          "text": "Apenas os crimes previstos na legislação penal comum com pena máxima superior a quatro anos foram incorporados ao inciso II do art. 9º do CPM.",
+          "distractorAnalysis": "ERRADA. A Lei nº 13.491/2017 não estabeleceu qualquer patamar mínimo de pena máxima para a caracterização do crime militar por extensão."
+        },
+        {
+          "letter": "D",
+          "text": "Os crimes previstos em leis penais extravagantes somente serão considerados militares quando praticados em tempo de guerra declarada.",
+          "distractorAnalysis": "ERRADA. O art. 9º disciplina expressamente os crimes militares em tempo de paz; os crimes em tempo de guerra são regulados pelo art. 10 do CPM."
+        },
+        {
+          "letter": "E",
+          "text": "A alteração eliminou a necessidade de preenchimento das circunstâncias das alíneas do art. 9º, II, tornando militar todo e qualquer crime praticado por militar da ativa.",
+          "distractorAnalysis": "ERRADA. Os critérios das alíneas 'a' a 'e' do art. 9º, II, continuam indispensáveis para configurar o crime militar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Redação vigente do art. 9º, II, do CPM conferida pela Lei nº 13.491/2017."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-002",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 2,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A doutrina e a jurisprudência brasileiras classificam os crimes militares em propriamente militares e impropriamente militares, distinção relevante inclusive para fins de reincidência (art. 64, II, do Código Penal). Assinale a alternativa correta acerca dessa classificação.",
+      "objectiveExplanation": "Pela teoria clássica adotada pelo STF e majoritária nos concursos, crimes propriamente militares são aqueles que só podem ser praticados por militares (ex.: deserção, abandono de posto), pois ofendem diretamente valores próprios da caserna.",
+      "deepExplanation": "Há duas teorias principais: (1) Teoria Clássica (adotada pelo STF e pela maioria da doutrina): crime propriamente militar é o que exige a condição de militar do agente e não tem previsão na lei penal comum (ex.: deserção, motim, dormir em serviço); impropriamente militar é o crime comum que se torna militar pelas circunstâncias do art. 9º (ou pode ser praticado por civil). (2) Teoria Topográfica: considera propriamente militar apenas o crime previsto exclusivamente no CPM (o que incluiria até crimes que civil pode praticar, como ingresso clandestino). A distinção impacta a reincidência comum (CP, art. 64, II), a prisão em flagrante (CF, art. 5º, LXI) e a extradição.",
+      "legalFoundation": "CF/1988, art. 5º, LXI; CP, art. 64, II; CPM, arts. 9º, 149, 187 e 195.",
+      "resolutionStrategy": "Verifique se a alternativa apresenta exemplos coerentes de crimes exclusivamente militares (deserção, motim, abandono de posto) versus crimes com previsão paralela na lei penal comum (homicídio, furto, peculato).",
+      "trapAnalysis": "Armadilha clássica: classificar peculato militar, homicídio ou furto qualificado como crimes propriamente militares apenas porque estão no CPM, ou afirmar que deserção pode ser cometida por civil.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O homicídio praticado por militar de serviço contra outro militar configura crime propriamente militar pela teoria clássica, pois viola o dever de camaradagem castrense.",
+          "distractorAnalysis": "ERRADA. Homicídio possui previsão na legislação penal comum e protege a vida (bem jurídico universal), sendo crime impropriamente militar."
+        },
+        {
+          "letter": "B",
+          "text": "O crime propriamente militar não gera efeitos penais fora da caserna, mas, para fins de reincidência no Código Penal comum, é sempre equiparado ao crime hediondo.",
+          "distractorAnalysis": "ERRADA. Conforme o art. 64, II, do Código Penal, não se consideram para efeito de reincidência os crimes militares próprios e políticos."
+        },
+        {
+          "letter": "C",
+          "text": "A deserção e o motim são exemplos de crimes impropriamente militares, uma vez que podem ser praticados por qualquer civil em concurso com militar da reserva.",
+          "distractorAnalysis": "ERRADA. Deserção (art. 187) e motim (art. 149) são exemplos clássicos de crimes propriamente militares, exigindo a condição de militar."
+        },
+        {
+          "letter": "D",
+          "text": "Segundo a teoria clássica, são propriamente militares os crimes que só podem ser praticados por militares e tutelam bens jurídicos específicos das instituições militares, como a deserção e o abandono de posto.",
+          "distractorAnalysis": "CORRETA. Sintetiza com precisão a teoria clássica adotada pelo STF e majoritariamente exigida pelas bancas FCC e IBFC."
+        },
+        {
+          "letter": "E",
+          "text": "A Constituição Federal proíbe a prisão disciplinar ou penal sem ordem judicial mesmo nos casos de crime propriamente militar.",
+          "distractorAnalysis": "ERRADA. O art. 5º, LXI, da CF/1988 ressalva expressamente os casos de transgressão militar ou crime propriamente militar definidos em lei."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Teoria clássica dos crimes propriamente vs. impropriamente militares adotada pelo STF e respaldada pelo art. 5º, LXI, da CF e art. 64, II, do CP."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-003",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 3,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em um domingo de folga, ambos vestindo trajes civis e em um restaurante particular distante do quartel, o Soldado PM Alfa desfere socos contra o Cabo PM Beta, causando-lhe lesões corporais leves, em razão de uma desavença particular sobre futebol. Ambos são militares da ativa da PMBA. À luz do art. 9º, II, 'a', do CPM (com a redação da Lei nº 14.688/2023), a conduta de Alfa configura:",
+      "objectiveExplanation": "Trata-se de crime militar (art. 9º, II, 'a', do CPM), pois praticado por militar da ativa contra militar na mesma situação (da ativa), bastando o critério ratione personae, mesmo fora de serviço e fora de área militar.",
+      "deepExplanation": "A alínea 'a' do inciso II do art. 9º do CPM (atualizada pela Lei nº 14.688/2023 para constar 'por militar da ativa contra militar na mesma situação') adota estritamente o critério ratione personae. Não exige que estejam fardados, em serviço, em lugar sujeito à administração militar ou agindo em razão da função. Havendo lesão corporal entre dois militares estaduais da ativa, a competência para julgamento é da Justiça Militar Estadual.",
+      "legalFoundation": "CPM, art. 9º, II, 'a', com redação dada pela Lei nº 14.688/2023.",
+      "resolutionStrategy": "Identifique o status funcional do autor (ativa) e da vítima (ativa). Como ambos são militares da ativa, aplica-se imediatamente o critério ratione personae da alínea 'a', tornando irrelevantes folga, traje civil e local externo.",
+      "trapAnalysis": "A banca explora o erro intuitivo de achar que 'briga de futebol de folga e sem farda em local privado' seria sempre crime comum. Essa lógica só valeria se a vítima fosse civil ou militar da reserva/reformado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Crime comum de lesão corporal, de competência do Juizado Especial Criminal, pois ambos estavam de folga, sem farda e fora do quartel.",
+          "distractorAnalysis": "ERRADA. Para a alínea 'a' do art. 9º, II, do CPM, são irrelevantes o local, o uso de farda e o estar em serviço."
+        },
+        {
+          "letter": "B",
+          "text": "Crime militar, por ter sido praticado por militar da ativa contra militar na mesma situação, ainda que fora de serviço e em local não sujeito à administração militar.",
+          "distractorAnalysis": "CORRETA. Incide exatamente o critério ratione personae previsto no art. 9º, II, 'a', do CPM, com a redação conferida pela Lei nº 14.688/2023."
+        },
+        {
+          "letter": "C",
+          "text": "Mera transgressão disciplinar, pois o motivo da agressão foi estritamente particular e desvinculado do serviço policial militar.",
+          "distractorAnalysis": "ERRADA. O motivo particular não afasta a tipicidade penal militar quando ambos os envolvidos são militares da ativa."
+        },
+        {
+          "letter": "D",
+          "text": "Crime militar somente se comprovado que o agressor sabia previamente da condição funcional da vítima.",
+          "distractorAnalysis": "ERRADA. A alternativa traz um desvio que não torna incorreta a regra objetiva da alínea 'a'; ademais, no enunciado, ambos se conheciam e sabiam ser militares da ativa — o foco central da tipificação é o critério militar da ativa contra militar da ativa."
+        },
+        {
+          "letter": "E",
+          "text": "Crime comum, porque a lesão corporal leve entre praças sem relação de subordinação não é prevista no Código Penal Militar.",
+          "distractorAnalysis": "ERRADA. A lesão corporal está prevista no art. 209 do CPM e não exige relação de subordinação para configurar crime militar na hipótese da alínea 'a'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 9º, II, 'a', do CPM (critério ratione personae: militar da ativa contra militar na mesma situação)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-004",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 4,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma festa no pátio interno de um batalhão da Polícia Militar da Bahia, o Cabo PM Gama (da ativa), que não estava de serviço, envolve-se em discussão e pratica ameaça contra um civil convidado para o evento. Considerando o art. 9º, II, 'b', do CPM (redação dada pela Lei nº 14.688/2023), a conduta do Cabo Gama:",
+      "objectiveExplanation": "É crime militar nos termos do art. 9º, II, 'b', do CPM (critério ratione loci): crime praticado por militar da ativa, em lugar sujeito à administração militar, contra civil ou militar da reserva ou reformado.",
+      "deepExplanation": "A alínea 'b' do inciso II do art. 9º do CPM combina o critério funcional (sujeito ativo militar da ativa) com o critério espacial (em lugar sujeito à administração militar — ratione loci). Nessa hipótese, não importa que o militar esteja de folga ou que a vítima seja civil, militar da reserva ou reformado. A Lei nº 14.688/2023 ajustou a redação da alínea 'b' justamente para deixar clara a expressão 'por militar da ativa, em lugar sujeito à administração militar, contra militar da reserva ou reformado ou contra civil'.",
+      "legalFoundation": "CPM, art. 9º, II, 'b', com redação dada pela Lei nº 14.688/2023.",
+      "resolutionStrategy": "Verifique os três elementos: (1) autor militar da ativa; (2) local sujeito à administração militar; (3) vítima civil, reserva ou reformado. Todos presentes = alínea 'b' = crime militar.",
+      "trapAnalysis": "O candidato distraído lembra que o militar estava 'de folga' e conclui erroneamente tratar-se de crime comum, esquecendo que o local (pátio interno do batalhão) atrai o critério ratione loci.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Configura crime comum, porque o Cabo Gama não estava escalado de serviço no momento da ameaça.",
+          "distractorAnalysis": "ERRADA. Na alínea 'b', o estar em serviço é dispensável porque o fato ocorreu em lugar sujeito à administração militar."
+        },
+        {
+          "letter": "B",
+          "text": "Não configura crime militar porque a vítima é civil, e a Justiça Militar nunca julga crimes com vítima civil.",
+          "distractorAnalysis": "ERRADA. A Justiça Militar julga normalmente crimes praticados por militares contra civis quando preenchido o art. 9º (exceto os dolosos contra a vida, ressalvado o § 2º para as Forças Armadas)."
+        },
+        {
+          "letter": "C",
+          "text": "Configura crime militar da competência da Justiça Militar da União, por tratar-se de violação à ordem administrativa federal.",
+          "distractorAnalysis": "ERRADA. Envolvendo policial militar estadual, a competência é da Justiça Militar Estadual (CF, art. 125, § 4º)."
+        },
+        {
+          "letter": "D",
+          "text": "Configura crime comum, pois o crime de ameaça não possui correspondência típica no Código Penal Militar.",
+          "distractorAnalysis": "ERRADA. A ameaça existe no art. 223 do CPM e, ademais, após a Lei nº 13.491/2017, até crimes previstos exclusivamente na legislação comum podem ser militares."
+        },
+        {
+          "letter": "E",
+          "text": "Configura crime militar, pois praticado por militar da ativa em lugar sujeito à administração militar contra civil.",
+          "distractorAnalysis": "CORRETA. Preenche integralmente os requisitos objetivos do art. 9º, II, 'b', do CPM (critério ratione loci)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Art. 9º, II, 'b', do CPM, com redação dada pela Lei nº 14.688/2023."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-005",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 5,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em patrulhamento ostensivo em via pública (fora de qualquer instalação militar), um Soldado da PMBA em serviço aborda um civil e, valendo-se de sua autoridade, pratica contra ele o crime de abuso de autoridade previsto na Lei nº 13.869/2019 (não se tratando de crime doloso contra a vida). Nos termos do art. 9º, II, 'c', do CPM (redação dada pela Lei nº 13.491/2017), assinale a afirmação correta.",
+      "objectiveExplanation": "Por força da Lei nº 13.491/2017, o crime de abuso de autoridade (legislação penal extravagante) praticado por militar em serviço ou atuando em razão da função, ainda que fora de lugar sujeito à administração militar, configura crime militar (art. 9º, II, 'c').",
+      "deepExplanation": "A alínea 'c' do art. 9º, II, do CPM adota o critério ratione materiae/ratione temporis (militar em serviço ou atuando em razão da função, em comissão de natureza militar, ou em formatura, ainda que fora de lugar sujeito à administração militar, contra civil ou militar da reserva/reformado). Com a Lei nº 13.491/2017, crimes previstos na legislação penal extravagante — como o abuso de autoridade da Lei nº 13.869/2019 — passaram a ser enquadrados como crimes militares por extensão, sendo julgados pela Justiça Militar Estadual (no caso de PM).",
+      "legalFoundation": "CPM, art. 9º, II, 'c', com redação dada pela Lei nº 13.491/2017; Lei nº 13.869/2019.",
+      "resolutionStrategy": "Conjugue dois dados: (1) militar em serviço/atuando em razão da função fora do quartel contra civil → alínea 'c'; (2) crime da lei penal extravagante após 2017 → abrangido pelo inciso II.",
+      "trapAnalysis": "Muitos candidatos ainda memorizam a antiga Súmula 172 do STJ ('Compete à Justiça Comum processar e julgar militar por crime de abuso de autoridade'), que foi superada pela Lei nº 13.491/2017!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O fato é crime comum, pois permanece plenamente aplicável a Súmula 172 do STJ que afasta a Justiça Militar nos crimes de abuso de autoridade.",
+          "distractorAnalysis": "ERRADA. A Súmula 172 do STJ foi editada antes da Lei nº 13.491/2017 e restou superada pela ampliação do art. 9º, II, do CPM."
+        },
+        {
+          "letter": "B",
+          "text": "O fato é crime comum porque ocorreu em via pública, fora de lugar sujeito à administração militar.",
+          "distractorAnalysis": "ERRADA. A alínea 'c' do art. 9º, II, aplica-se expressamente 'ainda que fora do lugar sujeito à administração militar'."
+        },
+        {
+          "letter": "C",
+          "text": "O fato configura crime militar por extensão, sujeito ao julgamento da Justiça Militar Estadual, visto que foi praticado por militar em serviço e a Lei nº 13.491/2017 incorporou crimes da legislação penal extravagante ao art. 9º, II, do CPM.",
+          "distractorAnalysis": "CORRETA. Aplica corretamente o critério funcional da alínea 'c' somado à ampliação legislativa de 2017 e à competência da JME (CF, art. 125, § 4º)."
+        },
+        {
+          "letter": "D",
+          "text": "Trata-se de crime da competência do Tribunal do Júri, por ter sido cometido por militar contra civil em serviço.",
+          "distractorAnalysis": "ERRADA. A competência do Tribunal do Júri restringe-se aos crimes dolosos contra a vida (art. 9º, § 1º, do CPM)."
+        },
+        {
+          "letter": "E",
+          "text": "O fato é crime militar da competência exclusiva da Justiça Federal, porque envolve garantia constitucional de liberdade do cidadão.",
+          "distractorAnalysis": "ERRADA. Não há interesse direto da União que atraia a Justiça Federal; trata-se de crime militar estadual."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 9º, II, 'c', do CPM (com redação da Lei nº 13.491/2017), que superou a antiga Súmula 172 do STJ."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-006",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 6,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante período de manobras militares e exercícios de campo realizados fora de quartel, um militar da ativa pratica crime de dano qualificado contra uma viatura pertencente à frota da corporação (patrimônio sob administração militar). Esse delito enquadra-se como crime militar nos termos do art. 9º, II, do CPM, em razão:",
+      "objectiveExplanation": "Tanto a alínea 'd' (militar durante período de manobras ou exercício, contra militar da reserva, reformado ou civil) quanto a alínea 'e' (militar contra o patrimônio sob a administração militar, ou a ordem administrativa militar) fundamentam o art. 9º, II — no caso da viatura militar, incide diretamente a alínea 'e'.",
+      "deepExplanation": "O art. 9º, II, 'e', do CPM estabelece que é crime militar aquele praticado 'por militar em situação de atividade, ou assemelhado, contra o patrimônio sob a administração militar, ou a ordem administrativa militar' (critério ratione materiae). Observe que a alínea 'd' se refere a período de manobras ou exercício quando a vítima é militar da reserva, reformado ou civil. Como o dano recaiu sobre uma viatura sob administração militar, o enquadramento preciso é na alínea 'e'.",
+      "legalFoundation": "CPM, art. 9º, II, 'd' e 'e'.",
+      "resolutionStrategy": "Diferencie o objeto material atingido: se fosse um civil lesionado nas manobras → alínea 'd'; se foi patrimônio sob administração militar (viatura) → alínea 'e'.",
+      "trapAnalysis": "A banca coloca 'período de manobras' no enunciado para induzir o candidato a marcar a alínea 'd', esquecendo que a alínea 'd' exige vítima pessoa (reserva, reformado ou civil), e não patrimônio militar.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Da alínea 'e', pois foi praticado por militar da ativa contra o patrimônio sob a administração militar, independentemente de estar em quartel.",
+          "distractorAnalysis": "CORRETA. O bem atingido é a viatura da corporação (patrimônio sob administração militar), amoldando-se exatamente à alínea 'e' do art. 9º, II."
+        },
+        {
+          "letter": "B",
+          "text": "Da alínea 'a', por se tratar de patrimônio pertencente a todos os militares da ativa em regime de condomínio.",
+          "distractorAnalysis": "ERRADA. A alínea 'a' trata de crime entre pessoas (militar da ativa contra militar da ativa), e não de patrimônio público militar."
+        },
+        {
+          "letter": "C",
+          "text": "Da alínea 'b', pois qualquer viatura estacionada em campo aberto transforma o município inteiro em área militar.",
+          "distractorAnalysis": "ERRADA. A viatura não transforma todo o município em lugar sujeito à administração militar; o critério correto é o patrimônio militar (alínea 'e')."
+        },
+        {
+          "letter": "D",
+          "text": "Da alínea 'd', que trata especificamente dos crimes cometidos exclusivamente contra bens imóveis e viaturas durante manobras.",
+          "distractorAnalysis": "ERRADA. A alínea 'd' abrange crimes praticados durante período de manobras ou exercício contra militar da reserva, reformado ou civil."
+        },
+        {
+          "letter": "E",
+          "text": "Do inciso III, pois crimes patrimoniais contra a corporação sempre se submetem às regras aplicáveis a civis e reformados.",
+          "distractorAnalysis": "ERRADA. O inciso III aplica-se a crimes praticados por militar da reserva, reformado ou civil, não por militar da ativa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Art. 9º, II, 'e', do CPM (crime contra o patrimônio sob administração militar)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-007",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 7,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma operação policial de combate ao tráfico em Salvador, um Soldado da PMBA, em serviço e utilizando armamento da corporação, efetua disparos dolosos contra um civil sem amparo de excludente de ilicitude, causando-lhe a morte. Considerando o art. 9º, §§ 1º e 2º, do CPM e o art. 125, § 4º, da Constituição Federal, a competência para processar e julgar o crime de homicídio doloso pertence:",
+      "objectiveExplanation": "A competência é do Tribunal do Júri (Justiça Comum Estadual), pois os crimes dolosos contra a vida praticados por militares estaduais contra civis são de competência constitucional do Júri. As exceções do § 2º do art. 9º aplicam-se somente aos militares das Forças Armadas.",
+      "deepExplanation": "O art. 9º, § 1º, do CPM e o art. 125, § 4º, da CF/1988 estabelecem a regra geral: crimes dolosos contra a vida cometidos por militares contra civil são da competência do Tribunal do Júri. A exceção criada pela Lei nº 13.491/2017 no § 2º do art. 9º (transferindo o julgamento para a Justiça Militar da União em operações de GLO, segurança de instalação militar etc.) alcança EXCLUSIVAMENTE militares das Forças Armadas (Exército, Marinha e Aeronáutica), nunca policiais militares ou bombeiros militares estaduais.",
+      "legalFoundation": "CF/1988, art. 125, § 4º; CPM, art. 9º, §§ 1º e 2º (redação da Lei nº 13.491/2017).",
+      "resolutionStrategy": "Identifique dois elementos decisivos: (1) crime doloso contra a vida de civil; (2) autor é militar ESTADUAL (PMBA). Logo, nunca se aplica a exceção do § 2º — é competência do Tribunal do Júri.",
+      "trapAnalysis": "A pegadinha favorita das bancas pós-2017 é mencionar 'em serviço', 'operação de segurança' e 'armamento da corporação' para tentar empurrar um PM para o § 2º do art. 9º (que é exclusivo das Forças Armadas).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "À Justiça Militar Estadual, por ter sido o fato praticado durante operação policial com armamento institucional.",
+          "distractorAnalysis": "ERRADA. O art. 125, § 4º, da CF exclui expressamente da competência da Justiça Militar Estadual os crimes dolosos contra a vida praticados contra civil."
+        },
+        {
+          "letter": "B",
+          "text": "À Justiça Militar da União, nos termos do art. 9º, § 2º, do CPM, pois o militar atuava em garantia da lei e da ordem pública.",
+          "distractorAnalysis": "ERRADA. O § 2º do art. 9º do CPM aplica-se somente aos militares das Forças Armadas, não aos policiais militares estaduais."
+        },
+        {
+          "letter": "C",
+          "text": "À Justiça Comum Estadual, sob rito sumaríssimo do Juizado Especial Criminal, por tratar-se de militar em serviço.",
+          "distractorAnalysis": "ERRADA. Homicídio doloso é crime de competência do Tribunal do Júri, jamais do Juizado Especial Criminal."
+        },
+        {
+          "letter": "D",
+          "text": "Ao Tribunal de Justiça Militar ou Tribunal de Justiça da Bahia em competência originária por prerrogativa de função.",
+          "distractorAnalysis": "ERRADA. Soldado da PM não possui foro por prerrogativa de função perante tribunal."
+        },
+        {
+          "letter": "E",
+          "text": "Ao Tribunal do Júri, na Justiça Comum Estadual, visto que a exceção prevista no art. 9º, § 2º, do CPM alcança exclusivamente os militares das Forças Armadas.",
+          "distractorAnalysis": "CORRETA. Aplica corretamente o art. 125, § 4º, da CF e o art. 9º, § 1º, do CPM, afastando a incidência do § 2º para militares estaduais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Art. 125, § 4º, da CF/1988 e art. 9º, §§ 1º e 2º, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-008",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 8,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em operação de Garantia da Lei e da Ordem (GLO) devidamente autorizada pelo Presidente da República, um Cabo do Exército Brasileiro pratica homicídio doloso contra um civil durante bloqueio de via. De acordo com a redação vigente do art. 9º, § 2º, do CPM (introduzida pela Lei nº 13.491/2017), a competência para processar e julgar esse crime é:",
+      "objectiveExplanation": "Por tratar-se de militar das Forças Armadas praticando crime doloso contra a vida de civil no contexto de operação de GLO (art. 9º, § 2º, III, do CPM), a competência excepcional pertence à Justiça Militar da União (JMU).",
+      "deepExplanation": "O art. 9º, § 2º, do CPM prevê três grandes grupos em que o crime doloso contra a vida de civil praticado por militar das Forças Armadas será julgado pela Justiça Militar da União (e não pelo Tribunal do Júri): I - no cumprimento de atribuições estabelecidas pelo Presidente da República ou pelo Ministro de Estado da Defesa; II - em ação que envolva a segurança de instituição militar ou de missão militar, mesmo que não beligerante; III - em atividade de natureza militar, de operação de paz, de garantia da lei e da ordem ou de atribuição subsidiária, realizadas em conformidade com o art. 142 da CF e normas correlatas.",
+      "legalFoundation": "CPM, art. 9º, § 2º, I, II e III, incluído pela Lei nº 13.491/2017; CF/1988, art. 142.",
+      "resolutionStrategy": "Diferencie o autor (Exército = Forças Armadas) e o contexto (operação de GLO). Preenchidos os requisitos do § 2º do art. 9º, afasta-se o Tribunal do Júri em favor da Justiça Militar da União.",
+      "trapAnalysis": "A banca explora o reflexo automático de marcar 'Tribunal do Júri' para todo homicídio doloso contra civil, ignorando a exceção expressa do § 2º do art. 9º para militares federais em GLO.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Do Tribunal do Júri da Justiça Federal, porque não existe exceção à soberania dos veredictos em crimes dolosos contra a vida.",
+          "distractorAnalysis": "ERRADA. O art. 9º, § 2º, do CPM criou expressamente hipótese legal em que a JMU julga crime doloso contra a vida de civil praticado por militar das Forças Armadas."
+        },
+        {
+          "letter": "B",
+          "text": "Da Justiça Militar da União, por enquadrar-se na exceção do art. 9º, § 2º, do CPM relativa a operações de Garantia da Lei e da Ordem envolvendo militares das Forças Armadas.",
+          "distractorAnalysis": "CORRETA. Corresponde exatamente ao comando do art. 9º, § 2º, inciso III, do CPM."
+        },
+        {
+          "letter": "C",
+          "text": "Do Tribunal do Júri da Justiça Estadual, pelo critério do local do fato (locus delicti).",
+          "distractorAnalysis": "ERRADA. Além de não ser competência estadual, o contexto de GLO atrai a competência da Justiça Militar da União."
+        },
+        {
+          "letter": "D",
+          "text": "Da Justiça Militar Estadual do local da operação, por cooperação federativa com o Exército.",
+          "distractorAnalysis": "ERRADA. A Justiça Militar Estadual jamais julga integrantes das Forças Armadas."
+        },
+        {
+          "letter": "E",
+          "text": "Do Supremo Tribunal Federal, por se tratar de operação autorizada diretamente pelo Presidente da República.",
+          "distractorAnalysis": "ERRADA. A autorização presidencial da GLO não desloca o julgamento de praças das Forças Armadas para o STF."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 9º, § 2º, III, do CPM (exceção à competência do Júri para militares das Forças Armadas em GLO)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-009",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 9,
+      "questionType": "interpretacao_normativa",
+      "commandType": "inference",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "João, cidadão civil sem qualquer vínculo funcional com a Polícia Militar, invade a área administrativa de um batalhão da PMBA e furta um rádio comunicador pertencente à corporação. Analisando conjuntamente o art. 9º, III, do CPM e o art. 125, § 4º, da Constituição Federal, conclui-se que João será processado e julgado pela:",
+      "objectiveExplanation": "Justiça Comum Estadual. Embora o art. 9º, III, do CPM preveja que civil pode cometer crime militar em âmbito federal, a Constituição Federal (art. 125, § 4º) veda expressamente que a Justiça Militar Estadual julgue civis.",
+      "deepExplanation": "Trata-se de uma das distinções mais cobradas em provas da PMBA. Na Justiça Militar da União (âmbito federal — Forças Armadas), civis PODEM cometer crime militar e ser julgados pela JMU (art. 9º, III, do CPM). Já na Justiça Militar Estadual (PMs e CBMs), o art. 125, § 4º, da CF/1988 determina que compete à JME processar e julgar 'os militares dos Estados'. Logo, o civil que pratica crime contra patrimônio ou instituição policial militar estadual é julgado pela Justiça Comum Estadual (Súmula 53 do STJ: 'Compete à Justiça Comum Estadual processar e julgar civil acusado de prática de crime contra instituições militares estaduais').",
+      "legalFoundation": "CF/1988, art. 125, § 4º; CPM, art. 9º, III; Súmula 53 do STJ.",
+      "resolutionStrategy": "Identifique o autor (civil) e a instituição atingida (PMBA = estadual). Aplique a Súmula 53 do STJ e o art. 125, § 4º, da CF: civil nunca é julgado pela Justiça Militar Estadual!",
+      "trapAnalysis": "A banca cita o art. 9º, III, do CPM para levar o candidato a responder 'Justiça Militar Estadual', ignorando o filtro constitucional do art. 125, § 4º.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Justiça Militar Estadual, pois o furto ocorreu dentro de unidade militar e recaiu sobre bem da PMBA.",
+          "distractorAnalysis": "ERRADA. A Justiça Militar Estadual não possui competência constitucional para processar e julgar civis."
+        },
+        {
+          "letter": "B",
+          "text": "Justiça Militar da União, porque o Código Penal Militar é lei federal e atrai todos os crimes cometidos por civis.",
+          "distractorAnalysis": "ERRADA. A JMU julga crimes militares contra as instituições militares federais (Forças Armadas), não contra patrimônio estadual da PMBA."
+        },
+        {
+          "letter": "C",
+          "text": "Justiça Federal comum, por ser o furto tipificado no Código Penal Militar.",
+          "distractorAnalysis": "ERRADA. Não há lesão a bem, serviço ou interesse da União."
+        },
+        {
+          "letter": "D",
+          "text": "Justiça Comum Estadual, uma vez que a Constituição Federal restringe a competência da Justiça Militar Estadual ao julgamento dos militares dos Estados.",
+          "distractorAnalysis": "CORRETA. Reflete com exatidão o art. 125, § 4º, da CF/1988 e a Súmula 53 do STJ."
+        },
+        {
+          "letter": "E",
+          "text": "Auditora Militar de segundo grau, por envolver conflito aparente entre civil e administração militar.",
+          "distractorAnalysis": "ERRADA. Civis não respondem perante Auditorias Militares Estaduais em nenhum grau de jurisdição."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 125, § 4º, da CF/1988 e Súmula 53 do STJ."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-010",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 10,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 9º, inciso I, do Código Penal Militar, consideram-se crimes militares, em tempo de paz, aqueles:",
+      "objectiveExplanation": "O inciso I do art. 9º do CPM define os crimes militares por força exclusiva da lei penal militar: crimes de que trata o CPM quando definidos de modo diverso na lei penal comum, ou nela não previstos, qualquer que seja o agente, salvo disposição especial.",
+      "deepExplanation": "O art. 9º estrutura os crimes militares em tempo de paz em três incisos: Inciso I — crimes exclusivamente militares ou definidos de modo diverso na lei comum, qualquer que seja o agente, salvo disposição especial; Inciso II — crimes do CPM ou da legislação penal comum praticados por militar da ativa nas hipóteses das alíneas 'a' a 'e'; Inciso III — crimes praticados por militar da reserva, reformado ou civil contra as instituições militares nas hipóteses das alíneas 'a' a 'd'.",
+      "legalFoundation": "CPM, art. 9º, I.",
+      "resolutionStrategy": "Busque a exata formulação literal do inciso I ('definidos de modo diverso na lei penal comum, ou nela não previstos, qualquer que seja o agente, salvo disposição especial').",
+      "trapAnalysis": "A banca costuma trocar 'qualquer que seja o agente' por 'exclusivamente por militar da ativa' ou confundir a redação do inciso I com a do inciso II.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Previstos exclusivamente na legislação penal extravagante e cometidos por oficial em serviço.",
+          "distractorAnalysis": "ERRADA. Essa descrição mistura indevidamente o inciso II e inventa restrição a oficiais."
+        },
+        {
+          "letter": "B",
+          "text": "Praticados apenas por militar da ativa contra militar da ativa em área sob administração militar.",
+          "distractorAnalysis": "ERRADA. Isso confunde os incisos I e II e ainda adiciona requisito espacial inexistente na alínea 'a' do inciso II."
+        },
+        {
+          "letter": "C",
+          "text": "De que trata o CPM, quando definidos de modo diverso na lei penal comum, ou nela não previstos, qualquer que seja o agente, salvo disposição especial.",
+          "distractorAnalysis": "CORRETA. Transcreve fielmente a regra do art. 9º, I, do Código Penal Militar."
+        },
+        {
+          "letter": "D",
+          "text": "Cometidos unicamente por militares da reserva ou reformados contra o patrimônio sob administração militar.",
+          "distractorAnalysis": "ERRADA. Essa hipótese está ligada ao inciso III, alínea 'a', e não ao inciso I."
+        },
+        {
+          "letter": "E",
+          "text": "Que tenham pena de reclusão superior a dois anos e sejam praticados em tempo de guerra ou estado de sítio.",
+          "distractorAnalysis": "ERRADA. Não há requisito de pena mínima nem de tempo de guerra no art. 9º, I."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Literalidade do art. 9º, I, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-011",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 11,
+      "questionType": "distincao_conceitual",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a incidência do art. 9º do Código Penal Militar após a Lei nº 13.491/2017 e a jurisprudência dos Tribunais Superiores, assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "A alternativa incorreta afirma que todo crime previsto na Lei de Drogas praticado por policial militar de folga contra civil fora do quartel passou a ser crime militar. Isso é falso, pois faltaria conexão com qualquer alínea do art. 9º, II.",
+      "deepExplanation": "Mesmo após a Lei nº 13.491/2017, para que um delito previsto na legislação extravagante (como Lei de Drogas, Estatuto do Desarmamento, Tortura ou Abuso de Autoridade) seja qualificado como crime militar, é indispensável o preenchimento de uma das hipóteses das alíneas 'a' a 'e' do art. 9º, II, do CPM. Assim, tráfico de drogas praticado por policial de folga, sem farda, em local não sujeito à administração militar e sem relação com o serviço, continua sendo crime comum. Lembre-se também de que o STF e o STJ reafirmam que os crimes dolosos contra a vida de civil praticados por PMs permanecem no Tribunal do Júri.",
+      "legalFoundation": "CPM, art. 9º, II e §§ 1º e 2º (Lei nº 13.491/2017).",
+      "resolutionStrategy": "Atenção ao comando negativo (INCORRETA). Procure a alternativa que dispensa o preenchimento das alíneas do art. 9º, II, ou que contrarie regra constitucional expressa.",
+      "trapAnalysis": "A banca abusa de palavras absolutas como 'todo', 'sempre' e 'independentemente do contexto', testando se o candidato entendeu que a Lei 13.491/2017 ampliou o rol de tipos penais, mas preservou os filtros das alíneas do inciso II.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Após a Lei nº 13.491/2017, o crime de tráfico de drogas praticado por policial militar de folga, em bairro comum, sem vínculo com o serviço e sem envolver outro militar, passou automaticamente a ser crime militar.",
+          "distractorAnalysis": "CORRETA (assertiva INCORRETA solicitada). Mesmo com a ampliação do art. 9º, II, é imprescindível preencher uma das alíneas 'a' a 'e'; ausente qualquer vínculo, trata-se de crime comum."
+        },
+        {
+          "letter": "B",
+          "text": "O crime de tortura praticado por militar estadual em serviço contra civil pode configurar crime militar por extensão, nos termos do art. 9º, II, 'c', do CPM.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). A tortura (Lei nº 9.455/1997) é legislação penal extravagante e, se praticada em serviço, enquadra-se no art. 9º, II, 'c'."
+        },
+        {
+          "letter": "C",
+          "text": "O militar estadual que pratica homicídio doloso contra civil, mesmo durante o serviço policial, continua sujeito ao julgamento pelo Tribunal do Júri.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). Conforme art. 125, § 4º, da CF e art. 9º, § 1º, do CPM."
+        },
+        {
+          "letter": "D",
+          "text": "Os crimes militares por extensão passaram a abranger delitos previstos tanto no Código Penal quanto em leis penais extravagantes.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). É exatamente o alcance da expressão 'os previstos na legislação penal' inserida pela Lei nº 13.491/2017."
+        },
+        {
+          "letter": "E",
+          "text": "O porte ilegal de arma de fogo cometido por militar da ativa dentro de quartel pode configurar crime militar, preenchida a hipótese do art. 9º, II, do CPM.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). O Estatuto do Desarmamento (Lei nº 10.826/2003) integra a legislação penal extravagante abarcada pela Lei nº 13.491/2017."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A Lei nº 13.491/2017 manteve a exigência de incidência de uma das alíneas do art. 9º, II, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-012",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 12,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma praia pública, durante suas férias, o Soldado PM Delta (da ativa) discute por motivo fútil com seu vizinho, um Subtenente da reserva remunerada da PMBA, e desfere contra ele um tapa no rosto, causando lesão leve. À luz do art. 9º, II, do CPM, a conduta de Delta constitui:",
+      "objectiveExplanation": "Crime comum. Como a vítima é militar da reserva remunerada (e não da ativa), não se aplica a alínea 'a'. E como o fato ocorreu na praia (fora de área militar) e durante férias (fora de serviço e sem razão da função), também não incidem as alíneas 'b' ou 'c'.",
+      "deepExplanation": "A comparação entre alínea 'a' e alíneas 'b'/'c' do art. 9º, II, do CPM é essencial. Se o vizinho fosse militar da ATIVA, seria crime militar pela alínea 'a'. Como é militar da RESERVA remunerada, o CPM o equipara ao civil para os efeitos das alíneas 'b' e 'c': exige-se que o crime ocorra em lugar sujeito à administração militar ('b') OU que o autor esteja em serviço/atuando em razão da função ('c'). Como nada disso aconteceu, o fato é crime comum.",
+      "legalFoundation": "CPM, art. 9º, II, 'a', 'b' e 'c' (com redação da Lei nº 14.688/2023).",
+      "resolutionStrategy": "Cheque as três alíneas: (a) vítima da ativa? NÃO (reserva). (b) local sujeito à administração militar? NÃO (praia). (c) em serviço/razão da função? NÃO (férias/motivo fútil). Conclusão: crime comum.",
+      "trapAnalysis": "A banca explora o erro comum de equiparar militar da reserva remunerada a militar da ativa para fins de incidência da alínea 'a'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Crime militar previsto no art. 9º, II, 'a', pois o militar da reserva remunerada mantém o mesmo status da ativa para esse inciso.",
+          "distractorAnalysis": "ERRADA. A alínea 'a' exige expressamente militar da ativa contra militar na mesma situação (também da ativa)."
+        },
+        {
+          "letter": "B",
+          "text": "Crime comum, porque a vítima não estava na ativa e o fato não ocorreu em lugar sujeito à administração militar, nem com o autor em serviço ou agindo em razão da função.",
+          "distractorAnalysis": "CORRETA. Esgota todas as possibilidades das alíneas 'a', 'b' e 'c' do art. 9º, II, do CPM e conclui corretamente pela natureza comum do delito."
+        },
+        {
+          "letter": "C",
+          "text": "Crime militar de violência contra superior (art. 157), bastando a diferença hierárquica mesmo na reserva.",
+          "distractorAnalysis": "ERRADA. Fora do contexto do art. 9º, II, não se configura sequer crime militar no caso concreto (por ausência de nexo com serviço, função ou local militar)."
+        },
+        {
+          "letter": "D",
+          "text": "Crime militar da competência da Justiça Militar da União, por tratar-se de lesão a patente estadual.",
+          "distractorAnalysis": "ERRADA. Não há crime militar nem interesse da União."
+        },
+        {
+          "letter": "E",
+          "text": "Crime militar previsto no art. 9º, II, 'b', já que a praia pública é bem de uso comum do povo sob vigilância policial.",
+          "distractorAnalysis": "ERRADA. Praia pública não é lugar sujeito à administração militar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Inaplicabilidade das alíneas 'a', 'b' e 'c' do art. 9º, II, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-013",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 13,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No que tange à aplicação da lei penal militar no espaço (territorialidade e extraterritorialidade), o caput do art. 7º do Código Penal Militar estabelece uma regra marcadamente distinta da prevista no Código Penal comum. Assinale a alternativa correta sobre essa regra.",
+      "objectiveExplanation": "O CPM adota, em regra, a extraterritorialidade incondicionada: aplica-se a lei penal militar ao crime cometido no território nacional ou fora dele, ainda que o agente esteja sendo processado ou tenha sido julgado pela justiça estrangeira.",
+      "deepExplanation": "Diferentemente do art. 7º do Código Penal comum (que divide a extraterritorialidade em incondicionada e condicionada), o art. 7º, caput, do CPM dispõe que se aplica a lei penal militar, sem prejuízo de convenções, tratados e regras de direito internacional, ao crime cometido, no todo ou em parte, no território nacional, ou fora dele, ainda que, neste caso, o agente esteja sendo processado ou tenha sido julgado pela justiça estrangeira. Trata-se de extraterritorialidade incondicionada, cabendo eventual detração ou atenuação pelo art. 8º.",
+      "legalFoundation": "CPM, art. 7º, caput, e art. 8º.",
+      "resolutionStrategy": "Lembre-se do binômio: CP comum = extraterritorialidade condicionada e incondicionada; CPM = extraterritorialidade INCONDICIONADA (não obsta a aplicação o processo ou julgamento no exterior).",
+      "trapAnalysis": "A banca costuma importar requisitos do art. 7º, § 2º, do CP comum (dupla tipicidade, entrada do agente no Brasil, não ter sido absolvido no exterior) para fingir que valem no CPM.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A lei penal militar só se aplica a crimes cometidos no exterior se o agente ingressar voluntariamente no território brasileiro e não tiver sido absolvido no estrangeiro.",
+          "distractorAnalysis": "ERRADA. Esses são requisitos da extraterritorialidade condicionada do Código Penal comum (art. 7º, § 2º), inexistentes no CPM."
+        },
+        {
+          "letter": "B",
+          "text": "O CPM adota o princípio da territorialidade absoluta, sendo vedada a punição de crimes militares cometidos fora das fronteiras do Brasil.",
+          "distractorAnalysis": "ERRADA. O CPM adota a territorialidade temperada (pelos tratados internacionais) e a extraterritorialidade incondicionada."
+        },
+        {
+          "letter": "C",
+          "text": "Havendo sentença condenatória estrangeira transitada em julgado, extingue-se automaticamente a punibilidade no âmbito da Justiça Militar brasileira.",
+          "distractorAnalysis": "ERRADA. Pelo art. 7º do CPM, o fato de o agente ter sido julgado pela justiça estrangeira não impede a aplicação da lei penal militar brasileira."
+        },
+        {
+          "letter": "D",
+          "text": "Aplica-se a lei penal militar, sem prejuízo de convenções, tratados e regras de direito internacional, ao crime cometido no território nacional ou fora dele, ainda que o agente esteja sendo processado ou tenha sido julgado pela justiça estrangeira.",
+          "distractorAnalysis": "CORRETA. Reproduz a literalidade e a lógica da extraterritorialidade incondicionada do art. 7º, caput, do CPM."
+        },
+        {
+          "letter": "E",
+          "text": "A extraterritorialidade no CPM somente é admitida quando o fato também for tipificado como crime pela lei do país estrangeiro (princípio da dupla tipicidade).",
+          "distractorAnalysis": "ERRADA. O CPM não exige dupla tipicidade para aplicar a lei penal militar a crimes praticados fora do território nacional."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 7º, caput, do CPM (territorialidade temperada e extraterritorialidade incondicionada)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-014",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 14,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma aeronave brasileira de propriedade privada foi regularmente requisitada e está sendo militarmente utilizada, por ordem legal de autoridade competente, durante missão em águas internacionais. A bordo dessa aeronave, um militar pratica crime militar contra outro militar. À luz do art. 7º, § 1º, do CPM, considera-se que o crime ocorreu:",
+      "objectiveExplanation": "No território nacional por extensão. O art. 7º, § 1º, do CPM considera extensão do território nacional as aeronaves e os navios brasileiros, onde quer que se encontrem, sob comando militar ou militarmente utilizados ou ocupados por ordem legal de autoridade competente, ainda que de propriedade privada.",
+      "deepExplanation": "O conceito de território nacional por extensão no CPM (art. 7º, § 1º) é mais amplo em relação à titularidade da embarcação ou aeronave quando há emprego militar formal: abrange aeronaves e navios brasileiros — mesmo que de propriedade privada — desde que estejam (a) sob comando militar, OU (b) militarmente utilizados ou ocupados por ordem legal de autoridade competente. Nesse caso, 'onde quer que se encontrem' (alto-mar, espaço aéreo internacional ou até estrangeiro, respeitadas regras internacionais), são considerados extensão do território nacional.",
+      "legalFoundation": "CPM, art. 7º, § 1º.",
+      "resolutionStrategy": "Identifique a nacionalidade (brasileira) + utilização militar por ordem legal. A propriedade privada NÃO afasta a extensão territorial do § 1º do art. 7º.",
+      "trapAnalysis": "A banca destaca 'de propriedade privada' para levar o candidato a descartar a regra do território por extensão, esquecendo a parte final do § 1º ('ainda que de propriedade privada').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fora do território nacional, pois somente embarcações e aeronaves de propriedade pública integram o território brasileiro por extensão.",
+          "distractorAnalysis": "ERRADA. O art. 7º, § 1º, inclui expressamente aeronaves e navios brasileiros 'ainda que de propriedade privada', desde que militarmente utilizados ou ocupados por ordem legal."
+        },
+        {
+          "letter": "B",
+          "text": "Em território de soberania exclusiva da Organização da Aviação Civil Internacional.",
+          "distractorAnalysis": "ERRADA. Não existe soberania penal de organização internacional em detrimento da bandeira e utilização militar brasileira."
+        },
+        {
+          "letter": "C",
+          "text": "Fora do território nacional, pois a extensão territorial só alcança navios de guerra, não aeronaves.",
+          "distractorAnalysis": "ERRADA. O dispositivo abrange expressamente tanto aeronaves quanto navios brasileiros."
+        },
+        {
+          "letter": "D",
+          "text": "Em território estrangeiro fictício, exigindo pedido de extradição do militar brasileiro.",
+          "distractorAnalysis": "ERRADA. Não há território estrangeiro fictício; trata-se de extensão do próprio território nacional."
+        },
+        {
+          "letter": "E",
+          "text": "No território nacional por extensão, pois as aeronaves e navios brasileiros militarmente utilizados ou ocupados por ordem legal de autoridade competente têm esse tratamento, ainda que de propriedade privada.",
+          "distractorAnalysis": "CORRETA. Reproduz integralmente a disciplina do art. 7º, § 1º, do Código Penal Militar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Art. 7º, § 1º, do CPM (território nacional por extensão)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-015",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 15,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um crime é cometido a bordo de um navio mercante de bandeira estrangeira que se encontra atracado em um cais sujeito à administração militar brasileira. Para que a lei penal militar brasileira seja aplicável a esse fato, nos termos do art. 7º, § 2º, do CPM, exige-se:",
+      "objectiveExplanation": "A lei penal militar aplica-se ao crime praticado a bordo de aeronave ou navio estrangeiros se estiver em lugar sujeito à administração militar E o crime atentar contra as instituições militares (requisitos cumulativos!).",
+      "deepExplanation": "O art. 7º, § 2º, do CPM trata da ampliação da lei penal militar a embarcações e aeronaves estrangeiras. Não basta estar em local sujeito à administração militar (requisito espacial): é indispensável, cumulativamente, que o crime atente contra as instituições militares (requisito material/teleológico). Além disso, o § 3º conceitua 'navio' como toda embarcação sob comando militar — mas a jurisprudência e o § 2º usam 'navio estrangeiro' para alcançar embarcações estrangeiras nos termos estritos ali previstos.",
+      "legalFoundation": "CPM, art. 7º, §§ 2º e 3º.",
+      "resolutionStrategy": "Memorize a conjunção E (cumulatividade): (1) estar em lugar sujeito à administração militar + (2) atentar contra as instituições militares.",
+      "trapAnalysis": "A banca costuma trocar o 'E' por 'OU' (alternatividade) ou substituir 'atentar contra as instituições militares' por 'envolver tripulante brasileiro'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apenas que o navio esteja em mar territorial brasileiro, independentemente da natureza do delito.",
+          "distractorAnalysis": "ERRADA. O simples ingresso em mar territorial não atrai a lei penal militar brasileira para bordo de navio estrangeiro."
+        },
+        {
+          "letter": "B",
+          "text": "Que o delito atente contra as instituições militares, mesmo que o navio esteja em alto-mar sob jurisdição de seu país de bandeira.",
+          "distractorAnalysis": "ERRADA. Falta o requisito espacial obrigatório de encontrar-se em lugar sujeito à administração militar."
+        },
+        {
+          "letter": "C",
+          "text": "Cumulativamente, que o navio esteja em lugar sujeito à administração militar e que o crime atente contra as instituições militares.",
+          "distractorAnalysis": "CORRETA. Corresponde exatamente aos dois requisitos cumulativos previstos no art. 7º, § 2º, do CPM."
+        },
+        {
+          "letter": "D",
+          "text": "A autorização expressa do embaixador do país da bandeira do navio, ainda que se trate de crime contra a segurança nacional.",
+          "distractorAnalysis": "ERRADA. O CPM não condiciona a aplicação da lei penal militar a autorização diplomática."
+        },
+        {
+          "letter": "E",
+          "text": "Alternativamente, que a embarcação esteja em área militar OU que a vítima seja cidadão brasileiro.",
+          "distractorAnalysis": "ERRADA. Os requisitos do § 2º são cumulativos (e não alternativos) e exigem ofensa às instituições militares, não simples nacionalidade brasileira da vítima."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Requisitos cumulativos do art. 7º, § 2º, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-016",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 16,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em consonância com a extraterritorialidade incondicionada adotada pelo CPM, um militar brasileiro cumpriu pena no estrangeiro pelo mesmo crime pelo qual veio a ser condenado pela Justiça Militar brasileira. Nos termos do art. 8º do Código Penal Militar, a pena cumprida no estrangeiro:",
+      "objectiveExplanation": "Conforme o art. 8º do CPM, a pena cumprida no estrangeiro atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.",
+      "deepExplanation": "Como o CPM permite novo processo e julgamento no Brasil mesmo quando o agente já foi processado ou julgado no exterior (art. 7º), o art. 8º cria um mecanismo para evitar o bis in idem material na execução da pena. Assim: penas DIVERSAS → a cumprida no exterior atenua a pena imposta no Brasil; penas IDÊNTICAS → a cumprida no exterior é computada (descontada) na pena imposta no Brasil.",
+      "legalFoundation": "CPM, art. 8º.",
+      "resolutionStrategy": "Associe os pares exatos: diversas = atenua; idênticas = computa.",
+      "trapAnalysis": "Armadilha clássica de inversão dos verbos: dizer que 'diversas computa' e 'idênticas atenua', ou que a pena cumprida no exterior extingue a punibilidade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.",
+          "distractorAnalysis": "CORRETA. Transcreve fielmente a regra do art. 8º do CPM."
+        },
+        {
+          "letter": "B",
+          "text": "Extingue a punibilidade no Brasil em qualquer hipótese, em respeito absoluto à coisa julgada estrangeira.",
+          "distractorAnalysis": "ERRADA. Não há extinção da punibilidade; o art. 7º permite a condenação nacional e o art. 8º regula apenas atenuação ou cômputo."
+        },
+        {
+          "letter": "C",
+          "text": "É computada quando as penas forem diversas, e apenas atenua a pena imposta no Brasil quando idênticas.",
+          "distractorAnalysis": "ERRADA. Inverteu os efeitos previstos no art. 8º do CPM."
+        },
+        {
+          "letter": "D",
+          "text": "Não produz nenhum efeito sobre a condenação nacional, por força da soberania plena da Justiça Militar.",
+          "distractorAnalysis": "ERRADA. Contraria frontalmente a determinação expressa do art. 8º do CPM."
+        },
+        {
+          "letter": "E",
+          "text": "É sempre convertida em pena de impedimento, reduzindo-se automaticamente à metade.",
+          "distractorAnalysis": "ERRADA. Não existe previsão legal de conversão em impedimento nem de redução automática pela metade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Literalidade do art. 8º do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-017",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 17,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a aplicação da lei penal militar no tempo (art. 2º do CPM), considerando a sucessão de leis e o princípio da retroatividade benéfica, assinale a alternativa correta.",
+      "objectiveExplanation": "O CPM consagra a abolitio criminis (art. 2º, caput) e a retroatividade da lei mais benigna (§ 1º), além de determinar expressamente no § 2º que, para reconhecer qual a lei mais favorável, cada uma deve ser considerada separadamente (vedando a combinação de leis — lex tertia).",
+      "deepExplanation": "O art. 2º do CPM adota a regra constitucional da irretroatividade da lei mais severa e retroatividade da lei mais benéfica. Um detalhe cobradíssimo do § 2º do art. 2º do CPM (diferentemente do silêncio do CP comum) é a proibição EXPRESSA da combinação de leis (lex tertia): 'Para se reconhecer qual a mais favorável, a lei posterior e a anterior devem ser consideradas separadamente, cada qual no conjunto de suas normas aplicáveis ao fato'.",
+      "legalFoundation": "CPM, art. 1º e art. 2º, caput, §§ 1º e 2º.",
+      "resolutionStrategy": "Verifique a regra da vedação da lex tertia no § 2º do art. 2º do CPM — essa peculiaridade expressa do texto militar costuma ser o gabarito.",
+      "trapAnalysis": "A banca costuma afirmar que o juiz militar pode 'combinar os dispositivos mais favoráveis da lei antiga e da lei nova' ou que a lei nova mais benéfica não retroage após o trânsito em julgado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se a lei posterior deixa de considerar crime determinado fato, cessam a execução e os efeitos penais da sentença, salvo se já houver transitado em julgado.",
+          "distractorAnalysis": "ERRADA. A abolitio criminis retroage mesmo após o trânsito em julgado (art. 2º, caput, do CPM)."
+        },
+        {
+          "letter": "B",
+          "text": "Para se reconhecer qual a lei mais favorável, a lei posterior e a anterior devem ser consideradas separadamente, cada qual no conjunto de suas normas aplicáveis ao fato.",
+          "distractorAnalysis": "CORRETA. Reproduz literalmente o art. 2º, § 2º, do CPM, que veda expressamente a combinação de leis."
+        },
+        {
+          "letter": "C",
+          "text": "O juiz militar deve sempre combinar as disposições mais benéficas da lei anterior com as da lei posterior para formar uma terceira norma mais favorável ao réu.",
+          "distractorAnalysis": "ERRADA. O art. 2º, § 2º, do CPM proíbe expressamente a criação dessa lex tertia."
+        },
+        {
+          "letter": "D",
+          "text": "A lei posterior que favorece o agente de qualquer modo não se aplica ao fato anterior quando o processo já estiver em grau de recurso.",
+          "distractorAnalysis": "ERRADA. A lei mais benigna aplica-se ao fato anterior, ainda que já decidido por sentença condenatória irrecorrível (art. 2º, § 1º)."
+        },
+        {
+          "letter": "E",
+          "text": "Em atenção à disciplina castrense, o princípio da anterioridade da lei penal não se aplica às contravenções nem aos crimes contra o dever militar.",
+          "distractorAnalysis": "ERRADA. O art. 1º do CPM garante o princípio da legalidade/anterioridade sem exceção para crimes militares."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 2º, § 2º, do CPM (proibição expressa da combinação de leis)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-018",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 18,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta quanto às teorias adotadas pelo Código Penal Militar acerca do tempo do crime (art. 5º) e do lugar do crime (art. 6º).",
+      "objectiveExplanation": "O CPM adota a teoria da atividade para o tempo do crime (art. 5º) e, para o lugar do crime (art. 6º), adota a teoria da ubiquidade nos crimes comissivos e a teoria da atividade (onde deveria realizar-se a ação omitida) nos crimes omissivos.",
+      "deepExplanation": "Diferença sutil muito explorada por FCC e IBFC em comparação ao Código Penal comum! No CP comum (art. 6º), fala-se genericamente em teoria da ubiquidade para todos os crimes. Já no CPM (art. 6º), a redação traz uma especificação expressa: 'Considera-se praticado o fato, no lugar em que se desenvolveu a atividade criminosa, no todo ou em parte, e ainda que sob forma de participação, bem como onde se produziu ou deveria produzir-se o resultado. Nos crimes omissivos, o fato considera-se praticado no lugar em que deveria realizar-se a ação omitida'.",
+      "legalFoundation": "CPM, arts. 5º e 6º.",
+      "resolutionStrategy": "Aplique o mnemônico clássico: LUTA (Lugar = Ubiquidade; Tempo = Atividade), acrescido da ressalva expressa do CPM: nos crimes omissivos, lugar = onde deveria realizar-se a ação omitida.",
+      "trapAnalysis": "A banca costuma trocar as teorias (tempo = resultado; lugar = só atividade) ou ignorar a regra específica dos crimes omissivos no art. 6º do CPM.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Para o tempo do crime, o CPM adota a teoria do resultado, considerando-o praticado no momento da consumação.",
+          "distractorAnalysis": "ERRADA. O art. 5º do CPM adota a teoria da atividade (momento da ação ou omissão, ainda que outro seja o do resultado)."
+        },
+        {
+          "letter": "B",
+          "text": "Tanto para o tempo quanto para o lugar do crime, o CPM adota a teoria da ubiquidade, abrangendo momento da ação e do resultado.",
+          "distractorAnalysis": "ERRADA. Para o tempo do crime aplica-se a teoria da atividade (art. 5º), nunca a da ubiquidade."
+        },
+        {
+          "letter": "C",
+          "text": "Para o tempo do crime adota-se a teoria da atividade, e nos crimes omissivos considera-se praticado o fato no lugar em que deveria realizar-se a ação omitida.",
+          "distractorAnalysis": "CORRETA. Sintetiza exatamente as regras do art. 5º e da segunda parte do art. 6º do CPM."
+        },
+        {
+          "letter": "D",
+          "text": "Nos crimes omissivos, o lugar do crime é sempre o local de residência do militar acusado ou a sede da Auditoria Militar.",
+          "distractorAnalysis": "ERRADA. O art. 6º fixa expressamente o lugar em que deveria realizar-se a ação omitida."
+        },
+        {
+          "letter": "E",
+          "text": "A participação em crime militar não é abrangida pela regra do lugar do crime prevista no art. 6º do CPM.",
+          "distractorAnalysis": "ERRADA. O art. 6º inclui expressamente 'ainda que sob forma de participação'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 5º e art. 6º do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-019",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 19,
+      "questionType": "distincao_conceitual",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 14.688/2023 promoveu relevante atualização no sistema sancionatório do Código Penal Militar (art. 55), revogando espécies tradicionais de penas principais. Diante do texto vigente do CPM, todas as opções abaixo representam penas principais ainda em vigor, EXCETO:",
+      "objectiveExplanation": "A Lei nº 14.688/2023 revogou expressamente as penas principais de suspensão do exercício do posto, graduação, cargo ou função (antiga alínea 'f') e de reforma (antiga alínea 'g'). Permanecem vigentes: morte, reclusão, detenção, prisão e impedimento.",
+      "deepExplanation": "Antes de setembro de 2023, o art. 55 do CPM elencava sete penas principais: (a) morte, (b) reclusão, (c) detenção, (d) prisão, (e) impedimento, (f) suspensão do exercício do posto, graduação, cargo ou função e (g) reforma. A Lei nº 14.688/2023 revogou expressamente as alíneas 'f' e 'g' (e os arts. 64, 65 e 127 correlatos), por considerá-las anacrônicas e de constitucionalidade questionável. Atualmente, restam apenas cinco penas principais no CPM: morte, reclusão, detenção, prisão e impedimento.",
+      "legalFoundation": "CPM, art. 55, alíneas 'a' a 'e', com revogações operadas pela Lei nº 14.688/2023.",
+      "resolutionStrategy": "Lembre-se do corte da Lei nº 14.688/2023: caíram as duas últimas alíneas do art. 55 ('f' suspensão do exercício do posto/graduação e 'g' reforma).",
+      "trapAnalysis": "Questão atualizadíssima! Candidatos que estudam por apostilas antigas (pré-2023) ainda marcam reforma e suspensão do exercício do posto como penas principais vigentes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Morte (em tempo de guerra declarada).",
+          "distractorAnalysis": "ERRADA (pena vigente). Permanece prevista no art. 55, alínea 'a', do CPM, em consonância com o art. 5º, XLVII, 'a', da CF."
+        },
+        {
+          "letter": "B",
+          "text": "Prisão.",
+          "distractorAnalysis": "ERRADA (pena vigente). Permanece no art. 55, alínea 'd', do CPM, resultante da conversão de reclusão ou detenção até dois anos (art. 59)."
+        },
+        {
+          "letter": "C",
+          "text": "Impedimento.",
+          "distractorAnalysis": "ERRADA (pena vigente). Permanece no art. 55, alínea 'e', do CPM, aplicável por exemplo ao crime de insubmissão (art. 63)."
+        },
+        {
+          "letter": "D",
+          "text": "Reforma.",
+          "distractorAnalysis": "CORRETA (EXCEÇÃO — revogada). A reforma como pena principal (antiga alínea 'g' do art. 55 e art. 65) foi expressamente revogada pela Lei nº 14.688/2023."
+        },
+        {
+          "letter": "E",
+          "text": "Detenção.",
+          "distractorAnalysis": "ERRADA (pena vigente). Continua prevista no art. 55, alínea 'c', do CPM."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Revogação das alíneas 'f' e 'g' do art. 55 do CPM pela Lei nº 14.688/2023."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-020",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 20,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No sistema de penas principais do Código Penal Militar, acerca dos limites gerais de duração (art. 58) e da pena de prisão (art. 59), assinale a alternativa correta.",
+      "objectiveExplanation": "Pelo art. 58 do CPM, o mínimo da pena de reclusão é de 1 ano e o máximo de 30 anos; o mínimo da detenção é de 30 dias e o máximo de 10 anos. Já pelo art. 59, a pena de reclusão ou de detenção até 2 anos, aplicada a militar, é convertida em pena de prisão.",
+      "deepExplanation": "Diferenças numéricas essenciais para não confundir com o Código Penal comum! No CPM: (1) Reclusão: mínimo de 1 ano e máximo de 30 anos (art. 58); (2) Detenção: mínimo de 30 dias e máximo de 10 anos (art. 58); (3) Conversão em pena de PRISÃO (art. 59): a pena de reclusão ou detenção até 2 anos, aplicada a militar, é convertida em pena de prisão, cumprida em recinto militar (oficial em recinto de estabelecimento militar; praça em estabelecimento penal militar separada de presos comuns).",
+      "legalFoundation": "CPM, arts. 58 e 59.",
+      "resolutionStrategy": "Guarde a tabela numérica do art. 58: Reclusão (1 a 30 anos), Detenção (30 dias a 10 anos). E do art. 59: até 2 anos aplicada a militar → converte-se em prisão.",
+      "trapAnalysis": "A banca costuma trocar o teto de detenção (10 anos) por 30 anos, ou afirmar que o máximo de reclusão no CPM já foi alterado para 40 anos como no Pacote Anticrime (que alterou apenas o art. 75 do CP comum!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O mínimo da pena de reclusão é de seis meses e o máximo é de quarenta anos, conforme atualização do Pacote Anticrime.",
+          "distractorAnalysis": "ERRADA. O mínimo da reclusão no CPM é de 1 ano e o máximo previsto no art. 58 é de 30 anos (o Pacote Anticrime alterou apenas o art. 75 do CP comum, não o art. 58 do CPM)."
+        },
+        {
+          "letter": "B",
+          "text": "O mínimo da pena de detenção é de quinze dias e o máximo é de vinte anos.",
+          "distractorAnalysis": "ERRADA. Pelo art. 58 do CPM, a detenção varia de 30 dias a 10 anos."
+        },
+        {
+          "letter": "C",
+          "text": "A pena de reclusão ou detenção até quatro anos, aplicada a militar ou a civil, é convertida em pena de prisão.",
+          "distractorAnalysis": "ERRADA. A conversão do art. 59 exige pena de até 2 anos e aplica-se apenas a militar."
+        },
+        {
+          "letter": "D",
+          "text": "A pena de prisão não pode resultar de conversão de pena de reclusão, sendo exclusiva para infrações de menor potencial ofensivo.",
+          "distractorAnalysis": "ERRADA. O art. 59 permite expressamente a conversão tanto da detenção quanto da reclusão até dois anos em pena de prisão."
+        },
+        {
+          "letter": "E",
+          "text": "O mínimo da pena de reclusão é de um ano e o máximo de trinta anos; o mínimo da detenção é de trinta dias e o máximo de dez anos; e a reclusão ou detenção até dois anos, aplicada a militar, converte-se em pena de prisão.",
+          "distractorAnalysis": "CORRETA. Reproduz com exatidão os limites dos arts. 58 e 59 do CPM."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Arts. 58 e 59 do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-021",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 21,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre as penas principais vigentes no Código Penal Militar, a pena de impedimento possui conteúdo e finalidade muito próprios da rotina castrense. De acordo com o art. 63 do CPM, a pena de impedimento sujeita o condenado a:",
+      "objectiveExplanation": "A pena de impedimento sujeita o condenado a permanecer no recinto da unidade, sem prejuízo da instrução militar (art. 63 do CPM).",
+      "deepExplanation": "O impedimento é uma pena principal típica do crime de insubmissão (art. 183 do CPM: deixar de apresentar-se o convocado à incorporação dentro do prazo marcado). Seu objetivo pedagógico-militar é não privar o incorporado da formação: ele permanece retido no recinto da unidade, mas continua participando normalmente da instrução militar.",
+      "legalFoundation": "CPM, art. 55, 'e', art. 63 e art. 183.",
+      "resolutionStrategy": "Lembre-se do binômio do art. 63: permanecer no recinto da unidade + SEM prejuízo da instrução militar.",
+      "trapAnalysis": "A banca costuma trocar 'sem prejuízo da instrução militar' por 'com suspensão de toda atividade militar e instrução', ou confundir impedimento com prisão em cela separada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Permanecer recolhido em cela individual de penitenciária estadual, afastado de qualquer atividade de instrução.",
+          "distractorAnalysis": "ERRADA. Não há recolhimento em penitenciária estadual nem afastamento da instrução."
+        },
+        {
+          "letter": "B",
+          "text": "Permanecer no recinto da unidade, sem prejuízo da instrução militar.",
+          "distractorAnalysis": "CORRETA. Transcreve literalmente o conteúdo da pena de impedimento previsto no art. 63 do CPM."
+        },
+        {
+          "letter": "C",
+          "text": "Cumprir recolhimento domiciliar noturno, perdendo metade dos vencimentos durante o prazo da condenação.",
+          "distractorAnalysis": "ERRADA. O impedimento não é recolhimento domiciliar nem implica perda salarial de metade dos vencimentos."
+        },
+        {
+          "letter": "D",
+          "text": "Ser automaticamente transferido para a reserva não remunerada após trinta dias de cumprimento.",
+          "distractorAnalysis": "ERRADA. Não existe transferência automática para a reserva como efeito da pena de impedimento."
+        },
+        {
+          "letter": "E",
+          "text": "Executar serviços de faxina e guarda externa em regime aberto, vedada a participação em instruções de armamento.",
+          "distractorAnalysis": "ERRADA. Inventa penalidades administrativas não previstas no art. 63 do CPM."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Literalidade do art. 63 do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-022",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 22,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca da pena de morte prevista no Código Penal Militar (arts. 56 e 57) e na Constituição Federal de 1988, assinale a alternativa correta.",
+      "objectiveExplanation": "A pena de morte é executada por fuzilamento (art. 56) e só é constitucionalmente admitida em caso de guerra declarada (art. 5º, XLVII, 'a', CF). A sentença definitiva deve ser comunicada ao Presidente da República, não podendo ser executada senão depois de 7 dias após a comunicação, salvo se o interesse da ordem e da disciplina exigir execução imediata (art. 57).",
+      "deepExplanation": "A pena de morte permanece prevista no art. 55, 'a', do CPM exclusivamente para crimes militares em tempo de guerra declarada (conforme art. 5º, XLVII, 'a', e art. 84, XIX, da CF/1988). A execução dá-se por fuzilamento (art. 56). Pelo art. 57, a sentença definitiva de condenação à morte é comunicada, logo que passe em julgado, ao Presidente da República (para eventual graça/indulto), e só pode ser executada depois de sete dias após a comunicação — com a ressalva de que, se a pena for imposta em zona de operações de guerra, pode ser imediatamente executada quando o exigir o interesse da ordem e da disciplina militares.",
+      "legalFoundation": "CF/1988, art. 5º, XLVII, 'a'; CPM, arts. 55, 'a', 56 e 57.",
+      "resolutionStrategy": "Verifique três âncoras: (1) somente em guerra declarada; (2) execução por fuzilamento; (3) comunicação ao Presidente da República e espera de 7 dias (com exceção em zona de operações).",
+      "trapAnalysis": "A banca costuma trocar 'fuzilamento' por 'injeção letal ou forca', '7 dias' por '30 dias', ou 'Presidente da República' por 'Presidente do STM'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É executada por fuzilamento e, logo que passe em julgado, a sentença é comunicada ao Presidente da República, não podendo ser executada antes de sete dias após a comunicação, salvo exigência do interesse da ordem e da disciplina em zona de operações de guerra.",
+          "distractorAnalysis": "CORRETA. Reúne com precisão as regras dos arts. 56 e 57 do CPM."
+        },
+        {
+          "letter": "B",
+          "text": "É admitida em tempo de paz para crimes de traição e revolta armada com resultado morte, executando-se por meio de forca.",
+          "distractorAnalysis": "ERRADA. É constitucionalmente vedada em tempo de paz e o meio de execução previsto no CPM é o fuzilamento."
+        },
+        {
+          "letter": "C",
+          "text": "Deve ser comunicada ao Ministro da Defesa, aguardando-se o prazo improrrogável de trinta dias para eventual revisão pelo STF.",
+          "distractorAnalysis": "ERRADA. A comunicação é ao Presidente da República e o prazo é de sete dias (não trinta)."
+        },
+        {
+          "letter": "D",
+          "text": "Foi integralmente revogada do CPM pela Lei nº 14.688/2023, restando apenas na Constituição Federal como norma de eficácia limitada.",
+          "distractorAnalysis": "ERRADA. A Lei nº 14.688/2023 revogou suspensão de posto/graduação e reforma, mantendo a pena de morte para tempo de guerra."
+        },
+        {
+          "letter": "E",
+          "text": "Não admite exceção ao prazo de espera de sete dias, mesmo em plena zona de operações de guerra sob grave ameaça de deserção em massa.",
+          "distractorAnalysis": "ERRADA. O art. 57, parágrafo único, prevê expressamente a execução imediata em zona de operações de guerra quando o interesse da ordem e da disciplina militares o exigir."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Arts. 56 e 57 do CPM c/c art. 5º, XLVII, 'a', da CF/1988."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-023",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 23,
+      "questionType": "literalidade_normativa",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No que diz respeito às penas acessórias previstas no art. 98 do Código Penal Militar (com as atualizações promovidas pela Lei nº 14.688/2023), assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "A alternativa incorreta diz que a multa pecuniária figura como pena acessória no art. 98 do CPM. O CPM não prevê pena de multa nem como pena principal nem como pena acessória.",
+      "deepExplanation": "O art. 98 do CPM arrola como penas acessórias: I - perda de posto e patente; II - indignidade para o oficialato; III - incompatibilidade com o oficialato; IV - exclusão das forças armadas; V - perda da função pública, ainda que eletiva (redação mantida após veto à tentativa de supressão pela Lei 14.688/2023); VI - inabilitação para o exercício de função pública; VII - incapacidade para o exercício do poder familiar, da tutela ou da curatela, quando determinante para salvaguardar os interesses do filho, tutelado ou curatelado (nova redação da Lei nº 14.688/2023); VIII - suspensão dos direitos políticos. Não existe pena de multa no rol do CPM.",
+      "legalFoundation": "CPM, art. 98, I a VIII (com alteração do inciso VII pela Lei nº 14.688/2023).",
+      "resolutionStrategy": "Busque uma sanção típica do CP comum que NÃO existe no CPM (como multa ou prestação de serviços à comunidade).",
+      "trapAnalysis": "A banca mistura o rol do art. 98 do CPM com penas do CP comum (multa) ou tenta confundir o inciso VII atualizado (poder familiar, tutela e curatela).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A indignidade e a incompatibilidade com o oficialato figuram entre as penas acessórias do art. 98 do CPM.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). Estão expressamente previstas nos incisos II e III do art. 98."
+        },
+        {
+          "letter": "B",
+          "text": "A exclusão das forças armadas e a suspensão dos direitos políticos integram o rol de penas acessórias.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). Constam nos incisos IV e VIII do art. 98."
+        },
+        {
+          "letter": "C",
+          "text": "A Lei nº 14.688/2023 atualizou o inciso VII do art. 98 para tratar da incapacidade para o exercício do poder familiar, da tutela ou da curatela, quando determinante para salvaguardar os interesses do filho, do tutelado ou do curatelado.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). Corresponde à redação vigente conferida pela Lei nº 14.688/2023."
+        },
+        {
+          "letter": "D",
+          "text": "Para efeitos de penas acessórias, equipara-se à função pública a exercida em autarquia, empresa pública ou sociedade de economia mista.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). É o teor do parágrafo único do art. 98 do CPM."
+        },
+        {
+          "letter": "E",
+          "text": "A multa reparatória e a prestação pecuniária em favor da Fazenda Militar constituem penas acessórias expressas no art. 98 do CPM.",
+          "distractorAnalysis": "CORRETA (assertiva INCORRETA solicitada). O CPM não prevê multa nem prestação pecuniária como penas acessórias no art. 98."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Multa e prestação pecuniária não integram o rol taxativo do art. 98 do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-024",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 24,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um Capitão militar é condenado, por sentença transitada em julgado em processo por crime militar, à pena de reclusão de três anos. Nos termos do art. 99 do Código Penal Militar (e observado o procedimento constitucional de declaração pelo tribunal competente), a perda de posto e patente:",
+      "objectiveExplanation": "Conforme o art. 99 do CPM, a perda de posto e patente resulta da condenação à pena privativa de liberdade por tempo superior a dois anos, e importa a perda das condecorações.",
+      "deepExplanation": "Atenção ao patamar temporal de 2 ANOS no CPM! O art. 99 prevê que a perda de posto e patente resulta da condenação à pena privativa de liberdade por tempo superior a dois anos, importando também a perda das condecorações. Na Constituição Federal (art. 142, § 3º, VI e VII, para oficiais das Forças Armadas, e art. 125, § 4º, para oficiais estaduais), a efetivação dessa perda depende de julgamento específico pelo tribunal competente (STM/TJM/TJ) declarando a indignidade ou incompatibilidade com o oficialato.",
+      "legalFoundation": "CPM, art. 99; CF/1988, art. 125, § 4º, e art. 142, § 3º, VI e VII.",
+      "resolutionStrategy": "Memorize o limite de > 2 anos (não 4 anos, nem 1 ano!) e o efeito acessório expresso: perda das condecorações.",
+      "trapAnalysis": "A banca costuma trocar 'superior a dois anos' por 'superior a quatro anos' (misturando com o regime fechado do CP) ou afirmar que o oficial mantém suas medalhas e condecorações.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Só é possível se a condenação superar quatro anos de reclusão, não atingindo condecorações recebidas antes do crime.",
+          "distractorAnalysis": "ERRADA. O patamar do art. 99 do CPM é superior a dois anos, e importa perda das condecorações."
+        },
+        {
+          "letter": "B",
+          "text": "Prescinde de qualquer decisão de tribunal, operando-se automaticamente desde a sentença de primeiro grau mesmo antes do trânsito em julgado.",
+          "distractorAnalysis": "ERRADA. A Constituição Federal exige decisão de tribunal competente após o trânsito em julgado."
+        },
+        {
+          "letter": "C",
+          "text": "Resulta da condenação à pena privativa de liberdade por tempo superior a dois anos e importa a perda das condecorações, observada a decisão do tribunal competente prevista na Constituição.",
+          "distractorAnalysis": "CORRETA. Conjuga com exatidão o art. 99 do CPM e a garantia constitucional de julgamento pelo tribunal competente."
+        },
+        {
+          "letter": "D",
+          "text": "É substituída pela pena principal de reforma, sempre que o oficial possuir mais de dez anos de serviço.",
+          "distractorAnalysis": "ERRADA. A reforma como pena principal foi revogada pela Lei nº 14.688/2023 e não substitui a perda de posto e patente."
+        },
+        {
+          "letter": "E",
+          "text": "Aplica-se apenas a crimes propriamente militares, sendo vedada nos crimes impropriamente militares.",
+          "distractorAnalysis": "ERRADA. O art. 99 não faz essa restrição."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 99 do CPM c/c art. 125, § 4º, e art. 142, § 3º, VI e VII, da CF/1988."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-025",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 25,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca da pena acessória de exclusão das forças armadas prevista no art. 102 do Código Penal Militar e dos efeitos quanto às praças condenadas, assinale a alternativa correta.",
+      "objectiveExplanation": "Pelo art. 102 do CPM, a condenação da praça a pena privativa de liberdade, por tempo superior a dois anos, importa sua exclusão das forças armadas — observando-se, no âmbito estadual, a competência constitucional do tribunal (TJ/TJM) prevista no art. 125, § 4º, da CF.",
+      "deepExplanation": "O art. 102 do CPM prevê para as praças o equivalente ao que o art. 99 prevê para oficiais: condenação à pena privativa de liberdade por tempo SUPERIOR A DOIS ANOS importa a exclusão das forças armadas (porém, diferentemente dos oficiais na CF, as praças das Forças Armadas seguem a regra legal sem necessidade de processo autônomo de indignidade perante o STM; já para as praças das Polícias Militares estaduais, o art. 125, § 4º, da CF garante que a perda da graduação também seja decidida pelo tribunal estadual competente — TJ/TJM!).",
+      "legalFoundation": "CPM, art. 102; CF/1988, art. 125, § 4º; Súmula 673 do STF.",
+      "resolutionStrategy": "Confira o patamar (> 2 anos) e lembre-se da especificidade da Súmula 673 do STF / art. 125, § 4º, da CF para praças militares estaduais.",
+      "trapAnalysis": "A banca costuma trocar o limite para 1 ano ou 4 anos, ou dizer que a exclusão do art. 102 alcança oficiais (para oficiais é perda de posto e patente, art. 99!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aplica-se tanto a oficiais quanto a praças condenados a qualquer pena privativa de liberdade, ainda que inferior a um ano.",
+          "distractorAnalysis": "ERRADA. Para oficiais aplica-se a perda de posto e patente (art. 99), e o art. 102 exige pena superior a dois anos."
+        },
+        {
+          "letter": "B",
+          "text": "Aplica-se exclusivamente a praças condenadas por crime de deserção em tempo de guerra.",
+          "distractorAnalysis": "ERRADA. O art. 102 refere-se à condenação à pena privativa de liberdade superior a dois anos em geral."
+        },
+        {
+          "letter": "C",
+          "text": "Depende de condenação superior a oito anos de reclusão em regime inicial fechado.",
+          "distractorAnalysis": "ERRADA. O CPM exige apenas pena privativa de liberdade por tempo superior a dois anos."
+        },
+        {
+          "letter": "D",
+          "text": "No art. 102 do CPM, importa a exclusão da praça condenada a pena privativa de liberdade por tempo superior a dois anos, devendo ser observado, quanto às praças estaduais, o procedimento judicial perante o tribunal competente (art. 125, § 4º, da CF).",
+          "distractorAnalysis": "CORRETA. Harmoniza perfeitamente o texto do art. 102 do CPM com a exigência constitucional de decisão do tribunal competente para perda da graduação de praça estadual."
+        },
+        {
+          "letter": "E",
+          "text": "Pode ser aplicada diretamente pelo comandante do batalhão em sindicância disciplinar, sem processo penal.",
+          "distractorAnalysis": "ERRADA. A pena acessória do art. 102 deriva de condenação penal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 102 do CPM combinado com art. 125, § 4º, da CF/1988."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-026",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 26,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Código Penal Militar separa com rigor as causas de exclusão de culpabilidade (Título III — 'Não é culpado') das causas de exclusão de crime/ilicitude (art. 42 — 'Não há crime'). Assinale a alternativa que apresenta APENAS causas de exclusão de crime previstas no caput do art. 42 do CPM.",
+      "objectiveExplanation": "O caput do art. 42 do CPM elenca exatamente quatro causas de exclusão de crime (ilicitude): estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito.",
+      "deepExplanation": "Diferenciar 'não há crime' (art. 42 — exclusão de ilicitude) de 'não é culpado' (arts. 38 e 39 — exclusão de culpabilidade) é clássico em provas da PMBA. No caput do art. 42 constam: I - em estado de necessidade (justificante, detalhado no art. 43); II - em legítima defesa (art. 44); III - em estrito cumprimento do dever legal; IV - em exercício regular de direito. Já a coação irresistível e a obediência hierárquica (art. 38), bem como o estado de necessidade exculpante (art. 39), excluem a culpabilidade.",
+      "legalFoundation": "CPM, art. 42, caput, I a IV.",
+      "resolutionStrategy": "Exclua toda opção que misturar coação irresistível, obediência hierárquica, embriaguez ou estado de necessidade exculpante — todas essas são excludentes de culpabilidade.",
+      "trapAnalysis": "A banca infiltra 'obediência hierárquica' ou 'coação irresistível' na lista do art. 42, aproveitando que muitos alunos não separam ilicitude de culpabilidade no CPM.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Estado de necessidade justificante, obediência hierárquica e legítima defesa.",
+          "distractorAnalysis": "ERRADA. Obediência hierárquica é causa de exclusão de culpabilidade (art. 38, 'b'), não de ilicitude."
+        },
+        {
+          "letter": "B",
+          "text": "Estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito.",
+          "distractorAnalysis": "CORRETA. Corresponde exatamente aos quatro incisos do caput do art. 42 do CPM."
+        },
+        {
+          "letter": "C",
+          "text": "Legítima defesa, coação moral irresistível e embriaguez completa por caso fortuito.",
+          "distractorAnalysis": "ERRADA. Coação moral irresistível (art. 38, 'a') e embriaguez fortuita completa (art. 49) excluem a culpabilidade/imputabilidade."
+        },
+        {
+          "letter": "D",
+          "text": "Estrito cumprimento do dever legal, erro de fato escusável e estado de necessidade exculpante.",
+          "distractorAnalysis": "ERRADA. Erro de fato exclui dolo/culpa (art. 36) e o estado de necessidade exculpante exclui a culpabilidade (art. 39)."
+        },
+        {
+          "letter": "E",
+          "text": "Exercício regular de direito, menoridade penal e obediência hierárquica.",
+          "distractorAnalysis": "ERRADA. Menoridade e obediência hierárquica não constam no art. 42."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 42, I a IV, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-027",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 27,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante grave incêndio a bordo de um navio da Marinha em alto-mar, na iminência de perda da embarcação e de diversas vidas, dois subalternos entram em pânico e recusam-se a manobrar o sistema de combate ao fogo. O comandante do navio, utilizando meios violentos proporcionais e urgentes, compele os subalternos a executarem a manobra, salvando a unidade. À luz do CPM, a conduta do comandante está amparada pela:",
+      "objectiveExplanation": "Trata-se da chamada 'excludente do comandante' ou estado de necessidade coativo, prevista no parágrafo único do art. 42 do CPM, que exclui a própria ilicitude (não há crime).",
+      "deepExplanation": "O parágrafo único do art. 42 do CPM é uma norma exclusiva do direito penal militar: 'Não há igualmente crime quando o comandante de navio, aeronave ou praça de guerra, na iminência de perigo ou grave calamidade, compele os subalternos, por meios violentos, a executar serviços e manobras urgentes, para salvar a unidade ou vidas, ou evitar o desânimo, o terror, a desordem, a rendição, a revolta ou o saque'. É causa de exclusão de ilicitude (justificante).",
+      "legalFoundation": "CPM, art. 42, parágrafo único.",
+      "resolutionStrategy": "Identifique o sujeito ativo (comandante de navio, aeronave ou praça de guerra) + situação (iminência de perigo/grave calamidade) + meio (compelir subalternos por meios violentos) + finalidade (salvar unidade/vidas ou evitar desânimo, terror, desordem, rendição, revolta ou saque).",
+      "trapAnalysis": "A banca costuma afirmar que a excludente do comandante seria causa de exclusão de culpabilidade, que só se aplicaria em guerra declarada, ou que configuraria crime de violência contra inferior (art. 175).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Exclusão de crime prevista no parágrafo único do art. 42 do CPM (excludente do comandante), não respondendo por violência contra inferior.",
+          "distractorAnalysis": "CORRETA. Preenche todos os requisitos objetivos e subjetivos da excludente do comandante (art. 42, parágrafo único, do CPM)."
+        },
+        {
+          "letter": "B",
+          "text": "Exclusão de culpabilidade por obediência hierárquica (art. 38, 'b'), respondendo o comandante apenas disciplinarmente.",
+          "distractorAnalysis": "ERRADA. Obediência hierárquica ampara o subordinado que cumpre ordem, não o comandante que coage subalternos."
+        },
+        {
+          "letter": "C",
+          "text": "Causa de diminuição de pena do crime de violência contra inferior (art. 175), pois o comandante jamais pode usar meios violentos em tempo de paz.",
+          "distractorAnalysis": "ERRADA. O parágrafo único do art. 42 aplica-se tanto em tempo de paz quanto em tempo de guerra e exclui o próprio crime."
+        },
+        {
+          "letter": "D",
+          "text": "Estado de necessidade exculpante (art. 39), que afasta apenas a culpabilidade mantendo a ilicitude do fato.",
+          "distractorAnalysis": "ERRADA. A excludente do comandante está no parágrafo único do art. 42 e exclui a ilicitude ('não há igualmente crime')."
+        },
+        {
+          "letter": "E",
+          "text": "Legítima defesa de terceiros (art. 44), pois o pânico dos subalternos caracteriza injusta agressão dolosa.",
+          "distractorAnalysis": "ERRADA. O pânico ou recusa por medo diante de incêndio é perigo natural/grave calamidade, não agressão injusta."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Art. 42, parágrafo único, do CPM (excludente do comandante)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-028",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 28,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um Tenente determina expressamente a um Soldado subordinado que 'execute imediatamente um preso já algemado e rendido', ordem que o Soldado cumpre. À luz do art. 38, 'b', e § 2º do CPM (sistema das 'baionetas inteligentes'), assinale a consequência penal correta.",
+      "objectiveExplanation": "Por se tratar de ordem MANIFESTAMENTE criminosa, não se exclui a culpabilidade do subordinado. Tanto o Tenente (autor da ordem) quanto o Soldado (executor) respondem criminalmente (art. 38, § 2º, primeira parte, do CPM).",
+      "deepExplanation": "O CPM adota o sistema das 'baionetas inteligentes' (rejeitando a obediência cega): o subordinado não é culpado se cumpre estritamente ordem direta de superior hierárquico em matéria de serviço QUE NÃO SEJA MANIFESTAMENTE CRIMINOSA (art. 38, 'b'). Caso a ordem tenha por objeto a prática de ato manifestamente criminoso — como executar preso rendido — OU se houver excesso nos atos ou na forma de execução, a culpabilidade NÃO é excluída e o inferior hierárquico responde pelo crime em conjunto com o superior (§ 2º).",
+      "legalFoundation": "CPM, art. 38, 'b', e § 2º.",
+      "resolutionStrategy": "Teste os dois requisitos do art. 38, § 2º: (1) a ordem era manifestamente criminosa? SIM → ambos punidos! (2) houve excesso na execução? SIM → inferior responde pelo excesso!",
+      "trapAnalysis": "A banca explora o mito da 'obediência militar absoluta', sugerindo que o Soldado estaria isento de pena por cumprir ordem direta de oficial superior.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Somente o Tenente responde pelo homicídio, ficando o Soldado isento de pena por estrita obediência hierárquica.",
+          "distractorAnalysis": "ERRADA. A isenção só ocorre quando a ordem NÃO é manifestamente criminosa."
+        },
+        {
+          "letter": "B",
+          "text": "Ambos são absolvidos se o crime tiver ocorrido durante serviço operacional noturno.",
+          "distractorAnalysis": "ERRADA. Não há excludente alguma para execução de preso rendido em qualquer horário."
+        },
+        {
+          "letter": "C",
+          "text": "Ambos respondem criminalmente, pois a ordem tinha por objeto a prática de ato manifestamente criminoso, afastando a excludente da obediência hierárquica.",
+          "distractorAnalysis": "CORRETA. Aplica exatamente o art. 38, 'b', e § 2º, do CPM (sistema das baionetas inteligentes)."
+        },
+        {
+          "letter": "D",
+          "text": "Apenas o Soldado responde, pois o Tenente não efetuou os disparos pessoalmente.",
+          "distractorAnalysis": "ERRADA. O superior responde integralmente como autor da ordem (autoria mediata/concurso de agentes)."
+        },
+        {
+          "letter": "E",
+          "text": "O Soldado fica isento de pena se demonstrar que cumpriu a ordem sem excessos nos meios executórios.",
+          "distractorAnalysis": "ERRADA. Mesmo sem excesso executório, ordem manifestamente criminosa nunca exclui a culpabilidade do subordinado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 38, 'b', e § 2º, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-029",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 29,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um militar é gravemente ameaçado de morte imediata contra sua filha sequestrada caso não subtraia um carregamento de munições do paiol. Sem alternativa viável, ele comete o crime sob coação moral irresistível. De acordo com o art. 38, 'a', e § 1º do CPM:",
+      "objectiveExplanation": "A coação moral irresistível exclui a culpabilidade do coagido ('não é culpado'), respondendo pelo crime apenas o autor da coação (art. 38, § 1º). A coação resistível, por sua vez, funciona como atenuante genérica.",
+      "deepExplanation": "O art. 38, 'a', do CPM dispõe que não é culpado quem comete o crime sob coação irresistível ou que lhe suprima a faculdade de agir segundo a própria vontade. Na doutrina penal, distingue-se a coação física irresistível (que exclui a própria conduta/tipicidade) da coação moral irresistível (que exclui a culpabilidade por inexigibilidade de conduta diversa). Pelo § 1º do art. 38, 'responde pelo crime o autor da coação ou da ordem'.",
+      "legalFoundation": "CPM, art. 38, 'a', e § 1º.",
+      "resolutionStrategy": "Identifique o tipo de coação (moral irresistível → exclui culpabilidade) e quem responde penalmente (exclusivamente o autor da coação).",
+      "trapAnalysis": "A banca costuma trocar 'exclui a culpabilidade' por 'exclui a tipicidade' (que é efeito da coação física) ou sugerir que o coagido responde com pena reduzida mesmo sendo a coação irresistível.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O militar responde normalmente pelo furto militar, mas tem direito ao perdão judicial.",
+          "distractorAnalysis": "ERRADA. Não se trata de perdão judicial, mas de exclusão da culpabilidade prevista no art. 38, 'a'."
+        },
+        {
+          "letter": "B",
+          "text": "Tanto o militar coagido quanto o sequestrador respondem pelo crime em concurso de agentes, com pena reduzida para o coagido.",
+          "distractorAnalysis": "ERRADA. A coação moral irresistível isenta totalmente o coagido de culpabilidade; só responderia com atenuante se fosse resistível."
+        },
+        {
+          "letter": "C",
+          "text": "A coação moral irresistível exclui a ilicitude do fato, tornando legítima a subtração das munições perante terceiros.",
+          "distractorAnalysis": "ERRADA. A coação moral irresistível exclui a culpabilidade, e não a ilicitude do fato."
+        },
+        {
+          "letter": "D",
+          "text": "O militar só se exime de culpa se a ameaça fosse dirigida exclusivamente contra a própria vida, e não contra a de sua filha.",
+          "distractorAnalysis": "ERRADA. A ameaça grave e irresistível contra filha preenche perfeitamente a coação moral irresistível."
+        },
+        {
+          "letter": "E",
+          "text": "Não é culpado o militar coagido, respondendo pelo crime o autor da coação.",
+          "distractorAnalysis": "CORRETA. Reproduz integralmente a disciplina do art. 38, 'a', e § 1º, do CPM."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Art. 38, 'a', e § 1º, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-030",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 30,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Diferentemente do Código Penal comum (que adota a teoria unitária do estado de necessidade), o Código Penal Militar adota a teoria diferenciadora, prevendo tanto o estado de necessidade exculpante (art. 39) quanto o estado de necessidade justificante (art. 43). Assinale a alternativa correta sobre essa distinção.",
+      "objectiveExplanation": "No estado de necessidade exculpante (art. 39), o agente sacrifica direito alheio AINDA QUANDO SUPERIOR ao direito protegido, afastando a culpabilidade por inexigibilidade de conduta diversa. No justificante (art. 43), o mal causado é menor (ou não deve ser maior) que o evitado, excluindo a ilicitude.",
+      "deepExplanation": "A teoria diferenciadora do CPM é tema recorrente em provas mais exigentes da PMBA! (1) Estado de necessidade EXCULPANTE (art. 39 — 'Não é igualmente culpado'): protege direito próprio ou de pessoa ligada por estreitas relações de parentesco ou afeição, contra perigo certo e atual, sacrificando direito alheio AINDA QUANDO SUPERIOR ao direito protegido, desde que não era razoavelmente exigível conduta diversa → exclui a CULPABILIDADE. (2) Estado de necessidade JUSTIFICANTE (art. 42, I, c/c art. 43 — 'Considera-se em estado de necessidade'): protege direito próprio ou alheio (não exige parentesco/afeição!), desde que o mal causado não seja excessivo/superior ao evitado (ponderação de bens) → exclui a ILICITUDE.",
+      "legalFoundation": "CPM, arts. 39, 42, I, e 43.",
+      "resolutionStrategy": "Compare os dois critérios: Art. 39 = direito próprio/parente/afeição + bem sacrificado pode ser SUPERIOR → exclui culpabilidade. Art. 43 = direito próprio/alheio + proporcionalidade/bem menor ou igual → exclui ilicitude.",
+      "trapAnalysis": "A banca costuma inverter os artigos (chamar art. 39 de justificante e art. 43 de exculpante) ou afirmar que o CPM adota a teoria unitária tal como o Código Penal comum.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O art. 39 exclui a ilicitude quando o bem sacrificado for inferior ao protegido, enquanto o art. 43 exclui a culpabilidade quando o bem for superior.",
+          "distractorAnalysis": "ERRADA. Inverteu integralmente os conceitos, os requisitos e os efeitos dos arts. 39 e 43."
+        },
+        {
+          "letter": "B",
+          "text": "O estado de necessidade exculpante do art. 39 aplica-se para proteger direito de qualquer pessoa desconhecida na rua, independentemente de vínculo.",
+          "distractorAnalysis": "ERRADA. O art. 39 exige direito próprio ou de pessoa ligada por estreitas relações de parentesco ou afeição."
+        },
+        {
+          "letter": "C",
+          "text": "Tanto no art. 39 quanto no art. 43, o militar que tinha o dever legal de enfrentar o perigo pode invocar livremente o estado de necessidade.",
+          "distractorAnalysis": "ERRADA. Quem tem o dever legal de enfrentar o perigo não pode alegar estado de necessidade justificante (art. 43, c/c parágrafo único: não pode invocar quem tem dever de arrostar o perigo)."
+        },
+        {
+          "letter": "D",
+          "text": "No estado de necessidade exculpante (art. 39), exclui-se a culpabilidade quando o agente sacrifica direito alheio, ainda quando superior ao direito protegido, para salvar a si ou a pessoa de estreita relação de parentesco ou afeição, não sendo exigível conduta diversa.",
+          "distractorAnalysis": "CORRETA. Reproduz com rigor técnico a teoria diferenciadora e o disposto no art. 39 do CPM."
+        },
+        {
+          "letter": "E",
+          "text": "A teoria diferenciadora foi revogada pela Constituição de 1988, passando o CPM a adotar apenas o estado de necessidade justificante do Código Penal comum.",
+          "distractorAnalysis": "ERRADA. Os arts. 39 e 43 permanecem plenamente vigentes no CPM."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Teoria diferenciadora do CPM: art. 39 (exculpante) vs. arts. 42, I, e 43 (justificante)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-031",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 31,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 44 do Código Penal Militar, entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele:",
+      "objectiveExplanation": "A legítima defesa (art. 44 do CPM) exige agressão INJUSTA, atual ou iminente, a direito seu ou de outrem, repelida com uso moderado dos meios necessários.",
+      "deepExplanation": "O art. 44 do CPM define a legítima defesa de forma muito próxima ao art. 25 do CP comum: 'Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem'. Observe que, diferentemente do estado de necessidade (onde há perigo), na legítima defesa há agressão injusta (conduta humana). O excesso (doloso ou culposo) é tratado no art. 45 do CPM.",
+      "legalFoundation": "CPM, art. 44.",
+      "resolutionStrategy": "Cheque os requisitos cumulativos: agressão injusta + atual ou iminente + direito próprio ou alheio + meios necessários + moderação.",
+      "trapAnalysis": "A banca costuma trocar 'atual ou iminente' por 'passada ou futura', ou 'injusta agressão' por 'perigo natural não provocado'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Injusta agressão, atual ou iminente, a direito seu ou de outrem.",
+          "distractorAnalysis": "CORRETA. Transcreve literalmente o núcleo conceitual do art. 44 do CPM."
+        },
+        {
+          "letter": "B",
+          "text": "Perigo atual ou passado provocado por força da natureza contra patrimônio exclusivamente militar.",
+          "distractorAnalysis": "ERRADA. Perigo natural caracteriza estado de necessidade, não legítima defesa; agressão passada não admite legítima defesa."
+        },
+        {
+          "letter": "C",
+          "text": "Qualquer agressão injusta, ainda que futura ou remota, desde que parta de civil armado.",
+          "distractorAnalysis": "ERRADA. Agressão futura/remota não configura legítima defesa, que exige atualidade ou iminência."
+        },
+        {
+          "letter": "D",
+          "text": "Agressão justa emanada de ordem judicial legalmente expedida contra militar da ativa.",
+          "distractorAnalysis": "ERRADA. Não existe legítima defesa contra agressão justa ou ato legal."
+        },
+        {
+          "letter": "E",
+          "text": "Apenas a agressão dirigida contra direito próprio do militar, excluindo a defesa de terceiros.",
+          "distractorAnalysis": "ERRADA. O art. 44 admite expressamente a legítima defesa de outrem (terceiro)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Literalidade do art. 44 do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-032",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 32,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao repelir em legítima defesa uma injusta agressão noturna armada, um policial militar acaba excedendo-se culposamente nos limites da moderação. Contudo, o juiz militar reconhece que o excesso resultou de escusável surpresa e perturbação de ânimo, em face da situação vivenciada. À luz do art. 45, parágrafo único, do CPM, a consequência jurídica é:",
+      "objectiveExplanation": "Trata-se do excesso escusável (exculpante), previsto expressamente no parágrafo único do art. 45 do CPM: não é punível o excesso quando resulta de escusável surpresa ou perturbação de ânimo, em face da situação.",
+      "deepExplanation": "O art. 45 do CPM traz uma inovação expressa muito cobrada em provas militares que não aparece com a mesma redação literal no CP comum. O caput pune o excesso culposo quando o fato é punível a título de culpa (e também o doloso, se o agente quis o excesso). Já o parágrafo único dispõe que 'não é punível o excesso quando resulta de escusável surpresa ou perturbação de ânimo, em face da situação' — é o chamado excesso escusável, causa de isenção de pena (exculpante).",
+      "legalFoundation": "CPM, art. 45, caput e parágrafo único.",
+      "resolutionStrategy": "Identifique os gatilhos do parágrafo único do art. 45: 'escusável surpresa' ou 'perturbação de ânimo' → não é punível!",
+      "trapAnalysis": "A banca costuma sugerir que 'todo excesso na legítima defesa é sempre punível', ou que a perturbação de ânimo gera apenas atenuante de pena (esquecendo a isenção do art. 45, parágrafo único).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Punição obrigatória a título de dolo eventual, pois o excesso em legítima defesa nunca admite isenção de pena.",
+          "distractorAnalysis": "ERRADA. O art. 45, parágrafo único, prevê expressamente a não punição do excesso escusável."
+        },
+        {
+          "letter": "B",
+          "text": "Aplicação da pena do crime doloso reduzida de um terço a dois terços, em razão da surpresa.",
+          "distractorAnalysis": "ERRADA. Não há redução de pena, e sim impunibilidade expressa."
+        },
+        {
+          "letter": "C",
+          "text": "Não punição do excesso (isenção de pena), por configurar excesso escusável nos termos do parágrafo único do art. 45 do CPM.",
+          "distractorAnalysis": "CORRETA. Corresponde literalmente ao parágrafo único do art. 45 do CPM."
+        },
+        {
+          "letter": "D",
+          "text": "Conversão automática da pena privativa de liberdade em pena de impedimento por seis meses.",
+          "distractorAnalysis": "ERRADA. Não existe tal conversão no art. 45."
+        },
+        {
+          "letter": "E",
+          "text": "Incomunicabilidade da excludente, mantendo-se a condenação a título de crime culposo simples com multa.",
+          "distractorAnalysis": "ERRADA. Além de não existir pena de multa no CPM, o excesso escusável não é punível."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 45, parágrafo único, do CPM (excesso escusável)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-033",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 33,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a culpabilidade subjetiva (dolo e culpa) regulada pelo art. 33 do Código Penal Militar, assinale a alternativa correta.",
+      "objectiveExplanation": "Pelo art. 33 do CPM, o crime é doloso quando o agente quis o resultado ou assumiu o risco de produzi-lo; e culposo quando deixa de empregar a atenção, diligência ou cautela que o caso exigia. Pelo parágrafo único, salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime senão quando o pratica dolosamente (excepcionalidade do crime culposo).",
+      "deepExplanation": "Assim como no Código Penal comum, no CPM a regra é a tipificação dolosa; a modalidade culposa só existe quando expressamente prevista em lei (ex.: homicídio culposo, art. 206; lesão culposa, art. 210; peculato culposo, art. 303, § 3º). Além disso, o art. 33, I, consagra tanto o dolo direto ('quis o resultado') quanto o dolo eventual ('assumiu o risco de produzi-lo').",
+      "legalFoundation": "CPM, art. 33, I, II e parágrafo único.",
+      "resolutionStrategy": "Verifique a regra da excepcionalidade da culpa (parágrafo único do art. 33) e a presença tanto do dolo direto quanto do dolo eventual.",
+      "trapAnalysis": "A banca costuma afirmar que, no direito penal militar, a culpa é a regra geral (por rigor disciplinar) ou que o CPM não admite dolo eventual.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nos crimes contra o serviço militar, a forma culposa é presumida pela lei, ainda que não prevista expressamente no tipo penal.",
+          "distractorAnalysis": "ERRADA. Pelo parágrafo único do art. 33, a culpa exige previsão legal expressa."
+        },
+        {
+          "letter": "B",
+          "text": "Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.",
+          "distractorAnalysis": "CORRETA. Transcreve exatamente o princípio da excepcionalidade do crime culposo previsto no parágrafo único do art. 33 do CPM."
+        },
+        {
+          "letter": "C",
+          "text": "O CPM admite apenas o dolo direto, não reconhecendo a figura do dolo eventual.",
+          "distractorAnalysis": "ERRADA. O art. 33, I, expressamente tipifica o dolo eventual ('ou assumiu o risco de produzi-lo')."
+        },
+        {
+          "letter": "D",
+          "text": "A culpa inconsciente e a culpa consciente são expressamente excluídas da responsabilidade penal militar.",
+          "distractorAnalysis": "ERRADA. Ambas estão albergadas pelo art. 33, II, do CPM."
+        },
+        {
+          "letter": "E",
+          "text": "O abandono de posto (art. 195) e a deserção (art. 187) são puníveis tanto a título de dolo quanto de culpa.",
+          "distractorAnalysis": "ERRADA. Nenhum dos dois tipos prevê modalidade culposa; logo, são exclusivamente dolosos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 33, parágrafo único, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-034",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 34,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 35 do Código Penal Militar traz disciplina própria sobre o erro de direito. De acordo com esse dispositivo, a pena pode ser atenuada ou substituída por outra menos grave quando o agente supõe lícito o fato, por ignorância ou erro de interpretação da lei, se escusáveis, SALVO quando se tratar de:",
+      "objectiveExplanation": "O art. 35 do CPM ressalva expressamente que o erro de direito escusável NÃO se aplica quando se tratar de 'crime que atente contra o dever militar'.",
+      "deepExplanation": "Trata-se de uma peculiaridade clássica do CPM: diferentemente do CP comum (que trata do erro de proibição no art. 21 e pode isentar de pena se inevitável), o art. 35 do CPM manteve a figura do 'erro de direito' apenas para atenuar ou substituir a pena por outra menos grave, quando escusável — e exclui expressamente sua aplicação aos crimes que atentam contra o dever militar (deserção, abandono de posto, dormir em serviço etc.), pois o militar tem o dever rigoroso de conhecer seus deveres básicos.",
+      "legalFoundation": "CPM, art. 35.",
+      "resolutionStrategy": "Identifique a ressalva expressa do art. 35 do CPM: 'salvo em se tratando de crime que atente contra o dever militar'.",
+      "trapAnalysis": "A banca costuma trocar 'dever militar' por 'patrimônio público', 'honra militar' ou afirmar que o erro de direito sempre isenta integralmente de pena no CPM.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Crime praticado em lugar não sujeito à administração militar.",
+          "distractorAnalysis": "ERRADA. Essa circunstância não é a ressalva do art. 35."
+        },
+        {
+          "letter": "B",
+          "text": "Crime patrimonial contra bem particular de outro militar.",
+          "distractorAnalysis": "ERRADA. Não corresponde à exceção literal do art. 35."
+        },
+        {
+          "letter": "C",
+          "text": "Crime culposo de trânsito cometido fora do horário de serviço.",
+          "distractorAnalysis": "ERRADA. Não é essa a exceção prevista no dispositivo."
+        },
+        {
+          "letter": "D",
+          "text": "Crime praticado por militar da reserva ou reformado.",
+          "distractorAnalysis": "ERRADA. O art. 35 não exclui o benefício com base na inatividade, mas na natureza do crime."
+        },
+        {
+          "letter": "E",
+          "text": "Crime que atente contra o dever militar.",
+          "distractorAnalysis": "CORRETA. Reproduz literalmente a ressalva expressa do art. 35 do CPM."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Literalidade do art. 35 do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-035",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 35,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um militar, durante uma confraternização, ingere bebida batizada por terceiro com potente substância entorpecente sem seu conhecimento nem qualquer culpa sua. Em razão de embriaguez completa proveniente desse caso fortuito, perde inteiramente a capacidade de entender o caráter criminoso do fato e agride outro militar. Nos termos do art. 49 do CPM, ele:",
+      "objectiveExplanation": "Não é imputável (fica isento de pena). O art. 49 do CPM prevê que não é igualmente imputável o agente que, por embriaguez completa proveniente de caso fortuito ou força maior, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter criminoso do fato ou de determinar-se de acordo com esse entendimento.",
+      "deepExplanation": "Atenção aos requisitos cumulativos do art. 49 do CPM para isenção de pena: (1) embriaguez COMPLETA; (2) proveniente de caso fortuito ou força maior (não voluntária e não culposa); (3) incapacidade INTEIRA de entendimento ou autodeterminação ao tempo do fato. Se a embriaguez for incompleta (proveniente de caso fortuito/força maior) reduzindo consideravelmente a capacidade, a pena pode ser reduzida de 1/3 a 2/3 (art. 49, parágrafo único). Já a embriaguez voluntária ou culposa não exclui a imputabilidade, e a preordenada é agravante.",
+      "legalFoundation": "CPM, art. 49, caput e parágrafo único.",
+      "resolutionStrategy": "Verifique: completa + caso fortuito/força maior + inteiramente incapaz = inimputável (art. 49, caput). Se incompleta = redução de 1/3 a 2/3 (parágrafo único).",
+      "trapAnalysis": "A banca costuma sugerir que a embriaguez voluntária também isenta de pena, ou confundir isenção total (embriaguez completa fortuita) com redução de pena (embriaguez incompleta fortuita).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Responde normalmente pelo crime, com pena agravada, pois o CPM nunca admite inimputabilidade por embriaguez.",
+          "distractorAnalysis": "ERRADA. O art. 49 reconhece expressamente a inimputabilidade na embriaguez completa por caso fortuito ou força maior."
+        },
+        {
+          "letter": "B",
+          "text": "Responde pelo crime com pena reduzida de um terço a dois terços, pois a isenção total exige doença mental permanente.",
+          "distractorAnalysis": "ERRADA. A redução de 1/3 a 2/3 ocorre quando a embriaguez fortuita é incompleta (parágrafo único), e não completa."
+        },
+        {
+          "letter": "C",
+          "text": "É condenado a pena de detenção convertida obrigatoriamente em medida educativa no quartel.",
+          "distractorAnalysis": "ERRADA. Não existe essa sanção no CPM."
+        },
+        {
+          "letter": "D",
+          "text": "É inimputável, uma vez que se trata de embriaguez completa proveniente de caso fortuito que suprimiu inteiramente sua capacidade de entendimento.",
+          "distractorAnalysis": "CORRETA. Preenche integralmente os requisitos do art. 49, caput, do CPM."
+        },
+        {
+          "letter": "E",
+          "text": "Só é isento de pena se o crime praticado for culposo, permanecendo punível se doloso.",
+          "distractorAnalysis": "ERRADA. O art. 49 não restringe a inimputabilidade a crimes culposos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 49, caput, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-036",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 36,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 50 do Código Penal Militar de 1969 previa originariamente a possibilidade de equiparação do menor de 18 e maior de 16 anos ao maior, caso revelasse suficiente desenvolvimento psíquico. À luz da Constituição Federal de 1988 e da jurisprudência consolidada do STF e do STM, assinale a alternativa correta sobre a inimputabilidade penal militar.",
+      "objectiveExplanation": "Os menores de 18 anos são penalmente inimputáveis em caráter absoluto (art. 228 da CF/1988), não tendo sido recepcionada a parte do antigo art. 50 (e art. 51) do CPM que permitia responsabilizar penalmente jovens de 16 e 17 anos.",
+      "deepExplanation": "Excelente questão de atualização constitucional! Embora o texto original do Decreto-Lei nº 1.001/1969 (arts. 50 e 51) permitisse imputar crime militar ao menor entre 16 e 18 anos que demonstrasse suficiente desenvolvimento psíquico, a Constituição de 1988 (art. 228) estabeleceu regra objetiva e absoluta: 'São penalmente inimputáveis os menores de dezoito anos, sujeitos às normas da legislação especial'. Assim, o critério biológico absoluto prevaleceu, não tendo sido recepcionadas as exceções dos arts. 50 e 51 do CPM.",
+      "legalFoundation": "CF/1988, art. 228; CPM, art. 50 (não recepção parcial).",
+      "resolutionStrategy": "Sempre que aparecer a idade de 16 ou 17 anos como penalmente imputável na Justiça Militar, marque como incorreto/não recepcionado pelo art. 228 da CF.",
+      "trapAnalysis": "A banca copia a literalidade antiga do art. 50 do CPM para enganar quem decora a lei seca sem filtrar pela não recepção constitucional do art. 228 da CF/1988.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os menores de dezoito anos são penalmente inimputáveis perante a Justiça Militar, pois o art. 228 da Constituição Federal não recepcionou as exceções originais dos arts. 50 e 51 do CPM.",
+          "distractorAnalysis": "CORRETA. Reflete a jurisprudência pacífica do STF e do STM sobre o critério biológico absoluto de inimputabilidade."
+        },
+        {
+          "letter": "B",
+          "text": "O menor de 18 e maior de 16 anos responde por crime militar se houver laudo pericial atestando discernimento, pois lei especial militar prevalece sobre a Constituição.",
+          "distractorAnalysis": "ERRADA. Nenhuma lei ordinária ou decreto-lei prevalece sobre norma constitucional (art. 228 da CF)."
+        },
+        {
+          "letter": "C",
+          "text": "A maioridade penal militar é de 21 anos, em razão da especialidade das normas castrenses.",
+          "distractorAnalysis": "ERRADA. A maioridade penal (comum e militar) inicia-se aos 18 anos completos."
+        },
+        {
+          "letter": "D",
+          "text": "A inimputabilidade do menor de 18 anos vale apenas para crimes impropriamente militares, mas não para crimes de deserção ou motim.",
+          "distractorAnalysis": "ERRADA. O art. 228 da CF não admite exceção quanto à natureza do crime."
+        },
+        {
+          "letter": "E",
+          "text": "A emancipação civil do menor de 17 anos o torna plenamente imputável para fins penais militares.",
+          "distractorAnalysis": "ERRADA. A emancipação produz efeitos civis e não afasta a inimputabilidade penal constitucional."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Art. 228 da CF/1988 (não recepção das exceções dos arts. 50 e 51 do CPM)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-037",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01"],
+      "questionNumber": 37,
+      "questionType": "literalidade_normativa",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o concurso de agentes no Código Penal Militar (art. 53), incluindo a figura dos 'cabeças' em crimes de autoria coletiva necessária, assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "A alternativa incorreta afirma que a condição de 'cabeça' constitui mera circunstância judicial sem agravamento legal. Na verdade, o art. 53, § 4º, define os cabeças e determina o agravamento da pena (e alguns tipos como o motim/revolta têm agravamento expresso para os cabeças).",
+      "deepExplanation": "O art. 53 do CPM adota a teoria monista (unitária) como regra: quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas (com atenuação para participação de somenos importância e agravação para quem promove/organiza/dirige). Destaca-se o § 4º: 'Na prática de crime de autoria coletiva necessária, reputam-se cabeças os que dirigem, provocam, instigam ou excitam a ação'. E pelo § 5º, quando o crime é cometido por inferiores e um ou mais oficiais, são estes considerados cabeças, assim como os inferiores que exercem função de oficial.",
+      "legalFoundation": "CPM, art. 53, §§ 1º a 5º.",
+      "resolutionStrategy": "Atenção ao comando INCORRETA e aos §§ 4º e 5º do art. 53 — lembre-se especialmente de que oficiais envolvidos com inferiores são reputados cabeças pelo § 5º!",
+      "trapAnalysis": "A banca costuma trocar a definição legal de 'cabeça' ou minimizar seus efeitos punitivos no CPM.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas (teoria monista ou unitária).",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). É a regra do caput do art. 53 do CPM."
+        },
+        {
+          "letter": "B",
+          "text": "Na prática de crime de autoria coletiva necessária, a condição de 'cabeça' não gera agravamento de pena nem se estende aos oficiais que participam do crime com inferiores.",
+          "distractorAnalysis": "CORRETA (assertiva INCORRETA solicitada). O art. 53, § 2º, I, agrava a pena de quem promove, organiza ou dirige a atividade dos demais, e o § 5º reputa cabeças os oficiais que praticam o crime com inferiores."
+        },
+        {
+          "letter": "C",
+          "text": "Reputam-se cabeças, nos crimes de autoria coletiva necessária, os que dirigem, provocam, instigam ou excitam a ação.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). Reproduz literalmente o art. 53, § 4º, do CPM."
+        },
+        {
+          "letter": "D",
+          "text": "A punibilidade de qualquer dos concorrentes é independente da dos outros, determinando-se segundo a sua própria culpabilidade.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). Reproduz a literalidade do art. 53, § 1º, do CPM."
+        },
+        {
+          "letter": "E",
+          "text": "A pena é atenuada em relação ao agente cuja participação no crime é de somenos importância.",
+          "distractorAnalysis": "ERRADA (assertiva verdadeira). Previsão expressa do art. 53, § 3º, do CPM."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 53, §§ 2º, 4º e 5º, do CPM."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-038",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01", "DPM-ESP-01"],
+      "questionNumber": 38,
+      "questionType": "association",
+      "commandType": "association",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 165,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Associe corretamente os institutos da Parte Geral do Código Penal Militar (coluna 1) às suas respectivas previsões e características vigentes (coluna 2):\n\n1. Art. 7º do CPM\n2. Art. 39 do CPM\n3. Art. 42, parágrafo único, do CPM\n4. Art. 55 do CPM (pós-Lei nº 14.688/2023)\n\n( ) Excludente do comandante: afasta a ilicitude do uso de meios violentos para compelir subalternos a executar manobras urgentes em iminência de perigo ou grave calamidade.\n( ) Exclui as penas de suspensão de exercício de posto/graduação e de reforma, mantendo morte, reclusão, detenção, prisão e impedimento.\n( ) Adota a extraterritorialidade incondicionada, aplicando-se a lei militar mesmo que o agente tenha sido julgado no exterior.\n( ) Estado de necessidade exculpante: exclui a culpabilidade mesmo quando o bem sacrificado for superior ao protegido.\n\nA sequência correta, de cima para baixo, é:",
+      "objectiveExplanation": "A sequência correta é 3 – 4 – 1 – 2: art. 42 p.u. (excludente do comandante), art. 55 pós-Lei 14.688/2023 (penas principais vigentes), art. 7º (extraterritorialidade incondicionada) e art. 39 (estado de necessidade exculpante).",
+      "deepExplanation": "Esta questão sintetiza quatro pilares estruturantes da Parte Geral do CPM que mais diferenciam o direito penal militar do comum: (1) art. 7º — extraterritorialidade incondicionada; (2) art. 39 — teoria diferenciadora com estado de necessidade exculpante; (3) art. 42, parágrafo único — excludente de ilicitude do comandante; (4) art. 55 — penas principais atualizadas pela Lei nº 14.688/2023.",
+      "legalFoundation": "CPM, arts. 7º, 39, 42, parágrafo único, e 55 (atualizado pela Lei nº 14.688/2023).",
+      "resolutionStrategy": "Comece pelo item de reconhecimento mais imediato (excludente do comandante = 3; penas pós-Lei 14.688/2023 = 4) e elimine rapidamente as alternativas incompatíveis.",
+      "trapAnalysis": "A banca costuma trocar apenas o par central (3–4 vs. 4–3) ou o par final (1–2 vs. 2–1) para pegar candidatos que acertam parcialmente e marcam com pressa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 – 4 – 1 – 3.",
+          "distractorAnalysis": "ERRADA. Inverteu o art. 39 (exculpante) com o art. 42, parágrafo único (excludente do comandante)."
+        },
+        {
+          "letter": "B",
+          "text": "3 – 1 – 4 – 2.",
+          "distractorAnalysis": "ERRADA. Trocou o art. 55 (penas principais) com o art. 7º (extraterritorialidade)."
+        },
+        {
+          "letter": "C",
+          "text": "3 – 4 – 1 – 2.",
+          "distractorAnalysis": "CORRETA. Todas as quatro associações correspondem exatamente aos dispositivos indicados."
+        },
+        {
+          "letter": "D",
+          "text": "4 – 3 – 1 – 2.",
+          "distractorAnalysis": "ERRADA. Inverteu o primeiro e o segundo itens."
+        },
+        {
+          "letter": "E",
+          "text": "3 – 4 – 2 – 1.",
+          "distractorAnalysis": "ERRADA. Inverteu o art. 7º (extraterritorialidade) com o art. 39 (estado de necessidade exculpante)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Correspondência exata entre os arts. 42 p.u., 55, 7º e 39 do CPM."
+      }
+    }
+  ]
+}

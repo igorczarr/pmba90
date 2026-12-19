@@ -1,0 +1,1995 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Direito Administrativo)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-DADM-001",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 1,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Determinado gestor estadual determinou a fixação de placas em obras de reforma de um batalhão da Polícia Militar contendo, além dos símbolos oficiais do Estado, a sua fotografia pessoal e o slogan de sua futura campanha eleitoral, alegando que os recursos eram orçamentários e que o cidadão tem o direito de saber quem promoveu a melhoria. À luz do texto constitucional, tal conduta viola diretamente o princípio da",
+      "objectiveExplanation": "A conduta viola diretamente o princípio da impessoalidade (art. 37, caput e § 1º, da CF/88), pois a publicidade oficial não pode conter nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.",
+      "deepExplanation": "O art. 37, § 1º, da Constituição Federal consagra a chamada vedação à promoção pessoal como desdobramento explícito do princípio da impessoalidade. A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deve ter caráter estritamente educativo, informativo ou de orientação social. Quando o administrador utiliza a estrutura pública para vincular a obra à própria imagem e slogan eleitoral, rompe a neutralidade estatal, confundindo a pessoa física do agente com a atuação institucional do Estado. Além da violação constitucional, a conduta pode configurar ato de improbidade administrativa previsto expressamente no art. 11, XII, da Lei 8.429/1992 (incluído pela Lei 14.230/2021), desde que comprovado o dolo.",
+      "legalFoundation": "Art. 37, caput e § 1º, da Constituição Federal de 1988; art. 11, XII, da Lei nº 8.429/1992 (redação da Lei nº 14.230/2021).",
+      "resolutionStrategy": "Identifique o núcleo fático (uso de foto e slogan pessoal em obra pública). Associe ao § 1º do art. 37 da CF/88. Diferencie a ferramenta usada (publicidade) do princípio efetivamente violado (impessoalidade).",
+      "trapAnalysis": "A banca costuma induzir o candidato a marcar 'publicidade' apenas porque a questão menciona placas e divulgação de obras. Contudo, a publicidade é o meio lícito deturpado; o princípio violado pela promoção pessoal é a impessoalidade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "publicidade, uma vez que toda obra financiada por recursos públicos deve permanecer em sigilo até a sua inauguração oficial.",
+          "distractorAnalysis": "Incorreta. A regra é a publicidade dos atos e obras públicas, não o sigilo. O erro da autoridade não foi divulgar a obra, mas associá-la à sua imagem pessoal."
+        },
+        {
+          "letter": "B",
+          "text": "impessoalidade, pois a publicidade estatal deve ter caráter educativo, informativo ou de orientação social, sendo vedada a promoção pessoal de autoridades.",
+          "distractorAnalysis": "Correta. Reproduz fielmente a essência do art. 37, § 1º, da CF/88, que veda nomes, símbolos ou imagens que caracterizem promoção pessoal em publicidade oficial."
+        },
+        {
+          "letter": "C",
+          "text": "eficiência, já que o custo de confecção das placas inviabiliza o funcionamento regular da unidade militar.",
+          "distractorAnalysis": "Incorreta. Embora o gasto indevido possa tangenciar a economicidade, o enunciado não indica inviabilização do serviço; a violação constitucional direta e específica é à impessoalidade."
+        },
+        {
+          "letter": "D",
+          "text": "supremacia do interesse público, porque o gestor apenas poderia colocar seu nome em obras custeadas mediante convênio federal.",
+          "distractorAnalysis": "Incorreta. É vedada a promoção pessoal em qualquer publicidade de órgão público, independentemente de a verba ser estadual, municipal ou oriunda de convênio federal."
+        },
+        {
+          "letter": "E",
+          "text": "segurança jurídica, tendo em vista que a fotografia impede a continuidade administrativa caso o comandante do batalhão seja transferido.",
+          "distractorAnalysis": "Incorreta. A segurança jurídica diz respeito à estabilidade das relações jurídicas e proteção da confiança legítima, sem relação direta com propaganda pessoal em placas de obras."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Art. 37, § 1º, da CF/88: vedação à promoção pessoal como corolário do princípio da impessoalidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-002",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 2,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No estudo do regime jurídico-administrativo, a doutrina distingue com clareza a legalidade aplicada ao particular da legalidade imposta à Administração Pública (art. 37, caput, da CF/88). Acerca dessa distinção, assinale a alternativa correta.",
+      "objectiveExplanation": "Enquanto o particular pode fazer tudo o que a lei não proíbe (autonomia da vontade), a Administração Pública somente pode agir quando e nos termos em que a lei expressamente autoriza ou determina.",
+      "deepExplanation": "O princípio da legalidade possui duas acepções fundamentais no Estado Democrático de Direito. Para o administrado (art. 5º, II, CF/88), vigora a autonomia privada: ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei, significando que o silêncio legal equivale à permissão. Para a Administração Pública (art. 37, caput, CF/88), incide a estrita vinculação à lei (ou juridicidade, em visão contemporânea que abrange Constituição, princípios e normas válidas): o gestor dispõe de bens e interesses alheios (públicos), razão pela qual não lhe cabe agir por mera vontade própria na ausência de habilitação normativa.",
+      "legalFoundation": "Art. 5º, II, e art. 37, caput, da Constituição Federal de 1988.",
+      "resolutionStrategy": "Separe as duas esferas: particular = pode fazer tudo que não é proibido; Estado/Administração = só pode fazer o que a lei autoriza ou impõe. Descarte opções que igualem os regimes ou restrinjam demais a lei.",
+      "trapAnalysis": "As bancas costumam inverter as fórmulas ('a Administração pode fazer tudo que a lei não proíbe') ou restringir o conceito de legalidade à lei ordinária federal, ignorando leis estaduais, municipais e a própria Constituição.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Administração Pública pode praticar qualquer ato não vedado expressamente em lei, desde que atendido o interesse econômico do ente federado.",
+          "distractorAnalysis": "Incorreta. Essa é a lógica aplicável aos particulares. Na ausência de autorização legal, o administrador público está impedido de agir."
+        },
+        {
+          "letter": "B",
+          "text": "O princípio da legalidade administrativa restringe-se exclusivamente às leis ordinárias federais, não vinculando o agente público às normas estaduais ou constitucionais.",
+          "distractorAnalysis": "Incorreta. A legalidade abrange o ordenamento jurídico em sentido amplo (Constituição, leis complementares, ordinárias, federais, estaduais, municipais e regulamentos válidos)."
+        },
+        {
+          "letter": "C",
+          "text": "O particular atua sob o critério da autonomia da vontade, podendo fazer tudo aquilo que a lei não proíbe, ao passo que a Administração somente pode fazer aquilo que a lei autoriza ou determina.",
+          "distractorAnalysis": "Correta. Expressa com precisão técnica a diferença clássica entre a legalidade privada (art. 5º, II, CF) e a legalidade administrativa (art. 37, caput, CF)."
+        },
+        {
+          "letter": "D",
+          "text": "A legalidade administrativa é sinônimo absoluto de vinculação total, eliminando por completo a existência de atos discricionários no Direito Administrativo brasileiro.",
+          "distractorAnalysis": "Incorreta. A própria lei pode conferir margem de escolha (discricionariedade) ao administrador quanto ao motivo e ao objeto do ato, dentro dos limites legais."
+        },
+        {
+          "letter": "E",
+          "text": "Na omissão legislativa, o servidor público está autorizado a criar obrigações aos cidadãos mediante portaria interna, com fundamento no princípio da eficiência.",
+          "distractorAnalysis": "Incorreta. Criar obrigações aos administrados sem base legal ofende simultaneamente os arts. 5º, II, e 37, caput, da CF/88; a eficiência não autoriza ilegalidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Distinção constitucional entre autonomia da vontade privada (art. 5º, II) e estrita legalidade administrativa (art. 37, caput)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-003",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01",
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 3,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um coronel da Polícia Militar nomeou sua sobrinha, que não possuía formação compatível nem vínculo efetivo com o serviço público, para ocupar cargo em comissão de assessoria administrativa no mesmo órgão em que ele detinha poder de direção. Paralelamente, outro diretor, para contornar a proibição, combinou a nomeação do filho de um colega em troca da nomeação de sua própria esposa no órgão daquele colega. À luz da Súmula Vinculante nº 13 do STF, assinale a alternativa correta.",
+      "objectiveExplanation": "A Súmula Vinculante nº 13 proíbe a nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau (caso da sobrinha), inclusive mediante ajuste de designações recíprocas (nepotismo cruzado).",
+      "deepExplanation": "A Súmula Vinculante nº 13 do STF concretiza os princípios da moralidade e da impessoalidade (art. 37, caput, CF/88). O parentesco colateral de 3º grau abrange tio e sobrinha (1º grau: pai/mãe; 2º grau: irmão; 3º grau: tio/sobrinho), alcançando, portanto, a nomeação realizada pelo coronel. Além disso, a súmula veda expressamente o chamado nepotismo cruzado, caracterizado pelo ajuste mediante designações recíprocas para burlar a vedação. Importa lembrar que a SV 13, segundo jurisprudência consolidada do STF, não se aplica a cargos de natureza política (como ministros e secretários de Estado), salvo fraude, nepotismo cruzado ou manifesta falta de qualificação técnica — mas o enunciado trata claramente de cargo em comissão administrativo.",
+      "legalFoundation": "Súmula Vinculante nº 13 do STF; art. 37, caput, da CF/88 (princípios da moralidade e impessoalidade).",
+      "resolutionStrategy": "Conte o grau de parentesco da sobrinha: servidor -> pais (1º) -> irmão (2º) -> sobrinha (3º grau colateral). Verifique se o cargo é administrativo (incide SV 13) e se há designação recíproca (também vedada).",
+      "trapAnalysis": "Muitos candidatos erram o cálculo de parentesco colateral (acham que sobrinho é 4º grau, como primo) ou pensam que a troca de favores entre órgãos diferentes afasta a súmula.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apenas a conduta do coronel é vedada, pois o nepotismo cruzado não é abrangido pela Súmula Vinculante nº 13 por envolver órgãos distintos.",
+          "distractorAnalysis": "Incorreta. A própria redação da SV 13 proíbe expressamente o ajuste mediante designações recíprocas (nepotismo cruzado)."
+        },
+        {
+          "letter": "B",
+          "text": "Apenas a troca de nomeações é vedada, pois o parentesco entre tio e sobrinha é de quarto grau na linha colateral, ficando fora do limite sumular.",
+          "distractorAnalysis": "Incorreta. Tio e sobrinha são parentes colaterais de 3º grau, estando expressamente abrangidos pela proibição. Primo é que é de 4º grau."
+        },
+        {
+          "letter": "C",
+          "text": "Ambas as situações violam a Constituição Federal e a Súmula Vinculante nº 13, pois alcançam parentesco até o terceiro grau e vedam o ajuste mediante designações recíprocas.",
+          "distractorAnalysis": "Correta. Aplica corretamente o limite do 3º grau colateral (sobrinha) e a vedação ao nepotismo cruzado em cargos em comissão administrativos."
+        },
+        {
+          "letter": "D",
+          "text": "Nenhuma das condutas é vedada, pois os cargos em comissão são de livre nomeação e exoneração, prevalecendo a discricionariedade absoluta do gestor.",
+          "distractorAnalysis": "Incorreta. A livre nomeação prevista no art. 37, II, da CF/88 é limitada pelos princípios da moralidade e impessoalidade."
+        },
+        {
+          "letter": "E",
+          "text": "A Súmula Vinculante nº 13 somente se aplica se o ente federado tiver editado previamente lei estadual específica proibindo o nepotismo.",
+          "distractorAnalysis": "Incorreta. O STF fixou que a vedação ao nepotismo decorre diretamente dos princípios constitucionais da moralidade e impessoalidade, dispensando lei formal prévia."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "SV 13 do STF: veda parentesco até o 3º grau (inclui sobrinha) e designações recíprocas (nepotismo cruzado), independentemente de lei prévia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-004",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 4,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 37, caput, da Constituição Federal enumera expressamente os princípios constitucionais básicos que regem a Administração Pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios. Assinale a alternativa que apresenta um princípio que NÃO consta expressamente no referido caput, sendo classificado pela doutrina como princípio implícito (ou infraconstitucional).",
+      "objectiveExplanation": "A proporcionalidade não figura literalmente no caput do art. 37 da CF/88 (onde constam apenas Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência — LIMPE), sendo classificada como princípio implícito.",
+      "deepExplanation": "O clássico mnemônico LIMPE sintetiza os cinco princípios expressos no caput do art. 37 da CF/88 (com a eficiência acrescentada pela Emenda Constitucional nº 19/1998): Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência. Já a razoabilidade e a proporcionalidade, a segurança jurídica, a motivação, a autotutela e a continuidade do serviço público são princípios implícitos no texto constitucional (ainda que expressos em leis ordinárias como a Lei nº 9.784/1999, art. 2º, que trata do processo administrativo federal).",
+      "legalFoundation": "Art. 37, caput, da Constituição Federal de 1988 (com redação dada pela EC nº 19/1998); art. 2º da Lei nº 9.784/1999.",
+      "resolutionStrategy": "Aplique o mnemônico LIMPE. Elimine rapidamente os quatro princípios que constam literalmente no caput do art. 37 e marque o remanescente.",
+      "trapAnalysis": "A banca explora o fato de a proporcionalidade aparecer expressamente em leis federais (art. 2º da Lei 9.784/99) e ser muito cobrada em provas, levando o candidato apressado a confundi-la com princípio expresso do art. 37.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Legalidade.",
+          "distractorAnalysis": "Incorreta. Consta expressamente no caput do art. 37 da CF/88 (letra L do LIMPE)."
+        },
+        {
+          "letter": "B",
+          "text": "Impessoalidade.",
+          "distractorAnalysis": "Incorreta. Consta expressamente no caput do art. 37 da CF/88 (letra I do LIMPE)."
+        },
+        {
+          "letter": "C",
+          "text": "Eficiência.",
+          "distractorAnalysis": "Incorreta. Foi inserida expressamente no caput do art. 37 da CF/88 pela Emenda Constitucional nº 19/1998 (letra E do LIMPE)."
+        },
+        {
+          "letter": "D",
+          "text": "Proporcionalidade.",
+          "distractorAnalysis": "Correta. Embora seja princípio constitucional implícito e expresso no art. 2º da Lei nº 9.784/1999, não consta literalmente no caput do art. 37 da CF/88."
+        },
+        {
+          "letter": "E",
+          "text": "Publicidade.",
+          "distractorAnalysis": "Incorreta. Consta expressamente no caput do art. 37 da CF/88 (letra P do LIMPE)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O caput do art. 37 da CF/88 lista exclusivamente legalidade, impessoalidade, moralidade, publicidade e eficiência."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-005",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01",
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 5,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Celso Antônio Bandeira de Mello sustenta que todo o regime jurídico-administrativo se constrói sobre duas grandes pedras de toque: a supremacia do interesse público sobre o privado e a indisponibilidade do interesse público pela Administração. Quanto a esses princípios basilares, é correto afirmar que",
+      "objectiveExplanation": "A supremacia do interesse público confere prerrogativas especiais à Administração (poderes), enquanto a indisponibilidade impõe sujeições e limites (deveres), vedando ao agente abrir mão livremente de bens e direitos coletivos.",
+      "deepExplanation": "A estrutura do Direito Administrativo equilibra prerrogativas e sujeições. Da supremacia do interesse público decorrem prerrogativas como a presunção de legitimidade, a imperatividade e a autoexecutoriedade dos atos administrativos, as cláusulas exorbitantes nos contratos e o poder de desapropriar. Já da indisponibilidade do interesse público resultam as sujeições: o administrador não é proprietário da coisa pública, mas simples gestor de interesses da coletividade, razão pela qual precisa licitar, realizar concurso público, motivar decisões e não pode renunciar a receitas ou direitos sem autorização legal. Ademais, a doutrina moderna destaca a distinção entre interesse público primário (interesse da coletividade) e secundário (interesse patrimonial do Estado enquanto pessoa jurídica).",
+      "legalFoundation": "Princípios implícitos fundantes do regime jurídico-administrativo (doutrina de Celso Antônio Bandeira de Mello); reflexos no art. 37 da CF/88.",
+      "resolutionStrategy": "Associe: Supremacia = prerrogativas (acima do interesse privado em situações verticais); Indisponibilidade = sujeições/limites (o gestor não é dono). Atenção à diferença entre interesse primário e secundário.",
+      "trapAnalysis": "Erro recorrente é inverter os efeitos (atribuir sujeições à supremacia e prerrogativas à indisponibilidade) ou afirmar que o interesse público secundário (arrecadação pura) sempre prevalece sobre direitos fundamentais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a indisponibilidade do interesse público autoriza a Administração a expropriar bens particulares sem indenização quando houver necessidade de segurança pública.",
+          "distractorAnalysis": "Incorreta. A expropriação deriva da supremacia do interesse público e, como regra constitucional, exige prévia e justa indenização em dinheiro (art. 5º, XXIV, CF)."
+        },
+        {
+          "letter": "B",
+          "text": "a supremacia do interesse público fundamenta as sujeições administrativas, como a obrigatoriedade de concurso público e de licitação.",
+          "distractorAnalysis": "Incorreta. Concurso público e licitação são sujeições impostas ao gestor, decorrentes da indisponibilidade do interesse público, e não da supremacia."
+        },
+        {
+          "letter": "C",
+          "text": "o interesse público secundário, ligado ao proveito meramente patrimonial do Estado, sempre se sobrepõe ao interesse público primário da coletividade.",
+          "distractorAnalysis": "Incorreta. É o interesse público primário (bem-estar da coletividade) que legitima o regime administrativo; o secundário só prevalece se coincidir com o primário."
+        },
+        {
+          "letter": "D",
+          "text": "da supremacia derivam prerrogativas estatais em favor da coletividade, enquanto da indisponibilidade decorrem restrições ao agente público, que não é dono dos bens nem dos interesses geridos.",
+          "distractorAnalysis": "Correta. Sintetiza com rigor o binômio clássico prerrogativas (supremacia) versus sujeições (indisponibilidade)."
+        },
+        {
+          "letter": "E",
+          "text": "a indisponibilidade do interesse público impede que o Estado celebre acordos ou transações, mesmo quando houver lei específica autorizadora.",
+          "distractorAnalysis": "Incorreta. Como o titular do interesse é a coletividade representada pela lei, a lei pode autorizar acordos e transações (ex.: mediação e acordo de não persecução civil)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Binômio estruturante do regime jurídico-administrativo: supremacia (prerrogativas) e indisponibilidade (sujeições)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-006",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01",
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 6,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma operação de trânsito, dois motociclistas cometeram infração de estacionamento em local proibido, sem risco iminente à circulação. A autoridade administrativa determinou a imediata destruição das duas motocicletas mediante prensa mecânica como forma de 'desestimular novas infrações na área'. À luz dos princípios da razoabilidade e da proporcionalidade, a medida adotada é",
+      "objectiveExplanation": "A medida é ilegal e inconstitucional por violar os subprincípios da necessidade e da proporcionalidade em sentido estrito, pois o poder público dispõe de meios menos gravosos (multa e remoção) e a destruição do bem gera desvantagem desmedida.",
+      "deepExplanation": "A proporcionalidade, desdobrada em três elementos (adequação, necessidade/exigibilidade e proporcionalidade em sentido estrito), impede o excesso na atuação estatal. No caso proposto, ainda que a destruição fosse capaz de intimidar (adequação duvidosa), ela falha frontalmente no teste da necessidade, pois existem sanções previstas em lei muito menos gravosas (autuação, multa e remoção ao pátio). Falha também na proporcionalidade em sentido estrito, pois o sacrifício do direito de propriedade supera absurdamente o benefício buscado. Como observa a doutrina e a Lei nº 9.784/1999 (art. 2º, parágrafo único, VI), é vedada a imposição de obrigações, restrições e sanções em medida superior àquelas estritamente necessárias ao atendimento do interesse público.",
+      "legalFoundation": "Art. 2º, caput e parágrafo único, VI, da Lei nº 9.784/1999; princípio implícito da razoabilidade e proporcionalidade (art. 5º, LIV, CF/88).",
+      "resolutionStrategy": "Verifique se a sanção é excessiva em relação à infração. Aplique os 3 testes da proporcionalidade: adequação, necessidade (meio menos gravoso) e proporcionalidade em sentido estrito (custo-benefício).",
+      "trapAnalysis": "A banca pode tentar justificar o excesso com argumentos de 'interesse coletivo' ou 'poder de polícia'. Contudo, o poder de polícia também está estritamente limitado pela legalidade e pela proporcionalidade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "válida, porque a autoexecutoriedade do poder de polícia permite à autoridade escolher livremente a sanção mais severa para garantir efeito pedagógico.",
+          "distractorAnalysis": "Incorreta. A autoexecutoriedade dispensa ordem judicial prévia para medidas previstas em lei, mas jamais autoriza criar sanções extralegais ou desproporcionais."
+        },
+        {
+          "letter": "B",
+          "text": "válida, desde que homologada posteriormente pelo comando regional da polícia de trânsito.",
+          "distractorAnalysis": "Incorreta. Ato manifestamente ilegal e violador de direitos fundamentais não pode ser validado por mera ratificação ou homologação superior."
+        },
+        {
+          "letter": "C",
+          "text": "inválida apenas quanto à primeira motocicleta, visto que a medida se torna legítima diante da reiteração da conduta pelo segundo motociclista.",
+          "distractorAnalysis": "Incorreta. O enunciado não narra reincidência do segundo infrator nem a destruição de veículo seria sanção válida mesmo em caso de reiteração."
+        },
+        {
+          "letter": "D",
+          "text": "inválida por ofender a proporcionalidade e a legalidade, já que impõe restrição excessiva diante da existência de meios menos gravosos previstos em lei.",
+          "distractorAnalysis": "Correta. Destaca a quebra do subprincípio da necessidade (existem sanções mais brandas) e da legalidade estrita quanto às penalidades."
+        },
+        {
+          "letter": "E",
+          "text": "inválida exclusivamente por falta de prévia oitiva do Poder Judiciário, mas cabível se houvesse autorização judicial sumária.",
+          "distractorAnalysis": "Incorreta. Nem com autorização judicial seria admissível destruir propriedade privada por mero estacionamento irregular, pois a medida viola o núcleo da proporcionalidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Ofensa ao art. 2º, parágrafo único, VI, da Lei nº 9.784/1999 e aos subprincípios da necessidade e proporcionalidade em sentido estrito."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-007",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 7,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o princípio da publicidade na Administração Pública brasileira, considerando a Constituição Federal de 1988 e a jurisprudência pátria, assinale a alternativa correta.",
+      "objectiveExplanation": "A publicidade é a regra na atuação administrativa, mas não tem caráter absoluto, admitindo sigilo excepcional quando imprescindível à segurança da sociedade e do Estado ou à proteção da intimidade e da vida privada.",
+      "deepExplanation": "A publicidade cumpre dupla função: é condição de eficácia dos atos administrativos externos (ex.: leis e editais produzem efeitos após publicação oficial) e instrumento de controle social contra arbitrariedades (art. 5º, XXXIII e LX, e art. 37, caput, da CF/88). Contudo, assim como outros princípios constitucionais, não é absoluta: a própria Constituição autoriza o sigilo de informações imprescindíveis à segurança da sociedade e do Estado, bem como a restrição para defesa da intimidade ou quando o interesse social exigir. Já no plano da Lei de Acesso à Informação (Lei nº 12.527/2011), reforça-se o lema 'a publicidade como preceito geral e o sigilo como exceção'.",
+      "legalFoundation": "Art. 5º, XXXIII e LX, e art. 37, caput, da CF/88; art. 3º, I, da Lei nº 12.527/2011.",
+      "resolutionStrategy": "Desconfie de termos absolutos como 'sempre', 'nunca' ou 'em nenhuma hipótese'. Lembre-se de que a publicidade é requisito de eficácia (não de validade ou existência) e admite sigilo excepcional.",
+      "trapAnalysis": "A banca costuma trocar 'requisito de eficácia' por 'requisito de formação/validade' do ato, ou afirmar que a publicidade proíbe qualquer tipo de sigilo em órgãos policiais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trata-se de princípio absoluto, vedando qualquer hipótese de sigilo mesmo em investigações policiais ou assuntos ligados à segurança do Estado.",
+          "distractorAnalysis": "Incorreta. A própria CF/88 (art. 5º, XXXIII) ressalva expressamente as informações cujo sigilo seja imprescindível à segurança da sociedade e do Estado."
+        },
+        {
+          "letter": "B",
+          "text": "A publicação oficial constitui requisito de validade intrínseco dos atos administrativos, de modo que um ato não publicado é necessariamente nulo por vício de forma insanável.",
+          "distractorAnalysis": "Incorreta. A publicação é condição de eficácia externa do ato (para que produza efeitos perante terceiros), não requisito de validade intrínseca."
+        },
+        {
+          "letter": "C",
+          "text": "O princípio da publicidade exige a divulgação ampla da conduta estatal como regra geral, admitindo exceções constitucionais ligadas à intimidade e à segurança da sociedade e do Estado.",
+          "distractorAnalysis": "Correta. Equilibra a regra geral de transparência com as ressalvas constitucionais previstas no art. 5º, XXXIII e LX, da CF/88."
+        },
+        {
+          "letter": "D",
+          "text": "A divulgação de dados pessoais e remuneração individualizada de servidores em portal da transparência é inconstitucional por violar irrestritamente o sigilo fiscal.",
+          "distractorAnalysis": "Incorreta. O STF (RE 652.777, Tema 483) decidiu ser legítima a publicação nominal e individualizada da remuneração de servidores públicos na internet."
+        },
+        {
+          "letter": "E",
+          "text": "Para exercer o direito de obter certidões ou informações em órgãos públicos, o cidadão deve sempre demonstrar vínculo funcional com a Administração.",
+          "distractorAnalysis": "Incorreta. O art. 5º, XXXIII e XXXIV, assegura o direito de acesso a informações e certidões a todos os cidadãos, independentemente de vínculo funcional."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 5º, XXXIII e LX, c/c art. 37, caput, da CF/88: publicidade é regra, comportando exceções constitucionais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-008",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 8,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em matéria de processo administrativo e princípios implícitos ou infraconstitucionais, a segurança jurídica (art. 2º, parágrafo único, XIII, da Lei nº 9.784/1999) possui aplicação direta na atuação da Administração Pública. Constitui decorrência direta desse princípio a",
+      "objectiveExplanation": "A vedação à aplicação retroativa de nova interpretação administrativa (art. 2º, parágrafo único, XIII, da Lei nº 9.784/1999) é uma das expressões mais clássicas do princípio da segurança jurídica.",
+      "deepExplanation": "O princípio da segurança jurídica protege a estabilidade das relações jurídicas já constituídas e a confiança legítima do administrado na atuação estatal. Ele impede que a Administração, ao mudar de entendimento sobre determinada norma legal, desconstitua retroativamente atos perfeitos e consolidados sob a interpretação anterior. Tal diretriz encontra respaldo no art. 2º, parágrafo único, XIII, da Lei nº 9.784/1999, e também dialoga diretamente com a decadência quinquenal para anulação de atos favoráveis (art. 54 da mesma lei) e com o art. 23 e o art. 24 da LINDB (Decreto-Lei nº 4.657/1942, incluídos pela Lei nº 13.655/2018).",
+      "legalFoundation": "Art. 2º, parágrafo único, XIII, e art. 54 da Lei nº 9.784/1999; art. 24 da LINDB (Lei nº 13.655/2018).",
+      "resolutionStrategy": "Relacione 'segurança jurídica' à ideia de previsibilidade, estabilidade e não surpresa. Identifique qual alternativa protege o administrado contra mudanças bruscas e retroativas.",
+      "trapAnalysis": "A banca costuma confundir segurança jurídica com impossibilidade de anular atos ilegais (o que violaria a autotutela) ou misturar conceitos de continuidade do serviço público e hierarquia.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "vedação absoluta de a Administração revisar ou alterar interpretações normativas ao longo do tempo, ainda que a nova leitura seja apenas para o futuro.",
+          "distractorAnalysis": "Incorreta. A Administração pode alterar sua interpretação para o futuro (efeitos prospectivos); o que se veda é a aplicação retroativa da nova interpretação em prejuízo do administrado."
+        },
+        {
+          "letter": "B",
+          "text": "impossibilidade de revisão de atos administrativos ilegais mesmo quando comprovada a má-fé do beneficiário.",
+          "distractorAnalysis": "Incorreta. Havendo comprovada má-fé do administrado, não incide a decadência quinquenal do art. 54 da Lei 9.784/1999, podendo o ato ilegal ser anulado."
+        },
+        {
+          "letter": "C",
+          "text": "proibição de aplicação retroativa de nova interpretação administrativa para desconstituir situações consolidadas sob entendimento anterior.",
+          "distractorAnalysis": "Correta. Corresponde exatamente ao comando do art. 2º, parágrafo único, XIII, da Lei nº 9.784/1999 e ao art. 24 da LINDB."
+        },
+        {
+          "letter": "D",
+          "text": "prerrogativa de os serviços públicos essenciais serem interrompidos unilateralmente pelo Estado sempre que houver queda de arrecadação tributária.",
+          "distractorAnalysis": "Incorreta. Tal ideia contraria frontalmente o princípio da continuidade dos serviços públicos."
+        },
+        {
+          "letter": "E",
+          "text": "obrigação de a Administração manter indefinidamente os cargos em comissão criados na gestão anterior para preservar a estabilidade dos ocupantes.",
+          "distractorAnalysis": "Incorreta. Cargos em comissão são de livre exoneração (art. 37, II, CF/88) e não geram estabilidade nem expectativa protegida contra exoneração."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 2º, parágrafo único, XIII, da Lei nº 9.784/1999: vedação à aplicação retroativa de nova interpretação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-009",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 9,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quando o Estado da Bahia cria uma nova Secretaria de Estado ou um novo Batalhão da Polícia Militar dentro da sua própria estrutura administrativa, mantendo relação de hierarquia e subordinação, ocorre o fenômeno técnico denominado",
+      "objectiveExplanation": "A criação de órgãos públicos despersonalizados dentro de uma mesma pessoa jurídica, com relação de hierarquia e subordinação, denomina-se desconcentração administrativa.",
+      "deepExplanation": "A organização administrativa opera por meio de dois movimentos distintos: desconcentração e descentralização. Na desconcentração (mnemônico: desCOncentração = cria Órgãos), a distribuição de competências ocorre internamente, dentro da mesma pessoa jurídica, surgindo órgãos despersonalizados unidos por vínculo de hierarquia e subordinação (ex.: criação de ministérios, secretarias, batalhões, delegacias). Já na descentralização (mnemônico: descentralização = cria Entidades ou delega a particulares), transfere-se a titularidade ou a execução do serviço para outra pessoa jurídica distinta, sem subordinação hierárquica, havendo apenas tutela ou controle finalístico (vinculação).",
+      "legalFoundation": "Teoria da organização administrativa (desconcentração x descentralização); Decreto-Lei nº 200/1967.",
+      "resolutionStrategy": "Pergunte: surgiu nova pessoa jurídica? NÃO (secretaria e batalhão são órgãos) -> desconcentração. Há hierarquia/subordinação? SIM -> desconcentração.",
+      "trapAnalysis": "Desconcentração e descentralização são termos parecidos e clássicos de pegadinha. Se houver a expressão 'vinculação' e 'nova pessoa jurídica', é descentralização; se houver 'hierarquia' e 'órgão', é desconcentração.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "descentralização por outorga, pois a nova secretaria adquire personalidade jurídica própria de direito público.",
+          "distractorAnalysis": "Incorreta. Secretarias e batalhões são órgãos públicos sem personalidade jurídica própria; outorga exige criação de entidade da Administração Indireta."
+        },
+        {
+          "letter": "B",
+          "text": "desconcentração administrativa, caracterizada pela distribuição interna de competências entre órgãos de uma mesma pessoa jurídica, com vínculo hierárquico.",
+          "distractorAnalysis": "Correta. Define com exatidão a desconcentração administrativa, marcada pela criação de órgãos dentro da mesma pessoa jurídica e existência de hierarquia."
+        },
+        {
+          "letter": "C",
+          "text": "descentralização por delegação, visto que o Estado transfere a execução do serviço público mediante contrato administrativo.",
+          "distractorAnalysis": "Incorreta. Delegação (concessão, permissão ou autorização) transfere a execução a particulares externos à estrutura estatal, o que não ocorre na criação de batalhão ou secretaria."
+        },
+        {
+          "letter": "D",
+          "text": "privatização funcional, tendo em vista a perda de subordinação do novo órgão em relação ao Chefe do Poder Executivo.",
+          "distractorAnalysis": "Incorreta. Órgãos internos continuam estritamente subordinados à chefia do respectivo Poder, inexistindo privatização."
+        },
+        {
+          "letter": "E",
+          "text": "tutela administrativa, pois o Estado passará a exercer apenas controle finalístico sobre a secretaria recém-criada.",
+          "distractorAnalysis": "Incorreta. Tutela (controle finalístico) existe entre a Administração Direta e as entidades da Administração Indireta; entre órgãos internos há subordinação hierárquica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Criação interna de órgãos despersonalizados sujeitos à hierarquia caracteriza desconcentração."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-010",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01",
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 10,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um servidor público estadual, no exercício regular de sua função em uma repartição, emite documento oficial deferindo uma licença ao administrado. Segundo a teoria do órgão (ou teoria da imputação volitiva), elaborada por Otto von Gierke e amplamente adotada no Brasil, a manifestação de vontade expressada por esse agente público é",
+      "objectiveExplanation": "Pela teoria da imputação volitiva (teoria do órgão), a vontade manifestada pelo agente público no exercício da função é imputada diretamente à pessoa jurídica estatal da qual o órgão faz parte.",
+      "deepExplanation": "Historicamente, o vínculo entre o Estado e seus agentes passou pelas teorias do mandato e da representação, ambas superadas por não explicarem adequadamente como uma pessoa jurídica sem vontade própria poderia outorgar mandato. Prevaleceu a teoria do órgão (imputação volitiva), segundo a qual o Estado se manifesta por meio de seus órgãos (partes integrantes de sua estrutura) e os atos praticados pelos agentes públicos competentes são diretamente imputados à própria pessoa jurídica estatal — como se fosse o próprio Estado agindo. Uma consequência relevante dessa teoria é a validade dos atos do 'funcionário de fato' (agente investido irregularmente que atua sob aparência de legitimidade perante terceiros de boa-fé).",
+      "legalFoundation": "Teoria do órgão / imputação volitiva; fundamento dogmático da responsabilidade estatal direta (art. 37, § 6º, CF/88).",
+      "resolutionStrategy": "Lembre a metáfora do corpo humano (Otto von Gierke): o órgão não é um representante externo, mas parte integrante da pessoa jurídica. A vontade é imputada diretamente ao Estado.",
+      "trapAnalysis": "As alternativas costumam ressuscitar as teorias superadas (mandato e representação) ou atribuir personalidade jurídica autônoma ao órgão público para confundir o candidato.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "atribuída ao órgão público enquanto pessoa jurídica autônoma, que responde isoladamente por eventuais danos perante terceiros.",
+          "distractorAnalysis": "Incorreta. Órgãos públicos não possuem personalidade jurídica própria; quem responde perante terceiros é a pessoa jurídica à qual pertencem."
+        },
+        {
+          "letter": "B",
+          "text": "regida pela teoria do mandato, pressupondo uma procuração expressa assinada pelo Governador para cada ato individual.",
+          "distractorAnalysis": "Incorreta. A teoria do mandato está superada no Direito Administrativo, pois o Estado não precisa outorgar procuração para cada atuação."
+        },
+        {
+          "letter": "C",
+          "text": "imputada diretamente à pessoa jurídica estatal da qual o órgão é parte integrante, não havendo vínculo de simples representação externa.",
+          "distractorAnalysis": "Correta. Descreve com fidelidade a teoria da imputação volitiva (teoria do órgão)."
+        },
+        {
+          "letter": "D",
+          "text": "imputada exclusivamente à pessoa física do servidor, que age em nome próprio sob a supervisão judicial.",
+          "distractorAnalysis": "Incorreta. No exercício da função, o agente expressa a vontade institucional do ente federado, e não a sua vontade pessoal."
+        },
+        {
+          "letter": "E",
+          "text": "inválida de pleno direito se posteriormente for descoberta irregularidade na investidura do agente, mesmo perante terceiros de boa-fé.",
+          "distractorAnalysis": "Incorreta. Pela teoria da aparência e proteção da boa-fé, os atos do agente de fato são, em regra, preservados perante terceiros de boa-fé."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Teoria do órgão (Otto von Gierke): a vontade do agente no exercício da função é imputada diretamente ao ente estatal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-011",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 11,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 37, XIX, da Constituição Federal de 1988, no que diz respeito à criação e instituição das entidades integrantes da Administração Pública Indireta, é correto afirmar que",
+      "objectiveExplanation": "Somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação pública, cabendo à lei complementar definir as áreas de atuação das fundações.",
+      "deepExplanation": "O art. 37, XIX, da CF/88 traz distinção cobrada com enorme frequência em provas de nível médio e superior: lei específica **CRIA** diretamente a autarquia (que nasce com a vigência da lei, sem registro em cartório/Junta Comercial); já para empresa pública, sociedade de economia mista e fundação pública, a lei específica **AUTORIZA** a sua instituição (nascendo a pessoa jurídica apenas com o registro dos atos constitutivos no registro competente). Observação doutrinária importante: para as fundações públicas de direito público (autarquias fundacionais), o STF admite que sejam criadas diretamente por lei, exatamente como as autarquias, embora a literalidade do texto constitucional use o verbo 'autorizar' para fundações em geral.",
+      "legalFoundation": "Art. 37, XIX, da Constituição Federal de 1988.",
+      "resolutionStrategy": "Memorize a fórmula do art. 37, XIX: Lei específica CRIA autarquia e AUTORIZA EP, SEM e fundação; Lei Complementar define a área de atuação da fundação.",
+      "trapAnalysis": "A banca costuma trocar 'lei específica' por 'lei complementar' para criar autarquias ou dizer que a lei ordinária 'cria diretamente' empresas públicas e sociedades de economia mista.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "as autarquias e empresas públicas são criadas diretamente por decreto autônomo do Chefe do Poder Executivo.",
+          "distractorAnalysis": "Incorreta. Decreto não cria autarquia nem autoriza empresa pública; exige-se lei específica aprovada pelo Legislativo."
+        },
+        {
+          "letter": "B",
+          "text": "somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar definir as áreas de atuação desta última.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão o texto literal do art. 37, XIX, da Constituição Federal."
+        },
+        {
+          "letter": "C",
+          "text": "as sociedades de economia mista exigem aprovação de lei complementar estadual para serem constituídas, dispensando registro na Junta Comercial.",
+          "distractorAnalysis": "Incorreta. Exige-se lei específica (ordinária) autorizativa, e a personalidade jurídica surge apenas após o registro dos atos constitutivos."
+        },
+        {
+          "letter": "D",
+          "text": "a lei específica autoriza a criação de autarquia, cuja personalidade jurídica somente se inicia após o registro do estatuto no Cartório de Registro Civil das Pessoas Jurídicas.",
+          "distractorAnalysis": "Incorreta. A autarquia é criada diretamente pela lei específica, dispensando registro em cartório ou Junta Comercial."
+        },
+        {
+          "letter": "E",
+          "text": "a definição das áreas de atuação das fundações públicas deve ser estabelecida por decreto regulamentar, sendo vedado o uso de lei complementar.",
+          "distractorAnalysis": "Incorreta. O art. 37, XIX, parte final, atribui expressamente à lei complementar a definição das áreas de atuação das fundações."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Literalidade do art. 37, XIX, da Constituição Federal de 1988."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-012",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 12,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta corretamente as características próprias das autarquias no ordenamento jurídico brasileiro.",
+      "objectiveExplanation": "As autarquias são pessoas jurídicas de direito público interno, criadas por lei específica para executar atividades típicas da Administração Pública, possuindo bens públicos (inalienáveis, imprescritíveis e impenhoráveis) e prerrogativas processuais e tributárias.",
+      "deepExplanation": "Definida no art. 5º, I, do Decreto-Lei nº 200/1967 como serviço autônomo criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da Administração Pública, a autarquia integra a Administração Indireta. Por ostentar personalidade jurídica de direito público: (a) seus bens são considerados bens públicos, gozando de impenhorabilidade (pagamento de débitos judiciais via precatório/RPV) e imprescritibilidade; (b) beneficia-se da imunidade tributária recíproca sobre patrimônio, renda e serviços vinculados às suas finalidades essenciais (art. 150, § 2º, CF); (c) goza de prazo em dobro para suas manifestações processuais (art. 183 CPC); e (d) sujeita-se ao controle finalístico (tutela/supervisão) do ente criador, sem subordinação hierárquica.",
+      "legalFoundation": "Art. 5º, I, do Decreto-Lei nº 200/1967; art. 150, § 2º, da CF/88; art. 183 do CPC.",
+      "resolutionStrategy": "Lembre que a autarquia é 'um braço estatal de direito público'. Elimine alternativas que mencionem finalidade lucrativa, subordinação hierárquica ou regime de bens privados penhoráveis.",
+      "trapAnalysis": "A banca costuma trocar 'controle finalístico/vinculação' por 'subordinação hierárquica' ou dizer que seus débitos são pagos por penhora direta (quando na verdade seguem precatórios).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Possuem personalidade jurídica de direito privado e são criadas para explorar atividade econômica com finalidade lucrativa em regime de livre concorrência.",
+          "distractorAnalysis": "Incorreta. Esse perfil corresponde às empresas estatais exploradoras de atividade econômica, não às autarquias."
+        },
+        {
+          "letter": "B",
+          "text": "Estão sujeitas à subordinação hierárquica estrita perante o Ministério ou Secretaria ao qual se vinculam, cabendo recurso hierárquico próprio em qualquer caso.",
+          "distractorAnalysis": "Incorreta. Entre Administração Direta e autarquia existe vinculação (tutela ou controle finalístico), nunca subordinação hierárquica."
+        },
+        {
+          "letter": "C",
+          "text": "São pessoas jurídicas de direito público, dotadas de patrimônio e receita próprios, cujos bens gozam das garantias dos bens públicos, submetendo-se ao regime de precatórios.",
+          "distractorAnalysis": "Correta. Descreve com rigor a natureza jurídica, o patrimônio e o regime processual das autarquias."
+        },
+        {
+          "letter": "D",
+          "text": "Estão excluídas da obrigatoriedade de realizar concurso público e de submeter suas contas ao Tribunal de Contas competente.",
+          "distractorAnalysis": "Incorreta. Autarquias sujeitam-se integralmente ao concurso público (art. 37, II, CF) e ao controle externo do Tribunal de Contas."
+        },
+        {
+          "letter": "E",
+          "text": "Não gozam de imunidade tributária recíproca sobre patrimônio, renda e serviços vinculados às suas finalidades essenciais.",
+          "distractorAnalysis": "Incorreta. O art. 150, § 2º, da CF/88 estende expressamente a imunidade tributária recíproca às autarquias e fundações mantidas pelo Poder Público."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 5º, I, DL 200/67; art. 150, § 2º, CF/88; regime de direito público com bens impenhoráveis e precatórios."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-013",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 13,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No comparativo entre empresa pública (EP) e sociedade de economia mista (SEM), ambas integrantes da Administração Pública Indireta e disciplinadas pela Lei nº 13.303/2016, assinale a alternativa que aponta corretamente as diferenças estruturais clássicas entre elas.",
+      "objectiveExplanation": "A empresa pública tem capital 100% público e admite qualquer forma societária; a sociedade de economia mista possui capital misto (maioria das ações com direito a voto do poder público) e adota obrigatoriamente a forma de sociedade anônima (S.A.).",
+      "deepExplanation": "Três diferenças clássicas separam as duas espécies de estatais no plano federal (no âmbito estadual/municipal, o foro é sempre a Justiça Estadual): 1) Composição do capital: na empresa pública, o capital é exclusivamente público (ainda que distribuído entre vários entes ou entidades estatais); na sociedade de economia mista, há conjugação de capital público e privado, cabendo ao poder público a maioria das ações com direito a voto. 2) Forma societária: a empresa pública admite qualquer forma admitida em direito (S.A., Ltda., unipessoal etc.); a sociedade de economia mista deve ser constituída obrigatoriamente como sociedade anônima (S.A.). 3) Foro judicial (na esfera federal): causas das empresas públicas federais vão à Justiça Federal (art. 109, I, CF); causas das sociedades de economia mista federais vão à Justiça Estadual (Súmula 556 do STF e Súmula 42 do STJ).",
+      "legalFoundation": "Arts. 3º e 4º da Lei nº 13.303/2016; art. 5º, II e III, do DL 200/1967; art. 109, I, da CF/88; Súmula 556 do STF.",
+      "resolutionStrategy": "Lembre a tabela rápida: EP = 100% público + qualquer forma + Justiça Federal (se federal). SEM = capital misto + só S.A. + Justiça Estadual (mesmo se federal).",
+      "trapAnalysis": "A banca adora trocar 'forma societária' (dizer que EP só pode ser S.A.) ou dizer que EP exige capital de um único ente federado (na verdade, outras entidades públicas podem participar).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A empresa pública deve ser necessariamente constituída sob a forma de sociedade anônima, enquanto a sociedade de economia mista admite qualquer forma societária.",
+          "distractorAnalysis": "Incorreta. Inverte a regra: a SEM exige forma de S.A.; a EP admite qualquer forma societária."
+        },
+        {
+          "letter": "B",
+          "text": "Na sociedade de economia mista, 100% do capital votante pertence ao ente federado criador, sendo vedada a participação de acionistas privados.",
+          "distractorAnalysis": "Incorreta. A SEM conjuga capital público e privado (por isso 'mista'); basta que o poder público detenha a maioria das ações com direito a voto."
+        },
+        {
+          "letter": "C",
+          "text": "As empresas públicas federais e as sociedades de economia mista federais têm suas causas julgadas obrigatoriamente pela Justiça Federal comum.",
+          "distractorAnalysis": "Incorreta. Apenas as empresas públicas federais têm foro na Justiça Federal (art. 109, I, CF). As sociedades de economia mista federais são julgadas na Justiça Estadual."
+        },
+        {
+          "letter": "D",
+          "text": "A empresa pública possui capital exclusivamente público e pode adotar qualquer forma jurídica admitida em direito, ao passo que a sociedade de economia mista combina capital público e privado e exige a forma de sociedade anônima.",
+          "distractorAnalysis": "Correta. Apresenta com exatidão os dois critérios centrais (capital e forma societária) que distinguem EP e SEM."
+        },
+        {
+          "letter": "E",
+          "text": "Apenas as sociedades de economia mista possuem personalidade jurídica de direito privado, tendo as empresas públicas natureza de direito público.",
+          "distractorAnalysis": "Incorreta. Tanto EP quanto SEM possuem personalidade jurídica de direito privado (arts. 3º e 4º da Lei 13.303/2016)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Arts. 3º e 4º da Lei nº 13.303/2016: EP (capital 100% público, qualquer forma); SEM (capital misto com maioria votante pública, obrigatoriamente S.A.)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-014",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 14,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do regime jurídico aplicável às empresas públicas e sociedades de economia mista exploradoras de atividade econômica em sentido estrito (art. 173, § 1º, II, da CF/88), em contraste com as prestadoras de serviços públicos em regime não concorrencial, assinale a alternativa correta segundo a jurisprudência do STF.",
+      "objectiveExplanation": "As estatais exploradoras de atividade econômica sujeitam-se ao regime próprio das empresas privadas (inclusive direitos e obrigações civis, comerciais, trabalhistas e tributários) e não gozam de privilégios fiscais não extensivos às do setor privado; já as prestadoras de serviço público essencial em regime de monopólio podem receber prerrogativas como imunidade tributária recíproca e precatórios.",
+      "deepExplanation": "A Constituição (art. 173, § 1º, II e § 2º) visa evitar concorrência desleal quando o Estado atua diretamente na economia: por isso, estatais econômicas (ex.: Banco do Brasil, Caixa Econômica) submetem-se ao regime privado, com empregados celetistas (embora admitidos por concurso público e sujeitos à necessidade de motivação para dispensa segundo o Tema 1.022 do STF), pagamento de tributos e vedação a privilégios fiscais exclusivos. Por outro lado, o STF reconhece que estatais prestadoras de serviço público típico de atuação exclusiva e não concorrencial (ex.: Correios e empresas de saneamento/hospitais públicos) podem fazer jus à imunidade tributária recíproca e ao regime de precatórios.",
+      "legalFoundation": "Art. 173, § 1º, II, e § 2º, da CF/88; jurisprudência do STF (RE 580.264 / RE 627.051 / Tema 1.022).",
+      "resolutionStrategy": "Diferencie estatal econômica (regime concorrencial, sem privilégios fiscais) de estatal prestadora de serviço público exclusivo/não concorrencial (pode ter imunidade e precatórios). Note que ambas fazem concurso público.",
+      "trapAnalysis": "Muitas questões tentam dizer que, por terem regime privado, as estatais econômicas dispensam concurso público ou podem sofrer falência (na verdade, o art. 2º, I, da Lei 11.101/2005 exclui EP e SEM da falência!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Por seguirem o regime próprio das empresas privadas, as sociedades de economia mista econômicas ficam dispensadas da exigência de concurso público para contratação de pessoal.",
+          "distractorAnalysis": "Incorreta. A exigência de concurso público (art. 37, II, CF/88) alcança toda a Administração Direta e Indireta, inclusive EP e SEM econômicas."
+        },
+        {
+          "letter": "B",
+          "text": "As empresas públicas exploradoras de atividade econômica gozam, por força constitucional, da imunidade tributária recíproca e de todos os privilégios fiscais da Fazenda Pública.",
+          "distractorAnalysis": "Incorreta. O art. 173, § 2º, veda expressamente às estatais econômicas privilégios fiscais não extensivos às empresas do setor privado."
+        },
+        {
+          "letter": "C",
+          "text": "As empresas públicas e sociedades de economia mista estão sujeitas ao regime falimentar comum previsto na Lei nº 11.101/2005, independentemente do serviço prestado.",
+          "distractorAnalysis": "Incorreta. O art. 2º, I, da Lei nº 11.101/2005 exclui expressamente empresas públicas e sociedades de economia mista do regime falimentar."
+        },
+        {
+          "letter": "D",
+          "text": "As estatais exploradoras de atividade econômica sujeitam-se ao regime jurídico próprio das empresas privadas quanto a obrigações civis, comerciais, trabalhistas e tributárias, sem privilégios fiscais exclusivos.",
+          "distractorAnalysis": "Correta. Reflete literalmente o art. 173, § 1º, II, e § 2º, da Constituição Federal."
+        },
+        {
+          "letter": "E",
+          "text": "Os empregados das empresas estatais ocupam cargos públicos efetivos e adquirem a estabilidade constitucional prevista no art. 41 da CF/88 após três anos.",
+          "distractorAnalysis": "Incorreta. Empregados de EP e SEM são celetistas (ocupam empregos públicos) e não adquirem estabilidade do art. 41 (Súmula 390 do TST)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 173, § 1º, II, e § 2º, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-015",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 15,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No tocante às agências reguladoras (disciplinadas pela Lei nº 13.848/2019), entidades que exercem papel relevante de normatização técnica e fiscalização de serviços públicos delegados, assinale a alternativa correta.",
+      "objectiveExplanation": "As agências reguladoras possuem natureza jurídica de autarquias sob regime especial, caracterizadas por ausência de tutela ou subordinação hierárquica, autonomia funcional, decisória, administrativa e financeira, e investidura a termo de seus dirigentes.",
+      "deepExplanation": "Com a Lei nº 13.848/2019 (Lei Geral das Agências Reguladoras), consolidou-se que essas entidades são autarquias sob regime especial (art. 3º), dotadas de reforçada autonomia para atuar com independência técnica frente a pressões políticas momentâneas. Seus dirigentes cumprem mandatos fixos (investidura a termo, de 5 anos sem recondução no regime federal), não sendo exoneráveis *ad nutum* — perdem o cargo apenas por renúncia, condenação judicial transitada em julgado, processo administrativo disciplinar ou outras hipóteses legais. Também estão sujeitas ao controle externo do Congresso Nacional com auxílio do Tribunal de Contas e à proibição de ingerência indevida do Executivo.",
+      "legalFoundation": "Arts. 3º e 6º a 9º da Lei nº 13.848/2019 (c/ redação da Lei das Agências); Lei nº 9.986/2000.",
+      "resolutionStrategy": "Identifique a natureza jurídica exata (autarquia em regime especial) e a característica dos dirigentes (mandato fixo / impossibilidade de demissão ad nutum).",
+      "trapAnalysis": "Armadilha clássica: dizer que agências reguladoras são 'fundações', 'órgãos públicos' ou 'empresas públicas', ou que o Presidente/Governador pode exonerar seus diretores livremente a qualquer momento.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Têm natureza de empresas públicas sob regime especial, podendo seus dirigentes ser livremente exonerados ad nutum pelo Chefe do Poder Executivo.",
+          "distractorAnalysis": "Incorreta. São autarquias (não empresas públicas) e seus dirigentes têm mandato fixo, não sujeitos à exoneração ad nutum."
+        },
+        {
+          "letter": "B",
+          "text": "São órgãos públicos despersonalizados integrados diretamente aos Ministérios, gozando de autonomia meramente contábil.",
+          "distractorAnalysis": "Incorreta. São entidades da Administração Indireta com personalidade jurídica própria de direito público."
+        },
+        {
+          "letter": "C",
+          "text": "São autarquias sob regime especial, dotadas de autonomia funcional, decisória, administrativa e financeira, com dirigentes sujeitos a mandato fixo e vedação à exoneração ad nutum.",
+          "distractorAnalysis": "Correta. Expressa com precisão o regime jurídico estabelecido pela Lei nº 13.848/2019 e pela Lei nº 9.986/2000."
+        },
+        {
+          "letter": "D",
+          "text": "Não se submetem ao controle externo exercido pelo Tribunal de Contas nem à apreciação do Poder Judiciário, em razão de sua autonomia técnica.",
+          "distractorAnalysis": "Incorreta. Nenhuma entidade estatal escapa ao controle externo do Tribunal de Contas nem ao controle jurisdicional (art. 5º, XXXV, CF/88)."
+        },
+        {
+          "letter": "E",
+          "text": "Podem editar leis em sentido formal para criar crimes e tributos nas áreas que regulam, suprindo eventual omissão do Poder Legislativo.",
+          "distractorAnalysis": "Incorreta. Seu poder normativo é estritamente técnico e infralegal, não podendo criar crimes, tributos ou obrigações primárias sem base legal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 3º da Lei nº 13.848/2019: natureza de autarquia sob regime especial com autonomia e mandato fixo de dirigentes."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-016",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 16,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "As entidades do chamado 'Terceiro Setor' (entes de cooperação ou paraestatais) não integram a Administração Pública Direta nem a Indireta, mas colaboram com o Estado em atividades de interesse público sem fins lucrativos. Entre elas encontram-se as Organizações Sociais (OS) e as Organizações da Sociedade Civil de Interesse Público (OSCIP). Assinale a alternativa correta sobre esses vínculos.",
+      "objectiveExplanation": "As Organizações Sociais (Lei nº 9.637/1998) celebram contrato de gestão com o poder público, enquanto as OSCIPs (Lei nº 9.790/1999) firmam termo de parceria.",
+      "deepExplanation": "Diferenciação clássica de concursos FCC/IBFC: 1) Organizações Sociais (OS — Lei nº 9.637/1998): qualificação conferida a pessoa jurídica de direito privado sem fins lucrativos que atua em ensino, pesquisa, desenvolvimento tecnológico, meio ambiente, cultura e saúde. O vínculo formalizado com o Estado é o **contrato de gestão**. O ato de qualificação é discricionário. 2) OSCIP (Lei nº 9.790/1999): qualificação de ato **vinculado** (atendidos os requisitos legais, a entidade tem direito ao título concedido pelo Ministério da Justiça). O instrumento de fomento firmado é o **termo de parceria**. Ambas integram o terceiro setor e não compõem a Administração Indireta.",
+      "legalFoundation": "Lei nº 9.637/1998 (OS — contrato de gestão); Lei nº 9.790/1999 (OSCIP — termo de parceria).",
+      "resolutionStrategy": "Use a associação direta: OS -> contrato de Gestão (discricionário); OSCIP -> termo de Parceria (vinculado). Ambas são privadas sem fins lucrativos e FORA da Administração Indireta.",
+      "trapAnalysis": "A banca sistematicamente cruza os instrumentos (diz que OS firma termo de parceria e OSCIP firma contrato de gestão) ou inclui entidades do Terceiro Setor dentro da Administração Pública Indireta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tanto as OS quanto as OSCIPs integram a Administração Pública Indireta e exigem lei específica autorizadora para sua criação.",
+          "distractorAnalysis": "Incorreta. São entidades privadas criadas pela iniciativa civil que apenas recebem qualificação estatal; não integram a Administração Indireta."
+        },
+        {
+          "letter": "B",
+          "text": "As Organizações Sociais formalizam sua cooperação com o Estado por meio de termo de parceria, enquanto as OSCIPs utilizam o contrato de gestão.",
+          "distractorAnalysis": "Incorreta. Os instrumentos estão invertidos: OS usa contrato de gestão; OSCIP usa termo de parceria."
+        },
+        {
+          "letter": "C",
+          "text": "A qualificação como Organização Social depende de ato discricionário e utiliza o contrato de gestão, ao passo que a qualificação como OSCIP é vinculada e utiliza o termo de parceria.",
+          "distractorAnalysis": "Correta. Sintetiza com perfeição as duas diferenças mais cobradas entre OS (Lei 9.637/98) e OSCIP (Lei 9.790/99)."
+        },
+        {
+          "letter": "D",
+          "text": "Os Serviços Sociais Autônomos (Sistema S) têm personalidade jurídica de direito público e seus empregados são servidores estatutários.",
+          "distractorAnalysis": "Incorreta. Entidades do Sistema S (SESI, SENAI, SESC etc.) são pessoas jurídicas de direito privado, e seus funcionários são regidos pela CLT."
+        },
+        {
+          "letter": "E",
+          "text": "As OS podem distribuir lucros ou dividendos aos seus associados sempre que atingirem integralmente as metas do ajuste celebrado.",
+          "distractorAnalysis": "Incorreta. Requisito essencial tanto para OS quanto para OSCIP é a ausência de finalidade lucrativa e a proibição de distribuição de excedentes entre sócios."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Lei nº 9.637/1998 (OS: contrato de gestão, discricionário) e Lei nº 9.790/1999 (OSCIP: termo de parceria, vinculado)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-017",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 17,
+      "questionType": "distincao_conceitual",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca das fundações públicas (fundações governamentais) instituídas pelo poder público, analise as afirmativas e assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "É incorreto afirmar que toda fundação pública tem necessariamente personalidade jurídica de direito privado; o STF e a doutrina admitem tanto fundações públicas de direito privado quanto fundações públicas de direito público (fundações autárquicas).",
+      "deepExplanation": "Diferentemente da autarquia (sempre direito público) e das estatais (sempre direito privado), as fundações públicas admitem dupla roupagem no Direito Brasileiro: (1) Fundação pública de direito público (também chamada de fundação autárquica ou autarquia fundacional), criada diretamente por lei específica e submetida ao regime jurídico de direito público (bens públicos, precatórios, imunidade recíproca); e (2) Fundação pública de direito privado (fundação governamental), cuja instituição é autorizada por lei específica e se concretiza com o registro de seus atos constitutivos, submetida a regime híbrido com predomínio de direito privado e observância das normas públicas (concurso, licitação, controle do Tribunal de Contas).",
+      "legalFoundation": "Art. 37, XIX, e art. 150, § 2º, da CF/88; art. 5º, IV, do DL 200/1967; jurisprudência consolidada do STF (RE 101.126).",
+      "resolutionStrategy": "Atenção ao comando INCORRETA. Procure a afirmativa que fecha as possibilidades de forma rígida sobre a personalidade jurídica das fundações públicas.",
+      "trapAnalysis": "A redação literal do art. 5º, IV, do DL 200/67 define fundação pública como pessoa jurídica de direito privado, induzindo candidatos que ignoram o STF e a Constituição (art. 37, XIX) a achar que inexiste fundação de direito público.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fundações públicas podem ostentar personalidade jurídica de direito público ou de direito privado, conforme a opção legislativa adotada pelo ente instituidor.",
+          "distractorAnalysis": "Correta (portanto não é o gabarito). O STF consagrou a convivência entre fundações de direito público (autárquicas) e de direito privado."
+        },
+        {
+          "letter": "B",
+          "text": "As fundações públicas de direito privado têm sua instituição autorizada por lei específica e adquirem personalidade jurídica com o registro de seus atos constitutivos.",
+          "distractorAnalysis": "Correta (portanto não é o gabarito). Como pessoas jurídicas de direito privado, dependem do registro após a autorização legal."
+        },
+        {
+          "letter": "C",
+          "text": "Cabe à lei complementar definir as áreas de atuação das fundações públicas, nos termos da parte final do inciso XIX do art. 37 da Constituição Federal.",
+          "distractorAnalysis": "Correta (portanto não é o gabarito). Reproduz fielmente o comando constitucional."
+        },
+        {
+          "letter": "D",
+          "text": "Toda fundação instituída pelo Estado possui, obrigatoriamente, personalidade jurídica de direito privado, sendo inconstitucional a criação de fundação de direito público.",
+          "distractorAnalysis": "Incorreta (este é o gabarito). Contraria o entendimento pacífico do STF e da doutrina majoritária, que reconhecem as fundações autárquicas de direito público."
+        },
+        {
+          "letter": "E",
+          "text": "As fundações públicas não possuem finalidade lucrativa e vinculam-se finalisticamente ao ente político que as criou ou autorizou.",
+          "distractorAnalysis": "Correta (portanto não é o gabarito). A ausência de lucro e a vinculação finalística (sem hierarquia) são traços essenciais das fundações estatais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O STF reconhece a existência de fundações públicas tanto de direito público (espécie de autarquia) quanto de direito privado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-018",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 18,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um superior hierárquico competente removeu um servidor efetivo de ofício da capital para uma unidade isolada no interior do Estado. Embora o ato formalmente mencionasse 'necessidade do serviço', ficou comprovado em sindicância que o real intuito da autoridade era punir o servidor por motivos pessoais decorrentes de desavenças políticas. Essa conduta configura abuso de poder na modalidade",
+      "objectiveExplanation": "Trata-se de desvio de finalidade (ou desvio de poder): o agente é competente, mas pratica o ato visando a fim diverso daquele previsto em lei (interesse público), utilizando remoção para fins punitivos pessoais.",
+      "deepExplanation": "O abuso de poder é gênero que abrange duas espécies clássicas: (1) **Excesso de poder** (vício no elemento competência): o agente atua além dos limites de sua competência legal ou sem competência para o ato; e (2) **Desvio de poder ou desvio de finalidade** (vício no elemento finalidade): o agente age dentro de sua competência formal, mas busca finalidade diversa da legalmente prevista — seja interesse privado (vingança, favoritismo) ou mesmo outro interesse público não contemplado pela norma para aquele ato. No caso, a remoção não é penalidade disciplinar; usá-la para punir inimigo político caracteriza clássico desvio de finalidade, sujeitando o ato à anulação.",
+      "legalFoundation": "Art. 2º, parágrafo único, 'e', da Lei nº 4.717/1965 (Lei da Ação Popular); art. 2º, parágrafo único, XIII, e princípios da impessoalidade e finalidade.",
+      "resolutionStrategy": "Faça duas perguntas: O agente tinha competência para o ato? SIM (era superior competente). O objetivo real correspondia ao interesse público legal? NÃO (era vingança política). Logo: desvio de finalidade.",
+      "trapAnalysis": "Erro muito comum é marcar 'excesso de poder' para qualquer abuso cometido por chefe. Guarde: Competência = Excesso; Finalidade = Desvio.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "excesso de poder, porque o vício recaiu exclusivamente sobre o elemento forma do ato administrativo.",
+          "distractorAnalysis": "Incorreta. Excesso de poder é vício de competência, não de forma, e na questão o agente tinha competência para remover."
+        },
+        {
+          "letter": "B",
+          "text": "excesso de poder, por ter o agente atuado fora dos limites territoriais de sua competência administrativa.",
+          "distractorAnalysis": "Incorreta. Não houve usurpação nem extrapolação territorial de competência, mas deturpação da finalidade do ato."
+        },
+        {
+          "letter": "C",
+          "text": "desvio de finalidade, visto que o agente, embora competente, empregou o ato administrativo para satisfazer interesse pessoal alheio à finalidade pública.",
+          "distractorAnalysis": "Correta. O desvio de finalidade (art. 2º, parágrafo único, 'e', da Lei 4.717/65) ocorre exatamente quando há distorção dolosa ou objetiva do fim legal."
+        },
+        {
+          "letter": "D",
+          "text": "exercício regular do poder disciplinar, já que a remoção de ofício figura entre as penalidades administrativas previstas em estatuto.",
+          "distractorAnalysis": "Incorreta. Remoção é medida de gestão de pessoal baseada na necessidade do serviço, jamais penalidade disciplinar."
+        },
+        {
+          "letter": "E",
+          "text": "omissão administrativa abusiva, sendo o ato plenamente válido até que o servidor alcance a estabilidade funcional.",
+          "distractorAnalysis": "Incorreta. Houve conduta comissiva (não omissiva) e o ato é nulo independentemente da estabilidade do servidor."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Competência presente com distorção do fim legal caracteriza desvio de finalidade (art. 2º, parágrafo único, 'e', Lei nº 4.717/1965)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-019",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01",
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 19,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No exercício do poder discricionário, a lei confere ao administrador margem de liberdade para valorar critérios de conveniência e oportunidade (mérito administrativo). A respeito do controle jurisdicional sobre atos discricionários, assinale a alternativa correta.",
+      "objectiveExplanation": "O Poder Judiciário não pode substituir o administrador na análise do mérito administrativo (conveniência e oportunidade), mas pode e deve controlar a legalidade e a legitimidade do ato discricionário, inclusive sob o prisma da razoabilidade, proporcionalidade e dos motivos declarados.",
+      "deepExplanation": "Um dos maiores mitos superados no Direito Administrativo é a ideia de que o ato discricionário seria imune ao controle judicial. Na verdade, mesmo nos atos discricionários existem elementos sempre vinculados (competência, finalidade e forma). Além disso, a margem de discricionariedade quanto ao motivo e ao objeto é delimitada pela própria lei e pelos princípios constitucionais da razoabilidade e proporcionalidade. Assim, o Judiciário **não revoga** ato discricionário por simples discordância de conveniência ou oportunidade (pois invadiria o mérito), mas **anula** o ato quando verificar ilegalidade, desvio de finalidade, falsidade do motivo ou excesso desproporcional.",
+      "legalFoundation": "Art. 5º, XXXV, da CF/88 (inafastabilidade da jurisdição); separação de poderes (art. 2º da CF/88).",
+      "resolutionStrategy": "Separe claramente: Legalidade/razoabilidade/proporcionalidade -> Judiciário pode anular. Mérito puro (conveniência e oportunidade dentro da lei) -> vedado ao Judiciário revogar.",
+      "trapAnalysis": "Fique atento a dois extremos falsos: (1) dizer que o Judiciário nunca pode analisar atos discricionários; (2) dizer que o Judiciário pode revogar livremente atos válidos por discordar da prioridade política.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Atos discricionários são totalmente imunes ao controle judicial, sob pena de violação absoluta ao princípio da separação dos poderes.",
+          "distractorAnalysis": "Incorreta. Todo ato administrativo — inclusive discricionário — submete-se ao controle jurisdicional de legalidade (art. 5º, XXXV, CF/88)."
+        },
+        {
+          "letter": "B",
+          "text": "O Poder Judiciário pode revogar o ato discricionário quando entender que havia opção mais conveniente ou oportuna para o interesse público.",
+          "distractorAnalysis": "Incorreta. Revogação por mérito administrativo é atribuição privativa da própria Administração Pública; o Judiciário apenas anula ilegalidades."
+        },
+        {
+          "letter": "C",
+          "text": "O mérito administrativo refere-se exclusivamente aos elementos competência e forma do ato administrativo.",
+          "distractorAnalysis": "Incorreta. Competência, finalidade e forma são sempre vinculados; o mérito reside na valoração de motivo e objeto."
+        },
+        {
+          "letter": "D",
+          "text": "O Poder Judiciário não substitui o mérito administrativo lícito, mas pode anular o ato discricionário quando houver ilegalidade, abuso de poder ou violação aos princípios da razoabilidade e proporcionalidade.",
+          "distractorAnalysis": "Correta. Expressa exatamente os limites e possibilidades contemporâneas do controle judicial sobre a discricionariedade."
+        },
+        {
+          "letter": "E",
+          "text": "O poder discricionário dispensa a Administração de respeitar a finalidade legal e os limites da competência do agente.",
+          "distractorAnalysis": "Incorreta. A discricionariedade só existe dentro da lei; competência, finalidade e forma continuam integralmente vinculados."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 5º, XXXV, c/c art. 2º da CF/88: vedação à invasão do mérito lícito, mas pleno controle de legalidade, razoabilidade e proporcionalidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-020",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 20,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A delegação de competência é instrumento do poder hierárquico disciplinado pela Lei nº 9.784/1999 (arts. 11 a 14). Nos termos expressos do art. 13 da referida lei, NÃO podem ser objeto de delegação os seguintes atos, EXCETO:",
+      "objectiveExplanation": "A edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva não podem ser delegadas (CE-NO-RA). A prática de atos ordinatórios ou decisões administrativas de competência comum/não exclusiva pode ser delegada.",
+      "deepExplanation": "O art. 13 da Lei nº 9.784/1999 traz o célebre mnemônico **CE-NO-RA** para memorizar as três hipóteses em que é vedada a delegação de competência: **CE** — matérias de competência **e**xclusiva do órgão ou autoridade; **NO** — edição de atos de caráter **no**rmativo; **RA** — decisão de **r**ecursos **a**dministrativos. Já a homologação de licitação, a autorização de licença comum ou a expedição de certidões e atos ordinatórios (desde que não exclusivos por lei) são passíveis de delegação por razões técnicas, sociais, econômicas, jurídicas ou territoriais, não sendo sequer obrigatório haver subordinação hierárquica entre delegante e delegado (art. 12).",
+      "legalFoundation": "Arts. 12 e 13 da Lei nº 9.784/1999.",
+      "resolutionStrategy": "Aplique o mnemônico CE-NO-RA (Competência Exclusiva, ato Normativo, Recurso Administrativo). Tudo que não se enquadrar nisso pode, em regra, ser delegado.",
+      "trapAnalysis": "A banca costuma trocar 'competência exclusiva' por 'competência privativa' ou colocar um ato ordinatório de rotina (como assinatura de pareceres/despachos não exclusivos) como exceção ao rol.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A edição de atos de caráter normativo.",
+          "distractorAnalysis": "Incorreta (vedação expressa). Consta no art. 13, I, da Lei nº 9.784/1999 (NO do CE-NO-RA)."
+        },
+        {
+          "letter": "B",
+          "text": "A decisão de recursos administrativos.",
+          "distractorAnalysis": "Incorreta (vedação expressa). Consta no art. 13, II, da Lei nº 9.784/1999 (RA do CE-NO-RA)."
+        },
+        {
+          "letter": "C",
+          "text": "As matérias de competência exclusiva do órgão ou autoridade.",
+          "distractorAnalysis": "Incorreta (vedação expressa). Consta no art. 13, III, da Lei nº 9.784/1999 (CE do CE-NO-RA)."
+        },
+        {
+          "letter": "D",
+          "text": "A concessão de licença administrativa comum de competência não exclusiva, por razões técnicas ou territoriais.",
+          "distractorAnalysis": "Correta (exceção pedida). Não está no rol proibitivo do art. 13, podendo ser validamente delegada nos termos do art. 12 da Lei nº 9.784/1999."
+        },
+        {
+          "letter": "E",
+          "text": "As matérias expressamente reservadas em lei como de competência exclusiva de determinada autoridade superior.",
+          "distractorAnalysis": "Incorreta (vedação expressa). Trata-se igualmente do inciso III do art. 13 da Lei nº 9.784/1999 (competência exclusiva)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 13 da Lei nº 9.784/1999 veda apenas atos normativos, decisão de recursos administrativos e competências exclusivas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-021",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 21,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No âmbito do poder hierárquico, a delegação e a avocação são mecanismos de realocação temporária de competências administrativas. Acerca da avocação, prevista no art. 15 da Lei nº 9.784/1999, é correto afirmar que",
+      "objectiveExplanation": "A avocação é medida excepcional e temporária, somente permitida em caso de motivos relevantes devidamente justificados, de competência atribuída a órgão hierarquicamente inferior.",
+      "deepExplanation": "Diferentemente da delegação (que pode ocorrer para órgão de mesmo nível ou inferior, sem exigir hierarquia obrigatória), a avocação **exige obrigatoriamente relação de subordinação hierárquica** — só o superior pode avocar competência do inferior. Ademais, não pode ser ordinária nem permanente: o art. 15 da Lei nº 9.784/1999 impõe três requisitos cumulativos: (1) caráter **excepcional**; (2) caráter **temporário**; e (3) **motivos relevantes devidamente justificados**. Por fim, não cabe avocação de competência exclusiva legalmente atribuída ao órgão subordinado.",
+      "legalFoundation": "Art. 15 da Lei nº 9.784/1999.",
+      "resolutionStrategy": "Compare delegação x avocação: delegação (regra, pode não ter hierarquia, revogável a qualquer tempo); avocação (excepcional, temporária, exige hierarquia e motivo relevante justificado).",
+      "trapAnalysis": "A banca costuma dizer que a avocação é definitiva ou que um órgão superior pode avocar competência de uma autarquia (lembre: não há hierarquia entre Administração Direta e autarquia!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "permite à autoridade superior transferir definitivamente sua própria atribuição para órgão de mesma hierarquia.",
+          "distractorAnalysis": "Incorreta. Avocação é puxar competência de baixo para cima (não transferir), é temporária e exige hierarquia."
+        },
+        {
+          "letter": "B",
+          "text": "pode ser utilizada rotineiramente por Secretário de Estado para assumir competências de autarquias vinculadas à sua pasta.",
+          "distractorAnalysis": "Incorreta. Não existe subordinação hierárquica entre Secretaria e autarquia (apenas tutela/vinculação), impedindo avocação."
+        },
+        {
+          "letter": "C",
+          "text": "será permitida, em caráter excepcional e por motivos relevantes devidamente justificados, de competência atribuída a órgão hierarquicamente inferior.",
+          "distractorAnalysis": "Correta. Reproduz com fidelidade os requisitos legais do art. 15 da Lei nº 9.784/1999."
+        },
+        {
+          "letter": "D",
+          "text": "dispensa qualquer motivação escrita, bastando ordem verbal do superior imediato ao subordinado.",
+          "distractorAnalysis": "Incorreta. O art. 15 exige expressamente motivos relevantes devidamente justificados (forma motivada)."
+        },
+        {
+          "letter": "E",
+          "text": "autoriza o subordinado a assumir, em caráter de urgência, a competência originária do chefe do órgão.",
+          "distractorAnalysis": "Incorreta. A avocação ocorre exclusivamente no sentido vertical descendente (o superior puxa competência do inferior)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 15 da Lei nº 9.784/1999: avocação excepcional, temporária, motivada e de órgão hierarquicamente inferior."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-022",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 22,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma empresa privada contratada pelo Estado para fornecer alimentação aos presídios descumpriu cláusulas essenciais do contrato administrativo e sofreu multa contratual aplicada diretamente pela Administração. Paralelamente, um policial militar sofreu suspensão funcional após processo administrativo disciplinar por falta grave. Em ambas as situações, o fundamento imediato das penalidades reside no poder",
+      "objectiveExplanation": "Ambas as penalidades decorrem do poder disciplinar, que alcança não apenas servidores públicos sujeitos à hierarquia, mas também particulares que mantenham vínculo jurídico específico com a Administração (como contratados e estudantes de escola pública).",
+      "deepExplanation": "Um erro recorrente em provas policiais é restringir o poder disciplinar aos servidores públicos. Na realidade, o poder disciplinar fundamenta-se na **sujeição especial** mantida entre o administrado e o Estado: além dos servidores estatutários (civis ou militares), alcança contratados administrativos, permissionários, concessionários, estudantes de universidades públicas e detentos. Por outro lado, multas aplicadas a um cidadão comum sem vínculo específico (como um restaurante autuado pela Vigilância Sanitária ou motorista multado no trânsito) derivam do **poder de polícia** (sujeição geral).",
+      "legalFoundation": "Poder disciplinar (doutrina clássica: Hely Lopes Meirelles e Maria Sylvia Di Pietro); Lei nº 14.133/2021 (sanções contratuais).",
+      "resolutionStrategy": "Faça o teste do vínculo: há vínculo específico com a Administração (servidor, contratado, aluno)? SIM -> Poder Disciplinar. É cidadão comum sem vínculo específico (trânsito, vigilância)? -> Poder de Polícia.",
+      "trapAnalysis": "A banca explora o contraste entre 'empresa contratada' (disciplinar) e 'empresa fiscalizada na rua' (polícia). Muitos candidatos marcam 'poder de polícia' para a multa contratual por se tratar de pessoa jurídica privada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "de polícia, quanto à empresa privada, e disciplinar, quanto ao policial militar.",
+          "distractorAnalysis": "Incorreta. Como a empresa detinha vínculo contratual específico com o Estado, a sanção pelo descumprimento contratual decorre do poder disciplinar, não do poder de polícia."
+        },
+        {
+          "letter": "B",
+          "text": "hierárquico, pois a punição decorre diretamente da subordinação administrativa existente entre Estado e empresa fornecedora.",
+          "distractorAnalysis": "Incorreta. Não há hierarquia entre o Estado e uma empresa particular contratada; além disso, a aplicação da penalidade em si é manifestação do poder disciplinar."
+        },
+        {
+          "letter": "C",
+          "text": "regulamentar, visto que a aplicação de multas exige criação de novo decreto pelo Chefe do Poder Executivo para cada contrato.",
+          "distractorAnalysis": "Incorreta. O poder regulamentar edita normas gerais e abstratas para fiel execução da lei, não se confundindo com a aplicação concreta de sanções."
+        },
+        {
+          "letter": "D",
+          "text": "disciplinar em ambos os casos, pois tal poder abrange todos os indivíduos e empresas que mantenham vínculo jurídico específico com a Administração Pública.",
+          "distractorAnalysis": "Correta. Reconhece a abrangência do poder disciplinar sobre sujeitos em relação especial de sujeição (servidores e contratados)."
+        },
+        {
+          "letter": "E",
+          "text": "de polícia em ambos os casos, pois a restrição a direitos individuais é nota exclusiva desse poder estatal.",
+          "distractorAnalysis": "Incorreta. A restrição a direitos individuais pela via geral de fiscalização é poder de polícia; no caso de servidores e contratados há sujeição especial (poder disciplinar)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O poder disciplinar incide sobre todos aqueles submetidos a vínculo específico (sujeição especial) com a Administração, inclusive particulares contratados."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-023",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 23,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o Processo Administrativo Disciplinar (PAD) e as súmulas vinculantes e jurisprudência dos tribunais superiores aplicáveis ao poder disciplinar, assinale a alternativa correta.",
+      "objectiveExplanation": "Nos termos da Súmula Vinculante nº 5 do STF, a falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição Federal.",
+      "deepExplanation": "Em concursos policiais (especialmente FCC e IBFC), as súmulas sobre PAD são altamente recorrentes: (1) **Súmula Vinculante nº 5 (STF)**: a falta de defesa técnica por advogado no PAD não ofende a Constituição (mas o direito à defesa pessoal, contraditório e ampla defesa permanece obrigatório); (2) **Súmula 611 (STJ)**: desde que devidamente motivada e com amparo em investigação ou sindicância, é permitida a instauração de PAD com base em denúncia anônima; (3) **Súmula 591 (STJ)**: é permitida a 'prova emprestada' no PAD, desde que devidamente autorizada pelo juízo competente e respeitados o contraditório e a ampla defesa; (4) **Súmula 650 (STJ)**: a autoridade administrativa não dispõe de discricionariedade para aplicar pena diversa da demissão quando caracterizadas as hipóteses legais.",
+      "legalFoundation": "Súmula Vinculante nº 5 do STF; Súmulas 591, 611 e 650 do STJ; art. 5º, LV, da CF/88.",
+      "resolutionStrategy": "Revise mentalmente as quatro súmulas-chave do PAD: SV 5 (advogado facultativo), Súmula 611 STJ (denúncia anônima + investigação prévia), Súmula 591 STJ (prova emprestada válida) e Súmula 650 STJ (demissão vinculada).",
+      "trapAnalysis": "A principal pegadinha é afirmar que a ausência de advogado torna o PAD nulo (o que violava a Súmula 343 do STJ, superada pela SV 5 do STF) ou negar a prova emprestada do processo penal.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É nula a punição disciplinar aplicada em PAD no qual o servidor não esteve assistido por advogado, mesmo que lhe tenha sido assegurado o direito de defesa pessoal.",
+          "distractorAnalysis": "Incorreta. Contraria frontalmente a Súmula Vinculante nº 5 do STF."
+        },
+        {
+          "letter": "B",
+          "text": "É vedada, em qualquer hipótese, a instauração de processo administrativo disciplinar originada de denúncia anônima, ainda que precedida de sindicância preliminar.",
+          "distractorAnalysis": "Incorreta. Conforme a Súmula 611 do STJ, admite-se PAD iniciado por denúncia anônima desde que haja motivação e apuração preliminar."
+        },
+        {
+          "letter": "C",
+          "text": "A falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição Federal.",
+          "distractorAnalysis": "Correta. Reprodução literal da Súmula Vinculante nº 5 do STF."
+        },
+        {
+          "letter": "D",
+          "text": "A prova produzida em inquérito ou processo penal jamais pode ser aproveitada como prova emprestada no PAD, mesmo com autorização judicial e contraditório.",
+          "distractorAnalysis": "Incorreta. A Súmula 591 do STJ autoriza expressamente a prova emprestada no PAD, respeitados o contraditório, a ampla defesa e a autorização judicial."
+        },
+        {
+          "letter": "E",
+          "text": "Configurada hipótese legal de demissão, a autoridade administrativa possui ampla discricionariedade para substituir a pena por simples advertência verbal.",
+          "distractorAnalysis": "Incorreta. De acordo com a Súmula 650 do STJ, a autoridade administrativa não possui discricionariedade para aplicar pena diversa da demissão quando configurada a hipótese legal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Literalidade da Súmula Vinculante nº 5 do STF."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-024",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 24,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No exercício do poder regulamentar, o Chefe do Poder Executivo expede decretos para fiel execução das leis (decretos executivos). Todavia, a Constituição Federal de 1988, após a Emenda Constitucional nº 32/2001, passou a admitir o chamado decreto autônomo (art. 84, VI, 'a' e 'b'). Esse decreto autônomo pode dispor sobre",
+      "objectiveExplanation": "Nos termos do art. 84, VI, 'a' e 'b', da CF/88, o decreto autônomo pode dispor sobre: (a) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos; e (b) extinção de funções ou cargos públicos, quando vagos.",
+      "deepExplanation": "A Emenda Constitucional nº 32/2001 conferiu ao Presidente da República (e, por simetria, aos Governadores e Prefeitos) competência excepcional para editar decretos autônomos — normas primárias que retiram fundamento diretamente da Constituição, sem depender de lei prévia — exclusivamente em duas hipóteses taxativas: (a) organização e funcionamento da administração, desde que **não implique aumento de despesa nem criação ou extinção de órgãos públicos**; e (b) extinção de funções ou cargos públicos, **quando vagos**. A criação ou extinção de cargos ocupados ou órgãos públicos exige lei formal.",
+      "legalFoundation": "Art. 84, IV e VI, 'a' e 'b', da Constituição Federal de 1988 (redação da EC nº 32/2001).",
+      "resolutionStrategy": "Foque nas duas travas literais do art. 84, VI: (a) organização/funcionamento SEM aumentar despesa e SEM criar/extinguir órgão; (b) extinção de cargo/função SOMENTE se VAGO.",
+      "trapAnalysis": "A banca troca 'quando vagos' por 'ocupados', ou inclui 'criação de órgãos públicos' e 'aumento de despesa' no decreto autônomo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a criação ou extinção de órgãos e ministérios públicos, desde que respeitada a lei orçamentária anual.",
+          "distractorAnalysis": "Incorreta. O art. 84, VI, 'a', veda expressamente a criação ou extinção de órgãos públicos mediante decreto autônomo."
+        },
+        {
+          "letter": "B",
+          "text": "a extinção de funções ou cargos públicos ocupados por servidores em estágio probatório.",
+          "distractorAnalysis": "Incorreta. O decreto autônomo só pode extinguir funções ou cargos públicos quando estiverem VAGOS (art. 84, VI, 'b')."
+        },
+        {
+          "letter": "C",
+          "text": "a organização e o funcionamento da administração, mesmo que implique aumento de despesas, bem como a criação de novos cargos comissionados.",
+          "distractorAnalysis": "Incorreta. A alínea 'a' exige expressamente que NÃO implique aumento de despesa; ademais, criação de cargos exige lei formal."
+        },
+        {
+          "letter": "D",
+          "text": "a extinção de funções ou cargos públicos, quando vagos, bem como a organização e funcionamento da administração, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão as duas hipóteses constitucionais do art. 84, VI, 'a' e 'b', da CF/88."
+        },
+        {
+          "letter": "E",
+          "text": "a majoração de alíquotas de impostos estaduais em situações de calamidade pública declarada pelo Executivo.",
+          "distractorAnalysis": "Incorreta. Trata-se de matéria tributária estranha às hipóteses taxativas de decreto autônomo do art. 84, VI."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Art. 84, VI, alíneas 'a' e 'b', da Constituição Federal de 1988."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-025",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 25,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em provas policiais é indispensável distinguir a atuação da polícia administrativa da atuação da polícia judiciária. A respeito dessa diferença clássica, assinale a alternativa correta.",
+      "objectiveExplanation": "A polícia administrativa atua sobre bens, direitos e atividades de forma precipuamente preventiva (podendo ser também repressiva administrativa), sendo exercida por diversos órgãos administrativos; a polícia judiciária incide sobre pessoas, tem caráter precipuamente repressivo em matéria penal e é exercida por corporações especializadas (Polícias Civil e Federal).",
+      "deepExplanation": "Quatro critérios separam as duas polícias: 1) **Objeto**: a polícia administrativa incide sobre bens, direitos e atividades (ex.: fechar restaurante insalubre, apreender mercadoria vencida, fiscalizar trânsito); a judiciária recai sobre pessoas (ex.: indiciamento, cumprimento de prisão, investigação penal). 2) **Atuação**: a administrativa é precipuamente preventiva (impede danos futuros à coletividade); a judiciária atua após o cometimento de ilícito penal (investigativa/repressiva penal). 3) **Ilícito**: a administrativa apura infrações administrativas; a judiciária apura infrações penais. 4) **Órgãos**: a administrativa é difusa (Vigilância Sanitária, IBAMA, Detran, PM no policiamento ostensivo); a judiciária cabe às Polícias Civis e Polícia Federal (art. 144, §§ 1º e 4º, CF).",
+      "legalFoundation": "Art. 78 do CTN (conceito legal de poder de polícia); art. 144, §§ 1º, 4º e 5º, da CF/88.",
+      "resolutionStrategy": "Guarde o binômio rápido: Administrativa = bens/atividades, preventiva, ilícito administrativo, múltiplos órgãos. Judiciária = pessoas, repressiva/investigativa, ilícito penal, PC/PF.",
+      "trapAnalysis": "A pegadinha mais comum é dizer que 'polícia administrativa pertence ao Executivo e polícia judiciária pertence ao Poder Judiciário' — ambas pertencem ao Poder Executivo!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A polícia judiciária integra a estrutura do Poder Judiciário, enquanto a polícia administrativa integra o Poder Executivo.",
+          "distractorAnalysis": "Incorreta. Ambas integram o Poder Executivo; o adjetivo 'judiciária' indica que ela auxilia o Poder Judiciário na persecução penal."
+        },
+        {
+          "letter": "B",
+          "text": "A polícia administrativa incide sobre bens, direitos e atividades, atuando de modo precipuamente preventivo, enquanto a polícia judiciária incide sobre pessoas na apuração de infrações penais.",
+          "distractorAnalysis": "Correta. Sintetiza com rigor doutrinário os principais critérios diferenciadores entre as duas funções policiais."
+        },
+        {
+          "letter": "C",
+          "text": "A polícia administrativa restringe-se à atuação repressiva após a ocorrência de crime doloso, sem qualquer função preventiva.",
+          "distractorAnalysis": "Incorreta. A polícia administrativa é precipuamente preventiva (e atua em infrações administrativas, não penais)."
+        },
+        {
+          "letter": "D",
+          "text": "A polícia judiciária é exercida difusamente por qualquer órgão público, inclusive fiscais municipais e agentes de vigilância sanitária.",
+          "distractorAnalysis": "Incorreta. A polícia judiciária é exercida por órgãos especializados (Polícia Civil e Polícia Federal — art. 144, CF/88)."
+        },
+        {
+          "letter": "E",
+          "text": "O policiamento ostensivo e a preservação da ordem pública pela Polícia Militar configuram função típica de polícia judiciária comum.",
+          "distractorAnalysis": "Incorreta. O policiamento ostensivo e a preservação da ordem pública são manifestações típicas de polícia administrativa (preventiva), ressalvada a polícia judiciária militar quanto aos crimes militares."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Critérios clássicos: polícia administrativa (bens/atividades, preventiva, difusa) x polícia judiciária (pessoas, infrações penais, especializada)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-026",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01",
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 26,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O poder de polícia apresenta três atributos clássicos frequentemente resumidos pelo mnemônico DAC (discricionariedade, autoexecutoriedade e coercibilidade). Sobre a presença e os limites desses atributos, assinale a alternativa correta.",
+      "objectiveExplanation": "A autoexecutoriedade não está presente em todos os atos de polícia: é típica das medidas urgentes ou expressamente previstas em lei (como interdição e apreensão), mas a cobrança forçada de multa administrativa exige execução judicial (via ação de execução fiscal).",
+      "deepExplanation": "Cada atributo do poder de polícia exige atenção às exceções: (1) **Discricionariedade**: regra na escolha do momento, objeto e sanção dentro dos limites legais, mas há atos de polícia **vinculados**, como a expedição de **licença** (preenchidos os requisitos legais, o particular tem direito subjetivo à licença para construir ou dirigir); (2) **Autoexecutoriedade**: permite à Administração executar materialmente suas decisões sem ordem judicial prévia (ex.: guinchar carro, destruir alimentos estragados), porém **não está presente em todas as medidas** — exemplo clássico de exceção é a **cobrança forçada de multa**, que depende do Judiciário; (3) **Coercibilidade**: possibilidade de imposição obrigatória ao particular, admitindo uso moderado da força se houver resistência.",
+      "legalFoundation": "Art. 78 do CTN; doutrina de Hely Lopes Meirelles e Maria Sylvia Di Pietro.",
+      "resolutionStrategy": "Verifique se a alternativa trata algum atributo (discricionariedade ou autoexecutoriedade) como absoluto. Lembre: Licença = vinculada; Cobrança forçada de multa = não é autoexecutória.",
+      "trapAnalysis": "As bancas costumam afirmar que 'a cobrança coercitiva de multa é autoexecutória, podendo o fiscal bloquear diretamente a conta bancária do infrator' — falso!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A discricionariedade está presente em 100% dos atos de polícia, inclusive na concessão de licença para construir quando o administrado cumpre todos os requisitos legais.",
+          "distractorAnalysis": "Incorreta. A licença é ato administrativo vinculado (direito subjetivo do administrado que preenche os requisitos legais)."
+        },
+        {
+          "letter": "B",
+          "text": "A autoexecutoriedade autoriza a autoridade de trânsito a realizar penhora direta na conta bancária do motorista inadimplente para cobrar multa vencida.",
+          "distractorAnalysis": "Incorreta. A aplicação (constituição) da multa é autoexecutória, mas a sua cobrança forçada exige ação judicial de execução fiscal."
+        },
+        {
+          "letter": "C",
+          "text": "A autoexecutoriedade exige que a Administração Pública sempre obtenha autorização judicial prévia antes de interditar um imóvel em risco iminente de desabamento.",
+          "distractorAnalysis": "Incorreta. Situações de urgência extrema autorizam justamente a autoexecutoriedade, dispensando ordem judicial prévia."
+        },
+        {
+          "letter": "D",
+          "text": "A autoexecutoriedade não está presente em todos os atos de polícia, não abrangendo, por exemplo, a cobrança forçada de multas administrativas, que depende de intervenção judicial.",
+          "distractorAnalysis": "Correta. Reconhece corretamente que a autoexecutoriedade admite exceções clássicas, como a cobrança coativa de multas."
+        },
+        {
+          "letter": "E",
+          "text": "A coercibilidade autoriza o emprego de força física ilimitada contra o administrado que se recuse a cumprir a ordem policial.",
+          "distractorAnalysis": "Incorreta. O uso da força é sempre limitado pelos princípios da legalidade, razoabilidade e proporcionalidade (proibido excesso)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A autoexecutoriedade divide-se em exigibilidade e executoriedade; a cobrança forçada de multa carece de executoriedade direta, exigindo execução fiscal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-027",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 27,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um município criou uma empresa pública estadual/municipal de capital social majoritariamente público, constituída para atuar exclusivamente na organização, fiscalização e gestão de trânsito em regime não concorrencial, atribuindo-lhe por lei competência para aplicar multas de trânsito. À luz do entendimento vinculante do Supremo Tribunal Federal (Tema 532 da Repercussão Geral), essa delegação do poder de polícia é",
+      "objectiveExplanation": "É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública Indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial.",
+      "deepExplanation": "No julgamento do RE 633.782 (Tema 532 da Repercussão Geral — caso BHTrans), o STF superou a antiga vedação absoluta do STJ à delegação da fase de sanção às estatais. A Corte fixou que as fases de consentimento, fiscalização e **sanção** do ciclo de polícia podem ser delegadas por lei a pessoas jurídicas de direito privado integrantes da **Administração Indireta**, desde que preenchidos cumulativamente três requisitos: (1) capital social majoritariamente público; (2) prestação exclusiva de serviço público de atuação própria do Estado; e (3) regime não concorrencial. Permanece indelegável a fase de **ordem de polícia** (legislação/normatização primária), bem como a delegação do poder de polícia sancionatório a particulares privados comuns (fora da Administração Indireta).",
+      "legalFoundation": "STF, RE 633.782/MG — Tema 532 da Repercussão Geral (delegação do poder de polícia às estatais).",
+      "resolutionStrategy": "Confira os 4 elementos do Tema 532: (a) previsão em lei; (b) PJ de direito privado da Adm. Indireta; (c) capital majoritariamente público; (d) serviço público exclusivo e não concorrencial. E nunca delegar a fase de 'ordem' (legislação).",
+      "trapAnalysis": "Muitos candidatos lembram da antiga jurisprudência do STJ (que proibia delegar a sanção à BHTrans) e erram a questão por desconhecer a virada de entendimento do STF no Tema 532.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "inconstitucional, porque nenhuma das fases do ciclo de polícia pode ser delegada a pessoas jurídicas de direito privado, ainda que integrantes da Administração Indireta.",
+          "distractorAnalysis": "Incorreta. Contraria o Tema 532 do STF, que admite a delegação inclusive das fases de consentimento, fiscalização e sanção às estatais que cumpram os requisitos."
+        },
+        {
+          "letter": "B",
+          "text": "constitucional, inclusive permitindo que a empresa pública edite leis municipais de trânsito (ordem de polícia) para tipificar novas infrações.",
+          "distractorAnalysis": "Incorreta. A fase de ordem de polícia (legislação) permanece indelegável por exigir competência normativa primária do Poder Legislativo."
+        },
+        {
+          "letter": "C",
+          "text": "constitucional, pois o STF admite delegação por lei a pessoas jurídicas de direito privado da Administração Indireta com capital majoritariamente público que prestem exclusivamente serviço público próprio do Estado em regime não concorrencial.",
+          "distractorAnalysis": "Correta. Reproduz fielmente a tese fixada pelo STF no Tema 532 da Repercussão Geral."
+        },
+        {
+          "letter": "D",
+          "text": "constitucional apenas para a fase de fiscalização, sendo vedado à empresa pública lavrar autos de infração ou aplicar multas, ainda que prevista em lei.",
+          "distractorAnalysis": "Incorreta. Esse era o entendimento anterior do STJ; o STF no Tema 532 autorizou expressamente a delegação da fase de sanção nessas condições."
+        },
+        {
+          "letter": "E",
+          "text": "constitucional, autorizando o mesmo repasse de poder sancionatório de trânsito a qualquer empresa privada comum contratada mediante licitação.",
+          "distractorAnalysis": "Incorreta. A delegação não pode ser feita a particulares comuns fora da Administração Indireta; exige-se estatal de capital majoritariamente público em regime não concorrencial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Tese vinculante do STF no Tema 532 (RE 633.782/MG)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-028",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 28,
+      "questionType": "distincao_conceitual",
+      "commandType": "association",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O ciclo de polícia compreende quatro fases sucessivas de atuação do poder de polícia administrativo: ordem (legislação), consentimento, fiscalização e sanção. Assinale a alternativa que associa corretamente um exemplo concreto à respectiva fase do ciclo de polícia.",
+      "objectiveExplanation": "A expedição de alvará de funcionamento ou licença para construir integra a fase de consentimento de polícia; a norma legal que proíbe dirigir embriagado é ordem; a blitz que verifica documentos é fiscalização; e a multa aplicada ao infrator é sanção.",
+      "deepExplanation": "Conhecer cada uma das quatro fases do ciclo de polícia (elaborado por Diogo de Figueiredo Moreira Neto) é essencial para questões de classificação: (1) **Ordem de polícia (legislação)**: edição de normas gerais que limitam direitos em nome do interesse público (ex.: Código de Trânsito, Lei de Zoneamento) — indelegável a particulares; (2) **Consentimento de polícia**: anuência prévia da Administração para que o particular exerça atividade condicionada (ex.: alvará, licença, autorização) — delegável; (3) **Fiscalização de polícia**: verificação do cumprimento das normas e das condições do consentimento (ex.: vistoria sanitária, blitz, radares) — delegável; (4) **Sanção de polícia**: aplicação de penalidade em razão do descumprimento detectado (ex.: multa, interdição, apreensão) — delegável apenas a estatais não concorrenciais segundo o STF (Tema 532).",
+      "legalFoundation": "Ciclo de polícia (doutrina e STF Tema 532); art. 78 do CTN.",
+      "resolutionStrategy": "Siga a ordem cronológica: 1º criar a regra (Ordem) -> 2º dar permissão prévia (Consentimento) -> 3º checar se está sendo cumprida (Fiscalização) -> 4º punir se descumprida (Sanção).",
+      "trapAnalysis": "A banca costuma trocar 'fiscalização' por 'consentimento' (ex.: dizer que vistoria é consentimento) ou chamar 'licença/alvará' de 'ordem de polícia'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Edição da lei municipal que proíbe som alto após as 22 horas — fase de sanção de polícia.",
+          "distractorAnalysis": "Incorreta. A edição de norma proibitiva geral corresponde à fase de ordem de polícia (legislação)."
+        },
+        {
+          "letter": "B",
+          "text": "Concessão de alvará de licença para construção de imóvel residencial — fase de consentimento de polícia.",
+          "distractorAnalysis": "Correta. O alvará/licença expressa a anuência prévia estatal para o exercício de atividade condicionada (consentimento)."
+        },
+        {
+          "letter": "C",
+          "text": "Lavratura de multa e interdição de estabelecimento com alimentos vencidos — fase de consentimento de polícia.",
+          "distractorAnalysis": "Incorreta. Aplicação de multa e interdição correspondem à fase de sanção de polícia."
+        },
+        {
+          "letter": "D",
+          "text": "Instalação de fiscalização eletrônica (radar) para aferição de velocidade na rodovia — fase de ordem de polícia.",
+          "distractorAnalysis": "Incorreta. A verificação concreta do cumprimento da norma corresponde à fase de fiscalização de polícia."
+        },
+        {
+          "letter": "E",
+          "text": "Vistoria realizada pela Vigilância Sanitária em restaurante para checar higiene — fase de sanção de polícia.",
+          "distractorAnalysis": "Incorreta. A vistoria é ato típico da fase de fiscalização; só haverá sanção se encontrada irregularidade punível."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Alvará e licença representam anuência prévia da Administração, caracterizando a fase de consentimento de polícia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-029",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 29,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A doutrina administrativa estabelece importante diferença entre 'atos da Administração' e 'atos administrativos' em sentido estrito. Constitui exemplo típico de ato da Administração que NÃO se enquadra como ato administrativo típico:",
+      "objectiveExplanation": "Os contratos de direito privado celebrados pela Administração (como compra e venda ou locação de imóvel em que figura como locatária sob regime predominantemente privado) são atos da Administração, mas não atos administrativos em sentido estrito.",
+      "deepExplanation": "Todo ato administrativo é um ato da Administração, mas nem todo ato da Administração é um ato administrativo. O conceito de 'ato administrativo' exige: manifestação unilateral de vontade do Estado (ou de quem lhe faça as vezes), regida pelo regime jurídico de direito público (com prerrogativas estatais) e sujeita ao controle judicial. Assim, ficam fora do conceito estrito de ato administrativo: (a) os **atos privados da Administração** (ex.: locação em que o Estado é locatário, compra e venda comum, emissão de cheque); (b) os **atos materiais ou fatos administrativos** (ex.: varrer uma rua, realizar cirurgia, construir uma ponte); (c) os **atos políticos** (ex.: declaração de guerra, veto a projeto de lei); e (d) os **atos bilaterais** (contratos administrativos).",
+      "legalFoundation": "Teoria geral do ato administrativo (regime jurídico de direito público e manifestação unilateral).",
+      "resolutionStrategy": "Teste se o ato é: (1) unilateral; (2) sob regime de direito público; (3) com manifestação jurídica de vontade. Se for bilateral (contrato), privado (locação/cheque) ou puramente material (construção), não é ato administrativo estrito.",
+      "trapAnalysis": "Fique atento à diferença entre 'ato administrativo' (manifestação unilateral de vontade jurídica) e 'fato administrativo' (execução material desprovida de manifestação jurídica imediata).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A emissão de um cheque ou contrato de locação de imóvel firmado pelo Estado sob regime predominantemente de direito privado.",
+          "distractorAnalysis": "Correta. São atos da Administração regidos pelo direito privado (e no caso da locação, bilateral), fugindo ao conceito estrito de ato administrativo."
+        },
+        {
+          "letter": "B",
+          "text": "A lavratura de auto de infração com aplicação de multa de trânsito por policial competente.",
+          "distractorAnalysis": "Incorreta. Trata-se de manifestação unilateral sob regime jurídico de direito público: típico ato administrativo punitivo."
+        },
+        {
+          "letter": "C",
+          "text": "A expedição de licença para dirigir a candidato aprovado nos exames legais.",
+          "distractorAnalysis": "Incorreta. É ato administrativo negocial e vinculado, típico da atuação estatal unilateral de direito público."
+        },
+        {
+          "letter": "D",
+          "text": "A portaria de demissão de servidor estatutário após processo administrativo disciplinar.",
+          "distractorAnalysis": "Incorreta. É típico ato administrativo unilateral, punitivo e regido pelo direito público."
+        },
+        {
+          "letter": "E",
+          "text": "A revogação de uma permissão de uso de bem público por conveniência e oportunidade.",
+          "distractorAnalysis": "Incorreta. Trata-se de ato administrativo unilateral discricionário."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Atos regidos pelo direito privado e contratos bilaterais integram o gênero 'atos da Administração', mas não são atos administrativos em sentido estrito."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-030",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 30,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Segundo a concepção clássica acolhida pelo art. 2º da Lei da Ação Popular (Lei nº 4.717/1965), são cinco os elementos ou requisitos de validade do ato administrativo (COMFIFOMOB): competência, finalidade, forma, motivo e objeto. Dentre esses elementos, são considerados SEMPRE VINCULADOS (tanto nos atos vinculados quanto nos atos discricionários):",
+      "objectiveExplanation": "Os elementos competência, finalidade e forma são considerados, segundo a doutrina clássica, sempre vinculados; motivo e objeto admitem margem de escolha (discricionariedade) nos atos discricionários.",
+      "deepExplanation": "A divisão clássica (CO-FI-FO x MO-OB) é um dos temas mais cobrados em concursos da PMBA. **Competência** (quem pode praticar o ato), **Finalidade** (o objetivo legal de interesse público) e **Forma** (o modo de exteriorização exigido pela lei) são previamente definidos pelo legislador — daí a expressão 'sempre vinculados'. Já **Motivo** (pressuposto de fato e de direito) e **Objeto** (conteúdo/efeito jurídico imediato) constituem o núcleo do mérito administrativo nos atos discricionários, embora também sejam vinculados nos atos vinculados. (Atenção: parcela da doutrina contemporânea admite eventual discricionariedade residual na forma quando a lei não exige forma específica, mas as bancas FCC e IBFC adotam firmemente a regra clássica CO-FI-FO vinculados.)",
+      "legalFoundation": "Art. 2º da Lei nº 4.717/1965; doutrina clássica (Hely Lopes Meirelles).",
+      "resolutionStrategy": "Aplique o mnemônico CO-FI-FO (Competência, Finalidade, Forma = sempre vinculados) versus MO-OB (Motivo e Objeto = podem ser discricionários).",
+      "trapAnalysis": "Armadilha recorrente é misturar 'motivo' no bloco dos elementos sempre vinculados ou esquecer que a 'finalidade' não permite escolha discricionária.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "motivo, objeto e forma.",
+          "distractorAnalysis": "Incorreta. Motivo e objeto podem ser discricionários (mérito administrativo)."
+        },
+        {
+          "letter": "B",
+          "text": "competência, motivo e objeto.",
+          "distractorAnalysis": "Incorreta. Motivo e objeto admitem valoração discricionária nos atos discricionários."
+        },
+        {
+          "letter": "C",
+          "text": "competência, finalidade e forma.",
+          "distractorAnalysis": "Correta. Representa exatamente a tríade clássica CO-FI-FO dos requisitos sempre vinculados."
+        },
+        {
+          "letter": "D",
+          "text": "finalidade, motivo e objeto.",
+          "distractorAnalysis": "Incorreta. Apenas finalidade é sempre vinculada nesse trio; motivo e objeto admitem discricionariedade."
+        },
+        {
+          "letter": "E",
+          "text": "competência, finalidade e motivo.",
+          "distractorAnalysis": "Incorreta. O motivo pode comportar margem de escolha (conveniência/oportunidade) nos atos discricionários."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Doutrina clássica (CO-FI-FO vinculados; MO-OB discricionários nos atos discricionários)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-031",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 31,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Determinada autoridade administrativa exonerou um servidor ocupante de cargo em comissão — ato que, por lei, dispensa motivação (livre exoneração). Contudo, no texto da portaria, o gestor justificou expressamente o desligamento afirmando que o servidor 'desviara verbas públicas do almoxarifado'. Posteriormente, apurou-se por perícia oficial que jamais houve qualquer desvio. À luz da teoria dos motivos determinantes, a exoneração praticada é",
+      "objectiveExplanation": "Pela teoria dos motivos determinantes, ainda que o ato dispensasse motivação (como a exoneração ad nutum de cargo em comissão), se a autoridade opta por declarar um motivo, a validade do ato fica vinculada à veracidade desse motivo. Comprovada a falsidade, o ato é nulo.",
+      "deepExplanation": "A teoria dos motivos determinantes determina que os motivos alegados pela Administração como justificativa para a prática de um ato administrativo integram a sua validade e a vinculam. Mesmo nos atos discricionários ou de exoneração *ad nutum* — em que a lei não obriga o gestor a motivar —, caso o agente público resolva declinar expressamente um motivo de fato ou de direito, o ato somente será válido se aquele motivo efetivamente existir e for verdadeiro. Se o fato narrado for inexistente ou falso, ocorrerá vício insanável no elemento **motivo**, impondo a anulação do ato (inclusive pelo Poder Judiciário).",
+      "legalFoundation": "Teoria dos motivos determinantes; art. 2º, parágrafo único, 'd', da Lei nº 4.717/1965.",
+      "resolutionStrategy": "Identifique: era ato ad nutum (sem obrigação de motivar), MAS a autoridade motivou mesmo assim. Depois, o motivo revelou-se falso. Conclusão imediata: nulo pela teoria dos motivos determinantes.",
+      "trapAnalysis": "A banca explora o erro de achar que, por ser cargo em comissão de livre exoneração, o gestor pode inventar qualquer acusação falsa sem anular o ato.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "válida, porque a exoneração de cargo em comissão é ato livre e a motivação desnecessária configura mero excesso formal irrelevante.",
+          "distractorAnalysis": "Incorreta. Uma vez declarado, o motivo vincula a validade do ato, mesmo quando sua indicação não era legalmente obrigatória."
+        },
+        {
+          "letter": "B",
+          "text": "anulável apenas mediante decisão administrativa, sendo vedada a intervenção do Poder Judiciário por se tratar de cargo de confiança.",
+          "distractorAnalysis": "Incorreta. Trata-se de ilegalidade no elemento motivo (inexistência dos motivos), plenamente controlável e anulável pelo Poder Judiciário."
+        },
+        {
+          "letter": "C",
+          "text": "nula, pois, embora a lei dispensasse a motivação, o motivo expressamente declarado vinculou a validade do ato, que ruiu diante de sua comprovada falsidade.",
+          "distractorAnalysis": "Correta. Aplicação direta e clássica da teoria dos motivos determinantes."
+        },
+        {
+          "letter": "D",
+          "text": "passível de revogação pela Administração com efeitos ex nunc, mantendo-se válidos os efeitos da acusação até a publicação da nova portaria.",
+          "distractorAnalysis": "Incorreta. Ato eivado de vício de legalidade no motivo não é revogado (mérito), mas anulado (ilegalidade) com efeitos ex tunc."
+        },
+        {
+          "letter": "E",
+          "text": "convalidável automaticamente pela simples retificação posterior da portaria para suprimir o trecho que imputava o desvio.",
+          "distractorAnalysis": "Incorreta. Vício no motivo (falsidade de fato determinante) é vício insanável, não admitindo convalidação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Teoria dos motivos determinantes: motivo declarado falso invalida o ato, mesmo em exoneração ad nutum."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-032",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 32,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No estudo dos elementos do ato administrativo, é frequente a confusão entre 'motivo' e 'motivação'. Assinale a alternativa que estabelece corretamente a diferença técnica entre os dois conceitos.",
+      "objectiveExplanation": "O motivo é o pressuposto de fato e de direito que autoriza ou determina a prática do ato (elemento constitutivo); já a motivação é a exposição formal, escrita ou registrada, dos fundamentos de fato e de direito do ato (integra o elemento forma).",
+      "deepExplanation": "Diferença muito explorada por FCC e IBFC: **Motivo** integra o núcleo de validade do ato e está sempre presente — consiste na situação de fato e de direito que serve de fundamento à atuação estatal (ex.: fato = servidor faltou 30 dias seguidos; direito = artigo estatutário que tipifica abandono de cargo). **Motivação**, por sua vez, integra o elemento **forma** do ato (art. 50 da Lei nº 9.784/1999) e consiste na **exteriorização** explícita, clara e congruente desses motivos no corpo do ato ou em parecer anterior acolhido (*motivação aliunde* ou *per relationem*). Todo ato tem motivo; nem todo ato exige motivação formal prévia (como a exoneração *ad nutum*), embora a regra ampla no Estado de Direito seja motivar.",
+      "legalFoundation": "Art. 50 da Lei nº 9.784/1999 (inclusive § 1º — motivação aliunde); art. 2º, parágrafo único, 'd', da Lei nº 4.717/1965.",
+      "resolutionStrategy": "Guarde a fórmula: Motivo = a razão (fato + direito) -> requisito motivo. Motivação = a explicação escrita dessa razão -> requisito forma.",
+      "trapAnalysis": "As bancas costumam dizer que 'motivação' é o pressuposto fático ou que 'todos os atos sem exceção exigem motivação escrita, como a exoneração ad nutum'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Motivo e motivação são expressões sinônimas, ambas inseridas exclusivamente no elemento objeto do ato administrativo.",
+          "distractorAnalysis": "Incorreta. São conceitos distintos: motivo é pressuposto fático/jurídico; motivação é a exteriorização formal (ligada à forma)."
+        },
+        {
+          "letter": "B",
+          "text": "A motivação corresponde ao pressuposto de fato e de direito do ato, enquanto o motivo é a mera formalidade da assinatura digital.",
+          "distractorAnalysis": "Incorreta. Inverte o sentido de motivo e ainda reduz o conceito de motivo a uma assinatura."
+        },
+        {
+          "letter": "C",
+          "text": "O motivo é o pressuposto de fato e de direito que justifica o ato, enquanto a motivação é a exteriorização formal desses motivos, ligando-se ao requisito forma.",
+          "distractorAnalysis": "Correta. Estabelece com precisão cirúrgica a distinção doutrinária entre motivo e motivação."
+        },
+        {
+          "letter": "D",
+          "text": "A motivação aliunde (por remissão a pareceres anteriores) é expressamente proibida pela Lei nº 9.784/1999.",
+          "distractorAnalysis": "Incorreta. O art. 50, § 1º, da Lei nº 9.784/1999 admite expressamente que a motivação consista em declaração de concordância com fundamentos de pareceres, informações ou decisões anteriores."
+        },
+        {
+          "letter": "E",
+          "text": "A exoneração de cargo em comissão de livre nomeação exige sempre motivação escrita obrigatória para que o ato tenha existência jurídica.",
+          "distractorAnalysis": "Incorreta. A exoneração ad nutum é exceção clássica à obrigatoriedade de motivação prévia (salvo vinculação pela teoria dos motivos determinantes se o gestor resolver motivar)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Motivo = pressuposto de fato e direito; Motivação = declaração/exteriorização formal (art. 50 da Lei nº 9.784/1999)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-033",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 33,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre os atributos clássicos dos atos administrativos (PATI — presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade), assinale a alternativa que descreve corretamente o atributo da imperatividade.",
+      "objectiveExplanation": "A imperatividade (poder extroverso do Estado) é o atributo pelo qual os atos administrativos se impõem unilateralmente a terceiros, criando obrigações ou restrições independentemente da concordância do administrado.",
+      "deepExplanation": "Revisão rápida dos 4 atributos (PATI): (1) **Presunção de legitimidade e veracidade**: presente em todos os atos; juris tantum (relativa), inverte o ônus da prova contra o administrado. (2) **Autoexecutoriedade**: permite execução material direta sem intervenção judicial prévia (não está em todos os atos — ex.: cobrança forçada de multa). (3) **Tipicidade**: o ato deve corresponder a figuras definidas previamente em lei, impedindo atos inominados arbitrários (não incide nos contratos/atos bilaterais). (4) **Imperatividade**: expressão do poder extroverso estatal que permite impor obrigações unilateralmente ao administrado, independentemente de sua aquiescência (ausente nos atos enunciativos, como certidões, e nos negociais, como licenças).",
+      "legalFoundation": "Atributos dos atos administrativos (doutrina de Maria Sylvia Di Pietro e Hely Lopes Meirelles).",
+      "resolutionStrategy": "Associe palavras-chave: Presunção = ônus da prova; Autoexecutoriedade = sem juiz prévio; Tipicidade = previsto em lei; Imperatividade = impõe-se a terceiros independentemente de concordância.",
+      "trapAnalysis": "A banca costuma trocar o conceito de 'imperatividade' pelo de 'autoexecutoriedade' (achar que impor obrigação já permite usar força física sem juiz) ou dizer que a imperatividade está presente em certidões e atestados.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Consiste na inversão do ônus da prova, transferindo ao particular o dever de demonstrar a ilegalidade do ato estatal.",
+          "distractorAnalysis": "Incorreta. Essa é a definição da presunção de legitimidade/veracidade, não da imperatividade."
+        },
+        {
+          "letter": "B",
+          "text": "É a característica que exige que todo ato administrativo corresponda a uma figura legalmente tipificada.",
+          "distractorAnalysis": "Incorreta. Trata-se da definição do atributo da tipicidade."
+        },
+        {
+          "letter": "C",
+          "text": "Permite que a Administração Pública cobre dívidas tributárias mediante bloqueio imediato de bens sem autorização judicial.",
+          "distractorAnalysis": "Incorreta. Não há autoexecutoriedade nem imperatividade que autorize penhora direta de bens sem o Poder Judiciário."
+        },
+        {
+          "letter": "D",
+          "text": "Decorre do poder extroverso do Estado, permitindo que o ato administrativo se imponha a terceiros, criando obrigações independentemente de sua concordância.",
+          "distractorAnalysis": "Correta. Define tecnicamente o atributo da imperatividade (coercibilidade potencial)."
+        },
+        {
+          "letter": "E",
+          "text": "Está presente em todos os atos administrativos, inclusive em certidões, pareceres facultativos e licenças pedidas pelo particular.",
+          "distractorAnalysis": "Incorreta. A imperatividade está ausente nos atos meramente enunciativos (certidões/atestados) e nos atos que conferem direitos solicitados pelo particular (negociais)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Imperatividade = poder extroverso do Estado para impor obrigações unilateralmente a terceiros."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-034",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 34,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A presunção de legitimidade e de veracidade é atributo presente em todos os atos administrativos. Sobre sua natureza jurídica e seus efeitos práticos no plano processual, assinale a alternativa correta.",
+      "objectiveExplanation": "Trata-se de presunção relativa (juris tantum), que admite prova em contrário e gera como principal efeito prático a inversão do ônus da prova em desfavor do particular.",
+      "deepExplanation": "A doutrina distingue duas faces desse atributo: (a) **Presunção de legitimidade** (ou legalidade): presume-se que o ato foi praticado conforme a lei e o ordenamento jurídico; (b) **Presunção de veracidade**: presume-se que os fatos alegados pela Administração no ato são verdadeiros. Ambas possuem natureza **relativa (*juris tantum*)**, pois admitem elisão mediante prova em contrário produzida pelo administrado ou pelo próprio Estado. Consequência direta é a **inversão do ônus da prova**: cabe a quem impugna o ato demonstrar sua ilegalidade ou a falsidade dos fatos ali narrados — embora isso não signifique que o servidor esteja dispensado de apresentar documentação mínima quando provocada revisão.",
+      "legalFoundation": "Atributos dos atos administrativos; art. 373 do CPC (inversão do ônus probatório pela presunção legal).",
+      "resolutionStrategy": "Lembre: é presunção RELATIVA (juris tantum), presente em TODOS os atos (unilaterais ou mesmo bilaterais segundo parte da doutrina), e inverte o ônus da prova.",
+      "trapAnalysis": "A banca costuma trocar *juris tantum* (relativa) por *jure et de jure* (absoluta) ou afirmar que o juiz deve anular automaticamente o ato de ofício sem ouvir o ente público.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Possui caráter absoluto (jure et de jure), sendo inadmissível ao administrado produzir prova em contrário contra auto de infração lavrado por agente público.",
+          "distractorAnalysis": "Incorreta. A presunção é relativa (juris tantum), admitindo sempre prova em contrário sob pena de violação ao devido processo legal e ampla defesa."
+        },
+        {
+          "letter": "B",
+          "text": "Atinge apenas os atos discricionários, não se aplicando aos atos vinculados ou aos atos meramente enunciativos.",
+          "distractorAnalysis": "Incorreta. A presunção de legitimidade/veracidade está presente em todos os atos administrativos (inclusive vinculados e enunciativos, como certidões)."
+        },
+        {
+          "letter": "C",
+          "text": "É relativa (juris tantum), admitindo prova em contrário, e tem como consequência prática a transferência do ônus da prova para quem alega a ilegalidade ou falsidade.",
+          "distractorAnalysis": "Correta. Expressa com precisão a natureza e o efeito prático da presunção de legitimidade e veracidade."
+        },
+        {
+          "letter": "D",
+          "text": "Impede que a Administração Pública anule o seu próprio ato caso descubra erro material nos fatos narrados pelo servidor.",
+          "distractorAnalysis": "Incorreta. Pelo princípio da autotutela (Súmula 473 STF), comprovado o erro ou ilegalidade, a Administração tem o poder-dever de anular."
+        },
+        {
+          "letter": "E",
+          "text": "Dispensa a Administração Pública de respeitar o prazo prescricional ou decadencial ao exigir dívidas do cidadão.",
+          "distractorAnalysis": "Incorreta. A presunção de veracidade não afasta prazos decadenciais ou prescricionais legalmente fixados."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Presunção relativa (juris tantum) com efeito prático de inversão do ônus da prova."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-035",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 35,
+      "questionType": "distincao_conceitual",
+      "commandType": "association",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quanto às espécies de atos administrativos (classificação tradicional de Hely Lopes Meirelles: normativos, ordinatórios, negociais, enunciativos e punitivos), assinale a alternativa que apresenta uma associação integralmente correta.",
+      "objectiveExplanation": "Circulares, portarias, memorandos e ordens de serviço são atos ordinatórios; certidões, atestados e pareceres são enunciativos; licenças e autorizações são negociais; regulamentos e decretos são normativos; multas e interdições são punitivos.",
+      "deepExplanation": "Quadro mnemônico **NO-OR-NE-EN-PU**: (1) **NO**rmativos: contêm comando geral visando à correta aplicação da lei (decretos regulamentares, regimentos, resoluções, deliberações); (2) **OR**dinatórios: disciplinam o funcionamento interno e a conduta funcional dos servidores, fundados no poder hierárquico (instruções, circulares, avisos, portarias, ordens de serviço, ofícios, memorandos); (3) **NE**gociais: contêm declaração de vontade coincidente com a pretensão do particular (licença, autorização, permissão, aprovação, admissão, homologação); (4) **EN**unciativos: atestam ou emitem opinião sobre fato ou situação sem conter ordem ou manifestação de vontade vinculante (certidão, atestado, parecer, apostila); (5) **PU**nitivos: impõem sanções a servidores ou particulares por infrações funcionais ou administrativas (multa, interdição, advertência, demissão).",
+      "legalFoundation": "Classificação das espécies de atos administrativos (Hely Lopes Meirelles).",
+      "resolutionStrategy": "Aplique o mnemônico NO-OR-NE-EN-PU e teste cada par apresentado na alternativa.",
+      "trapAnalysis": "A banca adora misturar 'certidão/parecer' (enunciativos) com 'ordinatórios', ou colocar 'licença' como 'normativo'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Certidões, atestados e pareceres — atos normativos.",
+          "distractorAnalysis": "Incorreta. Certidões, atestados e pareceres apenas declaram fatos ou emitem opiniões, sendo atos enunciativos."
+        },
+        {
+          "letter": "B",
+          "text": "Instruções, circulares, portarias e ordens de serviço — atos ordinatórios.",
+          "distractorAnalysis": "Correta. Todos são exemplos clássicos de atos ordinatórios voltados à disciplina interna da Administração."
+        },
+        {
+          "letter": "C",
+          "text": "Decretos regulamentares e regimentos internos — atos punitivos.",
+          "distractorAnalysis": "Incorreta. Decretos e regimentos contêm regras gerais e abstratas, sendo atos normativos."
+        },
+        {
+          "letter": "D",
+          "text": "Licença, autorização e permissão — atos enunciativos.",
+          "distractorAnalysis": "Incorreta. São manifestações de vontade coincidentes com o interesse do particular: atos negociais."
+        },
+        {
+          "letter": "E",
+          "text": "Multa administrativa e interdição de estabelecimento — atos ordinatórios.",
+          "distractorAnalysis": "Incorreta. Multa e interdição aplicam sanções, classificando-se como atos punitivos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Instruções, circulares, portarias e ordens de serviço integram a espécie dos atos ordinatórios."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-036",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 36,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Dentre os atos administrativos negociais, a licença, a autorização e a permissão são frequentemente cobradas em conjunto nas provas de concurso. Assinale a alternativa que distingue corretamente esses três institutos.",
+      "objectiveExplanation": "A licença é ato administrativo vinculado e definitivo (preenchidos os requisitos legais, há direito subjetivo); a autorização é ato discricionário e precário (revogável a qualquer tempo); a permissão de uso de bem público também é discricionária e precária, embora em regra com maior formalidade.",
+      "deepExplanation": "A distinção clássica baseia-se em três critérios: vinculação, precariedade e interesse predominante. (1) **Licença**: ato **vinculado** e em regra definitivo (ex.: licença para construir, CNH). O particular tem direito subjetivo se cumprir os requisitos legais, não podendo a Administração negá-la por mera conveniência. (2) **Autorização**: ato **discricionário** e **precário**, revogável a qualquer tempo sem indenização em regra (ex.: porte de arma, fechamento de rua para evento privado), atendendo predominantemente ao interesse do particular. (3) **Permissão** (como ato unilateral de uso de bem público): ato **discricionário** e **precário** (ex.: banca de jornal em praça pública), voltado a interesse coletivo e particular. (Atenção: permissão de *serviço público*, na Lei nº 8.987/1995, é contrato de adesão precedido de licitação.)",
+      "legalFoundation": "Doutrina clássica dos atos negociais; art. 40 da Lei nº 8.987/1995 (permissão de serviço público).",
+      "resolutionStrategy": "Lembre a dupla chave: Licença = Vinculada + Definitiva (direito subjetivo); Autorização = Discricionária + Precária (revogável, sem direito adquirido).",
+      "trapAnalysis": "Erro frequente é chamar 'porte de arma' de ato vinculado (é autorização discricionária!) ou dizer que a 'licença para construir' pode ser livremente negada por juízo de conveniência do prefeito.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A licença é ato discricionário e precário, podendo ser recusada pelo administrador mesmo quando o requerente preenche todos os requisitos legais.",
+          "distractorAnalysis": "Incorreta. A licença é ato vinculado; cumpridas as exigências da lei, a autoridade é obrigada a concedê-la."
+        },
+        {
+          "letter": "B",
+          "text": "A autorização de porte de arma de fogo é exemplo típico de ato administrativo vinculado, gerando direito subjetivo imediato a todo cidadão maior de idade.",
+          "distractorAnalysis": "Incorreta. O porte de arma é ato negocial de autorização (discricionário e precário), sujeito à apreciação de efetiva necessidade."
+        },
+        {
+          "letter": "C",
+          "text": "A licença possui natureza vinculada e definitiva para o administrado que preenche os requisitos legais, enquanto a autorização tem natureza discricionária e precária.",
+          "distractorAnalysis": "Correta. Sintetiza com perfeição os traços essenciais da licença e da autorização."
+        },
+        {
+          "letter": "D",
+          "text": "A permissão de serviço público, segundo a Lei nº 8.987/1995, é sempre conferida por ato unilateral informal sem necessidade de licitação prévia.",
+          "distractorAnalysis": "Incorreta. A permissão de serviço público é formalizada mediante contrato de adesão precário, precedido obrigatoriamente de licitação (art. 175 CF e art. 40 Lei 8.987/95)."
+        },
+        {
+          "letter": "E",
+          "text": "A autorização de uso de bem público confere estabilidade definitiva ao particular, sendo irrevogável durante toda a vida do beneficiário.",
+          "distractorAnalysis": "Incorreta. Por ser ato precário, a autorização pode ser revogada por motivo de interesse público."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Licença (vinculada/definitiva) x Autorização (discricionária/precária)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-037",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 37,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No que concerne ao silêncio administrativo diante de requerimento formulado pelo administrado, à luz da doutrina majoritária e do Direito Administrativo brasileiro, assinale a alternativa correta.",
+      "objectiveExplanation": "O silêncio administrativo não é um ato administrativo (falta declaração de vontade), mas um fato administrativo que, em regra, só produz efeito jurídico de deferimento ou indeferimento quando a lei expressamente assim o estabelecer.",
+      "deepExplanation": "Diferentemente do ditado popular ('quem cala consente'), no Direito Administrativo o silêncio **não** é ato administrativo, pois inexiste manifestação volitiva — trata-se de **fato administrativo** omissivo. Quando a lei fixa prazo e estipula expressamente consequência jurídica para a omissão (ex.: aprovação tácita após prazo legal na Lei da Liberdade Econômica, Lei nº 13.874/2019, art. 3º, IX, em atividades de baixo risco), o silêncio produz o efeito legalmente previsto. Na ausência de previsão legal específica, o administrado pode provocar o Poder Judiciário para que supra a omissão (em atos vinculados) ou fixe prazo razoável para que a Administração decida (em atos discricionários).",
+      "legalFoundation": "Art. 48 e 49 da Lei nº 9.784/1999; art. 3º, IX, da Lei nº 13.874/2019; doutrina de Hely Lopes Meirelles e Celso Antônio Bandeira de Mello.",
+      "resolutionStrategy": "Guarde: Silêncio = Fato administrativo (NÃO é ato!). Regra geral: não gera aceitação nem recusa automática, salvo quando a lei atribuir efeito expresso.",
+      "trapAnalysis": "A banca costuma afirmar que o silêncio é sempre ato administrativo tácito de deferimento ou sempre equivale a indeferimento automático.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O silêncio administrativo constitui ato administrativo tácito de deferimento em qualquer requerimento não respondido em trinta dias.",
+          "distractorAnalysis": "Incorreta. Não vale a regra 'quem cala consente' de modo geral; aprovação tácita só ocorre quando lei específica expressamente previr."
+        },
+        {
+          "letter": "B",
+          "text": "O silêncio da Administração Pública não é ato administrativo, mas fato jurídico-administrativo cujos efeitos dependem de previsão legal expressa, podendo o administrado socorrer-se do Judiciário contra a omissão.",
+          "distractorAnalysis": "Correta. Expressa fielmente a posição doutrinária majoritária no Brasil."
+        },
+        {
+          "letter": "C",
+          "text": "Diante da omissão da autoridade em ato discricionário, o Poder Judiciário deve decidir diretamente pelo deferimento do pedido, substituindo o mérito administrativo.",
+          "distractorAnalysis": "Incorreta. Em ato discricionário, o juiz não substitui a escolha do gestor; determina apenas prazo razoável para que a Administração aprecie o pedido."
+        },
+        {
+          "letter": "D",
+          "text": "O silêncio administrativo equivale sempre a ato de indeferimento motivado, extinguindo o direito do cidadão de recorrer administrativamente.",
+          "distractorAnalysis": "Incorreta. Sem lei específica prevendo efeito negativo, o silêncio não configura ato de indeferimento nem extingue o direito de resposta."
+        },
+        {
+          "letter": "E",
+          "text": "A Lei nº 9.784/1999 desobriga a Administração Pública de emitir decisão explícita nos processos administrativos sob sua condução.",
+          "distractorAnalysis": "Incorreta. O art. 48 da Lei nº 9.784/1999 impõe expressamente à Administração o dever de explicitamente emitir decisão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Silêncio administrativo é fato administrativo omissivo; efeitos jurídicos decorrem de previsão legal (ex.: arts. 48-49 Lei 9.784/99)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DADM-038",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 38,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No tocante às diversas espécies de atos enunciativos, em especial os pareceres administrativos (facultativo, obrigatório e vinculante), assinale a alternativa correta segundo a jurisprudência do STF e a Lei nº 9.784/1999.",
+      "objectiveExplanation": "O parecer obrigatório exige que a autoridade administrativa solicite a manifestação técnica antes de decidir; embora ela não seja obrigada a adotar a conclusão do parecer, se decidir de forma contrária deverá motivar explicitamente sua divergência.",
+      "deepExplanation": "A classificação clássica dos pareceres (STF, MS 24.631) divide-os em três espécies: (1) **Facultativo**: a autoridade não é obrigada a solicitá-lo nem a segui-lo (se pedir, não vincula); (2) **Obrigatório**: a lei impõe a solicitação do parecer como requisito formal do processo, mas a autoridade **não fica vinculada** ao conteúdo opinativo — pode divergir, desde que mediante decisão devidamente motivada (art. 42, § 2º, Lei 9.784/99); (3) **Vinculante**: a lei obriga não apenas a solicitar, mas também a **acompanhar a conclusão** do parecer técnico, gerando responsabilidade solidária do parecerista em caso de erro grosseiro, dolo ou fraude.",
+      "legalFoundation": "Art. 42 da Lei nº 9.784/1999; STF, MS 24.631/DF.",
+      "resolutionStrategy": "Diferencie: 'obrigatório' = obrigatório pedir (não seguir); 'vinculante' = obrigatório pedir E seguir. Cuidado para não confundir os dois termos!",
+      "trapAnalysis": "A armadilha número 1 das bancas é tratar 'parecer obrigatório' como sinônimo de 'parecer vinculante'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O parecer facultativo, uma vez solicitado pelo gestor, torna-se automaticamente vinculante, impedindo decisão diversa.",
+          "distractorAnalysis": "Incorreta. O parecer facultativo nunca vincula a decisão da autoridade competente."
+        },
+        {
+          "letter": "B",
+          "text": "No parecer obrigatório, a lei exige a solicitação do parecer como etapa procedimental, mas a autoridade decisória pode dele divergir mediante decisão devidamente motivada.",
+          "distractorAnalysis": "Correta. Expressa fielmente a diferença entre obrigatoriedade de solicitar e vinculação ao conteúdo."
+        },
+        {
+          "letter": "C",
+          "text": "O parecer administrativo sempre possui efeito normativo geral e vincula todos os demais órgãos do mesmo ente federado.",
+          "distractorAnalysis": "Incorreta. Parecer é ato enunciativo opinativo e, como regra, não possui efeito normativo geral."
+        },
+        {
+          "letter": "D",
+          "text": "O parecerista responde objetivamente por todos os danos decorrentes da decisão do gestor, mesmo em parecer meramente opinativo elaborado com razoabilidade técnica.",
+          "distractorAnalysis": "Incorreta. Segundo o STF (MS 24.631 e MS 24.584), o parecerista só responde em caso de erro grosseiro, dolo ou culpa grave (especialmente em parecer vinculante)."
+        },
+        {
+          "letter": "E",
+          "text": "O parecer vinculante é aquele em que a lei dispensa a consulta ao órgão técnico, mas exige a publicação do resumo no Diário Oficial.",
+          "distractorAnalysis": "Incorreta. No parecer vinculante, a consulta é obrigatória e a autoridade fica adstrita à conclusão do órgão consultivo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "STF MS 24.631: parecer obrigatório exige a oitiva prévia, mas permite decisão divergente devidamente motivada."
+      }
+    }
+  ]
+}

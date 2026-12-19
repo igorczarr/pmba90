@@ -1,0 +1,1937 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Direito Penal)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-DPEN-039",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 39,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao chegar em casa mais cedo, Danilo encontra um vizinho agredindo violentamente sua mãe idosa. Sob o domínio de violenta emoção, logo em seguida à injusta provocação da vítima, Danilo apanha uma faca na cozinha e mata o agressor. Nos termos do art. 121, § 1º, do Código Penal, trata-se de:",
+      "objectiveExplanation": "Homicídio privilegiado, permitindo ao juiz reduzir a pena de um sexto a um terço.",
+      "deepExplanation": "O homicídio privilegiado (art. 121, § 1º, do CP) ocorre quando o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima. Note a exigência temporal ('logo em seguida') e psicológica ('domínio' de violenta emoção, mais intenso que a mera 'influência' da atenuante genérica do art. 65, III, 'c'). A redução prevista é de 1/6 a 1/3, e, segundo os Tribunais Superiores, o privilégio afasta a natureza hedionda mesmo no homicídio híbrido.",
+      "legalFoundation": "Art. 121, § 1º, do Código Penal.",
+      "resolutionStrategy": "1) Verifique os 3 requisitos da modalidade emotiva: domínio (não mera influência) + violenta emoção + logo em seguida a injusta provocação. 2) Confirme a fração de redução: 1/6 a 1/3.",
+      "trapAnalysis": "Trocar 'domínio de violenta emoção' por 'influência de violenta emoção' (que é mera atenuante genérica do art. 65, III, 'c') ou dizer que o juiz pode isentar a pena.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Homicídio simples com atenuante genérica obrigatória, sem causa especial de diminuição de pena.",
+          "distractorAnalysis": "Errada. O caso preenche integralmente os requisitos do privilégio do § 1º do art. 121, gerando causa de diminuição de pena."
+        },
+        {
+          "letter": "B",
+          "text": "Homicídio qualificado pelo uso de recurso que dificultou a defesa da vítima, por ter usado uma faca.",
+          "distractorAnalysis": "Errada. O simples uso de faca não caracteriza automaticamente a qualificadora; o cenário evidencia reação imediata à injusta provocação."
+        },
+        {
+          "letter": "C",
+          "text": "Exclusão de ilicitude por estado de necessidade, isentando Danilo de qualquer pena.",
+          "distractorAnalysis": "Errada. A reação diante de agressão já provocada contra terceiro não se amolda a estado de necessidade; o texto descreve o privilégio legal."
+        },
+        {
+          "letter": "D",
+          "text": "Homicídio privilegiado, podendo o juiz reduzir a pena de um sexto a um terço.",
+          "distractorAnalysis": "Correta. Expressa exatamente a hipótese e a consequência jurídica do art. 121, § 1º, do CP."
+        },
+        {
+          "letter": "E",
+          "text": "Homicídio culposo privilegiado, com redução de um a dois terços.",
+          "distractorAnalysis": "Errada. Não existe homicídio culposo privilegiado; além disso, Danilo agiu dolosamente ao esfaquear para matar, e a redução do § 1º é de 1/6 a 1/3."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Praticado sob domínio de violenta emoção logo em seguida a injusta provocação, configura-se homicídio privilegiado (art. 121, § 1º, CP), com redução de 1/6 a 1/3."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-040",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 40,
+      "questionType": "jurisprudencia_sumulada",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do homicídio qualificado (art. 121, § 2º, do CP), especialmente quando praticado contra policial militar no exercício da função ou em razão dela, e da figura do homicídio privilegiado-qualificado (híbrido), assinale a alternativa correta.",
+      "objectiveExplanation": "Admite-se o homicídio privilegiado-qualificado quando a qualificadora for de natureza objetiva (relativa aos meios ou modos de execução), não se considerando tal crime como hediondo.",
+      "deepExplanation": "O art. 121, § 2º, VII, do CP qualifica o homicídio praticado contra autoridade ou agente descrito nos arts. 142 e 144 da CF (incluindo policiais militares) ou integrantes do sistema prisional/Força Nacional no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até o 3º grau em razão dessa condição. Quanto ao homicídio híbrido (privilegiado-qualificado), o STJ e o STF admitem a coexistência entre privilégio (sempre subjetivo) e qualificadoras de natureza OBJETIVA (ex.: veneno, fogo, emboscada, traição), afastando-se o caráter hediondo.",
+      "legalFoundation": "Art. 121, §§ 1º e 2º, VII, do Código Penal; Lei nº 8.072/1990.",
+      "resolutionStrategy": "1) Separe privilégio (sempre subjetivo) x qualificadora subjetiva (motivo fútil/torpe — incompatível!) x qualificadora objetiva (meio/modo de execução — compatível!). 2) Confirme que o homicídio híbrido NÃO é hediondo.",
+      "trapAnalysis": "Dizer que o homicídio híbrido é hediondo ou que é compatível com motivo fútil ou torpe (incompatível por serem ambos subjetivos).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O homicídio qualificado pelo motivo fútil é plenamente compatível com o privilégio do relevante valor moral.",
+          "distractorAnalysis": "Errada. Motivo fútil (subjetivo) e relevante valor moral (subjetivo) são logicamente incompatíveis."
+        },
+        {
+          "letter": "B",
+          "text": "A qualificadora funcional do art. 121, § 2º, VII, não abrange parentes consanguíneos do policial militar em razão de sua condição.",
+          "distractorAnalysis": "Errada. O inciso VII abrange expressamente o cônjuge, companheiro ou parente consanguíneo até o 3º grau em razão da condição do agente."
+        },
+        {
+          "letter": "C",
+          "text": "O homicídio privilegiado-qualificado mantém natureza hedionda por prevalecer a qualificadora sobre o privilégio.",
+          "distractorAnalysis": "Errada. A jurisprudência consolidada do STJ entende que o privilégio afasta a natureza hedionda do crime."
+        },
+        {
+          "letter": "D",
+          "text": "O homicídio qualificado não admite redução de pena na tentativa, pois é crime hediondo.",
+          "distractorAnalysis": "Errada. Todo crime hediondo plurissubsistente admite tentativa com redução de 1/3 a 2/3 (art. 14, II, do CP)."
+        },
+        {
+          "letter": "E",
+          "text": "É compatível o homicídio privilegiado-qualificado quando a qualificadora for de natureza objetiva, não possuindo natureza hedionda.",
+          "distractorAnalysis": "Correta. Reflete o entendimento pacificado da doutrina e dos Tribunais Superiores."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Privilégio (subjetivo) coexiste com qualificadora objetiva (meio/modo), configurando homicídio híbrido não hediondo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-041",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 41,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com o advento da Lei nº 14.994/2024 (Pacote Antifeminicídio), o feminicídio deixou de ser qualificadora do homicídio comum (antigo art. 121, § 2º, VI) e passou a constituir crime autônomo previsto no art. 121-A do Código Penal. Assinale a alternativa correta acerca desse tipo penal vigente.",
+      "objectiveExplanation": "O art. 121-A tipifica matar mulher por razões da condição do sexo feminino, com pena de reclusão de 20 a 40 anos, mantendo natureza hedionda.",
+      "deepExplanation": "A Lei nº 14.994/2024 inseriu o art. 121-A no Código Penal: 'Matar mulher por razões da condição do sexo feminino: Pena — reclusão, de 20 (vinte) a 40 (quarenta) anos.' Pelo § 1º, considera-se haver razões da condição do sexo feminino quando o crime envolve: I - violência doméstica e familiar; II - menosprezo ou discriminação à condição de mulher. O crime permanece expressamente hediondo (Lei nº 8.072/1990), tendo a lei endurecido também a execução penal (progressão de regime mais rigorosa e perda de visita íntima).",
+      "legalFoundation": "Art. 121-A, caput e § 1º, do Código Penal (incluído pela Lei nº 14.994/2024).",
+      "resolutionStrategy": "1) Atualize a legislação: feminicídio agora é art. 121-A (crime autônomo). 2) Grave a nova pena: reclusão de 20 a 40 anos. 3) Relembre as duas hipóteses de 'razões da condição do sexo feminino' (§ 1º): violência doméstica/familiar OU menosprezo/discriminação à condição de mulher.",
+      "trapAnalysis": "Candidatos com material desatualizado marcam 'art. 121, § 2º, VI, com pena de 12 a 30 anos' — armadilha certíssima em provas pós-2024!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O feminicídio passou a ser crime autônomo (art. 121-A do CP), com pena de reclusão de 20 a 40 anos, conservando natureza de crime hediondo.",
+          "distractorAnalysis": "Correta. Expressa fielmente a reforma promovida pela Lei nº 14.994/2024."
+        },
+        {
+          "letter": "B",
+          "text": "Qualquer homicídio cuja vítima seja do sexo feminino configura automaticamente feminicídio, mesmo sem violência doméstica ou menosprezo à condição de mulher.",
+          "distractorAnalysis": "Errada. O femicídio (matar mulher por motivo qualquer) não se confunde com feminicídio (exige as razões de gênero do art. 121-A, § 1º)."
+        },
+        {
+          "letter": "C",
+          "text": "O feminicídio permaneceu como qualificadora do art. 121, com pena inalterada de 12 a 30 anos de reclusão.",
+          "distractorAnalysis": "Errada. Essa era a redação anterior à Lei nº 14.994/2024."
+        },
+        {
+          "letter": "D",
+          "text": "Ao ser transformado em crime autônomo, o feminicídio foi retirado do rol dos crimes hediondos.",
+          "distractorAnalysis": "Errada. O art. 121-A foi incluído expressamente no rol de crimes hediondos da Lei nº 8.072/1990."
+        },
+        {
+          "letter": "E",
+          "text": "A pena do feminicídio varia de 15 a 35 anos de detenção.",
+          "distractorAnalysis": "Errada. A pena cominada no art. 121-A é de reclusão, de 20 a 40 anos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Pela Lei nº 14.994/2024, o feminicídio é crime autônomo (art. 121-A do CP), com pena de reclusão de 20 a 40 anos e natureza hedionda."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-042",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 42,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um pai, ao manobrar o carro na garagem de casa sem verificar adequadamente os retrovisores (negligência), atropela e mata acidentalmente o próprio filho de quatro anos. Profundamente abalado, apresenta quadro severo de depressão. De acordo com o art. 121, § 5º, do Código Penal, é correto afirmar que o juiz poderá:",
+      "objectiveExplanation": "Deixar de aplicar a pena (perdão judicial), pois as consequências da infração atingiram o próprio agente de forma tão grave que a sanção penal se torna desnecessária.",
+      "deepExplanation": "O art. 121, § 5º, do CP prevê o perdão judicial para o homicídio culposo (regra também prevista para a lesão culposa no art. 129, § 8º): quando as consequências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária, o juiz pode deixar de aplicar a pena. O perdão judicial extingue a punibilidade (art. 107, IX, do CP) e a sentença concessiva não gera efeitos de reincidência (art. 120 do CP e Súmula 18 do STJ).",
+      "legalFoundation": "Art. 121, §§ 3º e 5º, art. 107, IX, e art. 120 do Código Penal; Súmula 18 do STJ.",
+      "resolutionStrategy": "1) Confirme que o crime é culposo (perdão judicial do art. 121, § 5º, NÃO cabe no homicídio doloso). 2) Confirme o efeito: extingue a punibilidade sem gerar reincidência.",
+      "trapAnalysis": "Dizer que o perdão judicial se aplica ao homicídio doloso privilegiado ou que exige aceitação do Ministério Público.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aplicar redução de um terço, sendo vedada a dispensa integral da pena em crimes contra a vida.",
+          "distractorAnalysis": "Errada. O § 5º do art. 121 autoriza expressamente o juiz a deixar de aplicar a pena no homicídio culposo."
+        },
+        {
+          "letter": "B",
+          "text": "Deixar de aplicar a pena por meio do perdão judicial, extinguindo-se a punibilidade sem gerar reincidência.",
+          "distractorAnalysis": "Correta. Aplicação direta do art. 121, § 5º, c/c art. 107, IX, e art. 120 do CP."
+        },
+        {
+          "letter": "C",
+          "text": "Absolver o réu por inexigibilidade de conduta diversa, já que o fato ocorreu dentro da residência.",
+          "distractorAnalysis": "Errada. O instituto legal específico é o perdão judicial (extinção da punibilidade), e não a inexigibilidade de conduta diversa."
+        },
+        {
+          "letter": "D",
+          "text": "Conceder o perdão judicial somente se o pai for absolvido primeiro na esfera cível.",
+          "distractorAnalysis": "Errada. A decisão penal independe da esfera cível para aplicar o perdão judicial previsto no art. 121, § 5º."
+        },
+        {
+          "letter": "E",
+          "text": "Estender o perdão judicial ao homicídio doloso privilegiado, por analogia favorável.",
+          "distractorAnalysis": "Errada. O perdão judicial do art. 121, § 5º, aplica-se exclusivamente ao homicídio culposo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "No homicídio culposo (art. 121, § 5º, do CP), cabe perdão judicial quando as consequências atingem gravemente o agente, extinguindo a punibilidade sem gerar reincidência."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-043",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 43,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na análise do art. 129 do Código Penal, é fundamental distinguir a lesão corporal de natureza grave (§ 1º) da de natureza gravíssima (§ 2º). Assinale a alternativa que contém APENAS hipóteses de lesão corporal de natureza GRAVE (art. 129, § 1º).",
+      "objectiveExplanation": "Incapacidade para as ocupações habituais por mais de trinta dias, perigo de vida, debilidade permanente de membro, sentido ou função e aceleração de parto.",
+      "deepExplanation": "Memorização clássica de concurso:\n- Lesão GRAVE (art. 129, § 1º — pena 1 a 5 anos): I - incapacidade para ocupações habituais por mais de 30 dias; II - perigo de vida; III - debilidade permanente de membro, sentido ou função; IV - aceleração de parto.\n- Lesão GRAVÍSSIMA (art. 129, § 2º — pena 2 a 8 anos): I - incapacidade permanente para o trabalho; II - enfermidade incurável; III - perda ou inutilização do membro, sentido ou função; IV - deformidade permanente; V - aborto.\nCompare sempre: debilidade = grave | perda/inutilização = gravíssima; aceleração de parto = grave | aborto = gravíssima!",
+      "legalFoundation": "Art. 129, §§ 1º e 2º, do Código Penal.",
+      "resolutionStrategy": "1) Use os pares comparativos: aceleração de parto (grave) x aborto (gravíssima); debilidade permanente (grave) x perda/inutilização (gravíssima); incapacidade > 30 dias (grave) x incapacidade permanente p/ trabalho (gravíssima).",
+      "trapAnalysis": "A banca troca um único item entre os dois parágrafos — como misturar 'deformidade permanente' ou 'aborto' no rol das lesões graves.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Perigo de vida, deformidade permanente e aceleração de parto.",
+          "distractorAnalysis": "Errada. Deformidade permanente é lesão gravíssima (art. 129, § 2º, IV)."
+        },
+        {
+          "letter": "B",
+          "text": "Debilidade permanente de sentido, incapacidade permanente para o trabalho e enfermidade incurável.",
+          "distractorAnalysis": "Errada. Incapacidade permanente para o trabalho e enfermidade incurável são lesões gravíssimas (art. 129, § 2º, I e II)."
+        },
+        {
+          "letter": "C",
+          "text": "Incapacidade para as ocupações habituais por mais de trinta dias, perigo de vida, debilidade permanente de função e aceleração de parto.",
+          "distractorAnalysis": "Correta. Todas as quatro hipóteses constam exatamente no art. 129, § 1º, do Código Penal."
+        },
+        {
+          "letter": "D",
+          "text": "Aceleração de parto, aborto e perda ou inutilização de membro.",
+          "distractorAnalysis": "Errada. Aborto e perda/inutilização de membro são lesões gravíssimas (art. 129, § 2º, III e V)."
+        },
+        {
+          "letter": "E",
+          "text": "Incapacidade para as ocupações habituais por quinze dias, perigo de vida e deformidade permanente.",
+          "distractorAnalysis": "Errada. O prazo do § 1º, I, é de mais de 30 dias (não 15), e deformidade permanente é gravíssima (§ 2º, IV)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "As quatro hipóteses da alternativa C correspondem integralmente ao art. 129, § 1º, I a IV, do CP (lesão grave)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-044",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 44,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com a redação conferida pela Lei nº 14.994/2024 ao art. 129, § 13, do Código Penal, quando a lesão corporal (de natureza leve) é praticada contra a mulher por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A, a pena cominada passou a ser de:",
+      "objectiveExplanation": "A pena prevista no art. 129, § 13, do Código Penal (após a Lei nº 14.994/2024) é de reclusão, de 2 (dois) a 5 (cinco) anos.",
+      "deepExplanation": "O § 13 do art. 129 do CP (introduzido originalmente pela Lei 14.188/2021 com pena de 1 a 4 anos) teve sua pena elevada pela Lei nº 14.994/2024 (Pacote Antifeminicídio) para reclusão, de 2 (dois) a 5 (cinco) anos, remetendo agora às razões da condição do sexo feminino previstas no § 1º do art. 121-A (violência doméstica e familiar ou menosprezo/discriminação à condição de mulher). Por ser reclusão de 2 a 5 anos, afasta a competência do Juizado Especial Criminal.",
+      "legalFoundation": "Art. 129, § 13, do Código Penal (redação dada pela Lei nº 14.994/2024).",
+      "resolutionStrategy": "1) Identifique o dispositivo específico: art. 129, § 13 (lesão contra mulher por razões da condição do sexo feminino). 2) Atualize a pena pós-Lei 14.994/2024: reclusão de 2 a 5 anos (não mais 1 a 4 anos).",
+      "trapAnalysis": "Marcar 'detenção de 3 meses a 1 ano' (lesão simples do caput) ou 'reclusão de 1 a 4 anos' (redação anterior à Lei nº 14.994/2024).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Detenção, de 3 (três) meses a 1 (um) ano.",
+          "distractorAnalysis": "Errada. Essa é a pena da lesão corporal leve simples (art. 129, caput)."
+        },
+        {
+          "letter": "B",
+          "text": "Reclusão, de 1 (um) a 4 (quatro) anos.",
+          "distractorAnalysis": "Errada. Essa era a pena anterior à alteração promovida pela Lei nº 14.994/2024."
+        },
+        {
+          "letter": "C",
+          "text": "Detenção, de 6 (seis) meses a 3 (três) anos.",
+          "distractorAnalysis": "Errada. Não corresponde ao preceito secundário do art. 129, § 13."
+        },
+        {
+          "letter": "D",
+          "text": "Reclusão, de 2 (dois) a 5 (cinco) anos.",
+          "distractorAnalysis": "Correta. Expressa exatamente a pena vigente do art. 129, § 13, do CP, após a Lei nº 14.994/2024."
+        },
+        {
+          "letter": "E",
+          "text": "Reclusão, de 4 (quatro) a 12 (doze) anos.",
+          "distractorAnalysis": "Errada. Essa é a pena da lesão corporal seguida de morte (art. 129, § 3º)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Após a Lei nº 14.994/2024, o art. 129, § 13, do CP prevê reclusão de 2 a 5 anos para lesão contra mulher por razões da condição do sexo feminino."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-045",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 45,
+      "questionType": "jurisprudencia_sumulada",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma mulher comparece à delegacia após sofrer tapa no rosto desferido pelo companheiro (lesão corporal leve no âmbito de violência doméstica), mas dias depois manifesta interesse em retirar a queixa para reconciliar-se. À luz das Súmulas 542 e 589 do STJ, é correto afirmar que:",
+      "objectiveExplanation": "A ação penal é pública incondicionada (não depende de representação da vítima), e é inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
+      "deepExplanation": "De acordo com a Súmula 542 do STJ, 'a ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada' (diferentemente da lesão leve comum, que exige representação nos termos do art. 88 da Lei 9.099/95). Além disso, a Súmula 589 do STJ dispõe expressamente ser inaplicável o princípio da insignificância aos crimes e contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
+      "legalFoundation": "Art. 129 do CP; art. 41 da Lei nº 11.340/2006; Súmulas 542 e 589 do STJ.",
+      "resolutionStrategy": "1) Identifique o contexto: lesão leve + violência doméstica contra a mulher. 2) Aplique Súmula 542/STJ (ação pública incondicionada). 3) Aplique Súmula 589/STJ (sem princípio da insignificância).",
+      "trapAnalysis": "Confundir com o crime de ameaça (art. 147), que mesmo na Lei Maria da Penha continua sendo de ação penal pública condicionada à representação (com renúncia apenas perante o juiz em audiência do art. 16).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O inquérito deve ser arquivado de imediato, pois a lesão corporal leve sempre depende de representação da ofendida.",
+          "distractorAnalysis": "Errada. Contraria frontalmente a Súmula 542 do STJ: na violência doméstica contra a mulher a ação é pública incondicionada."
+        },
+        {
+          "letter": "B",
+          "text": "Aplica-se o princípio da insignificância se o tapa não deixou hematomas visíveis.",
+          "distractorAnalysis": "Errada. A Súmula 589 do STJ veda expressamente o princípio da insignificância na violência doméstica contra a mulher."
+        },
+        {
+          "letter": "C",
+          "text": "A vítima pode retratar-se livremente perante a autoridade policial antes do oferecimento da denúncia.",
+          "distractorAnalysis": "Errada. Sendo a ação pública incondicionada, não há representação a ser retratada."
+        },
+        {
+          "letter": "D",
+          "text": "Aplica-se a transação penal da Lei nº 9.099/1995 por tratar-se de lesão de natureza leve.",
+          "distractorAnalysis": "Errada. O art. 41 da Lei Maria da Penha veda a incidência da Lei nº 9.099/1995 aos crimes praticados com violência doméstica e familiar contra a mulher."
+        },
+        {
+          "letter": "E",
+          "text": "A ação penal é pública incondicionada e é inaplicável o princípio da insignificância no âmbito das relações domésticas contra a mulher.",
+          "distractorAnalysis": "Correta. Expressa com exatidão o teor das Súmulas 542 e 589 do STJ."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Na lesão corporal em violência doméstica contra a mulher, a ação é pública incondicionada (Súmula 542/STJ) e não se aplica a insignificância (Súmula 589/STJ)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-046",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 46,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma rede social pública, Pedro afirma falsamente que João, seu colega de bairro, 'furtou duas bicicletas da garagem do condomínio na terça-feira passada', sabendo ser falsa a imputação. Nos termos do art. 138 do Código Penal, Pedro praticou o crime de:",
+      "objectiveExplanation": "Calúnia, pois imputou falsamente à vítima fato definido como crime, admitindo-se, em regra, a exceção da verdade e sendo punível inclusive contra os mortos.",
+      "deepExplanation": "Nos crimes contra a honra:\n- Calúnia (art. 138): imputar falsamente fato definido como CRIME (não contravenção! se for contravenção, é difamação). Atinge a honra objetiva (reputação). Admite exceção da verdade (salvo as exceções do § 3º) e é expressamente punível contra os mortos (§ 2º).\n- Difamação (art. 139): imputar fato (verdadeiro ou falso) ofensivo à reputação.\n- Injúria (art. 140): atribuir qualidade negativa/xingamento que ofenda dignidade ou decoro (honra subjetiva).",
+      "legalFoundation": "Art. 138, caput e §§ 1º a 3º, do Código Penal.",
+      "resolutionStrategy": "1) Teste o conteúdo da fala: é fato concreto? Sim ('furtou duas bicicletas na terça'). 2) É definido como CRIME? Sim (furto, art. 155). 3) É falso? Sim. -> Calúnia!",
+      "trapAnalysis": "Confundir imputação falsa de contravenção penal (ex.: jogo do bicho = difamação) com imputação falsa de crime (calúnia).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Calúnia, que tutela a honra objetiva, admite em regra exceção da verdade e é punível também contra os mortos.",
+          "distractorAnalysis": "Correta. Descreve perfeitamente o tipo penal e as particularidades do art. 138 do CP."
+        },
+        {
+          "letter": "B",
+          "text": "Difamação, pois imputou fato determinado que abalou a reputação de João no condomínio.",
+          "distractorAnalysis": "Errada. Quando o fato falso imputado constitui crime, o delito específico é a calúnia (mais grave que a difamação)."
+        },
+        {
+          "letter": "C",
+          "text": "Injúria, pois ofendeu diretamente a autoestima e o decoro do ofendido.",
+          "distractorAnalysis": "Errada. A injúria não narra fato determinado, mas atribui qualidade negativa (xingamento) atingindo a honra subjetiva."
+        },
+        {
+          "letter": "D",
+          "text": "Denunciação caluniosa, independentemente de qualquer comunicação à autoridade policial.",
+          "distractorAnalysis": "Errada. A denunciação caluniosa (art. 339) exige dar causa à instauração de investigação, processo ou procedimento administrativo contra alguém."
+        },
+        {
+          "letter": "E",
+          "text": "Calúnia, mas que somente se consuma quando o ofendido toma conhecimento pessoal da publicação.",
+          "distractorAnalysis": "Errada. Por atingir a honra objetiva, a calúnia (e a difamação) consumam-se quando um terceiro (que não a vítima) toma conhecimento da imputação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Imputar falsamente fato definido como crime configura calúnia (art. 138 do CP), crime contra a honra objetiva que é punível também contra os mortos (§ 2º)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-047",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 47,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em relação ao crime de difamação (art. 139 do Código Penal), assinale a alternativa correta acerca de seus elementos objetivos e da exceção da verdade.",
+      "objectiveExplanation": "Consuma-se quando terceiro toma conhecimento da imputação de fato ofensivo à reputação, ainda que verdadeiro, admitindo-se exceção da verdade somente se o ofendido é funcionário público e a ofensa é relativa ao exercício de suas funções.",
+      "deepExplanation": "Na difamação (art. 139 do CP), o bem jurídico protegido é a honra objetiva (reputação social). Diferentemente da calúnia, o fato atribuído não é crime (pode ser contravenção penal, ato imoral ou vergonhoso), e o crime se configura mesmo se o fato for VERDADEIRO. Por essa razão, a exceção da verdade (parágrafo único) só é admitida em uma hipótese: se o ofendido é funcionário público e a ofensa é relativa ao exercício de suas funções.",
+      "legalFoundation": "Art. 139, caput e parágrafo único, do Código Penal.",
+      "resolutionStrategy": "1) Na difamação, lembre: fato verdadeiro ainda é crime! 2) Exceção da verdade = SOMENTE se ofendido for funcionário público propter officium (exercício das funções).",
+      "trapAnalysis": "Trocar as regras da exceção da verdade da calúnia (regra = cabe) com as da difamação (regra = NÃO cabe, salvo funcionário público no exercício da função).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O fato verdadeiro afasta automaticamente o crime de difamação, pois ninguém pode ser punido por dizer a verdade.",
+          "distractorAnalysis": "Errada. Na difamação pune-se a divulgação de fato ofensivo à reputação mesmo que seja verdadeiro."
+        },
+        {
+          "letter": "B",
+          "text": "A exceção da verdade na difamação somente é admitida se o ofendido for funcionário público e a ofensa for relativa ao exercício de suas funções.",
+          "distractorAnalysis": "Correta. Expressa literalmente o art. 139, parágrafo único, do Código Penal."
+        },
+        {
+          "letter": "C",
+          "text": "A difamação tutela a honra subjetiva e consuma-se no instante em que a própria vítima lê ou ouve a ofensa.",
+          "distractorAnalysis": "Errada. A difamação tutela a honra objetiva (reputação) e consuma-se quando terceiro toma conhecimento do fato."
+        },
+        {
+          "letter": "D",
+          "text": "A difamação contra os mortos é punida exatamente nos mesmos moldes da calúnia.",
+          "distractorAnalysis": "Errada. Apenas a calúnia (art. 138, § 2º) possui previsão legal expressa de punição contra os mortos."
+        },
+        {
+          "letter": "E",
+          "text": "Imputar falsamente uma contravenção penal configura calúnia, e não difamação.",
+          "distractorAnalysis": "Errada. A calúnia exige fato definido como CRIME; imputar contravenção penal configura difamação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Na difamação (art. 139, parágrafo único, CP), a exceção da verdade só cabe se o ofendido é funcionário público e a ofensa diz respeito ao exercício das funções."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-048",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 48,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com a modificação trazida pela Lei nº 14.532/2023 ao tratamento penal da injúria racial e do art. 140, § 3º, do Código Penal, assinale a alternativa correta.",
+      "objectiveExplanation": "A injúria referente a raça, cor, etnia ou procedência nacional passou a integrar a Lei nº 7.716/1989 (art. 2º-A, pena de reclusão de 2 a 5 anos e multa), permanecendo no art. 140, § 3º, do CP apenas a injúria em razão de religião ou da condição de pessoa idosa ou com deficiência.",
+      "deepExplanation": "A Lei nº 14.532/2023 alterou profundamente o art. 140, § 3º, do Código Penal: migrou a injúria racial (raça, cor, etnia ou procedência nacional) para o art. 2º-A da Lei nº 7.716/1989 (Lei de Crimes Raciais), elevando a pena para reclusão de 2 a 5 anos e multa e reforçando seu caráter imprescritível, inafiançável e de ação penal pública incondicionada. No art. 140, § 3º, do CP (pena de 1 a 3 anos e multa) permaneceram somente os elementos referentes a religião ou à condição de pessoa idosa ou com deficiência.",
+      "legalFoundation": "Art. 140, § 3º, do Código Penal; art. 2º-A da Lei nº 7.716/1989 (incluído pela Lei nº 14.532/2023).",
+      "resolutionStrategy": "1) Separe o que SAIU do CP (raça, cor, etnia, procedência nacional -> Lei 7.716/89, art. 2º-A, pena 2-5 anos, imprescritível) do que FICOU no art. 140, § 3º do CP (religião, pessoa idosa ou com deficiência, pena 1-3 anos).",
+      "trapAnalysis": "Pegadinha certíssima de prova atual: afirmar que a injúria racial continua tipificada no art. 140, § 3º, do CP com pena de 1 a 3 anos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A injúria racial permanece tipificada no art. 140, § 3º, do Código Penal, mantendo pena de 1 a 3 anos de reclusão.",
+          "distractorAnalysis": "Errada. A Lei nº 14.532/2023 deslocou a injúria racial para o art. 2º-A da Lei nº 7.716/1989, com pena de 2 a 5 anos."
+        },
+        {
+          "letter": "B",
+          "text": "Tanto a injúria religiosa quanto a injúria contra pessoa idosa migraram para a Lei nº 7.716/1989.",
+          "distractorAnalysis": "Errada. Religião, condição de pessoa idosa e deficiência permaneceram no art. 140, § 3º, do Código Penal."
+        },
+        {
+          "letter": "C",
+          "text": "A injúria racial (raça, cor, etnia ou procedência nacional) migrou para o art. 2º-A da Lei nº 7.716/1989, restando no art. 140, § 3º, do CP as ofensas por religião ou condição de pessoa idosa ou com deficiência.",
+          "distractorAnalysis": "Correta. Expressa com precisão absoluta o regime vigente após a Lei nº 14.532/2023."
+        },
+        {
+          "letter": "D",
+          "text": "A injúria racial tornou-se crime de ação penal privada exclusiva e prescritível em quatro anos.",
+          "distractorAnalysis": "Errada. Por equiparação ao racismo na Lei nº 7.716/1989, a injúria racial é imprescritível, inafiançável e de ação penal pública incondicionada."
+        },
+        {
+          "letter": "E",
+          "text": "A Lei nº 14.532/2023 revogou integralmente o art. 140, § 3º, do Código Penal.",
+          "distractorAnalysis": "Errada. O § 3º do art. 140 continua vigente para religião, pessoa idosa e pessoa com deficiência."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Pela Lei nº 14.532/2023, a injúria racial foi para o art. 2º-A da Lei 7.716/89 (2 a 5 anos), ficando no art. 140, § 3º, do CP apenas religião, pessoa idosa ou com deficiência."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-049",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 49,
+      "questionType": "jurisprudencia_sumulada",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um policial militar, durante o exercício regular de suas funções de policiamento ostensivo, é vítima de calúnia e difamação perpetradas por um cidadão. A respeito da retratação (art. 143 do CP) e da legitimidade para propositura da ação penal (art. 145 do CP e Súmula 714 do STF), assinale a alternativa correta.",
+      "objectiveExplanation": "É concorrente a legitimidade do ofendido, mediante queixa, e do Ministério Público, condicionada à representação do ofendido, para a ação penal por crime contra a honra de servidor público em razão do exercício de suas funções.",
+      "deepExplanation": "Nos crimes contra a honra, a regra é ação penal privada (art. 145, caput). Contudo, quando praticados contra funcionário público em razão de suas funções (propter officium), o parágrafo único prevê ação pública condicionada à representação — mas a Súmula 714 do STF consagra a legitimidade concorrente: o servidor pode optar entre oferecer queixa-crime (ação privada) ou representar ao Ministério Público (ação pública condicionada). Além disso, a retratação antes da sentença (art. 143) cabe apenas na calúnia e na difamação (não na injúria).",
+      "legalFoundation": "Art. 143 e art. 145, parágrafo único, do Código Penal; Súmula 714 do STF.",
+      "resolutionStrategy": "1) Identifique o ofendido: servidor público propter officium -> Súmula 714/STF (legitimidade concorrente: queixa OU representação ao MP). 2) Confirme que retratação (art. 143) não cabe na injúria.",
+      "trapAnalysis": "Dizer que a ação é exclusivamente pública condicionada (esquecendo a Súmula 714/STF) ou exclusivamente incondicionada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O policial militar fica impedido de propor queixa-crime privada, sendo legitimado apenas o Ministério Público em ação incondicionada.",
+          "distractorAnalysis": "Errada. Contraria tanto o art. 145, parágrafo único, quanto a Súmula 714 do STF."
+        },
+        {
+          "letter": "B",
+          "text": "A retratação do ofensor antes da sentença extingue a punibilidade na calúnia, na difamação e também na injúria.",
+          "distractorAnalysis": "Errada. O art. 143 do CP admite retratação apenas na calúnia e na difamação, nunca na injúria."
+        },
+        {
+          "letter": "C",
+          "text": "A ação penal será sempre pública incondicionada quando a vítima for policial militar em serviço.",
+          "distractorAnalysis": "Errada. Nos crimes contra a honra de servidor em razão da função não cabe ação incondicionada, mas sim legitimidade concorrente (queixa ou representação)."
+        },
+        {
+          "letter": "D",
+          "text": "Há legitimidade concorrente do ofendido (mediante queixa) e do Ministério Público (mediante representação do ofendido), nos termos da Súmula 714 do STF.",
+          "distractorAnalysis": "Correta. Expressa literalmente o entendimento consolidado na Súmula 714 do STF."
+        },
+        {
+          "letter": "E",
+          "text": "A retratação depende de concordância expressa da vítima e pode ocorrer mesmo após o trânsito em julgado.",
+          "distractorAnalysis": "Errada. A retratação é ato unilateral (independe de aceitação da vítima) e deve ocorrer antes da sentença (art. 143 do CP)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Pela Súmula 714 do STF, há legitimidade concorrente do ofendido (queixa) e do MP (mediante representação) nos crimes contra a honra de servidor em razão das funções."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-050",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 50,
+      "questionType": "jurisprudencia_sumulada",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma praça movimentada, Tiago arrebata sorrateiramente o celular de um turista (sem violência nem ameaça) e sai correndo. Perseguido imediatamente por policiais militares, é capturado a 150 metros do local ainda na posse do aparelho. De acordo com a Súmula 582 do STJ, o crime de furto:",
+      "objectiveExplanation": "Consumou-se com a inversão da posse do bem, ainda que por breve espaço de tempo e seguida de perseguição imediata, sendo prescindível a posse mansa e pacífica ou desvigiada.",
+      "deepExplanation": "A Súmula 582 do STJ consagrou a teoria da amotio (ou apprehensio) para o momento consumativo do furto e do roubo: 'Consuma-se o crime de roubo [e furto] com a inversão da posse do bem mediante emprego de violência ou grave ameaça [ou subtração clandestina], ainda que por breve espaço de tempo e em seguida à perseguição imediata ao agente e recuperação da coisa roubada, sendo prescindível a posse mansa e pacífica ou desvigiada.'",
+      "legalFoundation": "Art. 155, caput, do Código Penal; Súmula 582 do STJ.",
+      "resolutionStrategy": "1) Lembre-se da teoria adotada por STF e STJ: amotio (inversão da posse). 2) Perseguição imediata e prisão na esquina NÃO tornam o furto tentado quando já houve inversão da posse do bem.",
+      "trapAnalysis": "Aplicar a superada teoria da ablatio (exigia posse mansa, pacífica e desvigiada) e marcar 'tentativa de furto'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Permaneceu na forma tentada, pois Tiago não obteve a posse mansa, pacífica e desvigiada do celular.",
+          "distractorAnalysis": "Errada. A Súmula 582 do STJ dispensa expressamente a posse mansa, pacífica ou desvigiada."
+        },
+        {
+          "letter": "B",
+          "text": "Configura crime impossível, pois a ação rápida dos policiais impediu a consolidação patrimonial.",
+          "distractorAnalysis": "Errada. Não há ineficácia absoluta do meio nem impropriedade absoluta do objeto."
+        },
+        {
+          "letter": "C",
+          "text": "Configura roubo simples, por ter havido corrida em via pública após a subtração.",
+          "distractorAnalysis": "Errada. Sem violência ou grave ameaça à pessoa (ou violência imprópria), o delito é furto, não roubo."
+        },
+        {
+          "letter": "D",
+          "text": "Depende do valor do celular para definir se houve consumação ou tentativa.",
+          "distractorAnalysis": "Errada. O momento consumativo independe do valor da coisa subtraída."
+        },
+        {
+          "letter": "E",
+          "text": "Consumou-se com a inversão da posse do bem, ainda que por breve tempo e seguida de perseguição imediata, dispensando-se a posse mansa e pacífica.",
+          "distractorAnalysis": "Correta. Expressa exatamente a teoria da amotio adotada pelo STJ (Súmula 582)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Adotando a teoria da amotio (Súmula 582/STJ), furto e roubo se consumam com a inversão da posse, mesmo seguida de perseguição imediata."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-051",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 51,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 14.155/2021 criou qualificadora específica para o furto mediante fraude eletrônica (art. 155, § 4º-B, do CP). A diferença essencial entre o furto mediante fraude e o estelionato (art. 171 do CP) consiste no fato de que:",
+      "objectiveExplanation": "No furto mediante fraude, a fraude diminui a vigilância da vítima para que o agente subtraia o bem sem o consentimento dela; no estelionato, a fraude ilude a vítima para que ela própria entregue voluntariamente a coisa ou vantagem ao agente.",
+      "deepExplanation": "Essa é uma das distinções mais cobradas em provas FCC e IBFC! No furto mediante fraude (inclusive eletrônica, art. 155, § 4º-B, pena 4 a 8 anos de reclusão — ex.: invasão de app bancário via link para transferir saldo sem consentimento), o agente burla a vigilância/segurança para subtrair. No estelionato (art. 171, inclusive fraude eletrônica do § 2º-A, pena 4 a 8 anos — ex.: golpe do falso parente pelo WhatsApp em que a vítima faz o PIX enganada), a vítima é induzida em erro e entrega o bem ou dinheiro espontaneamente.",
+      "legalFoundation": "Art. 155, § 4º, II e § 4º-B, e art. 171, caput e § 2º-A, do Código Penal (Lei nº 14.155/2021).",
+      "resolutionStrategy": "1) Pergunte: quem tirou o bem da esfera da vítima? O agente (sem consentimento, burlando vigilância) = furto mediante fraude; a própria vítima (iludida, entregou achando ser negócio/ajuda real) = estelionato.",
+      "trapAnalysis": "Classificar qualquer crime cibernético como 'estelionato' ou qualquer uso de cartão clonado como 'estelionato' (cartão clonado/saque oculto sem ciência é furto mediante fraude!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "No furto mediante fraude, o engano reduz a vigilância para viabilizar a subtração sem consentimento; no estelionato, a vítima é iludida e entrega voluntariamente o bem ou vantagem.",
+          "distractorAnalysis": "Correta. Expressa com precisão cirúrgica o critério clássico de diferenciação adotado pela doutrina e pelo STJ."
+        },
+        {
+          "letter": "B",
+          "text": "No furto mediante fraude eletrônica a pena é de 1 a 4 anos, enquanto no estelionato eletrônico é de 4 a 8 anos.",
+          "distractorAnalysis": "Errada. Após a Lei nº 14.155/2021, tanto o furto mediante fraude eletrônica (§ 4º-B) quanto a fraude eletrônica do estelionato (§ 2º-A) têm pena de 4 a 8 anos de reclusão e multa."
+        },
+        {
+          "letter": "C",
+          "text": "O furto mediante fraude exige sempre encontro presencial entre autor e vítima, ao passo que o estelionato ocorre exclusivamente pela internet.",
+          "distractorAnalysis": "Errada. Ambos os crimes podem ser cometidos de forma presencial ou por meio eletrônico/internet."
+        },
+        {
+          "letter": "D",
+          "text": "No estelionato não há dolo de obtenção de vantagem ilícita, mas apenas quebra culposa de contrato civil.",
+          "distractorAnalysis": "Errada. O estelionato exige dolo anterior (ardil/artifício) voltado à obtenção de vantagem ilícita em prejuízo alheio."
+        },
+        {
+          "letter": "E",
+          "text": "Quando o criminoso invade a conta bancária da vítima e realiza transferência PIX sem que ela perceba, pratica estelionato.",
+          "distractorAnalysis": "Errada. Sem entrega voluntária por erro da vítima, trata-se de furto mediante fraude eletrônica (art. 155, § 4º-B)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "No furto mediante fraude há subtração com redução da vigilância; no estelionato há entrega voluntária induzida por erro."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-052",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 52,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Mateus pega sem autorização a bicicleta do colega de república apenas para ir até a farmácia comprar um medicamento e a devolve dez minutos depois, no exato mesmo local, intacta e sem qualquer dano ou desgaste relevante. Quanto ao Direito Penal, a conduta de Mateus configura:",
+      "objectiveExplanation": "Furto de uso, que é fato atípico por ausência de ânimo de assenhoreamento definitivo (animus rem sibi habendi).",
+      "deepExplanation": "O furto exige dolo específico de assenhoreamento definitivo (animus furandi ou animus rem sibi habendi). Quando o agente subtrai momentaneamente coisa não fungível/não consumível apenas para uso rápido e a devolve integralmente no mesmo lugar, nas mesmas condições e antes que o dono perceba a falta ou sofra dano, caracteriza-se o chamado 'furto de uso', considerado fato atípico pela ausência da elementar subjetiva. Atenção: não cabe furto de uso de coisa consumível (ex.: dinheiro ou comida).",
+      "legalFoundation": "Art. 155, caput, do Código Penal (interpretação do tipo subjetivo).",
+      "resolutionStrategy": "1) Cheque os requisitos do furto de uso: coisa infungível/não consumível + uso momentâneo + restituição integral no mesmo estado + intenção prévia de devolver. 2) Conclua pela atipicidade penal.",
+      "trapAnalysis": "Chamar furto de uso de 'furto privilegiado' (o privilegiado do § 2º é crime típico com redução/substituição de pena!) ou de 'excludente de ilicitude'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Furto privilegiado, com substituição da pena de reclusão pela de detenção.",
+          "distractorAnalysis": "Errada. O furto privilegiado (art. 155, § 2º) exige réu primário e pequeno valor, mas pressupõe crime típico com animus de apropriação."
+        },
+        {
+          "letter": "B",
+          "text": "Furto de uso, fato penalmente atípico pela ausência de ânimo de assenhoreamento definitivo.",
+          "distractorAnalysis": "Correta. Faltando o animus rem sibi habendi e presentes a devolução rápida e integral da coisa infungível, não há crime."
+        },
+        {
+          "letter": "C",
+          "text": "Furto consumado, pois houve inversão momentânea da posse segundo a teoria da amotio.",
+          "distractorAnalysis": "Errada. A teoria da amotio aplica-se quando há intenção definitiva de subtrair (animus furandi), o que inexiste no furto de uso."
+        },
+        {
+          "letter": "D",
+          "text": "Apropriação indébita de coisa achada.",
+          "distractorAnalysis": "Errada. A bicicleta não estava perdida nem foi encontrada ao acaso; foi retirada e devolvida rapidamente."
+        },
+        {
+          "letter": "E",
+          "text": "Crime de dano atenuado, por utilização não autorizada de bem móvel alheio.",
+          "distractorAnalysis": "Errada. Não houve destruição, inutilização ou deterioração da bicicleta (art. 163)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O furto de uso com coisa infungível e devolução imediata e integral é fato atípico por ausência de animus rem sibi habendi."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-053",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 53,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em relação ao crime de roubo (art. 157 do Código Penal), diferencie corretamente o roubo próprio (caput) do roubo impróprio (§ 1º).",
+      "objectiveExplanation": "No roubo próprio, a violência ou grave ameaça ocorre antes ou durante a subtração; no roubo impróprio, a violência ou grave ameaça é empregada logo depois de subtraída a coisa, a fim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro.",
+      "deepExplanation": "Essa diferença cronológica é clássica! Roubo próprio (art. 157, caput): a violência, grave ameaça ou violência imprópria (redução à impossibilidade de resistência, ex.: 'boa noite, Cinderela') antecede ou acompanha a subtração. Roubo impróprio (art. 157, § 1º): primeiro há a subtração (sem violência); logo depois, para assegurar a impunidade ou a detenção da coisa, o agente emprega violência ou grave ameaça (não admite 'violência imprópria', só violência física ou grave ameaça!). Atenção: segundo entendimento majoritário, o roubo impróprio não admite tentativa.",
+      "legalFoundation": "Art. 157, caput e § 1º, do Código Penal.",
+      "resolutionStrategy": "1) Olhe o MOMENTO da violência/grave ameaça: antes/durante = próprio (caput); logo depois = impróprio (§ 1º). 2) Confirme que no § 1º a finalidade é assegurar a impunidade ou a detenção da coisa.",
+      "trapAnalysis": "Dizer que o roubo impróprio é o cometido 'por imprudência' ou que admite violência imprópria (não admite — o § 1º fala apenas em violência ou grave ameaça).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O roubo impróprio é a modalidade culposa do crime de roubo, punida com detenção.",
+          "distractorAnalysis": "Errada. Não existe roubo culposo no Código Penal; o roubo impróprio é doloso."
+        },
+        {
+          "letter": "B",
+          "text": "No roubo próprio a violência ocorre somente após a fuga consolidada do agente.",
+          "distractorAnalysis": "Errada. No roubo próprio a violência ou grave ameaça ocorre antes ou durante a subtração da coisa."
+        },
+        {
+          "letter": "C",
+          "text": "No roubo próprio a violência ou grave ameaça antecede ou acompanha a subtração; no impróprio ocorre logo depois de subtraída a coisa, para assegurar a impunidade ou a detenção.",
+          "distractorAnalysis": "Correta. Expressa fielmente a distinção temporal entre o caput e o § 1º do art. 157 do CP."
+        },
+        {
+          "letter": "D",
+          "text": "O roubo impróprio admite expressamente a violência imprópria (como sedação da vítima após o furto).",
+          "distractorAnalysis": "Errada. O § 1º menciona apenas 'violência ou grave ameaça', não repetindo 'depois de havê-la reduzido à impossibilidade de resistência'."
+        },
+        {
+          "letter": "E",
+          "text": "Quando o agente emprega violência logo após o furto apenas para fugir de mãos vazias, configura-se roubo impróprio.",
+          "distractorAnalysis": "Errada. Segundo o STJ, para roubo impróprio é necessária a efetiva subtração anterior seguida da violência; se não levou nada, há tentativa de furto em concurso com lesão corporal ou ameaça."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Art. 157, caput (roubo próprio: violência antes/durante) vs. § 1º (roubo impróprio: violência/grave ameaça logo depois para assegurar impunidade ou detenção)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-054",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 54,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com as alterações promovidas pelo Pacote Anticrime (Lei nº 13.964/2019) no crime de roubo majorado (art. 157, §§ 2º e 2º-A, do Código Penal), sobre o emprego de arma branca e de arma de fogo, é correto afirmar que:",
+      "objectiveExplanation": "O emprego de arma branca é causa de aumento de pena de um terço até metade (art. 157, § 2º, VII), enquanto o emprego de arma de fogo de uso permitido aumenta a pena de dois terços (art. 157, § 2º-A, I).",
+      "deepExplanation": "Memorize os patamares pós-Pacote Anticrime (Lei nº 13.964/2019) no art. 157:\n- Arma branca (ex.: faca, estilete): art. 157, § 2º, VII -> aumento de 1/3 até 1/2 (NÃO é hediondo).\n- Arma de fogo (uso permitido): art. 157, § 2º-A, I -> aumento de 2/3 (é HEDIONDO pela Lei 8.072/90).\n- Arma de fogo de uso restrito ou proibido: art. 157, § 2º-B -> pena aplicada em DOBRO (é HEDIONDO).",
+      "legalFoundation": "Art. 157, § 2º, VII, § 2º-A, I, e § 2º-B, do Código Penal.",
+      "resolutionStrategy": "1) Monte a escada: arma branca = +1/3 a 1/2 | arma de fogo permitida = +2/3 | arma de fogo restrita/proibida = dobro. 2) Cheque a hediondez: só com arma de fogo (e lesão grave/morte).",
+      "trapAnalysis": "Confundir a fração da arma branca (1/3 a 1/2) com a da arma de fogo (2/3) ou afirmar que o emprego de arma branca voltou a ser atípico (voltou a majorar a partir da Lei 13.964/2019).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O emprego de arma branca deixou de ser causa de aumento de pena após a Lei nº 13.964/2019.",
+          "distractorAnalysis": "Errada. Pelo contrário: a Lei nº 13.964/2019 reinseriu expressamente o emprego de arma branca no inciso VII do § 2º do art. 157."
+        },
+        {
+          "letter": "B",
+          "text": "Tanto a arma branca quanto a arma de fogo de uso permitido aumentam a pena em dois terços.",
+          "distractorAnalysis": "Errada. Arma branca aumenta de 1/3 até 1/2; arma de fogo de uso permitido aumenta de 2/3."
+        },
+        {
+          "letter": "C",
+          "text": "O emprego de simulacro de arma de fogo (arma de brinquedo) atrai a majorante de dois terços do § 2º-A, I.",
+          "distractorAnalysis": "Errada. O STJ entende que o simulacro configura grave ameaça para caracterizar o roubo simples, mas não atrai a majorante de arma de fogo."
+        },
+        {
+          "letter": "D",
+          "text": "A violência ou grave ameaça exercida com emprego de arma branca aumenta a pena de um terço até metade, e com arma de fogo aumenta a pena de dois terços.",
+          "distractorAnalysis": "Correta. Expressa literalmente o art. 157, § 2º, VII, e § 2º-A, I, do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "O uso de arma de fogo de uso restrito ou proibido enseja aumento fixo de um terço.",
+          "distractorAnalysis": "Errada. Nos termos do art. 157, § 2º-B, a pena é aplicada em DOBRO."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Pelo art. 157, § 2º, VII, e § 2º-A, I, do CP (Lei 13.964/2019), arma branca majora de 1/3 a 1/2 e arma de fogo de uso permitido majora em 2/3."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-055",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 55,
+      "questionType": "jurisprudencia_sumulada",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante assalto a uma joalheria, dois criminosos anunciam o roubo e, ante a reação do vigilante, disparam contra ele e o matam no local. Assustados com o disparo da sirene do alarme, fogem imediatamente sem levar nenhuma joia. Consoante a Súmula 610 do STF, os agentes responderão por:",
+      "objectiveExplanation": "Latrocínio consumado, pois há crime de latrocínio consumado quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.",
+      "deepExplanation": "A Súmula 610 do STF é literal e indispensável em concursos policiais: 'Há crime de latrocínio, quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.' Resumo das 4 combinações do latrocínio (art. 157, § 3º, II):\n1) Subtração consumada + morte consumada = latrocínio consumado;\n2) Subtração tentada + morte consumada = latrocínio consumado (Súmula 610/STF);\n3) Subtração consumada + morte tentada = latrocínio tentado;\n4) Subtração tentada + morte tentada = latrocínio tentado.",
+      "legalFoundation": "Art. 157, § 3º, II, do Código Penal; Súmula 610 do STF.",
+      "resolutionStrategy": "1) Na tabela do latrocínio, quem define a consumação é SEMPRE o resultado MORTE. 2) Morte consumada = latrocínio consumado, mesmo sem levar os bens!",
+      "trapAnalysis": "Marcar 'roubo tentado em concurso com homicídio' ou 'latrocínio tentado' pelo fato de os autores não terem levado as joias.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Roubo tentado em concurso material com homicídio qualificado.",
+          "distractorAnalysis": "Errada. A morte resultante da violência do roubo caracteriza o crime complexo único de latrocínio (art. 157, § 3º, II)."
+        },
+        {
+          "letter": "B",
+          "text": "Latrocínio tentado, pois a subtração patrimonial não chegou a consumar-se.",
+          "distractorAnalysis": "Errada. Contraria expressamente a Súmula 610 do STF."
+        },
+        {
+          "letter": "C",
+          "text": "Homicídio qualificado para assegurar a execução de outro crime, apenas.",
+          "distractorAnalysis": "Errada. Iniciada a execução do roubo com morte consumada, o delito é latrocínio consumado (competência do juiz singular, não do Tribunal do Júri — Súmula 603/STF)."
+        },
+        {
+          "letter": "D",
+          "text": "Extorsão seguida de morte na forma tentada.",
+          "distractorAnalysis": "Errada. Não houve constrangimento para comportamento indispensável da vítima na extorsão, mas sim tentativa de subtração violenta."
+        },
+        {
+          "letter": "E",
+          "text": "Latrocínio consumado, pois a consumação da morte torna consumado o delito mesmo sem a efetiva subtração dos bens.",
+          "distractorAnalysis": "Correta. Expressa literalmente o enunciado da Súmula 610 do STF."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Pela Súmula 610 do STF, há latrocínio consumado quando o homicídio se consuma, ainda que o agente não realize a subtração."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-056",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 56,
+      "questionType": "jurisprudencia_sumulada",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma ação policial, um indivíduo é preso em flagrante logo após constranger um comerciante, mediante grave ameaça com arma, a lhe entregar uma quantia em dinheiro no dia seguinte sob pena de incêndio do estabelecimento. À luz da Súmula 96 do STJ, o crime de extorsão (art. 158 do CP):",
+      "objectiveExplanation": "Consuma-se independentemente da obtenção da vantagem indevida, pois trata-se de crime formal.",
+      "deepExplanation": "Nos termos da Súmula 96 do STJ, 'o crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.' A extorsão (art. 158 do CP) é crime formal (de consumação antecipada): basta o constrangimento mediante violência ou grave ameaça com o intuito de obter vantagem econômica indevida, e o comportamento da vítima (fazer, tolerar ou deixar de fazer). A efetiva obtenção da vantagem constitui mero exaurimento.",
+      "legalFoundation": "Art. 158, caput, do Código Penal; Súmula 96 do STJ.",
+      "resolutionStrategy": "1) Compare roubo (material: exige inversão da posse) x extorsão (formal: Súmula 96/STJ — independe de obter a vantagem). 2) Confirme que a captura antes do pagamento não afasta a consumação.",
+      "trapAnalysis": "Aplicar o raciocínio de crime material (tentativa) porque a vítima ainda não pagou o dinheiro exigido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Consuma-se independentemente da obtenção da vantagem indevida, tratando-se de crime formal (Súmula 96 do STJ).",
+          "distractorAnalysis": "Correta. Reproduz literalmente a súmula consolidada do Superior Tribunal de Justiça."
+        },
+        {
+          "letter": "B",
+          "text": "Permanece na forma tentada enquanto o dinheiro não for efetivamente entregue ao agente.",
+          "distractorAnalysis": "Errada. A obtenção da vantagem econômica constitui mero exaurimento do crime formal de extorsão."
+        },
+        {
+          "letter": "C",
+          "text": "Configura roubo majorado, pois houve grave ameaça voltada a valor pecuniário.",
+          "distractorAnalysis": "Errada. Quando a colaboração da vítima é indispensável e há exigência para entrega futura, configura-se extorsão (art. 158)."
+        },
+        {
+          "letter": "D",
+          "text": "Exige violência física real, não bastando grave ameaça para tipificar a extorsão.",
+          "distractorAnalysis": "Errada. O art. 158 admite expressamente tanto violência quanto grave ameaça."
+        },
+        {
+          "letter": "E",
+          "text": "É crime de ação penal pública condicionada à representação da vítima.",
+          "distractorAnalysis": "Errada. A extorsão é crime de ação penal pública incondicionada."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Pela Súmula 96 do STJ, a extorsão é crime formal e consuma-se independentemente da obtenção da vantagem indevida."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-057",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 57,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Dois indivíduos abordam um motorista em um semáforo, obrigam-no a permanecer dentro do próprio veículo por cerca de uma hora enquanto o levam a caixas eletrônicos e o forçam a realizar saques e transferências bancárias mediante ameaça, libertando-o logo após. A conduta caracteriza:",
+      "objectiveExplanation": "Extorsão qualificada pela restrição da liberdade da vítima ('sequestro relâmpago'), prevista no art. 158, § 3º, do Código Penal.",
+      "deepExplanation": "É fundamental distinguir três crimes patrimoniais com restrição da liberdade:\n1) Roubo majorado pela restrição da liberdade (art. 157, § 2º, V): o agente priva a liberdade da vítima como meio para subtrair o bem (sem depender da conduta dela, ex.: tranca no quarto enquanto rouba a casa).\n2) Extorsão qualificada / 'sequestro relâmpago' (art. 158, § 3º): a restrição da liberdade da vítima é condição necessária para a obtenção da vantagem econômica (ex.: digitar senha no caixa eletrônico).\n3) Extorsão mediante sequestro (art. 159): sequestrar pessoa com o fim de obter vantagem como preço do resgate (negociação com terceiros).",
+      "legalFoundation": "Art. 157, § 2º, V, art. 158, § 3º, e art. 159 do Código Penal.",
+      "resolutionStrategy": "1) Teste se a vítima foi mantida retida como condição necessária para ELA própria entregar a vantagem (senha/PIX) = extorsão do art. 158, § 3º. 2) Se houve resgate exigido de família/terceiro = art. 159.",
+      "trapAnalysis": "Confundir 'sequestro relâmpago' (art. 158, § 3º) com extorsão mediante sequestro (art. 159, que exige pedido de resgate).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Extorsão mediante sequestro (art. 159), pois houve privação de liberdade por uma hora.",
+          "distractorAnalysis": "Errada. No art. 159 a vantagem econômica é exigida como condição ou preço do resgate (em regra de terceiro)."
+        },
+        {
+          "letter": "B",
+          "text": "Extorsão qualificada pela restrição da liberdade ('sequestro relâmpago'), nos termos do art. 158, § 3º, do Código Penal.",
+          "distractorAnalysis": "Correta. A retenção da vítima foi condição necessária para obter saques e transferências bancárias."
+        },
+        {
+          "letter": "C",
+          "text": "Roubo simples em concurso material com sequestro e cárcere privado.",
+          "distractorAnalysis": "Errada. A lei tipifica autonomamente essa conduta no art. 158, § 3º, evitando o concurso material."
+        },
+        {
+          "letter": "D",
+          "text": "Furto qualificado mediante fraude eletrônica.",
+          "distractorAnalysis": "Errada. Houve violência/grave ameaça e restrição de liberdade, afastando completamente o furto."
+        },
+        {
+          "letter": "E",
+          "text": "Apropriação indébita qualificada.",
+          "distractorAnalysis": "Errada. Não houve posse prévia lícita dos valores nem confiança depositada pela vítima."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Restrição da liberdade como condição necessária para obtenção de vantagem econômica configura 'sequestro relâmpago' (art. 158, § 3º, do CP)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-058",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 58,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 13.964/2019 (Pacote Anticrime) alterou a regra de ação penal do crime de estelionato ao incluir o § 5º no art. 171 do Código Penal. Assinale a alternativa que apresenta corretamente a regra geral e uma exceção prevista em lei.",
+      "objectiveExplanation": "A ação penal no estelionato é, em regra, pública condicionada à representação, sendo pública incondicionada quando a vítima for a Administração Pública direta ou indireta, criança ou adolescente, pessoa com deficiência mental ou maior de 70 anos de idade ou incapaz.",
+      "deepExplanation": "Nos termos do art. 171, § 5º, do CP: 'Somente se procede mediante representação, salvo se a vítima for: I - a Administração Pública, direta ou indireta; II - criança ou adolescente; III - pessoa com deficiência mental; ou IV - maior de 70 (setenta) anos de idade ou incapaz.' Fique atento à idade: maior de 70 anos (e NÃO maior de 60 anos, embora o estelionato contra idoso ≥ 60 tenha causa de aumento de pena no § 4º!).",
+      "legalFoundation": "Art. 171, §§ 4º e 5º, do Código Penal (incluído pela Lei nº 13.964/2019).",
+      "resolutionStrategy": "1) Regra pós-Pacote Anticrime: representação! 2) Decore o mnemônico das exceções incondicionadas: Administração Pública, criança/adolescente, deficiência mental, > 70 anos ou incapaz.",
+      "trapAnalysis": "Pegadinha clássica: trocar 'maior de 70 anos' (exceção do § 5º, IV — ação incondicionada) por 'maior de 60 anos' (que é a causa de aumento do § 4º!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O estelionato permanece sendo crime de ação penal pública incondicionada em todas as hipóteses.",
+          "distractorAnalysis": "Errada. Desde o Pacote Anticrime, a regra passou a ser ação penal pública condicionada à representação."
+        },
+        {
+          "letter": "B",
+          "text": "A ação penal no estelionato é privada, salvo quando praticado contra pessoa idosa maior de 60 anos.",
+          "distractorAnalysis": "Errada. Não é ação privada, e a exceção etária do § 5º, IV, exige vítima maior de 70 anos."
+        },
+        {
+          "letter": "C",
+          "text": "Em regra depende de representação, salvo se a vítima for a Administração Pública direta ou indireta, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+          "distractorAnalysis": "Correta. Expressa literalmente o art. 171, § 5º, e incisos I a IV, do Código Penal."
+        },
+        {
+          "letter": "D",
+          "text": "Basta a vítima ter mais de 60 anos para que o estelionato seja de ação penal pública incondicionada.",
+          "distractorAnalysis": "Errada. A idade de 60 anos gera aumento de pena (§ 4º); para dispensar representação (§ 5º, IV), a vítima deve ser maior de 70 anos."
+        },
+        {
+          "letter": "E",
+          "text": "Quando praticado por meio eletrônico, o estelionato torna-se automaticamente de ação penal pública incondicionada.",
+          "distractorAnalysis": "Errada. Mesmo na fraude eletrônica (§ 2º-A), aplica-se a regra da representação do § 5º, salvo se incidir uma das exceções dos incisos I a IV."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Pelo art. 171, § 5º, do CP, o estelionato depende de representação, salvo se vítima for Administração Pública, criança/adolescente, deficiência mental, > 70 anos ou incapaz."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-059",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 59,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Raquel entrega legitimamente seu notebook para o técnico de informática Daniel realizar uma formatação, combinando a devolução em dois dias. Sem qualquer fraude prévia no momento do recebimento, Daniel decide posteriormente ficar com o equipamento para uso próprio, passando a recusar-se a devolvê-lo. Segundo o Código Penal, Daniel cometeu:",
+      "objectiveExplanation": "Apropriação indébita (art. 168), pois recebeu licitamente a posse desvigiada do bem e inverteu posteriormente o título da posse com dolo superveniente.",
+      "deepExplanation": "A distinção do trio patrimonial:\n- Furto (art. 155): agente subtrai o bem (não tinha posse prévia, ou tinha mera posse vigiada/detenção).\n- Estelionato (art. 171): agente já age com dolo ANTERIOR/inicial, empregando fraude para que a vítima entregue o bem enganada.\n- Apropriação indébita (art. 168): vítima entrega licitamente a posse ou detenção desvigiada por boa-fé (sem fraude do agente); somente DEPOIS (dolo subsequente/superveniente) o agente decide se assenhorear do bem como se dono fosse.",
+      "legalFoundation": "Art. 168, caput, do Código Penal.",
+      "resolutionStrategy": "1) Ache o momento do dolo: antes da entrega (fraude) = estelionato; depois da entrega lícita = apropriação indébita; sem entrega = furto.",
+      "trapAnalysis": "Confundir apropriação indébita (dolo posterior) com estelionato (dolo anterior com fraude).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Estelionato, pois houve prejuízo patrimonial a partir de relação comercial.",
+          "distractorAnalysis": "Errada. O enunciado deixa claro que não houve fraude prévia no momento do recebimento; logo, não há estelionato."
+        },
+        {
+          "letter": "B",
+          "text": "Furto mediante abuso de confiança, pois o técnico quebrou a expectativa da cliente.",
+          "distractorAnalysis": "Errada. No furto qualificado pelo abuso de confiança o agente tem apenas acesso ou posse vigiada, mas não posse desvigiada entregue pelo dono."
+        },
+        {
+          "letter": "C",
+          "text": "Receptação qualificada.",
+          "distractorAnalysis": "Errada. O bem não era produto de crime anterior; pertencia legitimamente a Raquel."
+        },
+        {
+          "letter": "D",
+          "text": "Apropriação indébita, pois houve posse prévia lícita e dolo superveniente de inversão do domínio.",
+          "distractorAnalysis": "Correta. Caracteriza exatamente o delito tipificado no art. 168 do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "Fato atípico penalmente, resolvido exclusivamente por ação cível de busca e apreensão.",
+          "distractorAnalysis": "Errada. A recusa dolosa em devolver bem alheio recebido em confiança configura o crime de apropriação indébita."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Recebimento lícito e desvigiado com dolo superveniente de assenhoreamento caracteriza apropriação indébita (art. 168 do CP)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-060",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 60,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do crime de receptação (art. 180 do CP) e das imunidades/escusas absolutórias nos crimes contra o patrimônio (arts. 181 a 183 do CP), assinale a alternativa correta.",
+      "objectiveExplanation": "As escusas absolutórias patrimoniais (que isentam de pena o cônjuge ou ascendente/descendente) não se aplicam aos crimes de roubo ou extorsão, nem quando o crime é praticado contra pessoa com idade igual ou superior a 60 anos.",
+      "deepExplanation": "A receptação (art. 180) é crime acessório (pressupõe crime anterior — não mera contravenção), sendo punível ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa (§ 4º). Já as escusas absolutórias do art. 181 (isenta de pena o crime patrimonial sem violência/grave ameaça cometido contra cônjuge na constância da sociedade conjugal, ou ascendente/descendente) sofrem exceções expressas no art. 183: I - roubo ou extorsão (ou emprego de grave ameaça/violência); II - estranho que participa do crime; III - crime praticado contra pessoa com idade igual ou superior a 60 anos.",
+      "legalFoundation": "Art. 180, § 4º, e arts. 181 e 183 do Código Penal.",
+      "resolutionStrategy": "1) Confira as vedações do art. 183: violência/grave ameaça (roubo/extorsão), terceiro estranho, e vítima ≥ 60 anos! 2) Lembre-se de que na receptação não importa se o autor do furto anterior é desconhecido (§ 4º).",
+      "trapAnalysis": "Trocar a idade da escusa absolutória (60 anos, art. 183, III) pela da exceção de representação do estelionato (70 anos, art. 171, § 5º, IV) — pegadinha refinada!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Para punir a receptação dolosa é indispensável que o autor do furto anterior já tenha sido condenado com trânsito em julgado.",
+          "distractorAnalysis": "Errada. O art. 180, § 4º, afirma que a receptação é punível ainda que desconhecido ou isento de pena o autor do crime anterior."
+        },
+        {
+          "letter": "B",
+          "text": "A escusa absolutória do art. 181 isenta de pena o filho que pratica roubo simples contra o próprio pai.",
+          "distractorAnalysis": "Errada. O art. 183, I, exclui expressamente o roubo e a extorsão (e qualquer crime com violência ou grave ameaça) das imunidades patrimoniais."
+        },
+        {
+          "letter": "C",
+          "text": "A escusa absolutória estende-se normalmente ao amigo estranho que auxilia o filho a furtar o carro do pai.",
+          "distractorAnalysis": "Errada. O art. 183, II, determina que a imunidade não se comunica ao estranho que participa do crime."
+        },
+        {
+          "letter": "D",
+          "text": "O Código Penal não prevê modalidade culposa para o crime de receptação.",
+          "distractorAnalysis": "Errada. O art. 180, § 3º, prevê expressamente a receptação culposa."
+        },
+        {
+          "letter": "E",
+          "text": "As imunidades patrimoniais do art. 181 não se aplicam ao roubo, à extorsão nem quando a vítima tiver idade igual ou superior a 60 anos.",
+          "distractorAnalysis": "Correta. Expressa exatamente as vedações previstas no art. 183, I e III, do Código Penal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 183 do CP exclui as escusas absolutórias em crimes de roubo/extorsão, para o estranho participante e quando a vítima tem idade igual ou superior a 60 anos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-061",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 61,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Para os efeitos penais, o art. 327 do Código Penal define o conceito de funcionário público (inclusive na forma equiparada) e estabelece causa de aumento de pena em seu § 2º. Assinale a alternativa correta.",
+      "objectiveExplanation": "Considera-se funcionário público quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública, aumentando-se a pena da terça parte se for ocupante de cargo em comissão ou função de direção ou assessoramento.",
+      "deepExplanation": "O conceito penal de funcionário público (art. 327) é muito mais amplo que o conceito administrativo: abrange servidor concursado, temporário, estagiário remunerado ou voluntário (sem remuneração), e, no § 1º (equiparado), quem trabalha em entidade paraestatal ou empresa prestadora de serviço contratada/conveniada para execução de atividade típica da Administração Pública. Já o § 2º aumenta a pena em 1/3 quando o autor for ocupante de cargo em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público.",
+      "legalFoundation": "Art. 327, caput, §§ 1º e 2º, do Código Penal.",
+      "resolutionStrategy": "1) Lembre-se: transitório/sem remuneração TAMBÉM é funcionário público penalmente. 2) Confirme a fração do § 2º: aumento de 1/3 para cargos em comissão/direção/assessoramento.",
+      "trapAnalysis": "Afirmar que servidor sem remuneração (ex.: jurado, mesário) ou funcionário de terceirizada em atividade típica não pode ser sujeito ativo de crime funcional.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Considera-se funcionário público quem, mesmo transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública, com aumento de um terço para cargos em comissão, direção ou assessoramento.",
+          "distractorAnalysis": "Correta. Expressa fielmente o caput e o § 2º do art. 327 do Código Penal."
+        },
+        {
+          "letter": "B",
+          "text": "Apenas o servidor público estatutário efetivo e remunerado pode praticar crimes funcionais previstos no Código Penal.",
+          "distractorAnalysis": "Errada. O art. 327 abrange expressamente funções transitórias e sem remuneração, bem como equiparados."
+        },
+        {
+          "letter": "C",
+          "text": "O aumento de pena previsto no § 2º do art. 327 é de metade até dois terços.",
+          "distractorAnalysis": "Errada. A causa de aumento prevista no § 2º é exatamente da terça parte (1/3)."
+        },
+        {
+          "letter": "D",
+          "text": "Não se equipara a funcionário público quem trabalha para empresa contratada para execução de atividade típica da Administração Pública.",
+          "distractorAnalysis": "Errada. O art. 327, § 1º, equipara expressamente esse trabalhador a funcionário público."
+        },
+        {
+          "letter": "E",
+          "text": "O conceito amplo do art. 327 aplica-se somente aos crimes de peculato e concussão, não abrangendo a corrupção passiva.",
+          "distractorAnalysis": "Errada. O conceito do art. 327 vale para todo o Capítulo I do Título XI (todos os crimes praticados por funcionário público contra a Administração)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Art. 327 do CP alcança quem exerce cargo, emprego ou função mesmo transitoriamente ou sem remuneração, aumentando a pena em 1/3 em cargo em comissão/direção/assessoramento."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-062",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 62,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Cabo PM Ferreira, responsável formal pelo almoxarifado de equipamentos do batalhão (tendo, portanto, a posse lícita dos bens em razão do cargo), decide apoderar-se de três rádios comunicadores oficiais para vendê-los a uma empresa privada de segurança e ficar com o dinheiro. De acordo com o art. 312, caput, do Código Penal, Ferreira praticou:",
+      "objectiveExplanation": "Peculato (na modalidade peculato-apropriação), pois apropriou-se de bem móvel público de que tinha a posse em razão do cargo.",
+      "deepExplanation": "O peculato próprio (art. 312, caput) divide-se em:\n- Peculato-apropriação: o agente tem a posse lícita em razão do cargo e apropria-se do bem/dinheiro como se dono fosse (inversão do domínio).\n- Peculato-desvio: o agente tem a posse e desvia o bem/dinheiro em proveito próprio ou alheio.\nEm ambos, há posse prévia legítima em razão do cargo. Não se confunde com o peculato-furto (§ 1º), em que o agente não tem a posse.",
+      "legalFoundation": "Art. 312, caput, do Código Penal.",
+      "resolutionStrategy": "1) Verifique: o servidor tinha a posse lícita em razão do cargo? Sim (almoxarifado). 2) Apropriou-se como dono (peculato-apropriação) ou desviou verba (peculato-desvio)? Apropriou-se -> art. 312, caput!",
+      "trapAnalysis": "Confundir peculato-apropriação (tem posse prévia lícita) com peculato-furto (não tem posse, subtrai valendo-se da facilidade do cargo).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Peculato-furto, pois retirou os rádios do interior da unidade militar.",
+          "distractorAnalysis": "Errada. No peculato-furto (§ 1º) o funcionário NÃO tem a posse do bem; aqui Ferreira era o responsável formal pelo almoxarifado."
+        },
+        {
+          "letter": "B",
+          "text": "Peculato-apropriação (art. 312, caput), pois apropriou-se de bem móvel público de que tinha a posse em razão do cargo.",
+          "distractorAnalysis": "Correta. Preenche integralmente as elementares do peculato-apropriação previsto no caput do art. 312 do CP."
+        },
+        {
+          "letter": "C",
+          "text": "Apropriação indébita comum, já que os rádios eram bens móveis particulares do batalhão.",
+          "distractorAnalysis": "Errada. Tratando-se de funcionário público com posse em razão do cargo sobre bem público, aplica-se o crime especial de peculato."
+        },
+        {
+          "letter": "D",
+          "text": "Concussão, por exercer função militar no almoxarifado.",
+          "distractorAnalysis": "Errada. A concussão exige 'exigir vantagem indevida'; não houve exigência a terceiro."
+        },
+        {
+          "letter": "E",
+          "text": "Corrupção passiva, em razão da venda dos rádios a terceiros.",
+          "distractorAnalysis": "Errada. Não houve solicitação, recebimento ou aceitação de promessa para ato de ofício."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Funcionário público que se apropria de bem móvel público de que tem posse em razão do cargo pratica peculato-apropriação (art. 312, caput, CP)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-063",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 63,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um funcionário terceirizado da limpeza (equiparado a funcionário público para fins penais, nos termos do art. 327, § 1º), que não tinha qualquer posse nem guarda sobre os computadores da delegacia, aproveita-se do crachá de livre acesso após o expediente para subtrair um notebook oficial. De acordo com o art. 312, § 1º, do Código Penal, a conduta configura:",
+      "objectiveExplanation": "Peculato-furto, pois o agente, embora não tendo a posse do bem, o subtrai valendo-se da facilidade que lhe proporciona a qualidade de funcionário.",
+      "deepExplanation": "O peculato-furto (também chamado peculato impróprio, art. 312, § 1º) aplica-se exatamente quando o funcionário público NÃO tem a posse do dinheiro, valor ou bem, mas o subtrai ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se da facilidade que lhe proporciona a qualidade de funcionário (como crachá, senha, acesso noturno, livre circulação).",
+      "legalFoundation": "Art. 312, § 1º, e art. 327, § 1º, do Código Penal.",
+      "resolutionStrategy": "1) Teste: o agente tinha a posse em razão do cargo? NÃO. 2) Valeu-se da facilidade do cargo (crachá/acesso) para subtrair? SIM -> peculato-furto (art. 312, § 1º)!",
+      "trapAnalysis": "Afirmar que seria furto qualificado comum porque ele não era servidor efetivo nem tinha a posse do notebook — esquecendo a equiparação do art. 327, § 1º, e o § 1º do art. 312.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Furto simples comum, já que não detinha a posse do computador.",
+          "distractorAnalysis": "Errada. Valer-se da facilidade proporcionada pela função pública equiparada qualifica a conduta como peculato-furto."
+        },
+        {
+          "letter": "B",
+          "text": "Peculato-apropriação, por estar dentro de repartição pública.",
+          "distractorAnalysis": "Errada. O peculato-apropriação exige posse prévia legítima em razão do cargo, inexistente aqui."
+        },
+        {
+          "letter": "C",
+          "text": "Peculato-furto (art. 312, § 1º), por subtrair o bem sem ter a posse, valendo-se da facilidade decorrente de sua função.",
+          "distractorAnalysis": "Correta. Expressa literalmente o tipo do peculato impróprio (furto)."
+        },
+        {
+          "letter": "D",
+          "text": "Peculato culposo, por quebra de confiança administrativa.",
+          "distractorAnalysis": "Errada. A subtração intencional de notebook é conduta plenamente dolosa."
+        },
+        {
+          "letter": "E",
+          "text": "Prevaricação, por descumprimento de horário de expediente.",
+          "distractorAnalysis": "Errada. A prevaricação exige retardar ou omitir ato de ofício por interesse ou sentimento pessoal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Subtração praticada por funcionário (ou equiparado) sem posse do bem, valendo-se da facilidade do cargo, configura peculato-furto (art. 312, § 1º, CP)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-064",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 64,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um servidor público encarregado do cofre da repartição, por descuido e negligência, deixa a porta destrancada e o molho de chaves sobre o balcão ao sair para almoçar, concorrendo culposamente para que um cidadão mal-intencionado subtraia valores públicos (peculato culposo). De acordo com o art. 312, § 3º, do Código Penal, caso o servidor repare integralmente o dano:",
+      "objectiveExplanation": "Se a reparação preceder à sentença irrecorrível, extingue a punibilidade; se lhe for posterior, reduz de metade a pena imposta.",
+      "deepExplanation": "Essa é uma das regras mais cobradas em provas de Direito Penal! No peculato culposo (art. 312, § 2º — concorrer culposamente para o crime de outrem), a reparação do dano (§ 3º) tem efeitos excepcionais:\n- Antes da sentença IRRECORRÍVEL (antes do trânsito em julgado): EXTINGUE a punibilidade.\n- Após a sentença irrecorrível: REDUZ a pena imposta de METADE (50%).\nCuidado: isso vale SOMENTE para o peculato culposo (no peculato doloso, a reparação até o recebimento da denúncia gera apenas arrependimento posterior do art. 16, reduzindo de 1/3 a 2/3).",
+      "legalFoundation": "Art. 312, §§ 2º e 3º, do Código Penal.",
+      "resolutionStrategy": "1) Confirme que é peculato CULPOSO (§ 2º). 2) Separe os marcos: antes da sentença irrecorrível = extingue punibilidade; depois = reduz pela metade. 3) Não confunda com art. 16 (arrependimento posterior).",
+      "trapAnalysis": "Estender essa regra extintiva ao peculato doloso ou trocar 'sentença irrecorrível' por 'recebimento da denúncia'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Somente extingue a punibilidade se ocorrer antes do recebimento da denúncia, reduzindo a pena de um a dois terços após esse marco.",
+          "distractorAnalysis": "Errada. Essa é a regra do arrependimento posterior (art. 16), aplicável ao peculato doloso, e não a regra especial do peculato culposo (§ 3º)."
+        },
+        {
+          "letter": "B",
+          "text": "Não produz qualquer efeito penal, pois crimes contra a Administração não admitem reparação.",
+          "distractorAnalysis": "Errada. O § 3º do art. 312 prevê expressamente efeitos penais amplos para a reparação no peculato culposo."
+        },
+        {
+          "letter": "C",
+          "text": "Aplica-se exatamente da mesma maneira ao peculato doloso e ao peculato culposo.",
+          "distractorAnalysis": "Errada. O § 3º restringe-se expressamente ao peculato culposo previsto no § 2º."
+        },
+        {
+          "letter": "D",
+          "text": "Extingue a punibilidade se preceder à sentença irrecorrível; se posterior, reduz de metade a pena imposta.",
+          "distractorAnalysis": "Correta. Expressa literalmente o texto do art. 312, § 3º, do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "Reduz a pena em um terço antes da sentença e em um sexto após o trânsito em julgado.",
+          "distractorAnalysis": "Errada. Os efeitos corretos são extinção da punibilidade (antes) e redução de metade (depois)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "No peculato culposo (art. 312, § 3º, do CP), a reparação antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz a pena pela metade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-065",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 65,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma fiscalização de trânsito em rodovia estadual, um agente público exige do motorista de caminhão o pagamento imediato de R$ 2.000,00 para não apreender o veículo irregular, sob ameaça velada de causar-lhe enormes prejuízos. O motorista recusa-se e aciona a corregedoria. Nos termos do art. 316 do Código Penal (atualizado pela Lei nº 13.964/2019), o agente praticou:",
+      "objectiveExplanation": "Concussão consumada (crime formal), punida com reclusão de 2 a 12 anos e multa, independentemente do efetivo recebimento do valor.",
+      "deepExplanation": "Na concussão (art. 316, caput, do CP), o verbo nuclear é 'EXIGIR' (impor, ordenar com intimidação), mesmo fora da função ou antes de assumi-la, mas em razão dela. Trata-se de crime formal: consuma-se no exato instante da exigência, sendo o efetivo recebimento mero exaurimento. A Lei nº 13.964/2019 (Pacote Anticrime) aumentou a pena máxima de 8 para 12 anos (ficando reclusão de 2 a 12 anos e multa — igual à da corrupção passiva!).",
+      "legalFoundation": "Art. 316, caput, do Código Penal (redação dada pela Lei nº 13.964/2019).",
+      "resolutionStrategy": "1) Analise o verbo nuclear: EXIGIR = concussão (art. 316); SOLICITAR/RECEBER/ACEITAR PROMESSA = corrupção passiva (art. 317). 2) Confirme que ambos são crimes formais (independe de receber o dinheiro).",
+      "trapAnalysis": "Confundir concussão (exigir) com corrupção passiva (solicitar) ou achar que o delito ficou tentado por não haver pagamento.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Corrupção passiva na forma tentada, pois o caminhoneiro não pagou a quantia.",
+          "distractorAnalysis": "Errada. O verbo 'exigir' configura concussão, não corrupção passiva, e trata-se de crime formal consumado."
+        },
+        {
+          "letter": "B",
+          "text": "Concussão tentada, pois a consumação exige o efetivo recebimento da vantagem indevida.",
+          "distractorAnalysis": "Errada. A concussão é crime formal e consuma-se com a simples exigência."
+        },
+        {
+          "letter": "C",
+          "text": "Extorsão comum, pois houve ameaça ao patrimônio do motorista.",
+          "distractorAnalysis": "Errada. Quando a exigência é praticada por funcionário público em razão da função (metus publicae potestatis), configura-se concussão (princípio da especialidade)."
+        },
+        {
+          "letter": "D",
+          "text": "Excesso de exação, por se tratar de cobrança de valor pecuniário.",
+          "distractorAnalysis": "Errada. O excesso de exação (art. 316, § 1º) refere-se à exigência de tributo ou contribuição social indevida."
+        },
+        {
+          "letter": "E",
+          "text": "Concussão consumada, crime formal com pena de reclusão de 2 a 12 anos e multa.",
+          "distractorAnalysis": "Correta. Alinha-se ao art. 316, caput, do CP, já com a pena atualizada pelo Pacote Anticrime."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O verbo 'exigir' vantagem indevida em razão da função configura concussão consumada (crime formal, art. 316, CP, pena de 2 a 12 anos e multa)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-066",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 66,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do crime de excesso de exação, previsto nos §§ 1º e 2º do art. 316 do Código Penal, assinale a alternativa correta.",
+      "objectiveExplanation": "Configura-se quando o funcionário exige tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso, que a lei não autoriza.",
+      "deepExplanation": "O excesso de exação é espécie especial de concussão ligada à cobrança fiscal/tributária (art. 316, § 1º): exige-se tributo ou contribuição social que o servidor sabe ou deveria saber indevido, OU, mesmo sendo devido, emprega meio vexatório ou gravoso não autorizado em lei. No § 2º há forma qualificada: se o funcionário desvia, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos (pena de 2 a 12 anos e multa).",
+      "legalFoundation": "Art. 316, §§ 1º e 2º, do Código Penal.",
+      "resolutionStrategy": "1) Identifique a palavra-chave: 'tributo ou contribuição social' = excesso de exação (art. 316, § 1º). 2) Confirme que o meio vexatório na cobrança de tributo devido TAMBÉM configura o crime.",
+      "trapAnalysis": "Achar que cobrar tributo devido nunca pode ser crime (se usar meio vexatório/gravoso não autorizado, há excesso de exação!) ou confundir com peculato.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ocorre se o funcionário exige tributo ou contribuição social que sabe ou deveria saber indevido, ou emprega meio vexatório ou gravoso não autorizado na cobrança de tributo devido.",
+          "distractorAnalysis": "Correta. Expressa literalmente o art. 316, § 1º, do Código Penal."
+        },
+        {
+          "letter": "B",
+          "text": "Quando o tributo cobrado é devido, o emprego de meio vexatório ou gravoso configura apenas infração disciplinar, nunca crime.",
+          "distractorAnalysis": "Errada. O § 1º inclui expressamente o emprego de meio vexatório ou gravoso na cobrança de tributo devido."
+        },
+        {
+          "letter": "C",
+          "text": "O excesso de exação exige necessariamente que o servidor embolse o valor do tributo arrecadado.",
+          "distractorAnalysis": "Errada. Se o servidor desviar o valor para si, incide a forma qualificada do § 2º; o § 1º consuma-se com a simples exigência."
+        },
+        {
+          "letter": "D",
+          "text": "Exige sempre o dolo direto ('sabe'), não admitindo a expressão 'deveria saber'.",
+          "distractorAnalysis": "Errada. O tipo legal prevê expressamente 'que sabe ou deveria saber indevido'."
+        },
+        {
+          "letter": "E",
+          "text": "Trata-se de crime tipificado no capítulo dos crimes praticados por particular contra a Administração Pública.",
+          "distractorAnalysis": "Errada. Está inserido no art. 316, sendo crime funcional praticado por funcionário público."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 316, § 1º, do CP pune exigir tributo/contribuição indevida ou usar meio vexatório/gravoso não autorizado na cobrança de tributo devido."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-067",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 67,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um fiscal estadual de meio ambiente, sem solicitar nem receber qualquer quantia em dinheiro, deixa de lavrar um auto de infração legalmente obrigatório contra uma fazenda simplesmente para ceder ao pedido pessoal de um deputado amigo seu. Consoante o art. 317, § 2º, do Código Penal, a conduta configura:",
+      "objectiveExplanation": "Corrupção passiva privilegiada, pois o funcionário praticou ou deixou de praticar ato com infração de dever funcional cedendo a pedido ou influência de outrem.",
+      "deepExplanation": "Muita atenção em provas policiais! Diferencie:\n- Corrupção passiva própria (art. 317, caput): solicitar, receber ou aceitar promessa de vantagem indevida.\n- Corrupção passiva privilegiada (art. 317, § 2º — pena detenção de 3 meses a 1 ano, ou multa): NÃO envolve vantagem indevida! O servidor pratica, deixa de praticar ou retarda ato de ofício cedendo a pedido ou influência de outrem.\n- Prevaricação (art. 319): também não envolve vantagem nem pedido de terceiro; o servidor age para satisfazer interesse ou sentimento PESSOAL próprio.",
+      "legalFoundation": "Art. 317, caput e § 2º, do Código Penal.",
+      "resolutionStrategy": "1) Há vantagem indevida? Não -> descarte art. 317 caput. 2) Agiu por pedido/influência de TERCEIRO (deputado amigo)? Sim -> corrupção passiva privilegiada (§ 2º). Se fosse por sentimento próprio (ex.: vingança ou preguiça) -> prevaricação (art. 319).",
+      "trapAnalysis": "Trocar corrupção passiva privilegiada ('cedendo a pedido ou influência de outrem', art. 317, § 2º) por prevaricação ('interesse ou sentimento pessoal', art. 319).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prevaricação simples, pois não houve recebimento de propina.",
+          "distractorAnalysis": "Errada. Quando o servidor cede a pedido ou influência de terceiro, o tipo específico é a corrupção passiva privilegiada (art. 317, § 2º), não prevaricação."
+        },
+        {
+          "letter": "B",
+          "text": "Corrupção passiva privilegiada (art. 317, § 2º), por deixar de praticar ato de ofício cedendo a pedido ou influência de outrem.",
+          "distractorAnalysis": "Correta. Enquadramento perfeito na modalidade privilegiada do art. 317, § 2º, do CP."
+        },
+        {
+          "letter": "C",
+          "text": "Corrupção passiva simples (caput), com pena de 2 a 12 anos de reclusão.",
+          "distractorAnalysis": "Errada. O caput exige solicitar, receber ou aceitar promessa de vantagem indevida."
+        },
+        {
+          "letter": "D",
+          "text": "Condescendência criminosa, por ter perdoado a multa ambiental.",
+          "distractorAnalysis": "Errada. A condescendência criminosa (art. 320) refere-se a deixar de responsabilizar SUBORDINADO que cometeu infração no cargo."
+        },
+        {
+          "letter": "E",
+          "text": "Fato atípico penalmente, porque não houve promessa econômica.",
+          "distractorAnalysis": "Errada. O § 2º do art. 317 pune expressamente a conduta sem qualquer vantagem econômica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Deixar de praticar ato de ofício com infração de dever funcional cedendo a pedido ou influência de outrem é corrupção passiva privilegiada (art. 317, § 2º, CP)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-068",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 68,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Abordado em uma blitz policial por estar com o licenciamento vencido e sem CNH, Rodrigo diz espontaneamente aos policiais militares: 'se os senhores liberarem o carro agora, eu transfiro R$ 500,00 por PIX neste instante'. Os policiais recusam imediatamente e lhe dão voz de prisão. Segundo o art. 333 do Código Penal, Rodrigo praticou:",
+      "objectiveExplanation": "Corrupção ativa consumada, pois trata-se de crime formal que se consuma no instante da oferta ou promessa da vantagem indevida, independentemente da aceitação pelo funcionário público.",
+      "deepExplanation": "A corrupção ativa (art. 333 do CP — praticada por particular contra a Administração) possui apenas dois verbos nucleares: 'OFERECER' ou 'PROMETER' vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício. É crime formal (consuma-se com a oferta/promessa, mesmo se recusada de imediato). Atenção: NÃO exige reciprocidade obrigatória com a corrupção passiva! Se o policial solicitar propina e o particular apenas aceitar pagar, o policial pratica corrupção passiva (art. 317), mas o particular não pratica corrupção ativa (não ofereceu nem prometeu espontaneamente).",
+      "legalFoundation": "Art. 333, caput e parágrafo único, do Código Penal.",
+      "resolutionStrategy": "1) Verifique o verbo do particular: ofereceu/prometeu? Sim -> corrupção ativa (art. 333). 2) Confirme que é crime formal: recusa do policial não impede a consumação.",
+      "trapAnalysis": "Marcar 'tentativa de corrupção ativa' porque o policial recusou a proposta, ou confundir com 'corrupção passiva'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Corrupção ativa tentada, já que os policiais recusaram o valor e efetuaram a prisão.",
+          "distractorAnalysis": "Errada. A corrupção ativa é crime formal que se consuma no momento da oferta ou promessa."
+        },
+        {
+          "letter": "B",
+          "text": "Fato atípico, pois a simples proposta verbal sem transferência efetiva do PIX não lesiona o patrimônio público.",
+          "distractorAnalysis": "Errada. O bem jurídico tutelado é a moralidade administrativa, violada pela simples oferta."
+        },
+        {
+          "letter": "C",
+          "text": "Corrupção ativa consumada, pois o crime é formal e independe da aceitação da vantagem pelo agente público.",
+          "distractorAnalysis": "Correta. Expressa literalmente o tipo penal e a natureza jurídica do art. 333 do CP."
+        },
+        {
+          "letter": "D",
+          "text": "Desacato, por ter ofendido a honra profissional dos policiais.",
+          "distractorAnalysis": "Errada. Oferecer dinheiro para evitar autuação é corrupção ativa, não desacato."
+        },
+        {
+          "letter": "E",
+          "text": "Corrupção passiva na modalidade oferecer.",
+          "distractorAnalysis": "Errada. Corrupção passiva (art. 317) é crime próprio do funcionário público; o particular comete corrupção ativa (art. 333)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Oferecer vantagem indevida a policial para omitir ato de ofício consuma o crime formal de corrupção ativa (art. 333, CP), mesmo diante de recusa."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-069",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 69,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um escrivão de polícia retarda indevidamente, por vários meses, a remessa de um inquérito policial já concluído ao Ministério Público exclusivamente por rancor pessoal em relação ao advogado da vítima (sem qualquer pedido de terceiro nem recebimento de vantagem). Consoante o art. 319 do Código Penal, a conduta configura:",
+      "objectiveExplanation": "Prevaricação, pois retardou indevidamente ato de ofício para satisfazer interesse ou sentimento pessoal.",
+      "deepExplanation": "A prevaricação (art. 319 do CP) consiste em 'retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal.' Note o dolo específico indispensável: interesse ou sentimento pessoal (ex.: rancor, amizade, ódio, preguiça segundo parte da jurisprudência quando voltada à satisfação pessoal, comodismo — embora mera desídia/esquecimento sem dolo específico não configure prevaricação!).",
+      "legalFoundation": "Art. 319 do Código Penal.",
+      "resolutionStrategy": "1) Teste o elemento subjetivo especial: agiu por dinheiro (corrupção passiva)? Não. Por pedido de terceiro (corrupção passiva privilegiada)? Não. Por rancor/sentimento PESSOAL? Sim -> prevaricação (art. 319)!",
+      "trapAnalysis": "Confundir prevaricação com corrupção passiva privilegiada (na qual há pedido ou influência de terceiro) ou condescendência criminosa (subordinado infrator).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Condescendência criminosa, por ter omitido dever legal no serviço público.",
+          "distractorAnalysis": "Errada. A condescendência criminosa (art. 320) exige omissão em responsabilizar SUBORDINADO infrator por indulgência."
+        },
+        {
+          "letter": "B",
+          "text": "Corrupção passiva privilegiada, pois houve violação de dever funcional sem vantagem econômica.",
+          "distractorAnalysis": "Errada. A corrupção passiva privilegiada exige ceder a pedido ou influência de outrem, ausente no enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "Advocacia administrativa, por interferir indiretamente no andamento processual.",
+          "distractorAnalysis": "Errada. A advocacia administrativa (art. 321) exige patrocinar interesse privado perante a Administração."
+        },
+        {
+          "letter": "D",
+          "text": "Prevaricação (art. 319), por retardar indevidamente ato de ofício para satisfazer interesse ou sentimento pessoal.",
+          "distractorAnalysis": "Correta. Preenche todos os elementos objetivos e o dolo específico do art. 319 do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "Desobediência funcional qualificada.",
+          "distractorAnalysis": "Errada. Não existe tipo de 'desobediência funcional'; trata-se exatamente de prevaricação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Retardar indevidamente ato de ofício para satisfazer interesse ou sentimento pessoal (rancor) caracteriza prevaricação (art. 319 do CP)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-070",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 70,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Código Penal prevê, em seu art. 319-A, a chamada 'prevaricação imprópria'. Assinale a alternativa que descreve corretamente a conduta tipificada nesse dispositivo.",
+      "objectiveExplanation": "Deixar o Diretor de Penitenciária e/ou agente público de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, que permita a comunicação com outros presos ou com o ambiente externo.",
+      "deepExplanation": "O art. 319-A do CP (inserido pela Lei nº 11.466/2007) tipifica a omissão dolosa do Diretor de Penitenciária e/ou agente público que deixa de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, permitindo comunicação com outros presos ou com o ambiente externo (pena: detenção, de 3 meses a 1 ano). Diferentemente da prevaricação comum (art. 319), este tipo NÃO exige o dolo específico de 'interesse ou sentimento pessoal'!",
+      "legalFoundation": "Art. 319-A do Código Penal.",
+      "resolutionStrategy": "1) Identifique o delito específico do sistema prisional: ingresso/acesso de celular por omissão de diretor/agente público = art. 319-A. 2) Lembre-se de que dispensa interesse ou sentimento pessoal.",
+      "trapAnalysis": "Marcar que o crime exige 'interesse ou sentimento pessoal' (requisito apenas do art. 319, não do art. 319-A) ou que também pune a modalidade culposa (não há previsão culposa!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Omissão do particular que ingressa em presídio portando aparelho celular para entregá-lo ao irmão preso.",
+          "distractorAnalysis": "Errada. A conduta do particular enquadra-se no art. 349-A do CP (ingresso de pessoa promovendo acesso de celular), não no art. 319-A."
+        },
+        {
+          "letter": "B",
+          "text": "Negligência culposa do policial penal que não percebe celular escondido em alimento entregue por visitante.",
+          "distractorAnalysis": "Errada. O art. 319-A exige dolo; não existe modalidade culposa prevista para esse delito."
+        },
+        {
+          "letter": "C",
+          "text": "Omissão do diretor penitenciário exigindo-se comprovação de interesse ou sentimento pessoal.",
+          "distractorAnalysis": "Errada. Diferente da prevaricação comum (art. 319), a prevaricação imprópria do art. 319-A não exige especial fim de agir."
+        },
+        {
+          "letter": "D",
+          "text": "Exigir dinheiro de detento para permitir o uso de celular no interior da cela.",
+          "distractorAnalysis": "Errada. Havendo exigência de vantagem indevida, o crime será concussão (art. 316)."
+        },
+        {
+          "letter": "E",
+          "text": "Deixar o Diretor de Penitenciária e/ou agente público de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar.",
+          "distractorAnalysis": "Correta. Reproduz literalmente a tipificação do art. 319-A do Código Penal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 319-A do CP tipifica a omissão dolosa de diretor/agente público em vedar ao preso acesso a aparelho telefônico, de rádio ou similar."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-071",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 71,
+      "questionType": "caso_hipotetico",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um Capitão da Polícia Militar constata que um soldado seu subordinado direto cometeu uma infração disciplinar grave no exercício do cargo. Contudo, por pena e excessiva tolerância pessoal (indulgência), deixa de responsabilizá-lo e não comunica o fato à autoridade superior competente. De acordo com o art. 320 do Código Penal, o oficial praticou:",
+      "objectiveExplanation": "Condescendência criminosa, por deixar o funcionário, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente.",
+      "deepExplanation": "A condescendência criminosa (art. 320 do CP) é crime próprio e omissivo puro que exige três elementos cumulativos: (1) relação de subordinação hierárquica (o infrator deve ser SUBORDINADO, nunca colega de mesma patente ou superior!); (2) infração cometida no exercício do cargo; e (3) especial fim de agir consistente na INDULGÊNCIA (pena, clemência, tolerância excessiva). Se o motivo for vingança ou promessa de dinheiro, afasta-se o art. 320.",
+      "legalFoundation": "Art. 320 do Código Penal.",
+      "resolutionStrategy": "1) Confira os 3 sinais do art. 320: subordinado infrator + no exercício do cargo + por INDULGÊNCIA (pena/dó). 2) Confirme se não havia pedido de terceiro (317 § 2º) ou interesse pessoal diverso (319).",
+      "trapAnalysis": "Confundir com prevaricação (que abrange qualquer ato de ofício e qualquer interesse/sentimento pessoal) ou aplicar o art. 320 quando o infrator não é subordinado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Condescendência criminosa (art. 320 do CP), por deixar de responsabilizar ou comunicar infração de subordinado por indulgência.",
+          "distractorAnalysis": "Correta. Expressa exatamente todos os requisitos do tipo penal do art. 320."
+        },
+        {
+          "letter": "B",
+          "text": "Prevaricação imprópria, por omissão no dever disciplinar.",
+          "distractorAnalysis": "Errada. Prevaricação imprópria é o art. 319-A (aparelho telefônico em presídio)."
+        },
+        {
+          "letter": "C",
+          "text": "Corrupção passiva privilegiada, pois houve clemência em favor do subordinado.",
+          "distractorAnalysis": "Errada. Não houve pedido ou influência de terceiro determinando a omissão."
+        },
+        {
+          "letter": "D",
+          "text": "Advocacia administrativa, por proteger colega de farda.",
+          "distractorAnalysis": "Errada. A advocacia administrativa (art. 321) exige patrocínio de interesse privado perante a Administração."
+        },
+        {
+          "letter": "E",
+          "text": "Fato atípico, pois a indulgência é causa de exclusão da culpabilidade.",
+          "distractorAnalysis": "Errada. Pelo contrário: a indulgência é justamente o elemento subjetivo específico que tipifica a condescendência criminosa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Deixar de responsabilizar ou comunicar infração de subordinado no cargo por indulgência caracteriza condescendência criminosa (art. 320 do CP)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-072",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 72,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do crime de advocacia administrativa (art. 321 do Código Penal), assinale a alternativa correta.",
+      "objectiveExplanation": "Consiste em patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário, sendo qualificado se o interesse for ilegítimo.",
+      "deepExplanation": "O art. 321 do CP pune o funcionário público que patrocina (defende, pleiteia, apadrinha), direta ou indiretamente, interesse privado perante a Administração Pública, valendo-se da qualidade de funcionário (prestígio, acesso ou facilidade do cargo). Não é necessário que o agente seja advogado! O crime ocorre mesmo quando o interesse privado patrocinado é LEGÍTIMO (detenção 1 a 3 meses, ou multa). Se o interesse for ilegítimo, incide a qualificadora do parágrafo único (detenção 3 meses a 1 ano, além da multa).",
+      "legalFoundation": "Art. 321, caput e parágrafo único, do Código Penal.",
+      "resolutionStrategy": "1) Lembre-se: NÃO precisa ser bacharel em Direito ou advogado. 2) Interesse legítimo também é crime (caput); se ilegítimo = qualificadora (parágrafo único).",
+      "trapAnalysis": "Achar que 'advocacia administrativa' só pode ser praticada por advogado público ou que patrocinar interesse privado legítimo seria fato lícito.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Somente pode ser praticado por funcionário público inscrito nos quadros da Ordem dos Advogados do Brasil (OAB).",
+          "distractorAnalysis": "Errada. Qualquer funcionário público (art. 327) pode praticar advocacia administrativa, independentemente de formação jurídica."
+        },
+        {
+          "letter": "B",
+          "text": "Consiste em patrocinar, direta ou indiretamente, interesse privado perante a Administração Pública, valendo-se da qualidade de funcionário, com pena maior se o interesse for ilegítimo.",
+          "distractorAnalysis": "Correta. Expressa literalmente o caput e o parágrafo único do art. 321 do Código Penal."
+        },
+        {
+          "letter": "C",
+          "text": "Exige necessariamente que o interesse privado patrocinado seja ilegal ou fraudulento para configurar crime.",
+          "distractorAnalysis": "Errada. O patrocínio de interesse legítimo também configura o delito na forma simples do caput."
+        },
+        {
+          "letter": "D",
+          "text": "Não admite a forma indireta de patrocínio por interposta pessoa.",
+          "distractorAnalysis": "Errada. O tipo penal prevê expressamente 'direta ou indiretamente'."
+        },
+        {
+          "letter": "E",
+          "text": "Trata-se de crime praticado exclusivamente por particular contra a Administração Pública.",
+          "distractorAnalysis": "Errada. É crime funcional próprio praticado por funcionário público (art. 321)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 321 do CP tipifica patrocinar direta ou indiretamente interesse privado valendo-se da qualidade de funcionário, qualificando-se se o interesse for ilegítimo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-073",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 73,
+      "questionType": "jurisprudencia_sumulada",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma abordagem de rotina em via pública, um motorista xinga e humilha ostensivamente um policial militar em serviço, chamando-o de 'incompetente e vagabundo de farda' na presença de outras pessoas. A respeito do crime de desacato (art. 331 do CP) e de sua recepção pela Constituição Federal e pela Convenção Americana de Direitos Humanos, assinale a alternativa correta.",
+      "objectiveExplanation": "Configura-se o crime de desacato, cuja tipificação penal foi reconhecida como compatível com a Constituição Federal e com a Convenção Americana de Direitos Humanos pelo STF e pelo STJ.",
+      "deepExplanation": "O crime de desacato (art. 331 do CP — praticado por particular) consiste em 'desacatar funcionário público no exercício da função ou em razão dela.' A ofensa (por palavras, gestos ou vias de fato) deve ocorrer na presença do funcionário público. Tanto o STF (ADPF 496) quanto o STJ (HC 379.269/MS) decidiram expressamente que o crime de desacato foi recepcionado pela CF/88 e é compatível com a Convenção Americana de Direitos Humanos (Pacto de São José da Costa Rica), não violando a liberdade de expressão.",
+      "legalFoundation": "Art. 331 do Código Penal; ADPF 496/STF.",
+      "resolutionStrategy": "1) Confirme a presença do servidor no exercício da função (se ausente, pode ser injúria/calúnia/difamação majorada, não desacato). 2) Confirme a constitucionalidade/convencionalidade do art. 331 (STF e STJ).",
+      "trapAnalysis": "Dizer que o desacato foi descriminalizado pelo Pacto de São José da Costa Rica (tese superada pelo STF e pelo STJ!).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O crime de desacato foi abolido do ordenamento brasileiro pelo Pacto de São José da Costa Rica.",
+          "distractorAnalysis": "Errada. O STF (ADPF 496) e o STJ reafirmaram a plena validade e convencionalidade do crime de desacato."
+        },
+        {
+          "letter": "B",
+          "text": "A ofensa caracteriza desacato mesmo quando proferida em publicação privada na internet sem a presença do policial.",
+          "distractorAnalysis": "Errada. O desacato exige que o servidor esteja presente ou tome conhecimento imediato no contexto do ato (se ausente, configura crime contra a honra com causa de aumento do art. 141, II)."
+        },
+        {
+          "letter": "C",
+          "text": "Configura desacato (art. 331 do CP), tipo penal declarado compatível com a Constituição Federal e com a Convenção Americana de Direitos Humanos.",
+          "distractorAnalysis": "Correta. Alinha-se ao art. 331 do CP e ao entendimento vinculante do STF (ADPF 496)."
+        },
+        {
+          "letter": "D",
+          "text": "O desacato só se consuma quando há agressão física com lesão corporal contra o servidor.",
+          "distractorAnalysis": "Errada. Palavras, gestos ofensivos e gritos de menosprezo bastam para consumar o desacato."
+        },
+        {
+          "letter": "E",
+          "text": "Por tratar-se de servidor militar, o desacato tipifica exclusivamente crime comum de injúria.",
+          "distractorAnalysis": "Errada. O desacato tutela o prestígio e a dignidade da função pública, afastando a simples injúria (sem prejuízo da competência militar quando aplicável ao CPM)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 331 do CP tutela o respeito à função pública e teve sua constitucionalidade e convencionalidade confirmadas pelo STF (ADPF 496) e STJ."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-074",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 74,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um cidadão, ao receber voz de prisão em flagrante regular e legal dada por policial militar, desfere socos e pontapés contra a guarnição para impedir a execução da prisão, conseguindo momentaneamente evadir-se. Consoante o art. 329, caput e § 2º, do Código Penal (crime de resistência), é correto afirmar que:",
+      "objectiveExplanation": "O agente responde por resistência qualificada (art. 329, § 1º), pois o ato não se executou em razão da resistência, aplicando-se as penas sem prejuízo das correspondentes à violência (concurso material).",
+      "deepExplanation": "O art. 329 do CP (resistência) exige: (1) oposição à execução de ATO LEGAL; (2) mediante violência ou ameaça a funcionário competente (ou a quem o auxilie). Atenção às duas pegadinhas favoritas de banca:\n- Se o ato for ILEGAL (ex.: prisão arbitrária), NÃO há resistência!\n- Se o ato não se executa em razão da resistência, incide a qualificadora do § 1º (reclusão de 1 a 3 anos, e não detenção de 2 meses a 2 anos).\n- Conforme o § 2º, as penas deste artigo são aplicáveis SEM PREJUÍZO das correspondentes à violência (cúmulo material com a lesão corporal!).",
+      "legalFoundation": "Art. 329, caput, §§ 1º e 2º, do Código Penal.",
+      "resolutionStrategy": "1) Confira se o ato era LEGAL. 2) Confira se houve violência ou ameaça (mero corpo mole/fuga passiva sem violência não é resistência). 3) Cheque se o ato falhou (§ 1º) e lembre-se do cúmulo material com a lesão corporal (§ 2º).",
+      "trapAnalysis": "Esquecer a qualificadora do § 1º (ato não executado) ou marcar que a lesão corporal fica absorvida pela resistência (falso! O § 2º impõe soma das penas).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O delito é absorvido automaticamente pelas lesões corporais praticadas contra os policiais.",
+          "distractorAnalysis": "Errada. O § 2º do art. 329 determina expressamente a aplicação das penas da resistência sem prejuízo das correspondentes à violência."
+        },
+        {
+          "letter": "B",
+          "text": "A resistência configura-se mesmo quando o agente se opõe a ordem policial manifestamente ilegal.",
+          "distractorAnalysis": "Errada. O tipo penal exige expressamente oposição à execução de ATO LEGAL; ato ilegal afasta a tipicidade."
+        },
+        {
+          "letter": "C",
+          "text": "O fato de o suspeito não aceitar algemas e simplesmente sair correndo sem agredir ou ameaçar configura resistência.",
+          "distractorAnalysis": "Errada. Resistência exige violência ou ameaça; mera resistência passiva ou fuga sem violência não tipifica o art. 329."
+        },
+        {
+          "letter": "D",
+          "text": "Incide a forma qualificada do art. 329, § 1º, porque o ato não se executou em razão da resistência, cumulando-se as penas correspondentes à violência (§ 2º).",
+          "distractorAnalysis": "Correta. Aplica integralmente o art. 329, §§ 1º e 2º, do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "A resistência é crime próprio que só pode ser cometido por funcionário público.",
+          "distractorAnalysis": "Errada. É crime comum praticado por particular contra a Administração Pública."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Na resistência (art. 329 do CP), se o ato legal não se executa incide o § 1º (1 a 3 anos), cumulando-se as penas da violência praticada (§ 2º)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPEN-075",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 75,
+      "questionType": "jurisprudencia_sumulada",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do crime de desobediência (art. 330 do Código Penal), especialmente em situações de blitz e fiscalização de trânsito (ordem de parada), assinale a alternativa correta segundo a jurisprudência consolidada do STJ.",
+      "objectiveExplanation": "Não se configura crime de desobediência quando há sanção administrativa ou civil específica para o descumprimento da ordem sem ressalva expressa de cumulação penal; contudo, o STJ entende que desobedecer ordem legal de parada de policial no contexto de policiamento ostensivo para prevenção ou repressão de crimes configura o delito.",
+      "deepExplanation": "O art. 330 do CP tipifica 'desobedecer a ordem legal de funcionário público' (exige ordem legal, direta e individualizada). Em regra, o STJ decide que não há crime de desobediência se outra norma previr sanção administrativa/civil específica para a conduta SEM ressalvar a cumulação com sanção penal (ex.: multa de trânsito do art. 195 do CTB para simples fiscalização administrativa). Todavia, no contexto específico de policiamento ostensivo/segurança pública (ordem de parada policial para prevenir ou reprimir crimes), o STJ reconhece a tipicidade do crime de desobediência!",
+      "legalFoundation": "Art. 330 do Código Penal; jurisprudência consolidada do STJ (REsp 1.859.933/SC e Informativos).",
+      "resolutionStrategy": "1) Separe desobediência a simples sanção administrativa/civil sem ressalva penal (em regra atípica) x ordem de parada policial em policiamento ostensivo preventivo/repressivo (típica — art. 330!). 2) Confirme que a ordem precisa ser LEGAL.",
+      "trapAnalysis": "Achar que TODA multa administrativa impede crime ou que descumprir ordem ilegal gera desobediência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O descumprimento de ordem manifestamente ilegal de servidor público configura crime de desobediência atenuado.",
+          "distractorAnalysis": "Errada. O art. 330 exige expressamente que a ordem seja legal."
+        },
+        {
+          "letter": "B",
+          "text": "A simples recusa passiva de abrir o porta-malas mediante ordem judicial legal nunca admite desobediência.",
+          "distractorAnalysis": "Errada. Ordem legal individualizada sem sanção específica excludente pode configurar desobediência."
+        },
+        {
+          "letter": "C",
+          "text": "Desobediência e resistência são sinônimos, pois ambas exigem emprego de violência física ou grave ameaça.",
+          "distractorAnalysis": "Errada. A desobediência (art. 330) NÃO emprega violência ou ameaça; se houver violência ou ameaça, o crime será resistência (art. 329)."
+        },
+        {
+          "letter": "D",
+          "text": "Para caracterizar desobediência basta o descumprimento de recomendação genérica veiculada em cartaz na repartição pública.",
+          "distractorAnalysis": "Errada. Exige-se ordem legal individualizada dirigida diretamente ao destinatário."
+        },
+        {
+          "letter": "E",
+          "text": "Quando existe sanção administrativa ou civil específica sem ressalva de cumulação penal, afasta-se em regra o crime; porém, o descumprimento de ordem legal de parada policial em policiamento ostensivo preventivo ou repressivo tipifica o art. 330 do CP.",
+          "distractorAnalysis": "Correta. Reflete com exatidão a jurisprudência atual do Superior Tribunal de Justiça."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Jurisprudência consolidada do STJ afasta o art. 330 diante de sanção administrativa sem ressalva penal, mas reconhece desobediência na fuga a ordem legal de parada em policiamento ostensivo."
+      }
+    }
+  ]
+}

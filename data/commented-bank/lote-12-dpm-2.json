@@ -1,0 +1,1863 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Direito Penal Militar)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-DPM-039",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 39,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma troca de turno em um batalhão da Polícia Militar da Bahia, quatro Soldados, todos desarmados, combinam e passam a ocupar o pátio interno da unidade e as viaturas estacionadas, negando-se conjuntamente a cumprir a ordem legal do Oficial de Dia para desocupar o local e assumir o policiamento ostensivo. Considerando o Código Penal Militar (Decreto-Lei nº 1.001/1969), a conduta praticada pelos agentes tipifica, em tese, o crime de:",
+      "objectiveExplanation": "A conduta de militares reunidos, sem armas, ocupando estabelecimento ou viatura militar em desobediência a ordem superior e recusando conjuntamente o cumprimento de ordem legal configura o crime de motim (art. 149 do CPM).",
+      "deepExplanation": "O art. 149 do CPM tipifica o motim como crime plurissubjetivo (de concurso necessário) praticado por militares que se reúnem: (I) agindo contra ordem recebida de superior ou negando-se a cumpri-la; (II) recusando obediência quando agem sem ordem ou praticam violência; (III) assentindo em recusa conjunta de obediência, resistência ou violência em comum contra superior; ou (IV) ocupando quartel, estabelecimento militar ou viatura para ação militar ou prática de violência, em desobediência a ordem superior ou em detrimento da ordem ou disciplina militar. Como estavam desarmados, não se configura a forma qualificada da revolta (parágrafo único do art. 149). Para os 'cabeças', a pena (reclusão, de 4 a 8 anos) sofre aumento de um terço.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 149, incisos I, III e IV.",
+      "resolutionStrategy": "Verifique três elementos-chave: pluralidade de militares (quatro Soldados), recusa conjunta/ocupação de instalação e viatura militar contra ordem superior, e ausência de armamento (o que afasta revolta e mantém motim).",
+      "trapAnalysis": "A banca costuma trocar motim por revolta mesmo quando o enunciado deixa expresso que os agentes estavam desarmados, ou rotular a conduta como mera recusa individual de obediência (art. 163).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Motim (art. 149 do CPM), sujeito à pena de reclusão de 4 a 8 anos, com aumento de um terço para os cabeças.",
+          "distractorAnalysis": "CORRETA. Reúne os elementos do art. 149 do CPM: reunião de militares desarmados negando-se conjuntamente a cumprir ordem de superior e ocupando dependência/viatura militar em detrimento da disciplina."
+        },
+        {
+          "letter": "B",
+          "text": "Revolta (art. 149, parágrafo único, do CPM), uma vez que a ocupação de viaturas militares equipara-se ao uso de armamento bélico.",
+          "distractorAnalysis": "ERRADA. A revolta exige que os agentes estejam efetivamente armados; o enunciado destaca expressamente que os quatro Soldados estavam desarmados."
+        },
+        {
+          "letter": "C",
+          "text": "Recusa de obediência (art. 163 do CPM), pois a desobediência ocorreu sem emprego de violência física contra o Oficial de Dia.",
+          "distractorAnalysis": "ERRADA. A recusa de obediência do art. 163 é delito unissubjetivo (conduta individual). Quando há reunião e ação conjunta contra ordem superior ou ocupação do quartel, o tipo aplicável é o motim."
+        },
+        {
+          "letter": "D",
+          "text": "Conspiração (art. 152 do CPM), porque o delito se esgotou no acordo prévio entre os Soldados antes da atuação do Oficial de Dia.",
+          "distractorAnalysis": "ERRADA. A conspiração é ato preparatório punível autonomamente (concertarem-se para a prática do motim). No caso, os agentes já passaram à execução, ocupando o pátio e as viaturas."
+        },
+        {
+          "letter": "E",
+          "text": "Organização de grupo para a prática de violência (art. 150 do CPM), dado o concurso de mais de dois militares em área castrense.",
+          "distractorAnalysis": "ERRADA. O art. 150 exige que dois ou mais militares se reúnam portando armamento ou material bélico de propriedade militar para praticar violência à pessoa ou à coisa pública ou particular."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-040",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 40,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No Código Penal Militar, a figura da revolta guarda estreita vinculação típica com o crime de motim. Assinale a alternativa correta acerca da previsão legal, do elemento diferenciador e da consequência penal da revolta.",
+      "objectiveExplanation": "A revolta está prevista no parágrafo único do art. 149 do CPM e caracteriza-se como forma qualificada do motim quando os agentes se encontravam armados, elevando-se a pena para reclusão de 8 a 20 anos, com aumento de um terço para os cabeças.",
+      "deepExplanation": "Diferentemente de alguns manuais que confundem o número do dispositivo, o Código Penal Militar não tipifica a revolta no art. 150 (que trata da organização de grupo para a prática de violência), mas sim no parágrafo único do próprio art. 149. A circunstância qualificadora é objetiva: 'Se os agentes estavam armados'. Prevalece na doutrina castrense que basta que parte dos agentes porte arma (com ciência e aquiescência dos demais no empreendimento coletivo) para configurar a revolta, sem exigência de disparos efetivos.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 149, parágrafo único.",
+      "resolutionStrategy": "Lembre-se da topografia do CPM: art. 149 caput = motim (4 a 8 anos); art. 149, parágrafo único = revolta (8 a 20 anos, agentes armados); art. 150 = organização de grupo para a prática de violência.",
+      "trapAnalysis": "Armadilha clássica: trocar o parágrafo único do art. 149 pelo art. 150, ou exigir que todos os envolvidos tenham efetuado disparos de arma de fogo para a consumação da revolta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Está tipificada no art. 150 do CPM e depende do efetivo emprego de disparos de arma de fogo contra o superior hierárquico.",
+          "distractorAnalysis": "ERRADA. A revolta está prevista no parágrafo único do art. 149 (e não no art. 150) e dispensa disparos efetivos; basta que os agentes estejam armados."
+        },
+        {
+          "letter": "B",
+          "text": "Encontra-se prevista no parágrafo único do art. 149 do CPM, distinguindo-se do motim pelo fato de os agentes estarem armados, com pena de reclusão de 8 a 20 anos e aumento de um terço para os cabeças.",
+          "distractorAnalysis": "CORRETA. Corresponde com precisão ao dispositivo legal, ao elemento diferenciador (armados), à faixa de pena e ao acréscimo aplicável aos cabeças."
+        },
+        {
+          "letter": "C",
+          "text": "Configura-se apenas quando o grupo amotinado é composto exclusivamente por oficiais superiores em tempo de guerra declarada.",
+          "distractorAnalysis": "ERRADA. Trata-se de crime militar em tempo de paz que pode ser praticado por quaisquer militares (oficiais ou praças), não exigindo guerra declarada."
+        },
+        {
+          "letter": "D",
+          "text": "Absorve integralmente eventual violência física ou morte praticada contra terceiros, impedindo a cumulação com as penas correspondentes à violência.",
+          "distractorAnalysis": "ERRADA. Por força do art. 153 do CPM, as penas dos arts. 149 e 150 são aplicáveis sem prejuízo das correspondentes à violência praticada."
+        },
+        {
+          "letter": "E",
+          "text": "Prevê causa obrigatória de isenção de pena para os praças que não exerceram a função de cabeça do movimento armado.",
+          "distractorAnalysis": "ERRADA. Não existe tal isenção de pena; os demais participantes respondem pela revolta na pena-base de 8 a 20 anos, enquanto os cabeças recebem aumento de um terço."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-041",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 41,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Três policiais militares, agindo por iniciativa própria e sem relação direta com recusa de ordem de superior, reúnem-se portando fuzis e munições pertencentes à carga da corporação e passam a danificar veículos particulares e ameaçar comerciantes em uma avenida pública. Nos termos do Código Penal Militar, essa conduta amolda-se ao tipo penal de:",
+      "objectiveExplanation": "A reunião de dois ou mais militares, com armamento ou material bélico de propriedade militar, praticando violência à pessoa ou à coisa pública ou particular (em lugar sujeito ou não à administração militar), tipifica o art. 150 do CPM.",
+      "deepExplanation": "O art. 150 do CPM (Organização de grupo para a prática de violência) pune o grupo armado militar que usa material bélico da instituição para cometer violências, ainda que fora de quartel ('em lugar sujeito ou não à administração militar'). Diferencia-se do motim/revolta (art. 149) porque não pressupõe necessariamente ação contra ordem superior, recusa de obediência ou ocupação de estabelecimento militar. A pena prevista é de reclusão, de 4 a 8 anos, aplicável sem prejuízo das penas correspondentes à violência (art. 153).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 150 e art. 153.",
+      "resolutionStrategy": "Destaque os requisitos literais do art. 150: 'dois ou mais militares', 'armamento ou material bélico de propriedade militar', 'praticando violência à pessoa ou à coisa pública ou particular' e 'em lugar sujeito ou não à administração militar'.",
+      "trapAnalysis": "Bancas costumam exigir erroneamente que o crime ocorra dentro de quartel ou confundi-lo com revolta (art. 149, parágrafo único) ou dano simples.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Motim simples (art. 149, caput), porque não houve ofensa direta ao comandante da unidade.",
+          "distractorAnalysis": "ERRADA. Os agentes estavam armados com material bélico da corporação praticando violência em via pública contra particulares, o que diverge do núcleo típico do motim."
+        },
+        {
+          "letter": "B",
+          "text": "Incitação à indisciplina (art. 155), já que o ato ocorreu na presença de civis em via pública.",
+          "distractorAnalysis": "ERRADA. O incitamento envolve estimular/provocar terceiros à desobediência, indisciplina ou crime militar, e não praticar violência direta com fuzis da carga militar."
+        },
+        {
+          "letter": "C",
+          "text": "Organização de grupo para a prática de violência (art. 150), punível com reclusão de 4 a 8 anos, sem prejuízo das penas correspondentes à violência.",
+          "distractorAnalysis": "CORRETA. Subsome-se exatamente ao art. 150 do CPM, inclusive quanto à irrelevância de o local ser não sujeito à administração militar e à cumulação prevista no art. 153."
+        },
+        {
+          "letter": "D",
+          "text": "Crime exclusivamente comum de dano e ameaça, visto que a avenida pública não está sujeita à administração militar.",
+          "distractorAnalysis": "ERRADA. O próprio art. 150 prevê expressamente que a violência pode ocorrer 'em lugar sujeito ou não à administração militar', mantendo a natureza militar do delito."
+        },
+        {
+          "letter": "E",
+          "text": "Conspiração qualificada (art. 152, parágrafo único), por se tratar de três agentes armados.",
+          "distractorAnalysis": "ERRADA. O parágrafo único do art. 152 não prevê qualificadora, e sim causa de isenção de pena para o conspirador que denuncia o ajuste antes da execução."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-042",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 42,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um Cabo da PMBA ouve, nos alojamentos do batalhão, colegas articulando detalhadamente a realização de um motim armado para o dia seguinte. Mesmo tendo pleno conhecimento do plano e facilidade para avisar o comandante da companhia, o Cabo decide permanecer em silêncio e não comunica o fato a qualquer superior, embora não tenha aderido ao plano nem praticado atos de execução. À luz do CPM, esse Cabo comete:",
+      "objectiveExplanation": "A conduta omissiva de deixar o militar de levar ao conhecimento do superior o motim ou revolta de cuja preparação teve notícia caracteriza o crime autônomo de omissão de lealdade militar (art. 151 do CPM).",
+      "deepExplanation": "O art. 151 do CPM prevê duas modalidades omissivas próprias de omissão de lealdade militar: (1) deixar de levar ao conhecimento do superior o motim ou revolta de cuja preparação teve notícia; ou (2) estando presente ao ato criminoso, não usar de todos os meios ao seu alcance para impedi-lo. A pena cominada é de reclusão, de 3 a 5 anos. Trata-se de crime próprio de militar (não exige aderência ao motim; se aderir, responde pelo art. 149).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 151.",
+      "resolutionStrategy": "Diferencie quem adere ao ajuste (conspiração, art. 152), quem executa o ato (motim/revolta, art. 149) e quem apenas toma ciência da preparação ou presencia o ato e se omite (omissão de lealdade militar, art. 151).",
+      "trapAnalysis": "A banca costuma induzir o candidato a marcar 'condescendência criminosa' (art. 322, que trata de deixar de responsabilizar subordinado) ou 'participação no motim por omissão'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Conspiração (art. 152), pois o silêncio equivale juridicamente ao concerto prévio.",
+          "distractorAnalysis": "ERRADA. A conspiração exige o ajuste voluntário (concerto) entre militares para praticar o motim. Quem apenas sabe e cala não é conspirador."
+        },
+        {
+          "letter": "B",
+          "text": "Condescendência criminosa (art. 322), por deixar de responsabilizar os colegas infratores.",
+          "distractorAnalysis": "ERRADA. A condescendência criminosa refere-se a superior que deixa de responsabilizar subordinado por infração cometida no exercício do cargo, ou deixa de comunicá-la quando lhe falta competência."
+        },
+        {
+          "letter": "C",
+          "text": "Fato atípico na esfera penal militar, configurando apenas transgressão disciplinar leve.",
+          "distractorAnalysis": "ERRADA. A lealdade militar diante de motim ou revolta é tutelada diretamente por tipo penal militar próprio no art. 151 do CPM."
+        },
+        {
+          "letter": "D",
+          "text": "Omissão de lealdade militar (art. 151), crime próprio punido com reclusão de 3 a 5 anos.",
+          "distractorAnalysis": "CORRETA. Descreve fielmente a primeira modalidade do art. 151 do CPM: deixar o militar de levar ao conhecimento do superior o motim ou revolta de cuja preparação teve notícia."
+        },
+        {
+          "letter": "E",
+          "text": "Prevaricação militar (art. 319), independentemente de interesse ou sentimento pessoal.",
+          "distractorAnalysis": "ERRADA. A prevaricação exige o especial fim de agir (satisfazer interesse ou sentimento pessoal) e possui natureza residual frente ao tipo específico do art. 151."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-043",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 43,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Cinco militares concertam-se secretamente para deflagrar um motim no próximo final de semana. Contudo, antes de iniciada qualquer execução e quando ainda era perfeitamente possível evitar as consequências do plano, um dos integrantes arrepende-se e denuncia integralmente o ajuste ao comandante da unidade, possibilitando o imediato desmantelamento do esquema. De acordo com o parágrafo único do art. 152 do Código Penal Militar, esse militar:",
+      "objectiveExplanation": "O parágrafo único do art. 152 do CPM prevê causa específica de isenção de pena (escusa absolutória) para aquele que, antes da execução do crime e quando ainda era possível evitar-lhe as consequências, denuncia o ajuste de que participou.",
+      "deepExplanation": "Em regra, meros atos preparatórios são impuníveis; todavia, no crime de conspiração (art. 152 do CPM), o legislador castrense antecipa a tutela penal punindo o simples concerto para a prática do motim (reclusão, de 3 a 5 anos). Em contrapartida, como medida de política criminal para preservar a hierarquia e a disciplina, o parágrafo único concede isenção de pena ao delator arrependido que cumpre dois requisitos cumulativos: (1) denunciar o ajuste antes da execução do crime e (2) fazê-lo quando ainda era possível evitar-lhe as consequências.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 152, caput e parágrafo único.",
+      "resolutionStrategy": "Confira os dois requisitos cumulativos do art. 152, parágrafo único: antes da execução + quando ainda possível evitar as consequências. Presentes ambos, a consequência é isenção de pena (e não mera redução).",
+      "trapAnalysis": "A banca costuma trocar 'isenção de pena' por 'redução de um a dois terços' (regra geral do arrependimento posterior) ou afirmar que a conspiração já se consumou irremediavelmente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Responderá normalmente pelo crime de conspiração, pois o delito é formal e se consuma no momento do acordo.",
+          "distractorAnalysis": "ERRADA. Embora a conspiração se consume com o ajuste, a lei estabelece expressamente escusa absolutória específica quando há denúncia tempestiva eficaz."
+        },
+        {
+          "letter": "B",
+          "text": "Terá a pena reduzida de um a dois terços, em razão do arrependimento posterior previsto na Parte Geral.",
+          "distractorAnalysis": "ERRADA. O benefício legal do art. 152, parágrafo único, não é mera diminuição de pena, mas sim isenção total de pena."
+        },
+        {
+          "letter": "C",
+          "text": "Somente obterá redução de metade da pena se comprovar que foi coagido moralmente a integrar o grupo.",
+          "distractorAnalysis": "ERRADA. A isenção do parágrafo único do art. 152 não exige coação moral (que sequer faria sentido frente à denúncia espontânea); basta a denúncia tempestiva antes da execução."
+        },
+        {
+          "letter": "D",
+          "text": "Responderá apenas pelo crime de omissão de lealdade militar, de menor gravidade.",
+          "distractorAnalysis": "ERRADA. Ele efetivamente denunciou o ajuste antes da execução, logo não houve omissão alguma; aplica-se a isenção expressa do parágrafo único do art. 152."
+        },
+        {
+          "letter": "E",
+          "text": "É isento de pena, pois denunciou o ajuste de que participou antes da execução do crime e quando ainda era possível evitar-lhe as consequências.",
+          "distractorAnalysis": "CORRETA. Reproduz integralmente a previsão do parágrafo único do art. 152 do CPM e seus dois requisitos cumulativos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-044",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 44,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No Título II da Parte Especial do Código Penal Militar (Crimes contra a Autoridade ou Disciplina Militar), o art. 154 tipifica a aliciação para motim ou revolta. Assinale a alternativa correta a respeito desse delito.",
+      "objectiveExplanation": "O art. 154 do CPM pune a conduta de aliciar militar para a prática de qualquer dos crimes previstos no Capítulo I do Título II (motim, revolta, organização de grupo para prática de violência, omissão de lealdade militar e conspiração), com pena de reclusão de 2 a 4 anos.",
+      "deepExplanation": "A aliciação (art. 154) consiste em atrair, seduzir, convencer ou arregimentar militar para aderir a qualquer dos delitos do Capítulo I (arts. 149 a 152). Trata-se de crime formal: consuma-se com o ato idôneo de aliciamento, independentemente de o militar aliciado efetivamente aceitar ou praticar o motim. Distingue-se da conspiração (art. 152), que exige o efetivo acordo recíproco (ajuste bilateral ou multilateral), e do incitamento (art. 155), que se volta à desobediência, indisciplina ou crime militar em geral.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 154.",
+      "resolutionStrategy": "Associe: art. 154 (aliciação) = atrair/arregimentar para crimes do Cap. I (motim/revolta etc.), crime formal; art. 152 (conspiração) = concerto já firmado; art. 155 (incitamento) = estímulo à desobediência, indisciplina ou crime militar em geral.",
+      "trapAnalysis": "A banca costuma afirmar que a aliciação só se consuma se houver adesão do aliciado ou que se restringe exclusivamente à deserção.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tipifica a conduta de aliciar militar para a prática de qualquer dos crimes previstos no Capítulo I do Título II (Do motim e da revolta), com pena de reclusão de 2 a 4 anos.",
+          "distractorAnalysis": "CORRETA. Corresponde exatamente ao enunciado legal e à sanção cominada pelo art. 154 do CPM."
+        },
+        {
+          "letter": "B",
+          "text": "Exige, para sua consumação, que o militar aliciado aceite expressamente a proposta e pratique ao menos atos executórios do motim.",
+          "distractorAnalysis": "ERRADA. É crime formal, consumando-se com a simples conduta idônea de aliciar, independentemente da aceitação ou execução posterior."
+        },
+        {
+          "letter": "C",
+          "text": "Prevê causa de isenção de pena semelhante à conspiração caso o aliciador peça desculpas ao comandante antes da prisão em flagrante.",
+          "distractorAnalysis": "ERRADA. A escusa absolutória está prevista apenas no parágrafo único do art. 152 (conspiração), não existindo previsão semelhante no art. 154."
+        },
+        {
+          "letter": "D",
+          "text": "Aplica-se exclusivamente ao aliciamento voltado à prática de crimes de deserção e abandono de posto.",
+          "distractorAnalysis": "ERRADA. O art. 154 remete especificamente aos crimes do Capítulo I do Título II (motim, revolta, art. 150, art. 151 e art. 152), não aos crimes contra o serviço militar."
+        },
+        {
+          "letter": "E",
+          "text": "Só pode ser praticado por oficiais superiores contra praças subordinadas, por exigir relação direta de comando.",
+          "distractorAnalysis": "ERRADA. O sujeito ativo da aliciação pode ser qualquer pessoa (militar ou civil), não sendo restrito a oficiais superiores."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-045",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 45,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um policial militar, insatisfeito com a escala de serviço extra, redige e afixa nos murais internos dos alojamentos e refeitórios de seu batalhão dezenas de cartazes exortando expressamente os demais praças a desrespeitarem ordens dos superiores e a faltarem coletivamente ao serviço no dia seguinte. À luz do Código Penal Militar, essa conduta caracteriza:",
+      "objectiveExplanation": "Incitar à desobediência, à indisciplina ou à prática de crime militar — bem como introduzir, afixar ou distribuir material com esse conteúdo em lugar sujeito à administração militar — tipifica o crime de incitamento (art. 155, caput e parágrafo único, do CPM).",
+      "deepExplanation": "O art. 155 do CPM protege a autoridade e a disciplina militar contra estímulos capazes de desestabilizar a tropa. O caput pune quem incita à desobediência, à indisciplina ou à prática de crime militar (reclusão, de 2 a 4 anos). O parágrafo único equipara a mesma pena àquele que introduz, afixa ou distribui, em lugar sujeito à administração militar, impressos, manuscritos ou material reproduzido que contenha tal incitamento. Trata-se de crime formal que não depende da efetiva desobediência dos destinatários.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 155, caput e parágrafo único.",
+      "resolutionStrategy": "Identifique a conduta de afixar cartazes em local sujeito à administração militar conclamando à desobediência/indisciplina. Esse é o retrato exato do parágrafo único do art. 155 do CPM.",
+      "trapAnalysis": "A banca costuma oferecer 'publicação ou crítica indevida' (art. 166) como distrator. Contudo, o art. 166 pune criticar publicamente ato de superior ou assunto disciplinar, enquanto o art. 155 exige o incitamento à desobediência, indisciplina ou crime militar.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Publicação ou crítica indevida (art. 166 do CPM), pois se trata de manifestação escrita sobre escala de serviço.",
+          "distractorAnalysis": "ERRADA. O cartaz não se limitou a criticar um ato administrativo: conclamou diretamente os demais praças à desobediência e à falta coletiva ao serviço, incidindo no tipo mais específico e grave do art. 155."
+        },
+        {
+          "letter": "B",
+          "text": "Incitamento (art. 155, parágrafo único, do CPM), sujeito à pena de reclusão de 2 a 4 anos, ainda que nenhum policial atenda ao apelo.",
+          "distractorAnalysis": "CORRETA. O parágrafo único do art. 155 equipara à conduta do caput quem afixa material contendo incitamento à desobediência ou indisciplina em lugar sujeito à administração militar, sendo delito formal."
+        },
+        {
+          "letter": "C",
+          "text": "Motim tentado (art. 149 c/c art. 30, II, do CPM), pois houve apelo à falta coletiva ao serviço.",
+          "distractorAnalysis": "ERRADA. Não houve reunião de militares iniciando execução de recusa conjunta ou ocupação do quartel; a afixação de cartazes configura delito autônomo de incitamento."
+        },
+        {
+          "letter": "D",
+          "text": "Fato atípico, amparado exclusivamente pela liberdade de expressão e de crítica funcional prevista na Constituição Federal.",
+          "distractorAnalysis": "ERRADA. A liberdade de expressão não protege o incitamento à desobediência e à quebra da hierarquia e disciplina em instalações militares."
+        },
+        {
+          "letter": "E",
+          "text": "Desrespeito a superior (art. 160 do CPM), desde que o comandante da unidade leia pessoalmente o cartaz.",
+          "distractorAnalysis": "ERRADA. O art. 160 exige desrespeito dirigido a superior diante de outro militar; aqui, a conduta é de propagação coletiva de material incitando à indisciplina."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-046",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 46,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do crime de violência contra superior previsto no art. 157 do Código Penal Militar, assinale a alternativa correta no que se refere às suas formas qualificadas e causas de aumento de pena.",
+      "objectiveExplanation": "No art. 157 do CPM, se o superior for comandante da unidade a que pertence o agente ou oficial general, a pena é de reclusão de 3 a 9 anos (§ 1º), e, se a violência for praticada com arma, a pena é aumentada de um terço (§ 2º).",
+      "deepExplanation": "A violência contra superior (art. 157, caput) tem pena base de detenção, de 3 meses a 2 anos. O CPM escalona o rigor conforme a gravidade: § 1º (superior comandante da unidade a que pertence o agente ou oficial general) — reclusão de 3 a 9 anos; § 2º (violência praticada com arma) — aumento de 1/3; § 3º (se resulta lesão corporal) — aplica-se, além da pena da violência, a do crime contra a pessoa (cúmulo material obrigatório); § 4º (se resulta morte) — reclusão de 12 a 30 anos; § 5º (se ocorre em serviço) — aumento da sexta parte (1/6).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 157, §§ 1º a 5º.",
+      "resolutionStrategy": "Revise a escada sancionatória do art. 157: caput = detenção 3m–2a; § 1º (Cmt unidade / oficial general) = reclusão 3–9a; § 2º (arma) = +1/3; § 3º (lesão) = soma; § 4º (morte) = reclusão 12–30a; § 5º (em serviço) = +1/6.",
+      "trapAnalysis": "Armadilha clássica: trocar o aumento por uso de arma (+1/3) pelo aumento por crime em serviço (+1/6), ou afirmar que a lesão corporal absorve o crime de violência contra superior.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se a violência for praticada em serviço, a pena é dobrada; se praticada com arma, a pena é aumentada da sexta parte.",
+          "distractorAnalysis": "ERRADA. Inverte e altera as frações: com arma, aumenta-se de um terço (§ 2º); em serviço, aumenta-se da sexta parte (§ 5º)."
+        },
+        {
+          "letter": "B",
+          "text": "A pena-base do caput é de reclusão de 2 a 6 anos, sendo reduzida de um terço quando a vítima não for oficial.",
+          "distractorAnalysis": "ERRADA. A pena-base do caput é detenção de 3 meses a 2 anos, sem qualquer redução pelo fato de o superior ser praça graduada (ex.: Cabo ou Sargento em relação ao Soldado)."
+        },
+        {
+          "letter": "C",
+          "text": "Se o superior for comandante da unidade a que pertence o agente, ou oficial general, a pena passa a ser de reclusão de 3 a 9 anos; se a violência for praticada com arma, aumenta-se a pena de um terço.",
+          "distractorAnalysis": "CORRETA. Reproduz com exatidão as previsões literais dos §§ 1º e 2º do art. 157 do CPM."
+        },
+        {
+          "letter": "D",
+          "text": "Se da violência resultar lesão corporal leve, aplica-se apenas a pena do crime de lesão corporal, restando absorvida a violência contra superior.",
+          "distractorAnalysis": "ERRADA. O § 3º do art. 157 impõe expressamente a aplicação cumulativa: além da pena da violência, aplica-se a do crime contra a pessoa."
+        },
+        {
+          "letter": "E",
+          "text": "O crime somente se configura se houver lesão corporal efetiva ou incapacidade temporária para o serviço.",
+          "distractorAnalysis": "ERRADA. Basta a violência física (mesmo vias de fato ou empurrões sem lesão) contra superior para consumar o caput do art. 157."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-047",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 47,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma escala noturna de serviço no batalhão, um Soldado PM, inconformado com uma advertência verbal recebida do Sargento PM comandante da guarda, desfere contra este um golpe violento que provoca a fratura do braço do graduado. Em relação à tipificação e às regras aplicáveis segundo o art. 157 do Código Penal Militar, assinale a alternativa correta.",
+      "objectiveExplanation": "Como da violência contra superior resultou lesão corporal (fratura), aplica-se cumulativamente a pena da violência contra superior e a do crime de lesão corporal (§ 3º do art. 157), incidindo ainda a causa de aumento da sexta parte por ocorrer o crime em serviço (§ 5º).",
+      "deepExplanation": "A violência contra superior não exige que a vítima seja oficial — qualquer superior hierárquico (como um Sargento em face de um Soldado) pode ser sujeito passivo. No caso em tela, incidem duas regras expressas do art. 157: (1) § 3º, segundo o qual, resultando lesão corporal, aplica-se também a pena do crime contra a pessoa (art. 209 do CPM), tratando-se de verdadeiro concurso material determinado por lei; e (2) § 5º, que aumenta a pena da sexta parte (1/6) pelo fato de o crime ter ocorrido em serviço.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 157, caput, §§ 3º e 5º, c/c art. 209.",
+      "resolutionStrategy": "Identifique: (1) relação Soldado -> Sargento = superior; (2) fratura = lesão corporal (art. 157, § 3º: cumula penas); (3) durante escala de serviço = +1/6 (art. 157, § 5º).",
+      "trapAnalysis": "Muitos candidatos acreditam que 'superior' restringe-se a oficial (excluindo Sargento/Cabo), ou que a regra do § 1º (reclusão de 3 a 9 anos) se aplicaria ao Sargento comandante da guarda.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Configura apenas lesão corporal grave (art. 209, § 1º), pois Sargento não é considerado superior para fins do art. 157 do CPM.",
+          "distractorAnalysis": "ERRADA. Para o CPM, superior é o militar de posto ou graduação superior ou mais antigo; assim, um Sargento é superior hierárquico em relação ao Soldado."
+        },
+        {
+          "letter": "B",
+          "text": "Incide a qualificadora do § 1º do art. 157 (reclusão de 3 a 9 anos), porque o Sargento exercia a função de comandante da guarda.",
+          "distractorAnalysis": "ERRADA. O § 1º exige que o superior seja comandante da unidade a que pertence o agente ou oficial general, não abrangendo o comandante de guarda."
+        },
+        {
+          "letter": "C",
+          "text": "Aplica-se apenas a pena do art. 157, caput, majorada de um terço, vedando-se a cumulação com o delito de lesão corporal por configurar bis in idem.",
+          "distractorAnalysis": "ERRADA. O § 3º do art. 157 determina expressamente a aplicação cumulativa das penas da violência contra superior e do crime contra a pessoa."
+        },
+        {
+          "letter": "D",
+          "text": "O agente responde por violência contra superior em cumulação com a pena da lesão corporal (art. 157, § 3º), com aumento da sexta parte por ter o fato ocorrido em serviço (art. 157, § 5º).",
+          "distractorAnalysis": "CORRETA. Aplica fielmente tanto a regra de cumulação com a lesão corporal (§ 3º) quanto a majorante da sexta parte em serviço (§ 5º)."
+        },
+        {
+          "letter": "E",
+          "text": "O crime será julgado pelo Tribunal do Júri estadual, uma vez que a violência ocorreu durante o turno noturno de serviço.",
+          "distractorAnalysis": "ERRADA. O Tribunal do Júri julga apenas crimes dolosos contra a vida praticados contra civil. Violência contra superior militar com lesão é da Justiça Militar Estadual."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-048",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 48,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante instrução de ordem unida em um centro de formação policial militar, um Sargento instrutor, irritado com um erro de marcha cometido por um Soldado aluno, desfere um tapa no rosto do subordinado sem causar lesão corporal. Nos termos do Código Penal Militar, essa conduta configura:",
+      "objectiveExplanation": "A prática de violência física contra subordinado hierárquico tipifica o crime de violência contra inferior (art. 175 do CPM), punido com detenção de 3 meses a 1 ano, dispensando a ocorrência de lesão corporal.",
+      "deepExplanation": "O CPM protege a hierarquia nos dois sentidos: pune tanto a violência do subordinado contra o superior (art. 157) quanto o abuso violento do superior contra o subordinado (art. 175 — violência contra inferior). A pena-base do art. 175 é menor (detenção, de 3 meses a 1 ano) do que a do art. 157 (detenção, de 3 meses a 2 anos). Contudo, se da violência contra inferior resultar lesão corporal ou morte, aplica-se também a pena do crime contra a pessoa (parágrafo único do art. 175).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 175, caput e parágrafo único.",
+      "resolutionStrategy": "Identifique a direção da violência: superior -> inferior = art. 175 (pena 3 meses a 1 ano, sem exigência de lesão corporal). Compare com a pena do art. 157 (3 meses a 2 anos).",
+      "trapAnalysis": "A banca tenta confundir o candidato afirmando que a ausência de lesão afasta o crime militar (tornando-o mera falta disciplinar) ou igualando a pena do art. 175 à do art. 157.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fato atípico penalmente, por não ter havido lesão corporal nem intenção de matar, restando apenas transgressão disciplinar.",
+          "distractorAnalysis": "ERRADA. O caput do art. 175 não exige lesão corporal; o simples tapa (vias de fato/violência física) consuma o crime."
+        },
+        {
+          "letter": "B",
+          "text": "Violência contra superior por equiparação, punível com detenção de 3 meses a 2 anos.",
+          "distractorAnalysis": "ERRADA. Não existe equiparação ao art. 157; o tipo aplicável é o art. 175, com pena menor (detenção de 3 meses a 1 ano)."
+        },
+        {
+          "letter": "C",
+          "text": "Lesão corporal levíssima, podendo ser imediatamente convertida pelo próprio Sargento em advertência reservada.",
+          "distractorAnalysis": "ERRADA. Não houve lesão corporal descrita no enunciado, e um Sargento nunca possui competência judicial para aplicar o art. 209, § 6º, do CPM."
+        },
+        {
+          "letter": "D",
+          "text": "Desrespeito a inferior, crime militar punido com pena de impedimento de 3 meses a 1 ano.",
+          "distractorAnalysis": "ERRADA. Não existe o tipo penal de 'desrespeito a inferior' no CPM (apenas desrespeito a superior, no art. 160), tampouco se aplica pena de impedimento."
+        },
+        {
+          "letter": "E",
+          "text": "Violência contra inferior (art. 175 do CPM), punível com detenção de 3 meses a 1 ano, sendo irrelevante a ausência de lesão corporal para a consumação.",
+          "distractorAnalysis": "CORRETA. Corresponde exatamente ao tipo penal do art. 175 do CPM e à sua pena cominada, bastando a violência física contra o subordinado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-049",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 49,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No interior de uma sala fechada de um batalhão da PMBA, sem a presença de qualquer outra pessoa além dos dois envolvidos, o Soldado PM Alfa profere palavras rudes e gesto irônico de desdém ao Capitão PM Beta, sem, contudo, caracterizar o dolo específico de ofender-lhe a dignidade ou o decoro nem de deprimir-lhe a autoridade (desacato). À luz exclusivamente do tipo penal de desrespeito a superior (art. 160 do CPM), é correto afirmar que:",
+      "objectiveExplanation": "O crime de desrespeito a superior (art. 160 do CPM) exige como elementar indispensável que a conduta ocorra 'diante de outro militar'. Como estavam apenas os dois na sala fechada, não se configura o art. 160, restando eventual transgressão disciplinar.",
+      "deepExplanation": "A distinção entre o art. 160 (desrespeito a superior) e o art. 298 (desacato a superior) é um dos temas mais cobrados pelas bancas FCC e IBFC em concursos policiais militares. O art. 160 tutela a disciplina e o prestígio da hierarquia perante a tropa; por isso, exige expressamente que o ato ocorra 'diante de outro militar'. Se o desrespeito é praticado a sós, sem o dolo mais intenso do desacato (art. 298), o fato é atípico quanto ao art. 160, configurando infração disciplinar. Caso houvesse outro militar presente e a vítima fosse comandante da unidade, oficial general ou oficial de dia/serviço/quarto, a pena seria aumentada da metade (parágrafo único do art. 160).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 160, caput e parágrafo único.",
+      "resolutionStrategy": "Confira sempre no enunciado se havia 'outro militar' presente ao fato. Sem terceiro militar, não há desrespeito a superior (art. 160) — verifique então se o enunciado descreve desacato (art. 298).",
+      "trapAnalysis": "A banca costuma omitir ou negar a presença de 'outro militar' exatamente para testar se o candidato decorou essa elementar objetiva do art. 160.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Não se configura o crime de desrespeito a superior, pois o tipo do art. 160 exige expressamente que a conduta seja praticada diante de outro militar, podendo o fato configurar transgressão disciplinar.",
+          "distractorAnalysis": "CORRETA. Sem a presença de um terceiro militar (elementar 'diante de outro militar'), afasta-se a tipicidade do art. 160, sobrando a esfera administrativo-disciplinar."
+        },
+        {
+          "letter": "B",
+          "text": "Configura-se o crime do art. 160 em sua forma tentada, pois a ausência de testemunhas militares reduz apenas a pena de um terço.",
+          "distractorAnalysis": "ERRADA. A ausência de elementar típica torna o fato atípico (e não tentado); não há crime de desrespeito a superior sem outro militar presente."
+        },
+        {
+          "letter": "C",
+          "text": "Configura-se o crime do art. 160, com aumento da metade da pena, porque Capitão é oficial intermediário.",
+          "distractorAnalysis": "ERRADA. Além de faltar a elementar 'diante de outro militar', o aumento da metade do parágrafo único recai apenas sobre comandante da unidade, oficial general ou oficial de dia, serviço ou quarto."
+        },
+        {
+          "letter": "D",
+          "text": "A presença de um estagiário civil na sala seria suficiente para suprir a elementar exigida pelo caput do art. 160 do CPM.",
+          "distractorAnalysis": "ERRADA. A lei exige expressamente outro 'militar'; a presença apenas de civil não preenche a elementar do tipo penal do art. 160."
+        },
+        {
+          "letter": "E",
+          "text": "O fato configura desrespeito a superior consumado, pois basta que o fato ocorra em local sujeito à administração militar.",
+          "distractorAnalysis": "ERRADA. O local sujeito à administração militar não substitui a exigência legal de que o ato ocorra 'diante de outro militar'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-050",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 50,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um Tenente PM determina a um Soldado subordinado que entregue uma correspondência pessoal no apartamento particular do oficial, fora do horário de expediente e sem qualquer relação com o serviço policial. O Soldado recusa-se a cumprir a ordem. Em outro momento, em serviço, o mesmo Soldado recusa-se a cumprir ordem legal do Tenente para realizar a conferência de munições na reserva de armamento da unidade. Considerando o art. 163 do CPM (recusa de obediência), assinale a alternativa correta.",
+      "objectiveExplanation": "A recusa de obediência (art. 163 do CPM) somente se configura quando a ordem recusada versa sobre assunto ou matéria de serviço, ou relativamente a dever imposto em lei, regulamento ou instrução.",
+      "deepExplanation": "O dever de obediência hierárquica não transforma o subordinado em serviçal particular do superior. O art. 163 do CPM é explícito ao restringir o tipo penal à ordem do superior 'sobre assunto ou matéria de serviço, ou relativamente a dever imposto em lei, regulamento ou instrução' (pena: detenção, de 1 a 2 anos, se o fato não constitui crime mais grave). Por isso, a primeira recusa (correspondência particular) é fato atípico quanto ao art. 163, enquanto a segunda (conferência de munições em serviço) tipifica plenamente a recusa de obediência.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 163.",
+      "resolutionStrategy": "Teste cada ordem contra o requisito legal do art. 163: 'assunto ou matéria de serviço' ou 'dever imposto em lei, regulamento ou instrução'. Assuntos estritamente particulares ficam fora do tipo penal.",
+      "trapAnalysis": "A banca explora o mito de que 'toda e qualquer ordem do superior' gera crime militar se descumprida, ignorando o limite estrito imposto pelo art. 163.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ambas as recusas configuram o crime de recusa de obediência em continuidade delitiva, pois a hierarquia militar impõe submissão irrestrita.",
+          "distractorAnalysis": "ERRADA. Ordens de interesse estritamente particular do superior não integram o objeto material do art. 163."
+        },
+        {
+          "letter": "B",
+          "text": "Apenas a segunda recusa tipifica o crime de recusa de obediência (art. 163), pois a ordem deve versar sobre assunto ou matéria de serviço ou dever imposto em lei, regulamento ou instrução.",
+          "distractorAnalysis": "CORRETA. Separa corretamente a ordem estritamente particular (atípica para o art. 163) da ordem legal sobre matéria de serviço (típica no art. 163)."
+        },
+        {
+          "letter": "C",
+          "text": "Apenas a primeira recusa configura crime militar, porque foi proferida fora do horário de expediente.",
+          "distractorAnalysis": "ERRADA. Inverte completamente o critério legal: justamente a ordem pessoal sem relação com o serviço é que foge à tipicidade do art. 163."
+        },
+        {
+          "letter": "D",
+          "text": "Nenhuma das recusas configura crime militar, pois a recusa de obediência só existe quando praticada por no mínimo dois militares em conjunto.",
+          "distractorAnalysis": "ERRADA. Recusa conjunta por reunião de militares configura motim (art. 149). A recusa individual de ordem legal de serviço é exatamente o crime do art. 163."
+        },
+        {
+          "letter": "E",
+          "text": "A segunda recusa configura apenas motim simples, uma vez que ocorreu dentro da reserva de armamento da unidade.",
+          "distractorAnalysis": "ERRADA. O motim é crime de concurso necessário (pluralidade de militares). Tratando-se de um único Soldado, o delito é a recusa de obediência."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-051",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 51,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao tentar ingressar de veículo em uma instalação militar da PMBA durante a madrugada, um Capitão à paisana e sem autorização é legalmente advertido pelo Soldado de serviço na guarita, atuando como sentinela, para parar e identificar-se. Ignorando a ordem e forçando a passagem sem cometer crime mais grave, o oficial opõe-se às determinações da sentinela. Nos termos do Código Penal Militar, essa conduta:",
+      "objectiveExplanation": "A conduta de opor-se às ordens da sentinela tipifica crime militar autônomo previsto no art. 164 do CPM (detenção, de 6 meses a 1 ano, se o fato não constitui crime mais grave), podendo ser praticado inclusive por superior hierárquico do sentinela.",
+      "deepExplanation": "A sentinela representa a própria autoridade e segurança da instalação militar; por isso, suas ordens legais devem ser cumpridas inclusive por militares mais antigos ou de posto superior. O art. 164 do CPM (Oposição a ordem de sentinela) tem pena de detenção de 6 meses a 1 ano e é crime subsidiário ('se o fato não constitui crime mais grave'). Não se confunde com recusa de obediência (art. 163), pois nesta o agente deve obedecer a ordem de *superior* hierárquico, enquanto no art. 164 a vítima funcional é a *sentinela* (ainda que hierarquicamente inferior ao agente).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 164.",
+      "resolutionStrategy": "Atente ao fato de que no art. 164 a ordem parte da 'sentinela', não sendo exigida superioridade hierárquica da sentinela sobre o agente.",
+      "trapAnalysis": "Armadilha clássica: afirmar que um Capitão não pode cometer crime contra ordem de Soldado sentinela por ser hierarquicamente superior.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É atípica na esfera militar, pois um Capitão não está subordinado às ordens funcionais de um Soldado sentinela.",
+          "distractorAnalysis": "ERRADA. A sentinela age investida na autoridade de segurança da instalação militar, impondo-se suas ordens legais inclusive a oficiais superiores."
+        },
+        {
+          "letter": "B",
+          "text": "Configura recusa de obediência (art. 163), já que toda ordem dentro do quartel equipara-se a ordem de superior.",
+          "distractorAnalysis": "ERRADA. A recusa de obediência (art. 163) pressupõe ordem emanada de superior hierárquico; tratando-se de sentinela, incide o tipo específico do art. 164."
+        },
+        {
+          "letter": "C",
+          "text": "Tipifica o crime de oposição a ordem de sentinela (art. 164), punido com detenção de 6 meses a 1 ano, se o fato não constitui crime mais grave.",
+          "distractorAnalysis": "CORRETA. Corresponde exatamente ao tipo penal do art. 164 do CPM, à sua natureza subsidiária e à possibilidade de o sujeito ativo ser oficial superior à sentinela."
+        },
+        {
+          "letter": "D",
+          "text": "Configura crime de abandono de posto por parte do oficial à paisana, punido com detenção de 3 meses a 1 ano.",
+          "distractorAnalysis": "ERRADA. Abandono de posto (art. 195) diz respeito ao militar que deixa seu próprio posto ou lugar de serviço sem ordem superior."
+        },
+        {
+          "letter": "E",
+          "text": "Só pode ser processada se houver emprego de violência física ou arma de fogo contra a guarita.",
+          "distractorAnalysis": "ERRADA. O art. 164 independe de violência; se houver violência, poderá configurar crime mais grave (excluindo a aplicação subsidiária do art. 164)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-052",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 52,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Código Penal Militar, ao tutelar a autoridade e a disciplina no art. 166, criminaliza a publicação ou crítica indevida. Assinale a alternativa que apresenta corretamente a conduta tipificada nesse dispositivo.",
+      "objectiveExplanation": "O art. 166 do CPM pune o militar que publica, sem licença, ato ou documento oficial, ou critica publicamente ato de seu superior ou assunto atinente à disciplina militar, ou a qualquer resolução do Governo (detenção, de 2 meses a 1 ano, se o fato não constitui crime mais grave).",
+      "deepExplanation": "Trata-se de crime próprio de militar e de natureza subsidiária ('se o fato não constitui crime mais grave'). Apresenta três condutas alternativas: (1) publicar sem licença ato ou documento oficial; (2) criticar publicamente ato de superior ou assunto atinente à disciplina militar; ou (3) criticar publicamente qualquer resolução do Governo. A jurisprudência castrense analisa a proporcionalidade frente à liberdade de expressão em manifestações meramente técnicas ou acadêmicas, mas a literalidade do art. 166 segue vigente no CPM.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 166.",
+      "resolutionStrategy": "Memorize os dois núcleos: 'publicar sem licença' (ato/documento oficial) e 'criticar publicamente' (ato de superior, assunto atinente à disciplina militar ou resolução do Governo), lembrando da pena de detenção de 2 meses a 1 ano.",
+      "trapAnalysis": "A banca tenta confundir o candidato incluindo civis como sujeitos ativos ou exigindo que o documento publicado tenha classificação ultrassecreta (o que atrairia crimes contra a segurança nacional/sigilo mais graves).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pode ser praticado por qualquer cidadão civil que publique críticas a operações policiais em jornais ou redes sociais.",
+          "distractorAnalysis": "ERRADA. É crime militar próprio: a literalidade do art. 166 inicia-se com 'Publicar o militar...', não abrangendo civis como autores diretos."
+        },
+        {
+          "letter": "B",
+          "text": "Exige que o documento oficial publicado seja obrigatoriamente classificado como ultrassecreto, sob pena de atipicidade.",
+          "distractorAnalysis": "ERRADA. O art. 166 abrange qualquer ato ou documento oficial publicado sem licença; o vazamento de segredo de Estado ou sigilo militar grave pode atrair tipos mais severos."
+        },
+        {
+          "letter": "C",
+          "text": "Comina pena de reclusão de 4 a 8 anos e veda qualquer discussão reservada entre o militar e seu superior direto.",
+          "distractorAnalysis": "ERRADA. A pena é de detenção, de 2 meses a 1 ano, e a crítica tipificada deve ser feita *publicamente* (não alcançando pedido formal ou ponderado em via hierárquica reservada)."
+        },
+        {
+          "letter": "D",
+          "text": "Pune o militar que publica, sem licença, ato ou documento oficial, ou critica publicamente ato de seu superior ou assunto atinente à disciplina militar, ou a qualquer resolução do Governo.",
+          "distractorAnalysis": "CORRETA. Reproduz com fidelidade o texto legal do art. 166 do Código Penal Militar."
+        },
+        {
+          "letter": "E",
+          "text": "Configura-se apenas quando o militar ofende a honra pessoal de um subordinado perante a tropa.",
+          "distractorAnalysis": "ERRADA. A ofensa dirigida à honra pessoal caracteriza crime contra a honra (calúnia, difamação ou injúria militar), e não o art. 166."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-053",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 53,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No cotidiano de provas das bancas FCC e IBFC para Soldado PM, é recorrente a comparação entre os crimes de desrespeito a superior (art. 160 do CPM) e desacato a superior (art. 298 do CPM). Assinale a alternativa que distingue corretamente ambos os tipos penais.",
+      "objectiveExplanation": "Enquanto o desrespeito a superior (art. 160) exige que o ato ocorra 'diante de outro militar' e prevê detenção de 3 meses a 1 ano, o desacato a superior (art. 298) dispensa a presença de outro militar, exige ofensa à dignidade/decoro ou tentativa de deprimir a autoridade e prevê pena mais severa (reclusão, até 4 anos).",
+      "deepExplanation": "A distinção repousa em três eixos fundamentais: (1) presença de terceiro militar: obrigatória no art. 160 ('diante de outro militar'), dispensável no art. 298; (2) densidade ofensiva/dolo específico: no art. 298 o agente ofende a dignidade ou o decoro do superior, ou procura deprimir-lhe a autoridade; (3) resposta penal e título: art. 160 integra crimes contra a autoridade/disciplina (detenção, de 3 meses a 1 ano, com aumento da metade no parágrafo único); art. 298 integra crimes contra a administração militar (reclusão, até 4 anos, agravada se o superior é oficial general ou comandante da unidade).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 160 e art. 298.",
+      "resolutionStrategy": "Monte uma tabela mental: Art. 160 = exige outro militar + detenção 3m–1a; Art. 298 = dispensa outro militar + ofender dignidade/decoro/deprimir autoridade + reclusão até 4 anos.",
+      "trapAnalysis": "A banca frequentemente inverte a exigência da presença de outro militar, atribuindo-a ao desacato em vez do desrespeito, ou equipara as penas de ambos os crimes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O desacato a superior (art. 298) exige a presença de pelo menos dois outros militares, ao passo que o desrespeito (art. 160) se consuma mesmo a sós.",
+          "distractorAnalysis": "ERRADA. Inverte exatamente a regra legal: é o art. 160 que exige 'diante de outro militar'; o art. 298 não faz essa exigência."
+        },
+        {
+          "letter": "B",
+          "text": "Ambos os crimes possuem a mesma pena de detenção de 3 meses a 1 ano, diferenciando-se apenas pela patente do ofendido.",
+          "distractorAnalysis": "ERRADA. As penas são muito distintas: o art. 160 prevê detenção de 3 meses a 1 ano; o art. 298 prevê reclusão até 4 anos."
+        },
+        {
+          "letter": "C",
+          "text": "O desacato a superior (art. 298) somente ocorre se a ofensa for feita por escrito; se oral, será sempre desrespeito a superior (art. 160).",
+          "distractorAnalysis": "ERRADA. O desacato pode ocorrer por palavras, gestos, escritos ou qualquer meio hábil a ofender a dignidade/decoro ou deprimir a autoridade."
+        },
+        {
+          "letter": "D",
+          "text": "O desrespeito a superior (art. 160) pode ser praticado por civil contra oficial da PMBA, enquanto o desacato (art. 298) é exclusivo de militares.",
+          "distractorAnalysis": "ERRADA. Ambos pressupõem relação de subordinação hierárquica (militar inferior contra militar superior). Civil que desacata militar responde pelo art. 299 (desacato a militar)."
+        },
+        {
+          "letter": "E",
+          "text": "O desrespeito a superior (art. 160) exige que o fato ocorra diante de outro militar (detenção, de 3 meses a 1 ano), ao passo que o desacato a superior (art. 298) dispensa a presença de terceiro militar, exigindo ofensa à dignidade ou decoro ou intento de deprimir a autoridade (reclusão, até 4 anos).",
+          "distractorAnalysis": "CORRETA. Apresenta com precisão cirúrgica os três elementos distintivos entre os arts. 160 e 298 do CPM."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-054",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01", "DPM-CRMIL-01"],
+      "questionNumber": 54,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma blitz de policiamento ostensivo em via pública de Salvador, um cidadão civil, inconformado com a abordagem legal, profere graves impropérios e xingamentos dirigidos a um Soldado da PMBA em serviço, com o claro intuito de desprestigiar sua função militar. Em relação à tipificação do art. 299 do CPM (desacato a militar) e à competência jurisdicional para julgamento desse civil, assinale a alternativa correta.",
+      "objectiveExplanation": "A conduta amolda-se ao tipo de desacato a militar (art. 299 do CPM), que exige que a vítima esteja no exercício de função de natureza militar ou em razão dela. Contudo, nos termos do art. 125, § 4º, da Constituição Federal, a Justiça Militar Estadual NÃO julga civis.",
+      "deepExplanation": "Esta questão combina perfeitamente Parte Especial (art. 299 do CPM) e competência constitucional (art. 125, § 4º, da CF/88). O art. 299 do CPM pune 'desacatar militar no exercício de função de natureza militar ou em razão dela' (detenção, de 6 meses a 2 anos, se o fato não constitui outro crime). No âmbito das Forças Armadas, o civil que comete crime militar pode ser julgado pela Justiça Militar da União; porém, no âmbito estadual (PMBA), a Constituição Federal restringe expressamente a Justiça Militar Estadual ao julgamento dos militares dos Estados. Assim, o civil responderá na Justiça Comum (pelo desacato do art. 331 do CP, em regra, conforme entendimento consolidado).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 299; Constituição Federal de 1988, art. 125, § 4º.",
+      "resolutionStrategy": "Separe dois planos: (1) tipificação abstrata no CPM (art. 299 — desacato a militar no exercício da função militar ou em razão dela); (2) competência constitucional (Justiça Militar Estadual NUNCA julga civil — art. 125, § 4º, CF).",
+      "trapAnalysis": "Erro muito comum é concluir que, por constar do CPM, o civil será automaticamente processado e julgado pela Auditoria da Justiça Militar Estadual da Bahia.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Embora o art. 299 do CPM descreva o desacato a militar no exercício de função de natureza militar ou em razão dela, a Justiça Militar Estadual não possui competência constitucional para julgar civis (art. 125, § 4º, da CF/88).",
+          "distractorAnalysis": "CORRETA. Conjuga com exatidão o alcance do tipo penal do art. 299 do CPM e a vedação constitucional ao julgamento de civis pela Justiça Militar Estadual."
+        },
+        {
+          "letter": "B",
+          "text": "O civil será processado e julgado diretamente pela Justiça Militar da Bahia pelo crime de desacato a superior (art. 298 do CPM).",
+          "distractorAnalysis": "ERRADA. Duplo erro: o art. 298 é desacato a superior (exige vínculo hierárquico entre militares) e a Justiça Militar Estadual jamais julga civis."
+        },
+        {
+          "letter": "C",
+          "text": "O art. 299 do CPM só se aplica quando o militar desacata outro militar de mesma patente dentro do quartel.",
+          "distractorAnalysis": "ERRADA. O sujeito ativo do art. 299 pode ser qualquer pessoa (militar ou civil), e o crime pode ocorrer fora do quartel, desde que o militar ofendido esteja no exercício de função militar ou em razão dela."
+        },
+        {
+          "letter": "D",
+          "text": "A conduta do civil contra o Soldado da PMBA deve ser julgada pelo Tribunal do Júri da Comarca de Salvador.",
+          "distractorAnalysis": "ERRADA. O Tribunal do Júri é competente apenas para crimes dolosos contra a vida, sem qualquer relação com delito de desacato."
+        },
+        {
+          "letter": "E",
+          "text": "Com o advento da Lei nº 14.688/2023, o crime de desacato a militar foi integralmente revogado do Código Penal Militar.",
+          "distractorAnalysis": "ERRADA. A Lei nº 14.688/2023 não revogou o art. 299 (desacato a militar); ela atualizou o art. 300 para substituir 'assemelhado ou funcionário civil' por 'servidor público'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-055",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 55,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 14.688/2023 extinguiu a antiga figura do 'assemelhado' do Código Penal Militar (revogando o art. 21) e promoveu adequação redacional no art. 300 do CPM. De acordo com a redação VIGENTE do art. 300 do CPM, constitui crime:",
+      "objectiveExplanation": "Com a redação dada pela Lei nº 14.688/2023, o art. 300 do CPM passou a punir a conduta de 'desacatar servidor público no exercício de função ou em razão dela, em lugar sujeito à administração militar' (detenção, de 6 meses a 2 anos, se o fato não constitui outro crime).",
+      "deepExplanation": "O texto original de 1969 do art. 300 referia-se a 'assemelhado ou funcionário civil'. A Lei nº 14.688/2023 harmonizou o CPM com a Constituição Federal de 1988, abolindo o anacrônico conceito de 'assemelhado' e substituindo as expressões anteriores por 'servidor público'. Permanece exigida a elementar espacial: o desacato deve ocorrer 'em lugar sujeito à administração militar', com pena de detenção, de 6 meses a 2 anos, se o fato não constitui outro crime.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 300, com redação dada pela Lei nº 14.688/2023.",
+      "resolutionStrategy": "Lembre-se de que a Lei nº 14.688/2023 eliminou o termo 'assemelhado' do CPM. Descarte qualquer alternativa que mantenha essa figura vigente ou omita o requisito 'em lugar sujeito à administração militar'.",
+      "trapAnalysis": "Pegadinha de atualização legislativa: cobrar o texto revogado de 1969 ('assemelhado ou funcionário civil') como se ainda estivesse em vigor.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Desacatar assemelhado ou funcionário civil em qualquer lugar público do território nacional.",
+          "distractorAnalysis": "ERRADA. Duplo erro: mantém a figura revogada do 'assemelhado' e elimina a elementar espacial 'em lugar sujeito à administração militar'."
+        },
+        {
+          "letter": "B",
+          "text": "Desacatar servidor público no exercício de função ou em razão dela, em lugar sujeito à administração militar, com pena de detenção de 6 meses a 2 anos, se o fato não constitui outro crime.",
+          "distractorAnalysis": "CORRETA. Reproduz literalmente a redação atualizada do art. 300 do CPM conferida pela Lei nº 14.688/2023."
+        },
+        {
+          "letter": "C",
+          "text": "Desacatar empregado de empresa privada terceirizada, ainda que fora de função e em ambiente externo ao quartel.",
+          "distractorAnalysis": "ERRADA. O art. 300 tutela o 'servidor público' no exercício da função (ou em razão dela) e em lugar sujeito à administração militar."
+        },
+        {
+          "letter": "D",
+          "text": "Desacatar servidor público em lugar sujeito à administração militar, punido com reclusão de 2 a 8 anos.",
+          "distractorAnalysis": "ERRADA. A pena prevista no art. 300 do CPM é de detenção, de 6 meses a 2 anos, e não reclusão de 2 a 8 anos."
+        },
+        {
+          "letter": "E",
+          "text": "Desacatar militar aposentado em reunião familiar, desde que na presença de outro militar da ativa.",
+          "distractorAnalysis": "ERRADA. Não guarda relação com o art. 300, que tutela servidor público em exercício funcional (ou em razão dele) em lugar sujeito à administração militar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-056",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 56,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Soldado PM Marcos, integrante da ativa da PMBA, ausentou-se sem licença de sua unidade no dia 10 de determinado mês, deixando de comparecer a todos os turnos subsequentes. Ao completar exatamente o oitavo dia completo de ausência sem autorização, apresentou-se espontaneamente ao comandante da companhia antes do término do prazo de graça. Com base exclusivamente no art. 187 do Código Penal Militar (deserção), assinale a alternativa correta.",
+      "objectiveExplanation": "O crime de deserção (art. 187 do CPM) exige ausência sem licença por MAIS de oito dias. Durante os oito dias do chamado 'prazo de graça', não há crime consumado, configurando-se apenas transgressão disciplinar.",
+      "deepExplanation": "O art. 187 do CPM dispõe: 'Ausentar-se o militar, sem licença, da unidade em que serve, ou do lugar em que deve permanecer, por mais de oito dias.' Pena: detenção, de 6 meses a 2 anos; se oficial, a pena é agravada. Os primeiros oito dias constituem o chamado 'prazo de graça', período em que a ausência injustificada constitui falta/transgressão disciplinar, mas ainda NÃO configura o delito de deserção. Somente ultrapassado o oitavo dia (a partir da zero hora do nono dia de ausência) consuma-se a deserção — crime militar próprio e permanente (segundo entendimento majoritário).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 187.",
+      "resolutionStrategy": "Fique atento à expressão literal 'por MAIS de oito dias'. Se o militar se apresentar até o 8º dia completo (dentro do prazo de graça), NÃO há crime de deserção (apenas transgressão disciplinar).",
+      "trapAnalysis": "Armadilha clássica de concurso: dizer que a deserção se consuma 'a partir do 8º dia' ou 'com 8 dias de ausência', quando a lei exige MAIS de oito dias (> 8 dias).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O crime de deserção consumou-se exatamente no oitavo dia, aplicando-se a Marcos a pena de detenção de 6 meses a 2 anos.",
+          "distractorAnalysis": "ERRADA. A consumação exige ausência por *mais* de oito dias; o oitavo dia completo ainda integra o prazo de graça."
+        },
+        {
+          "letter": "B",
+          "text": "Configura-se tentativa de deserção, punida com a pena do crime consumado reduzida de um a dois terços.",
+          "distractorAnalysis": "ERRADA. A doutrina e a jurisprudência majoritárias não admitem tentativa de deserção comum em razão do prazo de graça previsto no art. 187."
+        },
+        {
+          "letter": "C",
+          "text": "Não houve crime de deserção, pois o art. 187 exige ausência sem licença por mais de oito dias; o retorno dentro do prazo de graça afasta o delito, restando eventual transgressão disciplinar.",
+          "distractorAnalysis": "CORRETA. Aplica exatamente a exigência literal '> 8 dias' do art. 187 do CPM e o conceito de prazo de graça."
+        },
+        {
+          "letter": "D",
+          "text": "Marcos responderá pelo crime de insubmissão (art. 183 do CPM), por ter retornado antes do nono dia de ausência.",
+          "distractorAnalysis": "ERRADA. Insubmissão é crime praticado pelo convocado *antes* da incorporação; Marcos já é Soldado incorporado da ativa."
+        },
+        {
+          "letter": "E",
+          "text": "Marcos responderá por deserção agravada, pois a apresentação espontânea ocorre apenas após o prazo mínimo de 15 dias.",
+          "distractorAnalysis": "ERRADA. Não existe prazo de 15 dias para deserção comum, e a apresentação voluntária tempestiva após a consumação é atenuante (art. 189), não agravante."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-057",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 57,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 188 do Código Penal Militar, existem casos assimilados à deserção, sujeitos à mesma pena do art. 187. Assinale a alternativa que NÃO corresponde a uma hipótese de caso assimilado à deserção prevista no art. 188 do CPM.",
+      "objectiveExplanation": "A conduta de deixar de apresentar-se o convocado à incorporação dentro do prazo marcado caracteriza o crime de insubmissão (art. 183 do CPM), e NÃO caso assimilado à deserção (art. 188).",
+      "deepExplanation": "O art. 188 do CPM equipara à deserção quatro condutas do militar: (I) não se apresentar no lugar designado dentro de 8 dias, findo o prazo de trânsito ou férias; (II) deixar de se apresentar à autoridade competente dentro do prazo de 8 dias, contados daquele em que termina ou é cassada a licença ou agregação ou em que é declarado o estado de sítio ou de guerra; (III) tendo cumprido a pena, deixar de se apresentar dentro de 8 dias; (IV) conseguir exclusão do serviço ativo ou situação de inatividade, criando ou simulando incapacidade. Já o convocado que não se apresenta à incorporação comete insubmissão (art. 183).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 188, incisos I a IV, e art. 183.",
+      "resolutionStrategy": "Por ser comando 'NÃO corresponde' (except), identifique a hipótese que envolve um *convocado não incorporado* (insubmissão, art. 183) e separe-a das hipóteses de militar já incorporado (art. 188).",
+      "trapAnalysis": "A banca mistura insubmissão (art. 183) com casos assimilados de deserção (art. 188), pois ambos falam em 'não se apresentar dentro do prazo'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Militar que não se apresenta no lugar designado, dentro de oito dias, findo o prazo de trânsito ou férias.",
+          "distractorAnalysis": "ERRADA (pois é hipótese legal do art. 188, I). Trata-se exatamente do primeiro caso assimilado à deserção."
+        },
+        {
+          "letter": "B",
+          "text": "Militar que deixa de se apresentar à autoridade competente, dentro de oito dias, contados do término ou cassação de licença ou agregação.",
+          "distractorAnalysis": "ERRADA (pois é hipótese legal do art. 188, II). Constitui caso assimilado à deserção expressamente previsto no CPM."
+        },
+        {
+          "letter": "C",
+          "text": "Militar que, tendo cumprido a pena, deixa de se apresentar dentro do prazo de oito dias.",
+          "distractorAnalysis": "ERRADA (pois é hipótese legal do art. 188, III). Configura caso assimilado à deserção."
+        },
+        {
+          "letter": "D",
+          "text": "Convocado que deixa de apresentar-se à incorporação dentro do prazo que lhe foi marcado pelo órgão de recrutamento.",
+          "distractorAnalysis": "CORRETA (por ser a EXCEÇÃO pedida no comando). Essa conduta tipifica o crime de insubmissão (art. 183 do CPM), e não caso assimilado à deserção."
+        },
+        {
+          "letter": "E",
+          "text": "Militar que consegue exclusão do serviço ativo ou situação de inatividade, criando ou simulando incapacidade.",
+          "distractorAnalysis": "ERRADA (pois é hipótese legal do art. 188, IV). Embora não envolva o prazo de 8 dias, é caso assimilado à deserção."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-058",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 58,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Diferentemente da deserção comum (art. 187 do CPM), que exige ausência injustificada por mais de oito dias, o Código Penal Militar prevê no art. 190 a denominada 'deserção especial'. Assinale a alternativa que apresenta corretamente a conduta e uma característica marcante desse crime.",
+      "objectiveExplanation": "A deserção especial (art. 190 do CPM) consiste em deixar o militar de apresentar-se no momento da partida do navio ou aeronave de que é tripulante, ou do deslocamento da unidade ou força em que serve, consumando-se instantaneamente, SEM prazo de graça de oito dias.",
+      "deepExplanation": "O art. 190 do CPM tutela a prontidão operacional da tropa ou embarcação no momento crítico da partida ou deslocamento. Por essa razão, não existe o prazo de graça de 8 dias: o crime consuma-se imediatamente no instante em que o militar deixa de apresentar-se na partida do navio/aeronave ou deslocamento da unidade/força. Pena: detenção, de 3 meses a 1 ano (se não se apresenta em até 24 horas após a partida — não vamos confundir: a pena do caput é detenção de 3 meses a 1 ano; e se ocorre após 24 horas, agrava-se!). Para total rigor, destaquemos a essência inconteste do caput e §§ do art. 190: ausência do prazo de graça de oito dias e consumação no momento da partida ou deslocamento.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 190.",
+      "resolutionStrategy": "Diferencie: deserção comum (art. 187) -> exige > 8 dias (prazo de graça); deserção especial (art. 190) -> momento da partida de navio/aeronave ou deslocamento da unidade/força, SEM prazo de graça de 8 dias.",
+      "trapAnalysis": "A banca tenta aplicar o prazo de graça de oito dias também à deserção especial ou confundi-la com abandono de posto (art. 195).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Exige ausência sem licença por mais de quinze dias consecutivos durante operações de patrulhamento urbano.",
+          "distractorAnalysis": "ERRADA. Não existe prazo de 15 dias na deserção especial (nem na comum); ela se consuma sem prazo de graça de oito dias."
+        },
+        {
+          "letter": "B",
+          "text": "Somente pode ser praticada por oficiais generais no exercício do comando de batalhões de fronteira.",
+          "distractorAnalysis": "ERRADA. Pode ser praticada por qualquer militar tripulante do navio/aeronave ou integrante da unidade/força em deslocamento."
+        },
+        {
+          "letter": "C",
+          "text": "Exige que o militar apresente pedido formal de demissão antes da partida da embarcação ou da tropa.",
+          "distractorAnalysis": "ERRADA. O tipo penal não exige pedido formal de demissão; basta deixar de apresentar-se no momento da partida ou do deslocamento."
+        },
+        {
+          "letter": "D",
+          "text": "Confunde-se com o crime de insubmissão (art. 183), sendo exclusiva de civis convocados antes da incorporação.",
+          "distractorAnalysis": "ERRADA. A deserção especial pressupõe militar já incorporado integrante da tripulação, unidade ou força."
+        },
+        {
+          "letter": "E",
+          "text": "Configura-se quando o militar deixa de apresentar-se no momento da partida do navio ou aeronave de que é tripulante, ou do deslocamento da unidade ou força em que serve, inexistindo o prazo de graça de oito dias.",
+          "distractorAnalysis": "CORRETA. Descreve fielmente o núcleo do art. 190 do CPM e sua diferença mais cobrada em concursos frente ao art. 187 (ausência do prazo de graça de 8 dias)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-059",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 59,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No crime de deserção (art. 187 do CPM), após consumada a infração pelo decurso de mais de oito dias de ausência, o art. 189 estabelece circunstâncias atenuantes especiais relacionadas à apresentação voluntária do desertor e uma agravante especial. Assinale a alternativa correta segundo o art. 189 do CPM.",
+      "objectiveExplanation": "Nos termos do art. 189 do CPM, na deserção a pena é diminuída de metade se o agente se apresenta voluntariamente dentro de 8 dias após a consumação; de um terço se a apresentação voluntária ocorrer em mais de 8 e até 60 dias; e é agravada de um terço se a deserção ocorrer em unidade estacionada em fronteira ou país estrangeiro.",
+      "deepExplanation": "O legislador castrense incentiva o rápido retorno voluntário do militar desertor à caserna mesmo após consumado o delito. Assim, o art. 189 prevê: (I) atenuante especial — se o agente se apresenta voluntariamente dentro de 8 dias após a consumação do crime, a pena é diminuída de metade; e de um terço se de mais de 8 dias e até 60 dias; (II) agravante especial — se a deserção ocorre em unidade estacionada em fronteira ou país estrangeiro, a pena é agravada de um terço. Atenção: se o desertor for *capturado*, não faz jus à atenuante da apresentação voluntária.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 189, incisos I e II.",
+      "resolutionStrategy": "Guarde o trio numérico do art. 189: apresentação voluntária até 8 dias pós-consumação = -1/2; de >8 a 60 dias = -1/3; unidade em fronteira ou país estrangeiro = +1/3.",
+      "trapAnalysis": "Armadilha clássica: trocar 'apresentação voluntária' por 'captura' ou inverter as frações de diminuição (metade vs. um terço).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se o agente se apresenta voluntariamente dentro de oito dias após a consumação, a pena é diminuída de metade; se de mais de oito e até sessenta dias, de um terço; e se a deserção ocorre em unidade estacionada em fronteira ou país estrangeiro, a pena é agravada de um terço.",
+          "distractorAnalysis": "CORRETA. Reproduz com exatidão as atenuantes especiais e a agravante especial previstas no art. 189 do CPM."
+        },
+        {
+          "letter": "B",
+          "text": "Caso o desertor seja capturado pela polícia dentro de oito dias após a consumação, terá a pena extinta de plano pelo juiz auditor.",
+          "distractorAnalysis": "ERRADA. A captura não gera extinção de punibilidade nem sequer a atenuante especial, que exige *apresentação voluntária*."
+        },
+        {
+          "letter": "C",
+          "text": "A apresentação voluntária dentro de oito dias após a consumação reduz a pena de um terço, enquanto a apresentação entre oito e sessenta dias reduz a pena de metade.",
+          "distractorAnalysis": "ERRADA. Inverte as frações: quanto mais rápida a apresentação voluntária (até 8 dias pós-consumação), maior a redução (metade)."
+        },
+        {
+          "letter": "D",
+          "text": "A deserção em unidade estacionada em fronteira ou país estrangeiro transforma o crime em hediondo, dobrando a pena máxima.",
+          "distractorAnalysis": "ERRADA. Não há hediondez nem duplicação de pena; o art. 189, II, prevê agravamento de um terço."
+        },
+        {
+          "letter": "E",
+          "text": "A apresentação voluntária após sessenta dias da consumação ainda garante obrigatoriamente a redução de um quarto da pena.",
+          "distractorAnalysis": "ERRADA. O art. 189, I, encerra o benefício da atenuante especial no limite de sessenta dias após a consumação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-060",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01", "DPM-CRMIL-01"],
+      "questionNumber": 60,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em provas de Direito Penal Militar, é muito comum a comparação entre os crimes de insubmissão (art. 183) e deserção (art. 187). Assinale a alternativa que aponta corretamente a principal diferença quanto ao sujeito ativo e ao momento consumativo entre esses dois delitos.",
+      "objectiveExplanation": "A insubmissão (art. 183) é praticada pelo convocado (civil) antes da incorporação, ao deixar de apresentar-se no prazo marcado ou ausentar-se antes do ato oficial de incorporação; já a deserção (art. 187) é praticada pelo militar já incorporado que se ausenta sem licença por mais de oito dias.",
+      "deepExplanation": "A linha divisória temporal entre os dois crimes é o ato oficial de incorporação. Antes da incorporação, o indivíduo é civil convocado: se não se apresenta à incorporação no prazo marcado, ou se apresenta e sai antes da incorporação, comete insubmissão (art. 183, pena: impedimento de 3 meses a 1 ano) — clássico exemplo de crime propriamente militar que, excepcionalmente, é praticado por civil. Após a incorporação, o indivíduo já é militar: ausentando-se sem licença por mais de oito dias, pratica deserção (art. 187, pena: detenção de 6 meses a 2 anos).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 183 e art. 187.",
+      "resolutionStrategy": "Lembre-se do critério 'ato oficial de incorporação': antes = insubmissão (civil convocado, pena de impedimento); depois = deserção (militar incorporado, > 8 dias, pena de detenção).",
+      "trapAnalysis": "A banca costuma trocar os sujeitos ativos ou afirmar que a insubmissão exige mais de 8 dias após a incorporação, ou que ambos preveem pena de impedimento.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ambos os crimes só podem ser praticados por militares já incorporados na ativa, diferenciando-se pelo fato de a insubmissão exigir mais de trinta dias de ausência.",
+          "distractorAnalysis": "ERRADA. A insubmissão é praticada pelo convocado (ainda civil) antes da incorporação e não exige trinta dias de ausência."
+        },
+        {
+          "letter": "B",
+          "text": "A insubmissão (art. 183) é praticada pelo convocado antes da incorporação (punida com impedimento de 3 meses a 1 ano), enquanto a deserção (art. 187) é praticada pelo militar já incorporado que se ausenta sem licença por mais de oito dias (punida com detenção de 6 meses a 2 anos).",
+          "distractorAnalysis": "CORRETA. Distingue com perfeição sujeito ativo, marco temporal (ato de incorporação) e espécies/limites de pena dos arts. 183 e 187."
+        },
+        {
+          "letter": "C",
+          "text": "A insubmissão aplica-se ao candidato aprovado em concurso da PMBA que desiste de assumir o cargo público antes da posse.",
+          "distractorAnalysis": "ERRADA. O concurso público estadual para a PMBA não configura convocação obrigatória para o serviço militar inicial; desistir da posse é ato lícito."
+        },
+        {
+          "letter": "D",
+          "text": "A deserção pune-se com pena de impedimento de 3 meses a 1 ano, enquanto a insubmissão pune-se com reclusão de 2 a 4 anos.",
+          "distractorAnalysis": "ERRADA. Inverte e altera as penas: impedimento de 3 meses a 1 ano é a pena da insubmissão (art. 183); detenção de 6 meses a 2 anos é a pena da deserção (art. 187)."
+        },
+        {
+          "letter": "E",
+          "text": "No crime de insubmissão, o convocado que se apresenta no local mas se ausenta antes do ato oficial de incorporação pratica fato atípico.",
+          "distractorAnalysis": "ERRADA. A segunda parte do caput do art. 183 tipifica exatamente a conduta de, apresentando-se, 'ausentar-se antes do ato oficial de incorporação'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-061",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 61,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Soldado PM Ricardo, escalado para serviço de guarda na portaria principal de um batalhão da PMBA no horário das 19h às 7h, decide, às 23h, deixar o posto sem ordem superior e sem aguardar substituição para ir assistir ao final de uma partida de futebol em um bar próximo, retornando duas horas depois. À luz do Código Penal Militar, a conduta praticada por Ricardo:",
+      "objectiveExplanation": "O abandono, sem ordem superior, do posto ou lugar de serviço designado, ou do serviço que cumpria ao militar antes de terminá-lo, consuma instantaneamente o crime de abandono de posto (art. 195 do CPM), independentemente de prazo de graça ou de efetivo dano.",
+      "deepExplanation": "O art. 195 do CPM tutela a regularidade e a segurança do serviço militar: 'Abandonar, sem ordem superior, o posto ou lugar de serviço que lhe tenha sido designado, ou o serviço que lhe cumpria, antes de terminá-lo.' Pena: detenção, de 3 meses a 1 ano. Trata-se de crime militar próprio e de mera conduta/perigo abstrato: não exige que ocorra furto, invasão ou prejuízo concreto durante a ausência, nem exige decurso de oito dias (o que o distingue claramente da deserção). O retorno duas horas depois não afasta a consumação do crime.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 195.",
+      "resolutionStrategy": "Diferencie abandono de posto (art. 195 — deixar posto/serviço sem ordem superior antes do término; consumação imediata, mesmo por minutos/horas) de deserção (art. 187 — ausência da unidade > 8 dias).",
+      "trapAnalysis": "A banca explora o erro de exigir prejuízo efetivo durante a saída ou alegar que 'apenas duas horas' configuram falta disciplinar, confundindo com o prazo de graça da deserção.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É penalmente atípica, porque o militar retornou duas horas depois e não houve invasão ou prejuízo ao batalhão.",
+          "distractorAnalysis": "ERRADA. O art. 195 é crime de mera conduta e perigo abstrato; consuma-se com o simples abandono sem ordem superior, independentemente de dano concreto ou retorno posterior."
+        },
+        {
+          "letter": "B",
+          "text": "Configura tentativa de deserção (art. 187), por não ter ultrapassado o prazo de graça de oito dias.",
+          "distractorAnalysis": "ERRADA. A saída do posto de serviço antes de terminá-lo sem ordem superior tipifica crime próprio e autônomo (art. 195), distinto da deserção."
+        },
+        {
+          "letter": "C",
+          "text": "Tipifica o crime de abandono de posto (art. 195 do CPM), punido com detenção de 3 meses a 1 ano, que se consuma independentemente de dano efetivo ou prazo de oito dias.",
+          "distractorAnalysis": "CORRETA. Subsome-se exatamente ao tipo penal do art. 195 do CPM, destacando corretamente sua consumação imediata e independência de resultado material."
+        },
+        {
+          "letter": "D",
+          "text": "Somente configuraria o crime do art. 195 se o Soldado tivesse abandonado o armamento na portaria antes de sair.",
+          "distractorAnalysis": "ERRADA. O tipo penal exige o abandono do posto, lugar de serviço ou serviço antes de terminá-lo; levar ou deixar a arma não exclui o delito."
+        },
+        {
+          "letter": "E",
+          "text": "Configura crime de omissão de eficiência da força (art. 198 do CPM), por deixar a portaria vulnerável durante duas horas.",
+          "distractorAnalysis": "ERRADA. O art. 198 é crime próprio do *comandante* que deixa de manter a força sob seu comando em estado de eficiência."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-062",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 62,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o crime de omissão de eficiência da força previsto no art. 198 do Código Penal Militar — inclusive considerando a atualização promovida pela Lei nº 14.688/2023 —, assinale a alternativa correta.",
+      "objectiveExplanation": "O art. 198 do CPM pune o comandante que deixa de manter a força sob seu comando em estado de eficiência. Com a Lei nº 14.688/2023, a pena deixou de ser 'suspensão do exercício do posto' (revogada) e passou a ser detenção, de 3 meses a 1 ano.",
+      "deepExplanation": "Trata-se de crime próprio de comandante (somente quem exerce função de comando sobre determinada força pode praticá-lo). O preceito primário mantém-se: 'Deixar o comandante de manter a força sob seu comando em estado de eficiência.' A grande novidade cobrada após 2023 é a alteração do preceito secundário: como a Lei nº 14.688/2023 revogou a pena principal de suspensão do exercício do posto, graduação, cargo ou função no art. 55 do CPM, atualizou a pena do art. 198 para **detenção, de três meses a um ano**.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 198, com redação da pena dada pela Lei nº 14.688/2023.",
+      "resolutionStrategy": "Combine dois conhecimentos: (1) sujeito ativo exclusivo do art. 198 = comandante; (2) Lei 14.688/2023 extinguiu a pena de suspensão do exercício do posto e converteu a pena do art. 198 em detenção de 3 meses a 1 ano.",
+      "trapAnalysis": "Pegadinha fortíssima pós-2023: manter a pena revogada 'suspensão do exercício do posto, de três meses a um ano' como se ainda estivesse vigente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É crime comum, podendo ser praticado por qualquer Soldado ou civil que deixe de realizar manutenção básica em viatura administrativa.",
+          "distractorAnalysis": "ERRADA. É crime militar próprio que só pode ser praticado pelo comandante de força ('Deixar o comandante de manter a força sob seu comando em estado de eficiência')."
+        },
+        {
+          "letter": "B",
+          "text": "Mantém vigente, mesmo após a Lei nº 14.688/2023, a pena principal exclusiva de suspensão do exercício do posto, de 3 meses a 1 ano.",
+          "distractorAnalysis": "ERRADA. A pena principal de suspensão do exercício do posto foi abolida pela Lei nº 14.688/2023, sendo substituída no art. 198 por detenção, de 3 meses a 1 ano."
+        },
+        {
+          "letter": "C",
+          "text": "Exige resultado naturalístico de derrota em combate armado ou morte de subordinados para consumar-se.",
+          "distractorAnalysis": "ERRADA. Trata-se de crime omissivo próprio e de perigo; consuma-se quando o comandante deixa de manter a força em estado de eficiência, independentemente de combate real."
+        },
+        {
+          "letter": "D",
+          "text": "Consiste em deixar o comandante de manter a força sob seu comando em estado de eficiência, sendo atualmente punido com detenção de 3 meses a 1 ano após a atualização da Lei nº 14.688/2023.",
+          "distractorAnalysis": "CORRETA. Traz com absoluta precisão o sujeito ativo, a conduta omissiva e a pena vigente pós-Lei nº 14.688/2023."
+        },
+        {
+          "letter": "E",
+          "text": "Foi revogado integralmente pela Lei nº 14.688/2023, passando a constituir apenas infração administrativo-disciplinar.",
+          "distractorAnalysis": "ERRADA. A Lei nº 14.688/2023 não revogou o tipo penal do art. 198; apenas atualizou sua pena principal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-063",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 63,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Cabo PM Cláudio chega ao batalhão às 7h da manhã para assumir sua escala regular de patrulhamento ostensivo, mas encontra-se visivelmente embriagado em razão de excessos cometidos em uma festa na madrugada anterior. Constatado seu estado etílico pelos superiores logo no momento da apresentação para o serviço, Cláudio é imediatamente impedido de sair em patrulha. À luz do art. 202 do Código Penal Militar (embriaguez em serviço), assinale a alternativa correta.",
+      "objectiveExplanation": "O art. 202 do CPM contempla duas modalidades típicas: (1) embriagar-se o militar quando em serviço ou (2) apresentar-se embriagado para prestá-lo. Logo, apresentar-se embriagado para assumir a escala consuma o crime, mesmo impedido de sair em patrulha.",
+      "deepExplanation": "O art. 202 do CPM (detenção, de 6 meses a 2 anos) protege a segurança e regularidade do serviço militar. Não é necessário que o militar ingira bebida alcoólica dentro do quartel ou já fardado em patrulha: a segunda figura típica ('ou apresentar-se embriagado para prestá-lo') consuma-se no instante em que o militar se apresenta embriagado para assumir o serviço. Note que a simples ingestão de bebida alcoólica fora de serviço e sem apresentação para escala não configura esse crime, assim como a embriaguez culposa ou voluntária não exclui a imputabilidade (embriaguez pré-ordenada ou voluntária no art. 202 é a própria conduta punida).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 202.",
+      "resolutionStrategy": "Identifique as duas condutas alternativas do art. 202: 'embriagar-se quando em serviço' OU 'apresentar-se embriagado para prestá-lo'. Basta uma delas para consumar o crime.",
+      "trapAnalysis": "A banca costuma sugerir que, como Cláudio não chegou a iniciar o patrulhamento efetivo ou bebeu durante a folga, o fato seria atípico ou meramente tentado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O fato é atípico, pois a ingestão de bebida alcoólica ocorreu fora do horário de serviço e durante a folga do militar.",
+          "distractorAnalysis": "ERRADA. Embora beber na folga seja lícito, apresentar-se embriagado para prestar serviço amolda-se diretamente à segunda modalidade do art. 202."
+        },
+        {
+          "letter": "B",
+          "text": "Houve mera tentativa do art. 202, uma vez que Cláudio foi impedido pelos superiores de iniciar o patrulhamento ostensivo.",
+          "distractorAnalysis": "ERRADA. A modalidade 'apresentar-se embriagado para prestá-lo' é crime consumado no momento da apresentação, independentemente da efetiva saída em patrulha."
+        },
+        {
+          "letter": "C",
+          "text": "O militar não pode ser responsabilizado penalmente porque a embriaguez suprime automaticamente a culpabilidade no CPM.",
+          "distractorAnalysis": "ERRADA. No CPM, apenas a embriaguez completa proveniente de caso fortuito ou força maior exclui a imputabilidade — jamais a ingestão voluntária ou culposa em festa."
+        },
+        {
+          "letter": "D",
+          "text": "Configura apenas transgressão disciplinar, pois o art. 202 exige que o militar cause acidente ou disparo acidental de arma de fogo.",
+          "distractorAnalysis": "ERRADA. É crime de perigo abstrato/mera conduta, dispensando acidente ou dano concreto."
+        },
+        {
+          "letter": "E",
+          "text": "Consuma-se o crime de embriaguez em serviço (art. 202 do CPM), punido com detenção de 6 meses a 2 anos, visto que o tipo abrange tanto embriagar-se em serviço quanto apresentar-se embriagado para prestá-lo.",
+          "distractorAnalysis": "CORRETA. Reproduz integralmente a dupla tipicidade do art. 202 do CPM e sua pena de detenção de 6 meses a 2 anos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-064",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 64,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma mesma noite em um batalhão da PMBA, dois fatos ocorrem: (1) o Soldado Alfa, escalado como sentinela do paiol de munições, é flagrado dormindo profundamente em seu posto às 2h da madrugada; e (2) o Soldado Beta, escalado em serviço interno meramente burocrático de arquivamento de ofícios antigos no setor administrativo (sem função de vigilância, guarda, ronda ou equivalente), cochila por vinte minutos sobre a mesa. À luz do art. 203 do Código Penal Militar (dormir em serviço), assinale a alternativa correta.",
+      "objectiveExplanation": "O crime de dormir em serviço (art. 203 do CPM) exige serviço de natureza especial voltado à vigilância, segurança ou operação crítica (oficial de quarto/ronda ou equivalente; ou, não sendo oficial, sentinela, vigia, plantão às máquinas, ao leme, de ronda ou serviço semelhante). Logo, Alfa comete o crime e Beta pratica, em tese, apenas transgressão disciplinar.",
+      "deepExplanation": "Diferentemente do abandono de posto (art. 195), que abrange qualquer posto ou serviço designado, o art. 203 do CPM (dormir em serviço, pena: detenção de 3 meses a 1 ano) possui objeto funcional delimitado. Para oficiais: quarto, ronda ou situação equivalente. Para praças: sentinela, vigia, plantão às máquinas, ao leme, de ronda ou qualquer serviço de natureza semelhante (isto é, que exija prontidão/vigilância contínua). Um serviço puramente administrativo de expediente não se equipara à vigilância armada de sentinela, afastando a tipicidade penal do art. 203.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 203.",
+      "resolutionStrategy": "Verifique sempre a *natureza do serviço* no enunciado: envolve vigilância/segurança/ronda/sentinela/plantão crítico? Sim -> art. 203. Apenas expediente burocrático comum? Não -> falta disciplinar.",
+      "trapAnalysis": "Armadilha clássica: afirmar que dormir em *qualquer* serviço militar (inclusive burocrático de arquivo) tipifica o art. 203, ignorando o rol exemplificativo de serviços de vigilância/semelhantes exigido pelo legislador.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apenas o Soldado Alfa pratica o crime do art. 203 (detenção, de 3 meses a 1 ano), pois o serviço de sentinela insere-se no tipo, enquanto o serviço burocrático de arquivamento não possui natureza semelhante à de vigilância ou ronda.",
+          "distractorAnalysis": "CORRETA. Aplica corretamente o critério restritivo da natureza do serviço previsto no art. 203 do CPM."
+        },
+        {
+          "letter": "B",
+          "text": "Ambos os Soldados praticam o crime de dormir em serviço (art. 203), visto que o tipo penal alcança indistintamente qualquer escala militar, inclusive burocrática.",
+          "distractorAnalysis": "ERRADA. O art. 203 não alcança qualquer atividade administrativa; restringe-se a funções de vigilância/segurança/prontidão expressas ou de natureza semelhante."
+        },
+        {
+          "letter": "C",
+          "text": "Nenhum dos dois pratica crime militar, porque o art. 203 somente se aplica a oficiais de quarto ou de ronda.",
+          "distractorAnalysis": "ERRADA. A segunda parte do art. 203 abrange expressamente o não oficial em serviço de sentinela, vigia, plantão às máquinas, ao leme, de ronda ou semelhante."
+        },
+        {
+          "letter": "D",
+          "text": "Apenas o Soldado Beta comete o crime do art. 203, pois o paiol de munições não é considerado dependência essencial de vigilância.",
+          "distractorAnalysis": "ERRADA. Inverte completamente a lógica do tipo: sentinela de paiol de munições é a hipótese clássica por excelência do art. 203."
+        },
+        {
+          "letter": "E",
+          "text": "O Soldado Alfa responde pelo crime de abandono de posto (art. 195), pois dormir equivale juridicamente a deixar o local físico do posto.",
+          "distractorAnalysis": "ERRADA. Se o militar permanece fisicamente no posto mas dorme, não há abandono de posto (art. 195), mas sim o crime específico de dormir em serviço (art. 203)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-065",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 65,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um Sargento da PMBA, formalmente designado como tesoureiro e detentor regular da guarda de valores em dinheiro destinados ao custeio de combustível e manutenção das viaturas de sua companhia, transfere dolosamente parte dessa quantia para sua conta bancária pessoal, apropriando-se dos recursos. Nos termos do art. 303, caput, do Código Penal Militar, essa conduta configura:",
+      "objectiveExplanation": "Apropriar-se de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse ou detenção em razão do cargo ou comissão, ou desviá-lo em proveito próprio ou alheio, configura peculato-apropriação ou peculato-desvio (art. 303, caput, do CPM), punido com reclusão de 3 a 15 anos.",
+      "deepExplanation": "No peculato próprio (art. 303, caput, do CPM), o agente JÁ possui legitimamente a posse ou detenção do bem em razão do cargo ou comissão e inverte o título dessa posse, apropriando-se (peculato-apropriação) ou desviando o bem em proveito próprio ou alheio (peculato-desvio). Note uma diferença importante frente ao Código Penal comum (que prevê 2 a 12 anos + multa): no CPM, a pena do caput do art. 303 é mais severa na privação de liberdade — **reclusão, de 3 a 15 anos**, sem pena pecuniária de multa.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 303, caput.",
+      "resolutionStrategy": "Verifique se o militar já tinha a *posse/detenção prévia em razão do cargo*: se sim, é peculato próprio (art. 303, caput — reclusão 3 a 15 anos); se não tinha e subtraiu valendo-se da facilidade do cargo, é peculato-furto (§ 2º).",
+      "trapAnalysis": "A banca costuma oferecer a pena do Código Penal comum (reclusão de 2 a 12 anos e multa) ou rotular o fato como peculato-furto ou apropriação indébita simples.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Peculato-furto (art. 303, § 2º), pois houve transferência eletrônica sem retirada física de cédulas do cofre.",
+          "distractorAnalysis": "ERRADA. No peculato-furto, o agente *não* tem a posse ou detenção do bem; o Sargento era tesoureiro e detinha regularmente a posse dos valores."
+        },
+        {
+          "letter": "B",
+          "text": "Peculato próprio (art. 303, caput, do CPM), punível com reclusão de 3 a 15 anos, pois tinha a posse ou detenção do valor em razão do cargo ou comissão.",
+          "distractorAnalysis": "CORRETA. Corresponde fielmente à conduta descrita e à pena prevista no caput do art. 303 do CPM (reclusão de 3 a 15 anos, sem multa)."
+        },
+        {
+          "letter": "C",
+          "text": "Peculato próprio, punível com reclusão de 2 a 12 anos e multa, idêntico ao previsto no Código Penal comum.",
+          "distractorAnalysis": "ERRADA. Essa é a pena do art. 312 do CP comum; no CPM (art. 303, caput), a pena é de reclusão de 3 a 15 anos, sem multa."
+        },
+        {
+          "letter": "D",
+          "text": "Apropriação indébita militar simples (art. 248 do CPM), visto que o dinheiro não pertence diretamente ao patrimônio federal.",
+          "distractorAnalysis": "ERRADA. O dinheiro destinava-se ao custeio público da unidade e o agente detinha a posse em razão do cargo militar, caracterizando crime contra a administração militar (peculato)."
+        },
+        {
+          "letter": "E",
+          "text": "Corrupção passiva majorada (art. 308, § 1º), porque obteve vantagem patrimonial ilícita no exercício da função.",
+          "distractorAnalysis": "ERRADA. A corrupção passiva envolve solicitar, receber ou aceitar promessa de vantagem indevida; aqui o agente apropriou-se de valores já sob sua guarda."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-066",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 66,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um Soldado da PMBA, lotado no setor de protocolo e sem qualquer atribuição ou posse sobre os materiais guardados no almoxarifado do batalhão, aproveita-se do livre acesso interno que sua condição de militar lhe proporciona durante a madrugada para ingressar no depósito e subtrair equipamentos de informática da corporação em proveito próprio. Nos termos do art. 303 do CPM (com a redação atualizada pela Lei nº 14.688/2023), essa conduta caracteriza:",
+      "objectiveExplanation": "Quando o servidor público ou o militar, embora NÃO tendo a posse ou detenção do bem, o subtrai (ou contribui para que seja subtraído) em proveito próprio ou alheio valendo-se da facilidade que lhe proporciona a qualidade de militar ou de servidor, tipifica o peculato-furto (art. 303, § 2º, do CPM).",
+      "deepExplanation": "A distinção entre peculato-apropriação/desvio (art. 303, caput) e peculato-furto (art. 303, § 2º) reside na existência ou não de posse/detenção legítima prévia. No peculato-furto (ou peculato impróprio), o agente não detém a posse do bem, mas subtrai-o (ou facilita a subtração) aproveitando-se da facilidade inerente à qualidade funcional. A Lei nº 14.688/2023 atualizou a redação do § 2º para substituir a expressão 'funcionário' por 'servidor público ou o militar', mantendo a aplicação da pena do caput (reclusão, de 3 a 15 anos).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 303, § 2º, com redação dada pela Lei nº 14.688/2023.",
+      "resolutionStrategy": "Pergunte-se: o agente tinha a posse/detenção do bem em razão do cargo? NÃO. Usou a facilidade proporcionada pela qualidade de militar/servidor para subtrair? SIM -> Peculato-furto (art. 303, § 2º).",
+      "trapAnalysis": "Bancas adoram confundir o candidato entre furto qualificado (art. 240) e peculato-furto (art. 303, § 2º). O diferencial decisivo é o aproveitamento da facilidade funcional.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Peculato-apropriação (art. 303, caput), porque todo militar possui posse presumida sobre o patrimônio da corporação.",
+          "distractorAnalysis": "ERRADA. Não existe posse presumida de todo militar sobre bens guardados no almoxarifado; sem posse/detenção prévia específica, não há peculato-apropriação."
+        },
+        {
+          "letter": "B",
+          "text": "Furto simples militar (art. 240, caput), por não haver rompimento de obstáculo durante a madrugada.",
+          "distractorAnalysis": "ERRADA. Quando a subtração se vale da facilidade proporcionada pela qualidade de militar ou de servidor público, prevalece o crime mais grave contra a administração militar (peculato-furto)."
+        },
+        {
+          "letter": "C",
+          "text": "Peculato-furto (art. 303, § 2º, do CPM), sujeito à mesma pena do caput, pois, sem ter a posse ou detenção dos equipamentos, subtraiu-os valendo-se da facilidade que lhe proporciona a qualidade de militar.",
+          "distractorAnalysis": "CORRETA. Subsome-se exatamente ao § 2º do art. 303 do CPM, atualizado pela Lei nº 14.688/2023."
+        },
+        {
+          "letter": "D",
+          "text": "Peculato culposo (art. 303, § 3º), porque o ingresso no almoxarifado ocorreu fora do horário de expediente.",
+          "distractorAnalysis": "ERRADA. O Soldado agiu com dolo direto (subtrair em proveito próprio); o peculato culposo exige conduta culposa que concorre para o crime de outrem."
+        },
+        {
+          "letter": "E",
+          "text": "Roubo militar (art. 242), em razão de a subtração ter ocorrido no interior de unidade da PMBA.",
+          "distractorAnalysis": "ERRADA. O roubo exige emprego de violência ou grave ameaça contra a pessoa, elementos ausentes na narrativa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-067",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 67,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um policial militar encarregado da sala de materiais apreendidos, agindo por manifesta negligência ao deixar a porta destrancada e sem controle de acesso durante sua saída, concorre culposamente para que um terceiro subtraia bens ali acautelados. Processado por peculato culposo (art. 303, § 3º, do CPM), o policial repara integralmente o dano patrimonial antes da sentença irrecorrível. De acordo com o art. 303, § 4º, do CPM, qual é o efeito jurídico dessa reparação?",
+      "objectiveExplanation": "No peculato culposo (art. 303, § 3º), a reparação do dano antes da sentença irrecorrível EXTINGUE a punibilidade; se posterior à sentença irrecorrível, REDUZ de metade a pena imposta (§ 4º).",
+      "deepExplanation": "O benefício especial do § 4º do art. 303 do CPM aplica-se EXCLUSIVAMENTE ao peculato culposo (jamais às modalidades dolosas de apropriação, desvio ou furto). Dois momentos devem ser diferenciados: (1) reparação do dano *precedente* à sentença irrecorrível -> extingue a punibilidade; (2) reparação *posterior* à sentença irrecorrível -> reduz de metade a pena imposta. Note que a jurisprudência é pacífica ao negar essa extinção de punibilidade ao peculato doloso (onde a reparação antes do recebimento da denúncia serve no máximo como circunstância atenuante/arrependimento posterior).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 303, §§ 3º e 4º.",
+      "resolutionStrategy": "Lembre-se do binômio do peculato culposo: reparou ANTES da sentença irrecorrível = extingue a punibilidade; reparou DEPOIS = reduz a pena de metade.",
+      "trapAnalysis": "A banca costuma trocar 'extingue a punibilidade' por 'reduz de metade' (ou vice-versa), ou afirmar que a reparação só produz efeito antes do recebimento da denúncia.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduz a pena de um terço, pois a reparação integral só extingue a punibilidade se ocorrer antes da instauração do inquérito policial militar.",
+          "distractorAnalysis": "ERRADA. O marco temporal legal do § 4º é a sentença irrecorrível (trânsito em julgado), e não o início do IPM."
+        },
+        {
+          "letter": "B",
+          "text": "Reduz de metade a pena imposta, uma vez que a extinção da punibilidade se aplica apenas ao peculato-furto.",
+          "distractorAnalysis": "ERRADA. Duplo erro: a redução de metade ocorre quando a reparação é *posterior* à sentença irrecorrível; e o peculato-furto (doloso) jamais admite extinção de punibilidade pela reparação."
+        },
+        {
+          "letter": "C",
+          "text": "Não produz qualquer efeito penal, por se tratar de crime contra a administração militar indisponível.",
+          "distractorAnalysis": "ERRADA. O próprio art. 303, § 4º, estabelece expressamente os efeitos da reparação do dano no peculato culposo."
+        },
+        {
+          "letter": "D",
+          "text": "Extingue a punibilidade do policial militar, pois a reparação do dano precedeu a sentença irrecorrível no peculato culposo.",
+          "distractorAnalysis": "CORRETA. Aplica fielmente a primeira regra do art. 303, § 4º, do CPM."
+        },
+        {
+          "letter": "E",
+          "text": "Converte automaticamente o crime de peculato culposo em transgressão disciplinar leve.",
+          "distractorAnalysis": "ERRADA. A reparação extingue a punibilidade penal (não converte o tipo em falta disciplinar), sem prejuízo de eventual apuração administrativa residual."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-068",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 68,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 14.688/2023 promoveu importante atualização no crime de corrupção passiva militar (art. 308 do Código Penal Militar), aproximando-o do Código Penal comum. Assinale a alternativa correta acerca da redação VIGENTE desse dispositivo.",
+      "objectiveExplanation": "Com a Lei nº 14.688/2023, o caput do art. 308 do CPM passou a incluir expressamente o verbo 'solicitar' (além de receber ou aceitar promessa de vantagem indevida), com pena de reclusão de 2 a 12 anos, mantendo aumento de um terço no § 1º (exaurimento com infração de dever) e a forma privilegiada no § 2º (detenção, de 3 meses a 1 ano).",
+      "deepExplanation": "Antes da Lei nº 14.688/2023, havia intensa discussão sobre o fato de o art. 308 do CPM não prever expressamente o verbo 'solicitar', punindo apenas 'receber' ou 'aceitar promessa'. A reforma de 2023 corrigiu essa lacuna e alinhou o tipo ao art. 317 do CP comum: 'Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função, ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem'. Pena: reclusão, de 2 a 12 anos. No § 1º, aumenta-se de 1/3 se em consequência o agente retarda ou deixa de praticar ato de ofício ou o pratica infringindo dever funcional. No § 2º (privilegiada), pena de detenção de 3 meses a 1 ano se o agente cede a pedido ou influência de outrem.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 308, caput, §§ 1º e 2º, com redação dada pela Lei nº 14.688/2023.",
+      "resolutionStrategy": "Destaque as duas novidades da Lei nº 14.688/2023 no art. 308: inclusão do núcleo 'solicitar' e elevação da faixa de pena para reclusão de 2 a 12 anos.",
+      "trapAnalysis": "Armadilha de legislação desatualizada: afirmar que o verbo 'solicitar' não existe na corrupção passiva militar ou manter a antiga pena de 2 a 8 anos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continua não prevendo o verbo 'solicitar', de modo que o militar que apenas solicita propina sem recebê-la comete fato atípico.",
+          "distractorAnalysis": "ERRADA. Essa era uma antiga divergência pré-2023; a Lei nº 14.688/2023 incluiu expressamente o verbo 'solicitar' no caput do art. 308 do CPM."
+        },
+        {
+          "letter": "B",
+          "text": "Prevê pena de reclusão de 2 a 8 anos e somente se consuma quando o agente efetivamente recebe a vantagem indevida em espécie.",
+          "distractorAnalysis": "ERRADA. A pena vigente é reclusão de 2 a 12 anos, e o crime é formal (consuma-se com a solicitação, recebimento ou aceitação de promessa)."
+        },
+        {
+          "letter": "C",
+          "text": "Não admite aumento de pena caso o agente efetivamente retarde ou omita ato de ofício em decorrência da vantagem recebida.",
+          "distractorAnalysis": "ERRADA. O § 1º do art. 308 aumenta a pena de um terço quando ocorre efetivo retardamento, omissão ou prática de ato infringindo dever funcional."
+        },
+        {
+          "letter": "D",
+          "text": "Rejeita a possibilidade de o crime ser cometido antes de o agente assumir a função pública ou fora dela.",
+          "distractorAnalysis": "ERRADA. O próprio caput prevê expressamente 'ainda que fora da função, ou antes de assumi-la, mas em razão dela'."
+        },
+        {
+          "letter": "E",
+          "text": "Passou a prever expressamente o verbo 'solicitar' no caput (além de receber ou aceitar promessa de vantagem indevida), com pena de reclusão de 2 a 12 anos, além da causa de aumento de um terço (§ 1º) e da forma privilegiada (§ 2º).",
+          "distractorAnalysis": "CORRETA. Retrata integralmente a redação vigente do art. 308 do CPM após a atualização promovida pela Lei nº 14.688/2023."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-069",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 69,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao ser fiscalizado por uma equipe do setor de contratos de uma organização militar, um militar oferece quantia em dinheiro ao responsável pela fiscalização para que este deixe de registrar irregularidade grave em relatório oficial. O fiscal recusa imediatamente a oferta e dá voz de prisão em flagrante ao agente. À luz do art. 309 do Código Penal Militar (corrupção ativa), assinale a alternativa correta.",
+      "objectiveExplanation": "A corrupção ativa (art. 309 do CPM) é crime formal: consuma-se com os verbos dar, oferecer ou prometer dinheiro ou vantagem indevida para prática, omissão ou retardamento de ato funcional, independentemente da aceitação pelo fiscal.",
+      "deepExplanation": "O art. 309 do CPM pune a conduta de 'dar, oferecer ou prometer dinheiro ou vantagem indevida para a prática, omissão ou retardamento de ato funcional' (pena: reclusão, até 8 anos). Por ser crime formal, a recusa imediata pelo fiscal não torna o fato atípico nem meramente tentado: o crime já se consumou no exato instante da oferta. Caso o ato funcional fosse efetivamente retardado, omitido ou praticado com infração de dever funcional, incidiria o aumento de um terço previsto no parágrafo único do art. 309 (exaurimento).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 309, caput e parágrafo único.",
+      "resolutionStrategy": "Lembre-se: corrupção ativa e corrupção passiva são crimes autônomos e formais. A recusa do fiscal não afasta a consumação da oferta de propina (art. 309).",
+      "trapAnalysis": "Armadilha clássica: exigir bilateralidade (concurso necessário entre corrupção ativa e passiva) ou afirmar que a recusa transforma a oferta em mera tentativa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O crime de corrupção ativa (art. 309) consumou-se no momento da oferta, sendo irrelevante a recusa do fiscal, e sujeita-se à pena de reclusão até 8 anos.",
+          "distractorAnalysis": "CORRETA. Reconhece a natureza formal e autônoma do art. 309 do CPM, sua consumação com o simples oferecimento e a faixa de pena legal."
+        },
+        {
+          "letter": "B",
+          "text": "Não houve crime consumado, pois a corrupção exige bilateralidade (aceitação do fiscal), configurando apenas tentativa de corrupção ativa.",
+          "distractorAnalysis": "ERRADA. Não há necessidade de bilateralidade; a recusa não afasta a consumação formal do delito de corrupção ativa."
+        },
+        {
+          "letter": "C",
+          "text": "Deve incidir obrigatoriamente a causa de aumento de um terço do parágrafo único do art. 309, porque a irregularidade era grave.",
+          "distractorAnalysis": "ERRADA. O aumento de um terço do parágrafo único exige que, em razão da vantagem ou promessa, o ato funcional seja efetivamente retardado, omitido ou praticado com infração de dever funcional — o que não ocorreu diante da recusa."
+        },
+        {
+          "letter": "D",
+          "text": "O militar que ofereceu dinheiro comete corrupção passiva (art. 308), pois é integrante da própria corporação.",
+          "distractorAnalysis": "ERRADA. Quem dá, oferece ou promete vantagem indevida comete corrupção ativa (art. 309), independentemente de ser militar ou civil."
+        },
+        {
+          "letter": "E",
+          "text": "O fato configura apenas prevaricação (art. 319) por parte do ofertante, em razão de seu interesse pessoal.",
+          "distractorAnalysis": "ERRADA. Prevaricação é retardar/omitir/praticar ato de ofício indevidamente por interesse ou sentimento pessoal; oferecer dinheiro a fiscal é corrupção ativa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-070",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 70,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um Sargento da PMBA deixa de lavrar um auto de infração e de adotar as providências de ofício cabíveis em favor de um amigo de infância que foi flagrado cometendo irregularidade administrativa. Em outra situação distinta, um Cabo deixa de adotar providência funcional de ofício cedendo expressamente a pedido ou influência telefônica de terceiro influente (sem vantagem patrimonial). À luz do Código Penal Militar, as condutas do Sargento e do Cabo tipificam, respectivamente:",
+      "objectiveExplanation": "Retardar ou deixar de praticar ato de ofício para satisfazer interesse ou sentimento pessoal (ex.: amizade) tipifica prevaricação (art. 319). Já praticar, deixar de praticar ou retardar ato funcional cedendo a pedido ou influência de outrem configura corrupção passiva privilegiada (art. 308, § 2º).",
+      "deepExplanation": "A distinção entre prevaricação (art. 319) e corrupção passiva privilegiada (art. 308, § 2º) é clássica em provas policiais. Na **prevaricação**, o agente age para satisfazer *interesse ou sentimento pessoal* (amizade, inimizade, ódio, piedade, interesse próprio), sem depender de pedido externo; pena: detenção, de 6 meses a 2 anos. Na **corrupção passiva privilegiada**, o agente age cedendo a *pedido ou influência de outrem* (não há vantagem indevida negociada, nem motivação exclusivamente íntima sem solicitação alheia); pena: detenção, de 3 meses a 1 ano.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 319 e art. 308, § 2º.",
+      "resolutionStrategy": "Identifique o móvel da conduta: nasceu do próprio agente (interesse/sentimento pessoal: amizade, rancor, comodismo) = prevaricação (art. 319); nasceu de pedido ou influência externa de outrem = corrupção passiva privilegiada (art. 308, § 2º).",
+      "trapAnalysis": "A banca costuma trocar os dois tipos entre si ou confundir ambos com condescendência criminosa (art. 322, que envolve deixar de responsabilizar subordinado por indulgência/negligência).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Corrupção passiva privilegiada (art. 308, § 2º) e prevaricação (art. 319).",
+          "distractorAnalysis": "ERRADA. Inverte exatamente a ordem: o primeiro caso (amizade/sentimento pessoal) é prevaricação; o segundo (pedido ou influência de outrem) é corrupção passiva privilegiada."
+        },
+        {
+          "letter": "B",
+          "text": "Prevaricação (art. 319) e corrupção passiva privilegiada (art. 308, § 2º).",
+          "distractorAnalysis": "CORRETA. Distingue com precisão o especial fim de agir da prevaricação (sentimento pessoal) do núcleo da corrupção passiva privilegiada (pedido ou influência de outrem)."
+        },
+        {
+          "letter": "C",
+          "text": "Condescendência criminosa (art. 322) em ambas as situações, por ausência de vantagem financeira.",
+          "distractorAnalysis": "ERRADA. A condescendência criminosa pressupõe deixar de responsabilizar *subordinado* por infração cometida no exercício do cargo, o que não ocorre em nenhuma das duas hipóteses."
+        },
+        {
+          "letter": "D",
+          "text": "Prevaricação (art. 319) em ambas as situações, pois não houve promessa de pagamento em dinheiro.",
+          "distractorAnalysis": "ERRADA. A corrupção passiva privilegiada do art. 308, § 2º, justamente independe de pagamento ou promessa de vantagem pecuniária, configurando-se quando o agente cede a pedido ou influência de outrem."
+        },
+        {
+          "letter": "E",
+          "text": "Concussão militar (art. 305) e excesso de exação (art. 306).",
+          "distractorAnalysis": "ERRADA. Concussão envolve exigir vantagem indevida; excesso de exação refere-se à cobrança indevida de tributo ou contribuição social."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-071",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 71,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma peculiaridade muito cobrada pelas bancas FCC e IBFC a respeito do crime de condescendência criminosa no Código Penal Militar (art. 322) em comparação com o Código Penal comum (art. 320) refere-se ao elemento subjetivo. De acordo com o art. 322 do CPM, assinale a alternativa correta.",
+      "objectiveExplanation": "Diferentemente do Código Penal comum (que pune apenas a modalidade dolosa por indulgência), o art. 322 do Código Penal Militar pune a condescendência criminosa tanto na modalidade dolosa (por indulgência — detenção até 6 meses) quanto na modalidade culposa (por negligência — detenção até 3 meses).",
+      "deepExplanation": "O art. 322 do CPM dispõe: 'Deixar de responsabilizar subordinado que comete infração no exercício do cargo, ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente: Pena — se o fato foi praticado por indulgência, detenção até seis meses; se por negligência, detenção até três meses.' Essa previsão expressa da forma culposa ('por negligência') é uma das diferenças mais cobradas entre o Direito Penal comum e o Direito Penal Militar.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 322.",
+      "resolutionStrategy": "Guarde a diferença de ouro: CP comum (art. 320) -> só indulgência (dolo); CPM (art. 322) -> indulgência (detenção até 6m) OU negligência (culpa — detenção até 3m).",
+      "trapAnalysis": "Armadilha clássica: trazer a regra do Código Penal comum (apenas indulgência) para dentro do CPM, negando a existência da modalidade culposa no art. 322.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Assim como no Código Penal comum, o CPM pune a condescendência criminosa exclusivamente na modalidade dolosa (por indulgência).",
+          "distractorAnalysis": "ERRADA. Essa é a regra do CP comum; o CPM pune também a modalidade praticada por *negligência*."
+        },
+        {
+          "letter": "B",
+          "text": "Pode ser praticada por subordinado que deixa de denunciar infração cometida pelo comandante de sua unidade.",
+          "distractorAnalysis": "ERRADA. O tipo penal exige deixar de responsabilizar *subordinado* (infração cometida por inferior hierárquico no exercício do cargo)."
+        },
+        {
+          "letter": "C",
+          "text": "Prevê punição tanto quando praticada por indulgência (detenção até 6 meses) quanto quando praticada por negligência (detenção até 3 meses).",
+          "distractorAnalysis": "CORRETA. Reproduz com exatidão as duas modalidades sancionatórias expressas no art. 322 do Código Penal Militar."
+        },
+        {
+          "letter": "D",
+          "text": "Exige que o superior possua competência originária para aplicar a sanção, tornando atípica a omissão de quem apenas deveria comunicar à autoridade competente.",
+          "distractorAnalysis": "ERRADA. A segunda parte do art. 322 pune expressamente aquele que, 'quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente'."
+        },
+        {
+          "letter": "E",
+          "text": "Comina pena de reclusão de 1 a 3 anos na forma por negligência, por comprometer o exemplo hierárquico.",
+          "distractorAnalysis": "ERRADA. Na forma por negligência, a pena é de detenção até 3 meses (menor do que a pena por indulgência, que é detenção até 6 meses)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-072",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01"],
+      "questionNumber": 72,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No crime de lesão corporal previsto no art. 209 do Código Penal Militar, o legislador castrense inseriu previsão específica no § 6º aplicável à hipótese de lesões levíssimas. De acordo com esse dispositivo, no caso de lesões levíssimas:",
+      "objectiveExplanation": "O § 6º do art. 209 do CPM estabelece que, no caso de lesões levíssimas, o juiz pode considerar a infração como disciplinar.",
+      "deepExplanation": "Trata-se de importante expressão do princípio da intervenção mínima e da adequação disciplinar na seara castrense. Diferentemente do Código Penal comum, o art. 209 do CPM divide a lesão dolosa em simples (caput — detenção, de 3 meses a 1 ano), grave (§ 1º), gravíssima (§ 2º), seguida de morte (§ 3º), e contempla no § 6º a figura das **lesões levíssimas** (ex.: arranhão superficial ou pequeno hematoma sem maior repercussão funcional): 'No caso de lesões levíssimas, o juiz pode considerar a infração como disciplinar.' Atenção à jurisprudência: trata-se de faculdade judicial analisada diante do caso concreto (e não de obrigação imposta pelo comandante da unidade).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 209, § 6º.",
+      "resolutionStrategy": "Lembre-se do trio exato do art. 209, § 6º: lesões *levíssimas* + *juiz pode* (faculdade judicial) + considerar a infração como *disciplinar*.",
+      "trapAnalysis": "A banca costuma trocar 'juiz' por 'comandante da unidade' ou 'delegado/encarregado de IPM', ou afirmar que se trata de direito absoluto de arquivamento automático.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O comandante da unidade policial pode arquivar diretamente o inquérito policial militar, extinguindo a ação penal de ofício.",
+          "distractorAnalysis": "ERRADA. A autoridade administrativa não possui competência para arquivar IPM nem aplicar o § 6º do art. 209; trata-se de faculdade exclusiva do *juiz*."
+        },
+        {
+          "letter": "B",
+          "text": "A pena é obrigatoriamente convertida em multa pecuniária, sendo vedada qualquer repercussão na esfera disciplinar.",
+          "distractorAnalysis": "ERRADA. O CPM não prevê essa conversão em multa; ao contrário, permite justamente considerar a infração como *disciplinar*."
+        },
+        {
+          "letter": "C",
+          "text": "O fato torna-se imediatamente extinto por decadência, exigindo representação formal da vítima no prazo de seis meses.",
+          "distractorAnalysis": "ERRADA. Os crimes militares são, em regra, de ação penal pública incondicionada (não exigem representação da vítima)."
+        },
+        {
+          "letter": "D",
+          "text": "O juiz pode considerar a infração como disciplinar.",
+          "distractorAnalysis": "CORRETA. Reproduz literalmente a previsão vigente do art. 209, § 6º, do Código Penal Militar."
+        },
+        {
+          "letter": "E",
+          "text": "Aplica-se o perdão judicial automático quando a vítima for civil e o autor for militar estadual em serviço.",
+          "distractorAnalysis": "ERRADA. O § 6º não trata de perdão judicial automático exclusivo para vítimas civis, mas da faculdade do juiz de considerar a infração como disciplinar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-073",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01", "DPM-ESP-01"],
+      "questionNumber": 73,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma operação de policiamento em Salvador, um Soldado da PMBA em serviço efetua disparos dolosos e qualificados por motivo torpe contra um cidadão civil desarmado, causando-lhe a morte. Considerando o art. 9º, § 1º, do Código Penal Militar, o art. 125, § 4º, da Constituição Federal e as alterações da Lei nº 14.688/2023 na Lei de Crimes Hediondos, assinale a alternativa correta.",
+      "objectiveExplanation": "Os crimes dolosos contra a vida praticados por militares dos Estados (como PMBA) contra civis são de competência do Tribunal do Júri (art. 9º, § 1º, do CPM c/c art. 125, § 4º, da CF/88). Ademais, a Lei nº 14.688/2023 deixou expresso na Lei nº 8.072/1990 que crimes previstos no CPM com identidade com os crimes hediondos comuns (como o homicídio qualificado) possuem natureza hedionda.",
+      "deepExplanation": "Duas regras fundamentais convergem aqui: (1) **Competência**: após as Leis nº 9.299/1996 e nº 13.491/2017, o art. 9º, § 1º, do CPM estabelece que os crimes dolosos contra a vida cometidos por *militares contra civil* são da competência do Tribunal do Júri (exceção do § 2º aplica-se apenas a militares das *Forças Armadas* em contextos específicos como cumprimento de atribuições militares ou operação de paz/GLO). Logo, militar estadual (PMBA) que pratica homicídio doloso contra civil é julgado pelo **Tribunal do Júri**, nunca pela Justiça Militar Estadual. (2) **Hediondez**: a Lei nº 14.688/2023 alterou o art. 1º, parágrafo único, da Lei nº 8.072/1990 para incluir expressamente os crimes previstos no CPM que apresentem identidade com os crimes definidos naquela lei como hediondos (caso do homicídio qualificado — art. 205, § 2º, do CPM).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 9º, § 1º, e art. 205, § 2º; CF/1988, art. 125, § 4º; Lei nº 8.072/1990, art. 1º, parágrafo único (redação da Lei nº 14.688/2023).",
+      "resolutionStrategy": "Lembre-se da regra de ouro: PM estadual + crime doloso contra a vida + vítima civil = Tribunal do Júri! As exceções do § 2º do art. 9º do CPM são restritas às Forças Armadas.",
+      "trapAnalysis": "Erro frequente é aplicar a exceção do § 2º do art. 9º (exclusiva das Forças Armadas) à Polícia Militar estadual, ou dizer que crimes do CPM jamais podem ser hediondos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Soldado será julgado pela Justiça Militar Estadual da Bahia, porque estava em serviço utilizando armamento da corporação.",
+          "distractorAnalysis": "ERRADA. Mesmo em serviço e com arma da corporação, o crime doloso contra a vida de civil praticado por militar estadual é julgado pelo Tribunal do Júri (art. 125, § 4º, CF)."
+        },
+        {
+          "letter": "B",
+          "text": "Aplica-se ao Soldado da PMBA a exceção do art. 9º, § 2º, do CPM, deslocando o julgamento para a Justiça Militar da União.",
+          "distractorAnalysis": "ERRADA. O art. 9º, § 2º, do CPM aplica-se exclusivamente aos crimes dolosos contra a vida praticados por militares das *Forças Armadas* (Marinha, Exército e Aeronáutica), e não por PMs estaduais."
+        },
+        {
+          "letter": "C",
+          "text": "Crimes tipificados no Código Penal Militar nunca podem ser classificados como hediondos, mesmo após a Lei nº 14.688/2023.",
+          "distractorAnalysis": "ERRADA. A Lei nº 14.688/2023 incluiu expressamente na Lei nº 8.072/1990 os crimes previstos no CPM que apresentem identidade com os crimes hediondos ali definidos."
+        },
+        {
+          "letter": "D",
+          "text": "Se o Soldado tivesse agido culposamente, o julgamento também pertenceria ao Tribunal do Júri estadual.",
+          "distractorAnalysis": "ERRADA. Apenas os crimes *dolosos* contra a vida de civil vão ao Tribunal do Júri; o homicídio culposo praticado por PM em serviço contra civil é julgado pela Justiça Militar Estadual."
+        },
+        {
+          "letter": "E",
+          "text": "O julgamento compete ao Tribunal do Júri (art. 9º, § 1º, do CPM c/c art. 125, § 4º, da CF/88), e a Lei nº 14.688/2023 reconheceu expressamente o caráter hediondo aos crimes do CPM que apresentem identidade com os crimes da Lei nº 8.072/1990.",
+          "distractorAnalysis": "CORRETA. Conjuga com absoluta exatidão a competência constitucional do Júri para PM estadual e a atualização trazida pela Lei nº 14.688/2023 na Lei de Crimes Hediondos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-074",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-CRMIL-01", "DPM-ESP-01"],
+      "questionNumber": 74,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em patrulhamento ostensivo em via pública, um policial militar em serviço aborda um cidadão e, dolosamente, submete o detido a intenso sofrimento físico com emprego de violência para obter confissão sobre a autoria de um furto — conduta prevista na Lei de Tortura (Lei nº 9.455/1997), sem correspondente exato no texto original do CPM. Considerando o art. 9º, inciso II, alínea 'c', do CPM, com a redação dada pela Lei nº 13.491/2017, assinale a alternativa correta.",
+      "objectiveExplanation": "Após a Lei nº 13.491/2017, o art. 9º, inciso II, do CPM passou a abranger também os crimes previstos na legislação penal comum e extravagante (como a tortura da Lei nº 9.455/1997), quando praticados nas circunstâncias das alíneas 'a' a 'e' — no caso, por militar em serviço ou atuando em razão da função (alínea 'c').",
+      "deepExplanation": "Esta questão exige domínio da ampliação promovida pela Lei nº 13.491/2017 (os chamados crimes militares por extensão). Antes de 2017, o delito de tortura não constava do CPM e, portanto, era sempre julgado pela Justiça Comum. Com a nova redação do art. 9º, II, do CPM ('os crimes previstos neste Código e os previstos na legislação penal'), crimes de leis extravagantes (Lei de Tortura, Lei de Abuso de Autoridade, Estatuto do Desarmamento, Código de Trânsito etc.) passam a configurar crime militar quando preenchida uma das alíneas do inciso II — como a alínea 'c' (militar em serviço ou atuando em razão da função, em comissão de natureza militar, ou em formatura, ainda que fora do lugar sujeito à administração militar, contra militar da reserva, ou reformado, ou civil). Note que a competência da Justiça Militar Estadual exige o preenchimento do requisito funcional/temporal da alínea.",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), art. 9º, II, alínea 'c', com redação dada pela Lei nº 13.491/2017; Lei nº 9.455/1997.",
+      "resolutionStrategy": "Aplique o teste bifásico da Lei 13.491/2017: (1) o crime está na legislação penal comum/extravagante? SIM (Lei 9.455/1997); (2) preenche uma alínea do art. 9º, II? SIM (alínea 'c': militar em serviço contra civil). Conclusão: crime militar por extensão!",
+      "trapAnalysis": "Armadilha de conhecimento pré-2017: afirmar que crimes de leis extravagantes (tortura, abuso de autoridade) não podem configurar crime militar por não estarem escritos dentro do CPM.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pode configurar crime militar por extensão, nos termos do art. 9º, II, alínea 'c', do CPM (Lei nº 13.491/2017), uma vez que o inciso passou a abranger os crimes previstos na legislação penal comum e extravagante quando praticados por militar em serviço ou atuando em razão da função contra civil.",
+          "distractorAnalysis": "CORRETA. Aplica perfeitamente a ampliação trazida pela Lei nº 13.491/2017 combinada com o requisito específico da alínea 'c' do inciso II do art. 9º do CPM."
+        },
+        {
+          "letter": "B",
+          "text": "Jamais poderá configurar crime militar, pois a Justiça Militar Estadual só julga crimes expressamente tipificados dentro da Parte Especial do Decreto-Lei nº 1.001/1969.",
+          "distractorAnalysis": "ERRADA. Essa limitação deixou de existir com a Lei nº 13.491/2017, que incluiu 'e os previstos na legislação penal' no art. 9º, II, do CPM."
+        },
+        {
+          "letter": "C",
+          "text": "Será automaticamente julgado pelo Tribunal do Júri estadual, pois o crime de tortura equipara-se a crime doloso contra a vida.",
+          "distractorAnalysis": "ERRADA. Tortura não é crime doloso contra a vida; a exceção do Tribunal do Júri do art. 9º, § 1º, restringe-se aos crimes dolosos contra a vida de civil."
+        },
+        {
+          "letter": "D",
+          "text": "Apenas configuraria crime militar se o fato tivesse ocorrido dentro de um quartel e a vítima também fosse militar da ativa.",
+          "distractorAnalysis": "ERRADA. A alínea 'c' do inciso II abrange expressamente o militar em serviço *ainda que fora do lugar sujeito à administração militar* e contra *civil*."
+        },
+        {
+          "letter": "E",
+          "text": "A conduta deve ser desclassificada para o crime militar de violência contra inferior (art. 175 do CPM), pois o civil abordado é subordinado ao policial.",
+          "distractorAnalysis": "ERRADA. Civil não é 'inferior' hierárquico militar para os fins do art. 175 do CPM, que tutela exclusivamente a relação entre militares."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DPM-075",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": ["DPM-ESP-01", "DPM-CRMIL-01"],
+      "questionNumber": 75,
+      "questionType": "associacao_conceitual",
+      "commandType": "association",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Associe corretamente os crimes militares em espécie do Código Penal Militar (coluna 1) às suas características legais definidoras vigentes (coluna 2):\n\n1. Motim (art. 149, caput)\n2. Deserção comum (art. 187)\n3. Abandono de posto (art. 195)\n4. Peculato culposo (art. 303, §§ 3º e 4º)\n5. Condescendência criminosa (art. 322)\n\n( ) Consuma-se com a ausência sem licença da unidade por mais de oito dias.\n( ) Consuma-se instantaneamente ao deixar, sem ordem superior, o posto ou serviço antes de terminá-lo, independentemente de prazo de oito dias.\n( ) Pune tanto a modalidade por indulgência quanto a modalidade por negligência ao deixar de responsabilizar subordinado.\n( ) Reunião de militares desarmados agindo contra ordem superior ou ocupando quartel/viatura em detrimento da disciplina.\n( ) Admite extinção da punibilidade se o dano for reparado antes da sentença irrecorrível.\n\nAssinale a sequência correta, de cima para baixo:",
+      "objectiveExplanation": "A associação exata de cima para baixo é: 2 (deserção comum — > 8 dias), 3 (abandono de posto — instantâneo sem prazo de 8 dias), 5 (condescendência criminosa — indulgência e negligência), 1 (motim — reunião desarmada contra ordem/ocupando quartel) e 4 (peculato culposo — reparação antes da sentença irrecorrível extingue punibilidade).",
+      "deepExplanation": "Revisão integrada de fechamento sobre os cinco crimes em espécie mais cobrados nas provas de Soldado PMBA: (1) Motim (art. 149, caput) = plurissubjetivo, sem armas, pena 4–8 anos (+1/3 cabeças); (2) Deserção (art. 187) = prazo de graça, exige mais de 8 dias de ausência sem licença; (3) Abandono de posto (art. 195) = mera conduta, consuma-se imediatamente ao sair sem ordem superior; (4) Peculato culposo (art. 303, §§ 3º e 4º) = única modalidade de peculato em que a reparação do dano antes da sentença irrecorrível extingue a punibilidade; (5) Condescendência criminosa (art. 322) = admite dolo (indulgência) e culpa (negligência).",
+      "legalFoundation": "Decreto-Lei nº 1.001/1969 (CPM), arts. 149, 187, 195, 303 (§§ 3º e 4º) e 322.",
+      "resolutionStrategy": "Comece pelas âncoras mais rápidas: 'mais de oito dias' -> 2 (Deserção); 'antes da sentença irrecorrível' -> 4 (Peculato culposo); 'indulgência/negligência' -> 5 (Condescendência). Restando apenas 2 - 3 - 5 - 1 - 4.",
+      "trapAnalysis": "A banca costuma trocar a ordem entre deserção (2) e abandono de posto (3), que são frequentemente confundidos por candidatos apressados.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3 – 2 – 5 – 1 – 4",
+          "distractorAnalysis": "ERRADA. Inverte deserção (2) e abandono de posto (3): quem exige mais de oito dias é a deserção (2), e não o abandono de posto (3)."
+        },
+        {
+          "letter": "B",
+          "text": "2 – 3 – 5 – 1 – 4",
+          "distractorAnalysis": "CORRETA. Corresponde exatamente à sequência: (2) Deserção, (3) Abandono de posto, (5) Condescendência criminosa, (1) Motim e (4) Peculato culposo."
+        },
+        {
+          "letter": "C",
+          "text": "2 – 3 – 1 – 5 – 4",
+          "distractorAnalysis": "ERRADA. Troca condescendência criminosa (5) por motim (1) na terceira e quarta linhas."
+        },
+        {
+          "letter": "D",
+          "text": "2 – 3 – 4 – 1 – 5",
+          "distractorAnalysis": "ERRADA. Inverte peculato culposo (4) e condescendência criminosa (5)."
+        },
+        {
+          "letter": "E",
+          "text": "1 – 3 – 5 – 2 – 4",
+          "distractorAnalysis": "ERRADA. Inverte motim (1) e deserção (2): a primeira linha trata do prazo de mais de oito dias (deserção)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Fundamento objetivo da questão inédita."
+      }
+    }
+  ]
+}

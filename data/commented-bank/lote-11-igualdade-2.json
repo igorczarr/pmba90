@@ -1,0 +1,1678 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Igualdade Racial e de Gênero)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-IRG-034",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 34,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Constituição Federal de 1988 estabelece bases fundamentais para a igualdade de gênero e o enfrentamento da violência doméstica. Com base nos arts. 5º, I, e 226, §§ 5º e 8º, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "A CF/88 determina que homens e mulheres são iguais em direitos e obrigações (art. 5º, I), que os direitos e deveres referentes à sociedade conjugal são exercidos igualmente por ambos (art. 226, § 5º) e que o Estado assegurará assistência à família, criando mecanismos para coibir a violência no âmbito de suas relações (art. 226, § 8º).",
+      "deepExplanation": "Os pilares constitucionais da proteção de gênero e da Lei Maria da Penha estão diretamente no texto de 1988: (1) art. 5º, I: igualdade em direitos e obrigações entre homens e mulheres, nos termos da Constituição; (2) art. 226, § 5º: extinção da antiga 'chefia marital' do Código Civil de 1916, dispondo que os direitos e deveres da sociedade conjugal são exercidos igualmente pelo homem e pela mulher; e (3) art. 226, § 8º: obrigação estatal de assegurar assistência à família na pessoa de cada um dos que a integram, criando mecanismos para coibir a violência no âmbito de suas relações.",
+      "legalFoundation": "Arts. 5º, I; e 226, §§ 5º e 8º, da Constituição Federal de 1988.",
+      "resolutionStrategy": "1) Reconheça a isonomia conjugal (art. 226, § 5º). 2) Confirme o dever estatal expresso de coibir a violência familiar (art. 226, § 8º). 3) Rejeite teses de intervenção mínima absoluta ou submissão doméstica.",
+      "trapAnalysis": "A banca costuma afirmar que o Estado deve abster-se de intervir na violência doméstica por força da inviolabilidade da vida privada familiar.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Por força do princípio da proteção da privacidade familiar, o Estado está impedido de criar mecanismos legais para coibir a violência dentro do lar.",
+          "distractorAnalysis": "Errada. O art. 226, § 8º, da CF/88 obriga expressamente o Estado a criar mecanismos para coibir a violência no âmbito das relações familiares."
+        },
+        {
+          "letter": "B",
+          "text": "Na sociedade conjugal, prevalece constitucionalmente o poder decisório do cônjuge masculino sobre a administração patrimonial e a educação dos filhos.",
+          "distractorAnalysis": "Errada. O art. 226, § 5º, extinguiu essa hierarquia, fixando igualdade plena de direitos e deveres entre homem e mulher na sociedade conjugal."
+        },
+        {
+          "letter": "C",
+          "text": "A igualdade entre homens e mulheres prevista no art. 5º, I, proíbe qualquer diferenciação legal de proteção, inclusive normas específicas de combate à violência contra a mulher.",
+          "distractorAnalysis": "Errada. O STF declarou plenamente constitucional a Lei Maria da Penha (ADC 19) justamente como concretização da igualdade material e do art. 226, § 8º."
+        },
+        {
+          "letter": "D",
+          "text": "Homens e mulheres são iguais em direitos e obrigações, sendo dever do Estado assegurar assistência à família na pessoa de cada um dos que a integram e criar mecanismos para coibir a violência no âmbito de suas relações.",
+          "distractorAnalysis": "Correta. Consolida com precisão os comandos dos arts. 5º, I, e 226, § 8º, da Constituição Federal de 1988."
+        },
+        {
+          "letter": "E",
+          "text": "A assistência estatal prevista no art. 226, § 8º, destina-se exclusivamente ao casal unido por casamento civil religioso, excluindo uniões estáveis.",
+          "distractorAnalysis": "Errada. A proteção constitucional e familiar abrange as diversas entidades familiares, inclusive uniões estáveis e famílias monoparentais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Os arts. 5º, I, e 226, §§ 5º e 8º, da CF/88 consagram a igualdade entre homens e mulheres e o dever estatal de criar mecanismos para coibir a violência no âmbito das relações familiares."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-035",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 35,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No plano internacional, dois tratados desempenham papel estruturante na edição da Lei Maria da Penha (Lei nº 11.340/2006) e no enfrentamento à violência contra a mulher no Brasil: a Convenção de Belém do Pará (1994) e a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW, 1979). Assinale a alternativa correta acerca da Convenção de Belém do Pará.",
+      "objectiveExplanation": "A Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher (Convenção de Belém do Pará, promulgada pelo Decreto nº 1.973/1996) reconhece a violência contra a mulher como violação de direitos humanos, abrangendo violência física, sexual e psicológica tanto na esfera pública quanto na esfera privada.",
+      "deepExplanation": "A própria ementa e o art. 1º da Lei Maria da Penha referem-se expressamente à Convenção sobre a Eliminação de Todas as Formas de Discriminação contra as Mulheres (CEDAW) e à Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher (**Convenção de Belém do Pará**, adotada pela OEA em 1994 e internalizada pelo Decreto nº 1.973/1996). Belém do Pará foi o primeiro tratado internacional juridicamente vinculante a reconhecer expressamente que a violência contra a mulher constitui violação dos direitos humanos e abrange condutas ocorridas no âmbito privado (família/unidade doméstica), na comunidade ou perpetradas/toleradas pelo Estado.",
+      "legalFoundation": "Convenção de Belém do Pará (Decreto nº 1.973/1996); CEDAW (Decreto nº 4.377/2002); art. 1º da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Conecte a Convenção de Belém do Pará à OEA (sistema interamericano) e ao combate à violência contra a mulher. 2) Confirme que abrange esfera pública E privada. 3) Rejeite alternativas que digam ser norma não vinculante ou restrita a crimes de guerra.",
+      "trapAnalysis": "A banca costuma trocar 'Convenção de Belém do Pará' por tratados de outra temática (como trabalho ou meio ambiente) ou afirmar que ela só trata de violência estatal em conflitos armados.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Define a violência contra a mulher como qualquer ato ou conduta baseada no gênero que cause morte, dano ou sofrimento físico, sexual ou psicológico, tanto na esfera pública quanto na esfera privada.",
+          "distractorAnalysis": "Correta. Corresponde ao conceito central previsto no art. 1º da Convenção Interamericana de Belém do Pará (Decreto nº 1.973/1996)."
+        },
+        {
+          "letter": "B",
+          "text": "Limita-se à repressão de violência praticada por agentes estatais durante conflitos armados internacionais, não alcançando relações domésticas.",
+          "distractorAnalysis": "Errada. A Convenção de Belém do Pará abrange expressamente a violência no âmbito familiar, doméstico, comunitário e estatal."
+        },
+        {
+          "letter": "C",
+          "text": "Não foi ratificada pelo Brasil, servindo apenas como recomendação diplomática sem força jurídica no ordenamento interno.",
+          "distractorAnalysis": "Errada. Foi ratificada e promulgada pelo Decreto nº 1.973/1996, fundamentando expressamente o art. 1º da Lei Maria da Penha."
+        },
+        {
+          "letter": "D",
+          "text": "Estabelece que os Estados devem abster-se de punir criminalmente a violência doméstica, priorizando sempre a conciliação privada entre cônjuges.",
+          "distractorAnalysis": "Errada. Ao contrário, impõe aos Estados o dever de atuar com a devida diligência para prevenir, investigar, punir e erradicar a violência contra a mulher."
+        },
+        {
+          "letter": "E",
+          "text": "Foi elaborada no âmbito da Organização Internacional do Trabalho (OIT) com objeto exclusivo de regulamentar a licença-maternidade.",
+          "distractorAnalysis": "Errada. Trata-se de tratado da Organização dos Estados Americanos (OEA) voltado especificamente à prevenção, punição e erradicação da violência contra a mulher."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A Convenção de Belém do Pará (Decreto nº 1.973/1996) qualifica a violência contra a mulher como violação aos direitos humanos abrangendo danos físicos, sexuais ou psicológicos tanto na esfera pública quanto na privada."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-036",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01",
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 36,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No estudo contemporâneo da igualdade de gênero e dos direitos humanos aplicados à segurança pública, diferencia-se o conceito de 'sexo' do conceito de 'gênero', bem como se observa a articulação entre gênero e raça. Assinale a alternativa correta.",
+      "objectiveExplanation": "Enquanto 'sexo' refere-se às características biológicas e anatômicas, 'gênero' designa a construção social, cultural e histórica dos papéis, expectativas e relações de poder atribuídos a homens e mulheres, que se entrecruza com marcadores raciais produzindo vulnerabilidades específicas.",
+      "deepExplanation": "Em provas de Igualdade Racial e de Gênero, é recorrente cobrar a distinção analítica básica: sexo remete a atributos biológicos, enquanto **gênero** diz respeito à construção social, histórica e cultural que atribui papéis, comportamentos e hierarquias assimétricas de poder entre o masculino e o feminino. Quando analisada sob a ótica interseccional, a desigualdade de gênero não atinge todas as mulheres da mesma forma: mulheres negras, por exemplo, enfrentam historicamente índices mais elevados de violência letal, precariedade laboral e mortalidade materna.",
+      "legalFoundation": "Art. 1º, parágrafo único, III, da Lei nº 12.288/2010 (desigualdade de gênero e raça); art. 5º da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Associe 'sexo' → dimensão biológica. 2) Associe 'gênero' → construção social/cultural e relações de poder. 3) Rejeite afirmações que tratem papéis de submissão como naturais ou biológicos.",
+      "trapAnalysis": "A banca costuma inverter os termos (dizer que gênero é imutável/biológico e sexo é cultural) ou naturalizar a desigualdade doméstica como decorrência biológica inevitável.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O conceito de gênero refere-se exclusivamente a características genéticas e cromossômicas imutáveis, sem qualquer relação com cultura ou história.",
+          "distractorAnalysis": "Errada. Essa descrição corresponde ao conceito biológico de sexo; gênero diz respeito a construções sociais, históricas e culturais."
+        },
+        {
+          "letter": "B",
+          "text": "Os papéis sociais de cuidado doméstico e submissão atribuídos historicamente às mulheres decorrem de determinação biológica imutável, não podendo ser alterados por políticas públicas.",
+          "distractorAnalysis": "Errada. Trata-se de papéis socialmente construídos e historicamente mutáveis, passíveis de transformação por políticas de igualdade."
+        },
+        {
+          "letter": "C",
+          "text": "O Estatuto da Igualdade Racial proíbe que políticas públicas considerem a vulnerabilidade específica de mulheres negras.",
+          "distractorAnalysis": "Errada. Ao contrário, o art. 1º, parágrafo único, III, da Lei nº 12.288/2010 reconhece expressamente o conceito de 'desigualdade de gênero e raça'."
+        },
+        {
+          "letter": "D",
+          "text": "A violência baseada no gênero atinge de maneira estatística e socialmente idêntica todas as mulheres, independentemente de raça ou classe social.",
+          "distractorAnalysis": "Errada. Os dados sociológicos e a perspectiva interseccional demonstram impactos diferenciados e mais agudos sobre mulheres negras e em maior vulnerabilidade socioeconômica."
+        },
+        {
+          "letter": "E",
+          "text": "Gênero compreende a construção social, cultural e histórica de papéis e relações de poder associados a homens e mulheres, que interage com raça e classe produzindo desigualdades específicas reconhecidas inclusive no conceito de 'desigualdade de gênero e raça' da Lei nº 12.288/2010.",
+          "distractorAnalysis": "Correta. Articula corretamente os conceitos de gênero e raça com respaldo no art. 1º, parágrafo único, III, da Lei nº 12.288/2010."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Gênero é categoria social e histórica relativa a papéis e relações de poder, articulando-se à raça no conceito legal de desigualdade de gênero e raça previsto no art. 1º, parágrafo único, III, da Lei nº 12.288/2010."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-037",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 37,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 5º da Lei nº 11.340/2006 (Lei Maria da Penha), configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial em determinados âmbitos. NÃO integra o rol legal de âmbitos do art. 5º:",
+      "objectiveExplanation": "Os três âmbitos do art. 5º da Lei Maria da Penha são: I – unidade doméstica (incluindo esporadicamente agregadas); II – família (laços naturais, afinidade ou vontade expressa); e III – qualquer relação íntima de afeto. O conflito meramente comercial ou condominial entre vizinhos sem vínculo doméstico, familiar ou afetivo não atrai a Lei Maria da Penha.",
+      "deepExplanation": "O art. 5º delimita taxativamente os três cenários de incidência da Lei nº 11.340/2006:\n- **I – Unidade doméstica**: espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas (ex.: empregada doméstica que reside no local).\n- **II – Família**: comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa.\n- **III – Qualquer relação íntima de afeto**: na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação.\nA simples briga de trânsito ou desavença entre vizinhos estranhos (sem vínculo doméstico, familiar ou íntimo de afeto) não atrai o rito da Lei Maria da Penha, seguindo o rito penal comum.",
+      "legalFoundation": "Art. 5º, I, II e III, da Lei nº 11.340/2006 (Lei Maria da Penha).",
+      "resolutionStrategy": "1) Memorize os 3 âmbitos do art. 5º: Unidade doméstica / Família / Relação íntima de afeto. 2) Identifique o comando negativo ('NÃO integra'). 3) Assinale a situação desprovida desses três vínculos e sem relação baseada no gênero.",
+      "trapAnalysis": "A banca costuma incluir a 'empregada doméstica esporadicamente agregada' ou o 'ex-namorado sem coabitação' para confundir o candidato e testar se ele sabe que ambas atraem a Lei Maria da Penha.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O âmbito da unidade doméstica, compreendida como o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas.",
+          "distractorAnalysis": "Errada para o comando negativo, pois reproduz literalmente o âmbito previsto no art. 5º, I, da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "B",
+          "text": "A discussão esporádica por vaga de garagem entre dois vizinhos desconhecidos que nunca mantiveram relação doméstica, familiar ou íntima de afeto.",
+          "distractorAnalysis": "Correta (exceção pedida). Não há vínculo de unidade doméstica, família ou relação íntima de afeto capaz de atrair o art. 5º da Lei Maria da Penha."
+        },
+        {
+          "letter": "C",
+          "text": "O âmbito da família, compreendida como a comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa.",
+          "distractorAnalysis": "Errada para o comando negativo, pois reproduz literalmente o art. 5º, II, da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "D",
+          "text": "Qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação.",
+          "distractorAnalysis": "Errada para o comando negativo, pois reproduz literalmente o art. 5º, III, da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "E",
+          "text": "A violência praticada por ex-companheiro após o término do relacionamento, desde que motivada pelo gênero no contexto da relação pretérita.",
+          "distractorAnalysis": "Errada para o comando negativo, pois o art. 5º, III, alcança expressamente situações em que o agressor 'tenha convivido' com a ofendida."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Conforme o art. 5º da Lei nº 11.340/2006, exige-se vínculo de unidade doméstica, família ou relação íntima de afeto; meras desavenças condominiais entre estranhos não atraem a lei."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-038",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 38,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Clara manteve relacionamento homoafetivo de namoro com Júlia durante oito meses, porém ambas sempre residiram em casas separadas. Após o término, Júlia passou a ameaçar e perseguir Clara inconformada com o fim do vínculo. À luz da Lei nº 11.340/2006 e da Súmula 600 do STJ, assinale a alternativa correta.",
+      "objectiveExplanation": "A Lei Maria da Penha aplica-se ao caso porque as relações pessoais do art. 5º independem de orientação sexual (parágrafo único) e não se exige coabitação entre autora e vítima para a configuração da violência doméstica e familiar (Súmula 600 do STJ).",
+      "deepExplanation": "Esta questão combina dois pilares cobradíssimos pela FCC e pela IBFC:\n1) **Art. 5º, parágrafo único, da Lei nº 11.340/2006**: as relações pessoais enunciadas no artigo independem de orientação sexual — ou seja, **uma mulher também pode figurar como sujeito ativo (agressora)** no âmbito da Lei Maria da Penha, inclusive em união ou namoro homoafetivo feminino.\n2) **Súmula 600 do STJ**: 'Para a configuração da violência doméstica e familiar prevista no artigo 5º da Lei n. 11.340/2006 (Lei Maria da Penha) **não se exige a coabitação** entre autor e vítima.'\nPortanto, tanto a ausência de residência comum quanto o fato de a agressora ser mulher não afastam a incidência protetiva da lei.",
+      "legalFoundation": "Art. 5º, III e parágrafo único, da Lei nº 11.340/2006; Súmula 600 do STJ.",
+      "resolutionStrategy": "1) Confira o sujeito ativo: pode ser homem OU mulher (ex.: companheira, mãe, filha, irmã). 2) Confira a orientação sexual: independe (parágrafo único). 3) Confira a coabitação: dispensada (Súmula 600 do STJ).",
+      "trapAnalysis": "As duas armadilhas clássicas são exigir que o agressor seja necessariamente do sexo masculino e exigir que o casal more sob o mesmo teto para aplicar a Lei Maria da Penha.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Não se aplica a Lei Maria da Penha porque o polo ativo dos atos de violência deve ser ocupado exclusivamente por pessoa do sexo masculino.",
+          "distractorAnalysis": "Errada. O sujeito passivo deve ser mulher (ou pessoa com identidade de gênero feminina), mas o sujeito ativo pode ser homem ou mulher (ex.: companheira, irmã, mãe, patroa)."
+        },
+        {
+          "letter": "B",
+          "text": "A ausência de coabitação sob o mesmo teto impede a caracterização de violência doméstica e familiar, conforme jurisprudência do STJ.",
+          "distractorAnalysis": "Errada. A Súmula 600 do STJ afirma exatamente o oposto: não se exige coabitação entre autor e vítima."
+        },
+        {
+          "letter": "C",
+          "text": "Aplica-se a Lei Maria da Penha, pois as relações pessoais do art. 5º independem de orientação sexual e, nos termos da Súmula 600 do STJ, não se exige coabitação entre autora e vítima.",
+          "distractorAnalysis": "Correta. Integra com exatidão o art. 5º, parágrafo único, da Lei nº 11.340/2006 e o enunciado literal da Súmula 600 do STJ."
+        },
+        {
+          "letter": "D",
+          "text": "A Lei Maria da Penha abrange relações homoafetivas apenas se houver casamento civil formalizado em cartório há mais de dois anos.",
+          "distractorAnalysis": "Errada. A lei abrange qualquer relação íntima de afeto, sem exigir casamento formal nem tempo mínimo de convivência."
+        },
+        {
+          "letter": "E",
+          "text": "O término do relacionamento antes das ameaças afasta definitivamente a incidência da Lei nº 11.340/2006, devendo o caso tramitar no Juizado Especial Criminal.",
+          "distractorAnalysis": "Errada. O art. 5º, III, alcança expressamente situações em que o agressor 'tenha convivido' com a ofendida, desde que presente a relação de gênero."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 5º, parágrafo único, da Lei nº 11.340/2006 abrange relações independentemente de orientação sexual, e a Súmula 600 do STJ dispensa coabitação para configurar violência doméstica e familiar."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-039",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 39,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Beatriz, mulher transexual que ainda não havia realizado cirurgia de transgenitalização nem alterado seu registro civil, sofreu agressões físicas e ameaças de seu companheiro em razão da convivência íntima e do gênero. Ao comparecer à delegacia, requereu medidas protetivas de urgência da Lei Maria da Penha. Conforme a jurisprudência consolidada do STJ, assinale a alternativa correta.",
+      "objectiveExplanation": "O STJ firmou entendimento no sentido de que a Lei Maria da Penha aplica-se às mulheres transexuais em situação de violência doméstica e familiar, independentemente de cirurgia de redesignação sexual ou retificação do registro civil, adotando-se o critério de identidade de gênero.",
+      "deepExplanation": "No julgamento do REsp 1.977.124/SP, a Sexta Turma do STJ estabeleceu marco paradigmático afirmando que **a Lei nº 11.340/2006 protege mulheres transexuais**, pois a violência doméstica e familiar está fundamentada em uma questão de **gênero** (construção social), e não meramente no sexo biológico. Por conseguinte, não se exige cirurgia de transgenitalização nem prévia alteração de prenome/sexo nos documentos civis para que a mulher trans receba medidas protetivas de urgência e toda a tutela da Lei Maria da Penha.",
+      "legalFoundation": "Arts. 2º e 5º da Lei nº 11.340/2006; jurisprudência do STJ (REsp 1.977.124/SP).",
+      "resolutionStrategy": "1) Reconheça o fundamento da Lei Maria da Penha: proteção em razão do GÊNERO (não apenas sexo biológico). 2) Confirme a desnecessidade de cirurgia ou alteração registral para o acolhimento protetivo da mulher trans.",
+      "trapAnalysis": "A banca costuma impor como condição a cirurgia de redesignação sexual ou a retificação prévia no registro civil para reconhecer a proteção da Lei nº 11.340/2006.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As medidas protetivas da Lei Maria da Penha só podem ser concedidas à mulher transexual após a realização comprovada de cirurgia de transgenitalização.",
+          "distractorAnalysis": "Errada. O STJ expressamente afasta a exigência de cirurgia de redesignação sexual como requisito de proteção."
+        },
+        {
+          "letter": "B",
+          "text": "A proteção da Lei nº 11.340/2006 depende de prévia averbação da mudança de nome e sexo no registro civil por sentença transitada em julgado.",
+          "distractorAnalysis": "Errada. A proteção legal orienta-se pela identidade de gênero e pela situação de vulnerabilidade, independentemente da retificação registral."
+        },
+        {
+          "letter": "C",
+          "text": "A Lei Maria da Penha adota exclusivamente o critério biológico de sexo atribuído no nascimento, não admitindo proteção a mulheres transexuais.",
+          "distractorAnalysis": "Errada. A lei adota a perspectiva de gênero, alcançando mulheres cisgênero e transexuais em situação de violência doméstica e familiar."
+        },
+        {
+          "letter": "D",
+          "text": "O pedido deve ser obrigatoriamente remetido ao Juizado Especial Criminal, pois a relação não integra o art. 5º da Lei nº 11.340/2006.",
+          "distractorAnalysis": "Errada. Estando configurada violência baseada no gênero no âmbito de relação íntima de afeto, aplica-se a Lei Maria da Penha e veda-se a Lei nº 9.099/1995."
+        },
+        {
+          "letter": "E",
+          "text": "A Lei Maria da Penha é aplicável à proteção de Beatriz, pois tutela a mulher sob a perspectiva de gênero, abrangendo mulheres transexuais independentemente de cirurgia de transgenitalização ou alteração do registro civil.",
+          "distractorAnalysis": "Correta. Alinha-se integralmente ao entendimento consolidado pelo STJ quanto à incidência da Lei nº 11.340/2006 em favor de mulheres transexuais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme jurisprudência do STJ, a Lei nº 11.340/2006 protege mulheres sob a ótica de gênero, aplicando-se às mulheres transexuais independentemente de cirurgia ou alteração registral."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-040",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 40,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sem jamais desferir agressão física, Carlos passou a vigiar constantemente o celular de sua esposa Helena, proibi-la de visitar seus familiares, isolá-la de amigos e humilhá-la diariamente mediante chantagens e manipulação, causando-lhe severo dano emocional e queda acentuada da autoestima. Nos termos do art. 7º da Lei nº 11.340/2006, essa conduta configura especificamente violência:",
+      "objectiveExplanation": "Condutas que causam dano emocional, diminuição da autoestima, constrangimento, manipulação, isolamento, vigilância constante e chantagem configuram violência psicológica, nos termos do art. 7º, II, da Lei nº 11.340/2006 (além de poder tipificar o crime do art. 147-B do Código Penal).",
+      "deepExplanation": "O art. 7º, II, da Lei Maria da Penha traz definição extensa e muito cobrada da **violência psicológica**: qualquer conduta que cause dano emocional e diminuição da autoestima, ou que prejudique e perturbe o pleno desenvolvimento, ou que vise degradar ou controlar ações, comportamentos, crenças e decisões mediante ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante, perseguição contumaz, insulto, chantagem, violação de sua intimidade, ridicularização, exploração e limitação do direito de ir e vir ou qualquer outro meio que cause prejuízo à saúde psicológica e à autodeterminação. Lembre-se ainda que a Lei nº 14.188/2021 tipificou o crime autônomo de violência psicológica contra a mulher no art. 147-B do Código Penal (reclusão de 6 meses a 2 anos e multa).",
+      "legalFoundation": "Art. 7º, II, da Lei nº 11.340/2006; art. 147-B do Código Penal.",
+      "resolutionStrategy": "1) Leia as condutas: vigilância constante + isolamento + chantagem + manipulação + dano emocional. 2) Classifique conforme os incisos do art. 7º: física (I), psicológica (II), sexual (III), patrimonial (IV), moral (V).",
+      "trapAnalysis": "A banca costuma confundir violência psicológica (art. 7º, II — dano emocional/controle/isolamento) com violência moral (art. 7º, V — exclusivamente calúnia, difamação ou injúria).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Física, porque o controle do direito de ir e vir e a vigilância equiparam-se legalmente a lesão corporal grave.",
+          "distractorAnalysis": "Errada. A violência física (inciso I) consiste em conduta que ofenda a integridade ou saúde corporal da mulher."
+        },
+        {
+          "letter": "B",
+          "text": "Moral, porque o art. 7º, V, define como violência moral o isolamento familiar e a vigilância constante do celular.",
+          "distractorAnalysis": "Errada. Violência moral (inciso V) é restrita a condutas que configurem calúnia, difamação ou injúria."
+        },
+        {
+          "letter": "C",
+          "text": "Patrimonial, pois o monitoramento do aparelho celular envolve bem móvel de uso pessoal.",
+          "distractorAnalysis": "Errada. Violência patrimonial (inciso IV) refere-se à retenção, subtração ou destruição de objetos, instrumentos de trabalho, documentos, bens e recursos econômicos."
+        },
+        {
+          "letter": "D",
+          "text": "Psicológica, prevista no art. 7º, II, da Lei nº 11.340/2006, por abranger isolamento, vigilância constante, manipulação, chantagem e dano emocional.",
+          "distractorAnalysis": "Correta. Corresponde literalmente às condutas elencadas no inciso II do art. 7º da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "E",
+          "text": "Atípica e irrelevante para a Lei Maria da Penha, já que a norma exige marca de agressão física comprovada por exame de corpo de delito.",
+          "distractorAnalysis": "Errada. A Lei Maria da Penha protege cinco formas de violência (física, psicológica, sexual, patrimonial e moral), não exigindo agressão física."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Isolamento, vigilância constante, chantagem, manipulação e dano emocional integram expressamente a violência psicológica definida no art. 7º, II, da Lei nº 11.340/2006."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-041",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 41,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com o art. 7º, III, da Lei nº 11.340/2006 (Lei Maria da Penha), configura violência sexual contra a mulher qualquer conduta que a constranja a presenciar, manter ou participar de relação sexual não desejada, bem como aquela que:",
+      "objectiveExplanation": "O art. 7º, III, inclui expressamente impedir a mulher de usar qualquer método contraceptivo, forçá-la ao matrimônio, à gravidez, ao aborto ou à prostituição, mediante coação, chantagem, suborno ou manipulação, ou limitar/anular o exercício de seus direitos sexuais e reprodutivos.",
+      "deepExplanation": "A definição de **violência sexual** na Lei Maria da Penha (art. 7º, III) é muito mais ampla do que o crime de estupro: abrange inclusive constranger a presenciar relação sexual não desejada, induzir a comercializar ou utilizar de qualquer modo a sua sexualidade, **impedir a mulher de usar qualquer método contraceptivo**, **forçá-la ao matrimônio, à gravidez, ao aborto ou à prostituição**, e limitar ou anular o exercício de seus direitos sexuais e reprodutivos — mesmo dentro do casamento ou da união estável.",
+      "legalFoundation": "Art. 7º, III, da Lei nº 11.340/2006 (Lei Maria da Penha).",
+      "resolutionStrategy": "1) Reconheça os elementos que vão além do contato físico sexual direto: método contraceptivo, matrimônio forçado, gravidez, aborto, prostituição e direitos reprodutivos. 2) Rejeite o mito de 'débito conjugal' obrigatório.",
+      "trapAnalysis": "A banca costuma classificar 'impedir uso de método contraceptivo' como violência apenas física ou psicológica, ou sugerir que o casamento legitima relações sexuais não consentidas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Impeça a mulher de usar qualquer método contraceptivo ou a force ao matrimônio, à gravidez, ao aborto ou à prostituição, mediante coação, chantagem, suborno ou manipulação, ou limite ou anule o exercício de seus direitos sexuais e reprodutivos.",
+          "distractorAnalysis": "Correta. Reproduz fielmente o art. 7º, III, da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "B",
+          "text": "Ocorra exclusivamente fora da constância do casamento, pois a relação sexual entre cônjuges configura cumprimento regular de dever conjugal.",
+          "distractorAnalysis": "Errada. Não existe 'direito' ao sexo forçado no casamento; a violência sexual alcança plenamente cônjuges e companheiros."
+        },
+        {
+          "letter": "C",
+          "text": "Subtraia dinheiro da conta bancária conjunta ou retenha o cartão de salário da mulher para impedir sua autonomia financeira.",
+          "distractorAnalysis": "Errada. Essa conduta configura violência patrimonial (art. 7º, IV), e não violência sexual."
+        },
+        {
+          "letter": "D",
+          "text": "Exija obrigatoriamente conjunção carnal com emprego de arma de fogo para que seja reconhecida no âmbito doméstico.",
+          "distractorAnalysis": "Errada. A definição abrange até constranger a presenciar relação sexual não desejada ou impedir o uso de contraceptivos, sem exigir conjunção carnal nem arma de fogo."
+        },
+        {
+          "letter": "E",
+          "text": "Atribua falsamente à mulher a prática de fato definido como crime perante colegas de trabalho e vizinhos.",
+          "distractorAnalysis": "Errada. Trata-se de calúnia, configurando violência moral (art. 7º, V), e não violência sexual."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 7º, III, da Lei nº 11.340/2006 abrange expressamente impedir uso de contraceptivos, forçar matrimônio, gravidez, aborto ou prostituição e limitar ou anular direitos sexuais e reprodutivos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-042",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 42,
+      "questionType": "associacao",
+      "commandType": "association",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No âmbito da Lei nº 11.340/2006 (art. 7º), associe corretamente os casos concretos às respectivas formas de violência doméstica e familiar:\n\nI. Roberto rasgou o passaporte, a carteira de trabalho e destruiu o notebook utilizado por sua companheira para trabalhar.\nII. Roberto publicou mensagem em grupo da família imputando falsamente à companheira o crime de furto de dinheiro do sogro.\n\nOs itens I e II configuram, respectivamente, violência:",
+      "objectiveExplanation": "A destruição de documentos pessoais e instrumentos de trabalho (item I) configura violência patrimonial (art. 7º, IV). A imputação falsa de fato definido como crime — calúnia (item II) — configura violência moral (art. 7º, V).",
+      "deepExplanation": "A distinção entre violência patrimonial e violência moral é direta no art. 7º da Lei Maria da Penha:\n- **Violência patrimonial (inciso IV)**: qualquer conduta que configure retenção, subtração, destruição parcial ou total de seus objetos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos econômicos, incluindo os destinados a satisfazer suas necessidades.\n- **Violência moral (inciso V)**: qualquer conduta que configure **calúnia, difamação ou injúria**.\nObs.: Lembre-se de que, com a Lei nº 14.994/2024, os crimes contra a honra praticados contra a mulher por razões da condição do sexo feminino passaram a ter pena aplicada em **dobro** (art. 141, § 3º, do CP)!",
+      "legalFoundation": "Art. 7º, IV e V, da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Item I: documentos + notebook (instrumento de trabalho) → patrimonial. 2) Item II: imputação falsa de crime (calúnia) → moral. 3) Combine na ordem exata: patrimonial e moral.",
+      "trapAnalysis": "A banca costuma inverter a ordem das duas categorias ou rotular a calúnia como violência psicológica (art. 7º, II).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Moral e patrimonial.",
+          "distractorAnalysis": "Errada. Os rótulos estão invertidos: o item I é violência patrimonial e o item II é violência moral."
+        },
+        {
+          "letter": "B",
+          "text": "Patrimonial e moral.",
+          "distractorAnalysis": "Correta. O item I se amolda ao art. 7º, IV (destruição de documentos e instrumentos de trabalho) e o item II ao art. 7º, V (calúnia)."
+        },
+        {
+          "letter": "C",
+          "text": "Patrimonial e psicológica.",
+          "distractorAnalysis": "Errada. Embora possa gerar abalo emocional reflexo, a imputação falsa de crime (calúnia) é tipificada especificamente como violência moral (inciso V)."
+        },
+        {
+          "letter": "D",
+          "text": "Física e moral.",
+          "distractorAnalysis": "Errada. A destruição de objetos e documentos não ofende diretamente a integridade corporal, sendo violência patrimonial (inciso IV)."
+        },
+        {
+          "letter": "E",
+          "text": "Econômica e sexual.",
+          "distractorAnalysis": "Errada. A Lei Maria da Penha adota a denominação 'patrimonial' (não econômica isolada) e não há violência sexual no item II."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O item I caracteriza violência patrimonial (art. 7º, IV) e o item II caracteriza violência moral por configurar calúnia (art. 7º, V)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-043",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 43,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do atendimento pela autoridade policial à mulher em situação de violência doméstica e familiar, previsto nos arts. 10-A e 11 da Lei nº 11.340/2006, assinale a alternativa correta.",
+      "objectiveExplanation": "O art. 10-A garante atendimento preferencialmente por servidoras do sexo feminino previamente capacitadas, e o art. 11 elenca providências policiais como garantir proteção policial, encaminhar a ofendida ao hospital/IML, fornecer transporte para abrigo seguro quando houver risco de vida e acompanhá-la para retirar seus pertences.",
+      "deepExplanation": "O protocolo policial na Lei Maria da Penha (arts. 10-A e 11) é essencial na rotina do Soldado da PMBA:\n- **Art. 10-A**: é direito da mulher em situação de violência o atendimento policial e pericial especializado, ininterrupto e prestado por servidores — **preferencialmente do sexo feminino** — previamente capacitados. Na inquirição, devem-se evitar revitimização e questionamentos sobre a vida privada sem pertinência.\n- **Art. 11**: a autoridade policial deverá, entre outras providências: I – garantir proteção policial, comunicando de imediato o MP e o Judiciário; II – encaminhar a ofendida ao hospital/posto de saúde e ao IML; III – fornecer transporte para a ofendida e seus dependentes para abrigo ou local seguro, quando houver risco de vida; IV – se necessário, acompanhar a ofendida para assegurar a retirada de seus pertences do local da ocorrência ou domicílio familiar; V – informar os direitos conferidos pela lei e os serviços disponíveis.",
+      "legalFoundation": "Arts. 10-A e 11 da Lei nº 11.340/2006 (Lei Maria da Penha).",
+      "resolutionStrategy": "1) Verifique o termo 'preferencialmente' (e não 'exclusivamente') quanto a servidoras mulheres no art. 10-A. 2) Confira o dever de evitar revitimização e de acompanhar a retirada de pertences (art. 11, IV). 3) Descarte ordens de 'não intervir sem autorização judicial'.",
+      "trapAnalysis": "A banca costuma trocar 'preferencialmente do sexo feminino' por 'obrigatoriamente/exclusivamente do sexo feminino' (o que inviabilizaria atendimento imediato se não houver policial mulher no plantão).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se não houver servidora mulher de plantão na unidade, o atendimento policial deve ser obrigatoriamente adiado para o dia útil seguinte.",
+          "distractorAnalysis": "Errada. O atendimento deve ser ininterrupto e prestado preferencialmente (não exclusivamente) por servidoras do sexo feminino."
+        },
+        {
+          "letter": "B",
+          "text": "É vedado aos policiais acompanhar a ofendida ao domicílio familiar para retirada de seus pertences pessoais, ainda que sob risco de agressão.",
+          "distractorAnalysis": "Errada. O art. 11, IV, determina expressamente que a autoridade policial acompanhe a ofendida, se necessário, para assegurar a retirada de seus pertences."
+        },
+        {
+          "letter": "C",
+          "text": "A ofendida tem direito ao atendimento policial especializado e ininterrupto, preferencialmente por servidoras do sexo feminino previamente capacitadas, devendo a autoridade garantir proteção policial, encaminhamento à saúde e acompanhamento para retirada de pertences quando necessário.",
+          "distractorAnalysis": "Correta. Sintetiza fielmente as garantias e deveres previstos nos arts. 10-A e 11 da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "D",
+          "text": "Durante a oitiva policial, exige-se que a vítima relate os fatos em audiência conjunta na mesma sala em que se encontra o agressor, para imediata acareação.",
+          "distractorAnalysis": "Errada. O art. 10-A, § 1º, I, assegura a salvaguarda da integridade física, psíquica e emocional, vedando contato direto com investigados ou agressores."
+        },
+        {
+          "letter": "E",
+          "text": "A Polícia Militar somente pode fornecer transporte para local seguro mediante prévia autorização escrita do juiz da comarca.",
+          "distractorAnalysis": "Errada. O art. 11, III, impõe o fornecimento imediato de transporte pela autoridade policial quando houver risco de vida, independentemente de prévia ordem judicial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Os arts. 10-A e 11 da Lei nº 11.340/2006 garantem atendimento especializado ininterrupto preferencialmente por servidoras capacitadas, proteção policial, encaminhamento à saúde e acompanhamento para retirada de pertences."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-044",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 44,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 155,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em um município do interior da Bahia que NÃO é sede de comarca e no qual NÃO há delegado de polícia disponível no momento da denúncia, uma guarnição da PMBA verifica a existência de risco atual e iminente à integridade física e psicológica de uma mulher e de seus filhos em situação de violência doméstica. À luz do art. 12-C da Lei nº 11.340/2006 (redação vigente, incluindo as alterações até a Lei nº 15.411/2026), assinale a alternativa correta.",
+      "objectiveExplanation": "Pelo art. 12-C, III, quando o município não for sede de comarca e não houver delegado disponível, o próprio policial afastará imediatamente o agressor do lar, comunicando o juiz no prazo máximo de 24 horas, o qual decidirá em igual prazo (24 horas) sobre a manutenção ou revogação da medida, dando ciência concomitante ao Ministério Público.",
+      "deepExplanation": "O art. 12-C da Lei Maria da Penha é um dos dispositivos mais quentes para concursos da Polícia Militar! Atenção às duas camadas atualizadas:\n1) **Hipóteses de risco (caput — redação da Lei nº 15.411/2026)**: verificada a existência de risco atual ou iminente à **vida** ou à integridade **física, sexual, psicológica, moral ou patrimonial** da mulher ou de seus dependentes, o agressor será imediatamente afastado do lar, domicílio ou local de convivência.\n2) **Escala de competência**:\n- Inciso I: autoridade judicial (regra geral, inclusive em sede de comarca).\n- Inciso II: delegado de polícia, quando o município NÃO for sede de comarca.\n- Inciso III: **policial**, quando o município NÃO for sede de comarca E NÃO houver delegado disponível no momento da denúncia.\n3) **Prazos (§ 1º)**: nas hipóteses II e III, o juiz será comunicado no prazo máximo de **24 horas** e decidirá em igual prazo (**24 horas**) sobre manutenção ou revogação, dando ciência ao MP concomitantemente.",
+      "legalFoundation": "Art. 12-C, caput (redação da Lei nº 15.411/2026), I, II, III e § 1º, da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Cheque os dois requisitos cumulativos para atuação do policial: município NÃO é sede de comarca + NÃO há delegado disponível. 2) Confirme os prazos: 24h para comunicar o juiz + 24h para o juiz decidir (com ciência ao MP). 3) Lembre-se de que o caput hoje abrange vida e todas as integridades (física, sexual, psicológica, moral e patrimonial).",
+      "trapAnalysis": "A banca costuma trocar o prazo de 24h por 48h ou 72h, omitir a ciência concomitante ao MP, ou autorizar o policial a afastar o agressor mesmo em município sede de comarca.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A guarnição não pode afastar o agressor em nenhuma hipótese, devendo aguardar o expediente do fórum da comarca vizinha no prazo de até 48 horas.",
+          "distractorAnalysis": "Errada. O art. 12-C, III, autoriza e determina o afastamento imediato pelo policial quando o município não for sede de comarca e não houver delegado disponível."
+        },
+        {
+          "letter": "B",
+          "text": "O policial poderá afastar imediatamente o agressor, devendo comunicar o juiz no prazo máximo de 48 horas, que terá 72 horas para decidir.",
+          "distractorAnalysis": "Errada. Os prazos previstos no § 1º do art. 12-C são de 24 horas para comunicação e 24 horas para decisão judicial."
+        },
+        {
+          "letter": "C",
+          "text": "A medida de afastamento pelo policial do art. 12-C abrange exclusivamente o risco à vida e à integridade física, não alcançando risco à integridade psicológica, sexual, moral ou patrimonial.",
+          "distractorAnalysis": "Errada. A redação vigente do caput do art. 12-C (alterada pela Lei nº 15.411/2026) abrange risco à vida ou à integridade física, sexual, psicológica, moral ou patrimonial."
+        },
+        {
+          "letter": "D",
+          "text": "O policial deverá determinar o afastamento imediato do agressor do lar, comunicando o juiz no prazo máximo de 24 horas, o qual decidirá em igual prazo sobre a manutenção ou revogação da medida, dando ciência ao Ministério Público concomitantemente.",
+          "distractorAnalysis": "Correta. Aplica integralmente os requisitos, a competência e os prazos previstos no art. 12-C, III e § 1º, da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "E",
+          "text": "O afastamento cautelar do lar pelo policial independe de comunicação judicial, mantendo-se válido definitivamente se o agressor não apresentar recurso.",
+          "distractorAnalysis": "Errada. A comunicação judicial em até 24 horas é obrigatória, cabendo ao juiz manter ou revogar a medida."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Conforme o art. 12-C, III e § 1º, da Lei nº 11.340/2006, em município não sede de comarca e sem delegado disponível, o policial afasta o agressor e comunica o juiz em até 24h, que decide em igual prazo com ciência ao MP."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-045",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 45,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Ao atender ocorrência de violência doméstica e familiar contra a mulher, a autoridade policial constata que o agressor possui registro de arma de fogo. De acordo com os arts. 12, VI-A, e 12-C, § 2º, da Lei nº 11.340/2006, assinale a alternativa correta.",
+      "objectiveExplanation": "A autoridade policial deve verificar se o agressor possui registro de porte ou posse de arma de fogo e juntar essa informação aos autos, notificando a ocorrência à instituição responsável pela concessão do registro ou emissão do porte (art. 12, VI-A), sendo ainda vedada a concessão de liberdade provisória ao preso quando houver risco à integridade física da ofendida ou à efetividade da medida protetiva (art. 12-C, § 2º).",
+      "deepExplanation": "A prevenção ao feminicídio e ao escalonamento armado da violência doméstica foi fortalecida pela Lei nº 13.880/2019 e pela Lei nº 13.827/2019. O **art. 12, VI-A**, determina que a autoridade policial verifique se o agressor possui registro de porte ou posse de arma de fogo e, em caso positivo, junte essa informação aos autos e **notifique a ocorrência à instituição responsável** pela concessão do registro ou da emissão do porte, nos termos da Lei nº 10.826/2003 (Estatuto do Desarmamento). E o **art. 12-C, § 2º**, dispõe que, nos casos de risco à integridade física da ofendida ou à efetividade da medida protetiva de urgência, **não será concedida liberdade provisória ao preso**.",
+      "legalFoundation": "Arts. 12, VI-A; 12-C, § 2º; e 18, IV, da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Reconheça o dever policial de checar registro/porte de arma e notificar o órgão emissor (art. 12, VI-A). 2) Confirme a vedação do art. 12-C, § 2º, em caso de risco à integridade física ou à efetividade da MPU. 3) Descarte alternativas que limitem a apreensão de armas a crimes consumados com disparo.",
+      "trapAnalysis": "A banca costuma afirmar que a posse regular de arma pelo agressor (CAC ou policial) impede qualquer restrição cautelar ou que a autoridade policial não precisa notificar o órgão emissor.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se o agressor possuir registro legal de arma de fogo, a autoridade policial fica dispensada de juntar essa informação ao expediente de violência doméstica.",
+          "distractorAnalysis": "Errada. O art. 12, VI-A, impõe expressamente que a informação sobre registro de posse ou porte seja verificada e juntada aos autos."
+        },
+        {
+          "letter": "B",
+          "text": "A instituição responsável pela emissão do porte somente pode ser notificada após condenação criminal transitada em julgado.",
+          "distractorAnalysis": "Errada. A notificação é providência policial imediata prevista no art. 12, VI-A, sem exigir trânsito em julgado."
+        },
+        {
+          "letter": "C",
+          "text": "É proibida a suspensão do porte de arma de fogo quando o agressor for agente público que utilize o armamento para trabalhar.",
+          "distractorAnalysis": "Errada. O art. 22, I, e § 1º, prevê a suspensão da posse ou restrição do porte com comunicação ao órgão competente e ao superior imediato quando necessário, cabendo ao juiz disciplinar eventuais salvaguardas."
+        },
+        {
+          "letter": "D",
+          "text": "Havendo risco à efetividade da medida protetiva, a liberdade provisória deve ser concedida automaticamente pelo delegado mediante pagamento de fiança.",
+          "distractorAnalysis": "Errada. O art. 12-C, § 2º, veda expressamente a liberdade provisória nos casos de risco à integridade física da ofendida ou à efetividade da medida protetiva."
+        },
+        {
+          "letter": "E",
+          "text": "Verificada a existência de registro de porte ou posse de arma de fogo do agressor, a autoridade policial deve juntar essa informação aos autos e notificar a instituição responsável pela concessão, vedando-se a liberdade provisória ao preso quando houver risco à integridade física da ofendida ou à efetividade da medida protetiva.",
+          "distractorAnalysis": "Correta. Consolida exatamente os comandos dos arts. 12, VI-A, e 12-C, § 2º, da Lei nº 11.340/2006."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 12, VI-A, impõe a juntada de informação e notificação ao órgão emissor sobre posse/porte de arma, e o art. 12-C, § 2º, veda liberdade provisória diante de risco à integridade física da ofendida ou à efetividade da MPU."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-046",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 46,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Recebido o expediente com o pedido da ofendida por medidas protetivas de urgência, nos termos do art. 18 da Lei nº 11.340/2006 (Lei Maria da Penha), o juiz deverá, no prazo de:",
+      "objectiveExplanation": "Conforme o art. 18 da Lei nº 11.340/2006, o juiz tem o prazo de 48 (quarenta e oito) horas para conhecer do expediente e do pedido, decidir sobre as medidas protetivas de urgência, encaminhar a ofendida ao órgão de assistência judiciária e comunicar ao Ministério Público.",
+      "deepExplanation": "A memorização dos prazos da Lei Maria da Penha é clássica em provas da FCC e da IBFC:\n- **Art. 12, III** (delegado remete expediente ao juiz): **48 horas**.\n- **Art. 18** (juiz conhece do expediente, decide sobre MPUs, encaminha à assistência judiciária, comunica o MP e determina apreensão imediata de arma de fogo se houver risco): **48 horas**.\n- **Art. 12-C, § 1º** (afastamento do lar por delegado ou policial em município não sede de comarca): **24 horas** para comunicar o juiz e **24 horas** para o juiz decidir.\nNão confunda os prazos de 48h (arts. 12 e 18) com os prazos de 24h (art. 12-C, § 1º)!",
+      "legalFoundation": "Art. 18, I a IV, da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Separe o prazo do art. 18 (regra geral judicial das MPUs = 48 horas) do prazo do art. 12-C, § 1º (ratificação de afastamento policial = 24 horas). 2) Confirme que inclui comunicação ao MP e eventual apreensão imediata de arma.",
+      "trapAnalysis": "A armadilha principal é trocar '48 horas' por '24 horas', '72 horas' ou '5 dias úteis'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "48 horas, conhecer do expediente e do pedido e decidir sobre as medidas protetivas de urgência, determinando ainda, quando couber, a apreensão imediata de arma de fogo sob a posse do agressor.",
+          "distractorAnalysis": "Correta. Reproduz fielmente o prazo e as providências do art. 18, I e IV, da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "B",
+          "text": "24 horas, ouvir previamente o agressor em audiência de justificação como condição obrigatória para conceder qualquer medida protetiva.",
+          "distractorAnalysis": "Errada. O prazo do art. 18 é de 48 horas (e não 24h), e as MPUs podem ser concedidas de imediato, independentemente de audiência prévia das partes (art. 19, § 1º)."
+        },
+        {
+          "letter": "C",
+          "text": "72 horas, sobrestar o pedido até a conclusão do inquérito policial e o oferecimento da denúncia pelo Ministério Público.",
+          "distractorAnalysis": "Errada. O prazo é de 48 horas e as medidas protetivas independem de inquérito policial ou ação penal (art. 19, § 5º)."
+        },
+        {
+          "letter": "D",
+          "text": "5 dias úteis, aguardar o pagamento de custas processuais pela ofendida antes de analisar o pedido.",
+          "distractorAnalysis": "Errada. O prazo é de 48 horas corridas e a atuação judicial em proteção à mulher independe de custas."
+        },
+        {
+          "letter": "E",
+          "text": "10 dias, remeter o expediente ao Juizado Especial Criminal para tentativa prévia de conciliação.",
+          "distractorAnalysis": "Errada. O art. 41 afasta integralmente a Lei nº 9.099/1995 dos crimes praticados com violência doméstica e familiar contra a mulher."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 18 da Lei nº 11.340/2006 fixa o prazo de 48 horas para o juiz decidir sobre as medidas protetivas de urgência e adotar providências como a apreensão imediata de arma de fogo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-047",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 47,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 14.550/2023 incluiu os §§ 4º, 5º e 6º ao art. 19 da Lei nº 11.340/2006 (Lei Maria da Penha), consolidando a natureza autônoma e satisfativa das medidas protetivas de urgência. A respeito dessas regras vigentes, assinale a alternativa correta.",
+      "objectiveExplanation": "As medidas protetivas são concedidas em juízo de cognição sumária a partir do depoimento ou alegações da ofendida (§ 4º), independentemente de tipificação penal, ação penal/cível, inquérito policial ou registro de boletim de ocorrência (§ 5º), e vigoram enquanto persistir risco à integridade da ofendida ou de seus dependentes (§ 6º).",
+      "deepExplanation": "A Lei nº 14.550/2023 pacificou antigas controvérsias jurisprudenciais no art. 19 da Lei Maria da Penha:\n- **§ 4º**: concessão em **juízo de cognição sumária** a partir do depoimento da ofendida perante a autoridade policial ou de suas alegações escritas; só pode ser indeferida no caso de avaliação que conclua pela **inexistência de risco** à integridade física, psicológica, sexual, patrimonial ou moral da ofendida ou de seus dependentes.\n- **§ 5º**: serão concedidas **independentemente** da tipificação penal da violência, do ajuizamento de ação penal ou cível, da existência de inquérito policial ou do registro de boletim de ocorrência.\n- **§ 6º**: **vigorarão enquanto persistir risco** à integridade física, psicológica, sexual, patrimonial ou moral da ofendida ou de seus dependentes (acabando com prazos rígidos automáticos de 90 ou 180 dias!).",
+      "legalFoundation": "Art. 19, §§ 4º, 5º e 6º, da Lei nº 11.340/2006 (incluídos pela Lei nº 14.550/2023).",
+      "resolutionStrategy": "1) Reconheça a autonomia das MPUs: independem de BO, inquérito, ação penal/cível ou tipificação. 2) Confirme a vigência: enquanto persistir o risco (sem prazo fixo de caducidade). 3) Rejeite exigência de prova pericial exaustiva prévia.",
+      "trapAnalysis": "A banca costuma afirmar que a medida protetiva caduca automaticamente em 90 dias ou 6 meses, ou que exige instauração prévia de inquérito policial e registro de boletim de ocorrência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As medidas protetivas têm prazo fixo e improrrogável de 90 dias, extinguindo-se automaticamente mesmo que o risco à vítima permaneça ativo.",
+          "distractorAnalysis": "Errada. Pelo art. 19, § 6º, as medidas vigoram enquanto persistir risco à integridade física, psicológica, sexual, patrimonial ou moral da ofendida ou de seus dependentes."
+        },
+        {
+          "letter": "B",
+          "text": "As medidas protetivas são concedidas em juízo de cognição sumária a partir do depoimento ou alegações da ofendida, independentemente de tipificação penal, ação penal ou cível, inquérito policial ou registro de boletim de ocorrência, vigorando enquanto persistir o risco.",
+          "distractorAnalysis": "Correta. Sintetiza com perfeição os novos §§ 4º, 5º e 6º do art. 19 da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "C",
+          "text": "A concessão de medidas protetivas de urgência depende obrigatoriamente de prévio registro de boletim de ocorrência e de instauração de inquérito policial.",
+          "distractorAnalysis": "Errada. O § 5º dispensa expressamente tanto o inquérito policial quanto o registro de boletim de ocorrência."
+        },
+        {
+          "letter": "D",
+          "text": "As medidas protetivas somente podem ser deferidas após o exaurimento da instrução criminal com sentença condenatória de primeiro grau.",
+          "distractorAnalysis": "Errada. Pelo § 4º, são concedidas em juízo de cognição sumária, inclusive imediatamente pelo juiz antes mesmo de ouvir o agressor."
+        },
+        {
+          "letter": "E",
+          "text": "O arquivamento do inquérito policial acarreta a revogação automática e imediata das medidas protetivas, ainda que persista o risco à vítima.",
+          "distractorAnalysis": "Errada. Como as MPUs possuem natureza autônoma e satisfativa (§§ 5º e 6º), elas não se extinguem automaticamente com o arquivamento se persistir a situação de risco."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Os §§ 4º a 6º do art. 19 da Lei nº 11.340/2006 (Lei nº 14.550/2023) consagram a cognição sumária, a independência de BO/inquérito/ação penal/tipificação e a vigência enquanto persistir o risco."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-048",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 48,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 22 da Lei nº 11.340/2006 elenca medidas protetivas de urgência que obrigam o agressor, em rol exemplificativo. Assinale a alternativa que NÃO corresponde a uma medida prevista expressamente no art. 22.",
+      "objectiveExplanation": "A Lei Maria da Penha proíbe expressamente a aplicação de penas de cesta básica ou prestações pecuniárias (art. 17) e não prevê como medida do art. 22 o pagamento de cesta básica mensal a entidade filantrópica. As demais opções constam literalmente nos incisos I, II, III, VI e VII do art. 22.",
+      "deepExplanation": "As medidas protetivas que obrigam o agressor (art. 22) incluem:\n- I – suspensão da posse ou restrição do porte de armas;\n- II – afastamento do lar, domicílio ou local de convivência;\n- III – proibição de determinadas condutas (aproximação, contato por qualquer meio, frequentação de determinados lugares);\n- IV – restrição ou suspensão de visitas aos dependentes menores;\n- V – prestação de alimentos provisionais ou provisórios;\n- VI – comparecimento do agressor a programas de recuperação e reeducação;\n- VII – acompanhamento psicossocial do agressor.\nJá a imposição de cestas básicas ou prestação pecuniária em favor de terceiros é **expressamente vedada** pelo art. 17 da Lei nº 11.340/2006.",
+      "legalFoundation": "Arts. 17 e 22, I a VII, da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Atenção ao comando 'NÃO corresponde'. 2) Lembre-se da proibição absoluta de cesta básica (art. 17). 3) Confira as demais alternativas nos incisos I, II, III, VI e VII do art. 22.",
+      "trapAnalysis": "A banca costuma colocar 'comparecimento a programas de reeducação' ou 'acompanhamento psicossocial' para confundir com penas restritivas — ambos constam expressamente no art. 22 (incisos VI e VII, incluídos pela Lei nº 13.984/2020).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Suspensão da posse ou restrição do porte de armas, com comunicação ao órgão competente.",
+          "distractorAnalysis": "Errada para o comando negativo, pois consta expressamente no art. 22, I, da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "B",
+          "text": "Comparecimento do agressor a programas de recuperação e reeducação e acompanhamento psicossocial.",
+          "distractorAnalysis": "Errada para o comando negativo, pois essas medidas constam expressamente nos incisos VI e VII do art. 22."
+        },
+        {
+          "letter": "C",
+          "text": "Doação mensal de cestas básicas e prestação pecuniária em favor de instituição filantrópica em substituição ao afastamento do lar.",
+          "distractorAnalysis": "Correta (exceção pedida). Não integra o art. 22 e é expressamente vedada pelo art. 17 da Lei Maria da Penha."
+        },
+        {
+          "letter": "D",
+          "text": "Prestação de alimentos provisionais ou provisórios em favor da ofendida e dos dependentes.",
+          "distractorAnalysis": "Errada para o comando negativo, pois está prevista expressamente no art. 22, V, da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "E",
+          "text": "Proibição de aproximação da ofendida, de seus familiares e das testemunhas, fixando o limite mínimo de distância.",
+          "distractorAnalysis": "Errada para o comando negativo, pois corresponde exatamente ao art. 22, III, 'a', da Lei nº 11.340/2006."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "As cestas básicas e prestações pecuniárias são expressamente proibidas pelo art. 17 da Lei nº 11.340/2006, não constando do rol de medidas do art. 22."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-049",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 49,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre as medidas protetivas de urgência à ofendida e para a proteção patrimonial previstas nos arts. 23 e 24 da Lei nº 11.340/2006 (incluindo o auxílio-aluguel inserido pela Lei nº 14.674/2023), assinale a alternativa correta.",
+      "objectiveExplanation": "O juiz pode conceder auxílio-aluguel por período não superior a 6 meses (art. 23, VI), bem como determinar a restituição de bens indevidamente subtraídos, a proibição temporária de venda de imóveis comuns e a suspensão das procurações conferidas pela ofendida ao agressor (art. 24).",
+      "deepExplanation": "Além das medidas que obrigam o agressor (art. 22), a Lei Maria da Penha protege diretamente a ofendida e seu patrimônio:\n- **Art. 23** (à ofendida): encaminhamento a programa oficial ou comunitário de proteção; recondução ao domicílio após afastamento do agressor; afastamento da ofendida do lar sem prejuízo dos direitos relativos a bens, guarda e alimentos; separação de corpos; matrícula de dependentes em escola próxima; e **inciso VI (Lei nº 14.674/2023)**: concessão de **auxílio-aluguel**, em valor fixado em função de sua situação de vulnerabilidade social e econômica, por período **não superior a 6 (seis) meses**.\n- **Art. 24** (proteção patrimonial): restituição de bens indevidamente subtraídos; proibição temporária para celebração de atos e contratos de compra, venda e locação de propriedade em comum; **suspensão das procurações conferidas pela ofendida ao agressor**; prestação de caução provisória por perdas e danos materiais.",
+      "legalFoundation": "Arts. 23, VI (incluído pela Lei nº 14.674/2023), e 24, I a IV, da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Verifique o prazo máximo do auxílio-aluguel (art. 23, VI): NÃO superior a 6 meses. 2) Confirme as medidas patrimoniais do art. 24: restituição, proibição temporária de contratos, suspensão de procurações, caução provisória.",
+      "trapAnalysis": "A banca costuma trocar o limite máximo do auxílio-aluguel (de 6 meses para 12 ou 24 meses) ou confundir 'suspensão das procurações' com 'revogação definitiva automática de todo casamento'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O auxílio-aluguel previsto no art. 23, VI, tem duração mínima obrigatória de 24 meses e independe da situação de vulnerabilidade social e econômica da ofendida.",
+          "distractorAnalysis": "Errada. O auxílio-aluguel tem valor fixado em função da situação de vulnerabilidade social e econômica e é concedido por período NÃO superior a 6 meses."
+        },
+        {
+          "letter": "B",
+          "text": "No art. 24, o juiz está impedido de suspender procurações conferidas pela ofendida ao agressor, por serem atos jurídicos privados invioláveis.",
+          "distractorAnalysis": "Errada. A suspensão das procurações conferidas pela ofendida ao agressor consta expressamente no art. 24, III, da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "C",
+          "text": "Quando a ofendida se afasta temporariamente do lar para preservar sua segurança, perde automaticamente os direitos relativos à guarda dos filhos e aos alimentos.",
+          "distractorAnalysis": "Errada. O art. 23, III, assegura expressamente o afastamento do lar sem prejuízo dos direitos relativos a bens, guarda dos filhos e alimentos."
+        },
+        {
+          "letter": "D",
+          "text": "Pode o juiz conceder auxílio-aluguel à ofendida por período não superior a 6 meses, conforme sua vulnerabilidade social e econômica, além de adotar medidas patrimoniais como a restituição de bens indevidamente subtraídos e a suspensão das procurações conferidas ao agressor.",
+          "distractorAnalysis": "Correta. Consolida com exatidão os dispositivos atualizados dos arts. 23, VI, e 24 da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "E",
+          "text": "A Lei Maria da Penha proíbe a prestação de caução provisória mediante depósito judicial para cobrir perdas e danos materiais.",
+          "distractorAnalysis": "Errada. A prestação de caução provisória consta expressamente no art. 24, IV, da Lei nº 11.340/2006."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Conforme os arts. 23, VI (Lei nº 14.674/2023), e 24, I e III, da Lei nº 11.340/2006, cabem auxílio-aluguel por até 6 meses, restituição de bens subtraídos e suspensão de procurações conferidas ao agressor."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-050",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 50,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em dezembro de 2024, já em vigor a Lei nº 14.994/2024, João — proibido judicialmente de se aproximar a menos de 300 metros de sua ex-companheira Mariana — foi até a residência dela e permaneceu no portão, mesmo após a vítima ter respondido uma mensagem sua no dia anterior. Praticado o flagrante pela Polícia Militar, acerca do crime de descumprimento de medida protetiva (art. 24-A da Lei nº 11.340/2006), assinale a alternativa correta.",
+      "objectiveExplanation": "Com a Lei nº 14.994/2024, a pena do art. 24-A passou a ser de reclusão, de 2 a 5 anos, e multa (antes era detenção de 3 meses a 2 anos). Na prisão em flagrante, apenas a autoridade judicial pode conceder fiança (§ 2º), e o consentimento informal da vítima não afasta a tipicidade da conduta segundo o STJ.",
+      "deepExplanation": "A alteração do **art. 24-A** pela **Lei nº 14.994/2024** é questão obrigatória em provas de 2025/2026!\n1) **Nova pena**: deixou de ser detenção de 3 meses a 2 anos e passou a ser **reclusão, de 2 (dois) a 5 (cinco) anos, e multa**! (Atenção: como é lei penal mais gravosa, aplica-se apenas a fatos praticados a partir de sua vigência em outubro de 2024 — e o enunciado situou expressamente em dezembro de 2024!)\n2) **§ 1º**: a configuração independe da competência civil ou criminal do juiz que deferiu as medidas.\n3) **§ 2º**: na hipótese de prisão em flagrante, **apenas a autoridade judicial** poderá conceder fiança (o delegado NÃO pode arbitrar fiança!).\n4) **Jurisprudência STJ**: o consentimento da ofendida para a aproximação não exclui o crime, pois o bem jurídico tutelado também é a administração da justiça (desobediência a ordem judicial vigente).",
+      "legalFoundation": "Art. 24-A, caput e §§ 1º e 2º, da Lei nº 11.340/2006 (com redação da Lei nº 14.994/2024).",
+      "resolutionStrategy": "1) Verifique a data do fato (dezembro de 2024 → aplica-se a Lei nº 14.994/2024). 2) Confirme a nova pena: reclusão de 2 a 5 anos e multa. 3) Confirme a regra de fiança: apenas o juiz. 4) Descarte tese de consentimento da vítima excluindo o crime.",
+      "trapAnalysis": "A banca explora diretamente a desatualização do candidato que ainda decorou a pena antiga ('detenção de 3 meses a 2 anos') ou que acredita que o delegado pode conceder fiança no art. 24-A.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O fato configura infração de menor potencial ofensivo punida com detenção de 3 meses a 2 anos, podendo o delegado arbitrar fiança.",
+          "distractorAnalysis": "Errada. Trata-se da redação antiga revogada pela Lei nº 14.994/2024, e mesmo antes o delegado já não podia arbitrar fiança por força do § 2º."
+        },
+        {
+          "letter": "B",
+          "text": "A resposta de Mariana à mensagem de João revogou tacitamente a medida protetiva, tornando o fato penalmente atípico.",
+          "distractorAnalysis": "Errada. Segundo o STJ, o consentimento informal da vítima não afasta a ordem judicial vigente nem a tipicidade do art. 24-A; a medida só é revogada por decisão judicial."
+        },
+        {
+          "letter": "C",
+          "text": "Se a medida protetiva tiver sido deferida por juiz de Vara de Família (competência cível), não se configura o crime do art. 24-A.",
+          "distractorAnalysis": "Errada. O art. 24-A, § 1º, dispõe expressamente que a configuração independe da competência civil ou criminal do juiz que deferiu as medidas."
+        },
+        {
+          "letter": "D",
+          "text": "A pena passou a ser de detenção de 2 a 5 anos, sendo proibida a fiança até mesmo pela autoridade judicial.",
+          "distractorAnalysis": "Errada. A espécie de pena é reclusão (não detenção) de 2 a 5 anos e multa, e o § 2º admite fiança concedida exclusivamente pela autoridade judicial."
+        },
+        {
+          "letter": "E",
+          "text": "João cometeu o crime do art. 24-A sujeito à pena de reclusão de 2 a 5 anos e multa, e apenas a autoridade judicial poderá conceder fiança na prisão em flagrante, não bastando a mensagem respondida pela vítima para afastar a tipicidade.",
+          "distractorAnalysis": "Correta. Aplica corretamente a Lei nº 14.994/2024, o § 2º do art. 24-A e a jurisprudência do STJ sobre irrelevância do consentimento informal da vítima."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Com a Lei nº 14.994/2024, o art. 24-A da Lei nº 11.340/2006 passou a prever reclusão de 2 a 5 anos e multa, cabendo fiança apenas ao juiz (§ 2º), sem que eventual contato consentido pela vítima revogue a ordem judicial."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-051",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 51,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nas ações penais públicas condicionadas à representação da ofendida (no âmbito da Lei nº 11.340/2006), acerca da renúncia/retratação à representação prevista no art. 16 e da orientação firmada pelo STF na ADI 7267, assinale a alternativa correta.",
+      "objectiveExplanation": "Nos termos do art. 16 da Lei Maria da Penha, a renúncia à representação só é admitida perante o juiz, em audiência especialmente designada com tal finalidade, antes do recebimento da denúncia e ouvido o Ministério Público; conforme o STF (ADI 7267), o juiz não pode designar essa audiência de ofício nem presumir renúncia pelo não comparecimento.",
+      "deepExplanation": "O **art. 16** é um dos dispositivos mais explorados em provas policiais porque envolve detalhe temporal e jurisprudência do STF:\n1) **Requisitos legais**: apenas nas ações públicas **condicionadas à representação**; somente **perante o juiz** (nunca na delegacia); em **audiência especialmente designada** com essa finalidade; **antes do recebimento da denúncia** (não antes do oferecimento!); e **ouvido o Ministério Público**.\n2) **ADI 7267 do STF**: não é permitido ao juiz designar a audiência do art. 16 **de ofício** (sem manifestação expressa da vítima demonstrando interesse em se retratar), e a eventual ausência da vítima à audiência não implica renúncia tácita.",
+      "legalFoundation": "Art. 16 da Lei nº 11.340/2006; jurisprudência vinculante do STF (ADI 7267).",
+      "resolutionStrategy": "1) Confira o marco temporal: antes do RECEBIMENTO da denúncia (pegadinha clássica: 'antes do oferecimento'). 2) Confirme a autoridade: perante o juiz, ouvido o MP. 3) Rejeite retratação na delegacia e designação de ofício.",
+      "trapAnalysis": "As duas maiores pegadinhas da FCC/IBFC são trocar 'recebimento da denúncia' por 'oferecimento da denúncia' ou 'trânsito em julgado', e permitir que a mulher retire a representação diretamente na delegacia.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A renúncia à representação somente é admitida perante o juiz, em audiência especialmente designada com tal finalidade, antes do recebimento da denúncia e ouvido o Ministério Público, sendo vedado ao juiz designá-la de ofício.",
+          "distractorAnalysis": "Correta. Combina com exatidão o texto literal do art. 16 da Lei nº 11.340/2006 e o entendimento firmado pelo STF na ADI 7267."
+        },
+        {
+          "letter": "B",
+          "text": "A ofendida pode formalizar a renúncia à representação diretamente perante o delegado de polícia, que imediatamente arquivará o procedimento.",
+          "distractorAnalysis": "Errada. A renúncia prevista no art. 16 somente é válida perante o juiz em audiência especialmente designada, nunca na delegacia."
+        },
+        {
+          "letter": "C",
+          "text": "O prazo limite para a renúncia à representação encerra-se no momento do oferecimento da denúncia pelo Ministério Público.",
+          "distractorAnalysis": "Errada. O marco legal expresso do art. 16 é antes do recebimento da denúncia pelo juiz, e não antes do mero oferecimento pelo MP."
+        },
+        {
+          "letter": "D",
+          "text": "De acordo com o STF, o juiz deve designar de ofício a audiência do art. 16 em todos os processos, e o não comparecimento da vítima presume renúncia tácita.",
+          "distractorAnalysis": "Errada. Na ADI 7267, o STF vedou a designação de ofício pelo juiz sem pedido da vítima e afastou a interpretação de renúncia tácita pela ausência."
+        },
+        {
+          "letter": "E",
+          "text": "O procedimento do art. 16 permite a renúncia à representação inclusive no crime de lesão corporal leve praticado em violência doméstica.",
+          "distractorAnalysis": "Errada. A lesão corporal (mesmo leve) em violência doméstica é crime de ação penal pública incondicionada (Súmula 542 do STJ), não admitindo renúncia à representação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 16 da Lei nº 11.340/2006 exige audiência judicial específica antes do recebimento da denúncia com oitiva do MP, e a ADI 7267 do STF veda sua designação de ofício pelo magistrado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-052",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 52,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com relação às vedações previstas nos arts. 17 e 41 da Lei nº 11.340/2006 (Lei Maria da Penha), assinale a alternativa correta.",
+      "objectiveExplanation": "O art. 17 veda a aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique pagamento isolado de multa; o art. 41 estabelece que não se aplica a Lei nº 9.099/1995 aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista.",
+      "deepExplanation": "Dois artigos estruturais para impedir a banalização dos delitos de violência doméstica:\n- **Art. 17**: é vedada a aplicação, nos casos de violência doméstica e familiar contra a mulher, de penas de **cesta básica** ou outras de **prestação pecuniária**, bem como a substituição de pena que implique o **pagamento isolado de multa**.\n- **Art. 41**: aos crimes praticados com violência doméstica e familiar contra a mulher, **independentemente da pena prevista**, **não se aplica a Lei nº 9.099/1995** (Juizados Especiais Criminais). Ou seja, mesmo delitos com pena máxima de até 2 anos (como vias de fato ou ameaça simples) ficam excluídos da Lei nº 9.099/1995.",
+      "legalFoundation": "Arts. 17 e 41 da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Reconheça as 3 proibições do art. 17: cesta básica, outras prestações pecuniárias e pagamento isolado de multa. 2) Confirme a inaplicabilidade absoluta da Lei nº 9.099/1995 independentemente da pena prevista (art. 41).",
+      "trapAnalysis": "A banca costuma afirmar que a vedação à Lei nº 9.099/1995 só se aplica aos crimes com pena superior a 2 anos ou que a multa isolada é permitida em caso de réu primário.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Lei nº 9.099/1995 permanece aplicável aos crimes de violência doméstica cuja pena máxima não ultrapasse dois anos.",
+          "distractorAnalysis": "Errada. O art. 41 afasta expressamente a Lei nº 9.099/1995 'independentemente da pena prevista'."
+        },
+        {
+          "letter": "B",
+          "text": "É vedada a aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição por pagamento isolado de multa, não se aplicando a Lei nº 9.099/1995 aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista.",
+          "distractorAnalysis": "Correta. Reproduz fielmente os comandos dos arts. 17 e 41 da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "C",
+          "text": "O juiz pode substituir a pena privativa de liberdade por pagamento isolado de multa se o agressor for primário e de bons antecedentes.",
+          "distractorAnalysis": "Errada. O art. 17 proíbe expressamente a substituição que implique pagamento isolado de multa nos casos de violência doméstica."
+        },
+        {
+          "letter": "D",
+          "text": "As penas de cesta básica são proibidas apenas para crimes sexuais, admitindo-se nos casos de ameaça ou lesão leve.",
+          "distractorAnalysis": "Errada. A vedação do art. 17 alcança genericamente os casos de violência doméstica e familiar contra a mulher."
+        },
+        {
+          "letter": "E",
+          "text": "A vedação da Lei nº 9.099/1995 aplica-se apenas quando há coabitação comprovada e vínculo de casamento civil.",
+          "distractorAnalysis": "Errada. Basta a configuração da violência doméstica e familiar do art. 5º, que dispensa casamento e coabitação (Súmula 600 do STJ)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Os arts. 17 e 41 da Lei nº 11.340/2006 proíbem cesta básica, prestação pecuniária e multa isolada, além de afastar integralmente a Lei nº 9.099/1995 independentemente da pena."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-053",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 53,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que reproduz corretamente o entendimento consolidado na Súmula 536 do Superior Tribunal de Justiça (STJ), aplicável aos delitos sujeitos ao rito da Lei Maria da Penha.",
+      "objectiveExplanation": "A Súmula 536 do STJ dispõe literalmente que a suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.",
+      "deepExplanation": "Em desdobramento lógico do art. 41 da Lei nº 11.340/2006 (que afastou a Lei nº 9.099/1995), o STJ editou a **Súmula 536**: 'A **suspensão condicional do processo** e a **transação penal** não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.' Note que ambos os institutos despenalizadores — inclusive a suspensão condicional do processo (sursis processual do art. 89 da Lei 9.099/95) — estão vedados mesmo para infrações de pena mínima igual ou inferior a 1 ano.",
+      "legalFoundation": "Súmula 536 do STJ; art. 41 da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Reconheça a dupla vedação da Súmula 536: transação penal + suspensão condicional do processo (sursis processual). 2) Não confunda suspensão condicional do PROCESSO (vedada) com suspensão condicional da PENA (sursis penal do art. 77 do CP, que pode ser analisado caso a caso!).",
+      "trapAnalysis": "A banca costuma misturar 'suspensão condicional do processo' (vedada pela Súmula 536) com 'transação penal' ou dizer que apenas a transação penal é proibida enquanto o sursis processual seria admitido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apenas a transação penal é vedada, admitindo-se a suspensão condicional do processo para crimes com pena mínima igual ou inferior a um ano.",
+          "distractorAnalysis": "Errada. A Súmula 536 do STJ veda expressamente tanto a transação penal quanto a suspensão condicional do processo."
+        },
+        {
+          "letter": "B",
+          "text": "A transação penal pode ser ofertada pelo Ministério Público quando a vítima manifestar consentimento expresso em audiência.",
+          "distractorAnalysis": "Errada. A vedação decorre de norma de ordem pública (art. 41) e entendimento sumulado (Súmula 536), não podendo ser afastada pelo consentimento da vítima."
+        },
+        {
+          "letter": "C",
+          "text": "A suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o texto da Súmula 536 do STJ."
+        },
+        {
+          "letter": "D",
+          "text": "A Súmula 536 veda exclusivamente os benefícios para crimes dolosos contra a vida, não alcançando contravenções penais.",
+          "distractorAnalysis": "Errada. O entendimento abrange os delitos (crimes e contravenções) sujeitos ao rito da Lei Maria da Penha."
+        },
+        {
+          "letter": "E",
+          "text": "A suspensão condicional do processo é permitida em caso de réu primário que nunca tenha respondido por violência doméstica.",
+          "distractorAnalysis": "Errada. Mesmo para réu primário e de bons antecedentes, a Súmula 536 veda a aplicação da suspensão condicional do processo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A Súmula 536 do STJ estabelece expressamente que a suspensão condicional do processo e a transação penal não se aplicam aos delitos sujeitos ao rito da Lei Maria da Penha."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-054",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 54,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante discussão em casa, Pedro empurrou sua esposa Lúcia contra a parede, causando-lhe escoriação leve constatada em laudo pericial. No dia seguinte, Lúcia afirmou à polícia que não desejava representar contra o marido e pediu o encerramento imediato do caso. À luz da Súmula 542 do STJ e da ADI 4424 do STF, assinale a alternativa correta.",
+      "objectiveExplanation": "A ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher (mesmo de natureza leve ou culposa) é pública incondicionada (Súmula 542 do STJ), de modo que a polícia e o Ministério Público devem prosseguir com a persecução independentemente da representação ou desistência da vítima.",
+      "deepExplanation": "A **Súmula 542 do STJ** consolidou a decisão do STF na ADI 4424: 'A ação penal relativa ao crime de **lesão corporal** resultante de violência doméstica contra a mulher é **pública incondicionada**.' Isso vale tanto para lesão grave/gravíssima quanto para **lesão corporal leve**! Assim, a vontade da vítima de 'retirar a queixa' não impede a lavratura do auto, o prosseguimento do inquérito policial nem o oferecimento da denúncia pelo Ministério Público.",
+      "legalFoundation": "Súmula 542 do STJ; ADI 4424 do STF; art. 129, § 9º e § 13, do Código Penal.",
+      "resolutionStrategy": "1) Identifique o crime: lesão corporal (mesmo leve) em violência doméstica contra a mulher. 2) Aplique a Súmula 542 do STJ: ação penal pública incondicionada. 3) Conclua que a manifestação contrária da vítima não paralisa o processo.",
+      "trapAnalysis": "A banca costuma sugerir que a lesão corporal leve continua sendo condicionada à representação (como ocorre fora da violência doméstica, por força do art. 88 da Lei nº 9.099/1995).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Por se tratar de lesão corporal leve, a ação penal depende de representação, devendo o procedimento ser arquivado imediatamente após o pedido de Lúcia.",
+          "distractorAnalysis": "Errada. No contexto da Lei Maria da Penha, a lesão corporal (mesmo leve) é de ação penal pública incondicionada (Súmula 542 do STJ)."
+        },
+        {
+          "letter": "B",
+          "text": "A ação penal somente é pública incondicionada nos casos de lesão corporal grave ou gravíssima, permanecendo condicionada na lesão leve.",
+          "distractorAnalysis": "Errada. A Súmula 542 do STJ não distingue a gravidade da lesão: abrange inclusive a lesão corporal leve."
+        },
+        {
+          "letter": "C",
+          "text": "O delegado deve marcar audiência na própria delegacia para que Lúcia renuncie à representação com fundamento no art. 16.",
+          "distractorAnalysis": "Errada. Duplo erro: não cabe renúncia na lesão corporal (ação pública incondicionada) e a audiência do art. 16 ocorre apenas perante o juiz."
+        },
+        {
+          "letter": "D",
+          "text": "A persecução penal deve prosseguir normalmente, pois a ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada, nos termos da Súmula 542 do STJ.",
+          "distractorAnalysis": "Correta. Aplica literalmente a Súmula 542 do STJ ao caso concreto."
+        },
+        {
+          "letter": "E",
+          "text": "O crime deve ser processado por ação penal privada subsidiária, cabendo exclusivamente a Lúcia contratar advogado para oferecer queixa-crime.",
+          "distractorAnalysis": "Errada. A titularidade é do Ministério Público em ação penal pública incondicionada."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Conforme a Súmula 542 do STJ e a ADI 4424 do STF, a ação penal relativa ao crime de lesão corporal (mesmo leve) em violência doméstica contra a mulher é pública incondicionada."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-055",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 55,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a substituição da pena privativa de liberdade por restritiva de direitos e a aplicação do princípio da insignificância no âmbito da violência doméstica e familiar contra a mulher, à luz das Súmulas 588 e 589 do STJ, assinale a alternativa correta.",
+      "objectiveExplanation": "A Súmula 588 do STJ veda a substituição da pena privativa de liberdade por restritiva de direitos na prática de crime ou contravenção com violência ou grave ameaça no ambiente doméstico, e a Súmula 589 do STJ declara inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
+      "deepExplanation": "Duas súmulas vizinhas e indispensáveis para a prova da PMBA:\n- **Súmula 588 do STJ**: 'A prática de crime ou contravenção penal contra a mulher com **violência ou grave ameaça** no ambiente doméstico impossibilita a substituição da pena privativa de liberdade por restritiva de direitos.' (Atenção: não confunda! Em crime *sem* violência ou grave ameaça, a Súmula 588 não impede automaticamente a PRD se preenchidos os requisitos do art. 44 do CP.)\n- **Súmula 589 do STJ**: 'É **inaplicável** o **princípio da insignificância** nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.' (Inclui até pequenos furtos ou agressões levíssimas!)",
+      "legalFoundation": "Súmulas 588 e 589 do STJ.",
+      "resolutionStrategy": "1) Confira o alcance da Súmula 588: crime OU contravenção + violência ou grave ameaça → veda PRD. 2) Confira o alcance da Súmula 589: veda princípio da insignificância em crimes ou contravenções domésticas contra a mulher.",
+      "trapAnalysis": "A banca costuma trocar 'inaplicável' por 'excepcionalmente aplicável' na insignificância (Súmula 589) ou excluir as contravenções penais (como vias de fato) da vedação da Súmula 588.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É aplicável o princípio da insignificância na contravenção penal de vias de fato praticada contra a mulher no ambiente doméstico quando não houver hematoma visível.",
+          "distractorAnalysis": "Errada. A Súmula 589 do STJ veda o princípio da insignificância tanto em crimes quanto em contravenções penais no âmbito das relações domésticas."
+        },
+        {
+          "letter": "B",
+          "text": "A Súmula 588 aplica-se apenas a crimes dolosos, admitindo a substituição da pena por restritiva de direitos nas contravenções penais praticadas com violência.",
+          "distractorAnalysis": "Errada. A Súmula 588 abrange expressamente 'crime ou contravenção penal' praticados com violência ou grave ameaça."
+        },
+        {
+          "letter": "C",
+          "text": "Em furtos domésticos de pequeno valor patrimonial contra a companheira, o juiz deve aplicar automaticamente o princípio da insignificância segundo o STJ.",
+          "distractorAnalysis": "Errada. A Súmula 589 declara inaplicável o princípio da insignificância nos crimes ou contravenções contra a mulher nas relações domésticas."
+        },
+        {
+          "letter": "D",
+          "text": "A prática de crime com grave ameaça no ambiente doméstico autoriza a substituição da pena por restritiva de direitos se a pena for inferior a quatro anos.",
+          "distractorAnalysis": "Errada. A Súmula 588 do STJ impossibilita a substituição quando houver violência ou grave ameaça no ambiente doméstico."
+        },
+        {
+          "letter": "E",
+          "text": "Nos termos das Súmulas 588 e 589 do STJ, é impossível substituir a pena privativa de liberdade por restritiva de direitos em crime ou contravenção com violência ou grave ameaça no ambiente doméstico, e é inaplicável o princípio da insignificância nos crimes ou contravenções contra a mulher nesse âmbito.",
+          "distractorAnalysis": "Correta. Consolida literalmente as teses das Súmulas 588 e 589 do Superior Tribunal de Justiça."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "As Súmulas 588 e 589 do STJ vedam, respectivamente, a substituição por pena restritiva de direitos em crime/contravenção com violência ou grave ameaça doméstica e a aplicação do princípio da insignificância."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-056",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 56,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Código Penal tipifica delitos específicos de proteção à mulher que dialogam diretamente com a Lei Maria da Penha, tais como a perseguição (stalking — art. 147-A) e a violência psicológica contra a mulher (art. 147-B). Acerca desses dois tipos penais, assinale a alternativa correta.",
+      "objectiveExplanation": "A perseguição (art. 147-A) tem a pena aumentada de metade quando praticada contra a mulher por razões da condição de sexo feminino (§ 1º, II), e a violência psicológica contra a mulher (art. 147-B) é punida com reclusão de 6 meses a 2 anos e multa, se a conduta não constituir crime mais grave.",
+      "deepExplanation": "Dois tipos penais essenciais para a prova policial:\n1) **Perseguição / Stalking (art. 147-A do CP, Lei nº 14.132/2021)**: perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica, restringindo-lhe a capacidade de locomoção ou invadindo/perturbando sua esfera de liberdade ou privacidade. Pena base: reclusão de 6 meses a 2 anos e multa. **Aumento de metade (§ 1º, II)** quando cometido contra a mulher por razões da condição de sexo feminino!\n2) **Violência psicológica contra a mulher (art. 147-B do CP, Lei nº 14.188/2021)**: causar dano emocional à mulher que a prejudique e perturbe seu pleno desenvolvimento ou vise degradar ou controlar suas ações, comportamentos, crenças e decisões, mediante ameaça, constrangimento, humilhação, manipulação, isolamento, chantagem, ridicularização, limitação do direito de ir e vir ou qualquer outro meio que cause prejuízo à sua saúde psicológica e autodeterminação. Pena: reclusão de 6 meses a 2 anos e multa, **se a conduta não constitui crime mais grave** (soldado de reserva / subsidiariedade expressa). Ação pública incondicionada.",
+      "legalFoundation": "Arts. 147-A, § 1º, II, e 147-B do Código Penal.",
+      "resolutionStrategy": "1) Diferencie os núcleos: art. 147-A exige reiteração (perseguir reiteradamente); art. 147-B exige dano emocional à mulher (subsidiário). 2) Confirme o aumento de metade no art. 147-A contra mulher por razões da condição do sexo feminino.",
+      "trapAnalysis": "A banca costuma trocar a espécie de pena (de reclusão para detenção) ou afirmar que o art. 147-B é crime de ação penal pública condicionada à representação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O crime de perseguição (art. 147-A) tem pena aumentada de metade se praticado contra a mulher por razões da condição do sexo feminino, e a violência psicológica contra a mulher (art. 147-B) é punida com reclusão de 6 meses a 2 anos e multa, se a conduta não constitui crime mais grave.",
+          "distractorAnalysis": "Correta. Expressa com precisão os elementos legais, a causa de aumento e o preceito secundário de ambos os artigos do Código Penal."
+        },
+        {
+          "letter": "B",
+          "text": "A violência psicológica contra a mulher (art. 147-B) somente admite persecução penal mediante queixa-crime privada oferecida pela ofendida.",
+          "distractorAnalysis": "Errada. O art. 147-B do CP é crime de ação penal pública incondicionada."
+        },
+        {
+          "letter": "C",
+          "text": "O crime de perseguição (art. 147-A) consuma-se com um único ato isolado de envio de mensagem educada, dispensando habitualidade ou reiteração.",
+          "distractorAnalysis": "Errada. O tipo exige expressamente a conduta de perseguir 'reiteradamente' (crime habitual impróprio)."
+        },
+        {
+          "letter": "D",
+          "text": "Ambos os crimes são punidos com detenção e permitem transação penal automática no âmbito da Lei Maria da Penha.",
+          "distractorAnalysis": "Errada. Ambos são punidos com reclusão de 6 meses a 2 anos e multa, e quando sujeitos ao rito da Lei Maria da Penha é vedada a transação penal (Súmula 536 do STJ)."
+        },
+        {
+          "letter": "E",
+          "text": "A violência psicológica contra a mulher (art. 147-B) exige comprovação de lesão corporal física simultânea para se aperfeiçoar.",
+          "distractorAnalysis": "Errada. Trata-se de delito voltado à proteção da saúde psicológica e da autodeterminação, prescindindo de lesão física."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 147-A, § 1º, II, aumenta a pena de metade contra mulher por razões da condição do sexo feminino, e o art. 147-B comina reclusão de 6 meses a 2 anos e multa de forma subsidiária."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-057",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 57,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No campo da assistência à mulher em situação de violência doméstica e familiar, previsto no art. 9º, § 2º, da Lei nº 11.340/2006 (Lei Maria da Penha), o juiz assegurará, para preservar a integridade física e psicológica da ofendida, conforme o caso:",
+      "objectiveExplanation": "O art. 9º, § 2º, prevê acesso prioritário à remoção quando servidora pública e manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, por até 6 meses (incisos I e II).",
+      "deepExplanation": "Um dos dispositivos mais práticos e cobrados pela FCC/IBFC na Lei Maria da Penha é o **art. 9º, § 2º**:\n- **I**: acesso prioritário à **remoção** quando **servidora pública**, integrante da administração direta ou indireta.\n- **II**: **manutenção do vínculo trabalhista**, quando necessário o afastamento do local de trabalho, por **até 6 (seis) meses**.\n- **III**: encaminhamento à assistência judiciária, quando for o caso, inclusive para eventual ajuizamento da ação de separação judicial, de divórcio, de anulação de casamento ou de dissolução de união estável.\nLembre-se do número-chave: **até 6 meses** (mesmo limite do auxílio-aluguel do art. 23, VI!).",
+      "legalFoundation": "Art. 9º, § 2º, I e II, da Lei nº 11.340/2006.",
+      "resolutionStrategy": "1) Diferencie servidora pública (acesso prioritário à remoção) de trabalhadora privada (manutenção do vínculo por até 6 meses). 2) Confirme o prazo máximo: até 6 meses.",
+      "trapAnalysis": "A banca costuma trocar o prazo de 'até 6 meses' por 'até 12 meses' ou 'até 2 anos', ou afirmar que a remoção prioritária alcança apenas servidoras federais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aposentadoria compulsória imediata com vencimentos proporcionais quando a ofendida for servidora pública estadual.",
+          "distractorAnalysis": "Errada. A lei assegura acesso prioritário à remoção (art. 9º, § 2º, I), e não aposentadoria compulsória."
+        },
+        {
+          "letter": "B",
+          "text": "Acesso prioritário à remoção quando servidora pública, integrante da administração direta ou indireta, e manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, por até 6 meses.",
+          "distractorAnalysis": "Correta. Reproduz fielmente os incisos I e II do § 2º do art. 9º da Lei nº 11.340/2006."
+        },
+        {
+          "letter": "C",
+          "text": "Manutenção do vínculo trabalhista pelo prazo mínimo obrigatório de 24 meses, mesmo sem necessidade de afastamento do local de trabalho.",
+          "distractorAnalysis": "Errada. A manutenção aplica-se quando necessário o afastamento do local de trabalho e pelo limite de até 6 meses."
+        },
+        {
+          "letter": "D",
+          "text": "Exclusão do direito à remoção prioritária para servidoras ocupantes de cargos na Administração indireta.",
+          "distractorAnalysis": "Errada. O inciso I menciona expressamente 'integrante da administração direta ou indireta'."
+        },
+        {
+          "letter": "E",
+          "text": "Demissão por justa causa automática da ofendida caso falte ao serviço por mais de quinze dias em razão de ameaças domésticas.",
+          "distractorAnalysis": "Errada. A norma tem exatamente a finalidade inversa: proteger a mulher contra a perda do emprego quando precisar se afastar por segurança."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 9º, § 2º, I e II, da Lei nº 11.340/2006 assegura remoção prioritária à servidora pública (direta ou indireta) e manutenção do vínculo trabalhista por até 6 meses quando necessário o afastamento."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-058",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 58,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na atuação policial e processual envolvendo mulheres vítimas de violência doméstica, a proteção contra a revitimização e contra a violência institucional é dever legal expresso. Com base no art. 10-A, § 1º, da Lei nº 11.340/2006 e no art. 15-A da Lei de Abuso de Autoridade (Lei nº 13.869/2019, incluído pela Lei nº 14.321/2022), assinale a alternativa correta.",
+      "objectiveExplanation": "A autoridade deve garantir a não revitimização da ofendida, evitando sucessivas inquirições e questionamentos sobre a vida privada sem pertinência (art. 10-A, § 1º, III), constituindo crime de abuso de autoridade (violência institucional — art. 15-A) submeter a vítima de infração penal ou testemunha de crimes violentos a procedimentos desnecessários, repetitivos ou invasivos.",
+      "deepExplanation": "Em concursos policiais, a proibição da **violência institucional** tem peso duplo — cai tanto em Direitos Humanos/Igualdade quanto em Legislação Penal Especial! O **art. 10-A, § 1º, III, da Lei nº 11.340/2006** impõe evitar sucessivas inquirições sobre o mesmo fato, bem como questionamentos sobre a vida privada. Reforçando essa garantia, a **Lei nº 14.321/2022** criou o crime de **violência institucional** no **art. 15-A da Lei nº 13.869/2019** (detenção de 3 meses a 1 ano e multa): submeter a vítima de infração penal ou a testemunha de crimes violentos a procedimentos desnecessários, repetitivos ou invasivos, que a levem a reviver, sem estrita necessidade, a situação de violência ou outras situações potencialmente estigmatizantes.",
+      "legalFoundation": "Art. 10-A, § 1º, III, da Lei nº 11.340/2006; art. 15-A da Lei nº 13.869/2019 (incluído pela Lei nº 14.321/2022).",
+      "resolutionStrategy": "1) Reconheça a essência da não revitimização: vedar inquirições repetitivas desnecessárias e perguntas invasivas sobre a vida privada. 2) Identifique a tipificação penal do art. 15-A (violência institucional) na Lei de Abuso de Autoridade.",
+      "trapAnalysis": "A banca costuma afirmar que a violência institucional é apenas falta disciplinar leve sem crime ou autorizar perguntas sobre histórico sexual da vítima durante a oitiva policial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É dever policial indagar minuciosamente sobre o histórico afetivo e sexual anterior da ofendida para aferir sua credibilidade moral na delegacia.",
+          "distractorAnalysis": "Errada. O art. 10-A, § 1º, III, veda expressamente questionamentos sobre a vida privada sem estrita pertinência, evitando revitimização."
+        },
+        {
+          "letter": "B",
+          "text": "A revitimização causada por agente público constitui mera irregularidade administrativa sem tipificação criminal na legislação federal.",
+          "distractorAnalysis": "Errada. O art. 15-A da Lei nº 13.869/2019 tipifica expressamente o crime de violência institucional (detenção de 3 meses a 1 ano e multa)."
+        },
+        {
+          "letter": "C",
+          "text": "Deve-se assegurar a não revitimização da ofendida, evitando sucessivas inquirições sobre o mesmo fato e questionamentos sobre sua vida privada, constituindo crime de violência institucional submetê-la a procedimentos desnecessários, repetitivos ou invasivos.",
+          "distractorAnalysis": "Correta. Integra com exatidão o art. 10-A, § 1º, III, da Lei nº 11.340/2006 e o art. 15-A da Lei nº 13.869/2019."
+        },
+        {
+          "letter": "D",
+          "text": "O crime de violência institucional do art. 15-A da Lei nº 13.869/2019 alcança apenas o juiz na audiência de instrução, excluindo policiais civis e militares.",
+          "distractorAnalysis": "Errada. Como crime de abuso de autoridade, pode ser praticado por qualquer agente público no exercício de suas funções, inclusive policiais."
+        },
+        {
+          "letter": "E",
+          "text": "Para confirmar a veracidade do depoimento da vítima, recomenda-se submetê-la a pelo menos três oitivas separadas no mesmo plantão sobre os mesmos detalhes.",
+          "distractorAnalysis": "Errada. Procedimentos repetitivos e desnecessários que façam a vítima reviver a violência violam diretamente ambos os dispositivos legais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 10-A, § 1º, III, da Lei nº 11.340/2006 e o art. 15-A da Lei nº 13.869/2019 vedam a revitimização e tipificam a violência institucional praticada por procedimentos desnecessários, repetitivos ou invasivos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-059",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 59,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 14.994, de 9 de outubro de 2024 (Pacote Antifeminicídio), promoveu reforma profunda no tratamento penal do feminicídio no Brasil. Em relação à nova topografia típica, à pena cominada e à natureza jurídica do crime, assinale a alternativa correta.",
+      "objectiveExplanation": "A Lei nº 14.994/2024 transformou o feminicídio em crime autônomo no art. 121-A do Código Penal, elevou sua pena para reclusão de 20 a 40 anos e atualizou a Lei nº 8.072/1990 para manter expressamente sua natureza de crime hediondo.",
+      "deepExplanation": "A mudança central da **Lei nº 14.994/2024** é imperativa para qualquer candidato em 2026:\n1) **Crime autônomo**: o feminicídio deixou de ser mera qualificadora do homicídio (antigo art. 121, § 2º, VI) e passou a figurar em tipo penal próprio: **art. 121-A do Código Penal** ('Matar mulher por razões da condição do sexo feminino').\n2) **Nova pena**: saiu de reclusão de 12 a 30 anos para **reclusão, de 20 (vinte) a 40 (quarenta) anos** — a maior pena base do Código Penal brasileiro!\n3) **Crime hediondo**: a Lei nº 14.994/2024 atualizou o rol da **Lei nº 8.072/1990** para incluir o art. 121-A, mantendo o feminicídio (consumado ou tentado) como **crime hediondo**.\n4) **Irretroatividade**: por ser norma penal mais gravosa (*lex gravior*), a pena de 20 a 40 anos só se aplica a fatos praticados a partir de sua vigência em outubro de 2024.",
+      "legalFoundation": "Art. 121-A do Código Penal e art. 1º, I-B, da Lei nº 8.072/1990 (alterados pela Lei nº 14.994/2024).",
+      "resolutionStrategy": "1) Verifique o artigo vigente: art. 121-A (tipo autônomo, não mais art. 121 § 2º VI). 2) Confirme a pena: reclusão de 20 a 40 anos. 3) Confirme a hediondez: mantida expressamente na Lei nº 8.072/1990.",
+      "trapAnalysis": "A banca costuma testar candidatos desatualizados colocando a pena antiga (12 a 30 anos), mantendo a classificação como 'qualificadora do art. 121' ou afirmando que perdeu o caráter hediondo ao sair do art. 121.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O feminicídio permanece como qualificadora do homicídio no art. 121, § 2º, VI, do Código Penal, com pena de reclusão de 12 a 30 anos.",
+          "distractorAnalysis": "Errada. Trata-se da disciplina antiga revogada pela Lei nº 14.994/2024, que moveu o feminicídio para o art. 121-A com pena de 20 a 40 anos."
+        },
+        {
+          "letter": "B",
+          "text": "Ao tornar-se tipo penal autônomo no art. 121-A, o feminicídio deixou temporariamente de ser classificado como crime hediondo.",
+          "distractorAnalysis": "Errada. A própria Lei nº 14.994/2024 atualizou a Lei nº 8.072/1990 para manter o art. 121-A expressamente no rol de crimes hediondos."
+        },
+        {
+          "letter": "C",
+          "text": "A nova pena de 20 a 40 anos do art. 121-A retroage automaticamente para alcançar feminicídios praticados antes de outubro de 2024.",
+          "distractorAnalysis": "Errada. Por ser lei penal mais gravosa (lex gravior), não pode retroagir em prejuízo do réu (art. 5º, XL, da CF/88)."
+        },
+        {
+          "letter": "D",
+          "text": "O feminicídio passou a ser crime autônomo previsto no art. 121-A do Código Penal, com pena de reclusão de 20 a 40 anos, mantendo expressamente sua natureza de crime hediondo na Lei nº 8.072/1990.",
+          "distractorAnalysis": "Correta. Consolida com rigor técnico as três inovações centrais da Lei nº 14.994/2024."
+        },
+        {
+          "letter": "E",
+          "text": "A pena de reclusão do art. 121-A passou a ser de 15 a 35 anos, com competência subtraída do Tribunal do Júri.",
+          "distractorAnalysis": "Errada. A pena é de 20 a 40 anos e o feminicídio continua sendo crime doloso contra a vida de competência constitucional do Tribunal do Júri."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A Lei nº 14.994/2024 tipificou o feminicídio como crime autônomo no art. 121-A do CP (reclusão de 20 a 40 anos) e atualizou a Lei nº 8.072/1990 mantendo sua hediondez."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-060",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 60,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 121-A, § 1º, do Código Penal (incluído pela Lei nº 14.994/2024), considera-se que há 'razões da condição do sexo feminino' para configurar o crime de feminicídio quando o crime envolve:",
+      "objectiveExplanation": "O art. 121-A, § 1º, do CP considera presentes as razões da condição do sexo feminino quando o crime envolve: I – violência doméstica e familiar; ou II – menosprezo ou discriminação à condição de mulher.",
+      "deepExplanation": "A mera vítima do sexo feminino não basta, isoladamente, para caracterizar feminicídio (por exemplo, um latrocínio ou acidente de trânsito com vítima mulher não é feminicídio; trata-se de femicídio/homicídio comum). Para configurar o **feminicídio** do art. 121-A do CP, é indispensável estar presente uma das duas hipóteses do **§ 1º**:\n- **I – Violência doméstica e familiar**; OU\n- **II – Menosprezo ou discriminação à condição de mulher**.\nObserve a alternatividade: basta uma delas para tipificar o art. 121-A — não se exige a cumulação das duas!",
+      "legalFoundation": "Art. 121-A, § 1º, I e II, do Código Penal (incluído pela Lei nº 14.994/2024).",
+      "resolutionStrategy": "1) Reconheça a diferença entre vítima mulher qualquer (sem motivação de gênero) e feminicídio. 2) Memorize os 2 incisos do § 1º: (I) violência doméstica e familiar OU (II) menosprezo ou discriminação à condição de mulher.",
+      "trapAnalysis": "A banca costuma afirmar que basta a vítima ser mulher (femicídio genérico) ou exigir cumulativamente violência doméstica E menosprezo à condição de mulher.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Qualquer morte violenta de pessoa do sexo feminino, inclusive no curso de latrocínio praticado contra desconhecida sem motivação de gênero.",
+          "distractorAnalysis": "Errada. O mero fato de a vítima ser mulher não basta; exige-se uma das hipóteses legais do § 1º (violência doméstica/familiar ou menosprezo/discriminação)."
+        },
+        {
+          "letter": "B",
+          "text": "Exclusivamente crimes praticados pelo cônjuge ou companheiro com quem a vítima coabitava sob o mesmo teto.",
+          "distractorAnalysis": "Errada. Alcança também relações sem coabitação e hipóteses de menosprezo ou discriminação à condição de mulher praticadas até por desconhecido."
+        },
+        {
+          "letter": "C",
+          "text": "A presença cumulativa e simultânea de violência doméstica familiar e de prévio histórico de boletim de ocorrência policial.",
+          "distractorAnalysis": "Errada. As hipóteses dos incisos I e II são alternativas (basta uma delas), e não se exige boletim de ocorrência prévio."
+        },
+        {
+          "letter": "D",
+          "text": "Apenas crimes praticados durante a gestação ou nos três meses posteriores ao parto.",
+          "distractorAnalysis": "Errada. Gestação e puerpério até 3 meses são causas de aumento de pena do § 2º, I, e não requisitos indispensáveis para a existência do crime."
+        },
+        {
+          "letter": "E",
+          "text": "Violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher.",
+          "distractorAnalysis": "Correta. Reproduz literalmente as duas hipóteses previstas nos incisos I e II do § 1º do art. 121-A do Código Penal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 121-A, § 1º, I e II, do Código Penal caracteriza as razões da condição do sexo feminino quando o crime envolve violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-061",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 61,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com o art. 121-A, § 2º, I, II e III, do Código Penal (incluído pela Lei nº 14.994/2024), a pena do feminicídio é aumentada de 1/3 até a metade se o crime é praticado:",
+      "objectiveExplanation": "O aumento de 1/3 até a metade incide, entre outras hipóteses: durante a gestação, nos 3 meses posteriores ao parto ou se a vítima é mãe ou responsável por criança, adolescente ou pessoa com deficiência de qualquer idade (I); contra menor de 14, maior de 60, pessoa com deficiência ou doença degenerativa limitante (II); e na presença física OU virtual de descendente ou ascendente da vítima (III).",
+      "deepExplanation": "A Lei nº 14.994/2024 ampliou e consolidou as causas de aumento do feminicídio no **§ 2º do art. 121-A** (fração de **1/3 até a metade**)! Fique atento às novidades literais em relação ao antigo art. 121, § 7º:\n- **Inciso I**: durante a gestação, nos 3 meses posteriores ao parto **ou se a vítima é a mãe ou a responsável por criança, adolescente ou pessoa com deficiência de qualquer idade** (grande ampliação trazida pela Lei nº 14.994/2024!).\n- **Inciso II**: contra pessoa menor de 14 anos, maior de 60 anos, com deficiência ou portadora de doenças degenerativas que acarretem condição limitante ou de vulnerabilidade física ou mental.\n- **Inciso III**: na presença **física ou virtual** de descendente ou de ascendente da vítima (ex.: durante videochamada!).",
+      "legalFoundation": "Art. 121-A, § 2º, I, II e III, do Código Penal (incluído pela Lei nº 14.994/2024).",
+      "resolutionStrategy": "1) Confira a fração de aumento: 1/3 até a metade. 2) Note a ampliação do inciso I (mãe ou responsável por criança, adolescente ou PcD de qualquer idade). 3) Note o inciso III (presença física OU virtual de descendente ou ascendente).",
+      "trapAnalysis": "A banca costuma incluir 'colaterais' (irmãos/primos) no inciso III, trocar '3 meses posteriores ao parto' por '6 meses' ou excluir a presença virtual.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nos 6 meses posteriores ao parto, excluindo-se a hipótese de a vítima ser mãe ou responsável por pessoa com deficiência.",
+          "distractorAnalysis": "Errada. O prazo pós-parto é de 3 meses (não 6), e o inciso I inclui expressamente mãe ou responsável por criança, adolescente ou pessoa com deficiência de qualquer idade."
+        },
+        {
+          "letter": "B",
+          "text": "Exclusivamente na presença física de descendente ou ascendente, não se aplicando quando o crime é presenciado por videochamada (virtual).",
+          "distractorAnalysis": "Errada. O art. 121-A, § 2º, III, abrange expressamente a presença 'física ou virtual' de descendente ou de ascendente."
+        },
+        {
+          "letter": "C",
+          "text": "Na presença física ou virtual de qualquer amigo ou vizinho da vítima, com aumento de pena em dobro.",
+          "distractorAnalysis": "Errada. A presença abrange apenas descendente ou ascendente da vítima (não amigos/vizinhos), e o aumento é de 1/3 até a metade."
+        },
+        {
+          "letter": "D",
+          "text": "Durante a gestação, nos 3 meses posteriores ao parto ou se a vítima é mãe ou responsável por criança, adolescente ou pessoa com deficiência de qualquer idade; contra menor de 14 ou maior de 60 anos, PcD ou portadora de doença degenerativa limitante; ou na presença física ou virtual de descendente ou ascendente.",
+          "distractorAnalysis": "Correta. Reflete com precisão literal os incisos I, II e III do § 2º do art. 121-A do Código Penal."
+        },
+        {
+          "letter": "E",
+          "text": "Contra menor de 18 anos ou maior de 55 anos, com aumento fixo de dois terços sobre a pena-base.",
+          "distractorAnalysis": "Errada. As faixas etárias do inciso II são menor de 14 anos e maior de 60 anos, e a fração de aumento é de 1/3 até a metade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 121-A, § 2º, I a III, do CP eleva a pena de 1/3 até a metade nas hipóteses de gestação/3 meses pós-parto/mãe ou responsável por criança, adolescente ou PcD, vulnerabilidade etária/saúde e presença física ou virtual de descendente ou ascendente."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-062",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 62,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em novembro de 2024, Renato — ciente de medida protetiva judicial de afastamento do lar e proibição de aproximação (art. 22, II e III, da Lei Maria da Penha) — surpreendeu sua ex-companheira em emboscada e matou-a por razões da condição do sexo feminino. À luz do art. 121-A, § 2º, IV e V, do Código Penal (Lei nº 14.994/2024), assinale a alternativa correta.",
+      "objectiveExplanation": "A pena do feminicídio (reclusão de 20 a 40 anos) é aumentada de 1/3 até a metade tanto pelo descumprimento das medidas protetivas de urgência previstas nos incisos I, II e III do caput do art. 22 da Lei Maria da Penha (inciso IV) quanto pelo emprego de emboscada (inciso V, remetendo ao art. 121, § 2º, IV, do CP).",
+      "deepExplanation": "A Lei nº 14.994/2024 criou uma novidade estrutural importantíssima no **inciso V do § 2º do art. 121-A**: como o feminicídio virou crime autônomo (e não mais qualificadora do art. 121), circunstâncias que antes eram outras qualificadoras do homicídio passaram a ser **causas de aumento de pena (1/3 até a metade)** do feminicídio! Veja o rol completo do **art. 121-A, § 2º, IV e V**:\n- **IV**: descumprimento das medidas protetivas de urgência previstas nos **incisos I, II e III do caput do art. 22** da Lei nº 11.340/2006 (suspensão/restrição de arma, afastamento do lar e proibição de determinadas condutas).\n- **V**: nas circunstâncias dos **incisos III, IV e VIII do § 2º do art. 121** do CP (veneno, fogo, explosivo, asfixia, tortura, meio insidioso ou cruel; **traição, emboscada, dissimulação** ou recurso que dificulte/torne impossível a defesa; e **emprego de arma de fogo de uso restrito ou proibido**).",
+      "legalFoundation": "Art. 121-A, § 2º, IV e V, do Código Penal (incluído pela Lei nº 14.994/2024).",
+      "resolutionStrategy": "1) Reconheça a pena base do feminicídio (20 a 40 anos). 2) Confirme a incidência das causas de aumento do § 2º (1/3 até metade) tanto pelo descumprimento da MPU do art. 22, I–III, quanto pela emboscada (art. 121, § 2º, IV). 3) Descarte alternativas que falem em aumento exclusivo por veneno ou em exclusão do art. 22, III.",
+      "trapAnalysis": "A banca costuma afirmar que emboscada não se aplica mais ao feminicídio autônomo ou que apenas o descumprimento de prestação de alimentos (art. 22, V) gera a causa de aumento do inciso IV.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Renato responde pelo crime autônomo de feminicídio (reclusão de 20 a 40 anos), com previsão de aumento de pena de 1/3 até a metade tanto pelo descumprimento das medidas protetivas dos incisos I, II e III do art. 22 da Lei Maria da Penha quanto pela prática mediante emboscada.",
+          "distractorAnalysis": "Correta. Aplica exatamente o art. 121-A, caput e § 2º, IV e V, do Código Penal."
+        },
+        {
+          "letter": "B",
+          "text": "O descumprimento de medida protetiva só agrava o feminicídio quando se tratar de inadimplemento de alimentos provisionais (art. 22, V).",
+          "distractorAnalysis": "Errada. O art. 121-A, § 2º, IV, remete especificamente aos incisos I, II e III do caput do art. 22 (armas, afastamento do lar e proibição de condutas/aproximação), não ao inciso V."
+        },
+        {
+          "letter": "C",
+          "text": "A emboscada deixou de ter relevância jurídica no feminicídio após a separação típica promovida pela Lei nº 14.994/2024.",
+          "distractorAnalysis": "Errada. O § 2º, V, do art. 121-A incorporou expressamente as circunstâncias dos incisos III, IV e VIII do § 2º do art. 121 (incluindo emboscada) como causas de aumento de 1/3 até a metade."
+        },
+        {
+          "letter": "D",
+          "text": "O fato configura homicídio qualificado simples com pena de 12 a 30 anos, pois a existência de medida protetiva impede a tipificação do art. 121-A.",
+          "distractorAnalysis": "Errada. A medida protetiva descumprida não impede o feminicídio; ao contrário, constitui causa de aumento de pena expressa (inciso IV)."
+        },
+        {
+          "letter": "E",
+          "text": "A arma de fogo de uso restrito ou proibido não consta no rol remetido pelo inciso V do § 2º do art. 121-A.",
+          "distractorAnalysis": "Errada. O inciso V remete aos incisos III, IV e VIII do § 2º do art. 121 do CP — e o inciso VIII trata justamente do emprego de arma de fogo de uso restrito ou proibido."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 121-A, § 2º, IV e V, prevê aumento de 1/3 até a metade no descumprimento de MPUs (art. 22, I a III, da LMP) e nas circunstâncias dos incisos III, IV e VIII do art. 121, § 2º, incluindo emboscada."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-063",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 63,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "André planejou matar sua esposa Ana em contexto de violência doméstica e contratou o pistoleiro Bruno — estranho à família —, revelando-lhe integralmente a motivação e a relação conjugal. Ambos executaram juntos a ação que resultou na morte de Ana após outubro de 2024. À luz do art. 121-A, § 3º, do Código Penal (incluído pela Lei nº 14.994/2024), assinale a alternativa correta.",
+      "objectiveExplanation": "Nos termos do art. 121-A, § 3º, do Código Penal, comunicam-se ao coautor ou partícipe as circunstâncias pessoais elementares do crime previstas no § 1º (violência doméstica/familiar ou menosprezo/discriminação à condição de mulher). Assim, ambos respondem pelo crime de feminicídio (art. 121-A).",
+      "deepExplanation": "Uma das grandes discussões doutrinárias antigas — sobre a comunicabilidade ou incomunicabilidade da qualificadora do feminicídio ao coautor/partícipe estranho à relação doméstica — foi encerrada expressamente pelo legislador no **§ 3º do art. 121-A do Código Penal**:\n> 'Coautoria — § 3º Comunicam-se ao coautor ou partícipe as circunstâncias pessoais elementares do crime previstas no § 1º deste artigo.'\nIsso reafirma a regra geral do art. 30 do CP (circunstâncias e condições de caráter pessoal se comunicam quando elementares do crime), desde que ingressem na esfera de conhecimento do coautor/partícipe (evitando responsabilidade penal objetiva). Como o enunciado deixou claro que Bruno tinha ciência integral da motivação doméstica, **ambos respondem pelo art. 121-A**!",
+      "legalFoundation": "Art. 121-A, § 3º, e art. 30 do Código Penal (incluído pela Lei nº 14.994/2024).",
+      "resolutionStrategy": "1) Reconheça a regra expressa de coautoria do art. 121-A, § 3º. 2) Confirme que as elementares do § 1º se comunicam ao coautor/partícipe ciente. 3) Rejeite alternativas que desdobrem André em feminicídio e Bruno em homicídio simples.",
+      "trapAnalysis": "A banca costuma afirmar que a relação conjugal é condição pessoal incomunicável ao estranho, fazendo Bruno responder apenas por homicídio comum enquanto André responde por feminicídio.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bruno não pode responder por feminicídio porque não possuía vínculo conjugal ou familiar com Ana, aplicando-se apenas a pena de homicídio simples.",
+          "distractorAnalysis": "Errada. O art. 121-A, § 3º, estabelece expressamente que se comunicam ao coautor ou partícipe as circunstâncias pessoais elementares do § 1º."
+        },
+        {
+          "letter": "B",
+          "text": "A comunicabilidade prevista no § 3º aplica-se somente quando o coautor ou partícipe também for cônjuge ou parente consanguíneo da vítima.",
+          "distractorAnalysis": "Errada. A norma destina-se exatamente a alcançar o coautor ou partícipe mesmo que ele não integre pessoalmente a relação doméstica com a vítima."
+        },
+        {
+          "letter": "C",
+          "text": "Tanto André quanto Bruno respondem pelo crime de feminicídio (art. 121-A do CP), pois se comunicam ao coautor ou partícipe as circunstâncias pessoais elementares previstas no § 1º daquele artigo.",
+          "distractorAnalysis": "Correta. Aplica com exatidão a regra expressa de comunicabilidade do art. 121-A, § 3º, do Código Penal."
+        },
+        {
+          "letter": "D",
+          "text": "Bruno responde apenas como partícipe de menor importância do crime de descumprimento de medida protetiva.",
+          "distractorAnalysis": "Errada. Bruno concorreu dolosamente para a morte de Ana e responde em coautoria pelo feminicídio (art. 121-A)."
+        },
+        {
+          "letter": "E",
+          "text": "A circunstância do § 1º é absolutamente incomunicável no Direito Penal brasileiro por força do art. 30 do Código Penal.",
+          "distractorAnalysis": "Errada. O art. 30 do CP diz justamente que as circunstâncias de caráter pessoal se comunicam quando são **elementares** do crime — regra reforçada expressamente pelo § 3º do art. 121-A."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 121-A, § 3º, do Código Penal dispõe expressamente que se comunicam ao coautor ou partícipe as circunstâncias pessoais elementares previstas no § 1º do feminicídio."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-064",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 64,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Além de criar o art. 121-A, a Lei nº 14.994/2024 endureceu o tratamento penal da lesão corporal cometida contra a mulher por razões da condição do sexo feminino (art. 129, § 13, do CP) e ampliou os efeitos extrapenais da condenação (art. 92, II, do CP). Assinale a alternativa correta acerca dessas modificações.",
+      "objectiveExplanation": "Com a Lei nº 14.994/2024, a pena da lesão corporal contra a mulher por razões da condição do sexo feminino (art. 129, § 13, do CP) passou a ser de reclusão de 2 a 5 anos (antes era 1 a 4 anos), e o art. 92, II, do CP passou a prever expressamente a incapacidade para o exercício do poder familiar, da tutela ou da curatela nos crimes dolosos sujeitos à reclusão cometidos contra a mulher por razões da condição do sexo feminino.",
+      "deepExplanation": "Duas alterações importantíssimas do Pacote Antifeminicídio (Lei nº 14.994/2024) que costumam pegar candidatos desatentos:\n1) **Art. 129, § 13, do CP** (lesão corporal contra a mulher por razões da condição do sexo feminino): a pena foi elevada de reclusão de 1 a 4 anos para **reclusão, de 2 (dois) a 5 (cinco) anos**!\n2) **Art. 92, II, do CP** (efeitos específicos da condenação): acrescentou expressamente a **incapacidade para o exercício do poder familiar, da tutela ou da curatela** nos crimes dolosos sujeitos à pena de reclusão cometidos contra a mulher por razões da condição do sexo feminino (nos termos do art. 121-A), além de já abranger crimes contra outrem igualmente titular do mesmo poder familiar, filho, tutelado ou curatelado.",
+      "legalFoundation": "Arts. 92, II, e 129, § 13, do Código Penal (com redação dada pela Lei nº 14.994/2024).",
+      "resolutionStrategy": "1) Atualize a pena do art. 129, § 13: reclusão de 2 a 5 anos (não mais 1 a 4 anos!). 2) Lembre-se do novo alcance do art. 92, II: incapacidade para poder familiar, tutela ou curatela.",
+      "trapAnalysis": "A banca costuma colocar a pena revogada do art. 129, § 13 ('reclusão de 1 a 4 anos') ou afirmar que a perda/incapacidade do poder familiar se restringe exclusivamente a crimes cometidos contra os filhos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A lesão corporal do art. 129, § 13, do CP manteve a pena de reclusão de 1 a 4 anos, sem alteração pela Lei nº 14.994/2024.",
+          "distractorAnalysis": "Errada. A Lei nº 14.994/2024 elevou expressamente a pena do art. 129, § 13, para reclusão de 2 a 5 anos."
+        },
+        {
+          "letter": "B",
+          "text": "A pena da lesão corporal contra a mulher por razões da condição do sexo feminino (art. 129, § 13) passou a ser de reclusão de 2 a 5 anos, e o art. 92, II, do CP passou a incluir a incapacidade para o exercício do poder familiar, tutela ou curatela nos crimes dolosos punidos com reclusão cometidos contra a mulher por razões da condição do sexo feminino.",
+          "distractorAnalysis": "Correta. Reflete fielmente ambas as alterações introduzidas pela Lei nº 14.994/2024 no Código Penal."
+        },
+        {
+          "letter": "C",
+          "text": "A lesão corporal do art. 129, § 13, passou a ser punida com detenção de 6 meses a 2 anos, admitindo transação penal.",
+          "distractorAnalysis": "Errada. A pena é de reclusão de 2 a 5 anos, e a transação penal é vedada (Súmula 536 do STJ)."
+        },
+        {
+          "letter": "D",
+          "text": "A incapacidade para o exercício do poder familiar prevista no art. 92, II, do CP nunca incide nos crimes praticados contra a mulher, aplicando-se somente a crimes patrimoniais.",
+          "distractorAnalysis": "Errada. O art. 92, II, incide expressamente nos crimes dolosos sujeitos à reclusão cometidos contra a mulher por razões da condição do sexo feminino."
+        },
+        {
+          "letter": "E",
+          "text": "Os efeitos do art. 92, II, do CP alcançam exclusivamente crimes culposos praticados no trânsito contra mulheres.",
+          "distractorAnalysis": "Errada. O dispositivo restringe-se a crimes dolosos sujeitos à pena de reclusão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A Lei nº 14.994/2024 elevou o art. 129, § 13, do CP para reclusão de 2 a 5 anos e ampliou o art. 92, II, para abarcar incapacidade para poder familiar, tutela ou curatela nos crimes dolosos punidos com reclusão por razões da condição do sexo feminino."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-065",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 65,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 14.994/2024 também modificou os crimes contra a honra (calúnia, difamação e injúria) e o crime de ameaça quando praticados contra a mulher por razões da condição do sexo feminino. À luz do art. 141, § 3º, e do art. 147, §§ 1º e 2º, do Código Penal, assinale a alternativa correta.",
+      "objectiveExplanation": "Com a Lei nº 14.994/2024, os crimes contra a honra (art. 141, § 3º) e o crime de ameaça (art. 147, § 1º) cometidos contra a mulher por razões da condição do sexo feminino têm a pena aplicada em dobro; além disso, na ameaça dessa natureza, a ação penal deixou de ser condicionada à representação e passou a ser pública incondicionada (art. 147, § 2º).",
+      "deepExplanation": "Atenção redobrada para a pegadinha mais atual do Direito Penal e de Igualdade de Gênero em 2026!\n1) **Crimes contra a honra (calúnia, difamação e injúria — art. 141, § 3º, do CP)**: se cometidos contra a mulher por razões da condição do sexo feminino, a pena é **aplicada em dobro**!\n2) **Crime de ameaça (art. 147, §§ 1º e 2º, do CP)**:\n- **§ 1º**: se o crime é cometido contra a mulher por razões da condição do sexo feminino, a pena (detenção de 1 a 6 meses, ou multa) é **aplicada em dobro**!\n- **§ 2º**: somente se procede mediante representação, **EXCETO** no caso do § 1º! Ou seja, a ameaça praticada contra a mulher por razões da condição do sexo feminino agora é de **ação penal pública incondicionada** (não depende mais de representação da vítima!).",
+      "legalFoundation": "Arts. 141, § 3º, e 147, §§ 1º e 2º, do Código Penal (incluídos/alterados pela Lei nº 14.994/2024).",
+      "resolutionStrategy": "1) Reconheça o fator multiplicador comum: pena aplicada EM DOBRO tanto para honra (art. 141, § 3º) quanto para ameaça (art. 147, § 1º). 2) Confirme a mudança histórica na ação penal da ameaça contra mulher por razões de gênero: virou PÚBLICA INCONDICIONADA (art. 147, § 2º).",
+      "trapAnalysis": "A maior pegadinha para candidatos experientes que estudaram por materiais anteriores a outubro de 2024 é continuar marcando que a ameaça na Lei Maria da Penha depende de representação da vítima!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nos crimes de calúnia, difamação e injúria contra a mulher por razões da condição do sexo feminino, a pena é aumentada apenas de um terço.",
+          "distractorAnalysis": "Errada. O art. 141, § 3º, do CP determina expressamente que a pena seja aplicada em dobro (e não aumentada de um terço)."
+        },
+        {
+          "letter": "B",
+          "text": "O crime de ameaça contra a mulher por razões da condição do sexo feminino permanece de ação penal pública condicionada à representação da vítima.",
+          "distractorAnalysis": "Errada. Com o art. 147, § 2º, alterado pela Lei nº 14.994/2024, a ameaça do § 1º tornou-se expressamente de ação penal pública incondicionada."
+        },
+        {
+          "letter": "C",
+          "text": "A pena em dobro prevista no art. 141, § 3º, aplica-se exclusivamente à injúria, excluindo os crimes de calúnia e difamação.",
+          "distractorAnalysis": "Errada. O art. 141 integra as disposições comuns a todo o capítulo dos crimes contra a honra, abrangendo calúnia, difamação e injúria."
+        },
+        {
+          "letter": "D",
+          "text": "Na ameaça do art. 147, § 1º, a pena é aplicada em triplo, mantendo-se a natureza de ação penal privada.",
+          "distractorAnalysis": "Errada. A pena é aplicada em dobro (não em triplo) e a ação penal é pública incondicionada (nunca privada)."
+        },
+        {
+          "letter": "E",
+          "text": "Quando cometidos contra a mulher por razões da condição do sexo feminino, os crimes contra a honra (art. 141, § 3º) e o crime de ameaça (art. 147, § 1º) têm a pena aplicada em dobro, tornando-se a ameaça, nessa hipótese, crime de ação penal pública incondicionada (art. 147, § 2º).",
+          "distractorAnalysis": "Correta. Consolida perfeitamente as inovações de pena e ação penal trazidas pela Lei nº 14.994/2024 nos arts. 141 e 147 do Código Penal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme os arts. 141, § 3º, e 147, §§ 1º e 2º, do CP (Lei nº 14.994/2024), há pena em dobro para crimes contra a honra e ameaça por razões da condição do sexo feminino, sendo a ameaça nessa hipótese de ação penal pública incondicionada."
+      }
+    }
+  ]
+}

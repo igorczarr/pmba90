@@ -1,0 +1,2353 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Língua Portuguesa)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-PORT-001",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 1,
+      "questionType": "interpretacao_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o microtexto a seguir:\n\n\"Nas cidades históricas, a preservação do patrimônio não se resume a pintar fachadas ou restaurar igrejas para atrair turistas. Preservar é manter vivo o diálogo entre gerações, garantindo que os moradores reconheçam nos becos, praças e casarões as marcas de sua própria memória coletiva. Quando o espaço urbano é convertido apenas em cenário fotográfico, a comunidade local perde o vínculo afetivo que dá sentido à paisagem.\"\n\nA tese central defendida pelo autor é a de que:",
+      "objectiveExplanation": "O texto afirma explicitamente que a preservação patrimonial ultrapassa a estética voltada ao turismo e exige manter o vínculo afetivo e a memória coletiva dos moradores com o espaço urbano.",
+      "deepExplanation": "Em questões de ideia central (padrão FCC/IBFC), deve-se distinguir o argumento principal das ideias secundárias ou negadas. O autor abre com uma negação ('não se resume a...') para em seguida apresentar a definição ampliada de preservação: o diálogo intergeracional e a memória coletiva da comunidade. A última frase reforça essa tese por consequência negativa.",
+      "conceptualFoundation": "Compreensão global e identificação da tese em texto dissertativo-argumentativo: foco na ideia abrangente que articula introdução, desenvolvimento e fecho.",
+      "resolutionStrategy": "1) Localize a estrutura adversativa implícita ('não se resume a X; preservar é Y'). 2) Sintetize Y em linguagem parafraseada. 3) Elimine alternativas que restringem demais o sentido, contradizem o texto ou extrapolam dados não mencionados (como financiamento público).",
+      "trapAnalysis": "A banca costuma oferecer como distratores a rejeição total ao turismo (extrapolação) ou a redução do tema a reformas físicas (ideia negada pelo próprio texto).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o turismo histórico deve ser proibido nas cidades antigas, pois inevitavelmente destrói as fachadas originais dos casarões.",
+          "distractorAnalysis": "Incorreta: extrapola e distorce o texto; o autor não propõe proibir o turismo nem menciona destruição física de fachadas."
+        },
+        {
+          "letter": "B",
+          "text": "a restauração estética de igrejas e praças é suficiente para assegurar a continuidade da memória coletiva de um povo.",
+          "distractorAnalysis": "Incorreta: contradiz diretamente a primeira frase, que afirma que preservar 'não se resume a pintar fachadas ou restaurar igrejas'."
+        },
+        {
+          "letter": "C",
+          "text": "a preservação patrimonial vai além da conservação visual voltada ao turismo, exigindo o reconhecimento identitário dos moradores com o espaço.",
+          "distractorAnalysis": "Correta: sintetiza com precisão os três períodos do microtexto, preservando a crítica ao mero 'cenário fotográfico' e o valor da memória coletiva."
+        },
+        {
+          "letter": "D",
+          "text": "os governos municipais devem substituir moradores antigos por projetos comerciais capazes de revitalizar praças abandonadas.",
+          "distractorAnalysis": "Incorreta: contraria o sentido do texto, que defende o vínculo dos moradores com a cidade, e introduz tema não citado (projetos comerciais e governos)."
+        },
+        {
+          "letter": "E",
+          "text": "a paisagem urbana perde valor econômico sempre que deixa de receber investimentos em fotografia e propaganda cultural.",
+          "distractorAnalysis": "Incorreta: não há qualquer menção a valor econômico ou propaganda; a expressão 'cenário fotográfico' tem sentido crítico e figurado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A alternativa C parafraseia fielmente a tese central: preservação patrimonial envolve memória e identidade comunitária, não apenas estética turística."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-002",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 2,
+      "questionType": "interpretacao_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o fragmento:\n\n\"Durante o período chuvoso, as equipes da Defesa Civil registraram 14 ocorrências de deslizamento em encostas íngremes da região metropolitana. O número revela, sem dúvida, um alarmante descaso histórico com o planejamento habitacional. Os relatórios técnicos já foram encaminhados aos órgãos responsáveis para a adoção de medidas emergenciais.\"\n\nCom base na distinção entre fato e opinião, assinale a alternativa que apresenta exclusivamente um juízo de valor (opinião) do enunciador.",
+      "objectiveExplanation": "A segunda frase contém marcas avaliativas subjetivas ('sem dúvida', 'alarmante descaso histórico'), expressando uma interpretação valorativa e não um dado objetivo verificável.",
+      "deepExplanation": "Fatos são acontecimentos ou dados constatáveis objetivamente no mundo (14 ocorrências registradas; encaminhamento de relatórios). Opiniões refletem julgamentos, qualificações emotivas ou interpretações de causa subjetiva do autor. Adjetivos como 'alarmante' e substantivos carregados de juízo crítico como 'descaso' são pistas linguísticas clássicas cobradas por IBFC e FCC.",
+      "conceptualFoundation": "Modalização discursiva e distinção entre enunciado factual (descritivo/verificável) e enunciado avaliativo (opinativo/subjetivo).",
+      "resolutionStrategy": "1) Procure dados numéricos ou ações administrativas concretas (fatos). 2) Identifique adjetivos valorativos, advérbios de ênfase e acusações genéricas (opinião). 3) Compare os trechos literais das alternativas.",
+      "trapAnalysis": "Muitos candidatos se enganam com a expressão 'sem dúvida', tomando-a como prova de objetividade científica, quando na verdade funciona como modalizador persuasivo de opinião.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O número revela, sem dúvida, um alarmante descaso histórico com o planejamento habitacional.",
+          "distractorAnalysis": "Correta: contém avaliação subjetiva explícita ('alarmante', 'descaso histórico') e reforço argumentativo ('sem dúvida'), configurando juízo de valor."
+        },
+        {
+          "letter": "B",
+          "text": "As equipes da Defesa Civil registraram 14 ocorrências de deslizamento em encostas íngremes.",
+          "distractorAnalysis": "Incorreta: trata-se de fato objetivo e mensurável, passível de verificação em boletins de ocorrência."
+        },
+        {
+          "letter": "C",
+          "text": "Os relatórios técnicos já foram encaminhados aos órgãos responsáveis.",
+          "distractorAnalysis": "Incorreta: descreve um procedimento administrativo concreto e verificável, sem juízo de valor."
+        },
+        {
+          "letter": "D",
+          "text": "Os deslizamentos ocorreram durante o período chuvoso na região metropolitana.",
+          "distractorAnalysis": "Incorreta: informa circunstâncias objetivas de tempo e lugar extraídas do relato factual."
+        },
+        {
+          "letter": "E",
+          "text": "As ocorrências motivaram o encaminhamento formal para a adoção de medidas emergenciais.",
+          "distractorAnalysis": "Incorreta: relata uma finalidade institucional constatável no texto, desprovida de carga valorativa pessoal do autor."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O trecho 'alarmante descaso histórico' associado a 'sem dúvida' expressa avaliação subjetiva (opinião), não dado factual verificável."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-003",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 3,
+      "questionType": "vocabulario_contextual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere o período a seguir:\n\n\"Embora o relatório inicial parecesse conclusivo, a perícia identificou contradições que tornaram as hipóteses iniciais **inócuas** e exigiram a abertura de nova diligência.\"\n\nNo contexto apresentado, o vocábulo destacado pode ser substituído, sem alteração de sentido, por:",
+      "objectiveExplanation": "'Inócuo' significa inofensivo, sem efeito, incapaz de produzir resultado ou prejuízo; no contexto investigativo, hipóteses inócuas são hipóteses ineficazes, sem valor prático.",
+      "deepExplanation": "Derivado do latim innocuus ('que não prejudica'), o adjetivo 'inócuo' tem uso frequente em textos jornalísticos e jurídicos tanto no sentido de 'inofensivo' (substância inócua) quanto no sentido figurado de 'ineficaz, estéril, inútil para o fim pretendido' (medida inócua, hipótese inócua). A banca FCC explora esse deslocamento semântico sutil.",
+      "conceptualFoundation": "Semântica contextual e sinonímia: o significado exato de uma palavra decorre de sua interação com o cotexto sintático e discursivo.",
+      "resolutionStrategy": "1) Observe a relação lógica: contradições levaram a nova diligência porque as hipóteses iniciais deixaram de servir. 2) Teste cada alternativa dentro da frase original. 3) Descarte termos que indiquem gravidade, certeza ou erro doloso não sugerido.",
+      "trapAnalysis": "A semelhança sonora e gráfica com 'início' ou 'iníquas' (injustas) induz candidatos desatentos a escolher 'iniciais', 'injustas' ou 'nocivas'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "nocivas",
+          "distractorAnalysis": "Incorreta: 'nocivas' significa prejudiciais, danosas — sentido oposto à raiz etimológica de 'inócuo' (prefixo de negação in- + nocuus)."
+        },
+        {
+          "letter": "B",
+          "text": "iníquas",
+          "distractorAnalysis": "Incorreta: é parônimo armadilha; 'iníquas' significa injustas, desonestas ou perversas, sentido alheio ao contexto técnico da perícia."
+        },
+        {
+          "letter": "C",
+          "text": "irrefutáveis",
+          "distractorAnalysis": "Incorreta: significa incontestáveis, o que contradiria a necessidade de abrir nova diligência após as contradições."
+        },
+        {
+          "letter": "D",
+          "text": "precipitadas",
+          "distractorAnalysis": "Incorreta: indica apressadas ou imprudentes; embora uma hipótese possa ser precipitada, 'inócuas' focaliza a falta de efeito prático, não a pressa."
+        },
+        {
+          "letter": "E",
+          "text": "ineficazes",
+          "distractorAnalysis": "Correta: preserva o sentido de 'sem efeito, inúteis para sustentar a investigação', harmonizando com 'exigiram a abertura de nova diligência'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "No contexto, 'inócuas' equivale a 'sem efeito prático' ou 'ineficazes'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-004",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 4,
+      "questionType": "interpretacao_textual",
+      "commandType": "incorrect",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o texto:\n\n\"A confiança entre polícia e comunidade não se decreta em gabinete nem se conquista com campanhas publicitárias efêmeras. Ela nasce da constância do atendimento respeitoso, da transparência nas ações e da disposição permanente para ouvir quem vive no território. Onde há diálogo cotidiano, o medo recua e a prevenção ganha força.\"\n\nDe acordo com as informações do texto, é **INCORRETO** afirmar que:",
+      "objectiveExplanation": "A alternativa B contraria frontalmente o texto ao sustentar que campanhas publicitárias passageiras seriam suficientes para conquistar a confiança comunitária.",
+      "deepExplanation": "Em comandos de exceção/negação ('INCORRETO', 'EXCETO'), o candidato deve validar quatro afirmações compatíveis com o texto e isolar a única que o contradiz ou extrapola de modo falso. O primeiro período é explícito: a confiança 'não se decreta em gabinete nem se conquista com campanhas publicitárias efêmeras'.",
+      "conceptualFoundation": "Leitura literal e verificação de fidelidade textual sob comando negativo (identificação de contradição).",
+      "resolutionStrategy": "1) Sublinhe a palavra INCORRETO no comando. 2) Cheque cada alternativa diretamente no microtexto (marcando V ou F). 3) Escolha a única F.",
+      "trapAnalysis": "A pressa em questões fáceis leva o candidato a marcar a primeira alternativa verdadeira (A) por esquecer o comando negativo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a postura respeitosa e contínua no atendimento contribui para construir a confiança comunitária.",
+          "distractorAnalysis": "Incorreta para o comando (afirmação verdadeira no texto): corresponde diretamente a 'nasce da constância do atendimento respeitoso'."
+        },
+        {
+          "letter": "B",
+          "text": "campanhas publicitárias de curta duração bastam para consolidar a confiança entre polícia e população.",
+          "distractorAnalysis": "Correta (afirmação falsa em relação ao texto): nega exatamente a ideia central da primeira frase, que recusa 'campanhas publicitárias efêmeras'."
+        },
+        {
+          "letter": "C",
+          "text": "a escuta ativa dos moradores integra o processo de aproximação policial no território.",
+          "distractorAnalysis": "Incorreta para o comando (verdadeira no texto): retoma 'disposição permanente para ouvir quem vive no território'."
+        },
+        {
+          "letter": "D",
+          "text": "a transparência das ações é apresentada como um dos pilares da confiança mútua.",
+          "distractorAnalysis": "Incorreta para o comando (verdadeira no texto): espelha 'da transparência nas ações'."
+        },
+        {
+          "letter": "E",
+          "text": "o fortalecimento da prevenção está associado à existência de diálogo frequente.",
+          "distractorAnalysis": "Incorreta para o comando (verdadeira no texto): reproduz a relação do último período ('Onde há diálogo cotidiano... a prevenção ganha força')."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O texto afirma explicitamente que a confiança NÃO se conquista com campanhas publicitárias efêmeras."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-005",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 5,
+      "questionType": "interpretacao_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho a seguir:\n\n\"A leitura apressada de manchetes digitais criou um tipo curioso de leitor: alguém que coleciona opiniões prontas como quem junta figurinhas, mas raramente atravessa a superfície de um parágrafo inteiro. Informado em segundos, esse leitor acredita dominar o debate público, embora carregue apenas fragmentos desconexos.\"\n\nO emprego da comparação \"como quem junta figurinhas\" e da metáfora \"raramente atravessa a superfície\" cumpre a função de:",
+      "objectiveExplanation": "As figuras de linguagem ilustram de modo crítico o consumo superficial e acumulativo de informações sem aprofundamento analítico.",
+      "deepExplanation": "A linguagem conotativa no texto argumentativo não tem caráter meramente ornamental: ela reforça o ponto de vista do autor. 'Juntar figurinhas' evoca um gesto infantilizado, repetitivo e automático de acúmulo sem reflexão crítica; 'atravessar a superfície' remete à incapacidade de mergulhar em camadas mais profundas do argumento.",
+      "conceptualFoundation": "Linguagem denotativa vs. conotativa; função argumentativa de comparações e metáforas na construção de sentido.",
+      "resolutionStrategy": "1) Decodifique o sentido figurado das duas expressões. 2) Verifique o tom global do período (crítico e irônico). 3) Escolha a alternativa que capte tanto a superficialidade quanto a crítica.",
+      "trapAnalysis": "Distratores tentam literalizar a metáfora (colecionismo esportivo, leitura de livros físicos) ou atribuir tom elogioso à velocidade digital.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "elogiar a capacidade do leitor contemporâneo de memorizar rapidamente grandes volumes de dados.",
+          "distractorAnalysis": "Incorreta: o tom do trecho é nitidamente crítico ('acredita dominar... embora carregue apenas fragmentos desconexos'), não elogioso."
+        },
+        {
+          "letter": "B",
+          "text": "equiparar a atividade de ler manchetes a um passatempo educativo recomendado para crianças.",
+          "distractorAnalysis": "Incorreta: distorce a comparação; o autor não recomenda o hábito nem trata de educação infantil."
+        },
+        {
+          "letter": "C",
+          "text": "comprovar que textos impressos são sempre mais longos e complexos que publicações digitais.",
+          "distractorAnalysis": "Incorreta: extrapola o texto, que não faz comparação direta com textos impressos."
+        },
+        {
+          "letter": "D",
+          "text": "enfatizar, em tom crítico, o consumo acumulativo e superficial de informações sem reflexão aprofundada.",
+          "distractorAnalysis": "Correta: traduz exatamente o valor expressivo da comparação (acúmulo mecânico) e da metáfora (falta de profundidade)."
+        },
+        {
+          "letter": "E",
+          "text": "demonstrar de maneira neutra e científica como funciona a memória visual nas redes sociais.",
+          "distractorAnalysis": "Incorreta: o texto é opinativo e figurado, longe da neutralidade científica ou de explicações sobre memória visual."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "As figuras expressam crítica ao acúmulo automático ('junta figurinhas') e à leitura rasa ('não atravessa a superfície')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-006",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 6,
+      "questionType": "interpretacao_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o comunicado:\n\n\"Atenção, servidores: em razão da manutenção programada na rede elétrica do prédio anexo, o atendimento presencial ao público será suspenso na sexta-feira, das 8h às 13h. Os serviços digitais permanecerão disponíveis normalmente. Solicita-se que as chefias imediatas divulguem o aviso às equipes até as 17h de quinta-feira.\"\n\nA finalidade comunicativa predominante desse texto é:",
+      "objectiveExplanation": "Trata-se de um comunicado interno de caráter informativo e injuntivo/orientador, destinado a avisar sobre uma suspensão temporária e instruir as chefias quanto à divulgação.",
+      "deepExplanation": "A finalidade discursiva (ou propósito comunicativo) responde à pergunta: 'para que este texto foi escrito?'. Nesse comunicado institucional, predominam as informações objetivas de serviço (motivo, data, horário, alternativas digitais) e uma solicitação prática de repasse interno. Não há debate de opinião, narração literária nem propaganda.",
+      "conceptualFoundation": "Gêneros textuais institucionais e identificação da finalidade/intencionalidade comunicativa predominante.",
+      "resolutionStrategy": "1) Identifique o gênero (comunicado/aviso interno). 2) Verifique o verbo central de ação comunicativa (informar/orientar sobre alteração de rotina). 3) Elimine finalidades próprias de outros gêneros (persuadir comercialmente, emocionar, polemizar).",
+      "trapAnalysis": "Alguns candidatos confundem o motivo da suspensão ('manutenção elétrica') com uma crítica à gestão ou com um texto técnico de engenharia elétrica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "persuadir o público externo a utilizar exclusivamente canais digitais no lugar do atendimento presencial.",
+          "distractorAnalysis": "Incorreta: o texto é dirigido aos servidores ('Atenção, servidores') e não defende a substituição permanente do atendimento presencial."
+        },
+        {
+          "letter": "B",
+          "text": "informar sobre a interrupção temporária do atendimento presencial e orientar as chefias a repassar o aviso.",
+          "distractorAnalysis": "Correta: abrange os dois propósitos centrais do comunicado (informar o evento/alternativa e instruir a divulgação interna)."
+        },
+        {
+          "letter": "C",
+          "text": "justificar perante a imprensa os prejuízos causados por uma pane elétrica imprevista.",
+          "distractorAnalysis": "Incorreta: a manutenção é 'programada' (não imprevista) e o texto não se dirige à imprensa nem menciona prejuízos."
+        },
+        {
+          "letter": "D",
+          "text": "descrever tecnicamente os procedimentos de reparo a serem executados na rede elétrica.",
+          "distractorAnalysis": "Incorreta: o texto apenas cita a manutenção como causa da suspensão, sem detalhar procedimentos técnicos."
+        },
+        {
+          "letter": "E",
+          "text": "advertir disciplinarmente os servidores que descumprirem o horário de expediente na sexta-feira.",
+          "distractorAnalysis": "Incorreta: não há tom punitivo ou advertência disciplinar, apenas uma solicitação de divulgação interna."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O gênero comunicado interno visa informar sobre a suspensão temporária do serviço presencial e solicitar a divulgação pelas chefias."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-007",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 7,
+      "questionType": "vocabulario_contextual",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"Mesmo diante das adversidades climáticas, a equipe manteve uma postura **resiliente** durante toda a operação de busca.\"\n\nTodas as alternativas abaixo apresentam termos compatíveis com o sentido geral de \"resiliente\" no contexto, **EXCETO**:",
+      "objectiveExplanation": "'Resiliente' remete à capacidade de resistir a pressões, adaptar-se às dificuldades e recuperar o equilíbrio; 'intransigente' significa rígido, inflexível e avesso a concessões, sentido incompatível com a ideia positiva de adaptação e firmeza.",
+      "deepExplanation": "Na prova, palavras em voga como 'resiliente', 'pragmático' e 'equânime' são frequentemente testadas em comandos de exceção ('EXCETO'). Embora 'resiliente' envolva resistência, ele pressupõe elasticidade/adaptação (origem na Física: voltar à forma original após tensão), o oposto de rigidez obstinada ('intransigente').",
+      "conceptualFoundation": "Precisão lexical, polissemia e oposição semântica (antonímia contextual).",
+      "resolutionStrategy": "1) Defina o núcleo semântico de 'resiliente' (resistir + adaptar-se + recuperar-se). 2) Teste cada adjetivo no contexto. 3) Isolar o único que carrega carga negativa ou sentido de rigidez cega.",
+      "trapAnalysis": "Candidatos associam 'firmeza' a 'intransigência' e deixam passar a diferença axiológica e semântica entre persistir/adaptar-se e recusar diálogo/flexibilidade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "persistente",
+          "distractorAnalysis": "Incorreta para o comando (compatível): expressa continuidade e constância diante das adversidades climáticas."
+        },
+        {
+          "letter": "B",
+          "text": "adaptável",
+          "distractorAnalysis": "Incorreta para o comando (compatível): reflete o traço de flexibilidade para lidar com condições desfavoráveis."
+        },
+        {
+          "letter": "C",
+          "text": "resistente",
+          "distractorAnalysis": "Incorreta para o comando (compatível): destaca a capacidade de suportar o desgaste físico e ambiental da busca."
+        },
+        {
+          "letter": "D",
+          "text": "intransigente",
+          "distractorAnalysis": "Correta (é a exceção): significa inflexível, rígido, incapaz de ceder ou ajustar-se, contradizendo a adaptabilidade própria da resiliência."
+        },
+        {
+          "letter": "E",
+          "text": "determinada",
+          "distractorAnalysis": "Incorreta para o comando (compatível): mantém a valorização positiva da firmeza de propósito durante a operação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "'Intransigente' indica rigidez inflexível, incompatível com a ideia de adaptação e superação expressa por 'resiliente'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-008",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 8,
+      "questionType": "interpretacao_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o microtexto:\n\n\"A neutralidade absoluta é uma ficção confortável quando se narra a história social. Não se trata de defender a mentira ou a manipulação de documentos, mas de reconhecer que toda escolha de recorte — quem fala, quem silencia e qual episódio merece destaque — já traduz uma perspectiva. A honestidade intelectual começa justamente quando o autor torna visíveis os critérios que adotou.\"\n\nSegundo a perspectiva defendida no texto, a honestidade intelectual na escrita histórica:",
+      "objectiveExplanation": "O texto defende que, como todo recorte implica um ponto de vista, ser honesto intelectualmente significa explicitar com transparência os critérios de seleção utilizados, e não fingir neutralidade absoluta.",
+      "deepExplanation": "A construção 'Não se trata de X, mas de Y' (padrão recorrente em provas FCC) orienta a leitura contra falsas dicotomias. O autor não abandona o rigor documental; ele recusa a ilusão da neutralidade total e redefine a objetividade possível como transparência metodológica ('torna visíveis os critérios que adotou').",
+      "conceptualFoundation": "Interpretação de argumentação nuançada, recusa de falsas oposições e paráfrase conceitual.",
+      "resolutionStrategy": "1) Mapeie a tese ('neutralidade absoluta é ficção'). 2) Observe a ressalva ('não se trata de mentira/manipulação'). 3) Foque no fecho ('honestidade = tornar visíveis os critérios').",
+      "trapAnalysis": "A banca costuma oferecer uma leitura extremista ('toda história é mentira/manipulação') como armadilha para quem não leu a ressalva do segundo período.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "exige do pesquisador transparência quanto aos critérios de recorte adotados, sem negar a existência de uma perspectiva.",
+          "distractorAnalysis": "Correta: integra fielmente o reconhecimento da perspectiva inevitável com a exigência de explicitar os critérios."
+        },
+        {
+          "letter": "B",
+          "text": "só se alcança quando o historiador omite qualquer ponto de vista e registra todos os episódios de modo idêntico.",
+          "distractorAnalysis": "Incorreta: reproduz exatamente a ideia de neutralidade absoluta que o autor classifica como 'ficção confortável'."
+        },
+        {
+          "letter": "C",
+          "text": "autoriza a manipulação seletiva de documentos, desde que o texto final agrade aos leitores.",
+          "distractorAnalysis": "Incorreta: contraria frontalmente o trecho 'Não se trata de defender a mentira ou a manipulação de documentos'."
+        },
+        {
+          "letter": "D",
+          "text": "torna impossível diferenciar pesquisa rigorosa de ficção literária nas ciências humanas.",
+          "distractorAnalysis": "Incorreta: o vocábulo 'ficção' é usado em sentido figurado ('ilusão/mito'), sem equiparar historiografia a romance."
+        },
+        {
+          "letter": "E",
+          "text": "impõe que o autor dê o mesmo tempo de fala a todos os sujeitos históricos em cada parágrafo.",
+          "distractorAnalysis": "Incorreta: o texto reconhece que todo texto faz recortes; não prescreve equilíbrio quantitativo artificial por parágrafo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O autor define honestidade intelectual como explicitar os critérios do recorte escolhido, reconhecendo que não há neutralidade absoluta."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-009",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 9,
+      "questionType": "interpretacao_textual",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o fragmento:\n\n\"A tecnologia de reconhecimento facial pode acelerar a identificação de foragidos em grandes eventos públicos. Contudo, especialistas alertam que algoritmos treinados com bancos de dados enviesados tendem a elevar o risco de falsos positivos, sobretudo contra grupos historicamente vulneráveis. Sem auditoria independente e supervisão humana rigorosa, a eficiência técnica corre o risco de produzir injustiças em escala.\"\n\nJulgue as afirmativas a seguir:\n\nI. O autor rejeita de forma absoluta qualquer uso de tecnologia na segurança pública.\nII. O texto reconhece um benefício potencial da ferramenta, mas aponta riscos ligados ao viés dos dados.\nIII. A supervisão humana e a auditoria independente são citadas como salvaguardas contra injustiças.\n\nEstá correto o que se afirma em:",
+      "objectiveExplanation": "O item I é falso porque o autor admite que a tecnologia pode acelerar identificações e apenas condiciona seu uso seguro a salvaguardas; os itens II e III correspondem literalmente ao texto.",
+      "deepExplanation": "Em textos equilibrados que articulam prós e contras por meio de 'Contudo', bancas como IBFC gostam de inserir um item radicalizando a posição do autor ('rejeita de forma absoluta'). Reconhecer a ponderação argumentativa é essencial para gabaritar esse formato.",
+      "conceptualFoundation": "Avaliação de asserções (I, II, III) quanto à fidelidade textual e identificação de postura equilibrada versus extremista.",
+      "resolutionStrategy": "1) Teste o item I contra o primeiro período ('pode acelerar'). 2) Confirme o item II na relação entre o 1º e o 2º períodos. 3) Confirme o item III na leitura do 3º período.",
+      "trapAnalysis": "Palavras absolutizadoras como 'de forma absoluta', 'qualquer' e 'exclusivamente' costumam invalidar itens em textos argumentativos ponderados.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, apenas.",
+          "distractorAnalysis": "Incorreta: o item I é falso, pois o texto admite utilidade potencial da ferramenta e não prega proibição total."
+        },
+        {
+          "letter": "B",
+          "text": "II, apenas.",
+          "distractorAnalysis": "Incorreta: deixa de fora o item III, que também é integralmente confirmado pelo último período."
+        },
+        {
+          "letter": "C",
+          "text": "I e II, apenas.",
+          "distractorAnalysis": "Incorreta: inclui o item I (extremista e incorreto) e omite o item III (correto)."
+        },
+        {
+          "letter": "D",
+          "text": "I e III, apenas.",
+          "distractorAnalysis": "Incorreta: valida o item I indevidamente e exclui o item II, que traduz o núcleo do segundo período."
+        },
+        {
+          "letter": "E",
+          "text": "II e III, apenas.",
+          "distractorAnalysis": "Correta: apenas II e III preservam fielmente o equilíbrio entre benefício potencial, risco de viés e necessidade de controle humano."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O item I exagera ao atribuir rejeição absoluta ao autor; II e III refletem com exatidão o texto."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-010",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 10,
+      "questionType": "interpretacao_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho:\n\n\"Naquela sala de espera impecavelmente branca, o silêncio não trazia paz; pesava sobre os ombros dos parentes como uma cortina úmida. O relógio da parede parecia recusar-se a avançar, insistindo em alongar cada segundo até o retorno do médico.\"\n\nNo fragmento narrativo acima, a expressão \"pesava sobre os ombros\" e a personificação do relógio contribuem para construir um efeito de sentido predominante de:",
+      "objectiveExplanation": "A adjetivação do silêncio ('pesava... como uma cortina úmida') aliada à lentidão atribuída ao relógio cria atmosfera de angústia, tensão e espera opressiva.",
+      "deepExplanation": "Em passagens narrativas/descritivas, bancas como FCC exploram como recursos estilísticos (sinestesia, comparação, prosopopeia/personificação) materializam o estado psicológico das personagens sem nomeá-lo diretamente. Não se diz 'eles estavam angustiados'; mostra-se o ambiente oprimindo-os.",
+      "conceptualFoundation": "Efeitos de sentido de recursos estilísticos (prosopopeia e comparação) na caracterização de atmosfera psicológica.",
+      "resolutionStrategy": "1) Releia o cenário (sala de espera médica + parentes). 2) Associe as imagens ('pesava', 'úmida', 'alongar cada segundo') a sensações físicas e emocionais. 3) Escolha o substantivo que traduz esse clima.",
+      "trapAnalysis": "O adjetivo 'impecavelmente branca' e a palavra 'silêncio' podem enganar quem associa branco e silêncio automaticamente a tranquilidade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "serenidade hospitalar e alívio imediato diante da limpeza do ambiente.",
+          "distractorAnalysis": "Incorreta: ignora a negação explícita 'o silêncio não trazia paz' e o valor opressivo das imagens."
+        },
+        {
+          "letter": "B",
+          "text": "tédio cômico provocado por uma avaria mecânica no relógio da parede.",
+          "distractorAnalysis": "Incorreta: não há humor nem defeito mecânico real; o relógio 'parecia recusar-se' por percepção subjetiva da espera."
+        },
+        {
+          "letter": "C",
+          "text": "angústia e tensão opressiva experimentadas durante a espera por notícias.",
+          "distractorAnalysis": "Correta: sintetiza adequadamente o desconforto emocional e a distorção subjetiva do tempo aguardando o médico."
+        },
+        {
+          "letter": "D",
+          "text": "indiferença emocional dos familiares frente ao atendimento médico.",
+          "distractorAnalysis": "Incorreta: se houvesse indiferença, o tempo não pareceria tão longo nem o silêncio tão pesado."
+        },
+        {
+          "letter": "E",
+          "text": "raiva coletiva contra a ausência de cadeiras confortáveis na sala.",
+          "distractorAnalysis": "Incorreta: extrapola elementos ausentes no texto (não há referência a mobília desconfortável ou raiva)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "As metáforas táteis e a lentificação subjetiva do tempo constroem atmosfera de tensão e angústia na espera."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-011",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 11,
+      "questionType": "interpretacao_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o excerto:\n\n\"É tentador culpar apenas os aplicativos de transporte pela saturação das avenidas. Todavia, a opção histórica por priorizar o automóvel particular em detrimento do transporte coletivo de qualidade já havia desenhado o gargalo décadas antes da existência dos smartphones. Os algoritmos apenas tornaram mais visível — e mais rápido — um problema estrutural antigo.\"\n\nDe acordo com a linha argumentativa do autor, o papel dos aplicativos de transporte no trânsito urbano consiste em:",
+      "objectiveExplanation": "O texto não isenta nem demoniza exclusivamente os aplicativos: sustenta que eles apenas evidenciaram e aceleraram um gargalo estrutural criado décadas antes pela priorização do carro particular.",
+      "deepExplanation": "A expressão 'É tentador culpar apenas X. Todavia...' desarma uma explicação simplista. A metáfora 'gargalo' refere-se à saturação/estrangulamento viário. O período final precisa exatamente a função dos algoritmos: intensificar a visibilidade e a velocidade de um problema pré-existente.",
+      "conceptualFoundation": "Relação entre causa estrutural histórica e fator catalisador contemporâneo na interpretação argumentativa.",
+      "resolutionStrategy": "1) Separe a causa antiga (prioridade ao automóvel particular) do fator recente (algoritmos/aplicativos). 2) Releia o verbo-chave do último período ('tornaram mais visível — e mais rápido').",
+      "trapAnalysis": "Distratores tentam transformar os aplicativos em solução milagrosa (A) ou em causa única/original do problema (C).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "solucionar definitivamente o déficit histórico de transporte coletivo nas grandes metrópoles.",
+          "distractorAnalysis": "Incorreta: o texto afirma o oposto — que o problema continua visível e rápido, sem sugerir solução pelos aplicativos."
+        },
+        {
+          "letter": "B",
+          "text": "substituir completamente a necessidade de planejamento viário municipal.",
+          "distractorAnalysis": "Incorreta: não há qualquer defesa de dispensa do planejamento público."
+        },
+        {
+          "letter": "C",
+          "text": "ser a causa original e exclusiva dos congestionamentos registrados atualmente.",
+          "distractorAnalysis": "Incorreta: contradiz a primeira e a segunda frases, que apontam causa estrutural anterior aos smartphones."
+        },
+        {
+          "letter": "D",
+          "text": "eliminar a dependência cultural do automóvel particular nas cidades brasileiras.",
+          "distractorAnalysis": "Incorreta: o texto sequer atribui aos aplicativos redução do uso do automóvel particular."
+        },
+        {
+          "letter": "E",
+          "text": "expor e acelerar um problema estrutural anterior, ligado à prioridade dada ao automóvel individual.",
+          "distractorAnalysis": "Correta: reproduz fielmente a articulação entre o passado estrutural e o efeito visível/acelerado dos algoritmos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O texto afirma que os algoritmos tornaram mais visível e mais rápido um gargalo já existente antes dos smartphones."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-012",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 12,
+      "questionType": "vocabulario_contextual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere a frase:\n\n\"Diante da gravidade do impasse, o mediador recusou fórmulas **peremptórias** e propôs uma rodada gradual de diálogo entre as partes.\"\n\nO vocábulo em destaque assume, no contexto, o sentido de:",
+      "objectiveExplanation": "'Peremptório' significa taxativo, terminante, definitivo, que não admite réplica nem contestação — oposto a uma proposta gradual de diálogo.",
+      "deepExplanation": "Muito comum em textos jurídicos e em provas da FCC, o adjetivo 'peremptório' (como em 'prazo peremptório' ou 'decisão peremptória') expressa caráter conclusivo, categórico e indiscutível. A oposição contextual com 'rodada gradual de diálogo' confirma o sentido de imposição definitiva.",
+      "conceptualFoundation": "Vocabulário erudito/jurídico em contexto argumentativo e contraste semântico intratextual.",
+      "resolutionStrategy": "1) Note o verbo 'recusou' e o contraste 'e propôs uma rodada gradual de diálogo'. 2) Se o mediador recusou X para propor diálogo gradual, X deve ser algo fechado, rígido ou terminante.",
+      "trapAnalysis": "Candidatos podem confundir 'peremptório' com 'perene' (duradouro/eterno) ou 'provisório' (temporário) por aproximação sonora.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "provisórias e incertas.",
+          "distractorAnalysis": "Incorreta: significa o oposto; algo peremptório é definitivo, categórico, e não provisório."
+        },
+        {
+          "letter": "B",
+          "text": "excessivamente brandas.",
+          "distractorAnalysis": "Incorreta: o adjetivo carrega ideia de rigor decisório e fechamento, não de suavidade ou brandura."
+        },
+        {
+          "letter": "C",
+          "text": "terminantes e indiscutíveis.",
+          "distractorAnalysis": "Correta: corresponde exatamente ao sentido dicionarizado de 'peremptório' (categóricas, taxativas, que não admitem réplica)."
+        },
+        {
+          "letter": "D",
+          "text": "irrelevantes e antigas.",
+          "distractorAnalysis": "Incorreta: desvia do núcleo semântico; não trata de importância histórica nem de obsolescência."
+        },
+        {
+          "letter": "E",
+          "text": "duvidosas e contraditórias.",
+          "distractorAnalysis": "Incorreta: uma fórmula peremptória apresenta-se justamente como decidida e incontestável, sem hesitação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "'Peremptórias' equivale a 'terminantes, categóricas, que não admitem contestação'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-013",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 13,
+      "questionType": "interpretacao_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho:\n\n\"O uso excessivo de jargões técnicos em manuais destinados ao cidadão comum cria uma barreira silenciosa: o texto permanece formalmente correto, mas falha justamente em sua missão principal, que é tornar a regra compreensível para quem precisa cumpri-la.\"\n\nO problema central apontado pelo autor consiste no fato de que:",
+      "objectiveExplanation": "O texto critica a perda de clareza comunicativa: embora gramaticalmente corretos, os manuais repletos de jargões impedem o cidadão comum de compreender as regras que deve cumprir.",
+      "deepExplanation": "A expressão 'barreira silenciosa' traduz a exclusão comunicativa gerada pela linguagem técnica inacessível (tema clássico de linguagem simples no serviço público). Correção formal não garante eficácia comunicativa quando o texto ignora o perfil do leitor.",
+      "conceptualFoundation": "Adequação linguística ao destinatário e compreensão de crítica à ineficácia comunicativa.",
+      "resolutionStrategy": "1) Identifique o alvo do manual ('cidadão comum'). 2) Observe o paradoxo apresentado ('formalmente correto, mas falha...'). 3) Associe à ideia de acessibilidade/clareza.",
+      "trapAnalysis": "A banca costuma induzir erro dizendo que o texto condena a gramática normativa em si, quando na verdade critica o excesso de jargão técnico inadequado ao público.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "os manuais oficiais costumam conter erros graves de ortografia e concordância.",
+          "distractorAnalysis": "Incorreta: contraria o trecho 'o texto permanece formalmente correto'."
+        },
+        {
+          "letter": "B",
+          "text": "a linguagem técnica excessiva compromete a compreensão das regras pelo público-alvo.",
+          "distractorAnalysis": "Correta: resume fielmente o paradoxo entre correção formal e falha na missão de tornar a regra compreensível."
+        },
+        {
+          "letter": "C",
+          "text": "os termos técnicos devem ser banidos inclusive de pesquisas científicas especializadas.",
+          "distractorAnalysis": "Incorreta: extrapola o escopo; o texto refere-se especificamente a manuais destinados ao cidadão comum."
+        },
+        {
+          "letter": "D",
+          "text": "o cidadão comum recusa-se intencionalmente a cumprir leis escritas em língua culta.",
+          "distractorAnalysis": "Incorreta: transfere a culpa para o leitor e atribui má-fé não mencionada no trecho."
+        },
+        {
+          "letter": "E",
+          "text": "a clareza textual dispensa a obediência às normas gramaticais em documentos públicos.",
+          "distractorAnalysis": "Incorreta: cria falsa oposição entre correção e clareza; o autor não propõe escrever de modo incorreto."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O trecho critica o excesso de jargão técnico que, apesar da correção formal, impede o cidadão de entender a regra."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-014",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 14,
+      "questionType": "interpretacao_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o fragmento:\n\n\"Não é raro que um projeto comunitário fracasse não por falta de recursos financeiros, mas por ignorar a dinâmica real do bairro. Quem chega com soluções prontas, sem mapear as redes de liderança já existentes, tende a colher desconfiança onde buscava adesão.\"\n\nCom base na leitura, a expressão \"onde buscava adesão\" refere-se a um contraste entre:",
+      "objectiveExplanation": "O contraste estabelecido no final do fragmento opõe a expectativa de apoio/participação comunitária ('adesão') ao resultado efetivo de afastamento/suspeita ('desconfiança').",
+      "deepExplanation": "A construção antitética 'colher desconfiança onde buscava adesão' evidencia a inversão entre intenção e efeito. Além disso, o período inicial reforça que a causa do fracasso pode ser relacional/social (desconsiderar as lideranças locais), e não exclusivamente econômica.",
+      "conceptualFoundation": "Compreensão de antítese contextual e relação intenção vs. resultado em texto opinativo.",
+      "resolutionStrategy": "1) Localize os substantivos em oposição na frase final ('desconfiança' x 'adesão'). 2) Entenda 'adesão' como engajamento/apoio ao projeto. 3) Relacione com o motivo (impor soluções prontas).",
+      "trapAnalysis": "Candidatos podem tomar 'onde' em sentido geográfico literal (uma rua ou bairro específico), perdendo o valor opositivo de 'na situação em que / no lugar de'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a receptividade esperada pelo projeto e a rejeição cautelosa gerada pela falta de escuta local.",
+          "distractorAnalysis": "Correta: explica com precisão a oposição entre 'adesão' (apoio/receptividade) e 'desconfiança' (fruto de não mapear lideranças)."
+        },
+        {
+          "letter": "B",
+          "text": "a abundância de dinheiro público e a escassez de verbas privadas para o bairro.",
+          "distractorAnalysis": "Incorreta: desvia o foco; o texto descarta a falta de recursos como causa exclusiva do fracasso tratado."
+        },
+        {
+          "letter": "C",
+          "text": "o bairro rico onde o projeto deu certo e o bairro pobre onde houve resistência.",
+          "distractorAnalysis": "Incorreta: interpreta 'onde' literalmente e inventa comparação socioeconômica ausente no fragmento."
+        },
+        {
+          "letter": "D",
+          "text": "a eficiência das lideranças antigas e a incompetência financeira dos moradores.",
+          "distractorAnalysis": "Incorreta: não há qualquer acusação de incompetência financeira contra os moradores."
+        },
+        {
+          "letter": "E",
+          "text": "o excesso de planejamento prévio e a improvisação espontânea da comunidade.",
+          "distractorAnalysis": "Incorreta: o problema não é 'excesso de planejamento', mas imposição de soluções prontas sem conhecer a realidade local."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O trecho contrapõe o efeito pretendido ('adesão') ao efeito obtido ('desconfiança') quando se ignoram as dinâmicas locais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-015",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 15,
+      "questionType": "interpretacao_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o texto:\n\n\"A disciplina militar não deve ser confundida com a supressão do pensamento crítico. Em situações de crise, o agente que age apenas por automatismo falha diante do inesperado; já o profissional que domina o protocolo e compreende o porquê de cada norma consegue adaptar a resposta sem romper os limites da legalidade.\"\n\nO texto sustenta a tese de que a disciplina eficaz pressupõe:",
+      "objectiveExplanation": "A tese articula domínio técnico do protocolo com compreensão reflexiva da norma (pensamento crítico), permitindo adaptação legal diante do imprevisto.",
+      "deepExplanation": "Observe o paralelismo contrastivo introduzido por 'já': de um lado, o 'automatismo' (vulnerável ao inesperado); de outro, o domínio do protocolo somado à compreensão racional da norma ('o porquê de cada norma'), resultando em adaptação dentro da legalidade.",
+      "conceptualFoundation": "Interpretação de tese por contraste conceitual em texto técnico-argumentativo.",
+      "resolutionStrategy": "1) Releia a negação inicial ('não deve ser confundida com...'). 2) Compare os dois perfis descritos no segundo período. 3) Sintetize os requisitos do perfil eficaz: protocolo + compreensão crítica + legalidade.",
+      "trapAnalysis": "Distratores extremos sugerem ou obediência cega/automática (negada) ou abandono das normas/protocolos em situações de crise (também negado).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "substituição integral dos protocolos formais pela intuição individual em ocorrências graves.",
+          "distractorAnalysis": "Incorreta: o texto exige 'dominar o protocolo' e permanecer nos 'limites da legalidade'."
+        },
+        {
+          "letter": "B",
+          "text": "reprodução mecânica de ordens, dispensando o agente de refletir sobre a finalidade da regra.",
+          "distractorAnalysis": "Incorreta: descreve justamente o 'automatismo' criticado pelo autor."
+        },
+        {
+          "letter": "C",
+          "text": "flexibilização irrestrita da legalidade sempre que o inesperado desafiar a rotina policial.",
+          "distractorAnalysis": "Incorreta: contraria diretamente a exigência final 'sem romper os limites da legalidade'."
+        },
+        {
+          "letter": "D",
+          "text": "aliança entre domínio do protocolo e compreensão crítica da norma, viabilizando adaptação lícita.",
+          "distractorAnalysis": "Correta: integra os três elementos defendidos pelo autor para superar o automatismo cego."
+        },
+        {
+          "letter": "E",
+          "text": "recusa sistemática ao cumprimento de instruções superiores consideradas complexas.",
+          "distractorAnalysis": "Incorreta: distorce 'pensamento crítico' em insubordinação, algo que o texto em nenhum momento defende."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O texto defende que a disciplina madura une protocolo, compreensão do propósito da norma e adaptação dentro da legalidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-016",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 16,
+      "questionType": "inferencia_textual",
+      "commandType": "inference",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho:\n\n\"Depois de três adiamentos consecutivos, o edital finalmente voltou a mencionar a contratação de engenheiros para vistoriar as pontes rurais. Os moradores do distrito comemoraram com cautela, lembrando que, da última vez, o cronograma não passou da publicação no Diário Oficial.\"\n\nCom base no que está implícito no fragmento, infere-se corretamente que:",
+      "objectiveExplanation": "A expressão 'comemoraram com cautela', somada ao histórico de três adiamentos e à lembrança de que o cronograma anterior não passou da publicação, permite inferir que os moradores desconfiam de que o edital talvez não seja efetivamente cumprido.",
+      "deepExplanation": "Inferência válida difere de extrapolação: ela se apoia em pistas linguísticas concretas do texto ('adiamentos consecutivos', 'voltou a mencionar', 'com cautela', 'não passou da publicação'). O verbo 'comemoraram' indica alívio/esperança; o adjunto 'com cautela' revela ceticismo fundado na experiência passada.",
+      "conceptualFoundation": "Inferência textual baseada em pistas coesivas, advérbios modalizadores e histórico implícito.",
+      "resolutionStrategy": "1) Reúna todas as pistas temporais e avaliativas. 2) Pergunte: por que a comemoração é 'cautelosa'? 3) Elimine conclusões que afirmem certeza absoluta de cancelamento ou de execução imediata.",
+      "trapAnalysis": "A banca costuma trocar 'probabilidade/receio' por 'certeza absoluta' (ex.: 'as pontes já desabaram' ou 'o edital foi definitivamente cancelado').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a descrença dos moradores decorre de promessas anteriores que não se concretizaram na prática.",
+          "distractorAnalysis": "Correta: decorre diretamente da combinação entre 'três adiamentos', 'comemoraram com cautela' e 'o cronograma não passou da publicação'."
+        },
+        {
+          "letter": "B",
+          "text": "os engenheiros contratados já concluíram a vistoria estrutural de todas as pontes do distrito.",
+          "distractorAnalysis": "Incorreta: contradiz o texto, pois o edital apenas 'voltou a mencionar a contratação'."
+        },
+        {
+          "letter": "C",
+          "text": "a população local opõe-se à reforma das pontes rurais por receio de aumento de impostos.",
+          "distractorAnalysis": "Incorreta: extrapola tema inexistente (impostos) e contraria o verbo 'comemoraram'."
+        },
+        {
+          "letter": "D",
+          "text": "as pontes rurais já sofreram interdição definitiva pela Justiça estadual.",
+          "distractorAnalysis": "Incorreta: não há qualquer pista sobre desabamento ou decisão judicial."
+        },
+        {
+          "letter": "E",
+          "text": "é a primeira vez que o poder público publica um edital sobre obras naquele distrito.",
+          "distractorAnalysis": "Incorreta: contradiz a expressão 'da última vez' e 'voltou a mencionar'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "As expressões 'voltou a mencionar', 'comemoraram com cautela' e 'não passou da publicação' sustentam a inferência de desconfiança baseada em frustrações prévias."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-017",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 17,
+      "questionType": "pressuposto_subentendido",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere o enunciado:\n\n\"Após a implantação do sistema digital de protocolos, a corregedoria **deixou de** perder prazos internos em processos disciplinares.\"\n\nO marcador linguístico em destaque introduz no período o seguinte **pressuposto**:",
+      "objectiveExplanation": "A perífrase verbal 'deixou de + infinitivo' pressupõe necessariamente que a ação ocorria antes do marco mencionado — ou seja, antes da implantação do sistema digital, a corregedoria perdia prazos internos.",
+      "deepExplanation": "Pressupostos são ideias implícitas disparadas por marcas linguísticas inequívocas (verbos de mudança de estado como 'deixar de', 'passar a', 'continuar'; advérbios como 'ainda', 'já', 'novamente'). Eles sobrevivem até à negação da frase: dizer 'não deixou de perder' também pressupõe que perdia antes. Já os subentendidos dependem do contexto pragmático e podem ser negados.",
+      "conceptualFoundation": "Semântica implícita: pressuposto linguístico acionado por verbo aspectual de cessação ('deixar de').",
+      "resolutionStrategy": "1) Identifique o gatilho linguístico ('deixou de'). 2) Aplique o teste da negação: 'A corregedoria NÃO deixou de perder prazos' — em ambos os casos, antes ela perdia prazos. 3) Marque a alternativa que explicita esse fato anterior.",
+      "trapAnalysis": "Candidatos confundem pressuposto (dado anterior irrefutável pelo gatilho) com avaliação extraída do senso comum (ex.: que todos os processos agora são absolvidos ou que os servidores eram desonestos).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "todos os processos disciplinares passaram a ser arquivados automaticamente pelo sistema.",
+          "distractorAnalysis": "Incorreta: extrapola completamente; cumprir prazos não implica arquivamento automático."
+        },
+        {
+          "letter": "B",
+          "text": "o sistema digital eliminou a necessidade de servidores atuarem na corregedoria.",
+          "distractorAnalysis": "Incorreta: não decorre da frase nem do gatilho 'deixou de'."
+        },
+        {
+          "letter": "C",
+          "text": "a perda de prazos ocorria por má-fé deliberada dos antigos gestores.",
+          "distractorAnalysis": "Incorreta: atribui intenção subjetiva (má-fé) que não está pressuposta linguisticamente."
+        },
+        {
+          "letter": "D",
+          "text": "a corregedoria nunca mais enfrentará qualquer problema administrativo no futuro.",
+          "distractorAnalysis": "Incorreta: extrapola para o futuro absoluto e amplia para 'qualquer problema administrativo'."
+        },
+        {
+          "letter": "E",
+          "text": "antes da implantação do sistema digital, havia perda de prazos internos na corregedoria.",
+          "distractorAnalysis": "Correta: é o pressuposto lógico diretamente acionado pelo verbo de mudança de estado 'deixou de'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O verbo 'deixar de' pressupõe linguisticamente a ocorrência anterior do evento cessado (perda de prazos antes do sistema digital)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-018",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 18,
+      "questionType": "coesao_referencial",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"Durante o seminário, a equipe apresentou duas propostas para reduzir os furtos no centro comercial: a ampliação da iluminação pública e a criação de rondas integradas. **Esta** dependerá de escala conjunta entre guarda municipal e polícia militar; **aquela** exige apenas intervenção técnica da prefeitura.\"\n\nDe acordo com a norma culta e os mecanismos de coesão anafórica, os pronomes destacados retomam, respectivamente:",
+      "objectiveExplanation": "Na retomada de dois referentes já citados, 'esta' (este/a) refere-se ao elemento mais próximo ('a criação de rondas integradas') e 'aquela' (aquele/a) refere-se ao elemento mais distante ('a ampliação da iluminação pública').",
+      "deepExplanation": "A distinção entre os demonstrativos de 1ª pessoa (este/esta/isto) e 3ª pessoa (aquele/aquela/aquilo) na referenciação espacial/textual é regra clássica de FCC e IBFC. O conteúdo semântico confirma a gramática: rondas integradas exigem escala conjunta entre corporações, enquanto iluminação pública exige intervenção técnica da prefeitura.",
+      "conceptualFoundation": "Coesão referencial anafórica com pronomes demonstrativos (oposição próximo x distante no texto).",
+      "resolutionStrategy": "1) Liste os dois referentes na ordem em que aparecem: 1º (mais distante) = ampliação da iluminação; 2º (mais próximo) = criação de rondas integradas. 2) Associe 'esta' ao 2º e 'aquela' ao 1º. 3) Confirme a coerência semântica dos predicados.",
+      "trapAnalysis": "A ordem intuitiva de quem lê rápido pode inverter os dois referentes ('esta' = primeira citada), erro muito explorado pelas bancas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a ampliação da iluminação pública — a criação de rondas integradas.",
+          "distractorAnalysis": "Incorreta: inverte a regra de proximidade textual e gera incoerência (iluminação não depende de escala policial)."
+        },
+        {
+          "letter": "B",
+          "text": "a redução de furtos — a ampliação da iluminação pública.",
+          "distractorAnalysis": "Incorreta: 'redução de furtos' é a finalidade das duas propostas, não o referente imediato de 'esta'."
+        },
+        {
+          "letter": "C",
+          "text": "as duas propostas em conjunto — apenas o seminário.",
+          "distractorAnalysis": "Incorreta: os pronomes estão no singular e retomam individualmente cada uma das duas medidas enumeradas."
+        },
+        {
+          "letter": "D",
+          "text": "a criação de rondas integradas — a ampliação da iluminação pública.",
+          "distractorAnalysis": "Correta: 'esta' retoma o referente mais próximo (rondas integradas) e 'aquela' retoma o mais distante (iluminação pública)."
+        },
+        {
+          "letter": "E",
+          "text": "a polícia militar — a guarda municipal.",
+          "distractorAnalysis": "Incorreta: esses órgãos são citados somente depois de 'Esta', não podendo ser seus antecedentes anafóricos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Em referência textual a dois termos anteriores, 'esta' retoma o último citado (rondas integradas) e 'aquela' retoma o primeiro (iluminação pública)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-019",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 19,
+      "questionType": "coesao_referencial",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho:\n\n\"O comandante afirmou **isto** ao encerrar a reunião: a prevenção começa na disciplina do cotidiano e no cuidado com o cidadão.\"\n\nQuanto ao mecanismo de referenciação textual, o pronome destacado exerce função:",
+      "objectiveExplanation": "O pronome demonstrativo 'isto' antecipa uma informação que ainda será enunciada após os dois-pontos ('a prevenção começa na disciplina...'), configurando função catafórica.",
+      "deepExplanation": "Diferencia-se anáfora (retomada de termo já dito) de catáfora (antecipação de termo que ainda virá no texto). Na norma culta, a forma 'isto' (com T) é a recomendada para remeter ao que ainda vai ser dito (catáfora), enquanto 'isso' (com SS) é usado para retomar o que já foi dito (anáfora).",
+      "conceptualFoundation": "Coesão referencial catafórica (antecipação de conteúdo discursivo) e emprego de 'isto' vs. 'isso'.",
+      "resolutionStrategy": "1) Verifique se o conteúdo a que 'isto' se refere aparece antes ou depois do pronome. 2) Como aparece depois dos dois-pontos, trata-se de catáfora. 3) Descarte termos como anáfora, elipse ou dêixis espacial.",
+      "trapAnalysis": "Candidatos confundem facilmente os termos técnicos 'anáfora' (retoma/antes) e 'catáfora' (antecipa/depois).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "anafórica, pois retoma a palavra 'reunião' mencionada anteriormente.",
+          "distractorAnalysis": "Incorreta: 'reunião' não é retomada por 'isto'; o referente vem depois dos dois-pontos."
+        },
+        {
+          "letter": "B",
+          "text": "dêitica temporal, pois indica o momento exato em que o discurso terminou.",
+          "distractorAnalysis": "Incorreta: 'isto' não marca tempo (papel de advérbios como 'agora'/'então'), mas conteúdo oracional seguinte."
+        },
+        {
+          "letter": "C",
+          "text": "catafórica, pois anuncia a declaração que será apresentada logo após os dois-pontos.",
+          "distractorAnalysis": "Correta: 'isto' remete para a frente no texto, antecipando a frase explicativa/declarativa subsequente."
+        },
+        {
+          "letter": "D",
+          "text": "pleonástica, pois apenas repete de forma redundante o sujeito 'O comandante'.",
+          "distractorAnalysis": "Incorreta: não há repetição do sujeito; 'isto' funciona como objeto direto de 'afirmou'."
+        },
+        {
+          "letter": "E",
+          "text": "adversativa, pois contrapõe a fala do comandante à disciplina do cotidiano.",
+          "distractorAnalysis": "Incorreta: não há oposição semântica nem função de conectivo adversativo no pronome demonstrativo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O pronome 'isto' antecipa informação ainda não mencionada no texto, caracterizando coesão referencial catafórica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-020",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 20,
+      "questionType": "coesao_referencial",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o pronome relativo **\"onde\"** está empregado de acordo com a norma culta da língua portuguesa.",
+      "objectiveExplanation": "Na norma culta, 'onde' retoma exclusivamente antecedente com valor espacial/locativo físico. Apenas na alternativa B ('o imóvel') o antecedente expressa lugar físico; nas demais, deveria ser usado 'em que' / 'no(a) qual'.",
+      "deepExplanation": "O uso indiscriminado de 'onde' no lugar de 'em que' (em textos que falam de 'momento onde', 'situação onde', 'relatório onde', 'reunião onde') é um dos erros de coesão mais cobrados por FCC e IBFC. Embora 'onde' seja às vezes tolerado em sentidos espaciais figurados muito concretos, em provas de concurso a regra estrita exige lugar físico efetivo (e verbo que peça preposição 'em', ou 'aonde' se houver verbo de movimento com preposição 'a').",
+      "conceptualFoundation": "Emprego culto do pronome relativo 'onde' (exclusivo para antecedente locativo/espacial estático).",
+      "resolutionStrategy": "1) Localize o substantivo imediatamente anterior a 'onde' em cada opção. 2) Pergunte: isso é um lugar físico? 3) Teste a regência verbal (quem guarda, guarda EM algum lugar; quem dirige-se, dirige-se A algum lugar = aonde).",
+      "trapAnalysis": "A alternativa C tenta enganar com 'aonde' x 'onde' junto ao verbo 'chegar'/'levar' (regência com preposição 'a'), enquanto D e E trazem abstrações ('situação', 'época') muito usadas na fala cotidiana.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vivemos uma época onde a desinformação se espalha com enorme rapidez.",
+          "distractorAnalysis": "Incorreta: 'época' indica tempo, não espaço físico; deve-se usar 'em que' ou 'na qual'."
+        },
+        {
+          "letter": "B",
+          "text": "Os policiais isolaram o imóvel onde foram encontrados os documentos falsificados.",
+          "distractorAnalysis": "Correta: 'o imóvel' é lugar físico concreto e o verbo 'encontrar' aceita adjunto locativo com 'em' (encontrados no imóvel)."
+        },
+        {
+          "letter": "C",
+          "text": "Ninguém sabia explicar onde o suspeito pretendia ir após abandonar o veículo.",
+          "distractorAnalysis": "Incorreta: o verbo 'ir' indica deslocamento/destino com preposição 'a', exigindo 'aonde' na norma culta rígida."
+        },
+        {
+          "letter": "D",
+          "text": "A comissão analisou a situação onde ocorreram falhas no registro da ocorrência.",
+          "distractorAnalysis": "Incorreta: 'situação' é referente abstrato/circunstancial, não espacial; exige 'em que' ou 'na qual'."
+        },
+        {
+          "letter": "E",
+          "text": "O regulamento trouxe uma cláusula onde se proíbe o uso de aparelhos particulares em serviço.",
+          "distractorAnalysis": "Incorreta: 'cláusula' não é espaço físico geográfico; o padrão culto prefere 'na qual' ou 'em que'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Apenas em B o pronome 'onde' retoma antecedente espacial físico ('o imóvel') com regência estática compatível."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-021",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 21,
+      "questionType": "coesao_referencial",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego do pronome relativo **\"cujo\"** (ou suas flexões) respeita integralmente a norma culta e estabelece coesão clara entre as orações.",
+      "objectiveExplanation": "Na alternativa D, 'cujos' indica posse entre dois substantivos ('relatório' e 'dados'), concorda em gênero e número com o termo possuído ('dados') e não é seguido de artigo.",
+      "deepExplanation": "Três regras de ouro para 'cujo/a/os/as': 1) exprime relação de posse (de/do qual); 2) concorda sempre com o substantivo seguinte (possuído), nunca com o anterior (possuidor); 3) NUNCA admite artigo definido após si ('cujo o', 'cuja a' são erros graves). Quando o verbo/nome posterior exige preposição, ela antecede 'cujo' ('de cujo parecer discordamos').",
+      "conceptualFoundation": "Coesão referencial com pronome relativo possessivo 'cujo' (concordância, ausência de artigo e regência preposicional).",
+      "resolutionStrategy": "1) Corte qualquer opção com artigo após 'cujo' ('cujo o', 'cujos os'). 2) Verifique se há ideia de posse ('X do Y'). 3) Cheque a concordância de gênero/número com a palavra imediatamente posterior e a preposição exigida pelo verbo.",
+      "trapAnalysis": "A banca costuma colocar 'cujos os', concordância errada com o termo anterior e omissão da preposição regida pelo verbo posterior.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O perito examinou o laudo cujo o conteúdo revelava inconsistências técnicas.",
+          "distractorAnalysis": "Incorreta: erro clássico de acrescentar artigo definido após 'cujo' ('cujo o')."
+        },
+        {
+          "letter": "B",
+          "text": "Foram ouvidas duas testemunhas cujo depoimento anterior da vítima foi anexado.",
+          "distractorAnalysis": "Incorreta: incoerência possessiva; o depoimento é da vítima, não das testemunhas retomadas por 'cujo'."
+        },
+        {
+          "letter": "C",
+          "text": "A corporação premiou os agentes cujos a conduta serviu de exemplo ao batalhão.",
+          "distractorAnalysis": "Incorreta: além do artigo proibido ('a'), concorda 'cujos' com 'agentes' (possuidor) em vez de 'conduta' (termo possuído = 'cuja conduta')."
+        },
+        {
+          "letter": "D",
+          "text": "Recebemos um relatório minucioso cujos dados permitiram reorganizar o policiamento no bairro.",
+          "distractorAnalysis": "Correta: sem artigo posposto, expressa posse ('os dados do relatório') e concorda corretamente com o masculino plural 'dados'."
+        },
+        {
+          "letter": "E",
+          "text": "A norma cuios objetivos o gestor concordou será publicada ainda nesta semana.",
+          "distractorAnalysis": "Incorreta: além da grafia incorreta ('cuios' em vez de 'cujos'), falta a preposição exigida pelo verbo 'concordar' ('com cujos objetivos')."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "'Cujos dados' estabelece posse correta em relação a 'relatório', concorda com 'dados' e não traz artigo após o relativo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-022",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 22,
+      "questionType": "inferencia_textual",
+      "commandType": "inference",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o diálogo:\n\n\"— Você já entregou o balanço trimestral ao diretor?\n— Bom, o relatório de receitas já está revisado e a planilha de despesas ainda está com o setor contábil.\"\n\nA resposta do segundo interlocutor permite inferir, de modo seguro, que:",
+      "objectiveExplanation": "Como a planilha de despesas ainda está com o setor contábil e apenas o relatório de receitas foi revisado, infere-se que o balanço trimestral completo ainda não foi entregue ao diretor.",
+      "deepExplanation": "Trata-se de implicatura conversacional / inferência pragmática: o falante não responde 'não' literalmente, mas fornece indícios parciais incompletos ('revisado' vs. 'ainda está com o setor contábil') que permitem ao ouvinte deduzir com segurança a não conclusão da entrega.",
+      "conceptualFoundation": "Pragmática discursiva e implicatura conversacional (máxima de relação/relevância em diálogos).",
+      "resolutionStrategy": "1) Releia a pergunta direta (sim/não: já entregou?). 2) Analise o marcador 'ainda está com...' na resposta indireta. 3) Rejeite extrapolações sobre fraude, demissão ou recusa deliberada.",
+      "trapAnalysis": "Distratores culpam um setor específico por atraso ou inventam conflitos pessoais inexistentes na fala neutra do interlocutor.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o diretor cancelou a reunião prevista para analisar o balanço trimestral.",
+          "distractorAnalysis": "Incorreta: não há nenhuma menção a reunião ou cancelamento no diálogo."
+        },
+        {
+          "letter": "B",
+          "text": "o balanço trimestral ainda não foi entregue em sua versão final ao diretor.",
+          "distractorAnalysis": "Correta: a pendência da planilha de despesas ('ainda está com o setor contábil') implica que o balanço não foi concluído nem entregue."
+        },
+        {
+          "letter": "C",
+          "text": "o setor contábil cometeu erro grave de cálculo na planilha de despesas.",
+          "distractorAnalysis": "Incorreta: estar ainda com o setor não prova erro grave de cálculo; é extrapolação."
+        },
+        {
+          "letter": "D",
+          "text": "o relatório de receitas já foi protocolado na mesa do diretor.",
+          "distractorAnalysis": "Incorreta: o texto diz apenas que está 'revisado', não que tenha sido entregue separadamente."
+        },
+        {
+          "letter": "E",
+          "text": "o segundo interlocutor recusa-se a colaborar com o primeiro por rivalidade interna.",
+          "distractorAnalysis": "Incorreta: o tom é colaborativo e explicativo, sem qualquer sinal de hostilidade."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A resposta indireta sinaliza que parte essencial do balanço ainda está pendente no setor contábil, implicando não entrega."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-023",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 23,
+      "questionType": "coesao_referencial",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho:\n\n\"Na operação de ontem, os policiais localizaram três veículos furtados em um galpão na zona sul. **A ação** foi elogiada pelo comando, pois evitou que **os automóveis** fossem desmontados durante a madrugada.\"\n\nNo mecanismo de coesão lexical do texto, as expressões destacadas correspondem, respectivamente, a:",
+      "objectiveExplanation": "'A ação' retoma por encapsulamento/nominalização toda a atuação descrita ('operação de ontem... localizaram três veículos'), e 'os automóveis' retoma por hiperonímia/sinonímia contextual o sintagma 'três veículos furtados'.",
+      "deepExplanation": "Além de pronomes, a coesão referencial usa nomes (substantivos) para evitar repetições monótonas e orientar o sentido do texto: retomada por sinônimo/quase-sinônimo ('veículos' → 'automóveis') e encapsulamento anafórico (quando um substantivo abstrato como 'ação', 'medida', 'episódio' sintetiza toda uma oração anterior).",
+      "conceptualFoundation": "Coesão referencial lexical: retomada por encapsulamento e substituição sinonímica.",
+      "resolutionStrategy": "1) Procure antes de 'A ação' o evento a que ela equivale. 2) Procure antes de 'os automóveis' o referente plural equivalente. 3) Compare a precisão das alternativas.",
+      "trapAnalysis": "A alternativa A tenta confundir 'operação' inteira com apenas 'o galpão' ou 'a zona sul'; a D confunde 'os automóveis' com 'os policiais'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o galpão da zona sul — o comando da corporação.",
+          "distractorAnalysis": "Incorreta: 'galpão' é lugar e não ação; 'comando' é sujeito do elogio, não o objeto que seria desmontado."
+        },
+        {
+          "letter": "B",
+          "text": "a madrugada — os três veículos furtados.",
+          "distractorAnalysis": "Incorreta: o segundo referente acerta, mas o primeiro está completamente fora de ordem temporal (madrugada ainda não fora citada)."
+        },
+        {
+          "letter": "C",
+          "text": "a operação em que os policiais localizaram os veículos — os três veículos furtados.",
+          "distractorAnalysis": "Correta: reconhece tanto o encapsulamento anafórico da operação quanto a substituição lexical de 'três veículos furtados' por 'os automóveis'."
+        },
+        {
+          "letter": "D",
+          "text": "a operação de ontem — os policiais envolvidos na ocorrência.",
+          "distractorAnalysis": "Incorreta: 'os automóveis' obviamente não pode retomar 'os policiais', sob pena de absurdo semântico."
+        },
+        {
+          "letter": "E",
+          "text": "um elogio futuro — a zona sul da cidade.",
+          "distractorAnalysis": "Incorreta: inverte a lógica causal e inventa referente locativo inadequado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "'A ação' encapsula a operação de localização dos veículos e 'os automóveis' substitui lexicalmente 'três veículos furtados'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-024",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 24,
+      "questionType": "coesao_referencial",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o fragmento:\n\n\"A defensora conversou longamente com a testemunha antes da audiência, pois **ela** temia que novos detalhes comprometessem a própria segurança.\"\n\nDo ponto de vista da clareza e da coesão referencial, o trecho apresenta um problema clássico de redação porque:",
+      "objectiveExplanation": "O pronome pessoal 'ela' gera ambiguidade referencial, pois tanto 'a defensora' quanto 'a testemunha' são referentes femininos singulares semanticamente plausíveis para temer pela própria segurança.",
+      "deepExplanation": "A ambiguidade pronominal ocorre quando um pronome de 3ª pessoa (ele/ela/seu/sua) admite mais de um antecedente compatível na mesma frase. Em provas da FCC e da IBFC, identificar e eliminar ambiguidades faz parte tanto de coesão quanto de reescrita e clareza textual.",
+      "conceptualFoundation": "Defeitos de coesão referencial: ambiguidade estrutural gerada por pronome pessoal de 3ª pessoa com dois antecedentes compatíveis.",
+      "resolutionStrategy": "1) Destaque o pronome 'ela'. 2) Liste todos os substantivos femininos singulares anteriores ('a defensora', 'a testemunha'). 3) Verifique se ambos podem logicamente exercer o verbo 'temia'. Como ambos podem, há ambiguidade.",
+      "trapAnalysis": "Candidatos podem supor que apenas a testemunha sente medo pela própria segurança, ignorando que no contexto jurídico tanto a defensora quanto a testemunha podem ser alvo de ameaça.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o pronome 'ela' deveria estar no plural para concordar com 'novos detalhes'.",
+          "distractorAnalysis": "Incorreta: 'novos detalhes' é sujeito da oração subordinada ('comprometessem'), não antecedente do sujeito de 'temia'."
+        },
+        {
+          "letter": "B",
+          "text": "o verbo 'temia' não aceita oração subordinada introduzida pela conjunção 'que'.",
+          "distractorAnalysis": "Incorreta: o verbo 'temer' admite perfeitamente objeto direto oracional ('temia que...')."
+        },
+        {
+          "letter": "C",
+          "text": "a expressão 'a própria segurança' torna o sujeito obrigatoriamente indeterminado.",
+          "distractorAnalysis": "Incorreta: o sujeito de 'temia' é expresso ('ela'), ainda que ambíguo quanto ao seu referente."
+        },
+        {
+          "letter": "D",
+          "text": "há solecismo de regência verbal no emprego da forma 'conversou longamente com'.",
+          "distractorAnalysis": "Incorreta: a regência de 'conversar com' é inteiramente correta na norma culta."
+        },
+        {
+          "letter": "E",
+          "text": "o pronome 'ela' provoca ambiguidade, pois pode retomar tanto 'a defensora' quanto 'a testemunha'.",
+          "distractorAnalysis": "Correta: ambos os antecedentes são femininos singulares e compatíveis com o sentido da oração, comprometendo a precisão referencial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O pronome 'ela' admite dupla referenciação ('a defensora' ou 'a testemunha'), gerando ambiguidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-025",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 25,
+      "questionType": "pressuposto_subentendido",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho extraído de uma crônica:\n\n\"Mesmo sem carro oficial e sem assessor, o antigo secretário **ainda** comparece às audiências do bairro para ouvir os moradores.\"\n\nO advérbio em destaque permite reconhecer como pressuposto que o antigo secretário:",
+      "objectiveExplanation": "O advérbio aspectual 'ainda' indica continuidade de uma ação no tempo, pressupondo que o antigo secretário já comparecia às audiências do bairro anteriormente (quando ocupava o cargo).",
+      "deepExplanation": "Assim como 'já' e 'deixar de', o advérbio 'ainda' é um marcador clássico de pressuposição: ele afirma que um estado ou hábito iniciado no passado permanece ocorrendo no presente. Note que 'ainda' carrega também um matiz concessivo reforçado por 'Mesmo sem carro oficial e sem assessor'.",
+      "conceptualFoundation": "Pressuposição textual disparada pelo advérbio temporal/aspectual 'ainda'.",
+      "resolutionStrategy": "1) Isole o verbo + advérbio ('ainda comparece'). 2) Reescreva a implicação temporal: 'comparecia antes e continua comparecendo agora'. 3) Descarte julgamentos sobre eleição ou cargos futuros.",
+      "trapAnalysis": "Alguns candidatos marcam que ele pretende se candidatar novamente — o que seria no máximo uma suposição/subentendido fraco, jamais um pressuposto linguístico garantido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "já tinha o hábito de comparecer às audiências do bairro anteriormente.",
+          "distractorAnalysis": "Correta: o advérbio 'ainda' pressupõe a continuidade de uma prática anterior ao momento atual."
+        },
+        {
+          "letter": "B",
+          "text": "foi exonerado do cargo por desvio de verba pública no transporte oficial.",
+          "distractorAnalysis": "Incorreta: extrapolação sem nenhum indício no texto."
+        },
+        {
+          "letter": "C",
+          "text": "é o único político da cidade disposto a dialogar com a população.",
+          "distractorAnalysis": "Incorreta: a ideia de exclusividade ('único') não aparece no enunciado nem é ativada por 'ainda'."
+        },
+        {
+          "letter": "D",
+          "text": "pretende lançar candidatura ao executivo municipal na próxima eleição.",
+          "distractorAnalysis": "Incorreta: suposição extratextual não garantida linguisticamente pelo trecho."
+        },
+        {
+          "letter": "E",
+          "text": "interrompeu sua participação nas audiências após perder o carro oficial.",
+          "distractorAnalysis": "Incorreta: contradiz diretamente 'ainda comparece'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O advérbio 'ainda' marca persistência temporal, pressupondo que as visitas já aconteciam antes."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-026",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 26,
+      "questionType": "coesao_referencial",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"Na conferência regional, os representantes da Bahia apresentaram o projeto de rondas escolares; os de Sergipe, o de patrulhamento rural.\"\n\nNo segundo segmento do período, há um recurso coesivo denominado **zeugma** (espécie de elipse), utilizado para evitar a repetição desnecessária de quais termos?",
+      "objectiveExplanation": "Na segunda oração ('os de Sergipe, o de patrulhamento rural'), estão subentendidos os termos 'representantes' (antes de 'de Sergipe'), 'apresentaram' (no lugar da vírgula) e 'projeto' (antes de 'de patrulhamento rural').",
+      "deepExplanation": "A elipse é a omissão de um termo facilmente recuperável pelo contexto; quando o termo omitido já apareceu explicitamente em oração anterior, dá-se o nome específico de zeugma. Esse recurso garante concisão e elegância textual sem prejudicar a compreensão (e frequentemente exige vírgula marcando a omissão verbal).",
+      "conceptualFoundation": "Coesão por elipse/zeugma: supressão estratégica de elementos já enunciados.",
+      "resolutionStrategy": "1) Reescreva a segunda parte preenchendo as lacunas lógicas: 'os [representantes] de Sergipe [apresentaram] o [projeto] de patrulhamento rural'. 2) Compare com as alternativas.",
+      "trapAnalysis": "A banca costuma oferecer opções que listam apenas um termo omitido ou incluem palavras que não se repetem (como 'Bahia' ou 'conferência regional').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "da Bahia — rondas escolares.",
+          "distractorAnalysis": "Incorreta: esses termos são específicos da primeira delegação e não se subentendem na fala sobre Sergipe."
+        },
+        {
+          "letter": "B",
+          "text": "na conferência regional — rondas escolares.",
+          "distractorAnalysis": "Incorreta: 'rondas escolares' não é retomado na segunda oração, pois Sergipe apresentou outro projeto ('patrulhamento rural')."
+        },
+        {
+          "letter": "C",
+          "text": "representantes — apresentaram — projeto.",
+          "distractorAnalysis": "Correta: recupera integralmente a estrutura 'os [representantes] de Sergipe [apresentaram] o [projeto] de patrulhamento rural'."
+        },
+        {
+          "letter": "D",
+          "text": "apresentaram — Bahia — Sergipe.",
+          "distractorAnalysis": "Incorreta: 'Sergipe' está expresso e 'Bahia' não se repete na segunda oração."
+        },
+        {
+          "letter": "E",
+          "text": "apenas o artigo definido 'o'.",
+          "distractorAnalysis": "Incorreta: o artigo 'o' está explícito na frase ('o de patrulhamento rural'); o que se omite são os substantivos e o verbo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Por zeugma, omitem-se 'representantes', 'apresentaram' e 'projeto', já expressos na primeira oração."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-027",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 27,
+      "questionType": "inferencia_textual",
+      "commandType": "judge",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o fragmento:\n\n\"Quando uma lei exige apenas punições mais duras, mas não fortalece a investigação nem a fiscalização, seu impacto tende a ser mais simbólico do que prático. A certeza de ser responsabilizado costuma dissuadir mais infrações do que o simples aumento abstrato da pena.\"\n\nCom base nas informações explícitas e implícitas do texto, julgue os itens:\n\nI. Infere-se que o autor considera o endurecimento penal inútil ou limitado quando desacompanhado de efetiva capacidade de investigação e fiscalização.\nII. O texto defende que a impunidade diminui automaticamente sempre que a pena prevista em lei é dobrada.\nIII. Segundo o argumento, a probabilidade real de punição exerce maior efeito dissuasório do que o rigor apenas teórico da sanção.\n\nEstá correto o que se afirma em:",
+      "objectiveExplanation": "Os itens I e III decorrem fielmente do texto; o item II contradiz frontalmente a tese central ao afirmar que dobrar a pena reduz automaticamente a impunidade.",
+      "deepExplanation": "A palavra 'simbólico' em oposição a 'prático' traduz o efeito retórico/estético da lei sem execução. Já 'a certeza de ser responsabilizado costuma dissuadir mais' sustenta literalmente o item III e condena a premissa simplista do item II.",
+      "conceptualFoundation": "Inferência de tese e verificação de contradição em assertivas múltiplas (I, II, III).",
+      "resolutionStrategy": "1) Leia o item I e compare com o 1º período. 2) Leia o item II e teste contra 'aumento abstrato da pena'. 3) Leia o item III e compare com 'certeza de ser responsabilizado costuma dissuadir mais'.",
+      "trapAnalysis": "Candidatos que trazem opiniões pessoais sobre segurança pública podem validar o item II por concordância ideológica, esquecendo de julgar estritamente segundo o texto.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e III, apenas.",
+          "distractorAnalysis": "Correta: ambos refletem rigorosamente as relações lógicas defendidas no texto, enquanto II as contradiz."
+        },
+        {
+          "letter": "B",
+          "text": "I, apenas.",
+          "distractorAnalysis": "Incorreta: ignora o item III, que parafraseia diretamente o segundo período do fragmento."
+        },
+        {
+          "letter": "C",
+          "text": "II e III, apenas.",
+          "distractorAnalysis": "Incorreta: valida erroneamente o item II, que é exatamente o oposto do que o texto sustenta."
+        },
+        {
+          "letter": "D",
+          "text": "I e II, apenas.",
+          "distractorAnalysis": "Incorreta: acolhe o item II (falso) e descarta o item III (verdadeiro)."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III.",
+          "distractorAnalysis": "Incorreta: inclui o item II, incompatível com o argumento do autor."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O texto critica o endurecimento penal isolado (I) e valoriza a certeza da responsabilização (III), contradizendo o item II."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-028",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 28,
+      "questionType": "coesao_referencial",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho:\n\n\"O cidadão que busca informação oficial deve conferir a fonte, verificar a data de publicação e desconfiar de mensagens alarmistas; **fazendo isso**, reduz significativamente o risco de compartilhar boatos.\"\n\nA expressão destacada assegura a progressão textual porque retoma:",
+      "objectiveExplanation": "'Fazendo isso' funciona como proforma verbal + pronome demonstrativo anafórico, encapsulando as três ações recomendadas anteriormente (conferir a fonte, verificar a data e desconfiar de mensagens alarmistas).",
+      "deepExplanation": "A combinação de verbo vicário ('fazer') com pronome demonstrativo ('isso') é um dos recursos mais produtivos de coesão referencial em português. Note o uso correto de 'isso' (com SS) porque retoma algo já enunciado na frase anterior (anáfora).",
+      "conceptualFoundation": "Coesão referencial por encapsulamento com verbo vicário ('fazer') e demonstrativo anafórico ('isso').",
+      "resolutionStrategy": "1) Substitua 'fazendo isso' pelo conteúdo anterior que torna lógica a consequência 'reduz o risco de compartilhar boatos'. 2) Apenas o conjunto das três condutas produz esse efeito completo.",
+      "trapAnalysis": "Algumas alternativas recortam apenas uma das três ações ou incluem o próprio efeito ('compartilhar boatos') como se fosse o referente de 'isso'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "apenas o ato de compartilhar boatos em redes sociais.",
+          "distractorAnalysis": "Incorreta: além de estar depois de 'fazendo isso', compartilhar boatos geraria contradição lógica (não reduz o risco de si mesmo)."
+        },
+        {
+          "letter": "B",
+          "text": "o conjunto de procedimentos recomendados ao cidadão na oração anterior.",
+          "distractorAnalysis": "Correta: encapsula integralmente as três ações de checagem (conferir fonte, verificar data e desconfiar de alarmismo)."
+        },
+        {
+          "letter": "C",
+          "text": "somente o hábito de ler mensagens alarmistas antes de buscar fontes oficiais.",
+          "distractorAnalysis": "Incorreta: o texto recomenda 'desconfiar' de mensagens alarmistas, não simplesmente lê-las."
+        },
+        {
+          "letter": "D",
+          "text": "o risco significativo de desinformação citado no final da frase.",
+          "distractorAnalysis": "Incorreta: 'o risco' é mencionado posteriormente e não é a ação retomada por 'fazendo isso'."
+        },
+        {
+          "letter": "E",
+          "text": "a obrigação de o poder público apagar publicações sem data.",
+          "distractorAnalysis": "Incorreta: introduz ação e sujeito ('poder público') ausentes no trecho."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "'Fazendo isso' retoma anaforicamente as três condutas recomendadas para checagem da informação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-029",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 29,
+      "questionType": "coesao_referencial",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o pronome pessoal oblíquo está corretamente empregado para retomar um termo já mencionado e evitar repetição viciosa, preservando a regência verbal da norma culta.",
+      "objectiveExplanation": "Na alternativa D, o verbo 'cumprir' é transitivo direto e termina em -r; ao se ligar ao pronome oblíquo 'as' (retomando 'as normas de conduta'), perde o -r e gera a forma correta 'cumpri-las'.",
+      "deepExplanation": "A substituição coesiva por pronome oblíquo exige dominar transitividade verbal: VTD pede o/a/os/as (com adaptações lo/la após R, S, Z e no/na após som nasal); VTI regido de 'a' pede lhe/lhes (preferencialmente para pessoa; para coisa, 'a ele/a ela', conforme Bechara/Cunha). Essa questão verifica coesão + colocação + regência em nível FCC.",
+      "conceptualFoundation": "Coesão referencial com pronomes oblíquos átonos (o/a/os/as vs. lhe/lhes) em função da transitividade verbal.",
+      "resolutionStrategy": "1) Identifique o verbo que recebe o pronome. 2) Cheque se é VTD (pede o/a/lo/la/no/na) ou VTI com 'a' (pede lhe/lhes para pessoa). 3) Cheque se há fator de atração ou adaptação fonética após R/S/Z ou M/ÃO.",
+      "trapAnalysis": "A banca costuma trocar 'lhe' por 'o' com verbos como 'pagar/perdoar/obedecer/informar', ou esquecer a forma 'lo/la' após infinitivo terminado em -r.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O juiz analisou as provas e decidiu desconsiderar-lhes na sentença.",
+          "distractorAnalysis": "Incorreta: 'desconsiderar' é transitivo direto (quem desconsidera, desconsidera algo), exigindo 'desconsiderá-las', e não 'desconsiderar-lhes'."
+        },
+        {
+          "letter": "B",
+          "text": "Os recrutas entregaram o formulário preenchido; o instrutor examinou-lhe com atenção.",
+          "distractorAnalysis": "Incorreta: 'examinar' é verbo transitivo direto (examinar algo), exigindo 'examinou-o', e não 'examinou-lhe'."
+        },
+        {
+          "letter": "C",
+          "text": "A testemunha não reconheceu o acusado quando o delegado trouxe ele para a sala.",
+          "distractorAnalysis": "Incorreta: na norma culta escrita, o pronome reto 'ele' não deve exercer função de objeto direto sem preposição; o correto é 'o trouxe'."
+        },
+        {
+          "letter": "D",
+          "text": "Os soldados revisaram as normas de conduta e comprometeram-se a cumpri-las rigorosamente.",
+          "distractorAnalysis": "Correta: 'cumprir' é transitivo direto e termina em -r; ao ligar-se a 'as' (retomando 'as normas de conduta'), cai o -r e surge a forma 'cumpri-las'."
+        },
+        {
+          "letter": "E",
+          "text": "O comandante recebeu os relatórios atrasados e guardou-nos rapidamente no arquivo.",
+          "distractorAnalysis": "Incorreta: a forma nasal 'no/na/nos/nas' só se usa após verbos terminados em som nasal (-m, -ão, -õe); após 'guardou', o correto é 'guardou-os'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "'Cumprir' é VTD e perde o -r diante do pronome oblíquo 'as', gerando 'cumpri-las', em plena conformidade com a norma culta."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-030",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 30,
+      "questionType": "inferencia_textual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o fragmento:\n\n\"Se o investimento em educação básica fosse medido apenas pelo número de prédios inaugurados, já teríamos resolvido nossas desigualdades escolares. A qualidade, porém, depende menos de concreto e mais de formação continuada de professores, biblioteca viva e gestão pedagógica atenta.\"\n\nCom base na construção condicional contrafactual da primeira frase, conclui-se corretamente que:",
+      "objectiveExplanation": "A estrutura 'Se fosse... já teríamos resolvido' expressa uma hipótese contrária à realidade: na visão do autor, nem a educação se mede apenas por prédios inaugurados, nem as desigualdades escolares estão resolvidas.",
+      "deepExplanation": "Orações condicionais no imperfeito do subjuntivo + futuro do pretérito ('Se fosse... teríamos') indicam irrealidade ou hipótese contrafactual no presente/passado. Em interpretação avançada (padrão FCC), essa estrutura serve para desmontar uma premissa falsa (associar qualidade apenas a obras físicas) e introduzir os fatores verdadeiramente decisivos após 'porém'.",
+      "conceptualFoundation": "Valor lógico-semântico de períodos condicionais contrafactuais (modo subjuntivo + futuro do pretérito).",
+      "resolutionStrategy": "1) Reconheça a construção 'Se fosse... teríamos resolvido'. 2) Inverta mentalmente as duas partes para obter o implícito real: NÃO se mede apenas por prédios E NÃO resolvemos as desigualdades. 3) Relacione com a adversativa seguinte ('A qualidade, porém...').",
+      "trapAnalysis": "Candidatos desatentos leem a parte 'já teríamos resolvido' como um fato alcançado, ignorando o modo verbal hipotético.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "as desigualdades escolares já foram superadas graças à inauguração de novos prédios.",
+          "distractorAnalysis": "Incorreta: toma como fato real uma conclusão irreal do futuro do pretérito composto ('teríamos resolvido')."
+        },
+        {
+          "letter": "B",
+          "text": "a construção de prédios escolares deve ser proibida para economizar recursos públicos.",
+          "distractorAnalysis": "Incorreta: radicaliza a crítica; o texto diz que qualidade depende 'menos de concreto', não que concreto seja proibido."
+        },
+        {
+          "letter": "C",
+          "text": "as bibliotecas escolares só funcionam adequadamente quando estão vazias.",
+          "distractorAnalysis": "Incorreta: distorce a expressão 'biblioteca viva', que significa biblioteca ativa, frequentada e integrada ao ensino."
+        },
+        {
+          "letter": "D",
+          "text": "a gestão pedagógica e a formação docente são menos relevantes do que obras estruturais.",
+          "distractorAnalysis": "Incorreta: inverte exatamente a escala de prioridade expressa em 'menos de concreto e mais de formação...'."
+        },
+        {
+          "letter": "E",
+          "text": "as desigualdades escolares persistem porque a quantidade de obras físicas, isoladamente, não assegura qualidade educacional.",
+          "distractorAnalysis": "Correta: captura tanto o implícito da condicional contrafactual (desigualdades não resolvidas) quanto a tese do segundo período."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O período condicional irreal implica que ainda há desigualdades escolares e que o número de prédios não basta para garantir qualidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-031",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 31,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"**Conquanto** o efetivo estivesse reduzido naquele feriado, todas as ocorrências prioritárias foram atendidas dentro do prazo estabelecido.\"\n\nO conectivo destacado estabelece relação lógico-semântica de concessão e pode ser substituído, sem prejuízo de sentido nem da correção gramatical (mantendo-se o modo verbal 'estivesse'), por:",
+      "objectiveExplanation": "'Conquanto' é conjunção subordinativa concessiva clássica que exige modo subjuntivo ('estivesse'), sendo exatamente equivalente a 'embora', 'ainda que', 'posto que' (no sentido concessivo rigoroso) e 'se bem que'.",
+      "deepExplanation": "A família das conjunções concessivas (embora, conquanto, ainda que, mesmo que, se bem que, posto que, apesar de que) expressa uma ressalva/oposição incapaz de impedir a ação principal. Já conectivos adversativos coordenativos (mas, porém, contudo, todavia, entretanto) exigem outra estrutura sintática (não abrem oração subordinada adverbial antes da principal) e normalmente vêm com verbo no indicativo.",
+      "conceptualFoundation": "Coesão sequencial: conjunções subordinativas concessivas com verbo no subjuntivo.",
+      "resolutionStrategy": "1) Reconheça o valor de 'Conquanto' = concessão. 2) Elimine conectivos causais ('porquanto'), conclusivos ('portanto') e adversativos sintaticamente incompatíveis ('contudo'). 3) Teste 'Embora' com 'estivesse'.",
+      "trapAnalysis": "A banca explora a semelhança gráfica entre 'conquanto' (concessivo = embora) e 'porquanto' (causal/explicativo = porque).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Porquanto",
+          "distractorAnalysis": "Incorreta: 'porquanto' tem valor causal/explicativo (equivale a 'porque'/'pois'), invertendo completamente a lógica da frase."
+        },
+        {
+          "letter": "B",
+          "text": "Portanto",
+          "distractorAnalysis": "Incorreta: é conjunção coordenativa conclusiva, incompatível com a ideia de oposição concessiva e com a posição inicial da subordinada."
+        },
+        {
+          "letter": "C",
+          "text": "Contudo",
+          "distractorAnalysis": "Incorreta: embora expresse oposição (adversidade), é conjunção coordenativa que não pode iniciar oração subordinada com verbo no subjuntivo ('Contudo o efetivo estivesse...')."
+        },
+        {
+          "letter": "D",
+          "text": "À medida que",
+          "distractorAnalysis": "Incorreta: é locução proporcional, expressando evolução simultânea e não ressalva/concessão."
+        },
+        {
+          "letter": "E",
+          "text": "Embora",
+          "distractorAnalysis": "Correta: conjunção subordinativa concessiva perfeita para substituir 'conquanto', preservando sentido e exigência do subjuntivo ('estivesse')."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "'Conquanto' e 'embora' são conjunções subordinativas concessivas equivalentes e regem verbo no subjuntivo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-032",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 32,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a locução **\"à medida que\"** ou **\"na medida em que\"** está empregada de forma **CORRETA**, segundo a norma culta da língua portuguesa.",
+      "objectiveExplanation": "'À medida que' expressa proporção (equivalente a 'à proporção que', 'quanto mais... mais'); 'na medida em que' expressa causa (equivalente a 'uma vez que', 'já que', 'visto que'). Apenas na alternativa D há uso correto de 'à medida que' com ideia proporcional de aumento gradual.",
+      "deepExplanation": "Esse é um dos pares favoritos da FCC e da IBFC. É erro gramatical misturar as duas formando 'à medida em que' ou 'na medida que'. Além da forma exata, cobra-se a coerência semântica: se há progressão paralela de dois eventos, usa-se 'à medida que'; se há justificativa/causa, usa-se 'na medida em que'.",
+      "conceptualFoundation": "Locuções conjuntivas proporcionais ('à medida que') versus causais ('na medida em que').",
+      "resolutionStrategy": "1) Elimine imediatamente formas híbridas inexistentes ('à medida em que', 'na medida que'). 2) Nas formas existentes, teste a troca: 'à medida que' = 'à proporção que'; 'na medida em que' = 'já que/visto que'.",
+      "trapAnalysis": "As alternativas trazem tanto cruzamentos agramaticais ('à medida em que') quanto inversão semântica entre causa e proporção.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O planejamento foi aprovado, à medida em que atendia a todas as exigências legais.",
+          "distractorAnalysis": "Incorreta: 'à medida em que' é forma híbrida condenada pela norma culta; o correto seria 'na medida em que' (valor causal)."
+        },
+        {
+          "letter": "B",
+          "text": "O nível do rio subiu rapidamente, na medida que a chuva se intensificava na serra.",
+          "distractorAnalysis": "Incorreta: 'na medida que' não existe na norma culta; para ideia proporcional, exige-se 'à medida que'."
+        },
+        {
+          "letter": "C",
+          "text": "A lei entrou em vigor imediatamente, à medida que o governador a sancionou na véspera.",
+          "distractorAnalysis": "Incorreta: a frase exprime causa/explicação anterior e pontual ('já que o governador a sancionou'), não progressão proporcional; deveria ser 'na medida em que' ou 'uma vez que'."
+        },
+        {
+          "letter": "D",
+          "text": "A visibilidade na rodovia diminuía à medida que a neblina avançava sobre o vale.",
+          "distractorAnalysis": "Correta: forma culta exata ('à medida que') associada a uma relação clara de proporcionalidade simultânea."
+        },
+        {
+          "letter": "E",
+          "text": "O servidor foi promovido na medida em que completava mais cursos ao longo de cada semestre.",
+          "distractorAnalysis": "Incorreta: misturar a noção de causa ('na medida em que') com um processo gradual contínuo ('ao longo de cada semestre') gera incoerência; 'à medida que' ou ajuste verbal seria o adequado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A alternativa D emprega 'à medida que' com grafia exata e valor de proporcionalidade progressiva."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-033",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 33,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"A investigação será arquivada provisoriamente, **porquanto** não surgiram novos indícios que permitam identificar a autoria do delito.\"\n\nO conectivo destacado pode ser substituído, mantendo o sentido original do período, por:",
+      "objectiveExplanation": "'Porquanto' é conjunção explicativa/causal equivalente a 'porque', 'já que', 'visto que', 'pois' (antes do verbo) ou 'uma vez que'.",
+      "deepExplanation": "Conjunções eruditas iniciadas por 'p-' ou 'c-' confundem muitos candidatos: 'porquanto' = causa/explicação (porque, visto que); 'conquanto' = concessão (embora); 'portanto' = conclusão (logo, por conseguinte); 'no entanto' = adversidade (porém, todavia).",
+      "conceptualFoundation": "Valor semântico de conjunções causais/explicativas eruditas ('porquanto').",
+      "resolutionStrategy": "1) Analise a lógica entre as orações: ausência de indícios é a CAUSA/JUSTIFICATIVA do arquivamento provisório. 2) Procure o conectivo causal/explicativo equivalente ('visto que').",
+      "trapAnalysis": "A banca explora o trio parônimo 'porquanto / conquanto / portanto' para derrubar quem decora sem distinguir o prefixo e o sentido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "visto que",
+          "distractorAnalysis": "Correta: locução conjuntiva causal que preserva integralmente a relação de justificativa/causa expressa por 'porquanto'."
+        },
+        {
+          "letter": "B",
+          "text": "ainda que",
+          "distractorAnalysis": "Incorreta: locução concessiva (equivalente a 'embora'), que contradiria a lógica do arquivamento."
+        },
+        {
+          "letter": "C",
+          "text": "por conseguinte",
+          "distractorAnalysis": "Incorreta: locução conclusiva (equivalente a 'portanto'), invertendo a relação entre causa e efeito."
+        },
+        {
+          "letter": "D",
+          "text": "a menos que",
+          "distractorAnalysis": "Incorreta: locução condicional negativa (equivalente a 'exceto se'), alterando o fato afirmado para hipótese."
+        },
+        {
+          "letter": "E",
+          "text": "entretanto",
+          "distractorAnalysis": "Incorreta: conjunção adversativa (equivalente a 'porém'), gerando oposição incoerente entre arquivar e não haver indícios."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "'Porquanto' introduz causa/explicação e equivale diretamente a 'visto que'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-034",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 34,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho:\n\n\"O sistema de alerta enviou notificações **tão** precisas durante a madrugada **que** os moradores conseguiram deixar as áreas de risco antes da cheia.\"\n\nA relação estabelecida pela estrutura correlativa destacada entre as duas orações é de:",
+      "objectiveExplanation": "A correlação 'tão... que' (assim como 'tanto... que', 'tamanho... que', 'de tal modo... que') expressa relação de consequência: a precisão das notificações teve como efeito a evacuação prévia dos moradores.",
+      "deepExplanation": "Não confunda causa com consequência: na oração consecutiva, a primeira oração apresenta a intensidade da causa ('tão precisas') e a oração iniciada por 'que' expressa o resultado/efeito ('que os moradores conseguiram deixar').",
+      "conceptualFoundation": "Oração subordinada adverbial consecutiva em correlação com advérbio de intensidade ('tão... que').",
+      "resolutionStrategy": "1) Localize o par correlativo ('tão... que'). 2) Identifique o papel lógico da segunda oração (é o efeito/resultado da intensidade mencionada antes). 3) Classifique como consequência.",
+      "trapAnalysis": "Candidatos podem confundir 'tão... que' com 'comparação' (que seria 'tão... quanto/como') ou com 'finalidade' (se houvesse 'para que').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "comparação.",
+          "distractorAnalysis": "Incorreta: a comparação usa a correlação 'tão... quanto' ou 'tão... como', confrontando dois termos ou ações."
+        },
+        {
+          "letter": "B",
+          "text": "finalidade.",
+          "distractorAnalysis": "Incorreta: finalidade indicaria objetivo ainda não necessariamente alcançado ('para que conseguissem deixar')."
+        },
+        {
+          "letter": "C",
+          "text": "consequência.",
+          "distractorAnalysis": "Correta: a oração introduzida por 'que' após 'tão precisas' exprime o resultado concreto (consecutivo) da alta precisão dos alertas."
+        },
+        {
+          "letter": "D",
+          "text": "conformidade.",
+          "distractorAnalysis": "Incorreta: conformidade se marca por 'conforme', 'segundo', 'consoante' ou 'como'."
+        },
+        {
+          "letter": "E",
+          "text": "condição.",
+          "distractorAnalysis": "Incorreta: condição exige hipótese marcada por 'se', 'caso', 'desde que', 'contanto que'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A estrutura correlativa 'tão... que' introduz oração subordinada adverbial consecutiva (consequência)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-035",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 35,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a palavra **\"como\"** desempenha valor **causal**, podendo ser substituída por \"uma vez que\" ou \"já que\" sem alteração de sentido.",
+      "objectiveExplanation": "Na alternativa B, 'Como não havia viaturas disponíveis no posto' antecede a oração principal e explica a causa pela qual o deslocamento foi realizado a pé ('Já que não havia viaturas...').",
+      "deepExplanation": "O vocábulo 'como' é polissêmico na sintaxe do período composto: assume valor causal (geralmente no início do período, antes da oração principal), comparativo ('correu como um atleta'), conformativo ('como prevê o edital' = conforme prevê) ou até integrativo/pronome interrogativo. Essa diferenciação é recorrente na FCC.",
+      "conceptualFoundation": "Polissemia sintático-semântica da conjunção 'como' (causal, comparativa e conformativa).",
+      "resolutionStrategy": "1) Substitua 'como' por 'já que / visto que' em cada alternativa. 2) Verifique também a posição: o 'como' causal aparece tipicamente anteposto à oração principal.",
+      "trapAnalysis": "Muitos candidatos marcam automaticamente 'como' conformativo ('Como determina a lei') achando que se trata de causa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os soldados procederam exatamente como determinava o manual de abordagem.",
+          "distractorAnalysis": "Incorreta: valor conformativo (= conforme determinava o manual)."
+        },
+        {
+          "letter": "B",
+          "text": "Como não havia viaturas disponíveis no posto, a equipe seguiu a pé até a praça.",
+          "distractorAnalysis": "Correta: valor causal inequívoco (= uma vez que / já que não havia viaturas disponíveis)."
+        },
+        {
+          "letter": "C",
+          "text": "O suspeito atravessou a avenida tão rápido como se estivesse em uma corrida.",
+          "distractorAnalysis": "Incorreta: valor comparativo (correlato de 'tão rápido')."
+        },
+        {
+          "letter": "D",
+          "text": "Como afirmou o perito na audiência, o vestígio foi coletado sob chuva.",
+          "distractorAnalysis": "Incorreta: valor conformativo (= segundo/consoante afirmou o perito)."
+        },
+        {
+          "letter": "E",
+          "text": "A corporação agiu como uma equipe coesa durante todo o resgate.",
+          "distractorAnalysis": "Incorreta: valor comparativo (comparação entre o modo de agir e uma equipe coesa)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Em B, 'como' introduz oração subordinada adverbial causal anteposta à principal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-036",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 36,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"A solicitação de licença será deferida, **desde que** o servidor apresente a documentação comprobatória até sexta-feira.\"\n\nO conectivo destacado expressa ideia de:",
+      "objectiveExplanation": "'Desde que', quando seguido de verbo no presente do subjuntivo ('apresente'), estabelece relação de condição (equivalente a 'contanto que', 'se', 'caso').",
+      "deepExplanation": "A locução 'desde que' é um clássico pegadinha de concurso porque pode ter dois valores distintos conforme o modo verbal: com verbo no INDICATIVO ('Desde que ele chegou, tudo mudou'), tem valor TEMPORAL (a partir do momento em que); com verbo no SUBJUNTIVO ('desde que ele apresente'), tem valor CONDICIONAL (caso/contanto que).",
+      "conceptualFoundation": "Polissemia da locução 'desde que': valor temporal (indicativo) vs. valor condicional (subjuntivo).",
+      "resolutionStrategy": "1) Verifique o modo do verbo na oração ('apresente' = presente do subjuntivo). 2) Substitua por 'contanto que' e por 'a partir do momento em que'. Apenas 'contanto que' preserva o sentido.",
+      "trapAnalysis": "Candidatos decoram mecanicamente 'desde que = tempo' e caem na armadilha diante do modo subjuntivo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "tempo, equivalendo a 'logo depois que'.",
+          "distractorAnalysis": "Incorreta: 'desde que' só expressa tempo quando acompanhado de verbo no indicativo ('desde que apresentou')."
+        },
+        {
+          "letter": "B",
+          "text": "condição, equivalendo a 'contanto que'.",
+          "distractorAnalysis": "Correta: o verbo no presente do subjuntivo ('apresente') confirma o valor condicional de requisito para o deferimento."
+        },
+        {
+          "letter": "C",
+          "text": "causa, equivalendo a 'visto que'.",
+          "distractorAnalysis": "Incorreta: apresentar a documentação até sexta-feira não é fato consumado causador, mas requisito futuro hipotético."
+        },
+        {
+          "letter": "D",
+          "text": "concessão, equivalendo a 'embora'.",
+          "distractorAnalysis": "Incorreta: não há oposição ou ressalva; a apresentação é justamente exigência necessária para o deferimento."
+        },
+        {
+          "letter": "E",
+          "text": "conclusão, equivalendo a 'portanto'.",
+          "distractorAnalysis": "Incorreta: não introduz dedução lógica nem encerramento de argumento."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Com verbo no subjuntivo ('apresente'), 'desde que' introduz oração condicional equivalente a 'contanto que'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-037",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 37,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o uso da conjunção **\"pois\"** apresenta valor **conclusivo** (equivalente a \"portanto\"), e não explicativo.",
+      "objectiveExplanation": "Na alternativa C, 'pois' aparece posposto ao verbo ('deverá, pois, ser adiada') e isolado por duas vírgulas, assumindo valor conclusivo ('portanto', 'logo').",
+      "deepExplanation": "A posição de 'pois' define sua classificação sintático-semântica: ANTEPOSTO ao verbo (início da oração coordenada, precedido de vírgula) = explicativo ('porque'); POSPOSTO ao verbo (intercalado entre vírgulas ou após o verbo) = conclusivo ('portanto', 'por conseguinte'). Regra de ouro cobrada há décadas por FCC e IBFC.",
+      "conceptualFoundation": "Diferenciação posicional da conjunção coordenativa 'pois' (explicativa vs. conclusiva).",
+      "resolutionStrategy": "1) Localize o verbo da oração em que 'pois' está inserido. 2) Se 'pois' vier ANTES do verbo, é explicativo; se vier DEPOIS do verbo (normalmente entre vírgulas), é conclusivo. 3) Confirme substituindo por 'portanto'.",
+      "trapAnalysis": "A alternativa D tenta confundir com uma vírgula antes de 'pois', mas ele permanece anteposto ao verbo ('não houve quorum').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Recolha o equipamento imediatamente, pois a chuva está se aproximando.",
+          "distractorAnalysis": "Incorreta: 'pois' está anteposto ao verbo 'está', exercendo valor explicativo (= 'porque')."
+        },
+        {
+          "letter": "B",
+          "text": "O relatório foi devolvido, pois faltava a assinatura da chefia imediata.",
+          "distractorAnalysis": "Incorreta: 'pois' antecede 'faltava' e justifica a devolução (= 'visto que/porque')."
+        },
+        {
+          "letter": "C",
+          "text": "Não houve consenso na votação; a deliberação deverá, pois, ser adiada para a próxima sessão.",
+          "distractorAnalysis": "Correta: 'pois' vem posposto ao verbo auxiliar 'deverá', isolado por vírgulas, equivalendo exatamente a 'portanto'."
+        },
+        {
+          "letter": "D",
+          "text": "Adie a leitura da ata, pois o auditório ainda não atingiu o número mínimo de presentes.",
+          "distractorAnalysis": "Incorreta: valor explicativo (= 'porque'), antecedendo a oração verbal que justifica a ordem anterior."
+        },
+        {
+          "letter": "E",
+          "text": "Fale com clareza no rádio, pois o sinal está instável na área serrana.",
+          "distractorAnalysis": "Incorreta: 'pois' vem antes de 'está' e explica o motivo do pedido imperativo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Posposto ao verbo e intercalado entre vírgulas, 'pois' tem valor coordenativo conclusivo ('portanto')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-038",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 38,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"**Malgrado** as limitações orçamentárias do exercício, a secretaria entregou o novo centro de treinamento dentro do cronograma.\"\n\nO vocábulo destacado equivale semanticamente a:",
+      "objectiveExplanation": "'Malgrado' é preposição/locução prepositiva erudita com valor concessivo, equivalendo a 'apesar de', 'a despeito de' ou 'não obstante'.",
+      "deepExplanation": "Termos eruditos de valor concessivo — 'malgrado', 'a despeito de', 'não obstante', 'conquanto', 'posto que' — são recorrentes em provas da FCC. Observe que 'malgrado' é invariável quando preposição (seguido de substantivo: 'Malgrado as limitações...'), diferentemente do particípio adjetival.",
+      "conceptualFoundation": "Preposições e locuções prepositivas de valor concessivo ('malgrado', 'a despeito de', 'apesar de').",
+      "resolutionStrategy": "1) Reconheça o contraste: limitações orçamentárias deveriam atrasar a obra, mas ela foi entregue no prazo. 2) Busque a alternativa com preposição/locução concessiva compatível com o substantivo plural 'as limitações'.",
+      "trapAnalysis": "A semelhança com 'de mau grado' (a contragosto) ou 'por causa de' leva candidatos ao erro em provas sem consulta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "em virtude das",
+          "distractorAnalysis": "Incorreta: expressa causa ('por causa de'), o que tornaria absurdo entregar no prazo devido à falta de verba."
+        },
+        {
+          "letter": "B",
+          "text": "consoante",
+          "distractorAnalysis": "Incorreta: expressa conformidade ('segundo', 'conforme'), sem valor de ressalva."
+        },
+        {
+          "letter": "C",
+          "text": "com o intuito de",
+          "distractorAnalysis": "Incorreta: indica finalidade, não obstáculo superado."
+        },
+        {
+          "letter": "D",
+          "text": "mediante",
+          "distractorAnalysis": "Incorreta: significa 'por meio de', indicando meio ou instrumento."
+        },
+        {
+          "letter": "E",
+          "text": "a despeito das",
+          "distractorAnalysis": "Correta: locução prepositiva concessiva ('apesar das'), mantendo perfeitamente o sentido e a sintaxe da frase."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "'Malgrado' possui valor concessivo e equivale a 'apesar de' ou 'a despeito de'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-039",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 39,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o fragmento:\n\n\"O acesso aos documentos sigilosos permanecerá bloqueado **a menos que** haja autorização judicial expressa.\"\n\nA locução destacada pode ser substituída, preservando o sentido original e a correção gramatical, por:",
+      "objectiveExplanation": "'A menos que' exprime condição negativa/ressalva excepcional (= 'salvo se', 'a não ser que', 'exceto se'), exigindo o verbo no subjuntivo ('haja').",
+      "deepExplanation": "A condição negativa 'a menos que' equivale a 'se não houver'. Cuidado com a confusão clássica: 'desde que' é condição positiva (se houver), enquanto 'a menos que' é condição negativa (se não houver). Trocar uma pela outra inverte totalmente a norma jurídica expressa.",
+      "conceptualFoundation": "Orações condicionais negativas ('a menos que', 'salvo se', 'a não ser que') e valor de exceção normativa.",
+      "resolutionStrategy": "1) Leia o efeito lógico: bloqueado... EXCETO se houver autorização. 2) Elimine condicionais positivas ('desde que', 'contanto que'). 3) Verifique a concordância de modo verbal com 'haja' (subjuntivo).",
+      "trapAnalysis": "Muitos candidatos testam 'desde que' rapidamente e marcam sem perceber que isso permitiria o bloqueio exatamente quando houvesse autorização judicial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a não ser que",
+          "distractorAnalysis": "Correta: preserva integralmente a ideia de exceção condicional negativa e mantém o verbo 'haja' no presente do subjuntivo."
+        },
+        {
+          "letter": "B",
+          "text": "contanto que",
+          "distractorAnalysis": "Incorreta: é condicional positiva, invertendo o sentido (o acesso ficaria bloqueado justamente se houvesse ordem judicial)."
+        },
+        {
+          "letter": "C",
+          "text": "ainda que",
+          "distractorAnalysis": "Incorreta: é concessiva; significaria que o acesso continuará bloqueado mesmo com ordem judicial."
+        },
+        {
+          "letter": "D",
+          "text": "à medida que",
+          "distractorAnalysis": "Incorreta: expressa proporcionalidade e não condição excepcional."
+        },
+        {
+          "letter": "E",
+          "text": "uma vez que",
+          "distractorAnalysis": "Incorreta: expressa causa ('já que'), afirmando como fato o bloqueio causado pela autorização judicial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "'A menos que' e 'a não ser que' são locuções condicionais negativas equivalentes."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-040",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 40,
+      "questionType": "conectivos_semanticos",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que preenche, correta e coerentemente, as lacunas do período a seguir:\n\n\"_______ os depoimentos fossem contraditórios, o delegado prosseguiu com a coleta de imagens; _______, conseguiu esclarecer a dinâmica dos fatos em poucas horas.\"",
+      "objectiveExplanation": "Na primeira lacuna há relação de concessão (fatos contraditórios não impediram a coleta de imagens, exigindo 'Ainda que' com o subjuntivo 'fossem'). Na segunda, há relação de conclusão/resultado ('por conseguinte' / 'assim' / 'desse modo').",
+      "deepExplanation": "Questões de preenchimento de lacunas exigem dupla checagem: (1) coerência semântica (qual relação lógica liga as duas orações?) e (2) adequação morfossintática (o verbo 'fossem' está no pretérito imperfeito do subjuntivo, compatível com 'Ainda que'/'Embora', mas incompatível com 'Mas' ou 'Portanto').",
+      "conceptualFoundation": "Coesão sequencial: articulação entre concessão (subordinada) e conclusão (coordenada).",
+      "resolutionStrategy": "1) Leia a 1ª frase: 'contraditórios' vs. 'prosseguiu' = concessão + verbo 'fossem' no subjuntivo → 'Ainda que'. 2) Leia a 2ª frase: 'prosseguiu' → 'conseguiu esclarecer' = conclusão/resultado → 'por conseguinte'.",
+      "trapAnalysis": "A opção A usa 'Porque' na 1ª lacuna (não rege 'fossem' e cria causa incoerente); a B traz 'entretanto' na 2ª (oposição incoerente com 'conseguiu esclarecer').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Porque — todavia",
+          "distractorAnalysis": "Incorreta: 'porque' não combina com o subjuntivo 'fossem' nem com a oposição; 'todavia' sugere contraste inexistente na segunda frase."
+        },
+        {
+          "letter": "B",
+          "text": "Embora — entretanto",
+          "distractorAnalysis": "Incorreta: a primeira lacuna estaria correta, mas 'entretanto' (adversativa) contradiz o desfecho bem-sucedido de esclarecer os fatos."
+        },
+        {
+          "letter": "C",
+          "text": "Logo — porquanto",
+          "distractorAnalysis": "Incorreta: 'logo' é conclusiva e não abre subordinada com subjuntivo; 'porquanto' é explicativa/causal, inadequada após ponto e vírgula."
+        },
+        {
+          "letter": "D",
+          "text": "Ainda que — por conseguinte",
+          "distractorAnalysis": "Correta: 'Ainda que' marca concessão com o subjuntivo 'fossem', e 'por conseguinte' introduz a conclusão coerente do esforço investigativo."
+        },
+        {
+          "letter": "E",
+          "text": "Conforme — contudo",
+          "distractorAnalysis": "Incorreta: 'conforme' não rege adequadamente a ideia de contraste nem o subjuntivo 'fossem' nesse contexto; 'contudo' opõe indevidamente as ideias."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A primeira lacuna pede conectivo concessivo compatível com subjuntivo ('Ainda que') e a segunda pede conclusivo ('por conseguinte')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-041",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 41,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a conjunção **\"e\"** assume valor **adversativo** (equivalente a \"mas\"/\"porém\"), fugindo de seu sentido aditivo habitual.",
+      "objectiveExplanation": "Na alternativa D, há oposição clara entre 'esforçou-se para explicar o ocorrido' e 'não convenceu a banca avaliadora': 'e' equivale a 'mas/porém'.",
+      "deepExplanation": "Embora 'e' seja primariamente conjunção coordenativa aditiva, em textos narrativos e argumentativos pode assumir valor adversativo ('Estudou muito e não passou'), conclusivo ('Choveu forte e o rio transbordou') ou temporal sucessivo. Reconhecer esse valor contextual é clássico da IBFC e da FCC.",
+      "conceptualFoundation": "Valores semânticos contextuais da conjunção coordenativa 'e' (aditivo vs. adversativo vs. conclusivo).",
+      "resolutionStrategy": "1) Substitua 'e' por 'mas' em cada alternativa. 2) Apenas onde houver quebra de expectativa/contraste real a substituição fará sentido lógico.",
+      "trapAnalysis": "Na alternativa A, o aluno pode ver duas ações diferentes e confundi-las com contraste; na B, a relação é de soma/sequência lógica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O sargento revisou o rádio comunicador e conferiu a carga da lanterna antes da ronda.",
+          "distractorAnalysis": "Incorreta: 'e' expressa mera adição de duas tarefas rotineiras."
+        },
+        {
+          "letter": "B",
+          "text": "A escola reformou a biblioteca e ampliou o acervo de literatura baiana.",
+          "distractorAnalysis": "Incorreta: soma duas ações positivas complementares, sem oposição."
+        },
+        {
+          "letter": "C",
+          "text": "O motorista desrespeitou o sinal vermelho e acabou provocando o engarrafamento.",
+          "distractorAnalysis": "Incorreta: aqui 'e' assume valor consecutivo/conclusivo (causa → consequência), não adversativo."
+        },
+        {
+          "letter": "D",
+          "text": "O candidato esforçou-se durante horas para explicar o ocorrido e não conseguiu convencer os avaliadores.",
+          "distractorAnalysis": "Correta: há contraste direto entre o esforço empreendido e o resultado negativo, permitindo trocar 'e' por 'mas'/'porém'."
+        },
+        {
+          "letter": "E",
+          "text": "Os técnicos recolheram as amostras e enviaram o material ao laboratório central.",
+          "distractorAnalysis": "Incorreta: indica adição/sucessão temporal normal entre etapas de um procedimento."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Em D, 'e' liga expectativa positiva ('esforçou-se') a resultado negativo ('não convenceu'), assumindo valor adversativo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-042",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 42,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere o período original:\n\n\"O comandante cancelou o desfile cívico **devido à** previsão de temporal severo.\"\n\nAssinale a alternativa que reescreve o trecho preservando integralmente o sentido original e a correção gramatical.",
+      "objectiveExplanation": "A locução prepositiva causal 'devido à' é transformada adequadamente em oração subordinada causal ('porque havia previsão...') ou locução equivalente ('em razão da previsão...'), mantendo causa e correção.",
+      "deepExplanation": "Uma das reescritas mais cobradas em provas de concurso é a conversão entre sintagma nominal causal ('devido à/em razão de/por causa de + substantivo') e oração adverbial causal desenvolvida ('porque/já que/visto que + verbo'). É essencial manter o tempo verbal coerente ('cancelou' → 'havia previsão', e não 'haja') e a relação exata de causa.",
+      "conceptualFoundation": "Reescrita de frases: equivalência entre expressão prepositiva causal e oração subordinada adverbial causal desenvolvida.",
+      "resolutionStrategy": "1) Identifique a relação (causa = previsão de temporal; efeito = cancelamento). 2) Descarte reescritas que invertam causa/efeito, troquem por concessão ou quebrem a concordância/crase.",
+      "trapAnalysis": "A alternativa A usa 'embora' (concessão); a B esquece a crase ou troca o conectivo; a C confunde 'consequência' com 'causa'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Embora houvesse previsão de temporal severo, o comandante cancelou o desfile cívico.",
+          "distractorAnalysis": "Incorreta: 'embora' altera o valor causal para concessivo, criando incoerência lógica."
+        },
+        {
+          "letter": "B",
+          "text": "O comandante cancelou o desfile cívico em virtude a previsão de temporal severo.",
+          "distractorAnalysis": "Incorreta: erro de regência e ausência de crase; a locução correta é 'em virtude da previsão'."
+        },
+        {
+          "letter": "C",
+          "text": "O comandante cancelou o desfile cívico, de sorte que se previu temporal severo.",
+          "distractorAnalysis": "Incorreta: 'de sorte que' indica consequência, invertendo absurdamente a relação (o cancelamento não causou a previsão do tempo)."
+        },
+        {
+          "letter": "D",
+          "text": "Caso houvesse previsão de temporal severo, o comandante cancelaria o desfile cívico.",
+          "distractorAnalysis": "Incorreta: transforma fato consumado no passado ('cancelou') em mera hipótese condicional."
+        },
+        {
+          "letter": "E",
+          "text": "Haja vista a previsão de temporal severo, o comandante cancelou o desfile cívico.",
+          "distractorAnalysis": "Correta: 'haja vista' (invariável antes de termo feminino ou masculino no sentido de 'tendo em vista/visto') preserva a relação causal e a correção gramatical."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "'Haja vista a previsão...' equivale semanticamente a 'devido à previsão...', preservando causa, tempo verbal e norma culta."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-043",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 43,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere a frase:\n\n\"Não apenas a iluminação das praças foi ampliada, mas também o patrulhamento a pé recebeu reforço no bairro.\"\n\nO sentido aditivo enfatizado pela correlação **\"Não apenas..., mas também...\"** é corretamente preservado na reescrita:",
+      "objectiveExplanation": "A alternativa A usa a estrutura correlativa aditiva 'tanto... quanto' associada ao núcleo verbal e sujeito composto, mantendo a ideia de soma/acúmulo das duas melhorias sem perda de sentido nem erro gramatical.",
+      "deepExplanation": "Bancas como FCC testam se o candidato entende que 'não só... mas também', 'tanto... como/quanto' e 'não apenas... senão ainda' exprimem adição enfática. Armadilhas frequentes trocam a adição por alternância ('ou... ou'), exclusão ('nem... nem') ou adversidade pura ('porém').",
+      "conceptualFoundation": "Reescrita de estruturas correlativas aditivas ('não apenas... mas também' ↔ 'tanto... quanto').",
+      "resolutionStrategy": "1) Extraia as duas proposições verdadeiras: (P1) iluminação ampliada; (P2) patrulhamento reforçado. 2) A reescrita correta precisa manter P1 E P2 simultaneamente verdadeiras.",
+      "trapAnalysis": "Candidatos podem ser enganados por 'ou... ou' (alternância exclusiva) ou pela negação 'em vez de' (substituição).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tanto a iluminação das praças foi ampliada quanto o patrulhamento a pé recebeu reforço no bairro.",
+          "distractorAnalysis": "Correta: preserva integralmente ambas as ações e mantém a ênfase aditiva por meio da correlação 'tanto... quanto'."
+        },
+        {
+          "letter": "B",
+          "text": "Ou a iluminação das praças foi ampliada ou o patrulhamento a pé recebeu reforço no bairro.",
+          "distractorAnalysis": "Incorreta: 'ou... ou' indica alternância excludente, alterando o sentido de soma para escolha entre duas opções."
+        },
+        {
+          "letter": "C",
+          "text": "A iluminação das praças foi ampliada em vez de o patrulhamento a pé receber reforço no bairro.",
+          "distractorAnalysis": "Incorreta: 'em vez de' substitui e nega a segunda ação, contrariando o original."
+        },
+        {
+          "letter": "D",
+          "text": "A iluminação das praças não foi ampliada, embora o patrulhamento a pé tenha recebido reforço no bairro.",
+          "distractorAnalysis": "Incorreta: nega a primeira ação e transforma adição em concessão."
+        },
+        {
+          "letter": "E",
+          "text": "Se a iluminação das praças foi ampliada, o patrulhamento a pé receberia reforço no bairro.",
+          "distractorAnalysis": "Incorreta: converte fatos ocorridos em relação condicional hipotética com inconsistência temporal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A correlação 'tanto... quanto' reproduz com fidelidade o valor aditivo enfático de 'não apenas... mas também'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-044",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 44,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"A audiência foi gravada integralmente **a fim de que** todas as declarações ficassem registradas sem margem para distorções.\"\n\nA locução conjuntiva destacada introduz ideia de:",
+      "objectiveExplanation": "'A fim de que' é locução subordinativa adverbial final (finalidade), equivalente a 'para que' ou 'com o objetivo de que', exigindo verbo no subjuntivo ('ficassem').",
+      "deepExplanation": "Não confunda a grafia nem o valor de 'a fim de' (separado = finalidade, objetivo) com 'afim' (junto = semelhante, próximo, que tem afinidade). O uso de 'a fim de que' com subjuntivo marca claramente o propósito/objetivo da ação principal.",
+      "conceptualFoundation": "Oração subordinada adverbial final ('a fim de que' / 'para que') e ortografia funcional ('a fim de' vs. 'afim').",
+      "resolutionStrategy": "1) Substitua 'a fim de que' por 'para que'. 2) O sentido de propósito/objetivo se confirma imediatamente.",
+      "trapAnalysis": "Candidatos podem confundir finalidade ('para que ficassem registradas') com consequência já consumada ('de modo que ficaram registradas').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "consequência, pois indica efeito automático já ocorrido.",
+          "distractorAnalysis": "Incorreta: finalidade expressa o objetivo pretendido ao realizar a gravação, marcado pelo modo subjuntivo ('ficassem')."
+        },
+        {
+          "letter": "B",
+          "text": "finalidade, equivalendo a 'para que'.",
+          "distractorAnalysis": "Correta: 'a fim de que' introduz claramente o propósito da gravação integral da audiência."
+        },
+        {
+          "letter": "C",
+          "text": "causa, equivalendo a 'já que'.",
+          "distractorAnalysis": "Incorreta: a gravação não foi motivada por um registro já existente, mas feita visando a esse registro."
+        },
+        {
+          "letter": "D",
+          "text": "conformidade, equivalendo a 'conforme'.",
+          "distractorAnalysis": "Incorreta: não expressa acordo ou modelo seguido."
+        },
+        {
+          "letter": "E",
+          "text": "concessão, equivalendo a 'posto que'.",
+          "distractorAnalysis": "Incorreta: não há ressalva nem oposição ao ato de gravar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "'A fim de que' é locução conjuntiva adverbial final, equivalente a 'para que'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-045",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 45,
+      "questionType": "conectivos_semanticos",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho:\n\n\"Os moradores solicitaram o conserto do semáforo há semanas; **não obstante**, o equipamento permanece desligado no cruzamento principal.\"\n\nConsiderando o contexto, o conectivo em destaque expressa relação de:",
+      "objectiveExplanation": "'Não obstante' funciona aqui como locução conjuntiva coordenativa adversativa, equivalente a 'todavia', 'contudo', 'no entanto', 'entretanto' ou 'apesar disso'.",
+      "deepExplanation": "A locução 'não obstante' pode ser preposição concessiva ('Não obstante as queixas, nada mudou') ou locução adversativa intercalada/após ponto e vírgula ('solicitou; não obstante, nada mudou'). Em ambos os casos, preserva seu núcleo de oposição/ressalva, sendo muito querida pela banca FCC.",
+      "conceptualFoundation": "Locução conjuntiva adversativa erudita ('não obstante') em oposição a valores causais e conclusivos.",
+      "resolutionStrategy": "1) Compare as duas ideias: pedido feito há semanas (expectativa: conserto realizado) vs. equipamento ainda desligado (realidade oposta). 2) Substitua 'não obstante' por 'contudo/entretanto/apesar disso'.",
+      "trapAnalysis": "A palavra 'não' dentro de 'não obstante' confunde alguns candidatos, que erram supondo valor de negação simples ou de exclusão.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "conclusão, equivalente a 'por isso'.",
+          "distractorAnalysis": "Incorreta: solicitar o conserto não tem como conclusão lógica o equipamento permanecer desligado."
+        },
+        {
+          "letter": "B",
+          "text": "explicação, equivalente a 'pois'.",
+          "distractorAnalysis": "Incorreta: a permanência do defeito não explica por que os moradores solicitaram o conserto antes."
+        },
+        {
+          "letter": "C",
+          "text": "oposição/adversidade, equivalente a 'entretanto'.",
+          "distractorAnalysis": "Correta: marca o contraste entre a solicitação feita há semanas e o fato de o semáforo seguir desligado."
+        },
+        {
+          "letter": "D",
+          "text": "proporção, equivalente a 'à medida que'.",
+          "distractorAnalysis": "Incorreta: não há progressão paralela de dois eventos simultâneos."
+        },
+        {
+          "letter": "E",
+          "text": "alternância, equivalente a 'ora... ora'.",
+          "distractorAnalysis": "Incorreta: não apresenta fatos que se alternam ou se excluem."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "'Não obstante' introduz oposição adversativa equivalente a 'entretanto'/'contudo'."
+      }
+    }
+  ]
+}

@@ -1,0 +1,2610 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "official",
+    "title": "Prova Oficial Soldado PMBA 2009 — FCC (Gabarito Pendente)",
+    "boardName": "FCC",
+    "examYear": 2009,
+    "documentFilename": "fcc-2009-pm-ba-soldado-da-policia-militar-prova.pdf",
+    "licenseNotes": "Prova pública PMBA 2009 — FCC. Importada como draft aguardando conferência do gabarito oficial.",
+    "validationLevel": "C"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA-2009-FCC-Q001",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 1,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "De acordo com o texto, os benefícios trazidos pela evo- lução tecnológica",
+      "sourcePage": 1,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "reforçam o sentimento de orgulho pelo local onde se vive, com a divulgação, pela mídia, de fatos reais e positivos."
+        },
+        {
+          "letter": "B",
+          "text": "possibilitam o surgimento de incertezas, em grande parte das pessoas, quanto à realidade dos fatos di- vulgados a todo momento."
+        },
+        {
+          "letter": "C",
+          "text": "permitem a troca de ideias em todo o mundo, por facilitar a exposição pública das pessoas, até mesmo de sua intimidade."
+        },
+        {
+          "letter": "D",
+          "text": "dificultam a percepção individual de fazer parte de uma realidade, já que ela se altera continuamente em todo lugar."
+        },
+        {
+          "letter": "E",
+          "text": "facilitam uma valorização do sentimento de solidarie- dade, pela projeção constante de fatos, tanto os reais quanto os virtuais."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q002",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 2,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considerando-se o título do texto, é correto afirmar, após a leitura, que",
+      "sourcePage": 1,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a diferença de sentidos ocorre com a alteração na colocação da palavra gosto."
+        },
+        {
+          "letter": "B",
+          "text": "não se percebe alteração de sentido entre gosto do mal e mau gosto."
+        },
+        {
+          "letter": "C",
+          "text": "o sentido particular atribuído a cada uma das ex- pressões é desenvolvido ao longo do texto."
+        },
+        {
+          "letter": "D",
+          "text": "nenhuma das expressões utilizadas estabelece relação coerente com o contexto."
+        },
+        {
+          "letter": "E",
+          "text": "ambas as expressões explicam perfeitamente o raciocínio exposto no 1o parágrafo."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q003",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 3,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considere as afirmativas seguintes: I. O 1o parágrafo constitui uma denúncia da superfi- cialidade resultante da rapidez na divulgação dos fatos. II. No 2o parágrafo aponta-se o predomínio da exterio- ridade e da exposição pública nas relações so- ciais. III. O 3o parágrafo apresenta-se como um desdobra- mento do que foi exposto nos dois primeiros. Está correto o que se afirma em",
+      "sourcePage": 1,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "II, apenas."
+        },
+        {
+          "letter": "B",
+          "text": "I e II, apenas."
+        },
+        {
+          "letter": "C",
+          "text": "II e III, apenas."
+        },
+        {
+          "letter": "D",
+          "text": "I e III, apenas."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III. 3"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q004",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 4,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O grande desafio referido no final do texto consiste, em suma, na",
+      "sourcePage": 2,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "aceitação de que os inúmeros recursos oferecidos pela tecnologia possam despertar com eficácia a atenção do público."
+        },
+        {
+          "letter": "B",
+          "text": "revalorização da dignidade das pessoas em uma sociedade marcada pelo imediatismo e até mesmo pela inconsequência."
+        },
+        {
+          "letter": "C",
+          "text": "divulgação pela mídia de programações que pos- sam realmente divertir um público cada vez maior, sejam elas positivas, sejam negativas."
+        },
+        {
+          "letter": "D",
+          "text": "transformação em espetáculos virtuais, com os re- cursos tecnológicos acessíveis à televisão, dos fatos verdadeiramente ocorridos."
+        },
+        {
+          "letter": "E",
+          "text": "percepção de que o mundo globalizado tem tornado cada vez mais difícil o acompanhamento do que ocorre diariamente."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q005",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 5,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A sociedade torna-se histérica à procura do novo que satisfaça. (linhas 15 a 17) O sentido da afirmativa acima está corretamente reprodu- zido, com outras palavras, em:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os fatos sociais, especialmente os mais recentes, são interpretados com a devida importância por um público curioso."
+        },
+        {
+          "letter": "B",
+          "text": "Há uma curiosidade generalizada por tudo aqui- lo que possa ter significado real para os espec- tadores."
+        },
+        {
+          "letter": "C",
+          "text": "As pessoas manifestam ânsia incontida por novida- des que correspondam a seus desejos."
+        },
+        {
+          "letter": "D",
+          "text": "É quase impossível a qualquer pessoa conten- tar-se com as novidades que acontecem a todo instante."
+        },
+        {
+          "letter": "E",
+          "text": "A acomodação no meio social surge a cada nova informação veiculada."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q006",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 6,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O segmento cujo sentido está reproduzido corretamente com outras palavras é:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "exerce tirania sobre = recebe a influência de"
+        },
+        {
+          "letter": "B",
+          "text": "aprofundamento das dúvidas existenciais = surgi- mento de questões não explicadas"
+        },
+        {
+          "letter": "C",
+          "text": "vive o desenraizamento = não compreende o mun- do"
+        },
+        {
+          "letter": "D",
+          "text": "na busca desenfreada de audiência = para aumentar a qualquer preço o número de espectadores"
+        },
+        {
+          "letter": "E",
+          "text": "de preservação da privacidade = tornando público o que deveria ser privativo"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q007",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 7,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Há noção de causa em:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "... graças à rapidez das informações (linha 2)."
+        },
+        {
+          "letter": "B",
+          "text": "... as relações interpessoais fundam-se apenas na possibilidade... (linhas 19 e 20)"
+        },
+        {
+          "letter": "C",
+          "text": "... e logo cada qual vira também objeto do outro... (linhas 21 e 22)"
+        },
+        {
+          "letter": "D",
+          "text": "... caracterizados pela decomposição dos valores da pessoa humana... (linhas 40 e 41)"
+        },
+        {
+          "letter": "E",
+          "text": "... se fixados limites intransponíveis de respeito... (linhas 41 e 42)"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q008",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 8,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Passando para o plural o segmento grifado, o verbo que deverá permanecer no singular está em:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "... se desfaz a noção de espaço..."
+        },
+        {
+          "letter": "B",
+          "text": "... não há lugar para a meditação..."
+        },
+        {
+          "letter": "C",
+          "text": "... à procura do novo que satisfaça..."
+        },
+        {
+          "letter": "D",
+          "text": "Este quadro moral levou a duas situações dramá- ticas..."
+        },
+        {
+          "letter": "E",
+          "text": "... pela qual se faz o juízo positivo ou negativo..."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q009",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 9,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "... construir uma vida em que o outro não valha apenas por satisfazer necessidades sensíveis. (linhas 45 e 46) O verbo que se encontra nos mesmos tempo e modo que os do grifado acima está na frase:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "... o mundo está em cada local."
+        },
+        {
+          "letter": "B",
+          "text": "O outro se torna um objeto..."
+        },
+        {
+          "letter": "C",
+          "text": "... muitas vezes só para serem divulgados."
+        },
+        {
+          "letter": "D",
+          "text": "... que satisfaçam mais facilmente os instintos do telespectador."
+        },
+        {
+          "letter": "E",
+          "text": "Os índices de audiência passam a ser a régua..."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q010",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 10,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Este quadro moral levou a duas situações dramáticas: o gosto do mal e o mau gosto. (linhas 23 e 24) O grande desafio de hoje é de ordem ética: construir uma vida em que o outro não valha apenas por satisfazer necessidades sensíveis. (linhas 44 a 46) Considerando-se o emprego dos dois-pontos nos períodos acima, é correto o que se afirma em:",
+      "sourcePage": 2,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os dois-pontos introduzem segmentos de sentido enumerativo e conclusivo, respectivamente, assina- lando uma pausa maior em cada um deles."
+        },
+        {
+          "letter": "B",
+          "text": "Os segmentos introduzidos pelos dois-pontos apre- sentam sentido idêntico, de realce."
+        },
+        {
+          "letter": "C",
+          "text": "Os sinais marcam a presença de afirmativas redundantes no contexto, mas que reforçam a opi- nião do autor."
+        },
+        {
+          "letter": "D",
+          "text": "Os dois-pontos indicam a interferência de um novo interlocutor no contexto, representando o diálogo com o leitor."
+        },
+        {
+          "letter": "E",
+          "text": "Os dois segmentos introduzidos pelos dois-pontos são inteiramente dispensáveis, pois seu sentido está exposto com clareza nas afirmativas anteriores a eles. 4"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q011",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 11,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Mais do que isso. (linha 14) A afirmativa acima significa, no contexto, que",
+      "sourcePage": 3,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "os seres humanos são perfeitamente capazes de ouvir e reconhecer os sons musicais."
+        },
+        {
+          "letter": "B",
+          "text": "a música não é somente expressão de sentimentos pessoais, pois faz parte da história da humanidade."
+        },
+        {
+          "letter": "C",
+          "text": "o desenvolvimento da arte, em especial da música, foi garantia do processo evolutivo do homem."
+        },
+        {
+          "letter": "D",
+          "text": "um número bem maior de pessoas, além do previsto por pesquisadores, é incapaz de reconhecer os sons musicais."
+        },
+        {
+          "letter": "E",
+          "text": "o gosto pela música deve ser reconhecido unicamente como uma experiência bastante pessoal e íntima."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q012",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 12,
+      "questionType": "historico_fcc",
+      "commandType": "inference",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Seu cérebro está pronto para decifrar musicalmente o mundo. (linhas 19 e 20) É correto concluir da afirmativa acima que",
+      "sourcePage": 3,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o gosto particular pela audição de obras musicais de diferentes compositores se instala já desde o berço."
+        },
+        {
+          "letter": "B",
+          "text": "a comunicação com bebês é bastante facilitada com o uso de canções entoadas pelos adultos."
+        },
+        {
+          "letter": "C",
+          "text": "a ausência da música não impede o desenvolvimen- to pleno do cérebro do ser humano."
+        },
+        {
+          "letter": "D",
+          "text": "até mesmo os bebês conseguem reconhecer sons de tambores e de flautas, desde seu nascimento."
+        },
+        {
+          "letter": "E",
+          "text": "a percepção musical dos bebês resulta de todo um processo evolutivo do ser humano."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q013",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 13,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O sentido de por terem ouvidos de pedra (linha 2), reaparece em:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "... eles foram considerados exemplos da surdez para tons..."
+        },
+        {
+          "letter": "B",
+          "text": "... preferem a harmonia à dissonância..."
+        },
+        {
+          "letter": "C",
+          "text": "... e talvez se deem à custa de outras funções cerebrais."
+        },
+        {
+          "letter": "D",
+          "text": "... mas não traz necessariamente outros ganhos cognitivos."
+        },
+        {
+          "letter": "E",
+          "text": "... mas porque crescem ouvindo chinês..."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q014",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 14,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O emprego das aspas, no 1o parágrafo, assinala",
+      "sourcePage": 3,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "presença de frase cujo sentido é desnecessário no contexto."
+        },
+        {
+          "letter": "B",
+          "text": "síntese importante do que vem sendo exposto desde o início."
+        },
+        {
+          "letter": "C",
+          "text": "reprodução fiel das palavras do escritor citado."
+        },
+        {
+          "letter": "D",
+          "text": "diálogo entre as personagens citadas no parágrafo."
+        },
+        {
+          "letter": "E",
+          "text": "emprego de palavras e expressões oriundas de ou- tro idioma."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q015",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-REG-01"
+      ],
+      "questionNumber": 15,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "... que expor crianças pequenas à música clássica... (linhas 23 e 24) Considerando-se a regência verbal, o mesmo tipo de construção está em:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "... fazem parte desse grupo..."
+        },
+        {
+          "letter": "B",
+          "text": "... e está profundamente entranhada em nossa experiência íntima."
+        },
+        {
+          "letter": "C",
+          "text": "... para decifrar musicalmente o mundo."
+        },
+        {
+          "letter": "D",
+          "text": "... lhes daria uma vantagem intelectual..."
+        },
+        {
+          "letter": "E",
+          "text": "... que identifica automaticamente a altura de qualquer nota. 5"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q016",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 16,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "... como o cérebro é esculpido pela música. (linhas 21 e 22) O verbo que admite o mesmo tipo de construção que o grifado acima está também grifado em:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Somente uma pequena parte das pessoas não gosta de música."
+        },
+        {
+          "letter": "B",
+          "text": "Crianças reconhecem harmonia musical desde o nascimento."
+        },
+        {
+          "letter": "C",
+          "text": "Os sons de uma música permanecem na memória dos ouvintes."
+        },
+        {
+          "letter": "D",
+          "text": "Nem sempre o estudo da música resulta em diferenças relevantes."
+        },
+        {
+          "letter": "E",
+          "text": "O cérebro responde aos estímulos do mundo externo com incrível elasticidade."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q017",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-CONC-01"
+      ],
+      "questionNumber": 17,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A concordância verbal e nominal está inteiramente correta na frase:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Exames como a ressonância magnética permite lo- calizar áreas cerebrais envolvido em funções ele- vadas como raciocínio, decisão moral e prazer es- tético."
+        },
+        {
+          "letter": "B",
+          "text": "O cérebro foi considerado por séculos a sede da ra- zão, mas avanços recentes da neurociência abriu caminho para que se obtenha explicações sobre a criação artística."
+        },
+        {
+          "letter": "C",
+          "text": "Não é só os estudos de música que oferece vanta- gens no desenvolvimento do cérebro, porque impor- ta também o tipo de aprendizado, voltado a um determinado instrumento."
+        },
+        {
+          "letter": "D",
+          "text": "Pesquisas recentes comprovaram que tratamentos realizados com uso de música mostra surpreendente resultado na recuperação do cérebro em casos de perda de memória."
+        },
+        {
+          "letter": "E",
+          "text": "Enquanto procuram compor uma teoria geral do cérebro, cientistas interessados em arte encontram respostas para questões antes formuladas por filósofos e críticos."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q018",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 18,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Todas as palavras estão escritas corretamente em:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O dezempenho musical depende não só de treino, mas também de uma disposição cerebral apta a capitar sons."
+        },
+        {
+          "letter": "B",
+          "text": "Em suas pesquisas, cientistas vizualisam uma espécie de orquestração do cérebro a partir da susseção de sons musicais."
+        },
+        {
+          "letter": "C",
+          "text": "O fascínio exercido pela música é explicado pelas conexões cerebrais que ativam as áreas envolvidas na sensação de prazer."
+        },
+        {
+          "letter": "D",
+          "text": "A assossiação entre pesquisas no campo da neuro- logia e refinados modelos de computador das redes de neurônios levou a descobertas sobre a produção artistica."
+        },
+        {
+          "letter": "E",
+          "text": "Algumas áreas do cérebro mostram atividade mais intença diante da beleza de quadros espostos numa galeria, enquanto outras preparam o corpo para fugir do grotesco."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q019",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 19,
+      "questionType": "historico_fcc",
+      "commandType": "inference",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Quem pensa nas artes como um produto do cérebro logo chega ...... outras questões. Darwin concluiu que a música teve importante papel na evolução, como uma ferramen- ta ...... mais no processo de seleção natural, porque ajudava ...... atrair o sexo oposto. As lacunas do trecho acima estão corretamente preen- chidas, respectivamente, por",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a - a - a"
+        },
+        {
+          "letter": "B",
+          "text": "a - à - a"
+        },
+        {
+          "letter": "C",
+          "text": "à - a - à"
+        },
+        {
+          "letter": "D",
+          "text": "à - a - a"
+        },
+        {
+          "letter": "E",
+          "text": "à - à - a"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q020",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 20,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Ato com força de lei, expedido pelo Presidente da República em casos de urgência ou de interesse público relevantes. Tem vigência imediata com posterior apre- ciação do Congresso Nacional, que poderá aprovar ou rejeitar tal Ato. O texto acima identifica corretamente, considerando-se os padrões de Redação Oficial,",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ofício."
+        },
+        {
+          "letter": "B",
+          "text": "Parecer."
+        },
+        {
+          "letter": "C",
+          "text": "Memorando."
+        },
+        {
+          "letter": "D",
+          "text": "Exposição de Motivos."
+        },
+        {
+          "letter": "E",
+          "text": "Medida Provisória."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q021",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 21,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Define-se sentença como qualquer oração que tem sujeito (o termo a respeito do qual se declara alguma coisa) e predicado (o que se declara sobre o sujeito). Na relação que segue há expressões e sentenças: 1. Tomara que chova! 2. Que horas são? 3. Três vezes dois são cinco. 4. Quarenta e dois detentos. 5. Policiais são confiáveis. 6. Exercícios físicos são saudáveis. De acordo com a definição dada, é correto afirmar que, dos itens da relação acima, são sentenças APENAS os de números",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1, 3 e 5."
+        },
+        {
+          "letter": "B",
+          "text": "2, 3 e 5."
+        },
+        {
+          "letter": "C",
+          "text": "3, 5 e 6."
+        },
+        {
+          "letter": "D",
+          "text": "4 e 6."
+        },
+        {
+          "letter": "E",
+          "text": "5 e 6. 6"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q022",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 22,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "As letras que aparecem no quadriculado abaixo devem ser substituídas por números a fim de que, em cada uma das linhas, colunas e diagonais, a soma dos três números seja a mesma. X 7 2 Y 5 W 8 Z 4 Se X, Y, W e Z satisfazem as condições do problema, então X + Y + W + Z é igual a",
+      "sourcePage": 5,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "19"
+        },
+        {
+          "letter": "B",
+          "text": "18"
+        },
+        {
+          "letter": "C",
+          "text": "17"
+        },
+        {
+          "letter": "D",
+          "text": "16"
+        },
+        {
+          "letter": "E",
+          "text": "15"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q023",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 23,
+      "questionType": "historico_fcc",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Observe que na sentença abaixo há duas palavras sublinhadas e dois espaços em branco. Cachorro está para . . . . . assim como pernilongo está para . . . . . . Preenchidos corretamente os espaços, a primeira palavra deve ter com a segunda a mesma relação que a terceira tem com a quarta. Nessas condições, as respectivas palavras que devem ocupar as lacunas são:",
+      "sourcePage": 5,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "cadela − pernalonga"
+        },
+        {
+          "letter": "B",
+          "text": "pelo − garra"
+        },
+        {
+          "letter": "C",
+          "text": "mordida − ferrolhada"
+        },
+        {
+          "letter": "D",
+          "text": "latido − zumbido"
+        },
+        {
+          "letter": "E",
+          "text": "raiva − picada"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q024",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 24,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O esquema abaixo mostra parte de certo bairro de uma cidade, em que um feixe de ruas paralelas às direções I e II intercepta a avenida Brasil nos cruzamentos A, B, C, D, E e F. Av. Brasil A B C D E F P Considere que, certo dia, 32 policiais de um destacamento da Polícia Militar partiram do ponto P em direção à Av. Brasil, caminhando metade deles na direção I e a outra metade na direção II. Se a partir de então, a cada cruzamento atingido o grupo se dividia, seguindo a metade na direção I e os demais na direção II, então é correto afirmar que o total de pessoas que chegaram em B e D foi",
+      "sourcePage": 5,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10"
+        },
+        {
+          "letter": "B",
+          "text": "15"
+        },
+        {
+          "letter": "C",
+          "text": "16"
+        },
+        {
+          "letter": "D",
+          "text": "18"
+        },
+        {
+          "letter": "E",
+          "text": "20"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q026",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 26,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Os termos da sequência (25; 22; 11; 33; 30; 15; 45; 42; 21; 63; . . .) são obtidos segundo um determinado padrão. De acordo com esse padrão o décimo terceiro termo da sequência deverá ser um número",
+      "sourcePage": 5,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "não inteiro."
+        },
+        {
+          "letter": "B",
+          "text": "ímpar."
+        },
+        {
+          "letter": "C",
+          "text": "maior do que 80."
+        },
+        {
+          "letter": "D",
+          "text": "divisível por 4."
+        },
+        {
+          "letter": "E",
+          "text": "múltiplo de 11."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q027",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 27,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Na figura abaixo, as letras do alfabeto foram dispostas na forma de um triângulo, obedecendo a determinado crité- rio. B D H O F M J ? Considerando que nessa figura não foram usadas as letras K, W e Y, então, segundo tal critério, a letra que substituiria corretamente o ponto de interrogação é",
+      "sourcePage": 5,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "P"
+        },
+        {
+          "letter": "B",
+          "text": "Q"
+        },
+        {
+          "letter": "C",
+          "text": "R"
+        },
+        {
+          "letter": "D",
+          "text": "S"
+        },
+        {
+          "letter": "E",
+          "text": "T 7"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q028",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 28,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Sejam as afirmações: – “Todo policial é forte.” – “Existem policiais altos.” Considerando que as duas afirmações são verdadeiras, então, com certeza, é correto afirmar que:",
+      "sourcePage": 6,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Todo policial alto não é forte."
+        },
+        {
+          "letter": "B",
+          "text": "Todo policial forte é alto."
+        },
+        {
+          "letter": "C",
+          "text": "Existem policiais baixos e fracos."
+        },
+        {
+          "letter": "D",
+          "text": "Algum policial alto não é forte."
+        },
+        {
+          "letter": "E",
+          "text": "Algum policial forte é alto."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q029",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 29,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Certo dia, um automóvel passou em alta velocidade por uma avenida, excedendo o limite ali permitido. Um policial de plantão no local tentou anotar o número da placa do carro do infrator, mas não conseguiu fazê-lo por completo: memorizou apenas o prefixo (CSA) e, da parte numérica, lembrava somente que o algarismo da esquerda era ímpar e o da direita era par. Com base nessas informações, o total de possibilidades para o número da placa de tal automóvel é",
+      "sourcePage": 6,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 500"
+        },
+        {
+          "letter": "B",
+          "text": "2 000"
+        },
+        {
+          "letter": "C",
+          "text": "1 000"
+        },
+        {
+          "letter": "D",
+          "text": "250"
+        },
+        {
+          "letter": "E",
+          "text": "100"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q030",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 30,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Certo dia, três policiais militares − Alceste, Belo e Guerra − foram designados para cumprir tarefas distintas entre si. Considere as seguintes informações: − seus tempos de serviço na Corporação eram: 12, 15 e 19 anos, não respectivamente; − as tarefas para as quais eles foram designados eram: patrulhamento de um bairro, acompanhamento de um evento e patrulhamento do trânsito em uma região; − a Alceste coube exercer o acompanhamento do evento; − na ocasião, Guerra tinha 19 anos de serviço na Corporação; − aquele que tinha 12 anos de serviço fez o patrulha- mento do trânsito. Com base nas informações dadas, é correto afirmar que",
+      "sourcePage": 6,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Alceste tinha 12 anos de serviço na Corporação."
+        },
+        {
+          "letter": "B",
+          "text": "Belo tinha 12 anos de serviço na Corporação."
+        },
+        {
+          "letter": "C",
+          "text": "Belo fez o patrulhamento do bairro."
+        },
+        {
+          "letter": "D",
+          "text": "Alceste não tinha 15 anos de serviço na Corporação."
+        },
+        {
+          "letter": "E",
+          "text": "Guerra fez o patrulhamento do trânsito."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q031",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 31,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A Constituição de 1824 estabeleceu os princípios funda- mentais da organização do Estado Brasileiro. Com base nessa Constituição, o Brasil",
+      "sourcePage": 6,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "tornou-se uma Monarquia constitucional regida por três poderes: Conselho de Estado, Senado e Câma- ra dos deputados."
+        },
+        {
+          "letter": "B",
+          "text": "passou a ter um chefe de Estado e um chefe de governo, representados, respectivamente, pelo po- der executivo e pelo primeiro ministro."
+        },
+        {
+          "letter": "C",
+          "text": "foi dividido em vários estados e municípios, cujos governantes eram eleitos pelo voto direto dos eleitores dessas regiões."
+        },
+        {
+          "letter": "D",
+          "text": "tornou-se um Estado Laico, em que o governo fede- ral assegurava a liberdade de manifestação religiosa aos cidadãos."
+        },
+        {
+          "letter": "E",
+          "text": "passou a ter um imperador que utilizava o poder mode- rador para exercer o controle sobre os demais poderes."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q032",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 32,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Analise o texto. Não era possível explorar a colônia sem, de certo modo, desenvolvê-la; ainda que esse \"desenvolvimento\" se fizesse nas linhas de uma economia dependente, não podia deixar de envolver um aumento necessário de população na colônia, e uma complexidade crescente da sociedade colonial – o que começava a abrir a pos- sibilidade de pouco a pouco se manifestar oposição de interesses entre os colonos e a metrópole. Nesse sentido, o perigo secessionista é inerente ao processo de coloni- zação, e com ele se defrontaram todas as metrópoles. Mas, num segundo plano, e dadas as peculiaridades de relação colônia-metrópole, no caso Brasil-Portugal, o sim- ples crescimento demográfico da colônia já se apresen- tava como algo ameaçador: quando a descoberta dos metais nobres e o início da mineração provocaram um forte movimento populacional para as Minas Gerais, atemorizam-se os dirigentes metropolitanos. (Fernando A. Novais. Portugal e Brasil na crise do antigo sistema colonial. São Paulo: Hucitec, 1981. p. 142) Uma análise do texto permite afirmar que, no processo de colonização do Brasil,",
+      "sourcePage": 6,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Portugal, para explorar a colônia, teve que estabe- lecer as bases do desenvolvimento que, contradito- riamente, acabou despertando ideais de libertação na colônia."
+        },
+        {
+          "letter": "B",
+          "text": "Portugal, por medo da ameaça dos invasores, deu autonomia às capitanias hereditárias para desenvol- verem uma economia diversificada na colônia."
+        },
+        {
+          "letter": "C",
+          "text": "a Coroa portuguesa, ao permitir, desde o início, a criação de indústrias na colônia, possibilitou o surgi- mento de grupos políticos interessados na acu- mulação de riquezas."
+        },
+        {
+          "letter": "D",
+          "text": "a Coroa portuguesa, para impedir a divisão da colô- nia, estimulou o crescimento da população com o ob- jetivo de assegurar a posse do território americano."
+        },
+        {
+          "letter": "E",
+          "text": "a Metrópole portuguesa, com o intuito de promover o desenvolvimento autônomo da colônia, criou um sis- tema de controle e de fiscalização nas regiões mineradoras."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q033",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-REP-01"
+      ],
+      "questionNumber": 33,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "No período da Segunda Guerra Mundial, o governo de Getúlio Vargas adotou uma política externa de acordo com os seus interesses políticos e econômicos. Com base nessa consideração, é correto afirmar que, I. no início da guerra, o governo manteve-se neutro, apesar de o presidente ter manifestado posições políticas que o aproximavam dos países do Eixo; II. desde o início da guerra, o governo manteve seu apoio incondicional aos países Aliados, pois defen- dia princípios políticos do liberalismo clássico; III. a partir de 1942, o governo decidiu, depois de sofrer muitas pressões dos Estados Unidos, alinhar-se ao bloco dos Aliados contra os países do Eixo; IV. no final da guerra, o governo resolveu declarar apoio aos países do Eixo, pois percebeu que os Aliados estavam sendo influenciados pela União Soviética. Está correto o que se afirma APENAS em",
+      "sourcePage": 6,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e II."
+        },
+        {
+          "letter": "B",
+          "text": "I e III."
+        },
+        {
+          "letter": "C",
+          "text": "II e III."
+        },
+        {
+          "letter": "D",
+          "text": "II e IV."
+        },
+        {
+          "letter": "E",
+          "text": "III e IV. 8"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q034",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 34,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considere a foto. Ernesto \"Che\" Guevara chega ao Brasil para uma visita oficial. (In: Antonio Pedro, Lizânias S. Lima e Yone de Carvalho. História do mundo Ocidental.) No momento histórico em que chegou ao Brasil, “Che” Guevara foi condecorado com a Ordem do Cruzeiro do Sul por um presidente brasileiro que",
+      "sourcePage": 7,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "foi deposto por um golpe de Estado porque preten- dia realizar, com amplo apoio popular, as reformas de base no país."
+        },
+        {
+          "letter": "B",
+          "text": "renunciou ao mandato porque foi pressionado pelos poderes legislativo e judiciário, em razão de sua política ultra-esquerdista."
+        },
+        {
+          "letter": "C",
+          "text": "adotou uma política externa baseada nos princípios da autodeterminação dos povos, agradando com isso setores progressistas."
+        },
+        {
+          "letter": "D",
+          "text": "rompeu relações diplomáticas com a União Soviética porque realizou acordos bilaterais com os Estados Unidos da América."
+        },
+        {
+          "letter": "E",
+          "text": "desenvolveu a industrialização com capital externo e com emissões de moeda, criando atrito com o Fundo Monetário Internacional."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q035",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-REP-01"
+      ],
+      "questionNumber": 35,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Os governos militares tiveram em comum o fato de man- terem no país um regime político que contrariava os princípios de Estado de direito. Entretanto, cada um desses governos adotou medidas que os diferenciaram. Identifique a alternativa que associa corretamente o presidente e uma decisão política de seu governo.",
+      "sourcePage": 7,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Arthur da Costa e Silva Ampliou os poderes do executivo, que poderia fechar o Congresso Nacional, cassar mandatos e suspender direitos em caso de violações à Lei de Imprensa e à Lei de Segurança Nacional."
+        },
+        {
+          "letter": "B",
+          "text": "Ernesto Geisel Decidiu romper relações diplomáticas com os Estados Unidos da América devido aos protestos realizados pelo governo desse país por causa do se- qüestro do embaixador estadunidense."
+        },
+        {
+          "letter": "C",
+          "text": "Garrastazu Médici Promoveu uma restrita abertura política, quando aprovou uma lei concedendo anistia aos exilados e presos políticos da oposição e aos que participaram de órgãos de repressão e de tortura."
+        },
+        {
+          "letter": "D",
+          "text": "Humberto A. Castelo Branco Deixou claro para a nação que seu sucessor seria escolhido por eleição dire- ta, mas não pôde realizar a sua meta política porque acabou sofrendo um gol- pe dos setores militares de \"linha dura\"."
+        },
+        {
+          "letter": "E",
+          "text": "João B. Figueiredo Enviou, no final do seu mandato político, proposta de eleições diretas para presi- dente do Congresso Nacional, pois pretendia completar o processo de tran- sição democrática no país."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q036",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": [
+        "HIST-IMP-01"
+      ],
+      "questionNumber": 36,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Anualmente, quando tem início o período de chuvas, ocor- rem em várias partes do Brasil cenas de escorregamento como esta. Sobre a situação apresentada, são feitas as seguintes afirmações: I. Problemas de deslizamentos de terra em áreas íngremes ocorrem por causa das chuvas e não pela ocupação indevida da área. II. As encostas dos morros tornam-se, muitas vezes, a única alternativa de moradia para a população mais pobre. III. As encostas de morros, quando desmatadas e ocupadas por construções irregulares, são consi- deradas áreas de risco. Está correto o que se afirma APENAS em",
+      "sourcePage": 7,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I."
+        },
+        {
+          "letter": "B",
+          "text": "I e II."
+        },
+        {
+          "letter": "C",
+          "text": "I e III."
+        },
+        {
+          "letter": "D",
+          "text": "II e III."
+        },
+        {
+          "letter": "E",
+          "text": "II."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q037",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 37,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Esse produto agrícola foi responsável por uma verdadeira revolução socioeconômica no Brasil moderno. O produto responde por uma entrada de dinheiro para o Brasil de mais de sete bilhões de dólares anuais mais cinco vezes esse valor, se considerados os benefícios que gera ao longo da sua extensa cadeia produtiva. (...) O explosivo crescimento da produção, de quase 260 vezes no transcorrer de apenas quatro décadas, determinou uma série de mudanças sem precedentes na história do país. (<http://:www.embrapa.gov.br> O produto a que o texto se refere é",
+      "sourcePage": 7,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o café."
+        },
+        {
+          "letter": "B",
+          "text": "a cana-de-açúcar."
+        },
+        {
+          "letter": "C",
+          "text": "a soja."
+        },
+        {
+          "letter": "D",
+          "text": "o algodão."
+        },
+        {
+          "letter": "E",
+          "text": "a laranja. 9"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q038",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-HUM-01"
+      ],
+      "questionNumber": 38,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considere as pirâmides etárias da população brasileira. 2.000.000 1.500.000 1.000.000 0 500.000 1.000.000 1.500.000 2.000.000 500.000 População Homens Mulheres Brasil: Pirâmide etária absoluta 5 10 15 20 25 30 35 40 45 50 55 60 65 70 75 0 1980 Brasil: Pirâmide etária absoluta 2.000.000 1.500.000 1.000.000 0 500.000 1.000.000 1.500.000 2.000.000 500.000 População Homens Mulheres 5 10 15 20 25 30 35 40 45 50 55 60 65 70 75 0 2005 <http://www.ibge.gov.br/home/estatistica/populacao/projecao_da_popula-cao/piramide/piramide.shtm>) A comparação entre as pirâmides etárias revela que no período analisado ocorreu",
+      "sourcePage": 8,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "inversão na tendência normal, pois em 2005 havia o predomínio da população adulta e idosa masculina."
+        },
+        {
+          "letter": "B",
+          "text": "aumento do número de crianças e jovens devido à acentuada queda nas taxas de mortalidade infantil."
+        },
+        {
+          "letter": "C",
+          "text": "pequeno aumento na faixa de idosos, mas a população continuou com predomínio de crianças e jovens."
+        },
+        {
+          "letter": "D",
+          "text": "sensível aumento da população adulta, consequência da gradativa diminuição da taxa de natalidade."
+        },
+        {
+          "letter": "E",
+          "text": "diminuição da população adulta masculina em 2005, resultado da grande violência nas áreas urbanas."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q039",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 39,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considere o perfil topográfico e o mapa do Nordeste apresentados a seguir. OCEANO ATLÂNTICO CHAPADA DIAMANTINA L (Leste) 0 1000 2000 SA. DO ESPIGÃO MESTRE ALTITUDE (em metros) Rio São Francisco 1 2 3 4 5 O perfil apresentado destaca as formas de relevo atravessadas pela linha",
+      "sourcePage": 8,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1."
+        },
+        {
+          "letter": "B",
+          "text": "2."
+        },
+        {
+          "letter": "C",
+          "text": "3."
+        },
+        {
+          "letter": "D",
+          "text": "4."
+        },
+        {
+          "letter": "E",
+          "text": "5."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q040",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 40,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A região de agricultura irrigada aparece como um verdadeiro oásis, após quilômetros e quilômetros de paisagens áridas, com solos endurecidos e quebradiços e arbustos ressecados. Com seus pomares e hortas cultivados em solos umedecidos, graças a numerosos canais que transportam água em todas as direções. Na paisagem vemos cultivos de frutas variadas, justificando o que dizem seus moradores: “Isso aqui é uma grande salada de frutas”. 1 2 3 5 4 0 120 km O texto faz referência à área baiana indicada pelo número",
+      "sourcePage": 8,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1."
+        },
+        {
+          "letter": "B",
+          "text": "2."
+        },
+        {
+          "letter": "C",
+          "text": "3."
+        },
+        {
+          "letter": "D",
+          "text": "4."
+        },
+        {
+          "letter": "E",
+          "text": "5. 10"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q041",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 41,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A Folha de S. Paulo, em 03/12/2008, informava que o ataque filmado pelas câmeras de um hotel era um “dos diversos ataques coordenados que os terroristas realiza- ram pelas regiões mais nobres de Mumbai, há uma sema- na. Em três dos alvos − nos hotéis luxuosos Oberoi Trident e Taj Mahal Palace e no centro judaico Chabad Lubavitch − eles mantiveram centenas de pessoas reféns, até sexta- feira (28)”. Segundo o jornal, “os ataques, que mataram 172 e feriram cerca de 300, foram assumidos por um grupo desconhecido, Mujahedin de Deccan”. Mumbai é uma das mais importantes cidades",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "da Turquia."
+        },
+        {
+          "letter": "B",
+          "text": "do Paquistão."
+        },
+        {
+          "letter": "C",
+          "text": "do Azerbaijão."
+        },
+        {
+          "letter": "D",
+          "text": "do Afeganistão."
+        },
+        {
+          "letter": "E",
+          "text": "da Índia."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q042",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 42,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Os piratas que dominaram o navio petroleiro “Sirius Star” e seqüestraram os seus 25 tripulantes pediram, no dia 20 de novembro de 2008, um resgate de US$ 25 milhões de dólares, que deveriam ser pagos em dez dias a partir daquela data. O navio estava carregado com 300 mil toneladas de petróleo, avaliadas em cerca de 100 milhões de dólares. Os sequestradores são piratas",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "sudaneses."
+        },
+        {
+          "letter": "B",
+          "text": "jordanianos."
+        },
+        {
+          "letter": "C",
+          "text": "somalis."
+        },
+        {
+          "letter": "D",
+          "text": "sauditas."
+        },
+        {
+          "letter": "E",
+          "text": "djibutianos."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q043",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-SOC-01"
+      ],
+      "questionNumber": 43,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O presidente do Supremo Tribunal Federal, Gilmar Mendes, solicitou que o juiz Fausto De Sanctis fosse intimado pela Corregedoria para se explicar sobre os motivos que o levaram a solicitar a prisão de famoso banqueiro brasileiro. No dia 8 de julho de 2008, De Sanctis decretou, pela primeira vez, a prisão do banqueiro, que foi solto, no dia seguinte, a pedido de Gilmar Mendes. O banqueiro não completou 24 horas em liberdade e teve a sua prisão ordenada por De Sanctis, novamente. A segunda prisão aconteceu por suposta tentativa de suborno de um policial com US$ 1 milhão, feita a pedido do banqueiro",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Daniel Dantas."
+        },
+        {
+          "letter": "B",
+          "text": "Salvatore Cacciola."
+        },
+        {
+          "letter": "C",
+          "text": "Lucio Fábio Godoy de Sá."
+        },
+        {
+          "letter": "D",
+          "text": "Hugo Chicaroni."
+        },
+        {
+          "letter": "E",
+          "text": "Naji Nahas."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q044",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-SOC-01"
+      ],
+      "questionNumber": 44,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "No dia 21 de novembro de 2008, o Brasil convocou para consultas o embaixador Antonino Marques Porto após a decisão do presidente do Equador, Rafael Correa, de iniciar um processo internacional para",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "não pagar 261 milhões de dólares relativos à compra de 10 aviões modelo tucano para as forças armadas equatorianas."
+        },
+        {
+          "letter": "B",
+          "text": "não honrar o pagamento de empréstimo de 243 mi- lhões de dólares ao BNDES feito para a construção de usina hidrelética."
+        },
+        {
+          "letter": "C",
+          "text": "expulsar os mais de 20 mil brasileiros que vivem em território equatoriano."
+        },
+        {
+          "letter": "D",
+          "text": "interromper o fornecimento de gás natural contra- tado pelo Brasil para os próximos dez anos, ale- gando necessidade de reajuste de preços."
+        },
+        {
+          "letter": "E",
+          "text": "tomar posse das duas refinarias que a Petrobrás mantém em território equatoriano para nacionalizar a exploração de bens naturais."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q045",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-SOC-01"
+      ],
+      "questionNumber": 45,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "E se alguém nascesse velho? É este o mote para o novo filme de David Fincher, que começou a ser exibido no Brasil em 16 de janeiro deste ano. Baseado num conto de F. Scott Fitzgerald, o filme conta a história de um homem que nasceu com aparência de 80 anos e que fica jovem à medida que o tempo passa. Indicado para o Oscar de melhor filme, no Brasil ele recebeu o título de",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O curioso caso de Benjamin Button."
+        },
+        {
+          "letter": "B",
+          "text": "Milk – a voz da liberdade."
+        },
+        {
+          "letter": "C",
+          "text": "A vida dos outros."
+        },
+        {
+          "letter": "D",
+          "text": "O cavaleiro das trevas."
+        },
+        {
+          "letter": "E",
+          "text": "Foi apenas um sonho."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q046",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-SOC-01"
+      ],
+      "questionNumber": 46,
+      "questionType": "historico_fcc",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considere as seguintes assertivas a respeito dos direitos e garantias fundamentais: I. Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, inclusive nos casos de trans- gressão militar ou crime propriamente militar, defi- nidos em lei. II. Conceder-se-á mandado de segurança para proteger direito líquido e certo amparado por \"habeas-corpus\" ou \"habeas-data\", quando o responsável pela ilega- lidade ou abuso de poder for autoridade pública. III. O preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegu- rada a assistência da família e de advogado. IV. É assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva. De acordo com a Constituição Federal brasileira, está correto o que se afirma APENAS em",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e II."
+        },
+        {
+          "letter": "B",
+          "text": "I, II e III."
+        },
+        {
+          "letter": "C",
+          "text": "I, III e IV."
+        },
+        {
+          "letter": "D",
+          "text": "II, III e IV."
+        },
+        {
+          "letter": "E",
+          "text": "III e IV."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q047",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 47,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Em caso de impedimento do Presidente e do Vice-Presi- dente, ou vacância dos respectivos cargos, serão sucessiva- mente chamados ao exercício da Presidência o Presidente",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "da Câmara dos Deputados, o do Senado Federal e o do Supremo Tribunal Federal."
+        },
+        {
+          "letter": "B",
+          "text": "do Supremo Tribunal Federal, o da Câmara dos Deputados e o do Senado Federal."
+        },
+        {
+          "letter": "C",
+          "text": "do Senado Federal, o do Supremo Tribunal Federal e o da Câmara dos Deputados."
+        },
+        {
+          "letter": "D",
+          "text": "da Câmara dos Deputados, o do Supremo Tribunal Federal e o do Senado Federal."
+        },
+        {
+          "letter": "E",
+          "text": "do Supremo Tribunal Federal, o do Senado Federal e o da Câmara dos Deputados."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q048",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 48,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Com relação ao Estado de Defesa, é correto afirmar:",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O tempo de duração do estado de defesa não será superior a trinta dias, podendo ser prorrogado uma vez, por igual período, se persistirem as razões que justificaram a sua decretação."
+        },
+        {
+          "letter": "B",
+          "text": "Na vigência do estado de defesa é permitida a incomunicabilidade do preso, havendo dispositivo constitucional expresso."
+        },
+        {
+          "letter": "C",
+          "text": "Na vigência do estado de defesa, em regra, a prisão ou detenção de qualquer pessoa não poderá ser superior a sessenta dias."
+        },
+        {
+          "letter": "D",
+          "text": "Decretado o estado de defesa ou sua prorrogação, o Presidente da República, dentro de vinte e quatro horas, submeterá o ato com a respectiva justificação ao Senado Federal."
+        },
+        {
+          "letter": "E",
+          "text": "Na vigência do Estado de Defesa é vedada, em qual- quer hipótese, restrição aos direitos de sigilo de corres- pondência e de comunicação telegráfica e telefônica. 11"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q049",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 49,
+      "questionType": "historico_fcc",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considere as seguintes assertivas a respeito da Segu- rança Pública: I. Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bom- beiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil. II. As polícias militares e corpos de bombeiros milita- res, subordinam-se, juntamente com as polícias civis, aos Governadores dos Estados e do Distrito Federal. III. A polícia ferroviária federal, órgão temporário, orga- nizado e mantido pelos Estados e Distrito Federal, destina-se, na forma da lei, ao patrulhamento os- tensivo das ferrovias federais. IV. Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares. De acordo com a Constituição Federal brasileira, está correto o que se afirma APENAS em",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, II e III."
+        },
+        {
+          "letter": "B",
+          "text": "I, II e IV."
+        },
+        {
+          "letter": "C",
+          "text": "I e IV."
+        },
+        {
+          "letter": "D",
+          "text": "II e III."
+        },
+        {
+          "letter": "E",
+          "text": "II, III e IV."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q050",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 50,
+      "questionType": "historico_fcc",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considere as seguintes assertivas a respeito do Direito à Vida previsto no Pacto de São José da Costa Rica: I. Não se pode restabelecer a pena de morte nos Estados que a hajam abolido. II. Em nenhum caso pode a pena de morte ser aplicada a delitos políticos, nem a delitos comuns conexos com delitos políticos. III. Não se deve impor a pena de morte a pessoa que, no momento da perpetração do delito, for menor de vinte e um anos, ou maior de sessenta. IV. Toda pessoa condenada à morte tem direito a solicitar anistia, indulto ou comutação da pena, os quais podem ser concedidos em todos os casos. Está correto o que se afirma APENAS em",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e IV."
+        },
+        {
+          "letter": "B",
+          "text": "I, II e IV."
+        },
+        {
+          "letter": "C",
+          "text": "II e III."
+        },
+        {
+          "letter": "D",
+          "text": "II, III e IV."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q051",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 51,
+      "questionType": "historico_fcc",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considere as seguintes assertivas: I. Ninguém será sujeito à interferência em sua vida pri- vada, em sua família, em seu lar ou em sua corres- pondência, nem a ataque à sua honra e reputação. II. Ninguém será arbitrariamente privado de sua nacio- nalidade, mas poderá, a critério de cada Nação, ser privado do direito de mudar de nacionalidade. III. Todo ser humano tem direito à liberdade de religião; este direito inclui a liberdade de manifestar essa religião ou crença, pelo ensino, pela prática, pelo culto e pela observância, em público ou em particular. IV. Todo ser humano tem direito à liberdade de opinião e expressão; este direito inclui a liberdade de, sem interferência, ter opiniões e de procurar, receber e transmitir informações e ideias por quaisquer meios e independentemente de fronteiras. De acordo com a Declaração Universal dos Direitos Humanos está correto o que se afirma APENAS em",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, III e IV."
+        },
+        {
+          "letter": "B",
+          "text": "I, II e III."
+        },
+        {
+          "letter": "C",
+          "text": "II, III e IV."
+        },
+        {
+          "letter": "D",
+          "text": "I e II."
+        },
+        {
+          "letter": "E",
+          "text": "III e IV."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q052",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TRAT-01"
+      ],
+      "questionNumber": 52,
+      "questionType": "historico_fcc",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "De acordo com o Pacto Internacional dos Direitos Civis e Políticos/1966, é INCORRETO afirmar que",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ninguém poderá ser processado ou punido por um delito pelo qual já foi absolvido ou condenado por sentença passada em julgado, em conformidade com a lei e com os procedimentos penais de cada país."
+        },
+        {
+          "letter": "B",
+          "text": "toda pessoa terá o direito, em qualquer lugar, ao reconhecimento de sua personalidade jurídica."
+        },
+        {
+          "letter": "C",
+          "text": "ninguém poderá ser preso apenas por não poder cumprir com uma obrigação contratual."
+        },
+        {
+          "letter": "D",
+          "text": "toda pessoa terá o direito de sair livremente de qual- quer país, exceto de seu próprio país."
+        },
+        {
+          "letter": "E",
+          "text": "toda pessoa que se encontre legalmente no território de um estado terá o direito de nele livremente cir- cular e escolher sua residência."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q053",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 53,
+      "questionType": "historico_fcc",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considere as seguintes assertivas a respeito da atribuição de responsabilidades na violação das obrigações e dos deveres policiais militares: I. A responsabilidade penal abrange os crimes mili- tares, bem como os crimes de competência da Jus- tiça comum e as contravenções imputados ao poli- cial militar nessa qualidade. II. As responsabilidades civil, penal e administrativa poderão cumular-se, sendo independentes entre si. III. A abertura de sindicância ou a instauração de pro- cesso disciplinar não interrompe a prescrição até a decisão final por autoridade competente. IV. As infrações punidas com demissão prescrevem em três anos, sendo que o prazo de prescrição começa a correr da data em que o fato se tornou conhecido. De acordo com o Estatuto dos Policiais Militares do Esta- do da Bahia está correto o que se afirma APENAS em",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e II."
+        },
+        {
+          "letter": "B",
+          "text": "I, II e III."
+        },
+        {
+          "letter": "C",
+          "text": "I e IV."
+        },
+        {
+          "letter": "D",
+          "text": "II, III e IV."
+        },
+        {
+          "letter": "E",
+          "text": "III e IV."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q054",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 54,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "De acordo com o Estatuto dos Policiais Militares do Estado da Bahia, considera-se posto de maior escala hierárquica o",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Major PM."
+        },
+        {
+          "letter": "B",
+          "text": "Tenente Coronel PM."
+        },
+        {
+          "letter": "C",
+          "text": "Coronel PM."
+        },
+        {
+          "letter": "D",
+          "text": "Capitão PM."
+        },
+        {
+          "letter": "E",
+          "text": "1o Tenente PM."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q055",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 55,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "No tocante à classificação dos Atos Administrativos, com relação aos efeitos, considera ato constitutivo",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a homologação."
+        },
+        {
+          "letter": "B",
+          "text": "a licença."
+        },
+        {
+          "letter": "C",
+          "text": "a anulação."
+        },
+        {
+          "letter": "D",
+          "text": "as certidões."
+        },
+        {
+          "letter": "E",
+          "text": "a permissão."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q056",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 56,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Com relação à Classificação dos Órgãos Públicos, quanto à posição estatal, as Casas Legislativas e as Secretarias de Estado são, respectivamente, órgãos",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "independentes e superiores."
+        },
+        {
+          "letter": "B",
+          "text": "independentes e autônomos."
+        },
+        {
+          "letter": "C",
+          "text": "autônomos e superiores."
+        },
+        {
+          "letter": "D",
+          "text": "autônomos e independentes."
+        },
+        {
+          "letter": "E",
+          "text": "superiores e subalternos. 12"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q057",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 57,
+      "questionType": "historico_fcc",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Tício, movido pela intenção de matar seu desafeto Paulus, atraiu-o para local ermo e lhe desferiu um golpe de faca, causando-lhe grave ferimento no abdome, com intensa hemorragia e perigo de vida. Ao perceber a gravidade do ferimento causado, Tício se arrependeu e levou Paulus a um hospital, onde este foi operado e salvo. Nesse caso, Tício",
+      "sourcePage": 11,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "responderá por tentativa de homicídio, pois, apesar do arrependimento posterior, a intenção inicial de Tício era de matar Paulus."
+        },
+        {
+          "letter": "B",
+          "text": "responderá por lesões corporais leves, porque, em razão da intervenção cirúrgica, a vítima se recu- perou."
+        },
+        {
+          "letter": "C",
+          "text": "não responderá por nenhum delito, porque ocorreu arrependimento eficaz e a vítima se recuperou da lesão sofrida."
+        },
+        {
+          "letter": "D",
+          "text": "responderá por lesão corporal de natureza grave, pois, apesar do arrependimento eficaz, a vítima recebeu ferimento de que resultou perigo de vida."
+        },
+        {
+          "letter": "E",
+          "text": "responderá por homicídio consumado, pois a lesão era apta a causar a morte de Paulus, que só não morreu em razão da intervenção cirúrgica a que foi submetido."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q058",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 58,
+      "questionType": "historico_fcc",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "João aproximou-se de José numa via pública, enfiou a mão no bolso traseiro de sua calça e subtraiu-lhe a carteira. José, no entanto, percebeu a ação de João e agarrou-lhe a mão. João desferiu vários socos e pontapés em José, causando-lhe ferimentos leves, conseguiu desvencilhar-se e fugir de posse do produto do crime. Nesse caso, João responderá por",
+      "sourcePage": 11,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "tentativa de roubo."
+        },
+        {
+          "letter": "B",
+          "text": "furto qualificado pela destreza."
+        },
+        {
+          "letter": "C",
+          "text": "roubo consumado."
+        },
+        {
+          "letter": "D",
+          "text": "furto simples."
+        },
+        {
+          "letter": "E",
+          "text": "tentativa de furto qualificado pela destreza."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q059",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 59,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Paulo, policial no exercício de fiscalização de trânsito, surpreendeu um motorista dirigindo alcoolizado e pela contramão de direção. Em seguida, exigiu do infrator a quantia de R$ 200,00 para deixá-lo prosseguir livremente. Nesse caso, Paulo responderá pelo crime de",
+      "sourcePage": 11,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "corrupção ativa."
+        },
+        {
+          "letter": "B",
+          "text": "concussão."
+        },
+        {
+          "letter": "C",
+          "text": "corrupção passiva."
+        },
+        {
+          "letter": "D",
+          "text": "prevaricação."
+        },
+        {
+          "letter": "E",
+          "text": "peculato."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "PMBA-2009-FCC-Q060",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 60,
+      "questionType": "historico_fcc",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A coação irresistível, o estado de necessidade e a obediência hierárquica são causas excludentes da",
+      "sourcePage": 11,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "culpabilidade."
+        },
+        {
+          "letter": "B",
+          "text": "ilicitude, da culpabilidade e da ilicitude, respecti- vamente."
+        },
+        {
+          "letter": "C",
+          "text": "ilicitude, da ilicitude e da culpabilidade, respecti- vamente."
+        },
+        {
+          "letter": "D",
+          "text": "ilicitude."
+        },
+        {
+          "letter": "E",
+          "text": "culpabilidade, da ilicitude e da culpabilidade, res- pectivamente."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    }
+  ]
+}

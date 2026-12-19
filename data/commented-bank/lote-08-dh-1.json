@@ -1,0 +1,1763 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Direitos Humanos)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-DHUM-001",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01"],
+      "questionNumber": 1,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na teoria geral dos direitos humanos, a classificação em dimensões (ou gerações), sistematizada por Karel Vasak a partir do lema da Revolução Francesa, associa os direitos de primeira dimensão:",
+      "objectiveExplanation": "Os direitos de primeira dimensão correspondem aos direitos civis e políticos, ligados ao valor liberdade, que exigem precipuamente uma abstenção estatal (prestações negativas) para proteger a esfera individual contra ingerências arbitrárias do Estado.",
+      "deepExplanation": "A primeira dimensão dos direitos humanos consolidou-se com as revoluções liberais do século XVIII (Independência dos Estados Unidos e Revolução Francesa). Seu núcleo axiológico é a liberdade individual, abrangendo direitos civis (vida, liberdade de locomoção, propriedade, intimidade, liberdade religiosa) e políticos (voto, participação no poder). Por imporem um limite ao absolutismo estatal, são classicamente denominados liberdades negativas ou direitos de defesa — embora a doutrina contemporânea ressalve que também demandam prestações positivas estatais para sua efetivação prática (como organização de eleições e aparato judicial).",
+      "legalFoundation": "Doutrina de Karel Vasak (1979) e Norberto Bobbio; matriz normativa na Declaração de Direitos do Homem e do Cidadão (1789), PIDCP (Decreto nº 592/1992) e art. 5º da Constituição Federal de 1988.",
+      "resolutionStrategy": "1. Associe a 1ª dimensão ao lema 'Liberdade' (Revolução Francesa). 2. Lembre que o Estado liberal clássico devia abster-se de violar a esfera individual (direitos negativos). 3. Descarte alternativas ligadas à igualdade material (2ª dimensão), fraternidade/difusos (3ª dimensão) ou paz/bioética (4ª e 5ª dimensões).",
+      "trapAnalysis": "A banca costuma trocar o dever de abstenção estatal (1ª dimensão) pelo dever prestacional material (2ª dimensão) ou incluir direitos trabalhistas e previdenciários no rol das liberdades individuais clássicas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "aos direitos econômicos, sociais e culturais, que impõem ao Estado obrigações eminentemente prestacionais para reduzir desigualdades materiais.",
+          "distractorAnalysis": "Errada. Direitos econômicos, sociais e culturais, voltados à igualdade material e a prestações positivas estatais, pertencem à segunda dimensão."
+        },
+        {
+          "letter": "B",
+          "text": "aos direitos de fraternidade ou solidariedade, de titularidade difusa e transindividual, como o meio ambiente ecologicamente equilibrado.",
+          "distractorAnalysis": "Errada. Direitos difusos, coletivos e de solidariedade, como o meio ambiente equilibrado e a autodeterminação dos povos, integram a terceira dimensão."
+        },
+        {
+          "letter": "C",
+          "text": "aos direitos civis e políticos, inspirados no valor liberdade e marcados pelo caráter de direitos de defesa, impondo tradicionalmente abstenção ao Estado.",
+          "distractorAnalysis": "Correta. A primeira dimensão reúne as liberdades públicas clássicas (civis e políticas), concebidas originariamente como limites ao poder estatal."
+        },
+        {
+          "letter": "D",
+          "text": "aos direitos decorrentes da manipulação genética, da bioética e da inteligência artificial, emergentes no contexto pós-industrial contemporâneo.",
+          "distractorAnalysis": "Errada. Questões de bioética e engenharia genética são associadas à quarta dimensão pela corrente de Norberto Bobbio, não à primeira."
+        },
+        {
+          "letter": "E",
+          "text": "ao direito à paz perpétua entre as nações, apontado por Paulo Bonavides como o eixo central das liberdades públicas de primeira ordem.",
+          "distractorAnalysis": "Errada. Para Paulo Bonavides, o direito à paz representa a quinta dimensão dos direitos fundamentais, deslocada da terceira."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conforme a teoria das dimensões de Karel Vasak, a primeira dimensão abrange os direitos civis e políticos, ligados à liberdade e ao dever tradicional de não intervenção do Estado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-002",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01"],
+      "questionNumber": 2,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A doutrina majoritária de direitos humanos prefere empregar a expressão \"dimensões\" em vez de \"gerações\" de direitos. A justificativa técnica central para essa preferência reside no fato de que:",
+      "objectiveExplanation": "O termo 'gerações' pode induzir à falsa ideia de que uma nova geração substitui ou extingue a anterior; já 'dimensões' expressa que os direitos se acumulam, coexistem e se fortalecem mutuamente.",
+      "deepExplanation": "Em biologia e sucessão familiar, uma geração sucede e substitui a precedente. No âmbito jurídico dos direitos humanos, os direitos de 2ª dimensão (sociais) não extinguiram os de 1ª (civis e políticos), nem os de 3ª (solidariedade) suprimiram os anteriores. Ao contrário, verifica-se um processo de expansão cumulativa e complementaridade, razão pela qual autores como Antônio Augusto Cançado Trindade e Ingo Sarlet recomendam o vocábulo 'dimensões' para evitar interpretações equivocadas de hierarquia ou substituição temporal.",
+      "legalFoundation": "Declaração e Programa de Ação de Viena de 1993 (Parte I, § 5º — indivisibilidade e interdependência) e doutrina de Antônio Augusto Cançado Trindade e Ingo Wolfgang Sarlet.",
+      "resolutionStrategy": "1. Identifique a conotação semântica de 'geração' (substituição cronológica). 2. Contraste com a natureza cumulativa dos direitos humanos. 3. Escolha a alternativa que destaca coexistência, complementaridade e vedação à ideia de substituição.",
+      "trapAnalysis": "Distratores frequentemente atribuem a troca terminológica a uma suposta revogação de tratados antigos ou à hierarquia superior dos direitos sociais sobre os individuais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o vocábulo \"gerações\" sugere equivocadamente a substituição sucessiva de direitos antigos por novos, ao passo que os direitos humanos são cumulativos e complementares.",
+          "distractorAnalysis": "Correta. Expressa exatamente a crítica doutrinária clássica: as dimensões coexistem de modo harmônico e expansivo, sem supressão das anteriores."
+        },
+        {
+          "letter": "B",
+          "text": "cada nova dimensão de direitos humanos revoga automaticamente os tratados internacionais pertencentes às dimensões historicamente precedentes.",
+          "distractorAnalysis": "Errada. Novos tratados não revogam as conquistas anteriores; ao contrário, somam-se ao sistema protetivo pelo princípio da complementaridade."
+        },
+        {
+          "letter": "C",
+          "text": "a expressão \"dimensões\" indica que apenas os direitos de terceira e quarta ordens possuem aplicabilidade imediata no ordenamento jurídico brasileiro.",
+          "distractorAnalysis": "Errada. Não há restrição de aplicabilidade imediata às dimensões mais recentes; os direitos civis e políticos também têm eficácia plena e imediata."
+        },
+        {
+          "letter": "D",
+          "text": "o termo \"gerações\" é proibido expressamente pela Declaração Universal dos Direitos Humanos de 1948 por violar a indivisibilidade normativa.",
+          "distractorAnalysis": "Errada. A DUDH de 1948 é anterior à própria formulação de Karel Vasak (1979) e não contém proibição terminológica expressa."
+        },
+        {
+          "letter": "E",
+          "text": "os direitos sociais da segunda dimensão possuem hierarquia formal superior aos direitos civis da primeira dimensão no sistema global da ONU.",
+          "distractorAnalysis": "Errada. Não existe hierarquia entre dimensões de direitos humanos; todos são igualmente essenciais e interdependentes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A doutrina adota 'dimensões' porque o termo reflete a coexistência, complementaridade e acumulação progressiva dos direitos, afastando a falsa noção de substituição cronológica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-003",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01"],
+      "questionNumber": 3,
+      "questionType": "distincao_conceitual",
+      "commandType": "association",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que associa corretamente a dimensão dos direitos fundamentais ao seu respectivo conteúdo segundo a classificação desenvolvida por Paulo Bonavides:",
+      "objectiveExplanation": "Paulo Bonavides classifica a quarta dimensão como os direitos à democracia, à informação e ao pluralismo, e reposiciona o direito à paz na quinta dimensão.",
+      "deepExplanation": "Há duas correntes principais sobre a 4ª dimensão em provas policiais. Norberto Bobbio relaciona a 4ª dimensão aos desafios da engenharia genética, manipulação do patrimônio genético e bioética. Já Paulo Bonavides, autor amplamente cobrado por FCC e IBFC, associa a 4ª dimensão à globalização política, englobando o direito à democracia, o direito à informação e o direito ao pluralismo, além de destacar o direito à paz da 3ª dimensão para elevá-lo à condição de 5ª dimensão autônoma.",
+      "legalFoundation": "Doutrina constitucionalista de Paulo Bonavides (Curso de Direito Constitucional) em contraste com Norberto Bobbio (A Era dos Direitos).",
+      "resolutionStrategy": "1. Atenção ao autor citado no enunciado: Paulo Bonavides. 2. Memorize o mnemônico de Bonavides: 4ª = Democracia, Informação e Pluralismo (DIP); 5ª = Paz. 3. Evite confundir com a bioética/engenharia genética de Bobbio.",
+      "trapAnalysis": "A armadilha clássica é atribuir a engenharia genética (Bobbio) a Paulo Bonavides, ou manter o direito à paz como parte exclusiva da 2ª ou 4ª dimensão.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quarta dimensão: direito à propriedade privada, à liberdade contratual e ao sufrágio universal.",
+          "distractorAnalysis": "Errada. Propriedade privada, liberdade contratual e sufrágio são direitos clássicos de primeira dimensão."
+        },
+        {
+          "letter": "B",
+          "text": "Segunda dimensão: direito ao meio ambiente equilibrado, à comunicação social e à autodeterminação dos povos.",
+          "distractorAnalysis": "Errada. Meio ambiente equilibrado, comunicação e autodeterminação dos povos integram a terceira dimensão (fraternidade/solidariedade)."
+        },
+        {
+          "letter": "C",
+          "text": "Quinta dimensão: direitos trabalhistas, previdência social e proteção à maternidade.",
+          "distractorAnalysis": "Errada. Direitos trabalhistas, previdenciários e de proteção à maternidade compõem a segunda dimensão (direitos sociais)."
+        },
+        {
+          "letter": "D",
+          "text": "Quarta dimensão: exclusivamente a proteção contra manipulações genéticas e clonagem humana.",
+          "distractorAnalysis": "Errada. A associação da quarta dimensão à engenharia genética e bioética é atribuída a Norberto Bobbio, não a Paulo Bonavides."
+        },
+        {
+          "letter": "E",
+          "text": "Quarta dimensão: direito à democracia, à informação e ao pluralismo; quinta dimensão: direito à paz.",
+          "distractorAnalysis": "Correta. Reflete fielmente a sistematização proposta por Paulo Bonavides, muito cobrada em concursos de segurança pública."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Para Paulo Bonavides, a quarta dimensão decorre da globalização política (democracia, informação e pluralismo) e a quinta dimensão consagra o direito à paz."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-004",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01"],
+      "questionNumber": 4,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Segundo a concepção contemporânea de direitos humanos, esses direitos não nascem todos de uma só vez, como verdades naturais imutáveis, mas são fruto de lutas sociais e modificam-se conforme as necessidades de cada época. Esse enunciado traduz a característica da:",
+      "objectiveExplanation": "A historicidade demonstra que os direitos humanos são construções histórico-culturais que evoluem, se expandem e se consolidam ao longo do tempo conforme as demandas sociais de cada época.",
+      "deepExplanation": "A característica da historicidade afasta a visão estritamente jusnaturalista clássica de que os direitos humanos seriam verdades eternas, imutáveis e dadas de uma só vez pela natureza ou por divindade. Como enfatiza Norberto Bobbio em 'A Era dos Direitos', os direitos humanos nascem quando devem ou podem nascer, em circunstâncias históricas concretas caracterizadas por lutas em defesa de novas liberdades contra velhos poderes.",
+      "legalFoundation": "Teoria geral dos direitos humanos; Norberto Bobbio (A Era dos Direitos); Declaração de Viena de 1993.",
+      "resolutionStrategy": "1. Procure palavras-chave no enunciado: 'não nascem todos de uma só vez', 'lutas sociais', 'conforme cada época'. 2. Relacione esses elementos à dimensão temporal e evolutiva (historicidade). 3. Elimine características ligadas à indisponibilidade, tempo de exercício ou vedação de retrocesso.",
+      "trapAnalysis": "Candidatos podem confundir historicidade (evolução temporal dos direitos) com imprescritibilidade (não perda pelo não exercício no tempo) ou inexauribilidade (rol aberto/expansível).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "imprescritibilidade, segundo a qual os direitos humanos se extinguem caso não sejam exercidos dentro de determinado prazo legal.",
+          "distractorAnalysis": "Errada. A imprescritibilidade afirma justamente o oposto — os direitos humanos não se perdem pelo não exercício — e não trata da origem evolutiva dos direitos."
+        },
+        {
+          "letter": "B",
+          "text": "historicidade, que evidencia o caráter evolutivo e contextual dos direitos humanos como conquistas graduais da humanidade.",
+          "distractorAnalysis": "Correta. A historicidade define os direitos humanos como produtos históricos em permanente desenvolvimento, conforme as lutas de cada época."
+        },
+        {
+          "letter": "C",
+          "text": "irrenunciabilidade, que impede o titular de dispor permanentemente do núcleo essencial de sua própria dignidade humana.",
+          "distractorAnalysis": "Errada. A irrenunciabilidade diz respeito à indisponibilidade dos direitos por seu titular, e não à sua formação histórica."
+        },
+        {
+          "letter": "D",
+          "text": "inalienabilidade, que veda a transferência patrimonial ou comercial dos direitos humanos entre sujeitos distintos.",
+          "distractorAnalysis": "Errada. A inalienabilidade impede a venda ou cessão gratuita/onerosa de direitos humanos por não possuírem conteúdo econômico-patrimonial."
+        },
+        {
+          "letter": "E",
+          "text": "indivisibilidade, que assegura a impossibilidade de se considerar um direito humano isoladamente dos demais.",
+          "distractorAnalysis": "Errada. A indivisibilidade refere-se à unidade e interconexão dos direitos humanos entre si, não à sua gênese ao longo do tempo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A historicidade expressa que os direitos humanos resultam de processos históricos e lutas sociais contínuas, transformando-se conforme as exigências de cada período."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-005",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01"],
+      "questionNumber": 5,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do debate entre universalismo e relativismo cultural nos direitos humanos, a Declaração e Programa de Ação de Viena de 1993 estabeleceu diretriz consolidada no plano internacional no sentido de que:",
+      "objectiveExplanation": "A Declaração de Viena de 1993 (§ 5º) afirma que todos os direitos humanos são universais, indivisíveis, interdependentes e inter-relacionados, devendo os Estados promovê-los independentemente de seus sistemas políticos, econômicos e culturais.",
+      "deepExplanation": "O relativismo cultural extremo sustenta que cada cultura define seus próprios valores, podendo justificar práticas como mutilação genital feminina ou discriminação de gênero. A Conferência Mundial de Direitos Humanos de Viena (1993) superou essa dicotomia estéril adotando a chamada universalidade de confluência: embora particularidades nacionais, regionais, históricas, culturais e religiosas devam ser tidas em consideração, é dever indeclinável dos Estados promover e proteger todos os direitos humanos e liberdades fundamentais, qualquer que seja seu sistema político, econômico ou cultural.",
+      "legalFoundation": "Declaração e Programa de Ação de Viena (Conferência Mundial sobre Direitos Humanos da ONU, 1993), Parte I, § 1º e § 5º.",
+      "resolutionStrategy": "1. Lembre que Viena/1993 rejeita o relativismo cultural como escudo para violações. 2. Reconheça que ela admite levar em conta particularidades históricas/culturais apenas como contexto, sem afastar o dever estatal de proteger os direitos universais.",
+      "trapAnalysis": "A banca costuma oferecer uma opção radical que nega qualquer relevância ao contexto cultural ou outra que submete os tratados internacionais aos costumes locais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "as tradições culturais e religiosas locais prevalecem sobre os tratados internacionais sempre que houver conflito normativo direto.",
+          "distractorAnalysis": "Errada. Essa tese representa o relativismo cultural absoluto, expressamente rejeitado pela Declaração de Viena de 1993."
+        },
+        {
+          "letter": "B",
+          "text": "os direitos civis e políticos têm alcance universal obrigatório, ao passo que os direitos sociais dependem do estágio cultural de cada continente.",
+          "distractorAnalysis": "Errada. Viena/1993 afirmou expressamente que todos os direitos humanos — civis, políticos, econômicos, sociais e culturais — são universais e indivisíveis."
+        },
+        {
+          "letter": "C",
+          "text": "a universalidade dos direitos humanos vincula apenas os Estados signatários da Declaração Universal de 1948 pertencentes à tradição ocidental.",
+          "distractorAnalysis": "Errada. Os direitos humanos pertencem a todo ser humano em razão da dignidade inerente, sem restrição geográfica ou ocidental."
+        },
+        {
+          "letter": "D",
+          "text": "embora se devam considerar as particularidades nacionais e culturais, é dever dos Estados promover e proteger todos os direitos humanos, independentemente de seus sistemas políticos, econômicos e culturais.",
+          "distractorAnalysis": "Correta. Traduz literalmente o núcleo do § 5º da Parte I da Declaração de Viena de 1993, consagrando a universalidade temperada pelo respeito contextual."
+        },
+        {
+          "letter": "E",
+          "text": "os Estados soberanos detêm margem discricionária para suprimir liberdades fundamentais quando respaldados por consulta popular interna.",
+          "distractorAnalysis": "Errada. A vontade majoritária ou soberania estatal não autoriza a supressão de direitos humanos universais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O § 5º da Parte I da Declaração de Viena de 1993 determina que particularidades culturais não afastam o dever de todos os Estados de promover e proteger os direitos humanos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-006",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01"],
+      "questionNumber": 6,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em audiência pública, um gestor argumentou que o Estado poderia suspender integralmente as políticas públicas de educação básica e saúde preventiva para concentrar recursos exclusivamente na garantia de segurança pública e realização de eleições, alegando que os direitos civis e políticos são mais urgentes. À luz da teoria geral dos direitos humanos, tal argumento contraria diretamente a característica da:",
+      "objectiveExplanation": "O argumento viola a indivisibilidade e a interdependência dos direitos humanos, segundo as quais não há hierarquia entre direitos civis/políticos e direitos econômicos/sociais/culturais, formando todos um bloco único de proteção à dignidade.",
+      "deepExplanation": "A característica da indivisibilidade estabelece que os direitos humanos compõem uma unidade indissociável, não podendo ser fracionados ou selecionados ao arbítrio do Estado. Complementando-a, a interdependência indica que a realização de um direito condiciona e potencializa a dos demais: por exemplo, o exercício consciente do voto (direito político) depende do acesso à educação e à informação (direitos sociais). A Declaração de Viena (1993) consolidou que a comunidade internacional deve tratar os direitos humanos de forma global, justa e equitativa, em pé de igualdade.",
+      "legalFoundation": "Declaração e Programa de Ação de Viena de 1993 (Parte I, § 5º); Proclamação de Teerã de 1968 (§ 13).",
+      "resolutionStrategy": "1. Observe a tentativa de hierarquizar e fracionar direitos (privilegiar eleições/segurança em detrimento de saúde/educação). 2. Associe à unidade e mútua dependência entre todas as categorias de direitos. 3. Aponte indivisibilidade e interdependência.",
+      "trapAnalysis": "A banca pode inserir 'inalienabilidade' ou 'imprescritibilidade' para confundir quem identifica genericamente uma violação a direitos humanos sem ligar ao conceito específico de unidade entre categorias.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "indivisibilidade e da interdependência, pois os direitos civis, políticos, sociais, econômicos e culturais formam um conjunto unitário e sem hierarquia entre si.",
+          "distractorAnalysis": "Correta. O fracionamento seletivo de categorias de direitos humanos viola frontalmente a indivisibilidade e a interdependência consagradas desde Teerã (1968) e Viena (1993)."
+        },
+        {
+          "letter": "B",
+          "text": "imprescritibilidade, já que o prazo decadencial para implementação da saúde e educação básicas ainda não teria transcorrido.",
+          "distractorAnalysis": "Errada. A imprescritibilidade impede que o titular perca um direito pelo não uso ao longo do tempo, não se referindo à hierarquização de políticas públicas."
+        },
+        {
+          "letter": "C",
+          "text": "inalienabilidade, uma vez que o gestor pretendia comercializar os serviços públicos de educação e saúde para a iniciativa privada.",
+          "distractorAnalysis": "Errada. O caso hipotético não descreve alienação ou venda de direitos, mas a escolha de privilegiar uma categoria de direitos em detrimento de outra."
+        },
+        {
+          "letter": "D",
+          "text": "relatividade absoluta, pois os direitos humanos nunca admitem ponderação orçamentária ou alocação proporcional de recursos.",
+          "distractorAnalysis": "Errada. Não existe 'relatividade absoluta'; ademais, a teoria admite ponderação razoável (nunca a supressão integral de saúde e educação básicas)."
+        },
+        {
+          "letter": "E",
+          "text": "territorialidade estrita, visto que apenas tratados regionais sobre saúde pública vinculam gestores municipais e estaduais.",
+          "distractorAnalysis": "Errada. Não se trata de limite territorial, e os direitos sociais também integram o sistema global (PIDESC) e a Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fracionar direitos humanos para priorizar direitos civis e políticos mediante supressão integral de direitos sociais afronta a indivisibilidade e a interdependência (Viena, 1993)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-007",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01"],
+      "questionNumber": 7,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma emissora de entretenimento propõe a um participante maior e capaz contrato escrito no qual ele renuncia definitivamente ao direito à integridade física e autoriza castigos físicos degradantes durante um programa televisivo, em troca de vultosa quantia financeira. À luz das características dos direitos humanos, tal cláusula contratual é:",
+      "objectiveExplanation": "A cláusula é nula por afrontar a irrenunciabilidade e a inalienabilidade dos direitos humanos, uma vez que ninguém pode abrir mão em caráter definitivo ou comercializar o núcleo essencial da própria dignidade.",
+      "deepExplanation": "Pelas características da irrenunciabilidade (ou indisponibilidade) e da inalienabilidade, os direitos humanos não têm conteúdo econômico-patrimonial negociável e não podem ser renunciados definitivamente por seu titular, nem mesmo mediante manifestação voluntária de vontade. Admite-se, na doutrina contemporânea, o não exercício temporário ou limitações pontuais e consentidas que não violem a dignidade humana (como em esportes regulamentados ou procedimentos médicos), mas nunca a submissão definitiva a tratamento degradante ou servidão mediante pagamento.",
+      "legalFoundation": "Teoria geral dos direitos humanos (irrenunciabilidade e inalienabilidade); art. 1º, III, e art. 5º, III, da CF/88; art. 5º da DUDH; art. 11 do Código Civil (analogia para direitos da personalidade).",
+      "resolutionStrategy": "1. Verifique a existência de renúncia definitiva + contraprestação financeira + ofensa à integridade/dignidade. 2. Lembre que a autonomia privada encontra limite na irrenunciabilidade e inalienabilidade. 3. Escolha a opção que afirma a nulidade da cláusula.",
+      "trapAnalysis": "Distratores sedutores invocam a autonomia da vontade ('maior e capaz'), a renunciabilidade absoluta dos direitos ou confundem irrenunciabilidade com obrigação de exercício permanente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "plenamente válida, pois a maioridade e a capacidade civil conferem ao titular poder absoluto para dispor de qualquer direito humano em contrato.",
+          "distractorAnalysis": "Errada. A autonomia da vontade não é absoluta e não legitima a disposição definitiva do núcleo essencial da dignidade humana."
+        },
+        {
+          "letter": "B",
+          "text": "válida exclusivamente porque houve contraprestação pecuniária proporcional ao risco assumido pelo participante.",
+          "distractorAnalysis": "Errada. Justamente por serem inalienáveis, os direitos humanos não podem ser vendidos ou trocados por dinheiro, ainda que elevado."
+        },
+        {
+          "letter": "C",
+          "text": "nula, pois a irrenunciabilidade e a inalienabilidade impedem a renúncia definitiva ou a comercialização do núcleo essencial da dignidade humana.",
+          "distractorAnalysis": "Correta. Direitos humanos fundamentais como a integridade física contra tratamentos degradantes são indisponíveis em caráter definitivo e insuscetíveis de negociação patrimonial."
+        },
+        {
+          "letter": "D",
+          "text": "anulável apenas se o contrato não for homologado pelo Ministério Público e registrado em cartório antes da gravação.",
+          "distractorAnalysis": "Errada. Nenhuma homologação ou registro cartorário pode validar cláusula violadora de direitos humanos irrenunciáveis."
+        },
+        {
+          "letter": "E",
+          "text": "válida apenas se o participante também abdicar, no mesmo instrumento, do direito de recorrer ao Poder Judiciário.",
+          "distractorAnalysis": "Errada. A renúncia ao acesso à Justiça agravaria ainda mais a nulidade contratual, violando garantia fundamental adicional."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "As características da irrenunciabilidade e da inalienabilidade tornam nula a cláusula que implica abdicação definitiva ou mercantilização da integridade física e da dignidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-008",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01"],
+      "questionNumber": 8,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a característica da imprescritibilidade dos direitos humanos e sua relação com os institutos processuais de prescrição e decadência, é correto afirmar que:",
+      "objectiveExplanation": "Os direitos humanos propriamente ditos são imprescritíveis, ou seja, não se extinguem pelo decurso do tempo sem exercício; contudo, pretensões patrimoniais ou reparatórias decorrentes de violações podem sujeitar-se a prazos legais, conforme a natureza do direito e o entendimento jurisprudencial.",
+      "deepExplanation": "A imprescritibilidade significa que o titular jamais perde a titularidade de um direito humano simplesmente por deixar de exercê-lo durante anos (ex.: uma pessoa que passou décadas sem exercer a liberdade religiosa ou sem votar não perde o direito de fazê-lo). Por outro lado, essa regra não deve ser confundida indiscriminadamente com prazos processuais de ações indenizatórias patrimoniais ou de punibilidade penal em geral — embora no plano internacional e no STF existam hipóteses específicas de imprescritibilidade (como racismo e ação de grupos armados na CF/88, crimes de lesa-humanidade no Estatuto de Roma e reparação civil por perseguição política durante a ditadura militar, nos termos da jurisprudência do STJ/STF).",
+      "legalFoundation": "Teoria geral dos direitos humanos; art. 5º, XLII e XLIV, da CF/88; art. 29 do Estatuto de Roma (Decreto nº 4.388/2002); Súmula 647 do STJ.",
+      "resolutionStrategy": "1. Separe o direito humano em si (não perece pelo não uso = imprescritível) dos efeitos processuais/patrimoniais. 2. Identifique e elimine afirmações absolutistas ('todo crime é imprescritível' ou 'o não uso por 10 anos extingue o direito').",
+      "trapAnalysis": "A banca explora o erro comum de dizer que a imprescritibilidade dos direitos humanos torna absolutamente todos os crimes e todas as ações judiciais no país imprescritíveis, ou que o não exercício gera extinção do direito.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o não exercício reiterado de um direito humano de natureza civil por mais de vinte anos acarreta sua extinção automática por decadência.",
+          "distractorAnalysis": "Errada. Contraria diretamente o conceito de imprescritibilidade, segundo o qual os direitos humanos são sempre exigíveis independentemente do tempo de inércia."
+        },
+        {
+          "letter": "B",
+          "text": "a imprescritibilidade dos direitos humanos impede a existência de qualquer prazo prescricional penal no ordenamento jurídico brasileiro.",
+          "distractorAnalysis": "Errada. A regra geral no Direito Penal brasileiro é a prescritibilidade; apenas hipóteses constitucionais e internacionais específicas são imprescritíveis."
+        },
+        {
+          "letter": "C",
+          "text": "apenas os direitos humanos de primeira dimensão são imprescritíveis, prescrevendo os direitos sociais em cinco anos a contar da promulgação da lei.",
+          "distractorAnalysis": "Errada. A imprescritibilidade aplica-se a todos os direitos humanos em sentido material, sem discriminação entre primeira e segunda dimensões."
+        },
+        {
+          "letter": "D",
+          "text": "a característica da imprescritibilidade confunde-se com a vedação ao retrocesso, exigindo manutenção perpétua de todas as normas infraconstitucionais.",
+          "distractorAnalysis": "Errada. Imprescritibilidade trata do não perecimento pelo não uso no tempo; vedação ao retrocesso impede o esvaziamento injustificado do patamar de proteção já conquistado."
+        },
+        {
+          "letter": "E",
+          "text": "os direitos humanos não se perdem pelo decurso do tempo ou pelo não exercício, o que não se confunde automaticamente com a inexistência de prazos legais para todas as pretensões processuais e reparatórias em geral.",
+          "distractorAnalysis": "Correta. Equilibra com precisão o núcleo conceitual da imprescritibilidade com a técnica processual que distingue a titularidade do direito de prazos legais específicos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A imprescritibilidade garante que o direito humano não desaparece pelo não uso prolongado, mas não abole de modo irrestrito todo e qualquer prazo processual previsto no ordenamento."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-009",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01", "DHUM-TRAT-01"],
+      "questionNumber": 9,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O princípio da proibição do retrocesso (também conhecido na doutrina como efeito cliquet) impõe limite à atuação do legislador ordinário e do administrador público, estabelecendo que:",
+      "objectiveExplanation": "A proibição do retrocesso veda que o poder público suprima ou reduza injustificadamente o nível de concretização já alcançado por um direito humano/fundamental, especialmente os direitos sociais, sem oferecer medidas alternativas equivalentes.",
+      "deepExplanation": "Inspirado no equipamento de alpinismo 'cliquet' — que impede a corda de deslizar para trás após cada avanço —, o princípio da vedação ao retrocesso (ou princípio do não retrocesso) vincula-se ao dever de progressividade previsto no art. 2º, § 1º, do Pacto Internacional dos Direitos Econômicos, Sociais e Culturais (PIDESC) e no art. 26 da Convenção Americana sobre Direitos Humanos (CADH). Ele não petrifica absolutamente toda norma infraconstitucional, mas proíbe o esvaziamento arbitrário ou desproporcional de conquistas sociais consolidadas sem compensação ou justificativa constitucionalmente legítima.",
+      "legalFoundation": "Art. 2º, § 1º, do PIDESC (Decreto nº 591/1992) e art. 26 da CADH (Decreto nº 678/1992); jurisprudência do STF (ex.: ARE 639.337 AgR).",
+      "resolutionStrategy": "1. Associe 'efeito cliquet' à ideia de 'não voltar atrás' após conquistar proteção. 2. Verifique se a alternativa evita o exagero absoluto (petrificação de qualquer lei) e preserva a exigência de alternativas equivalentes.",
+      "trapAnalysis": "A banca costuma trocar 'impedir retrocesso injustificado sem alternativa equivalente' por 'congelar toda a legislação ordinária de forma absoluta, vedando qualquer reforma'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o Poder Legislativo fica proibido de alterar ou revogar qualquer lei infraconstitucional, ainda que para ampliar a proteção jurídica já existente.",
+          "distractorAnalysis": "Errada. O princípio impede apenas o retrocesso injustificado, incentivando — e não proibindo — reformas que ampliem a proteção dos direitos."
+        },
+        {
+          "letter": "B",
+          "text": "é vedada a supressão ou o esvaziamento injustificado de direitos humanos já concretizados na ordem jurídica, sem adoção de medidas compensatórias ou alternativas equivalentes.",
+          "distractorAnalysis": "Correta. Define com exatidão o princípio da proibição do retrocesso (efeito cliquet), admitindo ajustes legislativos desde que preservado o núcleo de proteção ou compensado adequadamente."
+        },
+        {
+          "letter": "C",
+          "text": "o Estado brasileiro está obrigado a denunciar tratados antigos sempre que surgir tratado internacional mais moderno sobre o mesmo tema.",
+          "distractorAnalysis": "Errada. Não há obrigação de denúncia; pelo princípio da norma mais favorável, aplicam-se cumulativamente os dispositivos mais protetivos."
+        },
+        {
+          "letter": "D",
+          "text": "somente o Poder Judiciário está vinculado à proibição do retrocesso, não sendo tal princípio oponível à atuação legislativa ou orçamentária.",
+          "distractorAnalysis": "Errada. O efeito cliquet dirige-se primordialmente ao legislador e ao administrador público, impedindo retrocessos normativos e orçamentários arbitrários."
+        },
+        {
+          "letter": "E",
+          "text": "os direitos sociais podem ser reduzidos livremente sempre que houver troca de governo, em homenagem à alternância democrática.",
+          "distractorAnalysis": "Errada. A alternância de governo não autoriza o desmantelamento arbitrário de garantias fundamentais consolidadas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O efeito cliquet impede o retrocesso injustificado em direitos humanos já efetivados, exigindo, em caso de restrição, medidas alternativas ou compensatórias adequadas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-010",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01"],
+      "questionNumber": 10,
+      "questionType": "distincao_conceitual",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando as características da limitabilidade (relatividade) e da eficácia horizontal dos direitos humanos e fundamentais, assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "É incorreto afirmar que os direitos humanos incidem apenas nas relações verticais entre Estado e particular; pela eficácia horizontal (Drittwirkung), vinculam também as relações privadas entre particulares.",
+      "deepExplanation": "Em regra, os direitos humanos e fundamentais são relativos (limitáveis), pois encontram limites quando colidem com outros direitos igualmente protegidos — exigindo ponderação guiada pela proporcionalidade (a doutrina aponta pouquíssimas exceções de caráter absoluto, como a proibição da tortura e da escravidão). Além disso, superou-se a visão de que eles apenas restringem o Estado (eficácia vertical): pela eficácia horizontal, esses direitos também se aplicam diretamente às relações entre particulares (ex.: STF, RE 201.819/RJ, exigindo contraditório e ampla defesa para exclusão de sócio de associação civil).",
+      "legalFoundation": "Doutrina da eficácia horizontal (Drittwirkung) e da relatividade; STF, RE 201.819/RJ; art. 5º da CF/88 e art. 29, § 2º, da DUDH.",
+      "resolutionStrategy": "1. Atenção ao comando negativo: INCORRETA. 2. Revise: direitos relativos (regra), tortura/escravidão (vedações absolutas), eficácia vertical (Estado x indivíduo) e horizontal (particular x particular). 3. Localize a negação indevida da eficácia horizontal.",
+      "trapAnalysis": "Em questões de comando INCORRETA, o candidato apressado lê a alternativa sobre eficácia vertical e esquece de notar a expressão 'exclusivamente' que exclui as relações privadas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os direitos humanos não são, em regra, absolutos, admitindo restrições legítimas e proporcionais quando colidem com outros direitos igualmente protegidos.",
+          "distractorAnalysis": "Correta como afirmação teórica. A limitabilidade/relatividade é regra geral dos direitos humanos, solucionando colisões via ponderação e proporcionalidade."
+        },
+        {
+          "letter": "B",
+          "text": "A vedação à tortura e à escravidão é reconhecida pela doutrina e pelo direito internacional como núcleo de caráter absoluto, insuscetível de ponderação.",
+          "distractorAnalysis": "Correta como afirmação teórica. Tanto o PIDCP (art. 4º) quanto a CADH (art. 27) e a Convenção contra a Tortura vedam qualquer derrogação à proibição de tortura e escravidão."
+        },
+        {
+          "letter": "C",
+          "text": "A eficácia horizontal dos direitos humanos permite sua incidência em relações privadas assimétricas ou simétricas, como exclusão de associados ou contratos de trabalho.",
+          "distractorAnalysis": "Correta como afirmação teórica. No Brasil, o STF reconhece a eficácia horizontal direta dos direitos fundamentais nas relações entre particulares (RE 201.819/RJ)."
+        },
+        {
+          "letter": "D",
+          "text": "Por sua origem liberal, os direitos humanos possuem eficácia exclusivamente vertical, sendo juridicamente inoponíveis em litígios firmados apenas entre particulares.",
+          "distractorAnalysis": "Incorreta (gabarito). A eficácia não é exclusivamente vertical; os direitos humanos vinculam tanto o Estado quanto os particulares nas relações privadas."
+        },
+        {
+          "letter": "E",
+          "text": "No âmbito das restrições legítimas, os limites impostos aos direitos devem observar a reserva legal, a proteção ao núcleo essencial e o princípio da proporcionalidade.",
+          "distractorAnalysis": "Correta como afirmação teórica. É o limite dos limites (Schranken-Schranken), essencial para evitar esvaziamento abusivo de direitos fundamentais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A alternativa D é incorreta porque restringe os direitos humanos à eficácia vertical, ignorando a eficácia horizontal reconhecida na doutrina e na jurisprudência do STF."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-011",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01"],
+      "questionNumber": 11,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na terminologia rigorosa adotada pela doutrina constitucional e internacionalista contemporânea (como Ingo Sarlet e Flávia Piovesan), assinale a distinção correta entre \"direitos do homem\", \"direitos fundamentais\" e \"direitos humanos\":",
+      "objectiveExplanation": "Direitos do homem ligam-se ao plano filosófico/jusnaturalista (anteriores à positivação); direitos fundamentais são aqueles positivados na ordem constitucional interna; e direitos humanos são aqueles consagrados no plano jurídico internacional.",
+      "deepExplanation": "Embora na prática cotidiana e no texto constitucional as expressões por vezes se aproximem, as bancas FCC e IBFC diferenciam os três conceitos: (1) Direitos do Homem — direitos naturais, válidos para todos os tempos e lugares, de caráter filosófico/pré-normativo; (2) Direitos Fundamentais — direitos positivados e garantidos no plano interno de um Estado, especialmente em sua Constituição; (3) Direitos Humanos — direitos reconhecidos e protegidos no plano internacional por tratados, convenções e declarações.",
+      "legalFoundation": "Doutrina de Ingo Wolfgang Sarlet (A Eficácia dos Direitos Fundamentais) e Flávia Piovesan (Direitos Humanos e o Direito Constitucional Internacional); art. 4º, II, e art. 5º da CF/88.",
+      "resolutionStrategy": "1. Memorize a tríade de planos: Homem = filosófico/natural; Fundamentais = constitucional interno; Humanos = internacional. 2. Elimine as trocas entre plano interno e internacional.",
+      "trapAnalysis": "A inversão mais comum feita pelas bancas é definir 'direitos humanos' como os direitos exclusivamente constitucionais internos e 'direitos fundamentais' como os previstos apenas em tratados internacionais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Direitos do homem pertencem ao plano filosófico/jusnaturalista; direitos fundamentais são positivados no direito constitucional interno; direitos humanos são positivados no plano internacional.",
+          "distractorAnalysis": "Correta. Sintetiza exatamente a classificação tripartite clássica adotada por Ingo Sarlet e Flávia Piovesan."
+        },
+        {
+          "letter": "B",
+          "text": "Direitos humanos referem-se exclusivamente às normas internas da Constituição, enquanto direitos fundamentais abrangem apenas tratados celebrados pela ONU.",
+          "distractorAnalysis": "Errada. Inverte os conceitos: direitos fundamentais pertencem ao plano constitucional interno, e direitos humanos ao plano internacional."
+        },
+        {
+          "letter": "C",
+          "text": "Direitos do homem são aqueles reservados exclusivamente ao sexo masculino durante o século XVIII, sem aplicabilidade conceitual contemporânea.",
+          "distractorAnalysis": "Errada. Na doutrina jurídica, 'homem' é empregado no sentido genérico de ser humano, designando os direitos inerentes no plano filosófico/natural."
+        },
+        {
+          "letter": "D",
+          "text": "Direitos fundamentais não guardam relação material com a dignidade da pessoa humana, diferindo integralmente dos direitos humanos internacionais.",
+          "distractorAnalysis": "Errada. Ambos compartilham a dignidade humana como fundamento material comum; a distinção principal reside no plano de positivação (interno vs. internacional)."
+        },
+        {
+          "letter": "E",
+          "text": "As três expressões definem categorias hierarquizadas, sendo os direitos do homem normas vinculantes superiores às constituições nacionais.",
+          "distractorAnalysis": "Errada. Não há hierarquia normativa entre os três rótulos; 'direitos do homem' nem sequer designam normas jurídicas positivadas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A distinção clássica separa direitos do homem (plano filosófico/natural), direitos fundamentais (plano constitucional interno) e direitos humanos (plano internacional)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-012",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01", "DHUM-TRAT-01"],
+      "questionNumber": 12,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em caso de conflito aparente entre uma norma interna brasileira e um tratado internacional de direitos humanos ratificado pelo país — ou entre dois tratados distintos —, a hermenêutica internacional de direitos humanos determina a aplicação do princípio pro homine (ou pro persona), segundo o qual:",
+      "objectiveExplanation": "O princípio pro homine impõe que prevaleça sempre a norma mais favorável à pessoa humana, exigindo interpretação extensiva quando se trata de reconhecer direitos e interpretação restritiva ao impor limitações.",
+      "deepExplanation": "Diferentemente do critério tradicional de antinomias (especialidade, cronologia ou hierarquia rígida), o direito internacional dos direitos humanos opera pela primazia da norma mais favorável à vítima (art. 29 da CADH e art. 5º, § 2º, do PIDCP). Na sua dimensão hermenêutica, o princípio pro homine orienta o intérprete a adotar a leitura mais ampla possível para proteger direitos e a leitura mais estrita quando houver restrição ou suspensão de garantias.",
+      "legalFoundation": "Art. 29, alínea 'b', da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992) e art. 5º, § 2º, do PIDCP (Decreto nº 592/1992).",
+      "resolutionStrategy": "1. Lembre que 'pro homine/pro persona' coloca o ser humano no centro da interpretação. 2. Aplique a regra dupla: mais ampla para conceder/proteger direitos; mais restrita para limitá-los. 3. Rejeite critérios puramente formais como 'lei posterior revoga anterior' ou 'soberania estatal'.",
+      "trapAnalysis": "A banca costuma trocar a regra hermenêutica, afirmando que normas restritivas devem ser interpretadas extensivamente ou que sempre prevalece a norma mais recente ou a norma interna.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "deve prevalecer invariavelmente a norma internacional mais recente, ainda que reduza a proteção conferida por lei interna anterior.",
+          "distractorAnalysis": "Errada. O critério não é cronológico; se a lei interna anterior for mais protetiva, é ela que prevalece."
+        },
+        {
+          "letter": "B",
+          "text": "a norma interna brasileira sempre afasta o tratado internacional, em homenagem à soberania do Congresso Nacional.",
+          "distractorAnalysis": "Errada. A soberania não autoriza o afastamento da norma mais benéfica; pelo contrário, o tratado pode complementar ou prevalecer quando mais favorável."
+        },
+        {
+          "letter": "C",
+          "text": "o intérprete deve adotar interpretação restritiva ao reconhecer novos direitos e interpretação extensiva ao aplicar sanções e limitações.",
+          "distractorAnalysis": "Errada. Inverte integralmente a regra do princípio pro homine: direitos interpretam-se extensivamente; limitações, restritivamente."
+        },
+        {
+          "letter": "D",
+          "text": "em qualquer hipótese de divergência, o tratado internacional revoga formalmente a Constituição Federal de 1988.",
+          "distractorAnalysis": "Errada. Nenhum tratado revoga a Constituição Federal; se a Constituição for mais benéfica, ela prevalece; se o tratado for mais benéfico, ele amplia a proteção."
+        },
+        {
+          "letter": "E",
+          "text": "deve prevalecer a norma que ofereça maior proteção à pessoa humana, com interpretação extensiva para tutelar direitos e restritiva para impor limitações.",
+          "distractorAnalysis": "Correta. Expressa com rigor as duas vertentes do princípio pro homine (critério de prevalência da norma mais favorável e critério hermenêutico)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O princípio pro homine (art. 29 da CADH e art. 5º, § 2º, do PIDCP) impõe a aplicação da norma mais protetiva à pessoa, interpretando direitos de modo amplo e restrições de modo estrito."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-013",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01", "DHUM-TRAT-01"],
+      "questionNumber": 13,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No julgamento paradigmático do RE 466.343/SP, o Supremo Tribunal Federal redefiniu a hierarquia normativa dos tratados internacionais de direitos humanos internalizados pelo rito ordinário (sem observância do art. 5º, § 3º, da CF/88). Conforme o entendimento majoritário consolidado naquele julgado e na Súmula Vinculante nº 25, tais tratados possuem status:",
+      "objectiveExplanation": "No RE 466.343/SP, o STF firmou a tese da supralegalidade: tratados de direitos humanos não aprovados pelo rito qualificado do art. 5º, § 3º, ficam abaixo da Constituição Federal, porém acima das leis infraconstitucionais, paralisando a prisão civil do depositário infiel.",
+      "deepExplanation": "Com o voto condutor do Min. Gilmar Mendes no RE 466.343/SP (dezembro de 2008), superou-se a antiga visão de paridade hierárquica absoluta entre tratados e leis ordinárias no campo dos direitos humanos. O Tribunal adotou a tese da supralegalidade para tratados como o Pacto de San José da Costa Rica (CADH) e o PIDCP: por estarem acima das leis ordinárias e complementares, eles não revogam o texto constitucional, mas paralisam a eficácia de qualquer norma infraconstitucional incompatível (efeito paralisante). Disso resultou a Súmula Vinculante 25, tornando ilícita a prisão civil do depositário infiel.",
+      "legalFoundation": "STF, RE 466.343/SP (Plenário, 2008); Súmula Vinculante nº 25; art. 5º, § 2º e § 3º, e art. 5º, LXVII, da CF/88; art. 7º, 7, da CADH.",
+      "resolutionStrategy": "1. Separe os três patamares no STF: tratados comuns (lei ordinária), tratados de DH sem rito qualificado (supralegal) e tratados de DH com rito do art. 5º, § 3º (emenda constitucional). 2. Lembre o efeito prático imediato: prisão civil do depositário infiel ilícita (SV 25).",
+      "trapAnalysis": "A banca costuma confundir o status supralegal (tese vencedora de Gilmar Mendes) com o status constitucional originário (tese vencida de Celso de Mello no mesmo julgamento) ou com lei ordinária (regra dos tratados comuns).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "de lei ordinária federal, podendo ser revogados por legislação ordinária superveniente que amplie as hipóteses de prisão civil por dívida.",
+          "distractorAnalysis": "Errada. O status de lei ordinária aplica-se aos tratados internacionais comuns (que não versam sobre direitos humanos)."
+        },
+        {
+          "letter": "B",
+          "text": "supralegal, posicionando-se abaixo da Constituição Federal e acima da legislação infraconstitucional, com efeito paralisante sobre normas legais incompatíveis.",
+          "distractorAnalysis": "Correta. Consolida exatamente a tese majoritária do STF no RE 466.343/SP, que fundamentou a edição da Súmula Vinculante nº 25."
+        },
+        {
+          "letter": "C",
+          "text": "supraconstitucional, prevalecendo inclusive sobre as cláusulas pétreas originárias da Constituição Federal de 1988.",
+          "distractorAnalysis": "Errada. O STF rejeita a tese da supraconstitucionalidade; nenhum tratado internacional se sobrepõe à Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "de emenda constitucional plena, independentemente do quórum e do número de turnos exigidos para sua aprovação no Congresso Nacional.",
+          "distractorAnalysis": "Errada. Apenas os tratados de direitos humanos aprovados pelo rito qualificado do art. 5º, § 3º (2 turnos, 2 Casas, 3/5) equivalem às emendas constitucionais."
+        },
+        {
+          "letter": "E",
+          "text": "de lei complementar estadual, dependendo de ratificação posterior por cada Assembleia Legislativa para vincular as polícias militares.",
+          "distractorAnalysis": "Errada. A internalização de tratados é competência federal (Presidente e Congresso Nacional) e sua eficácia alcança todas as esferas federativas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "No RE 466.343/SP, o STF estabeleceu o status supralegal dos tratados de direitos humanos aprovados pelo rito ordinário, acima das leis e abaixo da Constituição."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-014",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 14,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 5º, § 3º, da Constituição Federal de 1988 (incluído pela Emenda Constitucional nº 45/2004), os tratados e convenções internacionais sobre direitos humanos serão equivalentes às emendas constitucionais quando forem aprovados:",
+      "objectiveExplanation": "O art. 5º, § 3º, da CF/88 exige aprovação em cada Casa do Congresso Nacional (Câmara dos Deputados e Senado Federal), em dois turnos, por três quintos dos votos dos respectivos membros.",
+      "deepExplanation": "A EC nº 45/2004 introduziu um rito solene para conferir equivalência de emenda constitucional aos tratados internacionais sobre direitos humanos. Cumprido esse quórum (2 Casas, 2 turnos, 3/5), o tratado integra o bloco de constitucionalidade formal e serve de parâmetro para o controle concentrado de constitucionalidade. Até hoje, foram incorporados com esse status: a Convenção Internacional sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo (Decreto nº 6.949/2009), o Tratado de Marraqueche (Decreto nº 9.522/2018) e a Convenção Interamericana contra o Racismo (Decreto nº 10.932/2022).",
+      "legalFoundation": "Art. 5º, § 3º, da Constituição Federal de 1988 (redação da EC nº 45/2004).",
+      "resolutionStrategy": "1. Memorize a fórmula numérica exata do art. 5º, § 3º: 2 Casas x 2 turnos x 3/5 dos votos. 2. Confira se a alternativa não trocou 3/5 por 2/3 ou maioria absoluta, nem exigiu sanção presidencial.",
+      "trapAnalysis": "Armadilha recorrente: trocar o quórum de 3/5 por 2/3 (quórum de impeachment/recebimento de denúncia contra Presidente) ou exigir sessão conjunta do Congresso Nacional em turno único.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "em sessão conjunta do Congresso Nacional, em turno único, por maioria absoluta dos votos dos presentes.",
+          "distractorAnalysis": "Errada. O rito exige votação separada em cada Casa do Congresso Nacional, em dois turnos, e não sessão conjunta em turno único."
+        },
+        {
+          "letter": "B",
+          "text": "em cada Casa do Congresso Nacional, em dois turnos, por dois terços dos votos dos respectivos membros, sujeitos a posterior referendo popular.",
+          "distractorAnalysis": "Errada. O quórum exigido é de três quintos (e não dois terços), não havendo exigência constitucional de referendo popular."
+        },
+        {
+          "letter": "C",
+          "text": "pelo Senado Federal, em dois turnos, por três quintos dos votos, com posterior sanção expressa do Presidente da República.",
+          "distractorAnalysis": "Errada. Não basta aprovação apenas no Senado; exige-se votação tanto na Câmara quanto no Senado, e decretos legislativos de tratados não passam por sanção presidencial."
+        },
+        {
+          "letter": "D",
+          "text": "em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão a literalidade do art. 5º, § 3º, da Constituição Federal de 1988."
+        },
+        {
+          "letter": "E",
+          "text": "em cada Casa do Congresso Nacional, em turno único, por maioria simples, desde que referendados pelo Supremo Tribunal Federal.",
+          "distractorAnalysis": "Errada. Exige-se rito qualificado de emenda (dois turnos e três quintos), sem necessidade de referendo prévio do STF."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 5º, § 3º, da CF/88 determina aprovação em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-015",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 15,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Dispõe o art. 5º, § 4º, da Constituição Federal de 1988, também acrescido pela EC nº 45/2004, que \"o Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão\". Sobre o Tribunal Penal Internacional (TPI), instituído pelo Estatuto de Roma (Decreto nº 4.388/2002), é correto afirmar que:",
+      "objectiveExplanation": "O Tribunal Penal Internacional (TPI) possui competência complementar (subsidiária) às jurisdições penais nacionais e julga indivíduos — não Estados — por genocídio, crimes contra a humanidade, crimes de guerra e crime de agressão.",
+      "deepExplanation": "Diferentemente da Corte Internacional de Justiça (CIJ) e da Corte Interamericana de Direitos Humanos (Corte IDH), que julgam Estados, o TPI julga indivíduos (pessoas naturais) maiores de 18 anos ao tempo do fato. Sua jurisdição é complementar às cortes nacionais (art. 17 do Estatuto de Roma): só atua quando o Estado se mostra incapaz ou não demonstra vontade genuína de investigar e julgar os crimes mais graves (genocídio, crimes contra a humanidade, crimes de guerra e crime de agressão). Não se confunde com tribunal ad hoc e os crimes sob sua competência são imprescritíveis (art. 29).",
+      "legalFoundation": "Art. 5º, § 4º, da CF/88; Estatuto de Roma do Tribunal Penal Internacional (Decreto nº 4.388/2002), arts. 1º, 5º, 17, 25 e 29.",
+      "resolutionStrategy": "1. Separe TPI (julga indivíduos, sede em Haia, complementar) de Corte IDH (julga Estados, sede em San José, subsidiária). 2. Lembre os quatro crimes de competência do TPI: genocídio, contra a humanidade, de guerra e de agressão. 3. Rejeite alternativas que digam que o TPI substitui automaticamente o Judiciário nacional.",
+      "trapAnalysis": "A banca costuma trocar 'indivíduos' por 'Estados soberanos' ou afirmar que a jurisdição do TPI é primária e substitui os tribunais brasileiros desde a ocorrência do crime.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "sua jurisdição é primária e exclusiva, afastando automaticamente a competência do Poder Judiciário brasileiro para julgar crimes contra a humanidade.",
+          "distractorAnalysis": "Errada. Pelo princípio da complementaridade (art. 17 do Estatuto de Roma), a primazia é da jurisdição penal nacional; o TPI só atua subsidiariamente."
+        },
+        {
+          "letter": "B",
+          "text": "o TPI julga exclusivamente Estados soberanos, não podendo responsabilizar penalmente indivíduos ou autoridades governamentais.",
+          "distractorAnalysis": "Errada. O TPI julga especificamente pessoas naturais (indivíduos), independentemente de cargo ou função oficial (art. 27)."
+        },
+        {
+          "letter": "C",
+          "text": "trata-se de tribunal permanente e complementar às jurisdições penais nacionais, competente para julgar indivíduos por genocídio, crimes contra a humanidade, crimes de guerra e crime de agressão.",
+          "distractorAnalysis": "Correta. Descreve com precisão a natureza permanente, o princípio da complementaridade, a responsabilidade penal individual e o rol do art. 5º do Estatuto de Roma."
+        },
+        {
+          "letter": "D",
+          "text": "sua competência abrange qualquer infração penal comum, inclusive furtos e contravenções penais praticadas por estrangeiros no Brasil.",
+          "distractorAnalysis": "Errada. O TPI tem competência estrita para os crimes mais graves que afetam a comunidade internacional em seu conjunto."
+        },
+        {
+          "letter": "E",
+          "text": "os crimes submetidos ao TPI prescrevem em vinte anos, conforme regra geral do Código Penal brasileiro aplicada por analogia.",
+          "distractorAnalysis": "Errada. O art. 29 do Estatuto de Roma estabelece expressamente que os crimes da competência do Tribunal são imprescritíveis."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O TPI (art. 5º, § 4º, da CF/88 e Estatuto de Roma) é corte permanente de jurisdição complementar que julga indivíduos pelos quatro crimes mais graves do direito internacional."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-016",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TEO-01", "DHUM-TRAT-01"],
+      "questionNumber": 16,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 160,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Consagrada pela Corte Interamericana de Direitos Humanos no caso Almonacid Arellano e outros vs. Chile (2006), a doutrina do controle de convencionalidade impõe aos juízes e autoridades públicas internas o dever de compatibilizar a legislação nacional com os tratados internacionais de direitos humanos. Sobre esse instituto no sistema jurídico brasileiro, é correto afirmar que:",
+      "objectiveExplanation": "O controle de convencionalidade difuso pode ser exercido por qualquer juiz ou tribunal brasileiro, que deve afastar a aplicação de lei interna incompatível com tratados de direitos humanos ratificados pelo Brasil (como a CADH).",
+      "deepExplanation": "Há duas matrizes do controle de convencionalidade: (1) a matriz internacional (ou definitiva), exercida pela própria Corte IDH; e (2) a matriz nacional (ou interna), que pode ser difusa — realizada por qualquer juiz ou tribunal no caso concreto, tomando por parâmetro tratados com status supralegal ou constitucional — ou concentrada, exercida pelo STF via ADI/ADC/ADPF tendo por parâmetro tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º, da CF/88 (pois integram o bloco de constitucionalidade). Tratados supralegais não servem de parâmetro de controle concentrado de constitucionalidade, mas fundamentam o controle de convencionalidade difuso.",
+      "legalFoundation": "Corte IDH, Caso Almonacid Arellano vs. Chile (2006); art. 2º da CADH (Decreto nº 678/1992); art. 5º, § 2º e § 3º, da CF/88.",
+      "resolutionStrategy": "1. Separe controle concentrado (exige tratado com status de EC — art. 5º, § 3º) de controle difuso (cabe a qualquer juiz, mesmo com tratado supralegal). 2. Elimine alternativas que restrinjam o controle apenas à Corte IDH ou apenas ao STF.",
+      "trapAnalysis": "Questão difícil típica da FCC: confundir o parâmetro do controle concentrado (apenas tratados equivalentes a EC) com o do controle difuso (todos os tratados de DH ratificados, inclusive supralegais).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "no âmbito interno brasileiro, o controle de convencionalidade difuso pode ser realizado por qualquer juiz ou tribunal, utilizando como parâmetro tratados de direitos humanos ratificados pelo Brasil, ainda que de status supralegal.",
+          "distractorAnalysis": "Correta. No controle difuso de convencionalidade, qualquer magistrado pode deixar de aplicar norma infraconstitucional incompatível com tratados supralegais (como a CADH) ou constitucionais."
+        },
+        {
+          "letter": "B",
+          "text": "o controle de convencionalidade é monopólio exclusivo da Corte Interamericana de Direitos Humanos, sendo vedado aos juízes brasileiros verificar a compatibilidade de leis com a CADH.",
+          "distractorAnalysis": "Errada. A Corte IDH impõe expressamente aos juízes internos o dever de exercer ex officio o controle de convencionalidade em matriz nacional."
+        },
+        {
+          "letter": "C",
+          "text": "a Convenção Americana sobre Direitos Humanos, por possuir status supralegal, serve de parâmetro direto para ação direta de inconstitucionalidade no STF.",
+          "distractorAnalysis": "Errada. No controle concentrado perante o STF, apenas tratados aprovados pelo rito do art. 5º, § 3º, da CF/88 (status de emenda) integram o parâmetro direto."
+        },
+        {
+          "letter": "D",
+          "text": "o controle de convencionalidade só pode ser exercido mediante provocação expressa da parte interessada, sendo proibido seu reconhecimento de ofício pelo magistrado.",
+          "distractorAnalysis": "Errada. No caso Trabajadores Cesados del Congreso vs. Peru, a Corte IDH firmou que o controle de convencionalidade interno deve ser exercido ex officio."
+        },
+        {
+          "letter": "E",
+          "text": "a declaração de inconvencionalidade no controle difuso brasileiro permite ao juiz singular anular formalmente tratados internacionais ratificados pelo Congresso Nacional.",
+          "distractorAnalysis": "Errada. O controle de convencionalidade verifica a compatibilidade da norma interna frente ao tratado, e não o inverso."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Conforme a jurisprudência interamericana e a doutrina nacional, qualquer juiz ou tribunal pode exercer controle difuso de convencionalidade tendo por parâmetro tratados de direitos humanos supralegais ou constitucionais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-017",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 17,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Declaração Universal dos Direitos Humanos (DUDH), proclamada em 10 de dezembro de 1948, constitui marco inaugural do sistema global de proteção dos direitos humanos sob a égide da ONU. Quanto à sua natureza jurídica formal, é correto afirmar que a DUDH:",
+      "objectiveExplanation": "Formalmente, a DUDH é uma Resolução da Assembleia Geral da ONU (Resolução 217-A III), e não um tratado sujeito a assinatura e ratificação; porém, alcançou força jurídica vinculante por consolidar o costume internacional e os princípios gerais do direito.",
+      "deepExplanation": "Em 1948, optou-se pela forma de declaração (Resolução nº 217-A, III) para facilitar a aprovação ampla logo após a Segunda Guerra Mundial (48 votos favoráveis, nenhum contrário e 8 abstenções). Por isso, formalmente, a DUDH não é um tratado internacional e não passou pelo processo de ratificação pelo Congresso Nacional brasileiro. Contudo, a doutrina majoritária (como Flávia Piovesan e André de Carvalho Ramos) reconhece sua obrigatoriedade jurídica contemporânea enquanto interpretação autêntica da Carta da ONU, norma de costume internacional e expressão de princípios gerais de direito (havendo inclusive núcleo de jus cogens, como a vedação à tortura e à escravidão).",
+      "legalFoundation": "Resolução nº 217-A (III) da Assembleia Geral da ONU, de 10 de dezembro de 1948; art. 38, § 1º, 'b' e 'c', do Estatuto da Corte Internacional de Justiça.",
+      "resolutionStrategy": "1. Cuidado com a pegadinha clássica: 'DUDH é um tratado ratificado pelo Brasil'? NÃO! 2. Identifique sua forma correta: Resolução da Assembleia Geral da ONU. 3. Combine com seu valor vinculante material (costume internacional/princípios gerais).",
+      "trapAnalysis": "A banca explora o erro frequente de afirmar que a DUDH foi promulgada por decreto presidencial brasileiro como tratado internacional ou que, por ser resolução, é totalmente desprovida de valor jurídico atual.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "é um tratado internacional multilateral vinculante desde 1948, incorporado ao direito brasileiro pelo rito do art. 5º, § 3º, da Constituição Federal.",
+          "distractorAnalysis": "Errada. A DUDH não é tratado internacional e antecede em quase 60 anos o rito do art. 5º, § 3º (EC 45/2004)."
+        },
+        {
+          "letter": "B",
+          "text": "foi aprovada pelo Conselho de Segurança da ONU com voto favorável unânime de todos os Estados do planeta, incluindo o bloco soviético.",
+          "distractorAnalysis": "Errada. Foi aprovada pela Assembleia Geral da ONU (não pelo Conselho de Segurança), com 48 votos a favor e 8 abstenções (entre elas, a União Soviética e aliados)."
+        },
+        {
+          "letter": "C",
+          "text": "constitui mera recomendação política sem qualquer relevância jurídica, não integrando o costume internacional contemporâneo.",
+          "distractorAnalysis": "Errada. Embora formalmente seja resolução, a doutrina e a prática internacional reconhecem sua força normativa como costume internacional e interpretação da Carta da ONU."
+        },
+        {
+          "letter": "D",
+          "text": "integra o sistema regional interamericano de proteção, tendo sido adotada em Bogotá junto com a Carta da OEA.",
+          "distractorAnalysis": "Errada. Em Bogotá (abril de 1948) adotou-se a Declaração Americana dos Direitos e Deveres do Homem; a DUDH foi adotada em Paris pela ONU em dezembro de 1948."
+        },
+        {
+          "letter": "E",
+          "text": "não é formalmente um tratado, mas uma resolução da Assembleia Geral da ONU que adquiriu força jurídica vinculante por refletir o costume internacional e princípios gerais de direito.",
+          "distractorAnalysis": "Correta. Equilibra perfeitamente a forma jurídica originária (Resolução 217-A III) com a eficácia normativa material reconhecida no direito internacional."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Formalmente uma resolução da Assembleia Geral da ONU (217-A III), a DUDH não depende de ratificação e hoje integra o costume internacional e os princípios gerais de direito."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-018",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 18,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos dos artigos 1º e 2º da Declaração Universal dos Direitos Humanos (1948), todos os seres humanos nascem livres e iguais em dignidade e direitos, dotados de razão e consciência, devendo agir em relação uns aos outros com espírito de fraternidade. Quanto à proibição de discriminação prevista no artigo 2º, é correto afirmar que:",
+      "objectiveExplanation": "O art. 2º da DUDH assegura que a fruição dos direitos não sofre distinção fundada em condição individual nem na condição política, jurídica ou internacional do país ou território a que pertença a pessoa.",
+      "deepExplanation": "O art. 2º da DUDH possui duas partes fundamentais muito cobradas pela FCC e IBFC: a primeira veda qualquer distinção de raça, cor, sexo, língua, religião, opinião política ou de outra natureza, origem nacional ou social, riqueza, nascimento ou qualquer outra condição; a segunda estende essa proibição também à condição política, jurídica ou internacional do país ou território a que pertença a pessoa — quer se trate de país independente, sob tutela, sem governo próprio ou sujeito a qualquer outra limitação de soberania.",
+      "legalFoundation": "Arts. 1º e 2º da Declaração Universal dos Direitos Humanos (Resolução 217-A III da Assembleia Geral da ONU, 1948).",
+      "resolutionStrategy": "1. Leia com atenção o alcance do art. 2º da DUDH. 2. Lembre que a proteção alcança pessoas de territórios independentes, sob tutela ou sem governo próprio — o que afasta a exigência de soberania plena do país de origem.",
+      "trapAnalysis": "A banca costuma restringir a proteção do art. 2º a cidadãos de Estados independentes ou criar exceções baseadas em nascimento e riqueza.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a vedação à discriminação aplica-se apenas a nacionais de países independentes e dotados de plena soberania reconhecida pela ONU.",
+          "distractorAnalysis": "Errada. O art. 2º, item 2, proíbe expressamente distinção fundada na condição do território, mesmo que sob tutela ou sem governo próprio."
+        },
+        {
+          "letter": "B",
+          "text": "não será feita nenhuma distinção fundada na condição política, jurídica ou internacional do país ou território a que pertença a pessoa, seja ele independente, sob tutela ou sem governo próprio.",
+          "distractorAnalysis": "Correta. Corresponde fielmente à segunda parte do art. 2º da DUDH, refletindo o contexto pós-colonial de 1948."
+        },
+        {
+          "letter": "C",
+          "text": "o art. 2º admite tratamento diferenciado com base na posição econômica ou riqueza da pessoa para acesso às garantias judiciais básicas.",
+          "distractorAnalysis": "Errada. A riqueza e o nascimento constam expressamente no rol exemplificativo de critérios discriminatórios proibidos."
+        },
+        {
+          "letter": "D",
+          "text": "a proibição de discriminação restringe-se aos critérios de raça, cor e sexo, sendo taxativo o rol estabelecido na Declaração.",
+          "distractorAnalysis": "Errada. O rol é exemplificativo ('ou qualquer outra condição') e menciona ainda língua, religião, opinião política, origem, riqueza e nascimento."
+        },
+        {
+          "letter": "E",
+          "text": "a Declaração condiciona o gozo de direitos iguais à aquisição prévia de capacidade civil plena segundo a legislação de domicílio.",
+          "distractorAnalysis": "Errada. Segundo o art. 1º, todos os seres humanos nascem livres e iguais em dignidade e direitos, independentemente de capacidade civil."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 2º da DUDH proíbe expressamente qualquer distinção baseada na condição política, jurídica ou internacional do país ou território da pessoa."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-019",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 19,
+      "questionType": "literalidade_normativa",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca dos direitos e garantias penais e de integridade pessoal previstos nos artigos 3º a 11 da Declaração Universal dos Direitos Humanos (1948), assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "É incorreto dizer que a DUDH admite exceções à proibição de tortura ou de escravidão; os arts. 4º e 5º proíbem tais práticas de forma absoluta ('Ninguém será...'), sem ressalvas.",
+      "deepExplanation": "Os arts. 3º a 11 da DUDH formam o núcleo duro dos direitos individuais e garantias penais clássicas: vida, liberdade e segurança pessoal (art. 3º); vedação absoluta à escravidão, à servidão e ao tráfico de escravos sob todas as suas formas (art. 4º); vedação absoluta à tortura e a tratamentos ou castigos cruéis, desumanos ou degradantes (art. 5º); reconhecimento como pessoa perante a lei (art. 6º); igualdade perante a lei (art. 7º); remédio efetivo (art. 8º); proibição de prisão, detenção ou exílio arbitrários (art. 9º); julgamento justo por tribunal independente e imparcial (art. 10); presunção de inocência e legalidade/irretroatividade penal mais grave (art. 11).",
+      "legalFoundation": "Arts. 3º, 4º, 5º, 9º e 11 da Declaração Universal dos Direitos Humanos (1948).",
+      "resolutionStrategy": "1. Foque no comando INCORRETA. 2. Identifique qualquer ressalva indevida em proibições absolutas (tortura, escravidão, servidão). 3. Confirme que os demais itens refletem fielmente os arts. 3º, 9º e 11.",
+      "trapAnalysis": "Bancas policiais inserem exceções aparentemente 'úteis' (como segurança nacional, combate ao terrorismo ou flagrante crime hediondo) para testar se o candidato reconhece o caráter absoluto dos arts. 4º e 5º.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Todo ser humano tem direito à vida, à liberdade e à segurança pessoal.",
+          "distractorAnalysis": "Correta conforme o texto. Reproduz literalmente o art. 3º da DUDH."
+        },
+        {
+          "letter": "B",
+          "text": "Ninguém será arbitrariamente preso, detido ou exilado.",
+          "distractorAnalysis": "Correta conforme o texto. Reproduz literalmente o art. 9º da DUDH."
+        },
+        {
+          "letter": "C",
+          "text": "Não será imposta pena mais forte do que aquela que, no momento da prática, era aplicável ao ato delituoso.",
+          "distractorAnalysis": "Correta conforme o texto. Corresponde ao art. 11, item 2, parte final, da DUDH (princípio da irretroatividade da lei penal mais gravosa)."
+        },
+        {
+          "letter": "D",
+          "text": "Ninguém será submetido à tortura ou a castigo cruel, desumano ou degradante, salvo nos casos excepcionais previstos em lei interna para preservação da segurança nacional.",
+          "distractorAnalysis": "Incorreta (gabarito). O art. 5º da DUDH proíbe de modo absoluto a tortura e penas/tratamentos cruéis, desumanos ou degradantes, sem qualquer exceção legal."
+        },
+        {
+          "letter": "E",
+          "text": "Ninguém será mantido em escravidão ou servidão; a escravidão e o tráfico de escravos serão proibidos em todas as suas formas.",
+          "distractorAnalysis": "Correta conforme o texto. Reproduz literalmente o art. 4º da DUDH."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 5º da DUDH veda a tortura e os tratamentos cruéis, desumanos ou degradantes em caráter absoluto, sem ressalva para segurança nacional."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-020",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 20,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com o art. 11, item 1, e o art. 11, item 2, da Declaração Universal dos Direitos Humanos (1948), todo ser humano acusado de um ato delituoso tem o direito de ser presumido inocente até que sua culpabilidade tenha sido provada de acordo com a lei, em julgamento público no qual lhe tenham sido asseguradas todas as garantias necessárias à sua defesa. No que concerne ao princípio da legalidade penal previsto no item 2 do mesmo artigo:",
+      "objectiveExplanation": "O art. 11, item 2, da DUDH estabelece que ninguém será culpado por ação ou omissão que, ao tempo da prática, não constituía delito perante o direito nacional OU internacional.",
+      "deepExplanation": "Um detalhe refinado e frequentemente cobrado pela FCC é que o art. 11, item 2, da DUDH adota dupla referência normativa para o tipo penal: a conduta deve constituir delito perante o direito nacional OU perante o direito internacional no momento em que foi cometida. Essa redação foi influenciada diretamente pela experiência recente do Tribunal de Nuremberg (1945-1946), evitando que criminosos de guerra alegassem ausência de tipificação em seu direito interno nazista para escapar da responsabilização penal.",
+      "legalFoundation": "Art. 11, itens 1 e 2, da Declaração Universal dos Direitos Humanos (1948).",
+      "resolutionStrategy": "1. Lembre da herança histórica de Nuremberg (1945) sobre a DUDH (1948). 2. Procure a alternativa que contempla 'direito nacional ou internacional' e rejeite aquelas que exigem apenas lei interna ou admitem analogia incriminadora.",
+      "trapAnalysis": "O candidato que lê rápido e pensa apenas no art. 5º, XXXIX, da CF/88 tende a marcar a alternativa que cita apenas o 'direito nacional', deixando passar a menção ao 'direito internacional' própria da DUDH.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "admite-se a condenação por fatos atípicos no momento da prática, desde que considerados moralmente reprováveis por decisão judicial motivada.",
+          "distractorAnalysis": "Errada. A reprovação moral não substitui o tipo legal; o art. 11, 2, exige que a conduta constitua delito no momento de sua realização."
+        },
+        {
+          "letter": "B",
+          "text": "a verificação da tipicidade penal leva em consideração exclusivamente o direito nacional vigente, sendo vedada qualquer referência ao direito internacional.",
+          "distractorAnalysis": "Errada. O art. 11, 2, prevê expressamente tanto o direito nacional quanto o direito internacional como parâmetros de tipicidade."
+        },
+        {
+          "letter": "C",
+          "text": "ninguém será culpado por ação ou omissão que, no momento da prática, não constituía delito perante o direito nacional ou internacional.",
+          "distractorAnalysis": "Correta. Reproduz com fidelidade o art. 11, item 2, da DUDH, refletindo também a tradição dos julgamentos de crimes internacionais pós-Segunda Guerra."
+        },
+        {
+          "letter": "D",
+          "text": "o julgamento penal deve ocorrer obrigatoriamente em segredo absoluto de justiça para tutelar o interesse público e a segurança do Estado.",
+          "distractorAnalysis": "Errada. O art. 11, item 1, consagra expressamente o direito ao julgamento público como regra de garantia ao acusado."
+        },
+        {
+          "letter": "E",
+          "text": "a presunção de inocência encerra-se automaticamente com a lavratura do auto de prisão em flagrante pela autoridade policial.",
+          "distractorAnalysis": "Errada. A presunção de inocência perdura até que a culpabilidade seja provada de acordo com a lei, em julgamento público com todas as garantias de defesa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 11, item 2, da DUDH proíbe a culpabilização por ato que não constituísse delito perante o direito nacional ou internacional ao tempo da prática."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-021",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 21,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A respeito da liberdade de locomoção e da proteção à vida privada consagradas nos artigos 12 e 13 da Declaração Universal dos Direitos Humanos (1948), é correto afirmar que:",
+      "objectiveExplanation": "O art. 13 assegura a liberdade de locomoção e residência dentro das fronteiras de cada Estado, bem como o direito de deixar qualquer país — inclusive o próprio — e a este regressar; o art. 12 protege contra interferências na vida privada, família, lar e correspondência, e ataques à honra e reputação.",
+      "deepExplanation": "Os arts. 12 e 13 da DUDH protegem duas liberdades civis essenciais que dialogam diretamente com a rotina policial. O art. 12 assegura proteção da lei contra interferências arbitrárias na vida privada, família, lar ou correspondência e contra ataques à honra e reputação. O art. 13 garante, no item 1, liberdade de locomoção e residência dentro das fronteiras de cada Estado; e, no item 2, o direito de deixar qualquer país, inclusive o próprio, e a este regressar (não existindo, contudo, direito absoluto de entrar em país estrangeiro que não o seu).",
+      "legalFoundation": "Arts. 12 e 13 da Declaração Universal dos Direitos Humanos (1948).",
+      "resolutionStrategy": "1. Separe o direito de sair/regressar ao próprio país (previsto no art. 13) de um suposto direito irrestrito de ingressar em qualquer país estrangeiro (não previsto). 2. Confirme a proteção da lei contra ataques à honra/reputação no art. 12.",
+      "trapAnalysis": "Armadilha clássica: dizer que o art. 13 garante o direito absoluto de entrar e fixar residência em qualquer país estrangeiro sem controle migratório.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "todo ser humano tem o direito de deixar qualquer país, inclusive o próprio, e a este regressar, além de gozar da proteção da lei contra interferências em sua vida privada, família, lar ou correspondência.",
+          "distractorAnalysis": "Correta. Combina com precisão o conteúdo normativo dos arts. 12 e 13, item 2, da Declaração Universal dos Direitos Humanos."
+        },
+        {
+          "letter": "B",
+          "text": "todo ser humano tem direito absoluto de ingressar e fixar domicílio em qualquer país estrangeiro, sendo vedado aos Estados exigir visto ou controle de fronteira.",
+          "distractorAnalysis": "Errada. A DUDH garante o direito de sair de qualquer país e regressar ao próprio país, não um direito incondicional de entrada em território estrangeiro."
+        },
+        {
+          "letter": "C",
+          "text": "o direito de regressar ao próprio país depende de autorização discricionária do chefe de governo local quando o cidadão residir no exterior por mais de dez anos.",
+          "distractorAnalysis": "Errada. O art. 13, item 2, assegura o direito de regressar ao próprio país sem submetê-lo à discricionariedade do governo."
+        },
+        {
+          "letter": "D",
+          "text": "a proteção contra interferências arbitrárias no lar e na correspondência não abrange a honra nem a reputação, matérias estranhas à DUDH.",
+          "distractorAnalysis": "Errada. O art. 12 menciona expressamente a vedação a ataques à honra e à reputação."
+        },
+        {
+          "letter": "E",
+          "text": "a liberdade de locomoção e residência dentro das fronteiras de um Estado restringe-se exclusivamente aos cidadãos natos, excluindo residentes legais.",
+          "distractorAnalysis": "Errada. O art. 13, item 1, assegura o direito a 'todo ser humano', alcançando quem se encontra legalmente no território."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Os arts. 12 e 13 da DUDH asseguram proteção contra ingerências na vida privada/lar/correspondência e o direito de deixar qualquer país, inclusive o próprio, e a este regressar."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-022",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 22,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em conformidade com o art. 14 da Declaração Universal dos Direitos Humanos (1948), todo ser humano, vítima de perseguição, tem o direito de procurar e de gozar asilo em outros países. Todavia, esse direito NÃO poderá ser invocado em caso de perseguição legitimamente motivada por:",
+      "objectiveExplanation": "O art. 14, item 2, da DUDH exclui expressamente o direito de asilo nos casos de perseguição legitimamente motivada por crimes de direito comum ou por atos contrários aos objetivos e princípios das Nações Unidas.",
+      "deepExplanation": "O direito de asilo previsto na DUDH protege vítimas de perseguição política, ideológica, religiosa ou análoga, não se prestando a acobertar a impunidade de criminosos comuns nem de autores de graves violações aos princípios da ONU (como crimes de guerra ou genocídio). Vale notar ainda a distinção doutrinária com o refúgio (Convenção de 1951): o asilo é tradicionalmente discricionário e mais ligado à perseguição política individual; o refúgio tem base convencional e critérios objetivos de fundado temor de perseguição ou grave violação generalizada de direitos humanos.",
+      "legalFoundation": "Art. 14, itens 1 e 2, da Declaração Universal dos Direitos Humanos (1948).",
+      "resolutionStrategy": "1. Memorize as duas exceções expressas do art. 14, 2, da DUDH: (a) crimes de direito comum; (b) atos contrários aos objetivos e princípios das Nações Unidas. 2. Descarte opções que neguem asilo a perseguidos políticos ou religiosos.",
+      "trapAnalysis": "A banca costuma trocar 'crimes de direito comum' por 'crimes políticos' ou acrescentar exceções inexistentes como 'dívidas civis' ou 'perseguição religiosa'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "crimes exclusivamente políticos ou delitos de opinião praticados contra regimes autoritários.",
+          "distractorAnalysis": "Errada. A perseguição por crimes políticos ou opinião é justamente o núcleo clássico que legitima o pedido de asilo."
+        },
+        {
+          "letter": "B",
+          "text": "perseguição religiosa, étnica ou por pertencimento a grupo social minoritário.",
+          "distractorAnalysis": "Errada. Essas causas motivam proteção humanitária (asilo/refúgio), e não exclusão do direito."
+        },
+        {
+          "letter": "C",
+          "text": "divergência partidária pacífica e participação em associação civil legalmente constituída.",
+          "distractorAnalysis": "Errada. O exercício pacífico de direitos políticos e associativos não exclui o direito de buscar asilo em caso de perseguição."
+        },
+        {
+          "letter": "D",
+          "text": "descumprimento de obrigações fiscais civis decorrentes de crises econômicas regionais.",
+          "distractorAnalysis": "Errada. O art. 14, item 2, não lista dívidas civis ou fiscais como causas de exclusão do direito de asilo."
+        },
+        {
+          "letter": "E",
+          "text": "crimes de direito comum ou por atos contrários aos objetivos e princípios das Nações Unidas.",
+          "distractorAnalysis": "Correta. Reproduz literalmente as duas hipóteses restritivas previstas no art. 14, item 2, da DUDH."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme o art. 14, item 2, da DUDH, o direito de asilo não pode ser invocado em perseguição motivada por crimes de direito comum ou por atos contrários aos objetivos e princípios da ONU."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-023",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 23,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Segundo os artigos 18 e 20 da Declaração Universal dos Direitos Humanos (1948), que tratam respectivamente das liberdades de pensamento, consciência e religião e de reunião e associação pacífica, é correto afirmar que:",
+      "objectiveExplanation": "O art. 18 inclui expressamente a liberdade de mudar de religião ou crença e de manifestá-la em público ou em privado; o art. 20 garante a liberdade de reunião e associação pacífica e afirma que ninguém pode ser obrigado a fazer parte de uma associação.",
+      "deepExplanation": "A redação do art. 18 da DUDH é mais explícita do que alguns textos nacionais quanto à conversão religiosa: ela inclui expressamente a liberdade de mudar de religião ou crença e de manifestá-la pelo ensino, pela prática, pelo culto e pela observância, isolada ou coletivamente, em público ou em privado. Já o art. 20 consagra tanto a face positiva da associação (direito de reunir-se e associar-se pacificamente) quanto a face negativa (ninguém pode ser obrigado a fazer parte de uma associação).",
+      "legalFoundation": "Arts. 18 e 20 da Declaração Universal dos Direitos Humanos (1948).",
+      "resolutionStrategy": "1. Lembre as duas expressões-chave: 'mudar de religião ou crença' (art. 18) e 'ninguém pode ser obrigado a fazer parte de uma associação' (art. 20). 2. Elimine restrições indevidas (como exigir culto apenas em privado ou impedir mudança de crença).",
+      "trapAnalysis": "Distratores frequentemente restringem a manifestação religiosa à esfera privada ou exigem autorização estatal prévia para reuniões pacíficas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a liberdade religiosa compreende a prática de culto exclusivamente no âmbito doméstico privado, sendo vedada sua manifestação coletiva em público.",
+          "distractorAnalysis": "Errada. O art. 18 assegura a manifestação da religião ou crença isolada ou coletivamente, em público ou em particular."
+        },
+        {
+          "letter": "B",
+          "text": "a liberdade de religião inclui expressamente o direito de mudar de religião ou crença, e ninguém pode ser obrigado a fazer parte de uma associação.",
+          "distractorAnalysis": "Correta. Sintetiza com exatidão os dispositivos expressos do art. 18 e do art. 20, item 2, da DUDH."
+        },
+        {
+          "letter": "C",
+          "text": "embora assegure a liberdade de consciência, a Declaração proíbe a mudança de religião anteriormente adotada para preservar a ordem cultural.",
+          "distractorAnalysis": "Errada. Contraria frontalmente a literalidade do art. 18, que garante a liberdade de mudar de religião ou crença."
+        },
+        {
+          "letter": "D",
+          "text": "a liberdade de reunião exige autorização policial prévia mesmo quando pacífica e desarmada.",
+          "distractorAnalysis": "Errada. O art. 20 assegura a liberdade de reunião e associação pacífica sem condicionar seu exercício a autorização prévia."
+        },
+        {
+          "letter": "E",
+          "text": "a associação compulsória a entidades sindicais é admitida pelo art. 20 como instrumento de fortalecimento da solidariedade trabalhista.",
+          "distractorAnalysis": "Errada. O art. 20, item 2, proíbe categoricamente obrigar alguém a integrar uma associação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 18 da DUDH assegura expressamente a liberdade de mudar de religião ou crença, e o art. 20, item 2, veda a filiação obrigatória a qualquer associação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-024",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 24,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Declaração Universal dos Direitos Humanos (1948) inovou ao reunir, no mesmo documento, tanto direitos civis e políticos quanto direitos econômicos, sociais e culturais. Em relação ao direito à instrução (art. 26) e ao direito ao trabalho (art. 23), é correto afirmar que a DUDH estabelece:",
+      "objectiveExplanation": "O art. 26 determina que a instrução será gratuita pelo menos nos graus elementares e fundamentais, sendo a instrução elementar obrigatória; o art. 23 prevê que todo ser humano, sem qualquer distinção, tem direito a igual remuneração por igual trabalho.",
+      "deepExplanation": "Diferentemente de textos liberais clássicos que se limitavam a liberdades individuais, a DUDH abrange também direitos de 2ª dimensão (arts. 22 a 27): seguridade social, trabalho, repouso e lazer (inclusive férias remuneradas periódicas — art. 24), padrão de vida digno, educação e vida cultural. No art. 26, vale memorizar a distinção precisa: a instrução será gratuita, pelo menos nos graus elementares e fundamentais; a instrução elementar será obrigatória; a instrução técnico-profissional será acessível a todos; e a instrução superior será igualmente acessível a todos com base no mérito.",
+      "legalFoundation": "Arts. 23, 24 e 26 da Declaração Universal dos Direitos Humanos (1948).",
+      "resolutionStrategy": "1. No art. 26, diferencie: gratuita (elementar e fundamental), obrigatória (elementar), acessível a todos (técnico-profissional) e acessível pelo mérito (superior). 2. No art. 23, confirme 'igual remuneração por igual trabalho'.",
+      "trapAnalysis": "A banca costuma dizer que a DUDH torna o ensino superior gratuito e obrigatório para todos ou que exige gratuidade apenas no grau superior.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a obrigatoriedade e gratuidade irrestrita da instrução superior para todos os cidadãos, independentemente de mérito.",
+          "distractorAnalysis": "Errada. O art. 26 prevê que a instrução superior será baseada no mérito, não sendo obrigatória nem gratuita irrestritamente na DUDH."
+        },
+        {
+          "letter": "B",
+          "text": "a facultatividade da instrução elementar e a gratuidade exclusiva dos cursos técnico-profissionais.",
+          "distractorAnalysis": "Errada. Inverte o dispositivo: a instrução elementar é obrigatória, e a gratuidade mínima recai sobre os graus elementares e fundamentais."
+        },
+        {
+          "letter": "C",
+          "text": "a admissão de remuneração diferenciada para idêntico trabalho, desde que baseada na nacionalidade do trabalhador.",
+          "distractorAnalysis": "Errada. O art. 23, item 2, assegura igual remuneração por igual trabalho, sem qualquer distinção."
+        },
+        {
+          "letter": "D",
+          "text": "a gratuidade da instrução pelo menos nos graus elementares e fundamentais, a obrigatoriedade da instrução elementar e igual remuneração por igual trabalho, sem qualquer distinção.",
+          "distractorAnalysis": "Correta. Reflete com precisão literal os arts. 26, item 1, e 23, item 2, da DUDH."
+        },
+        {
+          "letter": "E",
+          "text": "a limitação dos direitos trabalhistas à jornada diária, não prevendo o direito a férias remuneradas periódicas.",
+          "distractorAnalysis": "Errada. O art. 24 assegura expressamente repouso, lazer, limitação razoável das horas de trabalho e férias remuneradas periódicas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 26, 1, da DUDH prevê instrução gratuita nos graus elementares e fundamentais (sendo a elementar obrigatória) e o art. 23, 2, assegura igual remuneração por igual trabalho."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-025",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 25,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos artigos finais da Declaração Universal dos Direitos Humanos (arts. 29 e 30), o texto reconhece que o exercício dos direitos e liberdades envolve deveres para com a comunidade e admite limitações legítimas. Segundo o art. 29, item 2, da DUDH, tais limitações somente podem ser estabelecidas:",
+      "objectiveExplanation": "O art. 29, item 2, da DUDH dispõe que as limitações devem ser determinadas exclusivamente pela lei, com a finalidade única de assegurar o reconhecimento e o respeito dos direitos e liberdades de outrem e satisfazer as justas exigências da moral, da ordem pública e do bem-estar de uma sociedade democrática.",
+      "deepExplanation": "O art. 29 da DUDH equilibra autonomia individual e responsabilidade social, demonstrando desde 1948 que os direitos humanos não são ilimitados. Três requisitos cumulativos regem qualquer restrição legítima: (1) previsão legal ('determinadas pela lei'); (2) finalidade legítima (proteger direitos de outrem e atender às justas exigências da moral, ordem pública e bem-estar); (3) contexto democrático ('numa sociedade democrática'). Além disso, o art. 29, item 3, veda o exercício em oposição aos objetivos e princípios das Nações Unidas, e o art. 30 proíbe interpretar qualquer dispositivo para autorizar Estado, grupo ou pessoa a destruir os direitos da Declaração (vedação ao abuso de direito).",
+      "legalFoundation": "Arts. 29 (itens 1, 2 e 3) e 30 da Declaração Universal dos Direitos Humanos (1948).",
+      "resolutionStrategy": "1. Memorize os três pilares da restrição legítima no art. 29, 2: lei + finalidade de proteger direitos alheios/moral/ordem pública/bem-estar + sociedade democrática. 2. Elimine decretos arbitrários ou interesses partidários.",
+      "trapAnalysis": "A banca costuma trocar 'determinadas pela lei' por 'atos discricionários do Poder Executivo' ou omitir o requisito de compatibilidade com uma 'sociedade democrática'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "por decreto executivo de emergência, sempre que conveniente à manutenção da estabilidade política do partido governante.",
+          "distractorAnalysis": "Errada. Exige-se reserva de lei e finalidade pública legítima numa sociedade democrática, jamais conveniência partidária ou decreto arbitrário."
+        },
+        {
+          "letter": "B",
+          "text": "livremente por qualquer autoridade policial local, mesmo sem previsão legal, desde que invocada a segurança pública.",
+          "distractorAnalysis": "Errada. Restrições a direitos humanos exigem determinação pela lei, não sendo permitida limitação discricionária sem respaldo legal."
+        },
+        {
+          "letter": "C",
+          "text": "pela lei, exclusivamente com o fim de assegurar o devido reconhecimento e respeito dos direitos e liberdades de outrem e de satisfazer as justas exigências da moral, da ordem pública e do bem-estar de uma sociedade democrática.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão o texto do art. 29, item 2, da Declaração Universal dos Direitos Humanos."
+        },
+        {
+          "letter": "D",
+          "text": "apenas por resolução unânime do Conselho de Segurança da ONU, sendo vedado aos parlamentos nacionais disciplinar limites a direitos.",
+          "distractorAnalysis": "Errada. A DUDH remete expressamente à lei interna votada numa sociedade democrática, e não a resolução exclusiva do Conselho de Segurança."
+        },
+        {
+          "letter": "E",
+          "text": "com o propósito de suprimir permanentemente direitos individuais quando o grupo majoritário assim deliberar, com base no art. 30 da DUDH.",
+          "distractorAnalysis": "Errada. O art. 30 da DUDH dispõe exatamente o oposto: nada na Declaração pode ser interpretado como direito de Estado, grupo ou pessoa destruir quaisquer direitos nela enunciados."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 29, item 2, da DUDH submete as limitações de direitos à reserva legal e às finalidades de respeito aos direitos alheios, moral, ordem pública e bem-estar em sociedade democrática."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-026",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 26,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 1966, a Assembleia Geral da ONU aprovou dois tratados distintos para conferir força jurídica vinculante ao conteúdo da DUDH: o Pacto Internacional sobre Direitos Civis e Políticos (PIDCP, Decreto nº 592/1992) e o Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais (PIDESC, Decreto nº 591/1992). Em relação à natureza da obrigação estatal assumida no art. 2º de cada pacto, é correto afirmar que:",
+      "objectiveExplanation": "O PIDCP impõe obrigações de execução imediata (autoaplicáveis), comprometendo o Estado a respeitar e garantir os direitos nele reconhecidos; já o PIDESC prevê implementação progressiva, até o máximo dos recursos disponíveis.",
+      "deepExplanation": "A divisão da Carta Internacional de Direitos Humanos em dois pactos refletiu tanto o contexto bipolar da Guerra Fria quanto diferenças técnicas de implementação. O art. 2º, § 1º, do PIDCP determina que cada Estado-parte se compromete a respeitar e garantir imediatamente a todos os indivíduos em seu território e sujeitos à sua jurisdição os direitos civis e políticos (dever de efeito imediato). Já o art. 2º, § 1º, do PIDESC prevê que o Estado adote medidas, inclusive legislativas, até o máximo de seus recursos disponíveis, visando assegurar progressivamente a plena realização dos direitos econômicos, sociais e culturais (obrigação progressiva, sem prejuízo de obrigações de efeito imediato como a não discriminação).",
+      "legalFoundation": "Art. 2º, § 1º, do PIDCP (Decreto nº 592/1992) e art. 2º, § 1º, do PIDESC (Decreto nº 591/1992).",
+      "resolutionStrategy": "1. Associe PIDCP = execução imediata ('respeitar e garantir'). 2. Associe PIDESC = realização progressiva ('até o máximo dos recursos disponíveis'). 3. Cuidado com alternativas que digam que um dos pactos não é vinculante ou é exclusivo da OEA.",
+      "trapAnalysis": "A banca costuma inverter a cláusula de progressividade, atribuindo-a ao PIDCP e a execução imediata exclusivamente ao PIDESC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o PIDCP impõe aos Estados obrigações de execução imediata de respeito e garantia, enquanto o PIDESC prevê a plena realização progressiva dos direitos, até o máximo dos recursos disponíveis.",
+          "distractorAnalysis": "Correta. Retrata fielmente a diferença estrutural prevista no art. 2º, § 1º, de cada um dos dois pactos internacionais de 1966."
+        },
+        {
+          "letter": "B",
+          "text": "o PIDESC exige cumprimento integral imediato independentemente da disponibilidade orçamentária, ao passo que o PIDCP autoriza implementação progressiva em até cinquenta anos.",
+          "distractorAnalysis": "Errada. Inverte os regimes dos dois pactos; a implementação progressiva segundo recursos disponíveis consta no PIDESC, não no PIDCP."
+        },
+        {
+          "letter": "C",
+          "text": "nenhum dos dois pactos possui força jurídica vinculante para o Brasil, pois ambos foram apenas recomendados pela Assembleia Geral da ONU.",
+          "distractorAnalysis": "Errada. Ambos são tratados internacionais vinculantes, devidamente ratificados e promulgados no Brasil pelos Decretos nº 591/1992 e nº 592/1992."
+        },
+        {
+          "letter": "D",
+          "text": "ambos os pactos integram exclusivamente o sistema interamericano da OEA, sendo aplicados apenas aos países das Américas.",
+          "distractorAnalysis": "Errada. PIDCP e PIDESC integram o sistema global (universal) de proteção dos direitos humanos da ONU."
+        },
+        {
+          "letter": "E",
+          "text": "o PIDCP permite discriminação baseada em idioma e origem social, enquanto o PIDESC veda apenas discriminação por sexo.",
+          "distractorAnalysis": "Errada. Ambos os pactos estabelecem cláusulas amplas de não discriminação em seu art. 2º e igualdade entre homens e mulheres no art. 3º."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Nos termos do art. 2º, § 1º, dos pactos de 1966, o PIDCP estabelece obrigação imediata de respeito e garantia, e o PIDESC prevê realização progressiva até o máximo dos recursos disponíveis."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-027",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 27,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 165,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 4º do Pacto Internacional sobre Direitos Civis e Políticos (PIDCP — Decreto nº 592/1992), em situações excepcionais que ameacem a existência da nação e sejam proclamadas oficialmente, os Estados-partes podem adotar medidas que suspendam temporariamente certas obrigações do Pacto. Todavia, o § 2º do art. 4º estabelece um núcleo inderrogável de direitos que JAMAIS podem ser suspensos, EXCETO:",
+      "objectiveExplanation": "A liberdade de locomoção (art. 12) e a liberdade de expressão (art. 19) NÃO integram o rol de direitos inderrogáveis do art. 4º, § 2º, do PIDCP, podendo sofrer medidas temporárias de restrição em situação excepcional proclamada oficialmente.",
+      "deepExplanation": "O art. 4º, § 2º, do PIDCP lista taxativamente sete dispositivos inderrogáveis: art. 6º (direito à vida); art. 7º (proibição de tortura e penas/tratamentos cruéis); art. 8º, §§ 1º e 2º (proibição de escravidão e servidão — atenção: § 3º, trabalho forçado, fica fora!); art. 11 (proibição de prisão por obrigação contratual); art. 15 (legalidade e irretroatividade penal); art. 16 (reconhecimento da personalidade jurídica); e art. 18 (liberdade de pensamento, consciência e religião). Direitos como reunião, expressão, locomoção e até prisão cautelar podem ser objeto de medidas excepcionais proporcionais e não discriminatórias, mediante notificação ao Secretário-Geral da ONU.",
+      "legalFoundation": "Art. 4º, §§ 1º, 2º e 3º, do Pacto Internacional sobre Direitos Civis e Políticos (Decreto nº 592/1992).",
+      "resolutionStrategy": "1. Memorize os 7 inderrogáveis do PIDCP: Vida (6), Tortura (7), Escravidão/Servidão (8 §§1-2), Prisão contratual (11), Legalidade penal (15), Personalidade jurídica (16) e Religião/consciência (18). 2. Elimine cada um deles para encontrar a exceção (locomoção/expressão).",
+      "trapAnalysis": "A banca explora o erro intuitivo de achar que a liberdade de locomoção ou a liberdade de expressão nunca podem ser restringidas em estado de sítio ou emergência nacional.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o direito à vida (art. 6º) e a proibição de submissão à tortura ou a tratamentos cruéis, desumanos ou degradantes (art. 7º).",
+          "distractorAnalysis": "Faz parte do rol inderrogável. Os arts. 6º e 7º constam expressamente no art. 4º, § 2º, do PIDCP como direitos insuscetíveis de suspensão."
+        },
+        {
+          "letter": "B",
+          "text": "a proibição da escravidão e da servidão em todas as suas formas (art. 8º, §§ 1º e 2º).",
+          "distractorAnalysis": "Faz parte do rol inderrogável. Escravidão e servidão (art. 8º, §§ 1º e 2º) não podem ser suspensas em hipótese alguma."
+        },
+        {
+          "letter": "C",
+          "text": "a vedação à prisão apenas por não poder cumprir obrigação contratual (art. 11) e o reconhecimento da personalidade jurídica (art. 16).",
+          "distractorAnalysis": "Faz parte do rol inderrogável. Embora surpreenda muitos candidatos, os arts. 11 e 16 são expressamente inderrogáveis no PIDCP."
+        },
+        {
+          "letter": "D",
+          "text": "o princípio da legalidade e irretroatividade penal mais grave (art. 15) e a liberdade de pensamento, consciência e religião (art. 18).",
+          "distractorAnalysis": "Faz parte do rol inderrogável. Ambos os dispositivos integram literalmente o núcleo duro do art. 4º, § 2º, do PIDCP."
+        },
+        {
+          "letter": "E",
+          "text": "a liberdade de locomoção e escolha de residência (art. 12) e a liberdade de opinião e expressão (art. 19).",
+          "distractorAnalysis": "Exceção correta (gabarito). Os arts. 12 e 19 não figuram no art. 4º, § 2º, do PIDCP, podendo sofrer suspensão proporcional e temporária em emergência pública oficialmente proclamada."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "No PIDCP (art. 4º, § 2º), apenas os arts. 6º, 7º, 8º (§§ 1º e 2º), 11, 15, 16 e 18 são inderrogáveis; locomoção (art. 12) e expressão (art. 19) não constam dessa lista."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-028",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 28,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 6º do Pacto Internacional sobre Direitos Civis e Políticos (PIDCP — Decreto nº 592/1992) consagra o direito inerente à vida e impõe restrições rigorosas aos países que ainda não aboliram a pena de morte. Conforme o § 5º do referido artigo, no âmbito específico do PIDCP:",
+      "objectiveExplanation": "O art. 6º, § 5º, do PIDCP estabelece que a pena de morte não deverá ser imposta por crimes cometidos por pessoas menores de 18 anos, nem aplicada (executada) a mulheres em estado de gravidez.",
+      "deepExplanation": "Esta é uma das diferenças mais cobradas em provas policiais entre o PIDCP (sistema global) e a CADH (sistema interamericano)! No PIDCP (art. 6º, § 5º), há DUAS vedações etárias/pessoais expressas: menores de 18 anos (na data do crime) e execução de gestantes — o PIDCP NÃO menciona limite máximo de 70 anos! Já na CADH (art. 4º, § 5º), há TRÊS vedações: menores de 18 anos, maiores de 70 anos e mulheres em estado de gravidez. Em ambos, o condenado à morte tem direito de pedir indulto ou comutação da pena.",
+      "legalFoundation": "Art. 6º, §§ 2º, 4º e 5º, do Pacto Internacional sobre Direitos Civis e Políticos (Decreto nº 592/1992).",
+      "resolutionStrategy": "1. Verifique qual tratado o enunciado pergunta: PIDCP (ONU) ou CADH (San José). 2. PIDCP = menores de 18 + gestantes (NÃO inclui maiores de 70!). 3. CADH = menores de 18 + gestantes + maiores de 70.",
+      "trapAnalysis": "Clássica pegadinha de concurso: incluir 'maiores de 70 anos' ou 'crimes políticos' numa questão que cobra estritamente a letra do PIDCP — esses acréscimos pertencem à CADH!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o Pacto proíbe expressamente a pena de morte para pessoas maiores de 70 anos no momento da prática do delito.",
+          "distractorAnalysis": "Errada. A vedação expressa para maiores de 70 anos consta na Convenção Americana (CADH, art. 4º, § 5º), e não no texto do PIDCP."
+        },
+        {
+          "letter": "B",
+          "text": "a pena de morte não deverá ser imposta em casos de crimes cometidos por pessoas menores de 18 anos, nem aplicada a mulheres em estado de gravidez.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão o art. 6º, § 5º, do Pacto Internacional sobre Direitos Civis e Políticos."
+        },
+        {
+          "letter": "C",
+          "text": "a pena de morte pode ser imposta aos maiores de 16 anos desde que sejam declarados imputáveis por legislação ordinária interna.",
+          "distractorAnalysis": "Errada. O PIDCP fixa o patamar objetivo de 18 anos na data do crime, vedando a pena capital para qualquer menor de 18 anos."
+        },
+        {
+          "letter": "D",
+          "text": "qualquer pessoa condenada à morte fica impedida de pleitear indulto ou comutação da pena perante a autoridade competente.",
+          "distractorAnalysis": "Errada. O art. 6º, § 4º, do PIDCP assegura expressamente que qualquer condenado à morte terá o direito de pedir indulto ou comutação da pena."
+        },
+        {
+          "letter": "E",
+          "text": "o PIDCP original de 1966 aboliu integralmente a pena de morte para todos os Estados-partes, inclusive em tempo de guerra.",
+          "distractorAnalysis": "Errada. O PIDCP original restringiu a pena de morte aos crimes mais graves; a abolição é objeto do Segundo Protocolo Facultativo de 1989 (com reserva possível para crimes militares graves em tempo de guerra)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 6º, § 5º, do PIDCP veda expressamente a imposição da pena de morte a menores de 18 anos e sua execução em mulheres em estado de gravidez."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-029",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 29,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 7º do PIDCP reforça a proibição absoluta de tortura e de penas ou tratamentos cruéis, desumanos ou degradantes, acrescentando regra específica não explicitada na DUDH de 1948. Além disso, o art. 8º distingue escravidão e servidão de trabalho forçado ou obrigatório. Assinale a alternativa correta segundo esses dispositivos:",
+      "objectiveExplanation": "O art. 7º do PIDCP proíbe expressamente submeter qualquer pessoa, sem seu livre consentimento, a experiências médicas ou científicas; já o art. 8º, § 3º, exclui da definição de 'trabalho forçado ou obrigatório' certas prestações, como serviço militar ou trabalho normal exigido de detento.",
+      "deepExplanation": "A inovação do art. 7º do PIDCP (influenciada pelos experimentos nazistas revelados em Nuremberg) consiste na proibição expressa de submeter qualquer pessoa, sem seu livre consentimento, a experiências médicas ou científicas. Já o art. 8º proíbe absolutamente escravidão/tráfico (§ 1º) e servidão (§ 2º); quanto ao trabalho forçado ou obrigatório (§ 3º), o próprio tratado traz exceções taxativas que não configuram violação: trabalho exigido de condenado por decisão judicial, serviço de caráter militar (ou serviço alternativo à objeção de consciência), serviço exigido em emergência/calamidade e trabalho integrante de obrigações cívicas normais.",
+      "legalFoundation": "Arts. 7º e 8º, §§ 1º, 2º e 3º, do PIDCP (Decreto nº 592/1992).",
+      "resolutionStrategy": "1. Lembre o acréscimo famoso do art. 7º do PIDCP: 'experiências médicas ou científicas sem livre consentimento'. 2. No art. 8º, lembre que serviço militar e serviço em calamidade não são considerados trabalho forçado proibido.",
+      "trapAnalysis": "A banca costuma afirmar que o art. 8º veda inclusive o serviço militar obrigatório ou que o art. 7º autoriza experimentos médicos sem consentimento em detentos condenados.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o art. 7º autoriza experiências médicas sem consentimento em presos condenados por crimes hediondos, em prol do avanço científico.",
+          "distractorAnalysis": "Errada. O art. 7º proíbe taxativamente submeter qualquer pessoa a experiências médicas ou científicas sem seu livre consentimento."
+        },
+        {
+          "letter": "B",
+          "text": "o art. 8º considera o serviço militar obrigatório e o auxílio prestado em caso de calamidade pública como formas proibidas de escravidão.",
+          "distractorAnalysis": "Errada. O art. 8º, § 3º, alínea 'c', exclui expressamente o serviço militar e o serviço em emergência/calamidade do conceito de trabalho forçado proibido."
+        },
+        {
+          "letter": "C",
+          "text": "o PIDCP repete literalmente a DUDH no art. 7º, sem qualquer menção a pesquisas científicas ou consentimento do paciente.",
+          "distractorAnalysis": "Errada. A menção expressa à proibição de experiências médicas ou científicas sem livre consentimento é inovação central do art. 7º do PIDCP."
+        },
+        {
+          "letter": "D",
+          "text": "o art. 7º proíbe submeter qualquer pessoa, sem seu livre consentimento, a experiências médicas ou científicas, e o art. 8º exclui da proibição de trabalho forçado o serviço militar e o trabalho exigido em casos de emergência ou calamidade.",
+          "distractorAnalysis": "Correta. Reflete com exatidão tanto a cláusula específica do art. 7º quanto as exceções expressas do art. 8º, § 3º, do PIDCP."
+        },
+        {
+          "letter": "E",
+          "text": "o trabalho forçado previsto como pena em qualquer sentença civil por dívida é expressamente autorizado pelo art. 8º do PIDCP.",
+          "distractorAnalysis": "Errada. O PIDCP proíbe prisão por inadimplemento contratual (art. 11) e somente excepciona trabalho normalmente exigido de pessoa reclusa por decisão judicial penal legítima."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 7º do PIDCP proíbe experiências médicas ou científicas sem livre consentimento, e o art. 8º, § 3º, exclui serviço militar e atuação em calamidade do conceito de trabalho forçado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-030",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 30,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma abordagem policial noturna, um cidadão é preso sob suspeita de crime e mantido em carceragem por dez dias sem ser informado dos motivos de sua prisão, sem apresentação a um juiz e sem acesso a controle judicial da legalidade da detenção. Posteriormente, comprova-se que a prisão foi ilegal. Nos termos do art. 9º do PIDCP (Decreto nº 592/1992), foram violadas garantias expressas, assegurando-se à vítima:",
+      "objectiveExplanation": "O art. 9º do PIDCP garante informação imediata das razões da prisão (§ 2º), condução sem demora à presença de juiz (§ 3º), direito de recorrer a um tribunal para decidir sobre a legalidade da prisão (§ 4º) e direito exigível à reparação/indenização em caso de prisão ou detenção ilegal (§ 5º).",
+      "deepExplanation": "O art. 9º do PIDCP é um dos pilares internacionais para a atuação policial democrática: (1) ninguém será submetido a prisão ou detenção arbitrárias; (2) toda pessoa presa deverá ser informada, no momento da prisão, das razões dela, e notificada, sem demora, das acusações; (3) pessoa presa por infração penal deve ser conduzida sem demora à presença de um juiz (fundamento da audiência de custódia), devendo a prisão preventiva não constituir a regra geral; (4) direito de recorrer a um tribunal (habeas corpus); (5) direito exigível a uma indenização por prisão ou detenção ilegal.",
+      "legalFoundation": "Art. 9º, §§ 1º a 5º, do Pacto Internacional sobre Direitos Civis e Políticos (Decreto nº 592/1992); art. 5º, LXI a LXVI e LXXV, da CF/88.",
+      "resolutionStrategy": "1. Confronte cada conduta policial do caso com os cinco parágrafos do art. 9º do PIDCP. 2. Verifique especialmente o § 5º: direito exigível a reparação/indenização. 3. Elimine opções que tratem a prisão preventiva como regra ou afastem o dever de indenizar.",
+      "trapAnalysis": "A banca costuma afirmar que a prisão preventiva deve ser a regra para acusados de crimes graves ou que o PIDCP não prevê direito à indenização por prisão ilegal.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "apenas sanção disciplinar ao agente captor, pois o PIDCP não prevê direito individual à reparação ou indenização por prisão ilegal.",
+          "distractorAnalysis": "Errada. O art. 9º, § 5º, estabelece expressamente que qualquer pessoa vítima de prisão ou detenção ilegal terá direito a uma indenização."
+        },
+        {
+          "letter": "B",
+          "text": "a manutenção da prisão provisória até a sentença final como regra geral, sendo a liberdade provisória exceção dependente de confissão.",
+          "distractorAnalysis": "Errada. O art. 9º, § 3º, dispõe exatamente o inverso: a prisão preventiva de pessoas que aguardam julgamento não deve constituir a regra geral."
+        },
+        {
+          "letter": "C",
+          "text": "o direito a uma indenização, além de restarem violados o dever de informação das razões da prisão, a apresentação sem demora a juiz e o acesso ao controle judicial de legalidade.",
+          "distractorAnalysis": "Correta. Contempla todos os dispositivos violados no art. 9º (§§ 2º, 3º e 4º) e a garantia expressa de indenização (§ 5º)."
+        },
+        {
+          "letter": "D",
+          "text": "o direito de ser apresentado ao juiz somente após o término integral do inquérito policial, inexistindo previsão de apresentação imediata.",
+          "distractorAnalysis": "Errada. O art. 9º, § 3º, determina a condução 'sem demora' à presença de um juiz ou outra autoridade habilitada por lei a exercer funções judiciais."
+        },
+        {
+          "letter": "E",
+          "text": "a dispensa do dever de informar o motivo da prisão no ato da captura sempre que a abordagem ocorrer em período noturno.",
+          "distractorAnalysis": "Errada. O art. 9º, § 2º, exige a informação das razões no momento da prisão, sem exceção quanto ao horário."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 9º do PIDCP garante informação dos motivos no ato da prisão, apresentação sem demora a juiz, controle judicial (habeas corpus) e direito exigível à indenização por prisão ilegal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-031",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 31,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Segundo o art. 10 do Pacto Internacional sobre Direitos Civis e Políticos (PIDCP — Decreto nº 592/1992), que disciplina o tratamento das pessoas privadas de liberdade e o sistema penitenciário, o regime prisional consistirá em um tratamento cuja finalidade essencial seja:",
+      "objectiveExplanation": "O art. 10, § 3º, do PIDCP estabelece que a finalidade essencial do tratamento penitenciário é a reforma e a reabilitação social dos presos, determinando ainda a separação entre acusados e condenados e entre jovens infratores e adultos.",
+      "deepExplanation": "O art. 10 do PIDCP orienta diretamente o sistema prisional e a custódia policial: toda pessoa privada de liberdade deve ser tratada com humanidade e respeito à dignidade inerente (§ 1º); os acusados (presos provisórios) devem ficar separados dos condenados, salvo circunstâncias excepcionais, recebendo tratamento distinto condizente com sua condição de não condenados (§ 2º, 'a'); os jovens acusados devem ficar separados dos adultos e ser julgados o mais rapidamente possível (§ 2º, 'b'); e o regime penitenciário visa essencialmente à reforma e à reabilitação social dos presos (§ 3º).",
+      "legalFoundation": "Art. 10, §§ 1º, 2º e 3º, do PIDCP (Decreto nº 592/1992); art. 5º, XLVIII e XLIX, da CF/88; Lei de Execução Penal (Lei nº 7.210/1984, art. 1º).",
+      "resolutionStrategy": "1. Procure os termos clássicos do art. 10, § 3º: 'reforma e reabilitação social'. 2. Confirme a regra de separação: processados x condenados e jovens x adultos. 3. Elimine alternativas puramente retributivas ou vingativas.",
+      "trapAnalysis": "A banca costuma oferecer finalidades retributivas ('castigo exemplar', 'neutralização definitiva') ou eliminar a distinção entre presos provisórios e condenados.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a reforma e a reabilitação social dos presos, com separação, em regra, entre acusados e condenados e entre jovens infratores e adultos.",
+          "distractorAnalysis": "Correta. Expressa com precisão o núcleo normativo dos §§ 2º e 3º do art. 10 do PIDCP."
+        },
+        {
+          "letter": "B",
+          "text": "a retribuição aflitiva exemplar e o isolamento contínuo, permitindo o alojamento conjunto de presos provisórios e condenados.",
+          "distractorAnalysis": "Errada. Contraria tanto a finalidade ressocializadora (§ 3º) quanto o dever de separação entre provisórios e condenados (§ 2º, 'a')."
+        },
+        {
+          "letter": "C",
+          "text": "a neutralização definitiva dos reincidentes mediante regime de trabalho sem qualquer remuneração ou distinção etária.",
+          "distractorAnalysis": "Errada. O PIDCP proíbe a perda da dignidade humana e impõe separação entre jovens e adultos."
+        },
+        {
+          "letter": "D",
+          "text": "a vingança pública proporcional à repercussão midiática do delito, ficando a separação de jovens condicionada à conveniência administrativa.",
+          "distractorAnalysis": "Errada. A separação entre jovens acusados e adultos é obrigação expressa do art. 10, § 2º, 'b', sem condicionamento à conveniência administrativa."
+        },
+        {
+          "letter": "E",
+          "text": "a equiparação integral de tratamento entre presos processados (não condenados) e condenados definitivos para fins de disciplina carcerária.",
+          "distractorAnalysis": "Errada. O art. 10, § 2º, 'a', exige tratamento distinto aos acusados, compatível com sua condição de pessoas não condenadas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 10 do PIDCP exige separação entre processados/condenados e jovens/adultos, definindo como finalidade essencial do regime penitenciário a reforma e a reabilitação social."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-032",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 32,
+      "questionType": "literalidade_normativa",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No tocante às garantias do devido processo penal consagradas no art. 14 do Pacto Internacional sobre Direitos Civis e Políticos (PIDCP — Decreto nº 592/1992), assinale a alternativa INCORRETA.",
+      "objectiveExplanation": "É incorreto afirmar que o acusado que não fala o idioma do tribunal deve custear o próprio intérprete; o art. 14, § 3º, 'f', assegura expressamente a assistência gratuita de um intérprete.",
+      "deepExplanation": "O art. 14 do PIDCP funciona como verdadeira carta de garantias processuais penais: igualdade perante os tribunais (§ 1º); presunção de inocência (§ 2º); garantias mínimas do acusado (§ 3º), incluindo informação da acusação em idioma que compreenda, tempo e meios adequados para a defesa, julgamento sem dilações indevidas, presença no julgamento e defesa pessoal ou por defensor gratuito, inquirição de testemunhas, assistência gratuita de intérprete se não compreender a língua do tribunal, e direito ao silêncio/não autoincriminação; duplo grau de jurisdição (§ 5º); indenização por erro judiciário (§ 6º); e vedação ao ne bis in idem (§ 7º).",
+      "legalFoundation": "Art. 14, §§ 1º a 7º, do Pacto Internacional sobre Direitos Civis e Políticos (Decreto nº 592/1992).",
+      "resolutionStrategy": "1. Foque no comando INCORRETA. 2. Confira cada garantia clássica do art. 14 (duplo grau, ne bis in idem, não autoincriminação, erro judiciário e intérprete gratuito). 3. Localize a cobrança de honorários pelo intérprete.",
+      "trapAnalysis": "Muitas bancas mantêm verdadeiras as garantias mais conhecidas (duplo grau, não autoincriminação) e inserem uma alteração sutil no custeio do intérprete ('às expensas do réu').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Toda pessoa declarada culpada por um delito terá o direito de recorrer da sentença condenatória e da pena a uma instância superior, em conformidade com a lei.",
+          "distractorAnalysis": "Correta conforme o tratado. Reproduz o direito ao duplo grau de jurisdição previsto no art. 14, § 5º, do PIDCP."
+        },
+        {
+          "letter": "B",
+          "text": "Ninguém poderá ser processado ou punido por um delito pelo qual já foi absolvido ou condenado por sentença passada em julgado, de acordo com a lei e os procedimentos penais de cada país.",
+          "distractorAnalysis": "Correta conforme o tratado. Reproduz a garantia do ne bis in idem prevista no art. 14, § 7º, do PIDCP."
+        },
+        {
+          "letter": "C",
+          "text": "O acusado tem o direito de não ser obrigado a depor contra si mesmo nem a confessar-se culpado.",
+          "distractorAnalysis": "Correta conforme o tratado. Corresponde ao princípio da não autoincriminação previsto no art. 14, § 3º, alínea 'g', do PIDCP."
+        },
+        {
+          "letter": "D",
+          "text": "Quando uma sentença condenatória definitiva for posteriormente anulada por fato novo ou recém-revelado demonstrando erro judiciário, a pessoa que cumpriu pena deverá ser indenizada, salvo se a não revelação coube exclusivamente a ela.",
+          "distractorAnalysis": "Correta conforme o tratado. Reflete o art. 14, § 6º, do PIDCP acerca do erro judiciário."
+        },
+        {
+          "letter": "E",
+          "text": "O acusado que não compreender ou não falar a língua empregada no tribunal terá direito a intérprete apenas se arcar previamente com os custos de tradução, salvo caso de pena de morte.",
+          "distractorAnalysis": "Incorreta (gabarito). O art. 14, § 3º, alínea 'f', assegura expressamente a assistência gratuita de um intérprete a todo acusado que não compreenda ou não fale o idioma do tribunal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 14, § 3º, 'f', do PIDCP garante assistência gratuita de intérprete ao acusado que não compreenda ou não fale a língua empregada no tribunal, sem condicionar ao pagamento prévio."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-033",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 33,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 19 do Pacto Internacional sobre Direitos Civis e Políticos (PIDCP — Decreto nº 592/1992) consagra a liberdade de expressão, mas ressalta que seu exercício comporta deveres e responsabilidades especiais. Em complemento imediato, o art. 20 do mesmo Pacto determina expressamente que serão proibidas por lei:",
+      "objectiveExplanation": "O art. 20 do PIDCP determina que serão proibidas por lei qualquer propaganda em favor da guerra (§ 1º) e qualquer apologia do ódio nacional, racial ou religioso que constitua incitação à discriminação, à hostilidade ou à violência (§ 2º).",
+      "deepExplanation": "A proteção da liberdade de expressão no sistema ONU não ampara o discurso de ódio nem o belicismo. O art. 20 do PIDCP é claro e mandatório ('será proibida por lei'): (1) toda propaganda em favor da guerra; (2) toda apologia do ódio nacional, racial ou religioso que constitua incitamento à discriminação, à hostilidade ou à violência. Trata-se de cláusula fundamental para harmonizar liberdade de expressão (art. 19) com dignidade humana e não discriminação (arts. 2º e 26).",
+      "legalFoundation": "Arts. 19 e 20, §§ 1º e 2º, do Pacto Internacional sobre Direitos Civis e Políticos (Decreto nº 592/1992).",
+      "resolutionStrategy": "1. Memorize os dois objetos proibidos por lei no art. 20 do PIDCP: propaganda em favor da guerra + apologia ao ódio nacional, racial ou religioso que incite discriminação, hostilidade ou violência. 2. Descarte alternativas que ampliem a proibição para 'críticas políticas pacíficas'.",
+      "trapAnalysis": "A banca costuma trocar 'propaganda em favor da guerra' por 'manifestações pacifistas contra o governo' ou incluir críticas políticas comuns como discurso proibido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "quaisquer críticas públicas às autoridades governamentais e reportagens investigativas sobre gastos públicos.",
+          "distractorAnalysis": "Errada. A crítica política e o jornalismo investigativo são núcleos essenciais da liberdade de expressão protegida pelo art. 19."
+        },
+        {
+          "letter": "B",
+          "text": "toda propaganda em favor da guerra e toda apologia do ódio nacional, racial ou religioso que constitua incitação à discriminação, à hostilidade ou à violência.",
+          "distractorAnalysis": "Correta. Reproduz literalmente as duas proibições legais impostas pelos §§ 1º e 2º do art. 20 do PIDCP."
+        },
+        {
+          "letter": "C",
+          "text": "todas as manifestações artísticas que expressem opiniões minoritárias contrárias aos valores religiosos majoritários do Estado.",
+          "distractorAnalysis": "Errada. A divergência cultural ou religiosa pacífica não se confunde com apologia ao ódio que incite discriminação, hostilidade ou violência."
+        },
+        {
+          "letter": "D",
+          "text": "apenas a incitação ao ódio racial em meios impressos, excluindo-se a propaganda em favor da guerra e discursos em meio digital.",
+          "distractorAnalysis": "Errada. O art. 20 proíbe expressamente tanto a propaganda de guerra quanto a apologia ao ódio nacional, racial ou religioso, independentemente do meio utilizado."
+        },
+        {
+          "letter": "E",
+          "text": "a divulgação pública de tratados internacionais de direitos humanos sem autorização prévia da polícia estadual.",
+          "distractorAnalysis": "Errada. A divulgação de direitos humanos é incentivada pelo sistema ONU e não guarda qualquer relação com as vedações do art. 20."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 20 do PIDCP determina a proibição legal de propaganda em favor da guerra e de apologia ao ódio nacional, racial ou religioso que incite discriminação, hostilidade ou violência."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-034",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 34,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre os direitos políticos (art. 25), a igualdade perante a lei (art. 26) e a proteção das minorias (art. 27) no Pacto Internacional sobre Direitos Civis e Políticos (PIDCP — Decreto nº 592/1992), assinale a alternativa correta:",
+      "objectiveExplanation": "O art. 27 do PIDCP assegura que, nos Estados em que haja minorias étnicas, religiosas ou linguísticas, às pessoas pertencentes a essas minorias não poderá ser negado o direito de ter, em comum com os demais membros de seu grupo, sua própria vida cultural, professar e praticar sua própria religião e usar sua própria língua.",
+      "deepExplanation": "Diferentemente de dispositivos que tratam direitos apenas sob o prisma individual abstrato, o art. 27 do PIDCP protege expressamente a identidade coletiva de minorias étnicas, religiosas e linguísticas. Além disso, o art. 25 restringe os direitos políticos (votar, ser votado, participar dos negócios públicos e ter acesso em igualdade às funções públicas) aos 'cidadãos', enquanto o art. 26 consagra cláusula autônoma de igualdade perante a lei e proteção igual e efetiva contra qualquer discriminação para 'todas as pessoas'.",
+      "legalFoundation": "Arts. 25, 26 e 27 do Pacto Internacional sobre Direitos Civis e Políticos (Decreto nº 592/1992).",
+      "resolutionStrategy": "1. Memorize as três espécies de minorias expressas no art. 27: étnicas, religiosas e linguísticas. 2. Observe o contraste subjetivo entre art. 25 ('todo cidadão') e art. 26 ('todas as pessoas').",
+      "trapAnalysis": "A banca costuma trocar 'cidadãos' por 'estrangeiros' no direito de voto (art. 25) ou negar proteção cultural e linguística às minorias no art. 27 em nome de uma assimilação forçada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o art. 25 impõe aos Estados a obrigação de conceder direito de voto e elegibilidade a turistas estrangeiros em eleições presidenciais.",
+          "distractorAnalysis": "Errada. Os direitos políticos do art. 25 são assegurados a 'todo cidadão' (nacional com cidadania ativa), e não a turistas estrangeiros."
+        },
+        {
+          "letter": "B",
+          "text": "o art. 26 garante igualdade perante a lei apenas no âmbito tributário, não abrangendo proteção contra discriminação racial ou religiosa.",
+          "distractorAnalysis": "Errada. O art. 26 garante proteção igual e efetiva contra qualquer discriminação por raça, cor, sexo, língua, religião, opinião ou outra condição."
+        },
+        {
+          "letter": "C",
+          "text": "o art. 27 autoriza os Estados a proibirem o uso de línguas minoritárias em comunidade para promover a homogeneidade nacional.",
+          "distractorAnalysis": "Errada. O art. 27 protege expressamente o direito das minorias de usar sua própria língua em comum com os demais membros do grupo."
+        },
+        {
+          "letter": "D",
+          "text": "nos Estados em que existam minorias étnicas, religiosas ou linguísticas, às pessoas pertencentes a elas não poderá ser negado o direito de ter sua própria vida cultural, professar sua religião e usar sua própria língua em comum com os demais membros de seu grupo.",
+          "distractorAnalysis": "Correta. Reproduz fielmente a proteção às minorias consagrada no art. 27 do PIDCP."
+        },
+        {
+          "letter": "E",
+          "text": "o acesso às funções públicas em seu país, segundo o art. 25, pode ser restringido com base em origem social ou riqueza familiar.",
+          "distractorAnalysis": "Errada. O art. 25 assegura acesso às funções públicas em condições gerais de igualdade, sem as distinções proibidas no art. 2º."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 27 do PIDCP protege o direito das minorias étnicas, religiosas ou linguísticas de viverem sua cultura, professarem sua religião e usarem sua própria língua em comunidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DHUM-035",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": ["DHUM-TRAT-01"],
+      "questionNumber": 35,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O mecanismo de monitoramento do Pacto Internacional sobre Direitos Civis e Políticos (PIDCP) é exercido por um órgão convencional específico criado pelo art. 28 do tratado. Sobre o Comitê de Direitos Humanos da ONU e os Protocolos Facultativos ao PIDCP, é correto afirmar que:",
+      "objectiveExplanation": "O Comitê de Direitos Humanos da ONU é composto por 18 peritos independentes (eleitos a título pessoal), examina relatórios periódicos dos Estados-partes e — mediante ratificação do Primeiro Protocolo Facultativo — pode receber petições individuais. O Segundo Protocolo Facultativo trata da abolição da pena de morte.",
+      "deepExplanation": "Não confunda o **Comitê de Direitos Humanos** (órgão convencional do PIDCP, composto por 18 especialistas independentes que não representam governos) com o **Conselho de Direitos Humanos da ONU** (órgão político/intergovernamental subsidiário da Assembleia Geral, sediado em Genebra). Além dos relatórios periódicos (obrigatórios), o PIDCP possui dois Protocolos Facultativos, ambos ratificados pelo Brasil (Decreto Legislativo nº 311/2009): o Primeiro Protocolo Facultativo institui o mecanismo de petições individuais ao Comitê (após esgotamento dos recursos internos); e o Segundo Protocolo Facultativo visa à abolição da pena de morte (admitindo reserva apenas para crimes militares graves em tempo de guerra — reserva feita pelo Brasil em razão do art. 5º, XLVII, 'a', da CF/88).",
+      "legalFoundation": "Arts. 28 a 41 do PIDCP (Decreto nº 592/1992); Primeiro e Segundo Protocolos Facultativos ao PIDCP (internalizados pelo Brasil — Decreto Legislativo nº 311/2009).",
+      "resolutionStrategy": "1. Separe Comitê (18 peritos técnicos, órgão do PIDCP) de Conselho (47 Estados, órgão político da ONU). 2. Lembre os dois Protocolos: 1º = petições individuais; 2º = abolição da pena de morte.",
+      "trapAnalysis": "Armadilha recorrente: dizer que o Comitê do PIDCP profere sentenças condenatórias judiciais obrigatórias (quem profere sentenças é a Corte IDH ou o TPI; o Comitê emite 'observações/constatações') ou trocar os temas dos 1º e 2º Protocolos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o Comitê de Direitos Humanos é integrado por representantes diplomáticos oficiais de 47 Estados e possui competência para proferir sentenças penais contra autoridades.",
+          "distractorAnalysis": "Errada. Confunde o Comitê (18 peritos independentes) com o Conselho de Direitos Humanos (47 Estados); além disso, nenhum dos dois profere sentenças penais."
+        },
+        {
+          "letter": "B",
+          "text": "o Primeiro Protocolo Facultativo ao PIDCP aboliu a pena de morte, e o Segundo instituiu o envio de petições individuais.",
+          "distractorAnalysis": "Errada. Inverte os objetos dos dois protocolos: o 1º trata de petições individuais e o 2º trata da abolição da pena de morte."
+        },
+        {
+          "letter": "C",
+          "text": "o Comitê de Direitos Humanos compõe-se de 18 peritos independentes, analisa relatórios estatais periódicos e, nos termos do Primeiro Protocolo Facultativo, aprecia comunicações individuais após o esgotamento dos recursos internos.",
+          "distractorAnalysis": "Correta. Descreve com rigor técnico a composição, a competência de monitoramento e o regime do Primeiro Protocolo Facultativo do PIDCP."
+        },
+        {
+          "letter": "D",
+          "text": "o Segundo Protocolo Facultativo proíbe qualquer reserva estadual, mesmo para crimes militares extremamente graves cometidos em tempo de guerra.",
+          "distractorAnalysis": "Errada. O art. 2º do Segundo Protocolo Facultativo permite expressamente reserva para aplicação da pena de morte em tempo de guerra por crime militar grave — reserva exercida pelo Brasil."
+        },
+        {
+          "letter": "E",
+          "text": "o Brasil não aderiu ao Primeiro nem ao Segundo Protocolo Facultativo ao PIDCP por considerá-los incompatíveis com a soberania nacional.",
+          "distractorAnalysis": "Errada. O Brasil aderiu a ambos os Protocolos Facultativos ao PIDCP (aprovados pelo Decreto Legislativo nº 311/2009)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O Comitê de Direitos Humanos do PIDCP (art. 28) tem 18 peritos independentes, examina relatórios periódicos e aprecia petições individuais sob o Primeiro Protocolo Facultativo."
+      }
+    }
+  ]
+}

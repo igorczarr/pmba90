@@ -1,0 +1,2263 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Direito Constitucional)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-DCON-046",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 46,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma criança nasceu na Alemanha, filha de pai brasileiro e mãe alemã, quando o pai trabalhava em empresa privada multinacional (não estando a serviço da República Federativa do Brasil). Aos dois anos de idade, os pais não registraram o nascimento em repartição consular brasileira. Quando a jovem completar 20 anos e vier residir no Brasil, nos termos do art. 12, inciso I, alínea 'c', da Constituição Federal, ela poderá tornar-se:",
+      "objectiveExplanation": "Os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira (sem estarem a serviço do Brasil) são brasileiros natos se forem registrados em repartição brasileira competente OU se vierem a residir no Brasil e optarem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira (art. 12, I, 'c').",
+      "deepExplanation": "O art. 12, I, fixa as três hipóteses de brasileiro nato: (a) nascidos no Brasil (jus soli), ainda que de pais estrangeiros, desde que não estejam a serviço de seu país; (b) nascidos no estrangeiro de pai ou mãe brasileira, se qualquer deles estiver a serviço da República Federativa do Brasil (jus sanguinis + critério funcional); (c) nascidos no estrangeiro de pai ou mãe brasileira, desde que registrados em repartição brasileira competente OU venham a residir no Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira (nacionalidade potestativa — competência da Justiça Federal, art. 109, X).",
+      "legalFoundation": "CF/88, art. 12, inciso I, alínea 'c' (e art. 109, X).",
+      "resolutionStrategy": "1. Verifique se o pai/mãe estava a serviço do Brasil (não -> descarte alínea 'b'). 2. Verifique se houve registro em repartição consular (não). 3. Aplique a segunda parte da alínea 'c': residir no Brasil + optar em qualquer tempo após a maioridade = brasileira nata.",
+      "trapAnalysis": "A banca costuma trocar 'brasileira nata' por 'brasileira naturalizada', ou impor prazo decadencial curto (como 2 ou 4 anos após a maioridade) para a opção.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "brasileira naturalizada ordinária, sendo-lhe vedada a aquisição da nacionalidade originária.",
+          "distractorAnalysis": "Errada. Trata-se de hipótese constitucional de nacionalidade originária (brasileira nata), não de naturalização."
+        },
+        {
+          "letter": "B",
+          "text": "brasileira nata, desde que resida no Brasil e opte, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão a parte final do art. 12, I, alínea 'c', da Constituição Federal."
+        },
+        {
+          "letter": "C",
+          "text": "brasileira nata apenas se realizar a opção até completar 21 anos, sob pena de decadência definitiva.",
+          "distractorAnalysis": "Errada. A opção pela nacionalidade brasileira pode ser feita 'em qualquer tempo' depois de atingida a maioridade (18 anos)."
+        },
+        {
+          "letter": "D",
+          "text": "brasileira naturalizada extraordinária, exigindo-se residência ininterrupta por quinze anos no território nacional.",
+          "distractorAnalysis": "Errada. A naturalização extraordinária de 15 anos (art. 12, II, 'b') dirige-se a estrangeiros sem filiação brasileira."
+        },
+        {
+          "letter": "E",
+          "text": "impossibilitada de adquirir a nacionalidade brasileira, por ter nascido filha de mãe estrangeira fora do solo pátrio.",
+          "distractorAnalysis": "Errada. Basta que UM dos genitores (pai OU mãe) seja brasileiro para incidir o critério do jus sanguinis do art. 12, I, 'c'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Conforme o art. 12, I, 'c', da CF/88, o nascido no estrangeiro de pai ou mãe brasileira sem registro consular torna-se brasileiro nato ao residir no Brasil e optar pela nacionalidade brasileira em qualquer tempo após a maioridade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-047",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 47,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quanto às duas modalidades de naturalização previstas no art. 12, inciso II, da Constituição Federal (ordinária e extraordinária), assinale a alternativa correta.",
+      "objectiveExplanation": "Na naturalização ordinária para originários de países de língua portuguesa (II, 'a'), exige-se apenas residência por 1 ano ininterrupto e idoneidade moral. Na extraordinária (II, 'b'), exige-se residência no Brasil há mais de 15 anos ininterruptos e ausência de condenação penal, desde que requeiram a nacionalidade brasileira.",
+      "deepExplanation": "Diferenciação obrigatória para provas FCC e IBFC:\n- Naturalização ordinária (art. 12, II, 'a'): (1) para estrangeiros em geral: na forma da lei; (2) para os originários de países de língua portuguesa (ex.: Portugal, Angola, Moçambique, Cabo Verde): apenas 1 ano ininterrupto de residência + idoneidade moral.\n- Naturalização extraordinária ou quinzenária (art. 12, II, 'b'): estrangeiros de qualquer nacionalidade + residentes no Brasil há mais de 15 anos ininterruptos + sem condenação penal + requerimento (direito subjetivo!).\nAtenção: não confundir '1 ano + idoneidade moral' com 'sem condenação penal' (requisito da extraordinária de 15 anos).",
+      "legalFoundation": "CF/88, art. 12, inciso II, alíneas 'a' e 'b'.",
+      "resolutionStrategy": "1. Separe os requisitos: Língua Portuguesa = 1 ano ininterrupto + idoneidade moral. 2. Qualquer nacionalidade (extraordinária) = +15 anos ininterruptos + sem condenação penal + requerimento. 3. Elimine alternativas que troquem 15 por 10 anos ou misturem os requisitos.",
+      "trapAnalysis": "A banca costuma trocar '15 anos ininterruptos' por '10 anos', ou inverter 'idoneidade moral' (ordinária) com 'ausência de condenação penal' (extraordinária).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Para os originários de países de língua portuguesa, a Constituição exige residência ininterrupta por cinco anos e fluência em dois idiomas.",
+          "distractorAnalysis": "Errada. Exige-se apenas residência por 1 ano ininterrupto e idoneidade moral (art. 12, II, 'a')."
+        },
+        {
+          "letter": "B",
+          "text": "A naturalização extraordinária dispensa o requerimento do estrangeiro, operando-se automaticamente ao completar dez anos no Brasil.",
+          "distractorAnalysis": "Errada. Exige-se mais de 15 anos ininterruptos de residência, ausência de condenação penal E requerimento expresso."
+        },
+        {
+          "letter": "C",
+          "text": "A naturalização extraordinária é exclusiva para cidadãos oriundos de países integrantes da Comunidade dos Países de Língua Portuguesa.",
+          "distractorAnalysis": "Errada. O art. 12, II, 'b', abrange 'estrangeiros de qualquer nacionalidade'."
+        },
+        {
+          "letter": "D",
+          "text": "Os estrangeiros de qualquer nacionalidade residentes no Brasil há mais de quinze anos ininterruptos e sem condenação penal podem requerer a naturalização extraordinária.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão os requisitos do art. 12, II, alínea 'b', da Constituição Federal."
+        },
+        {
+          "letter": "E",
+          "text": "O português residente no Brasil que preencha um ano ininterrupto de moradia e idoneidade moral adquire automaticamente a condição de brasileiro nato.",
+          "distractorAnalysis": "Errada. Esse procedimento confere naturalização ordinária (brasileiro naturalizado), jamais condição de brasileiro nato."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Conforme o art. 12, II, 'b', da CF/88, a naturalização extraordinária exige residência no Brasil há mais de 15 anos ininterruptos, ausência de condenação penal e requerimento do interessado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-048",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 48,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta um cargo PRIVATIVO de brasileiro nato, nos termos do art. 12, § 3º, da Constituição Federal.",
+      "objectiveExplanation": "São privativos de brasileiro nato os cargos do mnemônico MP3.COM: Ministro do STF, Presidente e Vice-Presidente da República, Presidente da Câmara dos Deputados, Presidente do Senado Federal, da Carreira diplomática, de Oficial das Forças Armadas e de Ministro de Estado da Defesa.",
+      "deepExplanation": "A lei não pode estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos na própria Constituição (art. 12, § 2º). O § 3º elenca taxativamente os cargos privativos de brasileiro nato:\nI - Presidente e Vice-Presidente da República;\nII - Presidente da Câmara dos Deputados;\nIII - Presidente do Senado Federal;\nIV - Ministro do Supremo Tribunal Federal;\nV - da carreira diplomática;\nVI - de oficial das Forças Armadas;\nVII - de Ministro de Estado da Defesa.\nPegadinha policial clássica: NÃO são privativos de nato os cargos de Oficial da Polícia Militar, de Delegado da Polícia Federal, de Deputado/Senador comum, de Ministro do STJ ou de Ministro da Justiça/Segurança Pública!",
+      "legalFoundation": "CF/88, art. 12, §§ 2º e 3º, incisos I a VII.",
+      "resolutionStrategy": "1. Aplique o mnemônico MP3.COM. 2. Elimine cargos estaduais/policiais civis ou militares (Oficial da PM, Governador, Delegado da PF) e cargos de tribunais inferiores ao STF (Ministro do STJ). 3. Identifique 'Oficial das Forças Armadas'.",
+      "trapAnalysis": "Em concursos da PMBA, a banca adora colocar 'Oficial da Polícia Militar' e 'Ministro do STJ' ou 'Ministro da Justiça' como distratores muito parecidos com 'Oficial das Forças Armadas' e 'Ministro da Defesa'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Oficial das Forças Armadas.",
+          "distractorAnalysis": "Correta. Previsto expressamente no art. 12, § 3º, inciso VI, da Constituição Federal."
+        },
+        {
+          "letter": "B",
+          "text": "Oficial da Polícia Militar dos Estados.",
+          "distractorAnalysis": "Errada. A Constituição reserva a brasileiro nato apenas o cargo de oficial das FORÇAS ARMADAS (Marinha, Exército e Aeronáutica), não da PM."
+        },
+        {
+          "letter": "C",
+          "text": "Ministro de Estado da Justiça e Segurança Pública.",
+          "distractorAnalysis": "Errada. Apenas o cargo de Ministro de Estado da DEFESA é privativo de brasileiro nato (art. 12, § 3º, VII)."
+        },
+        {
+          "letter": "D",
+          "text": "Ministro do Superior Tribunal de Justiça (STJ).",
+          "distractorAnalysis": "Errada. Somente os Ministros do SUPREMO Tribunal Federal (STF) devem ser obrigatoriamente brasileiros natos (art. 12, § 3º, IV)."
+        },
+        {
+          "letter": "E",
+          "text": "Governador de Estado e Prefeito de Capital.",
+          "distractorAnalysis": "Errada. Governador e Prefeito podem ser exercidos por brasileiro naturalizado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 12, § 3º, VI, inclui expressamente o cargo de oficial das Forças Armadas entre os privativos de brasileiro nato."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-049",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 49,
+      "questionType": "atualizacao_legislativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com a promulgação da Emenda Constitucional nº 131/2023, o art. 12, § 4º, da Constituição Federal sofreu profunda alteração no tocante à perda da nacionalidade brasileira. Segundo a redação constitucional VIGENTE, será declarada a perda da nacionalidade do brasileiro que:",
+      "objectiveExplanation": "Pós-EC 131/2023, perde a nacionalidade brasileira quem: (I) tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático; OU (II) fizer pedido expresso de perda da nacionalidade perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia.",
+      "deepExplanation": "Esta é uma das maiores atualizações constitucionais recentes e alvo predileto de bancas examinadoras! Antes da EC 131/2023, a aquisição voluntária de outra nacionalidade acarretava perda da brasileira (salvo reconhecimento de nacionalidade originária ou imposição para permanência/direitos civis). Com a EC 131/2023:\n- Inciso I: cancelamento da naturalização por sentença judicial por **fraude relacionada ao processo de naturalização** OU **atentado contra a ordem constitucional e o Estado Democrático** (substituiu 'atividade nociva ao interesse nacional'!).\n- Inciso II: **pedido expresso de perda** da nacionalidade brasileira perante autoridade brasileira competente, **ressalvadas situações que acarretem apatridia**.\n- § 5º (novo!): a renúncia da nacionalidade, nos termos do inciso II do § 4º, NÃO impede o interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei.",
+      "legalFoundation": "CF/88, art. 12, § 4º, incisos I e II, e § 5º (redação dada pela Emenda Constitucional nº 131/2023).",
+      "resolutionStrategy": "1. Descarte qualquer alternativa que use a redação revogada ('mera aquisição de outra nacionalidade' ou 'atividade nociva ao interesse nacional'). 2. Confira os dois pilares novos: fraude/atentado democrático (I) ou pedido expresso ressalvada apatridia (II).",
+      "trapAnalysis": "A pegadinha mais certeira de prova atual é cobrar a redação antiga pré-EC 131/2023 ('adquirir outra nacionalidade' gera perda automática).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "adquirir voluntariamente outra nacionalidade, ainda que não formule pedido expresso de renúncia perante autoridade brasileira.",
+          "distractorAnalysis": "Errada. Essa regra foi revogada pela EC nº 131/2023; a simples aquisição de outra nacionalidade não acarreta mais perda da nacionalidade brasileira."
+        },
+        {
+          "letter": "B",
+          "text": "tiver cancelada sua naturalização por ato administrativo discricionário do Ministro da Justiça, em virtude de atividade nociva ao interesse nacional.",
+          "distractorAnalysis": "Errada. Exige-se sentença judicial (não ato administrativo), e a expressão 'atividade nociva ao interesse nacional' foi substituída pela EC 131/2023."
+        },
+        {
+          "letter": "C",
+          "text": "fizer pedido expresso de perda da nacionalidade, mesmo que essa renúncia acarrete situação de apatridia.",
+          "distractorAnalysis": "Errada. O art. 12, § 4º, II, ressalva expressamente as situações que acarretem apatridia."
+        },
+        {
+          "letter": "D",
+          "text": "renunciar à nacionalidade brasileira, ficando definitivamente impedido de readquirir a nacionalidade originária pelo restante da vida.",
+          "distractorAnalysis": "Errada. O § 5º do art. 12 (incluído pela EC 131/2023) assegura que a renúncia não impede a reaquisição da nacionalidade brasileira originária, nos termos da lei."
+        },
+        {
+          "letter": "E",
+          "text": "tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático, ou fizer pedido expresso de perda perante autoridade brasileira competente, ressalvada a apatridia.",
+          "distractorAnalysis": "Correta. Reproduz integral e fielmente a redação vigente do art. 12, § 4º, I e II, após a Emenda Constitucional nº 131/2023."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme a redação atualizada do art. 12, § 4º, I e II, da CF/88 (EC nº 131/2023), a perda decorre de sentença judicial de cancelamento de naturalização por fraude ou atentado contra a ordem constitucional/Estado Democrático, ou de pedido expresso ressalvada a apatridia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-050",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 50,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o estatuto de igualdade conhecido como 'quase-nacionalidade', previsto no art. 12, § 1º, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "Aos portugueses com residência permanente no País, se houver reciprocidade em favor de brasileiros, serão atribuídos os direitos inerentes ao brasileiro (naturalizado), salvo os casos previstos na Constituição.",
+      "deepExplanation": "O art. 12, § 1º, da CF/88 trata dos portugueses equiparados (quase-nacionalidade): não se tornam brasileiros natos nem naturalizados (continuam sendo portugueses!), mas, havendo residência permanente no Brasil e reciprocidade em favor de brasileiros em Portugal (prevista no Tratado de Amizade, Cooperação e Consulta), recebem os direitos inerentes ao brasileiro naturalizado — salvo as restrições previstas na própria Constituição (como os cargos privativos de nato do § 3º).",
+      "legalFoundation": "CF/88, art. 12, § 1º.",
+      "resolutionStrategy": "1. Confira o destinatário: portugueses (NÃO todos os cidadãos da CPLP!). 2. Confira os requisitos: residência permanente + reciprocidade em favor de brasileiros. 3. Confira o limite: salvo os casos previstos na Constituição (ex.: não pode ser Presidente da República nem Ministro do STF).",
+      "trapAnalysis": "A banca costuma estender o § 1º a todos os países de língua portuguesa (confundindo com o art. 12, II, 'a') ou dispensar o requisito da reciprocidade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Abrange todos os estrangeiros originários de países de língua portuguesa, independentemente de reciprocidade diplomática.",
+          "distractorAnalysis": "Errada. O § 1º aplica-se exclusivamente aos portugueses e exige reciprocidade em favor de brasileiros."
+        },
+        {
+          "letter": "B",
+          "text": "Atribui automaticamente aos portugueses residentes no Brasil a condição de brasileiros natos, habilitando-os inclusive à Presidência da República.",
+          "distractorAnalysis": "Errada. O português equiparado não adquire nacionalidade originária nem pode ocupar os cargos privativos de nato (art. 12, § 3º)."
+        },
+        {
+          "letter": "C",
+          "text": "Atribui aos portugueses com residência permanente no País, se houver reciprocidade em favor de brasileiros, os direitos inerentes ao brasileiro, salvo os casos previstos na Constituição.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o art. 12, § 1º, da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "Aplica-se apenas a portugueses em trânsito turístico no Brasil, desde que permaneçam menos de noventa dias.",
+          "distractorAnalysis": "Errada. Exige-se expressamente 'residência permanente no País'."
+        },
+        {
+          "letter": "E",
+          "text": "Depende de quinze anos ininterruptos de residência em solo brasileiro e aprovação em exame de língua portuguesa.",
+          "distractorAnalysis": "Errada. Confunde o § 1º com a naturalização extraordinária de 15 anos (art. 12, II, 'b')."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Corresponde literalmente ao disposto no art. 12, § 1º, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-051",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 51,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um casal de militares brasileiros foi designado oficialmente pelo Estado brasileiro para cumprir missão de representação junto a adidância militar no Japão. Durante essa missão, nasceu seu filho, Rafael, que nunca foi registrado em consulado brasileiro durante a infância. Considerando o art. 12, inciso I, alínea 'b', e § 3º, da Constituição Federal, Rafael é:",
+      "objectiveExplanation": "Como pelo menos um dos pais estava a serviço da República Federativa do Brasil no exterior, Rafael é brasileiro nato desde o nascimento (art. 12, I, 'b'), independentemente de registro consular ou de opção posterior, podendo inclusive ocupar o cargo de Oficial das Forças Armadas ou Ministro do STF.",
+      "deepExplanation": "A distinção entre as alíneas 'b' e 'c' do art. 12, I, é campeã de cobrança: na alínea 'b' (pai OU mãe a serviço da República Federativa do Brasil — Administração direta ou indireta de União, Estados, DF ou Municípios), o filho nascido no exterior é automaticamente BRASILEIRO NATO desde o nascimento! NÃO se exige registro em repartição consular nem residência/opção após a maioridade (esses requisitos só existem na alínea 'c', quando nenhum dos pais está a serviço do Brasil). Sendo nato, Rafael pode exercer qualquer dos cargos privativos listados no art. 12, § 3º.",
+      "legalFoundation": "CF/88, art. 12, inciso I, alínea 'b', e § 3º.",
+      "resolutionStrategy": "1. Identifique a condição funcional dos pais: missão oficial a serviço do Brasil -> alínea 'b'. 2. Lembre: alínea 'b' NÃO exige registro consular nem opção na maioridade. 3. Conclua: brasileiro nato pleno, apto aos cargos do § 3º.",
+      "trapAnalysis": "A banca acrescenta 'não foi registrado em consulado' para induzir o candidato a aplicar erroneamente a exigência da alínea 'c' a um caso típico da alínea 'b'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "estrangeiro, pois a falta de registro em consulado brasileiro impede a atribuição de nacionalidade originária.",
+          "distractorAnalysis": "Errada. O registro consular só é requisito alternativo na alínea 'c' (pais não estando a serviço do Brasil)."
+        },
+        {
+          "letter": "B",
+          "text": "brasileiro naturalizado, vedado seu ingresso na carreira de oficial das Forças Armadas.",
+          "distractorAnalysis": "Errada. Rafael é brasileiro nato por força do critério funcional da alínea 'b', podendo tornar-se oficial das Forças Armadas."
+        },
+        {
+          "letter": "C",
+          "text": "brasileiro nato sob condição suspensiva, dependendo de opção expressa na Justiça Federal ao completar 18 anos.",
+          "distractorAnalysis": "Errada. A opção após a maioridade aplica-se apenas à hipótese do art. 12, I, 'c'."
+        },
+        {
+          "letter": "D",
+          "text": "brasileiro nato desde o nascimento, independentemente de registro consular, estando habilitado futuramente aos cargos privativos do art. 12, § 3º.",
+          "distractorAnalysis": "Correta. Aplica diretamente a combinação entre o art. 12, I, 'b', e o art. 12, § 3º, da CF/88."
+        },
+        {
+          "letter": "E",
+          "text": "brasileiro nato apenas se ambos os pais estivessem simultaneamente a serviço do Brasil e o parto ocorresse dentro de base militar.",
+          "distractorAnalysis": "Errada. Basta que qualquer dos genitores (pai OU mãe) esteja a serviço da República Federativa do Brasil, independentemente de o parto ocorrer em base militar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Conforme o art. 12, I, 'b', é brasileiro nato o nascido no estrangeiro de pai brasileiro ou mãe brasileira desde que qualquer deles esteja a serviço da República Federativa do Brasil, dispensado registro consular ou opção."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-052",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 52,
+      "questionType": "itens_i_ii_iii",
+      "commandType": "judge",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando as alterações introduzidas pela Emenda Constitucional nº 131/2023 no art. 12, §§ 4º e 5º, da Constituição Federal, analise as afirmativas:\n\nI. A lei não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos na própria Constituição.\nII. A renúncia da nacionalidade mediante pedido expresso impede permanentemente o interessado de readquirir sua nacionalidade brasileira originária.\nIII. A simples aquisição voluntária de outra nacionalidade por brasileiro nato deixou de configurar, por si só, causa de perda da nacionalidade brasileira.\n\nEstá correto o que se afirma em:",
+      "objectiveExplanation": "Os itens I e III estão corretos. O item II é falso porque o novo § 5º do art. 12 (incluído pela EC nº 131/2023) dispõe expressamente que a renúncia não impede o interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei.",
+      "deepExplanation": "Revisão estratégica pós-EC 131/2023:\n- Art. 12, § 2º (item I): vedação legal de distinção entre natos e naturalizados, salvo exceções previstas na própria CF (ex.: § 3º, extradição art. 5º LI, propriedade de empresa jornalística art. 222, assento no Conselho da República art. 89 VII).\n- Art. 12, § 4º, II (item III): não há mais perda pela mera aquisição voluntária de outra nacionalidade; exige-se pedido expresso perante autoridade brasileira competente (ressalvada apatridia).\n- Art. 12, § 5º (item II): 'A renúncia da nacionalidade, nos termos do inciso II do § 4º deste artigo, não impede o interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei'.",
+      "legalFoundation": "CF/88, art. 12, §§ 2º, 4º (inciso II) e 5º (EC nº 131/2023).",
+      "resolutionStrategy": "1. Item I: literalidade do § 2º (Verdadeiro). 2. Item II: cheque o novo § 5º -> NÃO impede a reaquisição (Falso). 3. Item III: inovação central da EC 131/2023 (Verdadeiro).",
+      "trapAnalysis": "A banca usa o advérbio 'permanentemente' para negar a nova cláusula de reaquisição inserida no § 5º pela EC 131/2023.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, apenas.",
+          "distractorAnalysis": "Errada. O item III também é verdadeiro segundo a redação vigente pós-EC 131/2023."
+        },
+        {
+          "letter": "B",
+          "text": "I e III, apenas.",
+          "distractorAnalysis": "Correta. Os itens I e III reproduzem os §§ 2º e 4º (pós-EC 131/2023), enquanto o item II contraria o novo § 5º do art. 12."
+        },
+        {
+          "letter": "C",
+          "text": "II e III, apenas.",
+          "distractorAnalysis": "Errada. O item II é falso e o item I é verdadeiro."
+        },
+        {
+          "letter": "D",
+          "text": "I e II, apenas.",
+          "distractorAnalysis": "Errada. O item II contradiz o art. 12, § 5º, e o item III é verdadeiro."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III.",
+          "distractorAnalysis": "Errada. O item II está em desacordo com o art. 12, § 5º, da CF/88."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Somente I (§ 2º) e III (§ 4º, II, pós-EC 131/2023) são verdadeiros; o item II viola expressamente o art. 12, § 5º, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-053",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 53,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 14, caput e § 1º, da Constituição Federal, a soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e, nos termos da lei, mediante plebiscito, referendo e iniciativa popular. Quanto ao alistamento eleitoral e ao voto, eles são:",
+      "objectiveExplanation": "O alistamento eleitoral e o voto são OBRIGATÓRIOS para os maiores de 18 anos e FACULTATIVOS para os analfabetos, os maiores de 70 anos e os maiores de 16 e menores de 18 anos (art. 14, § 1º, I e II).",
+      "deepExplanation": "Atenção à tabela de obrigatoriedade do voto e alistamento (art. 14, § 1º):\n- Obrigatórios: maiores de 18 anos (até completar 70 anos, alfabetizados).\n- Facultativos: (a) analfabetos; (b) maiores de 70 anos; (c) maiores de 16 e menores de 18 anos.\n- Inalistáveis (§ 2º): estrangeiros e, durante o período do serviço militar obrigatório, os conscritos.\nLembre ainda a diferença clássica: PLEBISCITO = consulta PRÉVIA à edição do ato legislativo/administrativo; REFERENDO = consulta POSTERIOR para ratificar ou rejeitar ato já editado.",
+      "legalFoundation": "CF/88, art. 14, caput e § 1º, incisos I e II.",
+      "resolutionStrategy": "1. Confira as três categorias de voto facultativo: analfabetos + >70 anos + 16 a 17 anos. 2. Lembre que 65 anos NÃO é facultativo (pegadinha clássica!).",
+      "trapAnalysis": "A banca costuma trocar '70 anos' por '65 anos' (confundindo com idade de aposentadoria ou gratuidade de transporte) ou colocar analfabetos como inalistáveis.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "obrigatórios para os maiores de dezoito anos e facultativos para os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito anos.",
+          "distractorAnalysis": "Correta. Reproduz literalmente os incisos I e II do § 1º do art. 14 da Constituição Federal."
+        },
+        {
+          "letter": "B",
+          "text": "facultativos para os maiores de sessenta e cinco anos e obrigatórios para os analfabetos entre vinte e cinquenta anos.",
+          "distractorAnalysis": "Errada. A faixa etária facultativa inicia-se nos maiores de 70 anos (não 65), e para os analfabetos o voto é sempre facultativo."
+        },
+        {
+          "letter": "C",
+          "text": "vedados aos analfabetos, que são classificados constitucionalmente como inalistáveis.",
+          "distractorAnalysis": "Errada. Analfabetos são ALISTÁVEIS (voto facultativo), porém INELEGÍVEIS (art. 14, § 4º)."
+        },
+        {
+          "letter": "D",
+          "text": "obrigatórios para os maiores de dezesseis anos que possuam emprego formal registrado.",
+          "distractorAnalysis": "Errada. Entre 16 e 18 anos incompletos o voto é sempre facultativo, independentemente de vínculo empregatício."
+        },
+        {
+          "letter": "E",
+          "text": "facultativos apenas para os maiores de setenta e cinco anos e os militares da ativa.",
+          "distractorAnalysis": "Errada. A idade constitucional é maiores de 70 anos, e para militares efetivos (não conscritos) maiores de 18 anos o alistamento e o voto são obrigatórios."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Reproduz integral e literalmente o disposto no art. 14, § 1º, I e II, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-054",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 54,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere dois jovens de 19 anos em Salvador: Pedro, que acaba de ingressar como Soldado concursado no quadro efetivo da Polícia Militar da Bahia, e Lucas, que está prestando o serviço militar obrigatório inicial (conscrito) nas Forças Armadas. À luz do art. 14, §§ 1º e 2º, da Constituição Federal, quanto à capacidade eleitoral ativa (alistamento e voto):",
+      "objectiveExplanation": "Não podem alistar-se como eleitores os estrangeiros e, durante o período do serviço militar obrigatório, os conscritos (art. 14, § 2º). Logo, Lucas (conscrito) é inalistável, enquanto Pedro (Soldado da PMBA, servidor militar de carreira, não conscrito) é alistável e tem voto obrigatório.",
+      "deepExplanation": "Diferenciação essencial para concursos da PMBA: o art. 14, § 2º, torna inalistáveis os estrangeiros e os **conscritos durante o período do serviço militar obrigatório** (inclusive os engajados/reengajados? Não! Conforme jurisprudência do TSE, o serviço obrigatório abrange também o período inicial; já o militar efetivo concursado da PM, CBM ou oficial de carreira das Forças Armadas NÃO é conscrito). Assim, o Soldado da PMBA (maior de 18 anos) pode e deve votar — sendo, inclusive, elegível nos termos do art. 14, § 8º!",
+      "legalFoundation": "CF/88, art. 14, § 1º, I, e § 2º.",
+      "resolutionStrategy": "1. Separe 'conscrito no serviço militar obrigatório' (inalistável) de 'militar efetivo/concursado' (alistável e voto obrigatório). 2. Aplique aos personagens: Pedro (PMBA) = obrigatório; Lucas (conscrito) = inalistável.",
+      "trapAnalysis": "A banca costuma colocar todo militar da ativa (incluindo policiais militares) como inalistável, confundindo-os com os conscritos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ambos são inalistáveis enquanto permanecerem fardados e em serviço ativo.",
+          "distractorAnalysis": "Errada. Apenas o conscrito durante o período do serviço militar obrigatório é inalistável; o policial militar efetivo vota obrigatoriamente."
+        },
+        {
+          "letter": "B",
+          "text": "apenas Pedro é inalistável, pois os policiais militares estaduais são impedidos de votar.",
+          "distractorAnalysis": "Errada. Inverte os conceitos: o policial militar não é conscrito."
+        },
+        {
+          "letter": "C",
+          "text": "Pedro possui alistamento e voto obrigatórios, enquanto Lucas é inalistável durante o período do serviço militar obrigatório.",
+          "distractorAnalysis": "Correta. Aplica com exatidão o art. 14, § 1º, I, e § 2º, da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "ambos possuem voto facultativo em razão da faixa etária e da vinculação militar.",
+          "distractorAnalysis": "Errada. Maiores de 18 anos têm voto obrigatório (Pedro), e conscritos não podem sequer alistar-se (Lucas)."
+        },
+        {
+          "letter": "E",
+          "text": "Lucas pode votar mediante autorização do comandante, mas não pode filiar-se a partido político.",
+          "distractorAnalysis": "Errada. A inalistabilidade do conscrito decorre diretamente da Constituição (art. 14, § 2º), não sendo suprida por autorização do comandante."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conforme o art. 14, § 2º, somente os estrangeiros e os conscritos (durante o serviço militar obrigatório) são inalistáveis; policiais militares efetivos maiores de 18 anos têm alistamento e voto obrigatórios."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-055",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 55,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta corretamente a idade mínima exigida como condição de elegibilidade, nos termos do art. 14, § 3º, inciso VI, da Constituição Federal.",
+      "objectiveExplanation": "Idades mínimas (art. 14, § 3º, VI): 35 anos (Presidente, Vice-Presidente e Senador); 30 anos (Governador e Vice-Governador); 21 anos (Deputado Federal, Estadual/Distrital, Prefeito, Vice-Prefeito e Juiz de Paz); e 18 anos (Vereador).",
+      "deepExplanation": "A célebre escada etária do art. 14, § 3º, VI ('35 - 30 - 21 - 18') é um dos temas mais clássicos em provas de nível médio:\n- 35 anos: Presidente da República, Vice-Presidente e Senador.\n- 30 anos: Governador e Vice-Governador de Estado e do DF.\n- 21 anos: Deputado Federal, Deputado Estadual ou Distrital, Prefeito, Vice-Prefeito e Juiz de Paz.\n- 18 anos: Vereador.\nAtenção: não confundir Senador (35 anos) com Deputado (21 anos), nem Prefeito (21 anos) com Governador (30 anos) ou Vereador (18 anos)!",
+      "legalFoundation": "CF/88, art. 14, § 3º, inciso VI, alíneas 'a' a 'd'.",
+      "resolutionStrategy": "1. Memorize o mnemônico telefônico '35-30-21-18'. 2. Confira cada cargo contra a faixa exata. 3. Elimine associações cruzadas (como Juiz de Paz aos 30 anos ou Deputado aos 25 anos).",
+      "trapAnalysis": "A banca costuma trocar a idade do Vice-Prefeito (21) pela do Vereador (18), a do Senador (35) pela do Governador (30), ou inventar a idade de 25 anos (inexistente na Constituição).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "30 anos para Senador e 25 anos para Deputado Federal.",
+          "distractorAnalysis": "Errada. Senador exige 35 anos e Deputado Federal exige 21 anos (não existe faixa de 25 anos)."
+        },
+        {
+          "letter": "B",
+          "text": "18 anos para Vice-Prefeito e Juiz de Paz.",
+          "distractorAnalysis": "Errada. Tanto Vice-Prefeito quanto Juiz de Paz exigem idade mínima de 21 anos; apenas Vereador exige 18 anos."
+        },
+        {
+          "letter": "C",
+          "text": "35 anos para Governador e Vice-Governador de Estado.",
+          "distractorAnalysis": "Errada. Governador e Vice-Governador exigem idade mínima de 30 anos."
+        },
+        {
+          "letter": "D",
+          "text": "25 anos para Prefeito e 21 anos para Vereador.",
+          "distractorAnalysis": "Errada. Prefeito exige 21 anos e Vereador exige 18 anos."
+        },
+        {
+          "letter": "E",
+          "text": "35 anos para Presidente, Vice-Presidente e Senador; 30 anos para Governador e Vice-Governador; 21 anos para Deputado, Prefeito, Vice-Prefeito e Juiz de Paz; e 18 anos para Vereador.",
+          "distractorAnalysis": "Correta. Reproduz integral e exatamente todas as alíneas do art. 14, § 3º, VI, da Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Corresponde literalmente às idades mínimas previstas no art. 14, § 3º, VI, alíneas 'a', 'b', 'c' e 'd', da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-056",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 56,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca das inelegibilidades absolutas e relativas previstas no art. 14, §§ 4º a 7º, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "Para concorrerem a outros cargos, o Presidente da República, os Governadores e os Prefeitos devem renunciar aos respectivos mandatos até SEIS MESES antes do pleito (desincompatibilização — art. 14, § 6º).",
+      "deepExplanation": "Quatro regras essenciais dos §§ 4º a 7º:\n- § 4º (inelegibilidade absoluta): os inalistáveis e os analfabetos são inelegíveis para QUALQUER cargo.\n- § 5º (reeleição): Presidente, Governadores, Prefeitos e quem os houver sucedido ou substituído no curso dos mandatos poderão ser reeleitos para UM único período subsequente.\n- § 6º (desincompatibilização): para concorrerem a OUTROS cargos, o Presidente, Governadores e Prefeitos devem renunciar aos respectivos mandatos até 6 meses antes do pleito.\n- § 7º (inelegibilidade reflexa): são inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos ou afins, até o 2º grau ou por adoção, do Presidente, Governador ou Prefeito, salvo se já titular de mandato eletivo e candidato à reeleição.",
+      "legalFoundation": "CF/88, art. 14, §§ 4º, 5º, 6º e 7º.",
+      "resolutionStrategy": "1. Confira o prazo de renúncia do § 6º: até 6 meses antes do pleito (não 3, não 12). 2. Confira o grau da inelegibilidade reflexa: até o 2º grau (não 3º!). 3. Confira a reeleição: um único período subsequente.",
+      "trapAnalysis": "A banca frequentemente troca '6 meses' por '3 meses', '2º grau' por '3º grau' (confundindo com nepotismo da SV 13), ou inclui analfabetos apenas como inelegíveis para cargos federais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os analfabetos são elegíveis exclusivamente para o cargo de Vereador municipal.",
+          "distractorAnalysis": "Errada. Os analfabetos são absolutamente inelegíveis para qualquer cargo eletivo (art. 14, § 4º)."
+        },
+        {
+          "letter": "B",
+          "text": "Para concorrerem a outros cargos, o Presidente da República, os Governadores de Estado e do Distrito Federal e os Prefeitos devem renunciar aos respectivos mandatos até seis meses antes do pleito.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o disposto no art. 14, § 6º, da Constituição Federal."
+        },
+        {
+          "letter": "C",
+          "text": "A inelegibilidade reflexa alcança parentes consanguíneos ou afins até o terceiro grau do chefe do Executivo, em todo o território nacional.",
+          "distractorAnalysis": "Errada. Atinge até o SEGUNDO grau (não terceiro) e se restringe ao território de jurisdição do titular (art. 14, § 7º)."
+        },
+        {
+          "letter": "D",
+          "text": "Os Prefeitos podem ser reeleitos para até dois períodos subsequentes consecutivos, totalizando três mandatos seguidos.",
+          "distractorAnalysis": "Errada. O § 5º admite reeleição para apenas UM único período subsequente."
+        },
+        {
+          "letter": "E",
+          "text": "O cônjuge do Governador que já exerce mandato de Deputado Estadual e busca a reeleição torna-se automaticamente inelegível.",
+          "distractorAnalysis": "Errada. O § 7º ressalva expressamente o parente que 'já titular de mandato eletivo e candidato à reeleição'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Corresponde literalmente ao requisito de desincompatibilização previsto no art. 14, § 6º, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-057",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 57,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Dois policiais militares da Bahia, ambos alistáveis, decidiram candidatar-se ao cargo de Deputado Estadual nas eleições: o Soldado Alves conta com 7 anos de serviço na PMBA, e o Sargento Ribeiro conta com 14 anos de serviço. Segundo o art. 14, § 8º, da Constituição Federal, a situação funcional de cada um será:",
+      "objectiveExplanation": "Pelo art. 14, § 8º, o militar alistável é elegível atendidas as seguintes condições: (I) se contar MENOS de 10 anos de serviço, deverá afastar-se da atividade; (II) se contar MAIS de 10 anos de serviço, será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade.",
+      "deepExplanation": "Esta é uma das questões MAIS tradicionais de provas da Polícia Militar da Bahia (FCC e IBFC)! O art. 14, § 8º, divide o militar alistável em duas faixas:\n1. Menos de 10 anos de serviço (Soldado Alves, 7 anos): deverá **afastar-se da atividade** (exoneração/demissão definitiva, segundo jurisprudência consolidada do TSE/STF, sem direito a retorno caso perca a eleição!).\n2. Mais de 10 anos de serviço (Sargento Ribeiro, 14 anos): será **agregado** pela autoridade superior e, **se eleito**, passará automaticamente, **no ato da diplomação** (atenção: diplomação, NÃO posse!), para a inatividade.",
+      "legalFoundation": "CF/88, art. 14, § 8º, incisos I e II.",
+      "resolutionStrategy": "1. Regra de ouro dos 10 anos: MENOS de 10 = afasta-se da atividade; MAIS de 10 = agregado + se eleito, inatividade na DIPLOMAÇÃO. 2. Elimine opções que troquem 'diplomação' por 'posse' ou invertam os regimes.",
+      "trapAnalysis": "A banca quase sempre troca 'no ato da diplomação' por 'no ato da posse' ou 'no ato do registro da candidatura', além de inverter o limite de 10 anos para 5 ou 15 anos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ambos serão agregados pela autoridade superior e passarão à inatividade na data da posse, caso eleitos.",
+          "distractorAnalysis": "Errada. A agregação aplica-se apenas a quem conta mais de 10 anos de serviço, e a passagem à inatividade dá-se na DIPLOMAÇÃO (não na posse)."
+        },
+        {
+          "letter": "B",
+          "text": "Alves será agregado e Ribeiro deverá afastar-se da atividade, passando ambos à reserva na data da convenção partidária.",
+          "distractorAnalysis": "Errada. Inverte integralmente os incisos I e II do § 8º e antecipa incorretamente o marco temporal."
+        },
+        {
+          "letter": "C",
+          "text": "ambos devem filiar-se a partido político seis meses antes do pleito, mas continuam no exercício pleno da função policial mesmo após a diplomação.",
+          "distractorAnalysis": "Errada. O militar da ativa não pode filiar-se a partido político (art. 142, § 3º, V), sendo o registro de candidatura suficiente para suprir a filiação prévia; e o eleito com mais de 10 anos vai para inatividade na diplomação."
+        },
+        {
+          "letter": "D",
+          "text": "Alves deverá afastar-se da atividade; já Ribeiro será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade.",
+          "distractorAnalysis": "Correta. Aplica com exatidão os incisos I e II do § 8º do art. 14 da Constituição Federal."
+        },
+        {
+          "letter": "E",
+          "text": "Ribeiro passará automaticamente para a inatividade no ato da posse, enquanto Alves aguardará o resultado das urnas em licença remunerada.",
+          "distractorAnalysis": "Errada. Erra o marco temporal (posse em vez de diplomação) e a situação de quem tem menos de 10 anos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Conforme o art. 14, § 8º, I e II, o militar com menos de 10 anos de serviço afasta-se da atividade, e o com mais de 10 anos é agregado e, se eleito, passa automaticamente para a inatividade no ato da diplomação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-058",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 58,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta acerca da cassação, perda e suspensão dos direitos políticos prevista no art. 15 da Constituição Federal.",
+      "objectiveExplanation": "É expressamente VEDADA a cassação de direitos políticos. A perda ou suspensão só ocorrerá nos casos taxativos do art. 15: cancelamento da naturalização por sentença transitada em julgado, incapacidade civil absoluta, condenação criminal transitada em julgado (enquanto durarem seus efeitos), recusa de obrigação a todos imposta/prestação alternativa e improbidade administrativa.",
+      "deepExplanation": "O art. 15 veda categoricamente a **cassação** de direitos políticos (ato arbitrário sem devido processo). As hipóteses taxativas de **perda ou suspensão** são cinco:\nI - cancelamento da naturalização por sentença transitada em julgado (perda);\nII - incapacidade civil absoluta (suspensão);\nIII - condenação criminal transitada em julgado, enquanto durarem seus efeitos (suspensão);\nIV - recusa de cumprir obrigação a todos imposta ou prestação alternativa (nos termos do art. 5º, VIII);\nV - improbidade administrativa, nos termos do art. 37, § 4º (suspensão — importante lembrar que, pela Lei de Improbidade alterada pela Lei nº 14.230/2021, exige-se trânsito em julgado e ato doloso!).\nNa condenação criminal definitiva (III), a suspensão ocorre independentemente do tipo de crime ou da substituição por pena restritiva de direitos (RE 601.182).",
+      "legalFoundation": "CF/88, art. 15, caput e incisos I a V.",
+      "resolutionStrategy": "1. Memorize: CASSAÇÃO = VEDADA! 2. Confira os 5 incisos taxativos de perda/suspensão. 3. Elimine alternativas que admitam cassação ou suspensão por simples instauração de inquérito policial ou condenação em 1ª instância.",
+      "trapAnalysis": "A banca costuma trocar 'trânsito em julgado' por 'condenação em primeira instância', ou colocar 'cassação de direitos políticos' como sinônimo de suspensão.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos previstos na Constituição, entre eles a condenação criminal transitada em julgado, enquanto durarem seus efeitos.",
+          "distractorAnalysis": "Correta. Reproduz fielmente o caput e o inciso III do art. 15 da Constituição Federal."
+        },
+        {
+          "letter": "B",
+          "text": "A Constituição admite a cassação dos direitos políticos por decreto presidencial durante estado de sítio.",
+          "distractorAnalysis": "Errada. A cassação de direitos políticos é absolutamente vedada pelo art. 15."
+        },
+        {
+          "letter": "C",
+          "text": "O simples oferecimento de denúncia criminal suspende imediatamente os direitos políticos do acusado.",
+          "distractorAnalysis": "Errada. O inciso III exige expressamente condenação criminal transitada em julgado."
+        },
+        {
+          "letter": "D",
+          "text": "A incapacidade civil relativa acarreta a perda definitiva dos direitos políticos do cidadão.",
+          "distractorAnalysis": "Errada. O inciso II refere-se apenas à incapacidade civil ABSOLUTA (suspensão)."
+        },
+        {
+          "letter": "E",
+          "text": "Os direitos políticos permanecem suspensos perpetuamente mesmo após o cumprimento integral da pena criminal.",
+          "distractorAnalysis": "Errada. O inciso III limita a suspensão 'enquanto durarem seus efeitos' da condenação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Corresponde literalmente ao caput e ao inciso III do art. 15 da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-059",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 59,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 37, caput, da Constituição Federal, a administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos seguintes princípios constitucionais expressos:",
+      "objectiveExplanation": "Os cinco princípios explícitos do art. 37, caput, compõem o clássico mnemônico LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (este último incluído pela EC nº 19/1998).",
+      "deepExplanation": "O art. 37, caput, vincula toda a Administração Pública — direta e indireta — de TODOS os Poderes (Executivo, Legislativo e Judiciário, no exercício de função administrativa) e de TODOS os entes federativos (União, Estados, DF e Municípios). Os princípios expressos são:\n- Legalidade;\n- Impessoalidade;\n- Moralidade;\n- Publicidade;\n- Eficiência (acrescentado pela EC nº 19/1998).\nPrincípios como supremacia do interesse público, proporcionalidade, razoabilidade, autotutela, motivação e continuidade são princípios implícitos (ou previstos em leis infraconstitucionais como a Lei nº 9.784/1999), e não expressos no caput do art. 37.",
+      "legalFoundation": "CF/88, art. 37, caput (com redação da EC nº 19/1998).",
+      "resolutionStrategy": "1. Aplique o mnemônico L-I-M-P-E. 2. Descarte opções que misturem princípios implícitos (razoabilidade, proporcionalidade, economicidade) como se estivessem no caput do art. 37.",
+      "trapAnalysis": "A banca costuma trocar 'eficiência' por 'economicidade' ou 'eficácia', ou 'impessoalidade' por 'proporcionalidade' e 'supremacia do interesse público'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "legalidade, impessoalidade, moralidade, publicidade e economicidade.",
+          "distractorAnalysis": "Errada. Economicidade consta do art. 70 (controle externo/fiscalização), e não do caput do art. 37."
+        },
+        {
+          "letter": "B",
+          "text": "legalidade, pessoalidade, moralidade, publicidade e eficiência.",
+          "distractorAnalysis": "Errada. O princípio expresso é a IMPESSOALIDADE, e não pessoalidade."
+        },
+        {
+          "letter": "C",
+          "text": "legalidade, impessoalidade, razoabilidade, publicidade e supremacia do interesse público.",
+          "distractorAnalysis": "Errada. Razoabilidade e supremacia do interesse público são princípios implícitos (não constam literalmente no art. 37, caput)."
+        },
+        {
+          "letter": "D",
+          "text": "legalidade, impessoalidade, moralidade, sigilo e eficácia.",
+          "distractorAnalysis": "Errada. O texto constitucional prevê PUBLICIDADE (não sigilo) e EFICIÊNCIA (não eficácia)."
+        },
+        {
+          "letter": "E",
+          "text": "legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+          "distractorAnalysis": "Correta. Corresponde literalmente aos cinco princípios expressos no caput do art. 37 da Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O caput do art. 37 da CF/88 enumera expressamente os princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência (EC nº 19/1998)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-060",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 60,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a investidura em cargo ou emprego público e o prazo de validade dos concursos públicos (art. 37, incisos I a IV, da CF/88), assinale a alternativa correta.",
+      "objectiveExplanation": "O prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período (art. 37, III). Assim, um concurso aberto com validade de 1 ano pode ser prorrogado apenas uma vez por mais 1 ano (total de 2 anos).",
+      "deepExplanation": "Regras fundamentais do art. 37, I a IV:\n- Inciso I: cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos legais, bem como aos estrangeiros, na forma da lei.\n- Inciso II: investidura depende de aprovação prévia em concurso público de provas OU de provas e títulos (não apenas títulos!), ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração.\n- Inciso III: validade de **ATÉ dois anos**, prorrogável **uma vez, por igual período** (exemplo clássico: edital de 18 meses só pode prorrogar por mais 18 meses — e a prorrogação é ato discricionário!).\n- Inciso IV: durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso será convocado com prioridade sobre novos concursados para assumir cargo ou emprego na carreira.",
+      "legalFoundation": "CF/88, art. 37, incisos I, II, III e IV.",
+      "resolutionStrategy": "1. Lembre da expressão exata 'ATÉ dois anos' + 'uma vez' + 'por igual período'. 2. Confira o inciso II: provas OU provas e títulos (nunca apenas títulos). 3. Confira o inciso I: estrangeiros têm acesso 'na forma da lei'.",
+      "trapAnalysis": "A banca costuma trocar 'até dois anos' por 'de dois anos fixos', permitir prorrogação ilimitada, ou excluir completamente estrangeiros dos cargos públicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os concursos públicos podem ser realizados exclusivamente por análise curricular de títulos, dispensada a aplicação de provas.",
+          "distractorAnalysis": "Errada. O art. 37, II, exige concurso de provas OU de provas e títulos (nunca exclusivamente de títulos)."
+        },
+        {
+          "letter": "B",
+          "text": "Os cargos, empregos e funções públicas são acessíveis apenas a brasileiros natos, sendo vedado o ingresso de estrangeiros mesmo mediante lei.",
+          "distractorAnalysis": "Errada. O art. 37, I, admite o acesso de brasileiros e também de estrangeiros, na forma da lei."
+        },
+        {
+          "letter": "C",
+          "text": "O prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o disposto no art. 37, III, da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "Um concurso público com validade inicial de um ano pode ser prorrogado sucessivamente até atingir o teto constitucional de quatro anos.",
+          "distractorAnalysis": "Errada. A prorrogação admite-se apenas UMA VEZ e 'por igual período' ao inicial (logo, 1 ano + 1 ano = 2 anos)."
+        },
+        {
+          "letter": "E",
+          "text": "Durante o prazo de validade de um concurso, novos aprovados em certame posterior têm prioridade de convocação sobre os aprovados no certame anterior.",
+          "distractorAnalysis": "Errada. O inciso IV garante exatamente o oposto: prioridade de convocação ao aprovado no concurso anterior sobre novos concursados."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Expressa literalmente o teor do art. 37, inciso III, da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-061",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 61,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta acerca das funções de confiança, dos cargos em comissão e do direito de greve e sindicalização do servidor público civil (art. 37, incisos V, VI e VII, da CF/88).",
+      "objectiveExplanation": "As funções de confiança são exercidas EXCLUSIVAMENTE por servidores ocupantes de cargo efetivo; já os cargos em comissão destinam-se apenas às atribuições de direção, chefia e assessoramento e devem ser preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei (art. 37, V).",
+      "deepExplanation": "Três distinções muito exploradas em provas policiais:\n1. Funções de confiança x Cargos em comissão (art. 37, V): AMBOS destinam-se exclusivamente a atribuições de direção, chefia e assessoramento. Porém, **funções de confiança** são exclusivas de servidores ocupantes de cargo efetivo; **cargos em comissão** podem ser ocupados por quem não tem vínculo efetivo (observados percentuais mínimos para servidores de carreira fixados em lei).\n2. Sindicalização e greve (incisos VI e VII): garantidos ao servidor público **civil** (direito de greve exercido nos termos e limites de lei específica — aplicando-se, por omissão, a lei geral de greve privada conforme o STF, MI 670/708/712). Contudo, para servidores policiais civis e demais carreiras de segurança pública (art. 144), o STF (ARE 654.432, Tema 541) vedou o exercício do direito de greve!\n3. Para **militares** (art. 42, § 1º c/c art. 142, § 3º, IV): são expressamente proibidas a sindicalização E a greve.",
+      "legalFoundation": "CF/88, art. 37, incisos V, VI e VII (em contraste com art. 142, § 3º, IV).",
+      "resolutionStrategy": "1. Lembre: função de confiança = EXCLUSIVA de efetivo; cargo em comissão = percentual mínimo de efetivos. 2. Ambos = direção, chefia e assessoramento. 3. Confira greve: permitida em tese ao civil (lei específica), vedada aos militares e policiais (STF Tema 541).",
+      "trapAnalysis": "A banca frequentemente inverte 'função de confiança' com 'cargo em comissão', dizendo que cargos em comissão são exclusivos de efetivos ou que funções de confiança admitem livre nomeação de externos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo e destinam-se apenas às atribuições de direção, chefia e assessoramento.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão a primeira parte do art. 37, inciso V, da Constituição Federal."
+        },
+        {
+          "letter": "B",
+          "text": "Os cargos em comissão podem ser criados para o exercício de funções técnicas rotineiras e operacionais, vedada sua reserva parcial a servidores de carreira.",
+          "distractorAnalysis": "Errada. Cargos em comissão destinam-se exclusivamente a direção, chefia e assessoramento, com percentuais mínimos preenchidos por servidores de carreira."
+        },
+        {
+          "letter": "C",
+          "text": "O direito de greve dos servidores públicos civis é norma de eficácia plena e ilimitada, dispensando regulamentação legal específica.",
+          "distractorAnalysis": "Errada. Trata-se de norma de eficácia limitada ('nos termos e nos limites definidos em lei específica' — art. 37, VII)."
+        },
+        {
+          "letter": "D",
+          "text": "O art. 37, VI, assegura a livre associação sindical tanto aos servidores civis quanto aos policiais militares estaduais em serviço ativo.",
+          "distractorAnalysis": "Errada. Aos militares são expressamente proibidas a sindicalização e a greve (art. 142, § 3º, IV, c/c art. 42, § 1º)."
+        },
+        {
+          "letter": "E",
+          "text": "As funções de confiança podem ser atribuídas livremente a particulares sem vínculo efetivo com a Administração Pública.",
+          "distractorAnalysis": "Errada. Funções de confiança são restritas exclusivamente a servidores ocupantes de cargo efetivo (art. 37, V)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Conforme o art. 37, V, da CF/88, as funções de confiança são exclusivas de servidores de cargo efetivo e destinam-se apenas às atribuições de direção, chefia e assessoramento."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-062",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 62,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 37, incisos VIII e IX, da Constituição Federal, assinale a alternativa correta acerca da reserva de vagas para pessoas com deficiência e da contratação temporária no serviço público.",
+      "objectiveExplanation": "A lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão (VIII); e a lei estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público (IX).",
+      "deepExplanation": "Dois incisos muito cobrados literalmente:\n- Inciso VIII: a Constituição determina que a **lei** (não decreto!) reserve percentual de cargos e empregos públicos para pessoas com deficiência e defina os critérios de admissão. (A Constituição não fixa o número de 5% ou 20% — esses percentuais provêm de legislação ordinária, como a Lei nº 8.112/1990).\n- Inciso IX: a contratação temporária exige (1) previsão em lei; (2) tempo determinado; (3) necessidade temporária; e (4) excepcional interesse público. Não substitui concurso público para atividades permanentes e ordinárias!",
+      "legalFoundation": "CF/88, art. 37, incisos VIII e IX.",
+      "resolutionStrategy": "1. Confira se a alternativa inventa percentuais fixos (como '10%' ou '20%') atribuídos diretamente à CF/88. 2. Confira os requisitos da contratação temporária: lei + tempo determinado + necessidade temporária de excepcional interesse público.",
+      "trapAnalysis": "A banca costuma atribuir ao texto constitucional o percentual de 'até 20%' (que é da Lei 8.112/90, não da CF!) ou admitir contratação temporária por simples decreto para suprir falta rotineira de pessoal.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A própria Constituição fixa diretamente o percentual máximo de 20% de vagas reservadas às pessoas com deficiência em todos os concursos estaduais.",
+          "distractorAnalysis": "Errada. O art. 37, VIII, delega à lei ordinária a fixação do percentual e dos critérios de admissão."
+        },
+        {
+          "letter": "B",
+          "text": "A contratação por tempo determinado dispensa previsão legal e pode ser utilizada para substituir indefinidamente cargos efetivos permanentes.",
+          "distractorAnalysis": "Errada. Exige previsão legal, prazo determinado e necessidade temporária de excepcional interesse público (art. 37, IX)."
+        },
+        {
+          "letter": "C",
+          "text": "A lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão os incisos VIII e IX do art. 37 da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "A reserva de vagas para pessoas com deficiência aplica-se exclusivamente aos cargos efetivos da União, excluindo empregos públicos.",
+          "distractorAnalysis": "Errada. O inciso VIII abrange expressamente 'cargos e empregos públicos'."
+        },
+        {
+          "letter": "E",
+          "text": "Basta decreto executivo para autorizar contratações temporárias permanentes quando houver restrição orçamentária para concurso.",
+          "distractorAnalysis": "Errada. O art. 37, IX, exige lei e excepcional interesse público temporário."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Expressa literalmente o conteúdo dos incisos VIII e IX do art. 37 da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-063",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 63,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o teto remuneratório constitucional e a vedação à vinculação ou equiparação salarial no serviço público (art. 37, incisos XI e XIII, da CF/88), assinale a alternativa correta.",
+      "objectiveExplanation": "Pelo art. 37, XI, nos Estados e no Distrito Federal, os subtetos são: subsídio mensal do Governador (Executivo), dos Deputados Estaduais/Distritais (Legislativo) e dos Desembargadores do TJ (Judiciário, limitado a 90,25% do subsídio dos Ministros do STF, aplicável também a MP, procuradores e defensores). Além disso, o inciso XIII veda a vinculação ou equiparação de quaisquer espécies remuneratórias.",
+      "deepExplanation": "Atenção aos tetos e subtetos do art. 37, XI (EC nº 41/2003):\n- Teto geral nacional: subsídio mensal, em espécie, dos **Ministros do STF**.\n- Nos **Municípios**: subsídio do **Prefeito**.\n- Nos **Estados e DF**:\n  * Executivo: subsídio do Governador;\n  * Legislativo: subsídio dos Deputados Estaduais/Distritais;\n  * Judiciário: subsídio dos Desembargadores do TJ (limitado a 90,25% do subsídio do STF), aplicável também aos membros do MP, Procuradores e Defensores Públicos.\nRessalte-se que **parcelas de caráter indenizatório** previstas em lei não são computadas para efeito dos limites remuneratórios (§ 11). E o inciso XIII veda a vinculação ou equiparação de quaisquer espécies remuneratórias para efeito de remuneração de pessoal do serviço público (Súmula Vinculante nº 37 reforça a vedação ao Judiciário de aumentar vencimentos por isonomia).",
+      "legalFoundation": "CF/88, art. 37, incisos XI e XIII, e § 11.",
+      "resolutionStrategy": "1. Separe os subtetos estaduais: Governador (Executivo), Deputado Estadual (Legislativo), Desembargador do TJ até 90,25% do STF (Judiciário). 2. Lembre o subteto municipal: Prefeito. 3. Confirme que vinculação/equiparação remuneratória é vedada (inciso XIII).",
+      "trapAnalysis": "A banca costuma colocar o teto estadual do Executivo como 'subsídio de Ministro do STF' (ignorando o subteto do Governador) ou permitir equiparação salarial automática entre carreiras.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nos Municípios, o limite remuneratório máximo para todos os servidores é o subsídio dos Desembargadores do Tribunal de Justiça estadual.",
+          "distractorAnalysis": "Errada. Nos Municípios, o limite remuneratório único é o subsídio do PREFEITO (art. 37, XI)."
+        },
+        {
+          "letter": "B",
+          "text": "É constitucionalmente permitida a vinculação automática entre a remuneração de servidores estaduais e o salário mínimo para reajustes anuais.",
+          "distractorAnalysis": "Errada. O art. 37, XIII, veda expressamente a vinculação ou equiparação de quaisquer espécies remuneratórias (bem como o art. 7º, IV, veda vinculação ao salário mínimo)."
+        },
+        {
+          "letter": "C",
+          "text": "As parcelas de caráter indenizatório previstas em lei são obrigatoriamente computadas no cálculo do teto remuneratório constitucional.",
+          "distractorAnalysis": "Errada. O art. 37, § 11, exclui expressamente as parcelas de caráter indenizatório previstas em lei do cômputo do teto."
+        },
+        {
+          "letter": "D",
+          "text": "No Poder Executivo estadual, o subteto remuneratório corresponde ao subsídio dos Ministros do Superior Tribunal de Justiça.",
+          "distractorAnalysis": "Errada. No Executivo estadual, o subteto é o subsídio mensal do Governador (art. 37, XI)."
+        },
+        {
+          "letter": "E",
+          "text": "É vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para efeito de remuneração de pessoal do serviço público, aplicando-se nos Estados o limite do subsídio do Governador no âmbito do Poder Executivo.",
+          "distractorAnalysis": "Correta. Combina com exatidão os incisos XI e XIII do art. 37 da Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Reflete fielmente o disposto nos incisos XI (subteto do Executivo estadual = Governador) e XIII (vedação à vinculação ou equiparação remuneratória) do art. 37 da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-064",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 64,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Fernanda é Soldado da Polícia Militar da Bahia (cargo militar estadual) e acaba de ser aprovada em concurso público para o cargo civil efetivo de Enfermeira (profissão regulamentada da área de saúde) em hospital público estadual. Considerando haver compatibilidade de horários e prevalência da atividade militar, nos termos dos arts. 37, XVI, e 42, § 3º, da Constituição Federal (redação dada pela Emenda Constitucional nº 101/2019), Fernanda:",
+      "objectiveExplanation": "A Emenda Constitucional nº 101/2019 incluiu o § 3º no art. 42 da CF/88, aplicando aos militares dos Estados, do DF e dos Territórios o disposto no art. 37, XVI (acumulação lícita), COM PREVALÊNCIA DA ATIVIDADE MILITAR. Logo, Fernanda pode acumular o cargo militar com o cargo de profissional de saúde (Enfermeira), desde que haja compatibilidade de horários.",
+      "deepExplanation": "Esta é uma das questões MAIS cobradas em provas policiais estaduais pós-2019!\nRegra geral de acumulação remunerada de cargos públicos (art. 37, XVI) — vedada a acumulação, SALVO quando houver compatibilidade de horários e observado o teto:\n(a) dois cargos de professor;\n(b) um cargo de professor com outro técnico ou científico;\n(c) dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.\nAntes da EC nº 101/2019, discutia-se se os militares estaduais poderiam acumular esses cargos (pois o art. 142, § 3º, II, impunha transferência para reserva ao assumir cargo civil permanente). A **EC nº 101/2019** inseriu o **art. 42, § 3º**: 'Aplica-se aos militares dos Estados, do Distrito Federal e dos Territórios o disposto no art. 37, inciso XVI, com prevalência da atividade militar'. Portanto, o policial militar pode acumular seu cargo com: (1) um cargo de professor; OU (2) um cargo privativo de profissional de saúde com profissão regulamentada — desde que respeitada a compatibilidade de horários, o teto remuneratório e a **prevalência da atividade militar**.",
+      "legalFoundation": "CF/88, art. 37, inciso XVI, e art. 42, § 3º (incluído pela Emenda Constitucional nº 101/2019).",
+      "resolutionStrategy": "1. Lembre da EC 101/2019 (art. 42, § 3º): militar estadual PODE acumular nos moldes do art. 37, XVI. 2. Confira os requisitos: compatibilidade de horários + prevalência da atividade militar + cargo permitido (professor ou saúde regulamentada).",
+      "trapAnalysis": "A banca costuma ignorar a EC 101/2019 afirmando que o militar será automaticamente transferido para a reserva ao assumir cargo de enfermeiro ou professor, ou dizer que há 'prevalência da atividade civil'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "será obrigatoriamente transferida para a reserva remunerada, pois a Constituição proíbe aos militares estaduais qualquer acumulação com cargo público civil.",
+          "distractorAnalysis": "Errada. A EC nº 101/2019 (art. 42, § 3º) autorizou expressamente a acumulação pelos militares estaduais nas hipóteses do art. 37, XVI."
+        },
+        {
+          "letter": "B",
+          "text": "poderá acumular ambos os cargos remunerados, desde que haja compatibilidade de horários e observada a prevalência da atividade militar.",
+          "distractorAnalysis": "Correta. Aplica com precisão o art. 42, § 3º (EC nº 101/2019) combinado com o art. 37, XVI, 'c', da CF/88."
+        },
+        {
+          "letter": "C",
+          "text": "poderá acumular os dois cargos apenas se renunciar ao subsídio de policial militar ou exercer a enfermagem sem remuneração.",
+          "distractorAnalysis": "Errada. A Constituição autoriza a acumulação remunerada de ambos os cargos, observado o teto constitucional."
+        },
+        {
+          "letter": "D",
+          "text": "poderá acumular ambos os cargos com prevalência da atividade hospitalar civil sobre as escalas militares.",
+          "distractorAnalysis": "Errada. O art. 42, § 3º, determina expressamente a PREVALÊNCIA da atividade militar (não da civil)."
+        },
+        {
+          "letter": "E",
+          "text": "só poderia acumular o cargo de policial militar com um cargo de nível médio administrativo, vedada a acumulação com profissão de saúde.",
+          "distractorAnalysis": "Errada. O art. 37, XVI, não permite acumulação com cargo meramente administrativo sem natureza técnica/científica, mas admite expressamente profissão de saúde regulamentada."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Por força do art. 42, § 3º, da CF/88 (EC nº 101/2019), aplica-se aos militares estaduais o art. 37, XVI, permitindo acumulação remunerada com cargo de saúde regulamentado ou professor, havendo compatibilidade de horários e prevalência da atividade militar."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-065",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 65,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta acerca da publicidade dos atos públicos e das sanções por improbidade administrativa, nos termos do art. 37, §§ 1º e 4º, da Constituição Federal.",
+      "objectiveExplanation": "A publicidade oficial deve ter caráter educativo, informativo ou de orientação social, vedada promoção pessoal (art. 37, § 1º); os atos de improbidade administrativa importarão suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal cabível (art. 37, § 4º).",
+      "deepExplanation": "Atenção às duas pegadinhas clássicas dos §§ 1º e 4º do art. 37:\n- § 1º (princípio da impessoalidade na publicidade): a publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deve ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.\n- § 4º (sanções de improbidade — mnemônico SPIR): (1) **S**uspensão dos direitos políticos (NÃO é cassação nem perda!); (2) **P**erda da função pública; (3) **I**ndisponibilidade dos bens; e (4) **R**essarcimento ao erário — na forma e gradação previstas em lei (Lei nº 8.429/1992, profundamente reformada pela Lei nº 14.230/2021, que exige **dolo**!), sem prejuízo da ação penal cabível.",
+      "legalFoundation": "CF/88, art. 37, §§ 1º e 4º (regulamentado pela Lei nº 8.429/1992, alterada pela Lei nº 14.230/2021).",
+      "resolutionStrategy": "1. No § 1º, confira os três objetivos: educativo, informativo ou de orientação social (sem promoção pessoal). 2. No § 4º, memorize SPIR: Suspensão (não cassação/perda!) dos direitos políticos, Perda da função, Indisponibilidade dos bens e Ressarcimento.",
+      "trapAnalysis": "A banca costuma trocar 'suspensão dos direitos políticos' por 'cassação dos direitos políticos' ou afirmar que a improbidade tem natureza penal (ela tem natureza civil/político-administrativa, 'sem prejuízo da ação penal').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os atos de improbidade administrativa acarretam a cassação imediata dos direitos políticos do agente público, mesmo sem trânsito em julgado.",
+          "distractorAnalysis": "Errada. A cassação de direitos políticos é vedada pelo art. 15; o art. 37, § 4º, prevê SUSPENSÃO dos direitos políticos."
+        },
+        {
+          "letter": "B",
+          "text": "As sanções de improbidade administrativa absorvem e impedem o ajuizamento de ação penal correspondente ao mesmo fato.",
+          "distractorAnalysis": "Errada. O § 4º prevê expressamente que as sanções incidem 'sem prejuízo da ação penal cabível' (independência das instâncias)."
+        },
+        {
+          "letter": "C",
+          "text": "A publicidade institucional dos órgãos públicos pode conter o slogan e a foto pessoal do prefeito ou governador para reforçar a transparência eleitoral.",
+          "distractorAnalysis": "Errada. O § 1º proíbe expressamente nomes, símbolos ou imagens que caracterizem promoção pessoal."
+        },
+        {
+          "letter": "D",
+          "text": "A publicidade dos atos e obras dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.",
+          "distractorAnalysis": "Correta. Reproduz integral e literalmente o art. 37, § 1º, da Constituição Federal."
+        },
+        {
+          "letter": "E",
+          "text": "Os atos de improbidade administrativa restringem-se a crimes penais, não importando ressarcimento ao erário nem indisponibilidade de bens.",
+          "distractorAnalysis": "Errada. O art. 37, § 4º, comina expressamente indisponibilidade dos bens e ressarcimento ao erário."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Corresponde literalmente ao disposto no art. 37, § 1º, da Constituição Federal (manifestação direta do princípio da impessoalidade)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-066",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 66,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante patrulhamento regular, uma viatura oficial da Polícia Militar da Bahia colidiu com o automóvel particular de um cidadão estacionado regularmente na via, causando danos materiais comprovados. À luz do art. 37, § 6º, da Constituição Federal, sobre a responsabilidade civil do Estado e eventual direito de regresso contra o policial condutor:",
+      "objectiveExplanation": "As pessoas jurídicas de direito público respondem OBJETIVAMENTE (independentemente de dolo ou culpa) pelos danos que seus agentes, nessa qualidade, causarem a terceiros; assegurado o direito de regresso contra o responsável apenas nos casos de DOLO ou CULPA (responsabilidade subjetiva).",
+      "deepExplanation": "O art. 37, § 6º, adota a **teoria do risco administrativo** (responsabilidade objetiva) para o Estado e as pessoas jurídicas de direito privado prestadoras de serviços públicos: a vítima precisa demonstrar apenas (1) conduta do agente público nessa qualidade, (2) dano e (3) nexo causal — dispensada a prova de culpa ou dolo estatal! Admitem-se excludentes (culpa exclusiva da vítima, caso fortuito/força maior, fato exclusivo de terceiro). Já na ação de regresso contra o agente público (o policial condutor), exige-se prova de **dolo ou culpa** (responsabilidade subjetiva). Além disso, pelo Tema 940 do STF (RE 1.027.633), a ação de indenização deve ser ajuizada diretamente contra o Estado (teoria da dupla garantia), não cabendo acionamento direto do agente.",
+      "legalFoundation": "CF/88, art. 37, § 6º; STF, RE 1.027.633 (Tema 940).",
+      "resolutionStrategy": "1. Separe os dois polos: ESTADO -> responsabilidade OBJETIVA (não exige dolo/culpa); AGENTE (regresso) -> responsabilidade SUBJETIVA (exige dolo ou culpa). 2. Lembre a dupla garantia (STF Tema 940): ação ajuizada contra o Estado.",
+      "trapAnalysis": "A banca costuma trocar 'objetiva' por 'subjetiva' para o Estado, ou retirar o requisito 'dolo ou culpa' na ação regressiva contra o servidor policial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o Estado responde apenas subjetivamente, exigindo-se que o cidadão prove o dolo do policial militar.",
+          "distractorAnalysis": "Errada. A responsabilidade do Estado pelos danos causados por seus agentes é objetiva (independe de dolo ou culpa)."
+        },
+        {
+          "letter": "B",
+          "text": "o direito de regresso do Estado contra o policial condutor é objetivo, independendo da comprovação de dolo ou culpa.",
+          "distractorAnalysis": "Errada. O direito de regresso contra o responsável exige expressamente a comprovação de dolo ou culpa (art. 37, § 6º, parte final)."
+        },
+        {
+          "letter": "C",
+          "text": "o Estado responde objetivamente pelos danos causados pelo agente nessa qualidade, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão a regra constitucional do art. 37, § 6º, da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "as pessoas jurídicas de direito privado prestadoras de serviços públicos não se submetem à responsabilidade civil objetiva.",
+          "distractorAnalysis": "Errada. O art. 37, § 6º, abrange expressamente tanto as PJ de direito público quanto as PJ de direito privado prestadoras de serviços públicos."
+        },
+        {
+          "letter": "E",
+          "text": "o policial responde pessoalmente de forma exclusiva e primária, ficando o Estado isento quando a viatura está em serviço.",
+          "distractorAnalysis": "Errada. Aplica-se a responsabilidade estatal objetiva e a teoria da dupla garantia (STF, Tema 940): o Estado responde perante a vítima."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conforme o art. 37, § 6º, da CF/88, o Estado responde objetivamente pelos danos causados por seus agentes nessa qualidade, com direito de regresso condicionado à prova de dolo ou culpa."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-067",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 67,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 37, § 10, da Constituição Federal, é vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 40 ou dos arts. 42 e 142 com a remuneração de cargo, emprego ou função pública. A Constituição ressalva dessa vedação todos os casos abaixo, EXCETO:",
+      "objectiveExplanation": "As três exceções expressas do art. 37, § 10, são: (1) cargos acumuláveis na forma da Constituição (ex.: dois de professor, saúde); (2) cargos eletivos; e (3) cargos em comissão declarados em lei de livre nomeação e exoneração. NÃO se ressalvam cargos efetivos não acumuláveis (como um segundo cargo técnico administrativo comum).",
+      "deepExplanation": "O art. 37, § 10 (incluído pela EC nº 20/1998), busca coibir a dupla percepção remuneratória envolvendo o regime próprio de previdência civil (art. 40) ou os regimes militares (arts. 42 e 142). Exceções taxativas: (a) cargos acumuláveis na forma da Constituição; (b) cargos eletivos (ex.: policial militar da reserva eleito Deputado ou Vereador); (c) cargos em comissão declarados em lei de livre nomeação e exoneração. Portanto, um policial militar reformado ou servidor aposentado que presta novo concurso para um cargo efetivo NÃO acumulável não pode acumular proventos e remuneração.",
+      "legalFoundation": "CF/88, art. 37, § 10.",
+      "resolutionStrategy": "1. Memorize as 3 exceções do § 10: Acumuláveis + Eletivos + Comissão (mnemônico A-E-C). 2. Identifique a alternativa que traz um cargo efetivo comum não acumulável.",
+      "trapAnalysis": "A banca frequentemente inclui 'cargo efetivo não acumulável obtido mediante novo concurso' como suposta exceção para quem é aposentado/inativo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Novo cargo efetivo administrativo comum, não enquadrado nas hipóteses constitucionais de acumulação, mesmo aprovado em concurso público.",
+          "distractorAnalysis": "Correta (é a exceção incorreta pedida). O art. 37, § 10, veda a percepção simultânea nesse caso; a aprovação em novo concurso não afasta a proibição."
+        },
+        {
+          "letter": "B",
+          "text": "Cargos acumuláveis na forma da Constituição (como dois cargos de professor ou de profissionais de saúde).",
+          "distractorAnalysis": "Errada para o comando (é exceção válida). Expressamente ressalvada no art. 37, § 10."
+        },
+        {
+          "letter": "C",
+          "text": "Cargos eletivos (como Deputado Estadual ou Prefeito).",
+          "distractorAnalysis": "Errada para o comando (é exceção válida). Expressamente ressalvada no art. 37, § 10."
+        },
+        {
+          "letter": "D",
+          "text": "Cargos em comissão declarados em lei de livre nomeação e exoneração.",
+          "distractorAnalysis": "Errada para o comando (é exceção válida). Expressamente ressalvada no art. 37, § 10."
+        },
+        {
+          "letter": "E",
+          "text": "Cargo de professor acumulado com proventos de aposentadoria de outro cargo técnico ou científico.",
+          "distractorAnalysis": "Errada para o comando (é exceção válida). Trata-se de cargos acumuláveis na forma do art. 37, XVI, 'b', ressalvados pelo § 10."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 37, § 10, ressalva apenas os cargos acumuláveis, os cargos eletivos e os cargos em comissão; novo cargo efetivo não acumulável submete-se à vedação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-068",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 68,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 42, caput e § 1º, da Constituição Federal, os membros das Polícias Militares e dos Corpos de Bombeiros Militares, instituições organizadas com base na hierarquia e disciplina, são militares dos Estados, do Distrito Federal e dos Territórios. Sobre seu regime constitucional, assinale a alternativa correta.",
+      "objectiveExplanation": "As patentes dos oficiais das Polícias Militares e dos Corpos de Bombeiros Militares são conferidas pelos respectivos Governadores (art. 42, § 1º), e lei estadual específica disporá sobre o ingresso, limites de idade, estabilidade e demais condições de transferência para a inatividade.",
+      "deepExplanation": "O art. 42 disciplina os militares estaduais (PM e CBM — atenção: Polícias Civis e Polícias Penais NÃO são militares!). Pontos-chave do art. 42, § 1º:\n1. Aplicam-se aos militares estaduais as regras do art. 14, § 8º (elegibilidade) e do art. 40, § 9º (tempo de serviço), bem como o art. 142, §§ 2º e 3º (vedação a HC sobre mérito disciplinar, sindicalização/greve/partido, perda de posto/patente, etc.).\n2. As **patentes dos oficiais** são conferidas pelos respectivos **Governadores** (e NÃO pelo Presidente da República nem pelo Comandante-Geral!).\n3. Cabe à **lei estadual específica** dispor sobre ingresso, estabilidade, direitos, deveres e limites etários para admissão na PM e CBM (observada a reserva legal: edital sozinho não pode criar limite de idade sem previsão em lei — Súmula 683 do STF!).",
+      "legalFoundation": "CF/88, art. 42, caput e § 1º (c/c art. 142, § 3º, X).",
+      "resolutionStrategy": "1. Confira quem confere patente aos oficiais da PM/CBM: Governadores (nunca Presidente!). 2. Confira quais forças são militares estaduais: apenas PM e CBM. 3. Confira a exigência de lei estadual específica (não mero edital ou decreto).",
+      "trapAnalysis": "A banca costuma trocar 'Governadores' por 'Presidente da República' (competência restrita às Forças Armadas) ou por 'Comandante-Geral da PM', ou incluir Polícia Penal/Civil no art. 42.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As patentes dos oficiais da Polícia Militar da Bahia são conferidas pelo Presidente da República, por se tratar de força auxiliar do Exército.",
+          "distractorAnalysis": "Errada. O art. 42, § 1º, dispõe expressamente que as patentes dos oficiais estaduais são conferidas pelos respectivos Governadores."
+        },
+        {
+          "letter": "B",
+          "text": "Os policiais civis e os policiais penais estaduais integram o conceito constitucional de militares dos Estados previsto no art. 42.",
+          "distractorAnalysis": "Errada. São militares estaduais apenas os membros das Polícias Militares e dos Corpos de Bombeiros Militares."
+        },
+        {
+          "letter": "C",
+          "text": "A fixação de limites de idade para ingresso na Polícia Militar pode ser realizada exclusivamente por edital do concurso, dispensada lei estadual.",
+          "distractorAnalysis": "Errada. O art. 42, § 1º, c/c art. 142, § 3º, X, exige lei estadual específica (conforme reafirmado pela jurisprudência do STF)."
+        },
+        {
+          "letter": "D",
+          "text": "Os Corpos de Bombeiros Militares não são organizados com base na hierarquia e disciplina, diferentemente das Polícias Militares.",
+          "distractorAnalysis": "Errada. Tanto as PMs quanto os CBMs são instituições organizadas com base na hierarquia e disciplina (art. 42, caput)."
+        },
+        {
+          "letter": "E",
+          "text": "As patentes dos oficiais das Polícias Militares e dos Corpos de Bombeiros Militares são conferidas pelos respectivos Governadores, aplicando-se-lhes, além do que vier a ser fixado em lei estadual específica, as disposições do art. 142, §§ 2º e 3º.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão o caput e o § 1º do art. 42 da Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Corresponde literalmente ao disposto no art. 42, § 1º, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-069",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 69,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em virtude do disposto no art. 42, § 1º, combinado com o art. 142, § 3º, incisos IV e V, da Constituição Federal, ao policial militar estadual em serviço ativo são expressamente PROIBIDAS:",
+      "objectiveExplanation": "Pelo art. 142, § 3º, IV e V (aplicável aos militares estaduais por força do art. 42, § 1º), ao militar são proibidas a sindicalização e a greve (IV) e, enquanto em serviço ativo, a filiação a partidos políticos (V).",
+      "deepExplanation": "Diferença fundamental entre militar da ativa e servidor público civil:\n- **Sindicalização e greve** (art. 142, § 3º, IV): proibidas ao militar (mas atenção: militares PODEM criar **associações** civis representativas, desde que sem caráter sindical ou paramilitar!).\n- **Filiação a partidos políticos** (art. 142, § 3º, V): proibida **enquanto em serviço ativo**. Se o militar passar para a inatividade (reserva ou reforma), pode filiar-se normalmente! E se quiser concorrer a cargo eletivo estando na ativa (art. 14, § 8º), dispensa-se a filiação prévia de 6 meses (basta o registro de candidatura após convenção partidária, segundo o TSE).",
+      "legalFoundation": "CF/88, art. 42, § 1º, c/c art. 142, § 3º, incisos IV e V.",
+      "resolutionStrategy": "1. Memorize o tripé proibido ao militar da ativa: Sindicalização + Greve + Filiação partidária. 2. Lembre que associação civil lícita NÃO é proibida. 3. Lembre que a proibição de filiação partidária vale apenas ENQUANTO EM SERVIÇO ATIVO.",
+      "trapAnalysis": "A banca costuma trocar 'sindicalização' por 'qualquer associação civil', ou estender a proibição de filiação partidária aos militares já transferidos para a reserva/reforma.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a sindicalização, a greve e a participação em associações beneficentes civis.",
+          "distractorAnalysis": "Errada. A Constituição proíbe a sindicalização e a greve, mas não veda associações civis beneficentes ou recreativas sem caráter paramilitar."
+        },
+        {
+          "letter": "B",
+          "text": "a sindicalização, a greve e, enquanto em serviço ativo, a filiação a partidos políticos.",
+          "distractorAnalysis": "Correta. Reproduz literalmente os incisos IV e V do § 3º do art. 142, aplicáveis à PM e ao CBM pelo art. 42, § 1º."
+        },
+        {
+          "letter": "C",
+          "text": "a greve e a filiação partidária inclusive após a passagem para a reserva remunerada ou reforma.",
+          "distractorAnalysis": "Errada. A vedação à filiação partidária vigora apenas 'enquanto em serviço ativo'; militares inativos podem filiar-se normalmente."
+        },
+        {
+          "letter": "D",
+          "text": "o direito de votar nas eleições gerais e municipais, ainda que não sejam conscritos.",
+          "distractorAnalysis": "Errada. Militares efetivos maiores de 18 anos têm alistamento e voto obrigatórios."
+        },
+        {
+          "letter": "E",
+          "text": "a sindicalização e a greve, sendo-lhes contudo assegurada a livre filiação partidária desde o ingresso na academia militar.",
+          "distractorAnalysis": "Errada. Enquanto em serviço ativo, é expressamente proibida a filiação a partidos políticos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Conforme o art. 42, § 1º, c/c art. 142, § 3º, IV e V, da CF/88, são vedadas ao militar a sindicalização, a greve e, enquanto em serviço ativo, a filiação a partidos políticos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-070",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 70,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca da perda do posto e da patente dos oficiais militares (art. 142, § 3º, incisos VI e VII, c/c art. 42, § 1º, e art. 125, § 4º, da CF/88), assinale a alternativa correta.",
+      "objectiveExplanation": "O oficial só perderá o posto e a patente se for julgado indigno do oficialato ou com ele incompatível, por decisão de tribunal militar de caráter permanente, em tempo de paz, ou de tribunal especial, em tempo de guerra (VI) — e o oficial condenado na justiça comum ou militar a pena privativa de liberdade superior a dois anos será submetido ao mesmo julgamento (VII).",
+      "deepExplanation": "Duas regras clássicas sobre perda de posto e patente dos **oficiais** (atenção: praças da PM/CBM têm sua perda de graduação decidida pelo Tribunal de Justiça ou Tribunal de Justiça Militar — art. 125, § 4º!):\n- Inciso VI: perda do posto e da patente SOMENTE se julgado indigno do oficialato ou com ele incompatível, por decisão de **tribunal militar de caráter permanente** (ou Tribunal de Justiça nos Estados sem TJM — como a Bahia!), em tempo de paz, ou de **tribunal especial**, em tempo de guerra.\n- Inciso VII: o oficial condenado na justiça comum ou militar a **pena privativa de liberdade superior a dois anos**, por sentença transitada em julgado, será submetido ao julgamento previsto no inciso VI (não perde a patente automaticamente pelo juiz de 1º grau!).",
+      "legalFoundation": "CF/88, art. 142, § 3º, incisos VI e VII, c/c art. 42, § 1º, e art. 125, § 4º.",
+      "resolutionStrategy": "1. Confira que o Governador NÃO pode cassar patente por ato administrativo. 2. Confira o prazo do inciso VII: pena privativa de liberdade SUPERIOR a 2 anos (não 1, não 4 anos). 3. Confira que a condenação transitada em julgado apenas SUBMETE o oficial ao julgamento do tribunal (não gera perda automática).",
+      "trapAnalysis": "A banca costuma trocar 'superior a dois anos' por 'superior a um ano' ou 'quatro anos', ou afirmar que o Governador ou o juiz de primeiro grau decreta automaticamente a perda da patente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Governador do Estado pode cassar administrativamente a patente de oficial da PMBA por meio de decreto motivado, dispensada decisão judicial.",
+          "distractorAnalysis": "Errada. A perda do posto e da patente exige decisão de tribunal competente (inciso VI), não cabendo decreto administrativo do Governador."
+        },
+        {
+          "letter": "B",
+          "text": "O oficial condenado em primeira instância a qualquer pena de detenção perde automaticamente o posto e a patente.",
+          "distractorAnalysis": "Errada. Exige-se sentença transitada em julgado a pena privativa de liberdade SUPERIOR a 2 anos, e ainda assim o oficial é submetido ao julgamento do tribunal competente (não há perda automática)."
+        },
+        {
+          "letter": "C",
+          "text": "A submissão do oficial ao julgamento de indignidade exige condenação definitiva a pena privativa de liberdade superior a quatro anos.",
+          "distractorAnalysis": "Errada. O limite constitucional previsto no art. 142, § 3º, VII, é pena privativa de liberdade SUPERIOR A DOIS ANOS."
+        },
+        {
+          "letter": "D",
+          "text": "O oficial só perderá o posto e a patente se for julgado indigno do oficialato ou com ele incompatível por decisão do tribunal competente, sendo a ele submetido o oficial condenado definitivamente, na justiça comum ou militar, a pena privativa de liberdade superior a dois anos.",
+          "distractorAnalysis": "Correta. Expressa com exatidão os incisos VI e VII do § 3º do art. 142, combinados com o art. 42, § 1º, e o art. 125, § 4º, da CF/88."
+        },
+        {
+          "letter": "E",
+          "text": "A perda do posto e da patente em tempo de paz é decidida por tribunal especial temporário criado pelo Ministro da Defesa.",
+          "distractorAnalysis": "Errada. Em tempo de paz, decide o tribunal militar de caráter permanente (ou TJ nos Estados sem TJM); tribunal especial apenas em tempo de guerra."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Corresponde exatamente às garantias dos incisos VI e VII do § 3º do art. 142, aplicáveis aos oficiais estaduais por força do art. 42, § 1º, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-071",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 71,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 142, § 3º, incisos II e III, da Constituição Federal (ressalvada a hipótese de acumulação constitucional permitida pela EC nº 101/2019 aos militares estaduais), o militar em atividade que tomar posse em cargo ou emprego público civil PERMANENTE, e aquele que tomar posse em cargo civil TEMPORÁRIO não eletivo, serão, respectivamente:",
+      "objectiveExplanation": "Pelo inciso II, posse em cargo civil PERMANENTE (fora das acumulações lícitas) = transferido para a RESERVA, nos termos da lei. Pelo inciso III, posse em cargo civil TEMPORÁRIO não eletivo = ficará agregado ao respectivo quadro, somente podendo ser promovido por antiguidade, e após DOIS anos de afastamento (contínuos ou não), será transferido para a reserva.",
+      "deepExplanation": "Quadro comparativo essencial do art. 142, § 3º, II e III:\n- **Cargo/emprego civil permanente** (inciso II): transferido para a **reserva**, nos termos da lei (salvo, para militares estaduais, a cumulação lícita do art. 42, § 3º / EC 101/2019).\n- **Cargo/emprego/função civil temporária, não eletiva** (inciso III — inclusive da administração indireta): fica **agregado** ao respectivo quadro; enquanto nessa situação, somente poderá ser **promovido por antiguidade** (não por merecimento!), contando-se-lhe o tempo de serviço apenas para essa promoção e transferência para a reserva; **depois de 2 anos de afastamento, contínuos ou não**, será **transferido para a reserva**, nos termos da lei.",
+      "legalFoundation": "CF/88, art. 142, § 3º, incisos II e III (c/c art. 42, § 1º e § 3º).",
+      "resolutionStrategy": "1. Permanente -> TRANSFERIDO PARA A RESERVA imediatamente. 2. Temporário não eletivo -> AGREGADO + promoção só por antiguidade + após 2 ANOS de afastamento (contínuos ou não) vai para a reserva.",
+      "trapAnalysis": "A banca costuma trocar '2 anos' por '4 anos' ou '1 ano', trocar 'antiguidade' por 'merecimento', ou dizer que o militar em cargo permanente é 'demitido a bem do serviço' ou 'agregado'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "demitido ex officio; e licenciado por prazo indeterminado com promoção por merecimento.",
+          "distractorAnalysis": "Errada. Em cargo permanente ocorre transferência para a reserva (não demissão ex officio), e em cargo temporário a promoção é apenas por antiguidade."
+        },
+        {
+          "letter": "B",
+          "text": "agregado por até quatro anos; e transferido imediatamente para a reserva.",
+          "distractorAnalysis": "Errada. Inverte as situações dos incisos II e III e altera o prazo de 2 anos para 4 anos."
+        },
+        {
+          "letter": "C",
+          "text": "transferido para a reserva, nos termos da lei; e agregado ao respectivo quadro, podendo ser promovido apenas por antiguidade até completar dois anos de afastamento, contínuos ou não, quando será transferido para a reserva.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão os incisos II e III do § 3º do art. 142 da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "reformado por invalidez administrativa; e promovido exclusivamente por merecimento durante cinco anos.",
+          "distractorAnalysis": "Errada. Não há reforma por invalidez nem promoção por merecimento ou prazo de cinco anos."
+        },
+        {
+          "letter": "E",
+          "text": "transferido para a reserva; e agregado sem limite temporal, podendo retornar ao serviço ativo mesmo após dez anos de afastamento.",
+          "distractorAnalysis": "Errada. O afastamento temporário encontra limite expresso de 2 anos (contínuos ou não), após o qual ocorre transferência para a reserva."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Reflete literalmente os incisos II e III do § 3º do art. 142 da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-072",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 72,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 42, § 2º, e do art. 142, § 2º, da Constituição Federal, assinale a alternativa correta acerca dos pensionistas dos militares estaduais e do cabimento de habeas corpus disciplinar.",
+      "objectiveExplanation": "Aos pensionistas dos militares dos Estados, do DF e dos Territórios aplica-se o que for fixado em lei específica do respectivo ente estatal (art. 42, § 2º); e não caberá habeas corpus em relação a punições disciplinares militares (art. 142, § 2º — vedação que, segundo o STF, alcança o mérito, não impedindo exame da legalidade).",
+      "deepExplanation": "Dois dispositivos curtos mas muito cobrados:\n- **Art. 42, § 2º** (redação dada pela EC nº 41/2003): aos pensionistas dos militares dos Estados, do Distrito Federal e dos Territórios aplica-se o que for fixado em **lei específica do respectivo ente estatal** (não mais as regras previdenciárias civis gerais do art. 40!).\n- **Art. 142, § 2º**: não caberá habeas corpus em relação a punições disciplinares militares (ressalvado o entendimento consolidado do STF de que cabe HC exclusivamente para aferir a **legalidade** formal — competência, hierarquia, forma e previsão legal —, jamais para discutir o **mérito** da sanção disciplinar).",
+      "legalFoundation": "CF/88, art. 42, § 2º (EC 41/2003), e art. 142, § 2º.",
+      "resolutionStrategy": "1. Confira a competência para regular pensão de militar estadual: lei específica do respectivo ente estatal. 2. Confira a regra do HC militar: texto veda contra punição disciplinar, sendo admitido pelo STF apenas quanto à legalidade.",
+      "trapAnalysis": "A banca costuma trocar 'lei específica do respectivo ente estatal' por 'lei complementar federal única' ou por 'regras do Regime Geral de Previdência Social (RGPS)'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os pensionistas dos militares estaduais submetem-se obrigatoriamente às normas previdenciárias do Regime Geral de Previdência Social (INSS).",
+          "distractorAnalysis": "Errada. Submetem-se ao que for fixado em lei específica do respectivo ente estatal (art. 42, § 2º)."
+        },
+        {
+          "letter": "B",
+          "text": "O art. 142, § 2º, proíbe o mandado de segurança e a ação ordinária contra qualquer ato administrativo de comandante militar.",
+          "distractorAnalysis": "Errada. O § 2º refere-se exclusivamente ao habeas corpus em relação a punições disciplinares militares."
+        },
+        {
+          "letter": "C",
+          "text": "A pensão dos dependentes de policiais militares estaduais é disciplinada diretamente por decreto do Comandante-Geral da Corporação.",
+          "distractorAnalysis": "Errada. O art. 42, § 2º, exige lei específica do respectivo ente estatal (reserva legal)."
+        },
+        {
+          "letter": "D",
+          "text": "Em relação às punições disciplinares militares, o STF autoriza o uso do habeas corpus para reavaliar a conveniência, oportunidade e justiça do mérito disciplinar.",
+          "distractorAnalysis": "Errada. O mérito da punição disciplinar militar é imune ao habeas corpus; admite-se controle judicial apenas sobre a legalidade do ato."
+        },
+        {
+          "letter": "E",
+          "text": "Aos pensionistas dos militares dos Estados, do Distrito Federal e dos Territórios aplica-se o que for fixado em lei específica do respectivo ente estatal, e não cabe habeas corpus em relação ao mérito das punições disciplinares militares.",
+          "distractorAnalysis": "Correta. Integra fielmente o art. 42, § 2º, e o art. 142, § 2º (com a interpretação consolidada do STF)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme o art. 42, § 2º, a matéria previdenciária dos pensionistas militares estaduais compete à lei específica do respectivo ente estatal, e pelo art. 142, § 2º, não cabe HC quanto ao mérito de punições disciplinares militares."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-073",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 73,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "De acordo com o art. 142, caput e § 1º, da Constituição Federal, as Forças Armadas constituem instituições nacionais permanentes e regulares, organizadas com base na hierarquia e na disciplina, sob a autoridade suprema do Presidente da República. Elas são compostas por:",
+      "objectiveExplanation": "As Forças Armadas são constituídas pela Marinha, pelo Exército e pela Aeronáutica (art. 142, caput) e destinam-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa de qualquer destes, da lei e da ordem. Lei complementar estabelecerá as normas gerais sobre seu preparo e emprego (§ 1º).",
+      "deepExplanation": "Atenção à distinção entre **Forças Armadas** (art. 142 — Marinha, Exército e Aeronáutica, de âmbito federal, sob autoridade suprema do Presidente da República) e **forças auxiliares e reserva do Exército** (art. 144, § 6º — Polícias Militares e Corpos de Bombeiros Militares estaduais e do DF, subordinados aos Governadores!). As PMs e CBMs NÃO compõem diretamente as Forças Armadas. Além disso, as normas gerais sobre organização, preparo e emprego das Forças Armadas são estabelecidas por **lei complementar** (art. 142, § 1º).",
+      "legalFoundation": "CF/88, art. 142, caput e § 1º.",
+      "resolutionStrategy": "1. Confira as 3 Forças Armadas: Marinha, Exército e Aeronáutica (exclua PM, CBM e Polícia Federal!). 2. Confira a espécie normativa do § 1º: lei complementar.",
+      "trapAnalysis": "Em concursos da PMBA, a banca adora incluir 'Polícias Militares' ou 'Polícia Federal' na lista de componentes das Forças Armadas, ou trocar 'lei complementar' por 'lei ordinária'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Marinha, Exército e Aeronáutica, destinando-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa de qualquer destes, da lei e da ordem.",
+          "distractorAnalysis": "Correta. Reproduz integral e literalmente o caput do art. 142 da Constituição Federal."
+        },
+        {
+          "letter": "B",
+          "text": "Marinha, Exército, Aeronáutica e Polícias Militares dos Estados.",
+          "distractorAnalysis": "Errada. As Polícias Militares são órgãos estaduais de segurança pública (art. 144, V), forças auxiliares e reserva do Exército, não integrando o tripé das Forças Armadas."
+        },
+        {
+          "letter": "C",
+          "text": "Exército, Aeronáutica, Marinha e Polícia Federal, sob autoridade suprema do Ministro da Defesa.",
+          "distractorAnalysis": "Errada. A Polícia Federal não integra as Forças Armadas, e a autoridade suprema constitucional é o Presidente da República."
+        },
+        {
+          "letter": "D",
+          "text": "Marinha, Exército e Aeronáutica, com normas gerais de preparo e emprego definidas por decreto autônomo presidencial.",
+          "distractorAnalysis": "Errada. O art. 142, § 1º, exige expressamente LEI COMPLEMENTAR para estabelecer tais normas gerais."
+        },
+        {
+          "letter": "E",
+          "text": "Forças federais destinadas exclusivamente à polícia judiciária da União e ao patrulhamento ostensivo das rodovias federais.",
+          "distractorAnalysis": "Errada. Essas atribuições pertencem à Polícia Federal e à Polícia Rodoviária Federal (art. 144, §§ 1º e 2º)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Corresponde literalmente ao art. 142, caput, da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-074",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01", "DCON-SEG-01"],
+      "questionNumber": 74,
+      "questionType": "itens_i_ii_iii",
+      "commandType": "judge",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Julgue os itens a seguir acerca das diferenças constitucionais entre servidores públicos civis (art. 37) e militares estaduais (art. 42):\n\nI. Enquanto o servidor público civil possui direito à livre associação sindical, ao militar estadual são vedadas a sindicalização e a greve.\nII. Aos militares dos Estados aplica-se a regra de acumulação remunerada de cargos do art. 37, XVI, com prevalência da atividade militar.\nIII. Os militares estaduais da ativa possuem direito à livre filiação a partidos políticos, assim como os servidores civis.\n\nEstá correto o que se afirma em:",
+      "objectiveExplanation": "Os itens I e II estão corretos (art. 37, VI; art. 42, § 1º c/c art. 142, § 3º, IV; e art. 42, § 3º incluído pela EC 101/2019). O item III está errado porque ao militar em serviço ativo é expressamente PROIBIDA a filiação a partidos políticos (art. 142, § 3º, V).",
+      "deepExplanation": "Excelente revisão integradora para a PMBA:\n- Item I (Verdadeiro): art. 37, VI (livre sindicalização civil) vs. art. 142, § 3º, IV c/c art. 42, § 1º (vedação absoluta de sindicalização e greve militar).\n- Item II (Verdadeiro): art. 42, § 3º (incluído pela EC nº 101/2019) — acumulação lícita nos termos do art. 37, XVI, com prevalência da atividade militar.\n- Item III (Falso): art. 142, § 3º, V c/c art. 42, § 1º — proibida a filiação partidária enquanto o militar estiver em serviço ativo.",
+      "legalFoundation": "CF/88, art. 37, VI e XVI; art. 42, §§ 1º e 3º (EC nº 101/2019); art. 142, § 3º, IV e V.",
+      "resolutionStrategy": "1. Confira I: sindicalização civil x vedação militar (V). 2. Confira II: EC 101/2019 no art. 42, § 3º (V). 3. Confira III: filiação partidária de militar da ativa é vedada (F).",
+      "trapAnalysis": "Muitos candidatos ainda desconhecem a EC 101/2019 (item II) ou esquecem a vedação de filiação partidária enquanto o militar está na ativa (item III).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, apenas.",
+          "distractorAnalysis": "Errada. O item II também é verdadeiro por força da EC nº 101/2019 (art. 42, § 3º)."
+        },
+        {
+          "letter": "B",
+          "text": "II e III, apenas.",
+          "distractorAnalysis": "Errada. O item I é verdadeiro e o item III é falso."
+        },
+        {
+          "letter": "C",
+          "text": "I e III, apenas.",
+          "distractorAnalysis": "Errada. O item III viola a vedação expressa do art. 142, § 3º, V."
+        },
+        {
+          "letter": "D",
+          "text": "I e II, apenas.",
+          "distractorAnalysis": "Correta. Os itens I e II refletem exatamente a Constituição Federal vigente (inclusive pós-EC nº 101/2019); apenas o III é falso."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III.",
+          "distractorAnalysis": "Errada. O item III é falso porque o militar em serviço ativo não pode filiar-se a partido político."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Somente I e II estão corretos; o item III contraria o art. 142, § 3º, V, c/c art. 42, § 1º, da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-075",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-DIRF-01"],
+      "questionNumber": 75,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta acerca da vedação ao efeito cascata e da irredutibilidade de vencimentos previstas no art. 37, incisos XIV e XV, da Constituição Federal.",
+      "objectiveExplanation": "Os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores (XIV — vedação ao efeito cascata); e o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, ressalvadas as exceções constitucionais expressas (XV).",
+      "deepExplanation": "Dois incisos do art. 37 muito cobrados pela FCC em questões de Administração Pública:\n- **Inciso XIV (vedação ao efeito cascata / repique)**: acréscimos pecuniários (ex.: adicional por tempo de serviço) NÃO incidem sobre outros acréscimos — devem incidir sempre apenas sobre o vencimento básico.\n- **Inciso XV (irredutibilidade remuneratória)**: assegura irredutibilidade nominal (não garante recomposição inflacionária automática!), ressalvando as regras do teto (art. 37, XI), vedação ao efeito cascata (XIV), além dos arts. 39, § 4º, 150, II, 153, III e 153, § 2º, I (imposto de renda!).",
+      "legalFoundation": "CF/88, art. 37, incisos XIV e XV.",
+      "resolutionStrategy": "1. Lembre que o 'efeito cascata' (acréscimo sobre acréscimo) é expressamente proibido pelo inciso XIV. 2. Lembre que a irredutibilidade do inciso XV é relativa/nominal, comportando descontos tributários e ajuste ao teto.",
+      "trapAnalysis": "A banca costuma afirmar que a irredutibilidade é absoluta (impedindo cobrança de imposto de renda ou corte de excesso acima do teto) ou permitir 'acréscimo sobre acréscimo' por lei estadual.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lei estadual pode autorizar o cálculo de quinquênios incidindo sobre outros adicionais já incorporados, formando o efeito cascata remuneratório.",
+          "distractorAnalysis": "Errada. O art. 37, XIV, proíbe expressamente computar ou acumular acréscimos pecuniários para fins de concessão de acréscimos ulteriores."
+        },
+        {
+          "letter": "B",
+          "text": "Os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores, sendo os vencimentos irredutíveis, ressalvadas as exceções previstas na Constituição.",
+          "distractorAnalysis": "Correta. Reproduz com fidelidade o disposto nos incisos XIV e XV do art. 37 da Constituição Federal."
+        },
+        {
+          "letter": "C",
+          "text": "A garantia de irredutibilidade de vencimentos impede a incidência do imposto de renda e a aplicação do teto remuneratório constitucional.",
+          "distractorAnalysis": "Errada. O próprio inciso XV ressalva expressamente o teto (art. 37, XI), a vedação ao efeito cascata (XIV) e o imposto de renda (art. 153, III)."
+        },
+        {
+          "letter": "D",
+          "text": "A irredutibilidade prevista no art. 37, XV, assegura recomposição inflacionária mensal automática acima do teto estadual.",
+          "distractorAnalysis": "Errada. A irredutibilidade protege o valor nominal da remuneração, não impondo indexação inflacionária automática."
+        },
+        {
+          "letter": "E",
+          "text": "O inciso XV protege exclusivamente os ocupantes de cargos efetivos, não alcançando empregados públicos nem subsídios.",
+          "distractorAnalysis": "Errada. O dispositivo menciona expressamente 'o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Corresponde literalmente ao conteúdo dos incisos XIV e XV do art. 37 da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-076",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 76,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 144, caput e incisos I a VI, da Constituição Federal (após a Emenda Constitucional nº 104/2019), a segurança pública é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio através de órgãos enumerados em rol taxativo. NÃO consta desse rol literal dos incisos I a VI:",
+      "objectiveExplanation": "Os incisos I a VI do art. 144 elencam taxativamente: I - Polícia Federal; II - Polícia Rodoviária Federal; III - Polícia Ferroviária Federal; IV - Polícias Civis; V - Polícias Militares e Corpos de Bombeiros Militares; VI - Polícias Penais federal, estaduais e distrital (EC 104/2019). As Guardas Municipais estão previstas no § 8º (e não no caput), e as Forças Armadas estão no art. 142.",
+      "deepExplanation": "Questão campeã absoluta em provas da PMBA (tanto FCC quanto IBFC)! O STF firmou entendimento de que o rol dos incisos I a VI do caput do art. 144 é **taxativo** (não podendo os Estados criar novos órgãos policiais não previstos na CF/88, salvo a constitucionalização das Polícias Penais pela EC 104/2019!). Atenção especial a quem **NÃO** está nos incisos I a VI do art. 144: (1) Guardas Municipais (estão no § 8º do art. 144!); (2) Forças Armadas (art. 142); (3) Polícia Legislativa (arts. 51 e 52); (4) Agência Brasileira de Inteligência (ABIN).",
+      "legalFoundation": "CF/88, art. 144, caput e incisos I a VI (redação dada pela EC nº 104/2019).",
+      "resolutionStrategy": "1. Memorize os 6 incisos: PF, PRF, PFF, PC, PM/CBM, Polícias Penais (EC 104/2019). 2. Identifique imediatamente que 'Guardas Municipais' figuram no § 8º — nunca nos incisos I a VI!",
+      "trapAnalysis": "A pegadinha mais clássica de Direito Constitucional policial: incluir Guardas Municipais ou Forças Armadas no rol dos incisos I a VI do art. 144, ou omitir as Polícias Penais (incluídas pela EC 104/2019).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Polícia Ferroviária Federal.",
+          "distractorAnalysis": "Errada para o comando (consta do rol). Prevista expressamente no art. 144, inciso III."
+        },
+        {
+          "letter": "B",
+          "text": "Corpos de Bombeiros Militares.",
+          "distractorAnalysis": "Errada para o comando (consta do rol). Previstos expressamente no art. 144, inciso V."
+        },
+        {
+          "letter": "C",
+          "text": "Polícias Penais federal, estaduais e distrital.",
+          "distractorAnalysis": "Errada para o comando (consta do rol). Incluídas no art. 144, inciso VI, pela EC nº 104/2019."
+        },
+        {
+          "letter": "D",
+          "text": "Polícia Rodoviária Federal.",
+          "distractorAnalysis": "Errada para o comando (consta do rol). Prevista expressamente no art. 144, inciso II."
+        },
+        {
+          "letter": "E",
+          "text": "Guardas Municipais.",
+          "distractorAnalysis": "Correta (é a exceção pedida). As Guardas Municipais não integram o rol literal dos incisos I a VI do caput do art. 144, sendo disciplinadas separadamente no § 8º do mesmo artigo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O rol taxativo dos incisos I a VI do art. 144 inclui PF, PRF, PFF, PC, PM/CBM e Polícias Penais (EC 104/2019); as Guardas Municipais são tratadas no § 8º."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-077",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 77,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca da Polícia Federal (art. 144, § 1º, incisos I a IV, da CF/88), assinale a alternativa correta.",
+      "objectiveExplanation": "A Polícia Federal exerce, com EXCLUSIVIDADE, as funções de polícia judiciária da União (IV), além de apurar infrações penais contra a ordem política e social ou em detrimento da União, prevenir e reprimir tráfico ilícito de drogas/contrabando/descaminho e exercer polícia marítima, aeroportuária e de fronteiras.",
+      "deepExplanation": "Atenção ao advérbio **exclusivamente** no inciso IV do § 1º do art. 144!\nSão competências constitucionais da PF (instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira):\nI - apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União (e autarquias/empresas públicas federais — atenção: **NÃO** inclui sociedades de economia mista federais como Banco do Brasil e Petrobras, salvo repercussão interestadual/internacional!), bem como outras infrações com repercussão interestadual ou internacional que exijam repressão uniforme;\nII - prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência;\nIII - exercer as funções de polícia marítima, aeroportuária e de fronteiras;\nIV - exercer, **com exclusividade**, as funções de polícia judiciária da União.",
+      "legalFoundation": "CF/88, art. 144, § 1º, incisos I a IV.",
+      "resolutionStrategy": "1. Lembre a palavra-chave 'EXCLUSIVIDADE' = polícia judiciária da União (IV). 2. Lembre que o inciso I NÃO abrange automaticamente sociedades de economia mista federais. 3. Lembre que a repressão ao tráfico/contrabando não exclui outros órgãos (PM, PC, Receita Federal).",
+      "trapAnalysis": "A banca costuma incluir 'sociedades de economia mista' no inciso I, dizer que a PF combate o tráfico 'com exclusividade' (errado: 'sem prejuízo da ação fazendária e de outros órgãos'), ou negar exclusividade na polícia judiciária da União.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cabe à Polícia Federal prevenir e reprimir, com exclusividade absoluta, o tráfico ilícito de entorpecentes em todo o território nacional.",
+          "distractorAnalysis": "Errada. O inciso II ressalva expressamente 'sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência'."
+        },
+        {
+          "letter": "B",
+          "text": "Compete à Polícia Federal exercer, com exclusividade, as funções de polícia judiciária da União, bem como as funções de polícia marítima, aeroportuária e de fronteiras.",
+          "distractorAnalysis": "Correta. Reproduz com fidelidade os incisos III e IV do § 1º do art. 144 da Constituição Federal."
+        },
+        {
+          "letter": "C",
+          "text": "A competência da Polícia Federal prevista no inciso I alcança automaticamente crimes contra bens e interesses de sociedades de economia mista federais.",
+          "distractorAnalysis": "Errada. O inciso I menciona apenas entidades autárquicas e empresas públicas da União (não abrange sociedades de economia mista, como Banco do Brasil ou Petrobras)."
+        },
+        {
+          "letter": "D",
+          "text": "A Polícia Federal é órgão estadual subordinado aos Governadores quando atua nas regiões de fronteira.",
+          "distractorAnalysis": "Errada. A PF é órgão permanente, organizado e mantido pela União (federal)."
+        },
+        {
+          "letter": "E",
+          "text": "O patrulhamento ostensivo das rodovias federais é atribuição constitucional primária da Polícia Federal.",
+          "distractorAnalysis": "Errada. O patrulhamento ostensivo das rodovias federais cabe à Polícia Rodoviária Federal (art. 144, § 2º)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Corresponde literalmente aos incisos III e IV do § 1º do art. 144 da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-078",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 78,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a Polícia Rodoviária Federal (PRF) e a Polícia Ferroviária Federal (PFF), disciplinadas no art. 144, §§ 2º e 3º, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "Tanto a PRF quanto a PFF são órgãos permanentes, organizados e mantidos pela União e estruturados em carreira, destinando-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais (§ 2º) e das ferrovias federais (§ 3º), respectivamente.",
+      "deepExplanation": "Atenção à distinção entre **polícia ostensiva** (preventiva/patrulhamento) e **polícia judiciária** (investigativa): PRF e PFF exercem **patrulhamento ostensivo** (e NÃO função de polícia judiciária/inquérito policial — exclusiva da PF no plano federal!). Ambas são órgãos permanentes, organizados e mantidos pela **União** e estruturados em carreira.",
+      "legalFoundation": "CF/88, art. 144, §§ 2º e 3º.",
+      "resolutionStrategy": "1. Confira a função de PRF e PFF: patrulhamento OSTENSIVO (não investigação/polícia judiciária). 2. Confira o âmbito: rodovias/ferrovias FEDERAIS (não estaduais). 3. Confira quem mantém: União.",
+      "trapAnalysis": "A banca costuma atribuir função de polícia judiciária/investigação à PRF ou incluir rodovias estaduais e municipais em sua atribuição constitucional.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A PRF destina-se ao patrulhamento ostensivo das rodovias federais e estaduais, exercendo concorrentemente polícia judiciária da União.",
+          "distractorAnalysis": "Errada. A PRF atua nas rodovias FEDERAIS (não estaduais) e não exerce polícia judiciária."
+        },
+        {
+          "letter": "B",
+          "text": "A Polícia Ferroviária Federal é organizada e mantida pelos Estados onde existam linhas férreas.",
+          "distractorAnalysis": "Errada. Assim como a PRF, a PFF é órgão permanente organizado e mantido pela UNIÃO (art. 144, § 3º)."
+        },
+        {
+          "letter": "C",
+          "text": "Ambas exercem precipuamente funções de polícia judiciária para instauração de inquérito em acidentes de trânsito.",
+          "distractorAnalysis": "Errada. Ambas exercem exclusivamente patrulhamento ostensivo; a polícia judiciária da União é exclusiva da PF."
+        },
+        {
+          "letter": "D",
+          "text": "A PRF e a PFF são órgãos permanentes, organizados e mantidos pela União e estruturados em carreira, destinados, na forma da lei, ao patrulhamento ostensivo das rodovias federais e das ferrovias federais, respectivamente.",
+          "distractorAnalysis": "Correta. Reproduz integral e literalmente os §§ 2º e 3º do art. 144 da Constituição Federal."
+        },
+        {
+          "letter": "E",
+          "text": "A Polícia Rodoviária Federal possui natureza de força auxiliar e reserva do Exército.",
+          "distractorAnalysis": "Errada. São forças auxiliares e reserva do Exército apenas as Polícias Militares e os Corpos de Bombeiros Militares (art. 144, § 6º)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Expressa fielmente o texto dos §§ 2º e 3º do art. 144 da CF/88."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-079",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 79,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 144, § 4º, da Constituição Federal, às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União:",
+      "objectiveExplanation": "Às polícias civis incumbem as funções de polícia judiciária e a apuração de infrações penais, EXCETO as militares (art. 144, § 4º).",
+      "deepExplanation": "Atenção aos três elementos literais do art. 144, § 4º:\n1. **Direção**: delegados de polícia de carreira (não delegado ad hoc nem coronel da PM).\n2. **Ressalva federal**: ressalvada a competência da União (Polícia Federal).\n3. **Funções**: polícia judiciária e apuração de infrações penais, **exceto as militares** (lembre: crimes militares são apurados mediante Inquérito Policial Militar — IPM — pelas próprias instituições militares!).",
+      "legalFoundation": "CF/88, art. 144, § 4º.",
+      "resolutionStrategy": "1. Confira quem dirige a PC: delegados de polícia de carreira. 2. Confira a exceção expressa: 'exceto as militares'. 3. Rejeite opções que incluam policiamento ostensivo ou apuração de crimes militares.",
+      "trapAnalysis": "A banca costuma trocar 'exceto as militares' por 'inclusive as militares', ou omitir a exigência de 'delegados de polícia de carreira'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o disposto no art. 144, § 4º, da Constituição Federal."
+        },
+        {
+          "letter": "B",
+          "text": "as funções de polícia ostensiva e a preservação da ordem pública, incluindo a apuração de crimes militares.",
+          "distractorAnalysis": "Errada. Polícia ostensiva e preservação da ordem pública incumbem à Polícia Militar (§ 5º), e as infrações militares são expressamente excluídas da competência da Polícia Civil."
+        },
+        {
+          "letter": "C",
+          "text": "a apuração de todas as infrações penais ocorridas no Estado, inclusive as militares e as federais.",
+          "distractorAnalysis": "Errada. O § 4º ressalva tanto a competência da União quanto as infrações penais militares."
+        },
+        {
+          "letter": "D",
+          "text": "exclusivamente a segurança dos estabelecimentos penais estaduais e distritais.",
+          "distractorAnalysis": "Errada. A segurança dos estabelecimentos penais cabe às Polícias Penais (art. 144, § 5º-A, EC nº 104/2019)."
+        },
+        {
+          "letter": "E",
+          "text": "as funções de polícia judiciária mediante direção de agentes nomeados livremente em comissão pelo Secretário de Segurança.",
+          "distractorAnalysis": "Errada. A Constituição determina que as polícias civis sejam dirigidas por 'delegados de polícia de carreira'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Corresponde literalmente ao art. 144, § 4º, da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-080",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 80,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Segundo o art. 144, § 5º, da Constituição Federal, às polícias militares e aos corpos de bombeiros militares cabem, respectivamente:",
+      "objectiveExplanation": "Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil (art. 144, § 5º).",
+      "deepExplanation": "Dispositivo essencial na prova de Soldado da PMBA! Memorize o par literal do § 5º:\n- **Polícias Militares (PM)**: polícia **ostensiva** e **preservação da ordem pública**.\n- **Corpos de Bombeiros Militares (CBM)**: além das atribuições definidas em lei, execução de atividades de **defesa civil**.\nNão confundir com polícia judiciária/investigativa (PC e PF) nem com segurança de estabelecimentos penais (Polícia Penal).",
+      "legalFoundation": "CF/88, art. 144, § 5º.",
+      "resolutionStrategy": "1. Associe PM = polícia ostensiva + preservação da ordem pública. 2. Associe CBM = atribuições em lei + execução de atividades de defesa civil. 3. Elimine alternativas com 'polícia judiciária' ou 'controle de fronteiras'.",
+      "trapAnalysis": "A banca costuma trocar 'polícia ostensiva' por 'polícia judiciária' ou 'defesa do patrimônio público municipal' (atribuição das guardas municipais).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a polícia judiciária estadual; e o patrulhamento ostensivo das rodovias estaduais.",
+          "distractorAnalysis": "Errada. Polícia judiciária estadual é atribuição da Polícia Civil (§ 4º)."
+        },
+        {
+          "letter": "B",
+          "text": "a segurança dos estabelecimentos penais; e a polícia aeroportuária estadual.",
+          "distractorAnalysis": "Errada. Segurança de estabelecimentos penais compete às Polícias Penais (§ 5º-A) e polícia aeroportuária compete à Polícia Federal (§ 1º, III)."
+        },
+        {
+          "letter": "C",
+          "text": "a polícia ostensiva e a preservação da ordem pública; e, além das atribuições definidas em lei, a execução de atividades de defesa civil.",
+          "distractorAnalysis": "Correta. Reproduz integral e literalmente o art. 144, § 5º, da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "a defesa da Pátria contra agressão estrangeira; e o combate exclusivo ao contrabando.",
+          "distractorAnalysis": "Errada. Defesa da Pátria cabe às Forças Armadas (art. 142) e repressão ao contrabando cabe precipuamente à PF e Receita Federal."
+        },
+        {
+          "letter": "E",
+          "text": "a proteção exclusiva de bens, serviços e instalações municipais; e a apuração de infrações penais comuns.",
+          "distractorAnalysis": "Errada. Proteção de bens, serviços e instalações municipais é missão das Guardas Municipais (§ 8º), e apuração de crimes comuns incumbe à PC/PF."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Corresponde literalmente ao art. 144, § 5º, da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-081",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 81,
+      "questionType": "atualizacao_legislativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Emenda Constitucional nº 104/2019 criou as Polícias Penais federal, estaduais e distrital, inserindo o inciso VI e o § 5º-A no art. 144 da Constituição Federal. Acerca desse órgão, assinale a alternativa correta.",
+      "objectiveExplanation": "Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais (art. 144, § 5º-A). O preenchimento do quadro ocorre exclusivamente por concurso público e pela transformação dos cargos isolados, dos cargos de carreira dos atuais agentes penitenciários e dos cargos públicos equivalentes.",
+      "deepExplanation": "Pontos-chave da EC nº 104/2019 (muito cobrados desde 2020):\n- **Inciso VI**: Polícias Penais federal, estaduais e distrital (NÃO existe Polícia Penal **municipal**!).\n- **§ 5º-A**: vinculadas ao **órgão administrador do sistema penal** da unidade federativa a que pertencem, cabe-lhes a **segurança dos estabelecimentos penais**.\n- **§ 6º**: subordinam-se aos **Governadores** (no plano estadual e distrital), juntamente com PC, PM e CBM.\n- **Art. 4º da EC 104/2019**: preenchimento dos quadros exclusivamente por meio de concurso público e pela transformação dos cargos isolados, dos cargos de carreira dos atuais agentes penitenciários e dos cargos públicos equivalentes.\n- Natureza: servidores **civis** (NÃO são militares!).",
+      "legalFoundation": "CF/88, art. 144, inciso VI, §§ 5º-A e 6º (EC nº 104/2019); art. 4º da EC nº 104/2019.",
+      "resolutionStrategy": "1. Elimine 'Polícia Penal municipal' (só federal, estadual e distrital). 2. Elimine vinculação às Forças Armadas ou natureza militar. 3. Confira a atribuição: segurança dos estabelecimentos penais.",
+      "trapAnalysis": "A banca costuma incluir 'Polícias Penais municipais', classificá-las como militares auxiliares do Exército ou vincular a Polícia Penal estadual diretamente ao Poder Judiciário.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A EC nº 104/2019 instituiu polícias penais nos âmbitos federal, estadual, distrital e municipal.",
+          "distractorAnalysis": "Errada. Não existe Polícia Penal municipal; o art. 144, VI, prevê apenas federal, estaduais e distrital."
+        },
+        {
+          "letter": "B",
+          "text": "As polícias penais estaduais possuem natureza militar, constituindo força auxiliar e reserva do Exército.",
+          "distractorAnalysis": "Errada. As polícias penais são órgãos civis; apenas PM e CBM são militares, forças auxiliares e reserva do Exército (§ 6º)."
+        },
+        {
+          "letter": "C",
+          "text": "As polícias penais vinculam-se diretamente ao Poder Judiciário estadual para garantir a autonomia das varas de execução penal.",
+          "distractorAnalysis": "Errada. Vinculam-se ao órgão administrador do sistema penal da unidade federativa e subordinam-se ao Governador (art. 144, §§ 5º-A e 6º)."
+        },
+        {
+          "letter": "D",
+          "text": "Compete às polícias penais exercer a polícia judiciária dos crimes comuns praticados fora dos presídios.",
+          "distractorAnalysis": "Errada. Sua atribuição constitucional é a segurança dos estabelecimentos penais (§ 5º-A)."
+        },
+        {
+          "letter": "E",
+          "text": "Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais, subordinando-se as estaduais e distritais aos respectivos Governadores.",
+          "distractorAnalysis": "Correta. Integra perfeitamente os §§ 5º-A e 6º do art. 144 da CF/88 (pós-EC nº 104/2019)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Corresponde exatamente aos §§ 5º-A e 6º do art. 144 da CF/88, conforme a redação dada pela EC nº 104/2019."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-082",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 82,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 144, § 6º, da Constituição Federal (redação dada pela EC nº 104/2019), quanto à vinculação e subordinação das forças policiais estaduais e distritais, assinale a alternativa correta.",
+      "objectiveExplanation": "As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios.",
+      "deepExplanation": "Atenção a duas sutilezas clássicas do art. 144, § 6º:\n1. **Subordinação**: PM + CBM + PC + Polícias Penais estaduais/distritais -> TODOS subordinam-se aos **Governadores** (nunca aos Tribunais de Justiça nem diretamente ao Exército em tempo de paz!).\n2. **Forças auxiliares e reserva do Exército**: APENAS **PM e CBM** (não inclui PC nem Polícia Penal!).\n3. **Particularidade do Distrito Federal** (art. 21, XIV): a PC, a Polícia Penal, a PM e o CBM do DF são **organizados e mantidos pela União**, mas **subordinam-se ao Governador do Distrito Federal** (Súmula 647 do STF!).",
+      "legalFoundation": "CF/88, art. 144, § 6º (EC nº 104/2019), c/c art. 21, inciso XIV.",
+      "resolutionStrategy": "1. Separe 'forças auxiliares e reserva do Exército' (apenas PM e CBM). 2. Confira a subordinação (PM, CBM, PC e Polícia Penal -> Governadores). 3. Lembre a exceção do DF: organizado/mantido pela União, subordinado ao Governador do DF.",
+      "trapAnalysis": "A banca costuma incluir PC e Polícia Penal como 'reserva do Exército', ou afirmar que a PM do DF é subordinada ao Presidente da República por ser mantida pela União.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As polícias civis e as polícias penais estaduais são forças auxiliares e reserva do Exército em tempo de paz.",
+          "distractorAnalysis": "Errada. Apenas as polícias militares e os corpos de bombeiros militares são forças auxiliares e reserva do Exército."
+        },
+        {
+          "letter": "B",
+          "text": "A Polícia Militar do Distrito Federal subordina-se diretamente ao Presidente da República, por ser organizada e mantida pela União.",
+          "distractorAnalysis": "Errada. Embora organizada e mantida pela União (art. 21, XIV), a PMDF subordina-se ao Governador do Distrito Federal (art. 144, § 6º)."
+        },
+        {
+          "letter": "C",
+          "text": "As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o disposto no art. 144, § 6º, da Constituição Federal (pós-EC nº 104/2019)."
+        },
+        {
+          "letter": "D",
+          "text": "A Polícia Militar da Bahia subordina-se hierarquicamente ao Comandante da Região Militar do Exército em todas as operações rotineiras.",
+          "distractorAnalysis": "Errada. Na rotina ordinária de segurança pública, a PMBA subordina-se diretamente ao Governador do Estado da Bahia."
+        },
+        {
+          "letter": "E",
+          "text": "As polícias penais federais subordinam-se aos Governadores dos Estados onde estiverem localizados os presídios federais.",
+          "distractorAnalysis": "Errada. Apenas as polícias penais estaduais e distrital subordinam-se aos Governadores; a polícia penal federal pertence à esfera da União."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Corresponde literalmente ao art. 144, § 6º, da CF/88 (redação atualizada pela EC nº 104/2019)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-083",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 83,
+      "questionType": "jurisprudencia_literalidade",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre as Guardas Municipais (art. 144, § 8º, da CF/88) e a segurança viária (art. 144, § 10, incluído pela EC nº 82/2014), assinale a alternativa correta.",
+      "objectiveExplanation": "Os Municípios PODEM (faculdade, não obrigação) constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei (art. 144, § 8º). Além disso, a segurança viária é exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas (§ 10).",
+      "deepExplanation": "Dois parágrafos finais importantíssimos do art. 144:\n- **§ 8º (Guardas Municipais)**: 'Os Municípios **poderão** constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei.' Note o verbo **poderão** (faculdade!) — e lembre que, embora não constem nos incisos I a VI do caput, o STF reconheceu no julgamento da **ADPF 995 (2023)** que as Guardas Municipais integram o Sistema Único de Segurança Pública (SUSP) e, mais recentemente (RE 608.588, Tema 656, 2025), confirmou que podem realizar policiamento ostensivo e comunitário nos limites urbanos para proteção de bens, serviços, instalações e incolumidade pública, respeitada a competência das demais polícias (vedadas atribuições de polícia judiciária/investigativa!).\n- **§ 10 (Segurança Viária — EC nº 82/2014)**: compete, no âmbito dos Estados, do DF e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em carreira, na forma da lei.",
+      "legalFoundation": "CF/88, art. 144, § 8º e § 10 (EC nº 82/2014).",
+      "resolutionStrategy": "1. Confira o verbo do § 8º: 'poderão' (faculdade, não obrigatoriedade!). 2. Confira a função literal: proteção de bens, serviços e instalações municipais. 3. Confira a segurança viária (§ 10): abrange Estados, DF e Municípios (agentes de trânsito estruturados em carreira).",
+      "trapAnalysis": "A banca costuma trocar 'poderão' por 'deverão', ou atribuir às Guardas Municipais competência para exercer polícia judiciária ou inquérito policial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Todos os Municípios brasileiros com mais de dez mil habitantes são obrigados constitucionalmente a criar Guarda Municipal.",
+          "distractorAnalysis": "Errada. O art. 144, § 8º, emprega o verbo 'poderão' (faculdade municipal), independentemente do número de habitantes."
+        },
+        {
+          "letter": "B",
+          "text": "Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei, e a segurança viária compete, no âmbito dos Estados, do DF e dos Municípios, aos respectivos órgãos executivos e agentes de trânsito estruturados em carreira.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão os §§ 8º e 10 (EC nº 82/2014) do art. 144 da Constituição Federal."
+        },
+        {
+          "letter": "C",
+          "text": "As Guardas Municipais substituem as Polícias Civis locais na instauração de inquéritos policiais para crimes comuns.",
+          "distractorAnalysis": "Errada. Guardas Municipais não possuem atribuição constitucional de polícia judiciária nem de instauração de inquérito policial."
+        },
+        {
+          "letter": "D",
+          "text": "A segurança viária foi atribuída exclusivamente à Polícia Militar dos Estados pela EC nº 82/2014.",
+          "distractorAnalysis": "Errada. O art. 144, § 10, atribui a segurança viária aos órgãos ou entidades executivos e agentes de trânsito dos Estados, DF e Municípios."
+        },
+        {
+          "letter": "E",
+          "text": "Os agentes municipais de trânsito são considerados militares estaduais para fins de subordinação hierárquica.",
+          "distractorAnalysis": "Errada. Os agentes de trânsito são servidores públicos civis estruturados em carreira (art. 144, § 10, II)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Reflete literalmente os §§ 8º e 10 do art. 144 da Constituição Federal (o § 10 incluído pela EC nº 82/2014)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-084",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 84,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca da organização, eficiência e forma remuneratória dos servidores policiais integrantes dos órgãos de segurança pública (art. 144, §§ 7º e 9º, da CF/88), assinale a alternativa correta.",
+      "objectiveExplanation": "A lei disciplinará a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades (§ 7º); e a remuneração dos servidores policiais integrantes dos órgãos relacionados no art. 144 será fixada por SUBSÍDIO, nos termos do art. 39, § 4º (§ 9º).",
+      "deepExplanation": "Atenção ao § 9º do art. 144 (introduzido pela EC nº 19/1998): a remuneração dos servidores policiais integrantes dos órgãos do art. 144 será fixada na forma do art. 39, § 4º — isto é, **exclusivamente por SUBSÍDIO** fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória (ressalvadas verbas indenizatórias e direitos constitucionais como 13º salário, férias e horas extras, quando compatíveis). Esse dispositivo abrange tanto policiais civis/federais quanto militares estaduais!",
+      "legalFoundation": "CF/88, art. 144, §§ 7º e 9º, c/c art. 39, § 4º.",
+      "resolutionStrategy": "1. Confira o § 7º: lei (não decreto) disciplina organização/funcionamento visando eficiência. 2. Confira o § 9º: forma remuneratória = subsídio em parcela única (art. 39, § 4º).",
+      "trapAnalysis": "A banca costuma trocar 'subsídio' por 'vencimento básico acrescido de gratificações livres' ou exigir 'emenda estadual' para o § 7º.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A remuneração dos servidores policiais deve ser fixada exclusivamente em vencimento básico somado a múltiplas gratificações permanentes.",
+          "distractorAnalysis": "Errada. O art. 144, § 9º, remete ao art. 39, § 4º, estabelecendo a remuneração por subsídio em parcela única."
+        },
+        {
+          "letter": "B",
+          "text": "O § 7º do art. 144 dispensa lei formal, permitindo que portaria ministerial organize a competência entre Polícia Civil e Polícia Militar.",
+          "distractorAnalysis": "Errada. O § 7º exige expressamente que 'a lei' discipline a organização e o funcionamento dos órgãos de segurança pública."
+        },
+        {
+          "letter": "C",
+          "text": "A remuneração por subsídio aplica-se exclusivamente aos Delegados da Polícia Federal, não abrangendo praças militares estaduais.",
+          "distractorAnalysis": "Errada. O § 9º abrange 'os servidores policiais integrantes dos órgãos relacionados neste artigo'."
+        },
+        {
+          "letter": "D",
+          "text": "A lei disciplinará a organização e o funcionamento dos órgãos de segurança pública visando garantir a eficiência de suas atividades, devendo a remuneração dos servidores policiais ser fixada na forma de subsídio (art. 39, § 4º).",
+          "distractorAnalysis": "Correta. Combina com exatidão os §§ 7º e 9º do art. 144 da Constituição Federal."
+        },
+        {
+          "letter": "E",
+          "text": "O sistema constitucional proíbe que a organização dos órgãos de segurança pública tenha como diretriz o princípio da eficiência.",
+          "distractorAnalysis": "Errada. O § 7º estabelece justamente que a lei disciplinará tais órgãos 'de maneira a garantir a eficiência de suas atividades'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Corresponde literalmente aos §§ 7º e 9º do art. 144 da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-085",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01", "DCON-DIRF-01"],
+      "questionNumber": 85,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre o Estado de Defesa previsto no art. 136, caput e §§ 1º e 2º, da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, decretar Estado de Defesa para preservar ou restabelecer, em locais restritos e determinados, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza. O tempo de duração não será superior a 30 dias, podendo ser prorrogado UMA vez, por igual período.",
+      "deepExplanation": "Quadro estratégico do **Estado de Defesa** (art. 136):\n- **Autoridade**: Presidente da República.\n- **Oitiva prévia** (parecer não vinculante): Conselho da República + Conselho de Defesa Nacional.\n- **Dispensa autorização prévia do Congresso** (exige apenas **apreciação posterior** em 10 dias por maioria absoluta!).\n- **Locais**: **restritos e determinados**.\n- **Prazo**: máximo de **30 dias**, prorrogável **UMA única vez**, por igual período (total máx.: 60 dias!).\n- **Medidas coercitivas (§ 1º)**: (I) restrições aos direitos de reunião (ainda que exercida no seio das associações), sigilo de correspondência, sigilo de comunicação telegráfica e telefônica; (II) ocupação e uso temporário de bens e serviços públicos (na hipótese de calamidade pública — respondendo a União pelos danos e custos!).",
+      "legalFoundation": "CF/88, art. 136, caput, §§ 1º e 2º.",
+      "resolutionStrategy": "1. Memorize os números do Estado de Defesa: 30 dias + 1 prorrogação igual = máx. 60 dias. 2. Lembre: oitiva de dois Conselhos (não vinculante) + aprovação POSTERIOR do Congresso. 3. Confira os dois motivos: grave instabilidade institucional OU calamidade natural de grandes proporções.",
+      "trapAnalysis": "A banca costuma trocar '30 dias prorrogável uma vez' por '60 dias' ou 'sucessivamente', exigir 'autorização prévia do Congresso' (regra do Estado de Sítio!) ou permitir decretação em todo o território nacional.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Presidente da República pode decretá-lo em locais restritos e determinados, ouvidos o Conselho da República e o Conselho de Defesa Nacional, com duração máxima de 30 dias, prorrogável uma vez por igual período.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão o caput e o § 2º do art. 136 da Constituição Federal."
+        },
+        {
+          "letter": "B",
+          "text": "A decretação do Estado de Defesa exige prévia autorização do Congresso Nacional por dois terços de seus membros.",
+          "distractorAnalysis": "Errada. O Estado de Defesa prescinde de autorização prévia (é submetido posteriormente ao Congresso em 24h para decisão por maioria absoluta em 10 dias — §§ 4º e 5º)."
+        },
+        {
+          "letter": "C",
+          "text": "O Estado de Defesa pode ser prorrogado sucessivas e indefinidas vezes de trinta em trinta dias enquanto persistir a instabilidade.",
+          "distractorAnalysis": "Errada. Diferentemente do Estado de Sítio do art. 137, I, o Estado de Defesa só pode ser prorrogado UMA única vez, por igual período."
+        },
+        {
+          "letter": "D",
+          "text": "Durante o Estado de Defesa, admite-se a suspensão irrestrita da liberdade de imprensa e a decretação de prisão perpétua pelo executor da medida.",
+          "distractorAnalysis": "Errada. A prisão perpétua é vedada sempre (art. 5º, XLVII), e a restrição à liberdade de imprensa não consta das medidas do Estado de Defesa."
+        },
+        {
+          "letter": "E",
+          "text": "A oitiva do Conselho da República e do Conselho de Defesa Nacional tem caráter vinculante, impedindo o Presidente de decretar a medida se o parecer for desfavorável.",
+          "distractorAnalysis": "Errada. Ambos os Conselhos possuem função opinativa (consultiva), não vinculando a decisão presidencial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Corresponde literalmente ao caput e ao § 2º do art. 136 da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-086",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01", "DCON-DIRF-01"],
+      "questionNumber": 86,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a prisão por crime contra o Estado na vigência do Estado de Defesa e o controle exercido pelo Congresso Nacional (art. 136, §§ 3º a 6º, da CF/88), assinale a alternativa correta.",
+      "objectiveExplanation": "Na vigência do Estado de Defesa, a prisão por crime contra o Estado será comunicada imediatamente ao juiz competente, é VEDADA a incomunicabilidade do preso, e a prisão/detenção NÃO poderá ser superior a 10 dias, salvo quando autorizada pelo Poder Judiciário (§ 3º, I a IV). O decreto é remetido em 24h ao Congresso, que decide por maioria absoluta em até 10 dias (§§ 4º e 5º).",
+      "deepExplanation": "Atenção aos prazos e garantias do **§ 3º do art. 136**:\nI - prisão por crime contra o Estado determinada pelo **executor da medida**, comunicada **imediatamente** ao juiz competente (que a relaxará se não for legal, facultado ao preso requerer exame de corpo de delito);\nII - a comunicação será acompanhada de declaração pela autoridade do estado físico e mental do detido no momento de sua autuação;\nIII - a prisão ou detenção de qualquer pessoa **NÃO poderá ser superior a 10 dias**, **salvo quando autorizada pelo Poder Judiciário**;\nIV - é **vedada a incomunicabilidade do preso**!\nControle legislativo (§§ 4º a 6º): decreto (ou prorrogação) submetido em **24 horas** ao Congresso Nacional, que decidirá por **maioria absoluta** no prazo de **10 dias**. Rejeitado o decreto, cessa imediatamente o Estado de Defesa.",
+      "legalFoundation": "CF/88, art. 136, §§ 3º, 4º, 5º e 6º.",
+      "resolutionStrategy": "1. Memorize os prazos do art. 136: remessa ao CN = 24h; decisão do CN = 10 dias (maioria absoluta); prisão máx. sem aval judicial = 10 dias. 2. Incomunicabilidade do preso = SEMPRE VEDADA!",
+      "trapAnalysis": "A banca costuma dizer que o Estado de Defesa autoriza manter o preso incomunicável por 10 dias ou permite prisão por 30 dias sem autorização judicial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É permitida a incomunicabilidade do preso por até cinco dias quando houver suspeita de crime contra a ordem constitucional.",
+          "distractorAnalysis": "Errada. O art. 136, § 3º, IV, veda expressamente a incomunicabilidade do preso mesmo durante o Estado de Defesa."
+        },
+        {
+          "letter": "B",
+          "text": "A prisão determinada pelo executor da medida pode durar até trinta dias sem necessidade de autorização ou comunicação ao Poder Judiciário.",
+          "distractorAnalysis": "Errada. A comunicação ao juiz é imediata, e o prazo máximo sem autorização judicial é de 10 dias (art. 136, § 3º, I e III)."
+        },
+        {
+          "letter": "C",
+          "text": "A prisão ou detenção de qualquer pessoa não poderá ser superior a dez dias, salvo quando autorizada pelo Poder Judiciário, sendo expressamente vedada a incomunicabilidade do preso.",
+          "distractorAnalysis": "Correta. Reproduz literalmente os incisos III e IV do § 3º do art. 136 da Constituição Federal."
+        },
+        {
+          "letter": "D",
+          "text": "Decretado o Estado de Defesa, o Presidente dispõe de quinze dias para encaminhar o ato ao Congresso Nacional, que o apreciará por maioria simples.",
+          "distractorAnalysis": "Errada. O ato deve ser submetido ao Congresso dentro de 24 HORAS, e o Congresso decidirá por maioria ABSOLUTA em até 10 dias (§§ 4º e 5º)."
+        },
+        {
+          "letter": "E",
+          "text": "Caso o Congresso Nacional rejeite o decreto de Estado de Defesa, a medida continuará vigorando até completar os trinta dias iniciais.",
+          "distractorAnalysis": "Errada. Conforme o § 7º do art. 136, rejeitado o decreto, cessa imediatamente o Estado de Defesa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Corresponde literalmente ao art. 136, § 3º, incisos III e IV, da Constituição Federal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-087",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01", "DCON-DIRF-01"],
+      "questionNumber": 87,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca das hipóteses, autorização e prazos do Estado de Sítio (arts. 137 e 138 da CF/88), assinale a alternativa correta.",
+      "objectiveExplanation": "Para decretar o Estado de Sítio, o Presidente da República deve solicitar AUTORIZAÇÃO PRÉVIA ao Congresso Nacional (aprovada por maioria absoluta — art. 137, parágrafo único). Na hipótese do inciso I (comoção grave / ineficácia do estado de defesa), o prazo não poderá exceder 30 dias, podendo ser prorrogado de cada vez por prazo não superior a 30 dias; na hipótese do inciso II (guerra/agressão armada estrangeira), por todo o tempo que perdurar a guerra ou agressão.",
+      "deepExplanation": "Diferenças vitais entre os dois tipos de Estado de Sítio (art. 137 e 138):\n- **Procedimento**: Presidente ouve Conselho da República e Conselho de Defesa Nacional + **solicita AUTORIZAÇÃO PRÉVIA do Congresso Nacional** (maioria absoluta!).\n- **Inciso I (comoção grave de repercussão nacional ou ineficácia de estado de defesa)**: prazo máximo de **30 dias**, prorrogável **por igual período sucessivamente** (sem limite de número de prorrogações, mas cada uma no máximo 30 dias!).\n- **Inciso II (declaração de estado de guerra ou resposta a agressão armada estrangeira)**: pode ser decretado por **todo o tempo que perdurar a guerra ou a agressão armada estrangeira**!",
+      "legalFoundation": "CF/88, arts. 137 (incisos I e II e parágrafo único) e 138 (§ 1º).",
+      "resolutionStrategy": "1. Lembre: Estado de Sítio = autorização PRÉVIA do Congresso (maioria absoluta). 2. Inciso I = 30 dias (prorrogável por até 30 dias cada vez). 3. Inciso II (guerra/agressão) = enquanto durar a guerra.",
+      "trapAnalysis": "A banca costuma trocar 'maioria absoluta' por 'maioria simples' ou 'dois terços', limitar o inciso I a apenas uma prorrogação (confundindo com Estado de Defesa!) ou dizer que dispensa autorização prévia.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Estado de Sítio pode ser decretado diretamente pelo Presidente da República, submetendo-se ao Congresso apenas posteriormente, em 24 horas.",
+          "distractorAnalysis": "Errada. Essa é a regra do Estado de Defesa; o Estado de Sítio exige solicitação de AUTORIZAÇÃO PRÉVIA ao Congresso Nacional (art. 137)."
+        },
+        {
+          "letter": "B",
+          "text": "A autorização do Congresso Nacional para o Estado de Sítio exige aprovação por maioria qualificada de três quintos em dois turnos.",
+          "distractorAnalysis": "Errada. O parágrafo único do art. 137 exige aprovação por maioria ABSOLUTA."
+        },
+        {
+          "letter": "C",
+          "text": "No caso de comoção grave de repercussão nacional (art. 137, I), o Estado de Sítio pode ser prorrogado uma única vez por trinta dias.",
+          "distractorAnalysis": "Errada. Não há limite de número de prorrogações no inciso I; exige-se apenas que cada prorrogação não seja superior a trinta dias (art. 138, § 1º)."
+        },
+        {
+          "letter": "D",
+          "text": "Em caso de declaração de estado de guerra, a duração máxima do Estado de Sítio é rigidamente limitada a sessenta dias improrrogáveis.",
+          "distractorAnalysis": "Errada. Na hipótese do inciso II (guerra/agressão armada estrangeira), o Estado de Sítio pode durar por todo o tempo que perdurar a guerra ou agressão."
+        },
+        {
+          "letter": "E",
+          "text": "A decretação do Estado de Sítio depende de prévia autorização do Congresso Nacional por maioria absoluta, podendo, em caso de guerra ou agressão armada estrangeira, durar por todo o tempo em que esta perdurar.",
+          "distractorAnalysis": "Correta. Combina com exatidão os arts. 137, II e parágrafo único, e 138, § 1º, da Constituição Federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme os arts. 137, parágrafo único, e 138, § 1º, da CF/88, o Estado de Sítio exige autorização prévia do Congresso por maioria absoluta e, em guerra ou agressão armada estrangeira, vigora enquanto perdurar o conflito."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-088",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01", "DCON-DIRF-01"],
+      "questionNumber": 88,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 139 da Constituição Federal, na vigência do Estado de Sítio decretado com fundamento no art. 137, inciso I (comoção grave de repercussão nacional), só poderão ser tomadas contra as pessoas as medidas ali listadas. NÃO consta do rol do art. 139:",
+      "objectiveExplanation": "Constam no art. 139: (I) obrigação de permanência em localidade determinada; (II) detenção em edifício não destinado a acusados ou condenados por crimes comuns; (III) restrições relativas à inviolabilidade da correspondência, sigilo das comunicações, prestação de informações e liberdade de imprensa; (IV) suspensão da liberdade de reunião; (V) busca e apreensão em domicílio; (VI) intervenção nas empresas de serviços públicos; (VII) requisição de bens. A pena de morte e a prisão perpétua NÃO constam (pena de morte só em guerra declarada — art. 5º, XLVII, 'a').",
+      "deepExplanation": "Atenção à lista exaustiva do art. 139 (Estado de Sítio do inciso I): além das medidas mais amplas que no Estado de Defesa (como **busca e apreensão em domicílio**, **suspensão** da liberdade de reunião e restrição à **liberdade de imprensa**), não autoriza aplicação de penas vedadas (banimento, trabalhos forçados, tortura, prisão perpétua) nem cassação de direitos políticos. E note a ressalva do parágrafo único: não se inclui nas restrições do inciso III a difusão de pronunciamentos de parlamentares efetuados em suas Casas Legislativas, desde que liberada pela respectiva Mesa!",
+      "legalFoundation": "CF/88, art. 139, incisos I a VII e parágrafo único.",
+      "resolutionStrategy": "1. Teste cada opção contra os 7 incisos do art. 139. 2. Lembre das garantias absolutas invioláveis mesmo em Estado de Sítio: proibição de tortura, banimento, prisão perpétua e pena de morte (salvo guerra declarada — inciso II, não inciso I!).",
+      "trapAnalysis": "A banca costuma incluir 'aplicação de pena de morte', 'tortura' ou 'suspensão de imunidade parlamentar em plenário' no meio das medidas legítimas do art. 139.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "obrigação de permanência em localidade determinada e detenção em edifício não destinado a acusados ou condenados por crimes comuns.",
+          "distractorAnalysis": "Errada para o comando (consta do rol). Prevista expressamente nos incisos I e II do art. 139."
+        },
+        {
+          "letter": "B",
+          "text": "imposição sumária de pena de morte e autorização de tortura contra suspeitos de subversão.",
+          "distractorAnalysis": "Correta (é a exceção pedida). Não consta do rol do art. 139; tortura é proibida absolutamente (art. 5º, III) e pena de morte só se admite em caso de guerra declarada (art. 5º, XLVII, 'a')."
+        },
+        {
+          "letter": "C",
+          "text": "suspensão da liberdade de reunião e realização de busca e apreensão em domicílio.",
+          "distractorAnalysis": "Errada para o comando (consta do rol). Prevista expressamente nos incisos IV e V do art. 139."
+        },
+        {
+          "letter": "D",
+          "text": "intervenção nas empresas de serviços públicos e requisição de bens.",
+          "distractorAnalysis": "Errada para o comando (consta do rol). Prevista expressamente nos incisos VI e VII do art. 139."
+        },
+        {
+          "letter": "E",
+          "text": "restrições relativas à inviolabilidade da correspondência, ao sigilo das comunicações, à prestação de informações e à liberdade de imprensa, radiodifusão e televisão.",
+          "distractorAnalysis": "Errada para o comando (consta do rol). Prevista expressamente no inciso III do art. 139 (ressalvados pronunciamentos parlamentares liberados pela Mesa)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "As medidas do art. 139 são taxativas e não incluem tortura nem imposição sumária de pena de morte na hipótese do art. 137, I."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-089",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01"],
+      "questionNumber": 89,
+      "questionType": "itens_i_ii_iii",
+      "commandType": "judge",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em revisão comparativa entre Estado de Defesa (art. 136) e Estado de Sítio (arts. 137–139), julgue os itens a seguir:\n\nI. Tanto no Estado de Defesa quanto no Estado de Sítio, é obrigatória a oitiva prévia do Conselho da República e do Conselho de Defesa Nacional.\nII. O Estado de Defesa dispensa autorização prévia do Congresso Nacional, enquanto o Estado de Sítio depende de prévia autorização congressual por maioria absoluta.\nIII. Durante a vigência do Estado de Defesa ou do Estado de Sítio, a Constituição Federal pode ser normalmente emendada pelo Congresso Nacional.\n\nEstá correto o que se afirma em:",
+      "objectiveExplanation": "Apenas os itens I e II estão corretos! O item III é falso porque o art. 60, § 1º, da CF/88 proíbe expressamente emendar a Constituição na vigência de intervenção federal, de Estado de Defesa ou de Estado de Sítio (limitação circunstancial ao poder constituinte derivado reformador!).",
+      "deepExplanation": "Questão clássica integradora FCC/IBFC conectando Defesa do Estado (arts. 136–139) ao Processo Legislativo (art. 60, § 1º):\n- Item I (Verdadeiro): ambos os institutos exigem oitiva prévia dos Conselhos da República e de Defesa Nacional (arts. 136 e 137).\n- Item II (Verdadeiro): Defesa = controle posterior (em até 24h, maioria absoluta em 10 dias); Sítio = autorização prévia (maioria absoluta).\n- Item III (Falso): **art. 60, § 1º** — 'A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio' (limitação circunstancial!).",
+      "legalFoundation": "CF/88, arts. 136, 137 e 60, § 1º.",
+      "resolutionStrategy": "1. Item I: dois Conselhos em ambos (V). 2. Item II: Defesa = posterior / Sítio = prévia (V). 3. Item III: lembre das limitações circunstanciais do art. 60, § 1º (F).",
+      "trapAnalysis": "Muitos candidatos acertam os itens sobre Defesa/Sítio, mas esquecem a conexão clássica com a proibição de emenda constitucional do art. 60, § 1º.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e II, apenas.",
+          "distractorAnalysis": "Correta. Os itens I e II refletem os arts. 136 e 137; o item III viola diretamente a limitação circunstancial do art. 60, § 1º, da CF/88."
+        },
+        {
+          "letter": "B",
+          "text": "I, apenas.",
+          "distractorAnalysis": "Errada. O item II também é integralmente verdadeiro."
+        },
+        {
+          "letter": "C",
+          "text": "II e III, apenas.",
+          "distractorAnalysis": "Errada. O item I é verdadeiro e o item III é falso (vedação do art. 60, § 1º)."
+        },
+        {
+          "letter": "D",
+          "text": "I e III, apenas.",
+          "distractorAnalysis": "Errada. O item III contraria o art. 60, § 1º, da CF/88."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III.",
+          "distractorAnalysis": "Errada. A Constituição proíbe emendas constitucionais na vigência de estado de defesa, estado de sítio ou intervenção federal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente I e II estão corretos; o item III ofende o art. 60, § 1º, da CF/88, que proíbe emenda constitucional na vigência de estado de defesa ou de estado de sítio."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-DCON-090",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": ["DCON-SEG-01", "DCON-DIRF-01"],
+      "questionNumber": 90,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 155,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em razão de enchentes históricas de grandes proporções que devastaram três municípios litorâneos, o Presidente da República, após ouvir os Conselhos da República e de Defesa Nacional, decretou Estado de Defesa pelo prazo de 30 dias, restrito àqueles três municípios, determinando a ocupação e o uso temporário de um prédio público municipal para abrigar equipes de resgate e civis desabrigados. Posteriormente, um cidadão detido por suposto crime contra o Estado foi mantido incomunicável pelo executor da medida por 14 dias sem autorização judicial. Considerando o art. 136 da Constituição Federal, assinale a alternativa correta.",
+      "objectiveExplanation": "A decretação do Estado de Defesa nos três municípios por calamidade natural e a ocupação/uso temporário do prédio público (com responsabilidade da União pelos danos e custos) são constitucionais (art. 136, caput e § 1º, II). Já a manutenção do preso incomunicável e por 14 dias sem autorização judicial viola diretamente o art. 136, § 3º, III e IV.",
+      "deepExplanation": "Questão final de nível 5 integrando todos os elementos operacionais do Estado de Defesa:\n1. **Decretação**: calamidade de grandes proporções na natureza + locais restritos e determinados (três municípios) + oitiva dos dois Conselhos + prazo de 30 dias = **CONSTITUCIONAL** (art. 136, caput e § 2º).\n2. **Ocupação e uso temporário de bens e serviços públicos**: expressamente autorizada na hipótese de calamidade pública, respondendo a **União** pelos danos e custos decorrentes (**art. 136, § 1º, II**).\n3. **Detenção por 14 dias sem aval judicial + incomunicabilidade**: duplamente **INCONSTITUCIONAL**, pois o § 3º, III, limita a prisão a no máximo **10 dias** salvo autorização do Poder Judiciário, e o § 3º, IV, **veda** expressamente a incomunicabilidade do preso!",
+      "legalFoundation": "CF/88, art. 136, caput, § 1º (inciso II), § 2º e § 3º (incisos III e IV).",
+      "resolutionStrategy": "1. Separe o decreto/ocupação do bem (plenamente válidos pelo art. 136, § 1º, II) da detenção irregular (14 dias > 10 dias + incomunicabilidade vedada). 2. Lembre quem responde pelos danos/custos na ocupação temporária: a UNIÃO!",
+      "trapAnalysis": "A banca costuma invalidar o decreto inteiro por não haver autorização prévia do Congresso, ou convalidar os 14 dias e a incomunicabilidade alegando situação de calamidade pública.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tanto a decretação sem autorização prévia do Congresso quanto a detenção por 14 dias foram integralmente válidas em razão da calamidade natural.",
+          "distractorAnalysis": "Errada. Embora a decretação dispense autorização prévia, a detenção acima de 10 dias sem aval judicial e a incomunicabilidade violam expressamente o § 3º do art. 136."
+        },
+        {
+          "letter": "B",
+          "text": "A ocupação temporária do prédio público municipal é vedada no Estado de Defesa, cabendo aos Estados responder pelos danos decorrentes de sua utilização.",
+          "distractorAnalysis": "Errada. É expressamente admitida em caso de calamidade pública, respondendo a UNIÃO pelos danos e custos decorrentes (art. 136, § 1º, II)."
+        },
+        {
+          "letter": "C",
+          "text": "A incomunicabilidade é proibida apenas em tempo de normalidade institucional, sendo legítima durante a vigência de Estado de Defesa.",
+          "distractorAnalysis": "Errada. O art. 136, § 3º, IV, proíbe expressamente a incomunicabilidade do preso mesmo durante o Estado de Defesa."
+        },
+        {
+          "letter": "D",
+          "text": "A decretação e a ocupação temporária do bem público foram constitucionais (respondendo a União pelos danos e custos), mas a manutenção do detido incomunicável e por mais de dez dias sem autorização judicial violou o art. 136, § 3º.",
+          "distractorAnalysis": "Correta. Analisa com precisão cada ato narrado à luz do caput e dos §§ 1º, II, 2º e 3º, III e IV, do art. 136 da CF/88."
+        },
+        {
+          "letter": "E",
+          "text": "Todo o decreto de Estado de Defesa é nulo, pois calamidades da natureza não autorizam sua decretação, mas apenas a intervenção federal.",
+          "distractorAnalysis": "Errada. O art. 136, caput, prevê expressamente 'calamidades de grandes proporções na natureza' como pressuposto do Estado de Defesa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Conforme o art. 136, § 1º, II, a ocupação temporária de bem público em calamidade é lícita (respondendo a União pelos danos e custos), mas o § 3º, III e IV, veda a incomunicabilidade e a prisão superior a 10 dias sem autorização judicial."
+      }
+    }
+  ]
+}

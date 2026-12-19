@@ -1,0 +1,1763 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (História do Brasil)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-HIST-001",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 1,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 1549, a Coroa portuguesa instituiu o Governo-Geral na América Portuguesa e enviou Tomé de Sousa para fundar a cidade de Salvador na Baía de Todos os Santos. A criação do Governo-Geral e a escolha da Bahia como sede administrativa tiveram como principal motivação:",
+      "objectiveExplanation": "A criação do Governo-Geral buscou centralizar a administração colonial e defender o território diante do fracasso da maioria das capitanias hereditárias, sendo a Bahia escolhida por sua posição geográfica central, porto natural protegido e solo favorável ao açúcar.",
+      "deepExplanation": "O sistema de capitanias hereditárias (1534) transferiu os custos da colonização à iniciativa privada, mas a maior parte dos donatários não prosperou em razão de ataques indígenas, falta de recursos, isolamento e ataques de corsários estrangeiros — apenas Pernambuco e São Vicente obtiveram êxito consistente. Para reverter o quadro, D. João III instaurou o Governo-Geral em 1548 (Regimento de Tomé de Sousa), centralizando as decisões militares, fazendárias e judiciais sem extinguir imediatamente as capitanias. Salvador foi fundada em 1549 por reunir posição estratégica equidistante entre o Norte e o Sul da colônia, excelente ancoradouro na Baía de Todos os Santos e o fértil solo de massapê do Recôncavo.",
+      "conceptualFoundation": "Centralização administrativa colonial (Regimento de 1548) e fundação de Salvador como primeira capital do Brasil (1549).",
+      "resolutionStrategy": "1. Lembre-se de que o Governo-Geral NÃO extinguiu as capitanias hereditárias imediatamente. 2. Elimine alternativas que associam 1549 à mineração, à União Ibérica ou ao café. 3. Associe a escolha de Salvador à centralização administrativa e à posição estratégica na costa atlântica.",
+      "trapAnalysis": "A banca costuma afirmar que o Governo-Geral aboliu automaticamente as capitanias hereditárias (erro factual: elas coexistiram até o século XVIII, no período pombalino) ou que a escolha da Bahia visava ao escoamento de ouro do sertão (anacronismo, pois a mineração só ganhou vulto no final do século XVII em Minas Gerais).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a extinção imediata de todas as capitanias hereditárias e o deslocamento das atividades mineradoras do interior mineiro para o litoral baiano.",
+          "distractorAnalysis": "Incorreta. As capitanias hereditárias não foram extintas imediatamente em 1549 — elas coexistiram com o Governo-Geral até as reformas pombalinas (século XVIII) — e a economia mineradora em Minas Gerais ainda não havia sido descoberta no século XVI."
+        },
+        {
+          "letter": "B",
+          "text": "a necessidade de centralizar a administração e fortalecer a defesa colonial após o insucesso de grande parte das capitanias hereditárias, aproveitando a posição geográfica estratégica da Baía de Todos os Santos.",
+          "distractorAnalysis": "Correta. O Governo-Geral visava coordenar militar, fiscal e administrativamente a colônia sem abolir as capitanias, e a Bahia oferecia posição central, porto protegido e potencial agrícola."
+        },
+        {
+          "letter": "C",
+          "text": "a exigência imposta pela Coroa espanhola durante a União Ibérica para afastar a sede colonial dos ataques franceses concentrados no Rio de Janeiro.",
+          "distractorAnalysis": "Incorreta. A União Ibérica ocorreu somente entre 1580 e 1640, mais de três décadas após a fundação de Salvador (1549)."
+        },
+        {
+          "letter": "D",
+          "text": "o cumprimento das cláusulas do Tratado de Madri, que determinava a transferência da capital do Vice-Reino do Rio de Janeiro para Salvador.",
+          "distractorAnalysis": "Incorreta. Inverte o fato histórico e a cronologia: o Tratado de Madri é de 1750, e foi em 1763 que a capital se transferiu de Salvador para o Rio de Janeiro."
+        },
+        {
+          "letter": "E",
+          "text": "a criação de um entreposto exclusivo para o comércio de tabaco com a Ásia, em substituição à economia açucareira que já se encontrava em declínio no século XVI.",
+          "distractorAnalysis": "Incorreta. No século XVI a economia açucareira estava em franca ascensão, não em declínio, e o tabaco baiano teve maior peso no tráfico de escravizados com a África Ocidental a partir dos séculos XVII e XVIII."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Fundamentação historiográfica sobre a implantação do Governo-Geral em 1549 e os critérios estratégicos de escolha de Salvador."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-002",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 2,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre os séculos XVI e XVII, o Recôncavo Baiano consolidou-se como um dos principais polos mundiais da produção açucareira no sistema colonial português. Sobre a estrutura produtiva e social dos engenhos baianos desse período, assinale a afirmativa correta.",
+      "objectiveExplanation": "A economia açucareira baiana estruturou-se no modelo de plantation (latifúndio monocultor, mão de obra escravizada e produção voltada à exportação), contando também com lavradores de cana livres e um mercado interno subsidiário de alimentos e gado.",
+      "deepExplanation": "Embora os grandes engenhos fossem o núcleo do sistema mercantilista — articulando o solo de massapê do Recôncavo ao porto de Salvador e às redes comerciais europeias —, a sociedade açucareira não era composta apenas por senhores de engenho e escravizados. Existiam os lavradores de cana (muitos arrendatários ou proprietários de terras sem moenda própria, chamados de cana obrigada ou livre), mestres de açúcar, feitores, artesãos e trabalhadores livres pobres. Além disso, o mercado interno cumpria papel vital no abastecimento dos engenhos, sobretudo por meio da pecuária sertaneja e das roças de mandioca.",
+      "conceptualFoundation": "Sistema de plantation açucareiro no Recôncavo Baiano e hierarquia social colonial.",
+      "resolutionStrategy": "1. Identifique o tripé da plantation: latifúndio, monocultura exportadora e escravidão. 2. Desconfie de afirmações absolutas ('exclusivamente', 'inexistia', 'apenas dois grupos'). 3. Reconheça o papel do solo de massapê e da presença de grupos intermediários como os lavradores de cana.",
+      "trapAnalysis": "Armadilha clássica: reduzir a sociedade colonial a uma dicotomia absoluta entre senhor e escravo ou afirmar que a economia açucareira impedia totalmente atividades de subsistência ou comércio interno.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A produção era voltada prioritariamente ao abastecimento das cidades europeias ibéricas mediante pequenas propriedades familiares que utilizavam trabalho assalariado.",
+          "distractorAnalysis": "Incorreta. A produção açucareira era organizada em grandes propriedades (latifúndios) com predomínio de mão de obra escravizada, e a comercialização envolvia amplamente capitais holandeses e outros mercados europeus, não apenas trabalho assalariado familiar."
+        },
+        {
+          "letter": "B",
+          "text": "A sociedade do Recôncavo dividia-se exclusivamente entre senhores de engenho e africanos escravizados, inexistindo setores intermediários livres ou atividades voltadas ao mercado interno.",
+          "distractorAnalysis": "Incorreta. Havia camadas intermediárias expressivas (lavradores de cana, artesãos, comerciantes, trabalhadores livres pobres) e um mercado interno dinâmico de farinha de mandioca, fumo e gado."
+        },
+        {
+          "letter": "C",
+          "text": "O solo arenoso e seco do sertão de Canudos foi o principal fator natural que permitiu a concentração dos grandes engenhos de açúcar no Recôncavo Baiano.",
+          "distractorAnalysis": "Incorreta. Os engenhos concentraram-se no solo fértil e argiloso de massapê do Recôncavo Baiano, próximo ao litoral e aos rios navegáveis, não no sertão semiárido."
+        },
+        {
+          "letter": "D",
+          "text": "Apoiava-se no modelo de plantation exportadora com uso predominante de mão de obra escravizada, articulado a lavradores de cana sem engenho próprio e a atividades subsidiárias de subsistência.",
+          "distractorAnalysis": "Correta. Descreve com precisão historiográfica a plantation do Recôncavo e sua articulação com grupos intermediários (lavradores de cana) e roças/criatórios voltados à subsistência interna."
+        },
+        {
+          "letter": "E",
+          "text": "A Coroa portuguesa incentivou o refino do açúcar dentro do próprio Recôncavo Baiano, proibindo sua exportação em estado bruto para garantir o monopólio industrial da colônia.",
+          "distractorAnalysis": "Incorreta. O exclusivo comercial metropolitano e os interesses dos financiadores europeus (como os holandeses) mantinham a etapa lucrativa do refino e distribuição final na Europa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Síntese historiográfica da estrutura econômica e social do açúcar no Recôncavo Baiano nos séculos XVI-XVII."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-003",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 3,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No comércio atlântico de africanos escravizados entre os séculos XVII e XIX, o porto de Salvador destacou-se por manter intensa conexão direta com a África Ocidental, especialmente a região do Golfo do Benim (Costa da Mina). Um dos principais produtos baianos utilizados como moeda de troca nessa rota bilateral foi:",
+      "objectiveExplanation": "O tabaco (fumo de corda) produzido no Recôncavo Baiano, especialmente nas variedades inferiores umedecidas com melaço, foi o principal artigo usado por traficantes baianos no escambo direto por cativos no Golfo do Benim.",
+      "deepExplanation": "Diferentemente de um modelo simplista de 'comércio triangular' que passava sempre por Lisboa, os negociantes sediados em Salvador estruturaram um intenso comércio bilateral com a Costa da Mina e Angola. O tabaco baiano — notadamente na região de Cachoeira e São Félix — possuía altíssima aceitação nas cortes e mercados da África Ocidental (Daomé, Oió, portos como Uidá e Lagos), especialmente o fumo de terceira qualidade tratado com melaço de cana, proibido de entrar no mercado europeu. Essa troca direta explica, em grande medida, a fortíssima presença de povos iorubás (nagôs), jejes e hausás na formação cultural e religiosa da Bahia.",
+      "conceptualFoundation": "Comércio bilateral atlântico entre Salvador e a África Ocidental (Ciclo da Costa da Mina).",
+      "resolutionStrategy": "1. Associe a cidade de Salvador e a região de Cachoeira/São Félix ao ciclo do fumo/tabaco no período colonial. 2. Conecte esse produto ao escambo direto por escravizados no Golfo do Benim (Costa da Mina). 3. Rejeite produtos anacrônicos ou incompatíveis (café, borracha, prata).",
+      "trapAnalysis": "A banca costuma trocar o tabaco baiano pelo ouro ou pelo café, ou limitar o tráfico ao comércio triangular clássico mediado obrigatoriamente por Lisboa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o tabaco baiano (fumo de corda) produzido no Recôncavo, sobretudo as qualidades inferiores umedecidas com melaço de cana.",
+          "distractorAnalysis": "Correta. O fumo baiano de terceira qualidade, recusado na Europa, tinha enorme valor comercial na Costa da Mina e sustentou o tráfico direto da Bahia com a África Ocidental."
+        },
+        {
+          "letter": "B",
+          "text": "o café beneficiado cultivado nas fazendas escravistas da Chapada Diamantina desde o início do século XVII.",
+          "distractorAnalysis": "Incorreta. O café só se tornou produto de exportação relevante no Brasil no século XIX (principalmente no Vale do Paraíba e Oeste Paulista)."
+        },
+        {
+          "letter": "C",
+          "text": "a borracha natural extraída do sul da Bahia e escoada pelo porto de Ilhéus mediante concessão da Companhia das Índias Ocidentais.",
+          "distractorAnalysis": "Incorreta. A borracha teve ciclo econômico expressivo na Amazônia entre o final do século XIX e início do século XX, sem relação com o tráfico negreiro do século XVII-XVIII."
+        },
+        {
+          "letter": "D",
+          "text": "a prata extraída das minas de Jacobina, cunhada exclusivamente para financiar frotas holandesas no Golfo do Benim.",
+          "distractorAnalysis": "Incorreta. Jacobina não teve grande produção de prata exportável para financiar traficantes holandeses; o comércio baiano na Costa da Mina baseou-se no tabaco e na aguardente."
+        },
+        {
+          "letter": "E",
+          "text": "o trigo produzido em larga escala no oeste baiano e destinado a suprir a demanda das colônias portuguesas no oceano Índico.",
+          "distractorAnalysis": "Incorreta. O oeste baiano só virou fronteira agrícola de grãos no final do século XX, e o trigo não era moeda de troca baiana na Costa da Mina."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Importância estrutural do tabaco do Recôncavo no tráfico direto de escravizados entre Salvador e a África Ocidental."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-004",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 4,
+      "questionType": "distincao_conceitual",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A resistência à escravidão no Brasil colonial assumiu múltiplas formas, entre as quais a formação de quilombos — como Palmares (na capitania de Pernambuco) e o Quilombo do Buraco do Tatu (nos arredores de Salvador, destruído em 1763). A respeito dos quilombos no período colonial, assinale a afirmativa INCORRETA.",
+      "objectiveExplanation": "É incorreto afirmar que os quilombos eram comunidades completamente isoladas que nunca negociavam com a sociedade envolvente; na verdade, muitos mantinham trocas comerciais com lavradores, comerciantes e vilas vizinhas.",
+      "deepExplanation": "A historiografia moderna demonstra que os quilombos não eram sociedades 'fechadas' em completo isolamento econômico ou espacial. Tanto Palmares quanto quilombos baianos (como o Buraco do Tatu, em área próxima à atual Lauro de Freitas, e o Quilombo do Orobó, na Chapada Diamantina) praticavam policultura, artesanato, pesca e caça, e frequentemente estabeleciam redes de troca com taberneiros, moradores pobres e até senhores da vizinhança para obter pólvora, ferramentas, sal e tecido. A destruição do Buraco do Tatu, em 1763, evidencia a proximidade dessas comunidades dos centros urbanos e a preocupação constante das autoridades coloniais.",
+      "conceptualFoundation": "Historiografia da resistência escrava: quilombos, mocambos e redes de contato colonial.",
+      "resolutionStrategy": "1. Observe o comando negativo: INCORRETA. 2. Busque afirmações estereotipadas sobre isolamento absoluto ou ausência de interação econômica dos quilombos. 3. Confirme que as demais alternativas trazem dados corretos sobre diversidade étnica, proximidade urbana e repressão armada.",
+      "trapAnalysis": "A banca explora o mito escolar de que todo quilombo vivia escondido e totalmente desconectado do resto da colônia. Na prática, a interação comercial e social com populações livres pobres era recorrente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os quilombos abrigavam não apenas africanos e crioulos fugidos, mas ocasionalmente também indígenas, mestiços e brancos pobres ou desertores.",
+          "distractorAnalysis": "Correta (logo, não é o gabarito). A composição social dos quilombos era plural, podendo incluir outros grupos marginalizados pela ordem colonial."
+        },
+        {
+          "letter": "B",
+          "text": "Na Bahia colonial, existiram quilombos situados próximos a Salvador, o que preocupava as autoridades locais devido à facilidade de circulação de fugitivos e à insegurança nas estradas.",
+          "distractorAnalysis": "Correta (logo, não é o gabarito). O Quilombo do Buraco do Tatu, destruído em 1763 nas proximidades da capital, exemplifica essa realidade."
+        },
+        {
+          "letter": "C",
+          "text": "A repressão aos grandes quilombos envolveu tanto tropas regulares da Coroa quanto expedicionários particulares, como capitães-do-mato e bandeirantes contratados.",
+          "distractorAnalysis": "Correta (logo, não é o gabarito). Palmares foi destruído em 1694-1695 com atuação do bandeirante Domingos Jorge Velho, e expedições semelhantes ocorreram na Bahia."
+        },
+        {
+          "letter": "D",
+          "text": "Além dos quilombos duradouros e de grande porte, eram comuns pequenos mocambos temporários formados por grupos reduzidos de escravizados.",
+          "distractorAnalysis": "Correta (logo, não é o gabarito). A maioria das formações quilombolas coloniais era de pequeno ou médio porte, muitas vezes com mobilidade estratégica."
+        },
+        {
+          "letter": "E",
+          "text": "Para sobreviver, os quilombos rompiam todo e qualquer contato econômico ou social com vilas, fazendas e comerciantes da região, sendo comunidades absolutamente autossuficientes e isoladas.",
+          "distractorAnalysis": "INCORRETA (portanto, é o gabarito). Pesquisas históricas mostram que quilombos frequentemente mantinham redes de comércio, troca e informação com a população livre pobre e vilas próximas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Refutação da tese ultrapassada do isolamento absoluto dos quilombos na historiografia brasileira."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-005",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 5,
+      "questionType": "comparacao_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante o período da União Ibérica (1580–1640), os Países Baixos (Holanda) invadiram o Nordeste açucareiro por meio da Companhia das Índias Ocidentais (WIC). Comparando-se a invasão holandesa a Salvador (1624–1625) com a ocupação de Pernambuco (1630–1654), é correto afirmar que:",
+      "objectiveExplanation": "A ocupação holandesa em Salvador durou cerca de um ano e foi encerrada pela expedição luso-espanhola conhecida como Jornada dos Vassalos (1625), diferentemente de Pernambuco, onde os holandeses permaneceram por 24 anos e estabeleceram a administração de Maurício de Nassau.",
+      "deepExplanation": "Com a União Ibérica, os inimigos da Espanha tornaram-se automaticamente inimigos de Portugal, e o bloqueio espanhol ao comércio holandês prejudicou a distribuição do açúcar brasileiro refinado na Holanda. Em maio de 1624, a WIC tomou Salvador, mas enfrentou resistência guerrilheira no interior do Recôncavo (organizada pelo bispo D. Marcos Teixeira) e foi expulsa em maio de 1625 pela grande armada luso-espanhola ('Jornada dos Vassalos'). Já em 1630, os holandeses atacaram Pernambuco, consolidando uma ocupação de mais de duas décadas marcada pelo governo de João Maurício de Nassau (1637–1644) até a Insurreição Pernambucana.",
+      "conceptualFoundation": "Invasões holandesas durante a União Ibérica: Salvador (1624–1625) e Pernambuco (1630–1654).",
+      "resolutionStrategy": "1. Separe cronológica e espacialmente os dois ataques da WIC: Bahia (1624–1625, curto) e Pernambuco (1630–1654, longo). 2. Associe Salvador à 'Jornada dos Vassalos' e à resistência de D. Marcos Teixeira. 3. Associe Maurício de Nassau exclusivamente a Pernambuco.",
+      "trapAnalysis": "Erro frequente em provas baianas: atribuir o governo de Maurício de Nassau, reformas urbanas do Recife ou a Insurreição Pernambucana à ocupação de Salvador.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Maurício de Nassau governou Salvador por mais de uma década, promovendo reformas urbanas no Pelourinho e concedendo plena liberdade religiosa aos africanos escravizados.",
+          "distractorAnalysis": "Incorreta. Maurício de Nassau governou o Brasil Holandês a partir de Pernambuco (Recife/Cidade Maurícia), entre 1637 e 1644, nunca Salvador."
+        },
+        {
+          "letter": "B",
+          "text": "A expulsão dos holandeses de Salvador ocorreu apenas após a Restauração Portuguesa de 1640, mediante apoio financeiro da França e da Inglaterra.",
+          "distractorAnalysis": "Incorreta. Os holandeses foram expulsos de Salvador em 1625 — portanto, ainda durante a União Ibérica — pela armada luso-espanhola."
+        },
+        {
+          "letter": "C",
+          "text": "A ocupação holandesa em Salvador foi breve e terminou com a contraofensiva luso-espanhola conhecida como Jornada dos Vassalos (1625), somada à resistência organizada no interior do Recôncavo.",
+          "distractorAnalysis": "Correta. O cerco e a resistência liderada inicialmente pelo bispo D. Marcos Teixeira somaram-se à chegada da armada luso-espanhola ('Jornada dos Vassalos') em 1625."
+        },
+        {
+          "letter": "D",
+          "text": "Os holandeses atacaram Salvador em 1624 porque Portugal havia declarado guerra unilateral à Holanda após o Tratado de Methuen.",
+          "distractorAnalysis": "Incorreta. O Tratado de Methuen (Panos e Vinhos) data de 1703 e envolveu Portugal e Inglaterra; a invasão de 1624 decorreu da União Ibérica e do embargo espanhol aos Países Baixos."
+        },
+        {
+          "letter": "E",
+          "text": "Durante a ocupação de Salvador, a produção açucareira do Recôncavo atingiu seu auge histórico graças à abolição da escravidão decretada pela WIC.",
+          "distractorAnalysis": "Incorreta. A invasão desorganizou a produção do Recôncavo e a WIC manteve e até expandiu o tráfico de africanos escravizados durante o período holandês no Nordeste."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Distinção precisa entre a invasão de Salvador (1624–1625) e o domínio holandês em Pernambuco (1630–1654)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-006",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 6,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A interiorização da colonização na Bahia e em parte do Nordeste colonial esteve intimamente ligada à expansão da pecuária extensiva ao longo do Vale do Rio São Francisco. Sobre esse processo histórico, é correto afirmar que:",
+      "objectiveExplanation": "A pecuária expandiu-se para o sertão devido à demanda dos engenhos por carne e força de tração, reforçada pela proibição régia (1701) de criação de gado próximo ao litoral açucareiro, destacando-se latifúndios como a Casa da Torre de Garcia d'Ávila.",
+      "deepExplanation": "Diferentemente da lavoura açucareira, a pecuária exigia menos capital inicial e menor contingente de mão de obra escravizada, empregando sobretudo vaqueiros livres (frequentemente indígenas, mestiços e negros forros) pagos em sistema de quarta (um quarto dos bezerros nascidos). A Carta Régia de 1701 proibiu a criação de gado a menos de dez léguas da costa para proteger as plantações de cana. Na Bahia, o maior símbolo desse expansionismo fundiário foi a Casa da Torre de Garcia d'Ávila, com vastas sesmarias que se estendiam do norte do Recôncavo até o Piauí e o Maranhão, consolidando o São Francisco como 'rio dos currais'.",
+      "conceptualFoundation": "Interiorização pela pecuária sertaneja, Carta Régia de 1701 e Casa da Torre de Garcia d'Ávila.",
+      "resolutionStrategy": "1. Relacione o avanço para o sertão à função subsidiária do gado em relação aos engenhos. 2. Identifique a Carta Régia de 1701 (10 léguas da costa). 3. Reconheça o papel da Casa da Torre e do trabalho de vaqueiros livres/sistema de quarta.",
+      "trapAnalysis": "A banca costuma afirmar que a pecuária dependia majoritariamente de escravizados africanos para exportação de carne à Europa ou que ela ocupou preferencialmente o litoral úmido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A pecuária sertaneja destinava-se principalmente à exportação direta de carne fresca para Lisboa, utilizando exclusivamente mão de obra africana escravizada em pequenas propriedades.",
+          "distractorAnalysis": "Incorreta. A pecuária colonial abastecia o mercado interno (engenhos e, depois, áreas mineradoras), era extensiva em grandes sesmarias e empregava majoritariamente vaqueiros livres ou indígenas."
+        },
+        {
+          "letter": "B",
+          "text": "A proibição de criar gado solto próximo às lavouras de cana (Carta Régia de 1701) impulsionou o deslocamento dos rebanhos para o interior, formando grandes latifúndios como a Casa da Torre de Garcia d'Ávila.",
+          "distractorAnalysis": "Correta. A medida preservava as áreas açucareiras e acelerou a ocupação do Vale do São Francisco por grandes sesmarias pecuaristas como a Casa da Torre."
+        },
+        {
+          "letter": "C",
+          "text": "Os jesuítas impediram integralmente o avanço da criação de gado no Vale do São Francisco, preservando o sertão baiano livre da ocupação colonial até o século XIX.",
+          "distractorAnalysis": "Incorreta. Embora tenha havido missões e conflitos indígenas intensos, o sertão baiano foi amplamente ocupado por fazendas de gado já nos séculos XVII e XVIII."
+        },
+        {
+          "letter": "D",
+          "text": "O avanço dos currais pelo sertão ocorreu em harmonia pacífica com os povos indígenas, dispensando conflitos armados ou a ação de bandeirantes na Bahia.",
+          "distractorAnalysis": "Incorreta. A ocupação pecuarista gerou violentos conflitos e guerras de extermínio contra povos indígenas do sertão, com participação de bandeirantes paulistas e tropas sertanistas."
+        },
+        {
+          "letter": "E",
+          "text": "A criação de gado no Vale do São Francisco só teve início após o fim da escravidão em 1888, quando ex-escravizados migraram do litoral em busca de terras devolutas.",
+          "distractorAnalysis": "Incorreta. A pecuária são-franciscana iniciou-se ainda no século XVI e consolidou-se nos séculos XVII e XVIII."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Mecanismo econômico e legal (Carta Régia de 1701) da interiorização da Bahia via pecuária."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-007",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 7,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 1763, durante o período conhecido como Administração Pombalina, a Coroa portuguesa transferiu a capital do Estado do Brasil de Salvador para o Rio de Janeiro. Essa decisão refletiu principalmente:",
+      "objectiveExplanation": "A mudança da capital em 1763 respondeu ao deslocamento do eixo econômico da colônia do Nordeste açucareiro para o Centro-Sul minerador e à necessidade estratégica de reforçar a defesa militar no Atlântico Sul frente às disputas com a Espanha no Rio da Prata.",
+      "deepExplanation": "A partir do final do século XVII, a descoberta de ouro e diamantes em Minas Gerais, Goiás e Mato Grosso deslocou o centro dinâmico da economia e da população para a região Centro-Sul. O porto do Rio de Janeiro tornou-se o principal escoadouro dos metais preciosos para Lisboa e o centro de fiscalização tributária. Ademais, as disputas territoriais com a Espanha pela Colônia do Sacramento e pela região platina exigiam presença político-militar mais próxima do Sul. A perda do status de capital provocou impacto político em Salvador, embora a Bahia permanecesse como importante praça comercial e agrícola.",
+      "conceptualFoundation": "Transferência da capital colonial de Salvador para o Rio de Janeiro (1763) e reformas pombalinas.",
+      "resolutionStrategy": "1. Lembre-se da dupla causa da mudança de 1763: econômica (ouro/eixo Centro-Sul) e estratégico-militar (fronteira do Prata). 2. Descarte justificativas ligadas ao café, à família real (1808) ou à Independência.",
+      "trapAnalysis": "Armadilha clássica: confundir a transferência da capital colonial (1763, período pombalino) com a vinda da Família Real portuguesa (1808, período joanino).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o deslocamento do eixo econômico para a região mineradora do Centro-Sul e a necessidade de defender estrategicamente as fronteiras meridionais contra a Espanha.",
+          "distractorAnalysis": "Correta. O ouro de Minas Gerais valorizou o porto do Rio de Janeiro, e as tensões platinas exigiam proximidade político-militar do Sul."
+        },
+        {
+          "letter": "B",
+          "text": "a fuga imediata da Família Real portuguesa diante da invasão das tropas napoleônicas a Lisboa.",
+          "distractorAnalysis": "Incorreta. A fuga da Família Real ocorreu somente em 1807–1808, desembarcando primeiro em Salvador antes de seguir para o Rio de Janeiro."
+        },
+        {
+          "letter": "C",
+          "text": "a destruição completa do porto de Salvador pela Conjuração Baiana, que já havia proclamado a república na capitania.",
+          "distractorAnalysis": "Incorreta. A Conjuração Baiana ocorreu em 1798 (35 anos depois) e foi reprimida antes de tomar o poder ou destruir o porto."
+        },
+        {
+          "letter": "D",
+          "text": "a consolidação da cafeicultura paulista no Oeste do estado de São Paulo como principal produto de exportação do Império.",
+          "distractorAnalysis": "Incorreta. Em 1763 o Brasil ainda era colônia e o auge da cafeicultura paulista ocorreria apenas na segunda metade do século XIX."
+        },
+        {
+          "letter": "E",
+          "text": "a derrota definitiva de Portugal na Guerra dos Emboabas, que forçou o abandono da economia agrícola na Bahia.",
+          "distractorAnalysis": "Incorreta. A Guerra dos Emboabas (1708–1709) envolveu paulistas e forasteiros nas Minas Gerais; a Bahia não abandonou sua economia agrícola em 1763."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fatores econômicos (mineração) e geopolíticos (questão platina) da mudança de capital em 1763."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-008",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 8,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No século XVIII, enquanto Minas Gerais ganhava destaque na produção aurífera, a capitania da Bahia também registrou mineração significativa na região de Jacobina e no Alto Sertão (Rio de Contas), além da consolidação do tabaco e da permanência do açúcar. Sobre o papel econômico da Bahia nesse período, é correto afirmar que:",
+      "objectiveExplanation": "A economia baiana do século XVIII não colapsou após a perda da capital em 1763; pelo contrário, diversificou-se entre açúcar, tabaco (essencial ao tráfico negreiro), pecuária, agricultura de alimentos e núcleos de mineração no sertão.",
+      "deepExplanation": "A visão tradicional de uma 'decadência absoluta' da Bahia após 1763 é hoje revista pela historiografia. Apesar do declínio relativo frente ao eixo Minas-Rio, Salvador manteve um dos mais movimentados portos atlânticos do Império português. A economia baiana apoiava-se no açúcar do Recôncavo, na expansão do tabaco (Cachoeira, Santo Amaro, Maragogipe), na pecuária sertaneja e em lavouras de algodão e mandioca. Além disso, a mineração de ouro em Jacobina e Rio de Contas promoveu a criação de vilas e estradas no sertão, ainda que em escala menor que Minas Gerais.",
+      "conceptualFoundation": "Diversificação econômica da Bahia no século XVIII e revisão do mito da decadência pós-1763.",
+      "resolutionStrategy": "1. Rejeite generalizações extremas como 'estagnação completa' ou 'substituição total do açúcar'. 2. Reconheça a coexistência de múltiplos produtos (açúcar, fumo, algodão, gado e ouro sertanejo).",
+      "trapAnalysis": "A banca costuma induzir o candidato a achar que, após 1763, Salvador se tornou economicamente irrelevante ou que a Bahia passou a produzir exclusivamente ouro.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Após 1763, a economia baiana entrou em colapso irreversível, levando ao fechamento do porto de Salvador até o início do século XX.",
+          "distractorAnalysis": "Incorreta. Salvador continuou sendo um dos principais portos exportadores de açúcar e tabaco e importadores de africanos escravizados no Atlântico Sul."
+        },
+        {
+          "letter": "B",
+          "text": "A extração aurífera em Jacobina superou amplamente a produção de Vila Rica e tornou-se o principal motivo da mudança da capital para o Rio de Janeiro.",
+          "distractorAnalysis": "Incorreta. A produção de ouro na Bahia foi secundária quando comparada à de Minas Gerais (Vila Rica e entorno)."
+        },
+        {
+          "letter": "C",
+          "text": "A Coroa portuguesa proibiu integralmente o cultivo de mandioca e algodão na Bahia para garantir a exclusividade do ciclo do cacau em Ilhéus.",
+          "distractorAnalysis": "Incorreta. O auge exportador do cacau em Ilhéus/Itabuna ocorreu entre o final do século XIX e o início do século XX; mandioca e algodão eram importantes na Bahia setecentista."
+        },
+        {
+          "letter": "D",
+          "text": "Mesmo perdendo o status de capital, a Bahia manteve relevância econômica pela diversificação entre açúcar, tabaco, algodão, pecuária e núcleos mineradores secundários no sertão.",
+          "distractorAnalysis": "Correta. Sintetiza com equilíbrio a estrutura produtiva diversificada da Bahia no século XVIII."
+        },
+        {
+          "letter": "E",
+          "text": "A economia baiana substituiu completamente o trabalho escravizado por imigrantes europeus assalariados após as reformas pombalinas de 1759.",
+          "distractorAnalysis": "Incorreta. A escravidão continuou sendo a base do trabalho no Recôncavo e em Salvador durante todo o século XVIII e boa parte do século XIX."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Panorama historiográfico da economia baiana setecentista e sua diversificação produtiva."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-009",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 9,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "As reformas promovidas pelo Marquês de Pombal na segunda metade do século XVIII afetaram diretamente a capitania da Bahia em dimensões administrativas, fiscais e culturais. Entre essas medidas pombalinas com impacto na Bahia, destaca-se:",
+      "objectiveExplanation": "A expulsão dos jesuítas (1759) dos domínios portugueses, com confisco de seus bens e colégios — incluindo o tradicional Colégio dos Jesuítas em Salvador —, é uma das marcas centrais das reformas pombalinas.",
+      "deepExplanation": "O despotismo esclarecido do Marquês de Pombal (1750–1777) buscou fortalecer o poder do Estado português e aumentar a arrecadação colonial. Na Bahia, além da transferência da capital em 1763, destacam-se o fim das últimas capitanias hereditárias privadas (incorporação à Coroa, como ocorreu na Bahia e em outras capitanias), a criação de juntas de fazenda e a expulsão da Companhia de Jesus em 1759. Os jesuítas controlavam vasto patrimônio e o ensino formal (como o Colégio da Bahia, no Terreiro de Jesus), sendo substituídos pelas 'aulas régias' sob controle estatal.",
+      "conceptualFoundation": "Reformas pombalinas (1750–1777) e seus efeitos na Bahia.",
+      "resolutionStrategy": "1. Associe Pombal a três pilares: centralização estatal, expulsão dos jesuítas (1759) e extinção das últimas capitanias hereditárias. 2. Elimine medidas típicas do período joanino (1808) ou do Segundo Reinado.",
+      "trapAnalysis": "Confusão entre reformas pombalinas (século XVIII, absolutismo ilustrado) e medidas liberais do início do século XIX (Abertura dos Portos, fim do pacto colonial).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a decretação da Abertura dos Portos às Nações Amigas no porto de Salvador, extinguindo o exclusivo comercial metropolitano.",
+          "distractorAnalysis": "Incorreta. A Abertura dos Portos ocorreu em janeiro de 1808, decretada pelo Príncipe Regente D. João em Salvador, não por Pombal."
+        },
+        {
+          "letter": "B",
+          "text": "a abolição imediata do tráfico atlântico de escravizados e a concessão de cidadania plena aos povos indígenas da Bahia.",
+          "distractorAnalysis": "Incorreta. Pombal aboliu a escravidão em Portugal continental (1761) e proibiu a escravidão indígena no Brasil (com o Diretório dos Índios), mas não extinguiu o tráfico africano para a colônia nem conferiu cidadania plena igualitária."
+        },
+        {
+          "letter": "C",
+          "text": "a expulsão dos jesuítas em 1759, com fechamento do Colégio da Bahia no Terreiro de Jesus e instituição das aulas régias sob controle estatal.",
+          "distractorAnalysis": "Correta. A expulsão da Companhia de Jesus integrou o projeto pombalino de centralização estatal e secularização parcial do ensino."
+        },
+        {
+          "letter": "D",
+          "text": "a criação da Faculdade de Direito de Salvador e a instituição do voto universal masculino na capitania.",
+          "distractorAnalysis": "Incorreta. As primeiras Faculdades de Direito foram criadas em 1827 (São Paulo e Olinda), e não havia voto universal masculino no período colonial."
+        },
+        {
+          "letter": "E",
+          "text": "a autorização para que a Bahia negociasse livremente a construção de indústrias têxteis voltadas à concorrência com a Inglaterra.",
+          "distractorAnalysis": "Incorreta. O mercantilismo português restringia manufaturas na colônia; em 1785, já no governo de D. Maria I, foi editado alvará proibindo manufaturas têxteis no Brasil."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Impacto institucional e educacional da expulsão dos jesuítas (1759) na Bahia sob o governo pombalino."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-010",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 10,
+      "questionType": "comparacao_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No final do século XVIII, a crise do Antigo Sistema Colonial manifestou-se em conjurações inspiradas pelo Iluminismo e por revoluções atlânticas. Ao comparar a Inconfidência Mineira (1789) e a Conjuração Baiana (1798), é correto apontar como diferença essencial:",
+      "objectiveExplanation": "Enquanto a Inconfidência Mineira teve caráter predominantemente elitista e hesitou quanto à abolição da escravidão, a Conjuração Baiana contou com ampla base popular urbana e defendeu explicitamente o fim da escravidão e a igualdade social/racial.",
+      "deepExplanation": "A Inconfidência Mineira (1789) foi articulada sobretudo por integrantes da elite letrada e econômica de Minas Gerais (contratadores, proprietários, padres, advogados, militares de alta patente; Tiradentes era uma exceção de posição intermediária), sem incorporar efetivamente os escravizados e sem consenso abolicionista. Já a Conjuração Baiana (1798), embora tivesse simpatia de alguns membros da elite ilustrada (como Cipriano Barata e a loja maçônica Cavaleiros da Luz), ganhou caráter radicalmente popular ao ser liderada e divulgada por alfaiates, soldados, carpinteiros e negros libertos ou escravizados, defendendo a república, o livre comércio, a igualdade entre brancos, pardos e negros e a abolição da escravidão.",
+      "conceptualFoundation": "Comparação estrutural entre Inconfidência Mineira (1789) e Conjuração Baiana (1798).",
+      "resolutionStrategy": "1. Separe os dois movimentos por base social: Mineira = elite; Baiana = popular/plebeia. 2. Separe pela escravidão: Mineira = omissa/dividida; Baiana = abolicionista explícita. 3. Note que ambas eram republicanas e separatistas.",
+      "trapAnalysis": "A banca costuma inverter as características dos dois movimentos ou dizer que ambos tinham exatamente a mesma pauta social.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Inconfidência Mineira defendeu a imediata libertação dos escravizados, ao passo que a Conjuração Baiana pretendeu preservar o tráfico atlântico para manter os engenhos.",
+          "distractorAnalysis": "Incorreta. Inverte exatamente a posição dos dois movimentos diante da escravidão."
+        },
+        {
+          "letter": "B",
+          "text": "A Conjuração Baiana propunha uma monarquia constitucional sob liderança de D. João, enquanto a Inconfidência Mineira pretendia implantar o parlamentarismo britânico.",
+          "distractorAnalysis": "Incorreta. Ambas as conjurações tinham caráter republicano e separatista em relação à Coroa portuguesa."
+        },
+        {
+          "letter": "C",
+          "text": "Ambos os movimentos ocorreram em Salvador, mas apenas a Inconfidência Mineira utilizou panfletos manuscritos para convocar a população.",
+          "distractorAnalysis": "Incorreta. A Inconfidência ocorreu em Minas Gerais (Vila Rica); foi a Conjuração Baiana que utilizou amplamente panfletos manuscritos (pasquins) em Salvador."
+        },
+        {
+          "letter": "D",
+          "text": "A Inconfidência Mineira foi vitoriosa e instaurou uma república independente por dois anos, enquanto a Conjuração Baiana foi denunciada antes de qualquer mobilização.",
+          "distractorAnalysis": "Incorreta. Ambas foram denunciadas e reprimidas pela Coroa portuguesa antes de eclodirem em levante armado bem-sucedido."
+        },
+        {
+          "letter": "E",
+          "text": "A Conjuração Baiana apresentou forte participação popular urbana e pauta abolicionista explícita, contrastando com o caráter majoritariamente elitista e não abolicionista da Inconfidência Mineira.",
+          "distractorAnalysis": "Correta. Expressa a distinção clássica cobrada em concursos entre as duas principais conjurações separatistas do século XVIII."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Contraste clássico entre composição social e projeto abolicionista das conjurações de 1789 e 1798."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-011",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 11,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em agosto de 1798, moradores de Salvador amanheceram com panfletos manuscritos ('pasquins') afixados em muros, igrejas e prédios públicos convocando o povo à criação de uma 'República Bahinense'. Esse episódio marcou o início público da Conjuração Baiana (Revolta dos Alfaiates). Entre os líderes populares condenados à morte e executados na Praça da Piedade em 1799, NÃO se inclui:",
+      "objectiveExplanation": "Cipriano Barata foi médico e intelectual envolvido nos círculos ilustrados baianos, chegou a ser preso e processado, mas não foi condenado à morte nem executado em 1799 — diferentemente dos quatro mártires populares executados na Praça da Piedade.",
+      "deepExplanation": "Em 8 de novembro de 1799, quatro jovens pardos e negros de origem popular foram enforcados e esquartejados na Praça da Piedade, em Salvador: João de Deus do Nascimento (alfaiate), Manuel Faustino dos Santos Lira (alfaiate), Lucas Dantas de Amorim Torres (soldado) e Luís Gonzaga das Virgens (soldado). A repressão portuguesa foi implacável contra os participantes pobres e negros, mas brandamente severa ou absolvitória em relação aos integrantes da elite letrada simpatizantes das ideias francesas — caso de Cipriano Barata, absolvido naquele processo e que mais tarde teria papel de destaque em revoltas como a Revolução Pernambucana de 1817 e a Independência.",
+      "conceptualFoundation": "Mártires populares da Conjuração Baiana (1798–1799) e seletividade da repressão colonial.",
+      "resolutionStrategy": "1. Memorize os quatro executados de 8 de novembro de 1799: dois alfaiates (João de Deus e Manuel Faustino) e dois soldados (Lucas Dantas e Luís Gonzaga das Virgens). 2. Identifique Cipriano Barata como intelectual de elite absolvido no processo.",
+      "trapAnalysis": "Por ser figura famosa nas revoltas do período e associado à Conjuração Baiana, Cipriano Barata é frequentemente confundido com os condenados à morte.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cipriano José Barata de Almeida.",
+          "distractorAnalysis": "Correta (é a exceção pedida pelo enunciado). Médico e intelectual simpatizante das ideias iluministas, foi preso e absolvido na devassa da Conjuração Baiana, não sendo executado."
+        },
+        {
+          "letter": "B",
+          "text": "João de Deus do Nascimento.",
+          "distractorAnalysis": "Incorreta para a exceção. Mestre alfaiate e pardo livre, foi um dos quatro líderes populares executados em Salvador em 1799."
+        },
+        {
+          "letter": "C",
+          "text": "Manuel Faustino dos Santos Lira.",
+          "distractorAnalysis": "Incorreta para a exceção. Jovem aprendiz de alfaiate, integrou o grupo dos quatro mártires enforcados e esquartejados na Praça da Piedade."
+        },
+        {
+          "letter": "D",
+          "text": "Lucas Dantas de Amorim Torres.",
+          "distractorAnalysis": "Incorreta para a exceção. Soldado do regimento de artilharia, foi um dos quatro condenados à pena capital pela Coroa."
+        },
+        {
+          "letter": "E",
+          "text": "Luís Gonzaga das Virgens.",
+          "distractorAnalysis": "Incorreta para a exceção. Soldado acusado de redigir os pasquins sediciosos, foi igualmente executado em 8 de novembro de 1799."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Identificação precisa dos quatro mártires executados na Conjuração Baiana versus a absolvição de Cipriano Barata."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-012",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 12,
+      "questionType": "interpretacao_de_fonte",
+      "commandType": "inference",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em um dos panfletos afixados em Salvador em agosto de 1798, lia-se o aviso de que estava próximo o tempo da 'liberdade', quando 'todos os povos' seriam iguais sem diferença de cor, o comércio se abriria a todas as nações e os soldados receberiam aumento de soldo. A leitura histórica desse documento permite inferir que a Conjuração Baiana:",
+      "objectiveExplanation": "Os panfletos de 1798 combinavam reivindicações concretas imediatas (aumento de soldo, carestia de alimentos) com um projeto político radical inspirado no Iluminismo e na Revolução Francesa (república, igualdade racial/social e livre comércio).",
+      "deepExplanation": "A Salvador de 1798 enfrentava grave crise de abastecimento alimentar, alta inflação da carne e da farinha de mandioca e forte insatisfação de soldados mal pagos e artesãos precarizados. Ao mesmo tempo, circulavam clandestinamente obras e ideias da Revolução Francesa (1789) e notícias da bem-sucedida revolta escrava em São Domingos (Haiti, iniciada em 1791). Os pasquins traduziram essa fusão explosiva: não se tratava apenas de uma revolta de subsistência nem apenas de abstração filosófica, mas de um projeto político emancipatório e igualitário que amedrontou tanto a Coroa quanto parte da própria elite baiana.",
+      "conceptualFoundation": "Análise documental dos pasquins da Conjuração Baiana (1798) e contexto atlântico revolucionário.",
+      "resolutionStrategy": "1. Extraia os três elementos do trecho citado: igualdade racial/social, abertura comercial e aumento de soldo. 2. Conecte-os tanto à crise socioeconômica de Salvador quanto à circulação atlântica das ideias revolucionárias.",
+      "trapAnalysis": "A banca costuma reduzir a Conjuração Baiana a um simples motim salarial sem conteúdo político ou, inversamente, a uma conspiração elitista alheia aos problemas materiais do povo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "limitava-se a uma greve corporativa de militares portugueses por melhores salários, sem qualquer horizonte político de ruptura colonial.",
+          "distractorAnalysis": "Incorreta. A reivindicação de aumento de soldo coexistia explicitamente com a defesa da república, da liberdade comercial e da igualdade entre as cores."
+        },
+        {
+          "letter": "B",
+          "text": "reproduzia integralmente o projeto do Partido Português de recolonização, buscando restabelecer o exclusivo comercial metropolitano.",
+          "distractorAnalysis": "Incorreta. Os pasquins defendiam a abertura dos portos a todas as nações, rompendo com o exclusivo comercial colonial."
+        },
+        {
+          "letter": "C",
+          "text": "rejeitava qualquer contato com ideias externas europeias ou caribenhas, estruturando-se exclusivamente em torno de profecias religiosas católicas.",
+          "distractorAnalysis": "Incorreta. O movimento absorveu fortemente ideais da Revolução Francesa e despertou temores ligados ao exemplo da Revolução Haitiana."
+        },
+        {
+          "letter": "D",
+          "text": "articulava reivindicações socioeconômicas imediatas da população pobre e militar a um projeto político radical de república, livre comércio e igualdade racial.",
+          "distractorAnalysis": "Correta. Integra fielmente os elementos materiais (soldo, carestia) e ideológicos (igualdade, liberdade comercial) presentes nos panfletos de 1798."
+        },
+        {
+          "letter": "E",
+          "text": "foi financiada pela monarquia inglesa com o objetivo de manter a escravidão africana e transformar a Bahia em protetorado britânico.",
+          "distractorAnalysis": "Incorreta. A pauta dos conjurados era abolicionista e republicana, e o movimento sofria influência sobretudo francesa e jacobina, não de financiamento britânico pró-escravidão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Interpretação histórica integrada dos pasquins sediciosos de agosto de 1798 em Salvador."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-013",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 13,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um dos fatores que explicam o afastamento de parcela da elite letrada baiana em relação à radicalização da Conjuração Baiana (1798), bem como a extrema violência da repressão metropolitana contra seus líderes populares, foi o chamado 'haitianismo'. No contexto da época, esse termo designava:",
+      "objectiveExplanation": "O 'haitianismo' referia-se ao temor das elites escravocratas e da Coroa de que se repetisse no Brasil uma revolução radical liderada por escravizados e negros livres semelhante à iniciada em São Domingos (atual Haiti) em 1791.",
+      "deepExplanation": "Em 1791, a rica colônia açucareira francesa de São Domingos foi abalada por uma insurreição escrava que aboliu a escravidão e levou, em 1804, à independência do Haiti — a primeira república negra das Américas. Como a Bahia também era uma sociedade açucareira de altíssima concentração demográfica africana e afrodescendente (maioria da população em Salvador e no Recôncavo), as notícias da Revolução Haitiana provocavam pânico real nas autoridades coloniais e senhores de engenho. Esse temor ajudou a isolar a vertente radical da Conjuração Baiana e também permeou o olhar repressivo contra futuras revoltas, como a dos Malês (1835).",
+      "conceptualFoundation": "O 'haitianismo' e o impacto da Revolução de São Domingos (1791–1804) nas elites coloniais brasileiras.",
+      "resolutionStrategy": "1. Associe 'haitianismo' ao Haiti (ex-colônia francesa de São Domingos, revolta escrava de 1791). 2. Lembre-se da semelhança estrutural entre São Domingos e o Recôncavo Baiano (açúcar + maioria negra escravizada).",
+      "trapAnalysis": "A banca costuma confundir o haitianismo com doutrinas filosóficas europeias ou com um suposto apoio militar do Haiti às elites açucareiras baianas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o projeto das elites açucareiras do Recôncavo de imitar o modelo de trabalho assalariado adotado nas fazendas francesas do Caribe.",
+          "distractorAnalysis": "Incorreta. O Haiti não foi modelo desejado pelas elites escravocratas; pelo contrário, sua revolta negra gerou pânico nos senhores de engenho."
+        },
+        {
+          "letter": "B",
+          "text": "o temor das autoridades e elites escravistas diante da possibilidade de uma insurreição negra e abolicionista inspirada na revolução de São Domingos (Haiti, 1791).",
+          "distractorAnalysis": "Correta. Define precisamente o significado histórico do medo haitianista na Bahia e no Brasil escravista."
+        },
+        {
+          "letter": "C",
+          "text": "a aliança militar formal assinada entre o governo haitiano de Toussaint Louverture e a Coroa portuguesa para reprimir os alfaiates de Salvador.",
+          "distractorAnalysis": "Incorreta. Nunca houve aliança militar entre Toussaint Louverture e Portugal para reprimir revoltas brasileiras."
+        },
+        {
+          "letter": "D",
+          "text": "a adoção, pela Câmara Municipal de Salvador, de um imposto sobre o açúcar exportado para financiar a independência de países caribenhos.",
+          "distractorAnalysis": "Incorreta. Não existiu tal imposto nem intenção oficial da Câmara de Salvador de financiar revoluções antiescravistas."
+        },
+        {
+          "letter": "E",
+          "text": "a doutrina diplomática norte-americana que reconheceu imediatamente a república baiana de 1798 como aliada continental.",
+          "distractorAnalysis": "Incorreta. A república baiana de 1798 nem chegou a ser instalada, e os Estados Unidos não reconheceram sequer o Haiti por décadas devido à escravidão interna."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Conceito historiográfico de 'haitianismo' aplicado à repressão e ao recuo das elites na Bahia em 1798."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-014",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 14,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 1798, a sociedade secreta baiana conhecida como 'Cavaleiros da Luz' teve papel relevante no debate de ideias ilustradas em Salvador. A atuação dessa loja maçônica no episódio da Conjuração Baiana caracterizou-se:",
+      "objectiveExplanation": "Os Cavaleiros da Luz reuniam sobretudo intelectuais, profissionais liberais e militares de posição mais elevada que discutiam ideias francesas; porém, diante da radicalização popular e do temor abolicionista, a repressão recaiu desproporcionalmente sobre os setores pobres.",
+      "deepExplanation": "Fundada em 1797 (ou apontada nos autos da devassa como núcleo maçônico de debates), a loja 'Cavaleiros da Luz' funcionava como canal de circulação de livros proibidos e notícias da Revolução Francesa entre membros das camadas médias e elites letradas de Salvador (como o cirurgião Cipriano Barata e o tenente Hermógenes Pantoja). Quando o movimento extrapolou para as ruas através de panfletos e articulações dos alfaiates, soldados e pardos, ficou evidente a assimetria de classe na resposta da Coroa: os envolvidos de prestígio social obtiveram penas brandas ou absolvições, enquanto os quatro réus populares foram condenados à morte.",
+      "conceptualFoundation": "O papel dos 'Cavaleiros da Luz' e a diferenciação social na devassa de 1798–1799.",
+      "resolutionStrategy": "1. Diferencie o núcleo ilustrado/maçônico (Cavaleiros da Luz) da militância plebeia nas ruas. 2. Recorde que a repressão foi mais branda contra os intelectuais de elite.",
+      "trapAnalysis": "Erro comum: descrever os Cavaleiros da Luz como uma milícia armada formada exclusivamente por escravizados fugidos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "como um exército regular enviado pelo governo francês para tomar o porto de Salvador em agosto de 1798.",
+          "distractorAnalysis": "Incorreta. Não era um exército francês, mas uma sociedade secreta/loja maçônica local sediada na Bahia."
+        },
+        {
+          "letter": "B",
+          "text": "como uma irmandade religiosa católica dedicada a defender a autoridade absolutista da rainha D. Maria I.",
+          "distractorAnalysis": "Incorreta. Os Cavaleiros da Luz eram uma associação de viés maçônico e ilustrado, crítica ao absolutismo."
+        },
+        {
+          "letter": "C",
+          "text": "como a principal organização responsável por enforcar os quatro líderes populares na Praça da Piedade.",
+          "distractorAnalysis": "Incorreta. Quem executou os quatro líderes foi o aparato judicial e militar da Coroa portuguesa (Tribunal da Relação), não a loja maçônica."
+        },
+        {
+          "letter": "D",
+          "text": "como um quilombo urbano fortificado que abrigava exclusivamente africanos islâmicos na Ilha de Itaparica.",
+          "distractorAnalysis": "Incorreta. Confunde a Conjuração Baiana com a Revolta dos Malês (1835) e a geografia da Independência na Bahia."
+        },
+        {
+          "letter": "E",
+          "text": "como um espaço de circulação de ideias iluministas entre intelectuais e camadas letradas, cujos envolvidos tiveram tratamento penal muito mais brando que os réus populares.",
+          "distractorAnalysis": "Correta. Reflete corretamente o perfil social da loja e a seletividade punitiva aplicada pela Coroa na devassa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Natureza intelectual/maçônica dos Cavaleiros da Luz e desigualdade social na punição da Conjuração Baiana."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-015",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 15,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a simbologia e as outras denominações históricas da Conjuração Baiana de 1798, conhecida também como Revolta dos Alfaiates e Revolta dos Búzios, é correto afirmar que o uso de búzios por seus participantes:",
+      "objectiveExplanation": "Os búzios eram utilizados por participantes como sinal secreto de identificação e pertencimento ao grupo conspirador, além de carregarem forte carga cultural afro-brasileira.",
+      "deepExplanation": "A Conjuração Baiana ganhou o nome de 'Revolta dos Alfaiates' devido à profissão de vários de seus principais articuladores populares (como João de Deus e Manuel Faustino). Também é referida como 'Revolta dos Búzios' porque conspiradores usavam pequenos búzios — presos às roupas, colares ou como senha visual — para se reconhecerem mutuamente em Salvador. Essa prática revela também a dimensão simbólica e cultural negra/mestiça que atravessava a mobilização popular de 1798.",
+      "conceptualFoundation": "Denominações e códigos culturais de identificação na Conjuração Baiana (1798).",
+      "resolutionStrategy": "1. Associe 'Alfaiates' à base ocupacional popular e 'Búzios' ao código de identificação/simbologia afro-baiana. 2. Descarte explicações anacrônicas ou ligadas a impostos/tributos.",
+      "trapAnalysis": "Confundir os búzios com moeda obrigatória de imposto colonial ou com brasão de tropas portuguesas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "representava um tributo especial criado pelo governador D. Fernando José de Portugal em substituição à derrama mineira.",
+          "distractorAnalysis": "Incorreta. Não houve tributo cobrado em búzios; os búzios eram um signo de reconhecimento entre os conjurados."
+        },
+        {
+          "letter": "B",
+          "text": "era uma exigência militar das tropas de linha portuguesas para distinguir oficiais leais à Coroa dos civis.",
+          "distractorAnalysis": "Incorreta. Os búzios identificavam conspiradores populares, não oficiais fiéis à metrópole."
+        },
+        {
+          "letter": "C",
+          "text": "funcionava como código discreto de identificação entre os participantes e remetia a referências culturais afro-brasileiras presentes no movimento.",
+          "distractorAnalysis": "Correta. Explica a origem histórica da expressão 'Revolta dos Búzios'."
+        },
+        {
+          "letter": "D",
+          "text": "foi imposto pela França revolucionária como passaporte diplomático aos navios que atracavam em Salvador.",
+          "distractorAnalysis": "Incorreta. Tratava-se de um sinal interno e local dos conjurados em Salvador, não de um passaporte francês."
+        },
+        {
+          "letter": "E",
+          "text": "destinava-se exclusivamente a financiar a compra de armas de artilharia junto ao governo britânico em Londres.",
+          "distractorAnalysis": "Incorreta. Os búzios não serviam como moeda internacional de compra de armamento britânico."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Significado histórico da denominação 'Revolta dos Búzios' na Conjuração Baiana."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-016",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-IMP-01"],
+      "questionNumber": 16,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A respeito do contexto social de Salvador às vésperas da Conjuração Baiana de 1798, qual fator econômico imediato mais agravou a insatisfação das camadas populares e da tropa militar?",
+      "objectiveExplanation": "A escassez e o encarecimento de gêneros básicos de subsistência — especialmente carne e farinha de mandioca — somados aos baixos soldos atrasados agravaram decisivamente a tensão popular em Salvador em 1798.",
+      "deepExplanation": "A expansão das lavouras de exportação (açúcar, tabaco e algodão) no Recôncavo desviava terras, recursos e mão de obra da produção de alimentos voltada ao mercado interno. Como resultado, Salvador enfrentava frequentes crises de abastecimento e preços abusivos da carne verde e da farinha de mandioca. Soldados mal remunerados e artesãos livres pobres sofriam diretamente com a carestia e os altos impostos, criando terreno fértil para a recepção das ideias revolucionárias divulgadas nos panfletos de agosto de 1798.",
+      "conceptualFoundation": "Crise de subsistência, carestia e tensões urbanas em Salvador em 1798.",
+      "resolutionStrategy": "1. Lembre-se da relação entre avanço das culturas de exportação e escassez de alimentos locais. 2. Elimine opções ligadas a eventos posteriores (guerra do Paraguai, café, crise de 1929).",
+      "trapAnalysis": "Associar a insatisfação popular de 1798 apenas à derrama sobre o ouro (que foi estopim da Inconfidência Mineira de 1789, não da Conjuração Baiana).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A decretação imediata da derrama sobre a extração de diamantes no Pelourinho.",
+          "distractorAnalysis": "Incorreta. A derrama era um mecanismo fiscal associado à cobrança de quintos atrasados nas Minas Gerais (1789), não à situação de Salvador."
+        },
+        {
+          "letter": "B",
+          "text": "O desemprego em massa causado pela substituição da mão de obra humana por máquinas a vapor nos engenhos do Recôncavo.",
+          "distractorAnalysis": "Incorreta. Em 1798 os engenhos ainda eram movidos a água, animais e força humana; a mecanização a vapor difundiu-se apenas no século XIX."
+        },
+        {
+          "letter": "C",
+          "text": "A falência abrupta das exportações de café para os Estados Unidos após a Guerra Civil Americana.",
+          "distractorAnalysis": "Incorreta. A Guerra Civil Americana ocorreu entre 1861 e 1865, e a Bahia não era economia cafeeira em 1798."
+        },
+        {
+          "letter": "D",
+          "text": "A carestia e a escassez de alimentos essenciais, como carne e farinha de mandioca, agravadas pelos baixos soldos militares e pela priorização de lavouras de exportação.",
+          "distractorAnalysis": "Correta. Aponta com precisão o estopim socioeconômico cotidiano que mobilizou alfaiates, artesãos e soldados."
+        },
+        {
+          "letter": "E",
+          "text": "A imposição do confisco das cadernetas de poupança decretado pelo governo federal do Rio de Janeiro.",
+          "distractorAnalysis": "Incorreta. Trata-se de um anacronismo grosseiro (confisco de poupança refere-se ao Plano Collor de 1990)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Diagnóstico econômico das causas materiais imediatas da Conjuração Baiana em 1798."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-017",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-IMP-01"],
+      "questionNumber": 17,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em janeiro de 1808, fugindo do avanço das tropas francesas de Napoleão Bonaparte em Portugal, a Família Real portuguesa aportou inicialmente em Salvador. Durante sua breve estadia na cidade, antes de seguir para o Rio de Janeiro, o Príncipe Regente D. João assinou uma medida histórica que simbolizou o fim do pacto colonial. Trata-se:",
+      "objectiveExplanation": "Em 28 de janeiro de 1808, em Salvador, D. João assinou a Carta Régia de Abertura dos Portos às Nações Amigas, sob forte influência do economista baiano José da Silva Lisboa (futuro Visconde de Cairu), rompendo na prática o exclusivo comercial metropolitano.",
+      "deepExplanation": "Com a invasão francesa da Península Ibérica e o bloqueio continental napoleônico, a corte portuguesa veio para o Brasil escoltada pela marinha britânica. Ao desembarcar em Salvador em 22 de janeiro de 1808, D. João permaneceu pouco mais de um mês na cidade. Aconselhado pelo jurista e economista baiano José da Silva Lisboa (adepto do liberalismo de Adam Smith), assinou em 28 de janeiro a Abertura dos Portos às Nações Amigas — medida que beneficiou sobretudo a Inglaterra, mas também abriu o Brasil ao comércio internacional direto, encerrando o monopólio mercantilista português.",
+      "conceptualFoundation": "Carta Régia de Abertura dos Portos às Nações Amigas (Salvador, 28 de janeiro de 1808).",
+      "resolutionStrategy": "1. Lembre-se de que a Família Real desembarcou PRIMEIRO em Salvador (jan/1808) antes do Rio de Janeiro. 2. Associe o decreto à Abertura dos Portos e ao nome de José da Silva Lisboa (Visconde de Cairu).",
+      "trapAnalysis": "A banca costuma trocar a Abertura dos Portos (1808, em Salvador) pelos Tratados de Comércio e Navegação (1810, no Rio) ou pela Elevação do Brasil a Reino Unido (1815).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "da Carta Régia de Abertura dos Portos às Nações Amigas, redigida com influência do baiano José da Silva Lisboa (futuro Visconde de Cairu).",
+          "distractorAnalysis": "Correta. O decreto de 28 de janeiro de 1808 foi assinado em Salvador e significou o fim do exclusivo comercial colonial."
+        },
+        {
+          "letter": "B",
+          "text": "da Lei Áurea, que extinguiu imediatamente o trabalho escravizado em todos os engenhos da Baía de Todos os Santos.",
+          "distractorAnalysis": "Incorreta. A Lei Áurea foi assinada pela Princesa Isabel somente em 13 de maio de 1888."
+        },
+        {
+          "letter": "C",
+          "text": "da Constituição outorgada de 1824, criando o Poder Moderador e o Conselho de Estado.",
+          "distractorAnalysis": "Incorreta. A Constituição de 1824 foi outorgada por D. Pedro I após a Independência, no Rio de Janeiro."
+        },
+        {
+          "letter": "D",
+          "text": "do Ato de Elevação do Brasil à condição de Reino Unido a Portugal e Algarves.",
+          "distractorAnalysis": "Incorreta. Essa medida ocorreu apenas em dezembro de 1815, já no contexto do Congresso de Viena, no Rio de Janeiro."
+        },
+        {
+          "letter": "E",
+          "text": "dos Tratados de Aliança e Amizade e de Comércio e Navegação com a Inglaterra, fixando a tarifa alfandegária de 15% para produtos britânicos.",
+          "distractorAnalysis": "Incorreta. Os tratados de 1810 foram assinados dois anos depois, quando a corte já estava instalada no Rio de Janeiro."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fato fundador do período joanino ocorrido em Salvador: a Abertura dos Portos de 1808."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-018",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 18,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Revolução Liberal do Porto (1820), ocorrida em Portugal, foi decisiva para precipitar o processo de independência do Brasil. Sobre os desdobramentos dessa revolução na política luso-brasileira e especificamente na Bahia, assinale a afirmativa correta.",
+      "objectiveExplanation": "As Cortes do Porto exigiram o retorno de D. João VI a Portugal e passaram a adotar medidas que na prática recolonizavam o Brasil; na Bahia, setores adeptos do constitucionalismo liberal aderiram precocemente às Cortes, o que depois agravou o conflito contra Madeira de Melo.",
+      "deepExplanation": "A Revolução do Porto de 1820 teve caráter ambivalente: era liberal e constitucionalista em Portugal (contra o absolutismo), mas recolonizadora em relação ao Brasil (pretendia revogar a autonomia obtida desde 1808 e restabelecer privilégios comerciais portugueses). Na Bahia, já em fevereiro de 1821 houve adesão ao constitucionalismo das Cortes portuguesas por meio de uma Junta Governativa, com participação de comerciantes portugueses e militares favoráveis a Lisboa. Esse alinhamento das tropas portuguesas baianas às Cortes — posteriormente comandadas pelo brigadeiro Inácio Luís Madeira de Melo — explica por que a guerra pela independência se prolongou na Bahia até 2 de julho de 1823.",
+      "conceptualFoundation": "Revolução Liberal do Porto (1820) e polarização político-militar na Bahia (1821–1822).",
+      "resolutionStrategy": "1. Lembre-se da dualidade das Cortes do Porto: liberais para Portugal, recolonizadoras para o Brasil. 2. Conecte essa orientação ao fortalecimento militar português em Salvador antes da guerra de 1822–1823.",
+      "trapAnalysis": "A banca costuma afirmar que a Revolução do Porto apoiava integralmente a independência do Brasil ou que a Bahia rompeu com Lisboa antes mesmo do Rio de Janeiro sem conflitos militares.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As Cortes do Porto decretaram imediatamente a independência do Brasil e reconheceram D. Pedro I como imperador constitucional em 1821.",
+          "distractorAnalysis": "Incorreta. As Cortes exigiram o retorno de D. João VI e depois também de D. Pedro, adotando postura recolonizadora contrária à autonomia brasileira."
+        },
+        {
+          "letter": "B",
+          "text": "O constitucionalismo portuense foi imediatamente rejeitado por unanimidade em Salvador, o que impediu qualquer presença militar portuguesa na Bahia após 1820.",
+          "distractorAnalysis": "Incorreta. Houve adesão inicial em fevereiro de 1821, e as tropas portuguesas em Salvador resistiram fortemente até julho de 1823."
+        },
+        {
+          "letter": "C",
+          "text": "Embora defendessem uma constituição liberal para Portugal, as Cortes do Porto buscaram reverter a autonomia alcançada pelo Brasil desde 1808, gerando na Bahia forte polarização que desembocou na guerra da independência.",
+          "distractorAnalysis": "Correta. Captura exatamente a contradição das Cortes do Porto e seu reflexo direto no conflito militar baiano."
+        },
+        {
+          "letter": "D",
+          "text": "A Revolução do Porto foi liderada por militares espanhóis que pretendiam restaurar a União Ibérica e abolir a escravidão no Nordeste.",
+          "distractorAnalysis": "Incorreta. Foi um movimento português, não espanhol, e não tinha como pauta a restauração da União Ibérica nem a abolição no Nordeste."
+        },
+        {
+          "letter": "E",
+          "text": "Em decorrência da Revolução do Porto, D. João VI transferiu a corte portuguesa definitivamente para Salvador em 1821.",
+          "distractorAnalysis": "Incorreta. Pressionado pelas Cortes, D. João VI retornou a Lisboa em abril de 1821, deixando D. Pedro como príncipe regente no Rio de Janeiro."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Caráter liberal-recolonizador das Cortes do Porto e seus efeitos diretos na província da Bahia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-019",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-IMP-01"],
+      "questionNumber": 19,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Independência do Brasil não se consolidou pacificamente em 7 de setembro de 1822. Na Bahia, a guerra pela expulsão das tropas portuguesas comandadas pelo brigadeiro Inácio Luís Madeira de Melo estendeu-se até 2 de julho de 1823. Sobre os primeiros episódios desse conflito em 1822, é correto afirmar que:",
+      "objectiveExplanation": "Em fevereiro de 1822, a invasão do Convento da Lapa pelas tropas portuguesas resultou no assassinato da abadessa Joana Angélica, e em junho de 1822 a vila de Cachoeira aclamou D. Pedro e abrigou o Conselho Interino de Governo da província.",
+      "deepExplanation": "A nomeação do brigadeiro português Inácio Luís Madeira de Melo como governador das armas da Bahia (fevereiro de 1822) deflagrou violentos enfrentamentos em Salvador. Em 19 de fevereiro de 1822, soldados portugueses invadiram o Convento da Lapa, matando a golpes de baioneta a madre abadessa Joana Angélica de Jesus ao tentar barrá-los na clausura. Enquanto Salvador permaneceu ocupada pelos portugueses, o Recôncavo tornou-se a base da resistência patriótica: em 25 de junho de 1822, a vila de Cachoeira aclamou o príncipe regente D. Pedro como regente constitucional e organizou o Conselho Interino de Governo, articulando o cerco militar à capital.",
+      "conceptualFoundation": "Início da Guerra da Independência na Bahia (1822): Madeira de Melo, Joana Angélica e Cachoeira.",
+      "resolutionStrategy": "1. Separe os marcos de 1822: fev/1822 (Joana Angélica, Convento da Lapa), jun/1822 (Cachoeira e Conselho Interino), nov/1822 (Batalha de Pirajá). 2. Lembre-se de que o Recôncavo cercou Salvador controlada pelos portugueses.",
+      "trapAnalysis": "A banca costuma trocar o lado vencedor do Convento da Lapa ou afirmar que Salvador aderiu pacificamente à independência imediatamente após o grito do Ipiranga.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As tropas portuguesas de Madeira de Melo renderam-se pacificamente em 8 de setembro de 1822 ao saberem da proclamação no Ipiranga.",
+          "distractorAnalysis": "Incorreta. Madeira de Melo recusou-se a reconhecer a independência e manteve Salvador sob ocupação militar até 2 de julho de 1823."
+        },
+        {
+          "letter": "B",
+          "text": "O assassinato da abadessa Joana Angélica no Convento da Lapa (fevereiro de 1822) e a resistência articulada a partir da vila de Cachoeira (junho de 1822) tornaram-se marcos iniciais da mobilização contra as forças portuguesas.",
+          "distractorAnalysis": "Correta. Registra corretamente tanto o episódio simbólico do Convento da Lapa quanto o papel político-militar do Recôncavo liderado por Cachoeira."
+        },
+        {
+          "letter": "C",
+          "text": "A vila de Cachoeira aliou-se às Cortes de Lisboa e forneceu alimentos e reforços navais para o bloqueio de Salvador contra o Exército Pacificador.",
+          "distractorAnalysis": "Incorreta. Cachoeira foi exatamente o polo da resistência pró-independência no Recôncavo, abrigando o Conselho Interino de Governo."
+        },
+        {
+          "letter": "D",
+          "text": "O governo do Rio de Janeiro recusou-se a reconhecer os combates na Bahia e apoiou formalmente a permanência de Madeira de Melo até 1825.",
+          "distractorAnalysis": "Incorreta. D. Pedro enviou o general Pedro Labatut, depois Lima e Silva, e a esquadra de Lorde Cochrane para apoiar o cerco e libertação de Salvador."
+        },
+        {
+          "letter": "E",
+          "text": "Os combates pela independência na Bahia restringiram-se à elite branca proprietária de terras, proibindo-se a participação de mulheres, negros e indígenas.",
+          "distractorAnalysis": "Incorreta. A guerra contou com participação expressiva de populares, negros escravizados e libertos, indígenas, vaqueiros (Couraças) e mulheres como Maria Quitéria e Maria Felipa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Marcos inaugurais da Guerra da Independência na Bahia em 1822 (Convento da Lapa e Cachoeira)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-020",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 20,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerada o confronto militar terrestre mais decisivo da Guerra da Independência na Bahia, a Batalha de Pirajá (8 de novembro de 1822) impediu que as tropas portuguesas rompessem o cerco imposto a Salvador. Um episódio célebre associado pela memória histórica a essa batalha refere-se:",
+      "objectiveExplanation": "Na Batalha de Pirajá, o corneteiro Luís Lopes teria soado 'cavalaria, avançar e degolar' em vez da ordem de recuo, causando pânico nas forças portuguesas e garantindo uma vitória crucial ao Exército Pacificador.",
+      "deepExplanation": "Em 8 de novembro de 1822, Madeira de Melo tentou romper o cerco terrestre atacando as posições patrióticas em Pirajá, defendidas por forças sob o comando de José de Barros Falcão de Lacerda (vinculadas ao Exército Pacificador chefiado pelo general francês Pedro Labatut). Segundo o célebre relato consagrado na memória baiana, diante do risco de debandada brasileira, o major ordenou o toque de retirada, mas o corneteiro Luís Lopes tocou 'cavalaria, avançar e degolar'. Convencidos da chegada de reforços de cavalaria, os portugueses recuaram desordenadamente, consolidando o cerco a Salvador.",
+      "conceptualFoundation": "Batalha de Pirajá (8 de novembro de 1822) e o episódio do corneteiro Luís Lopes.",
+      "resolutionStrategy": "1. Associe Pirajá à data de 8 de novembro de 1822 e ao cerco de Salvador. 2. Reconheça o papel do corneteiro Luís Lopes. 3. Evite confundir Pirajá com episódios da Sabinada ou de Canudos.",
+      "trapAnalysis": "A banca costuma misturar datas e personagens baianos (ex.: trocar Luís Lopes por Antônio Conselheiro ou João de Deus, ou atribuir o episódio à Guerra de Canudos).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "à rendição imediata do general Pedro Labatut às forças do Imperador Napoleão Bonaparte.",
+          "distractorAnalysis": "Incorreta. Pedro Labatut era um militar francês contratado pelo Brasil para comandar o Exército Pacificador e não se rendeu a Napoleão em Pirajá."
+        },
+        {
+          "letter": "B",
+          "text": "ao cerco imposto por tropas republicanas lideradas por Francisco Sabino para proclamar a República Baiense.",
+          "distractorAnalysis": "Incorreta. Francisco Sabino liderou a Sabinada em 1837–1838, durante o Período Regencial."
+        },
+        {
+          "letter": "C",
+          "text": "ao ataque naval comandado pelo almirante inglês Lorde Cochrane no Rio São Francisco.",
+          "distractorAnalysis": "Incorreta. Lorde Cochrane atuou no bloqueio marítimo da Baía de Todos os Santos em 1823, não em combate fluvial no São Francisco."
+        },
+        {
+          "letter": "D",
+          "text": "à destruição do Arraial de Belo Monte pela quarta expedição militar da República.",
+          "distractorAnalysis": "Incorreta. Belo Monte refere-se à Guerra de Canudos (1896–1897)."
+        },
+        {
+          "letter": "E",
+          "text": "ao toque de clarim do corneteiro Luís Lopes, que, em vez de ordenar retirada, soou 'cavalaria, avançar e degolar', desorganizando o ataque português.",
+          "distractorAnalysis": "Correta. Descreve o célebre episódio registrado na Batalha de Pirajá em 8 de novembro de 1822."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Fato emblemático e resultado estratégico da Batalha de Pirajá (1822)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-021",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 21,
+      "questionType": "associacao",
+      "commandType": "association",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Guerra da Independência na Bahia contou com a participação decisiva de mulheres que se tornaram símbolos cívicos nacionais. Associe corretamente a personagem histórica à sua atuação:\n\n1. Maria Quitéria de Jesus\n2. Joana Angélica de Jesus\n3. Maria Felipa de Oliveira\n\n( ) Marisqueira negra e líder popular na Ilha de Itaparica, comandou ações de resistência e o incêndio de embarcações portuguesas.\n( ) Madre abadessa do Convento da Lapa, morta a golpes de baioneta por tropas portuguesas ao tentar impedir a invasão da clausura em 1822.\n( ) Jovem natural de Feira de Santana que se alistou disfarçada no Batalhão dos Voluntários do Príncipe (os 'Periquitos') e combateu em trincheiras.",
+      "objectiveExplanation": "A sequência correta é 3 – 2 – 1: Maria Felipa liderou a resistência popular em Itaparica (3), Joana Angélica morreu no Convento da Lapa (2) e Maria Quitéria alistou-se como soldado para combater nas linhas de frente (1).",
+      "deepExplanation": "Essas três heroínas representam diferentes dimensões sociais e geográficas da Independência na Bahia: Maria Quitéria de Jesus (mulher branca pobre do interior — São José das Itapororocas, atual Feira de Santana) rompeu barreiras de gênero ao vestir farda masculina ('soldado Medeiros') e foi condecorada por D. Pedro I com a Ordem Imperial do Cruzeiro; Joana Angélica de Jesus (religiosa da elite em Salvador) tornou-se mártir civil da brutalidade militar colonial no Convento da Lapa; Maria Felipa de Oliveira (mulher negra livre, trabalhadora de Itaparica) simboliza a força popular afro-brasileira na defesa estratégica da ilha.",
+      "conceptualFoundation": "Protagonismo feminino na Guerra da Independência na Bahia (1822–1823).",
+      "resolutionStrategy": "1. Itaparica / incêndio de embarcações -> Maria Felipa (3). 2. Convento da Lapa / abadessa -> Joana Angélica (2). 3. Voluntários do Príncipe / disfarce militar -> Maria Quitéria (1). 4. Confira a ordem: 3 – 2 – 1.",
+      "trapAnalysis": "A banca costuma trocar o local e o papel social de Maria Quitéria (combate em batalhão regular) pelos de Maria Felipa (guerrilha popular em Itaparica).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1 – 2 – 3",
+          "distractorAnalysis": "Incorreta. Atribui a liderança em Itaparica a Maria Quitéria e o combate nos Voluntários do Príncipe a Maria Felipa."
+        },
+        {
+          "letter": "B",
+          "text": "2 – 1 – 3",
+          "distractorAnalysis": "Incorreta. Troca todas as personagens em relação às descrições históricas apresentadas."
+        },
+        {
+          "letter": "C",
+          "text": "3 – 1 – 2",
+          "distractorAnalysis": "Incorreta. Embora acerte Maria Felipa (3), inverte Joana Angélica (2) com Maria Quitéria (1)."
+        },
+        {
+          "letter": "D",
+          "text": "3 – 2 – 1",
+          "distractorAnalysis": "Correta. Corresponde exatamente à atuação histórica de Maria Felipa (3), Joana Angélica (2) e Maria Quitéria (1)."
+        },
+        {
+          "letter": "E",
+          "text": "2 – 3 – 1",
+          "distractorAnalysis": "Incorreta. Confunde a religiosa Joana Angélica com a líder itaparicana Maria Felipa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Associação correta das três heroínas da Independência na Bahia aos seus respectivos contextos de atuação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-022",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 22,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 2 de julho de 1823, o Exército Pacificador entrou triunfalmente em Salvador após a evacuação das tropas portuguesas comandadas por Madeira de Melo. Sobre o desfecho da Guerra da Independência na Bahia e o significado histórico do 2 de Julho, assinale a afirmativa correta.",
+      "objectiveExplanation": "A retirada portuguesa resultou do duplo estrangulamento — cerco terrestre sob comando final de José Joaquim de Lima e Silva e bloqueio naval da esquadra de Lorde Cochrane — e o 2 de Julho tornou-se símbolo da participação popular na Independência do Brasil.",
+      "deepExplanation": "Em maio de 1823, após tensões políticas internas com oficiais brasileiros, o general Pedro Labatut foi substituído no comando terrestre pelo coronel José Joaquim de Lima e Silva (tio de Duque de Caxias). Paralelamente, a esquadra imperial comandada pelo almirante escocês Thomas Cochrane impôs bloqueio naval à Baía de Todos os Santos, cortando os suprimentos marítimos de Lisboa. Sem reforços nem mantimentos, Madeira de Melo embarcou suas tropas na madrugada de 2 de julho de 1823. Ao contrário da versão tradicional do 'Grito do Ipiranga' como ato puramente palaciano, o 2 de Julho consagrou a memória do esforço popular e armado na independência efetiva.",
+      "conceptualFoundation": "Desfecho da Guerra da Independência na Bahia (2 de julho de 1823) e memória cívica.",
+      "resolutionStrategy": "1. Identifique a combinação militar final: cerco terrestre (Lima e Silva) + bloqueio naval (Cochrane). 2. Reconheça o papel simbólico do 2 de Julho (Independência com participação popular).",
+      "trapAnalysis": "A banca costuma afirmar que a guerra só acabou após a compra da independência via empréstimo inglês em 1825, ou que o general Labatut entrou em Salvador no dia 2 de julho (ele já havia sido destituído em maio de 1823).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O recuo português resultou da combinação entre o cerco terrestre — cujo comando final coube a José Joaquim de Lima e Silva — e o bloqueio naval comandado por Lorde Cochrane, consolidando a participação popular na memória do 2 de Julho.",
+          "distractorAnalysis": "Correta. Descreve corretamente a estratégia militar final e a importância simbólica do 2 de Julho na história baiana e brasileira."
+        },
+        {
+          "letter": "B",
+          "text": "A vitória de 2 de julho de 1823 só foi alcançada porque Portugal assinou, em 1822, o reconhecimento formal da independência mediante indenização de 2 milhões de libras.",
+          "distractorAnalysis": "Incorreta. O tratado de reconhecimento com indenização de 2 milhões de libras esterlinas foi assinado apenas em 1825, dois anos após a expulsão militar da Bahia."
+        },
+        {
+          "letter": "C",
+          "text": "A evacuação de Madeira de Melo provocou imediatamente a abolição da escravidão em toda a província da Bahia, cumprindo promessa de D. Pedro I.",
+          "distractorAnalysis": "Incorreta. Embora alguns escravizados tenham obtido alforria por serviços de guerra, a escravidão permaneceu intacta no Brasil até 1888."
+        },
+        {
+          "letter": "D",
+          "text": "O general Pedro Labatut permaneceu invicto no comando até entrar em Salvador em 2 de julho de 1823 e ser eleito governador vitalício da província.",
+          "distractorAnalysis": "Incorreta. Labatut foi destituído por divergências políticas com oficiais brasileiros em maio de 1823, sendo substituído por José Joaquim de Lima e Silva."
+        },
+        {
+          "letter": "E",
+          "text": "O 2 de Julho simbolizou a vitória exclusiva dos comerciantes portugueses do bairro do Comércio contra as tropas republicanas do Recôncavo.",
+          "distractorAnalysis": "Incorreta. Os comerciantes portugueses em geral apoiaram Madeira de Melo e as Cortes de Lisboa; a vitória foi das forças pró-independência."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fatores militares (cerco terrestre e bloqueio naval) e significado político do 2 de Julho de 1823."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-023",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-IMP-01"],
+      "questionNumber": 23,
+      "questionType": "inferencia_historica",
+      "commandType": "inference",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No dia seguinte à vitória na Bahia, as comemorações populares do 2 de Julho incorporaram os carros alegóricos do 'Caboclo' e da 'Cabocla' nos cortejos cívicos de Salvador. Sob o ponto de vista da história política e cultural do Brasil Imperial, essa simbologia evidencia:",
+      "objectiveExplanation": "A figura do Caboclo (e depois da Cabocla) expressa a afirmação de uma identidade popular e nativa — vinculada à terra, ao indígena e ao mestiço — em contraponto à herança europeia portuguesa e à narrativa puramente monárquica da independência.",
+      "deepExplanation": "O carro do Caboclo foi incorporado aos festejos já em 1824 (e a Cabocla em 1846), transformando-se no maior emblema do 2 de Julho. Longe de ser mero enfeite folclórico, o símbolo do Caboclo (muitas vezes representado calcando aos pés um dragão ou serpente alusiva à tirania colonial) projetava o protagonismo dos povos nativos, mestiços e trabalhadores populares no processo de independência e, ao mesmo tempo, servia como espaço de disputa de memória entre elites baianas conservadoras e camadas populares ao longo do Império e da República.",
+      "conceptualFoundation": "Cultura política e simbologia do Caboclo e da Cabocla nas festas do 2 de Julho.",
+      "resolutionStrategy": "1. Relacione o símbolo do Caboclo à ideia de nativismo, resistência antilusitana e identidade popular. 2. Elimine interpretações que o vinculem a glorificação da coroa portuguesa ou submissão colonial.",
+      "trapAnalysis": "A banca costuma reduzir símbolos cívicos populares a homenagens literais a imperadores portugueses ou a episódios totalmente desvinculados da história da Independência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a tentativa oficial da Corte portuguesa de homenagear o brigadeiro Madeira de Melo por sua retirada ordenada de Salvador.",
+          "distractorAnalysis": "Incorreta. O Caboclo representa a vitória sobre a tirania colonial portuguesa, jamais uma homenagem a Madeira de Melo."
+        },
+        {
+          "letter": "B",
+          "text": "a proibição legal imposta por D. Pedro I à participação de negros e mestiços em qualquer comemoração patriótica no século XIX.",
+          "distractorAnalysis": "Incorreta. O cortejo do 2 de Julho era justamente marcado pela presença popular e mestiça nas ruas de Salvador."
+        },
+        {
+          "letter": "C",
+          "text": "a construção de uma memória cívica popular e nativista que exaltava o povo local e a derrota da tirania colonial, frequentemente tensionada por disputas políticas entre elites e setores populares.",
+          "distractorAnalysis": "Correta. Captura o significado cultural e político do Caboclo e da Cabocla segundo a historiografia baiana."
+        },
+        {
+          "letter": "D",
+          "text": "a adesão imediata da população de Salvador ao ideal republicano norte-americano após o decreto de abertura dos portos em 1808.",
+          "distractorAnalysis": "Incorreta. A simbologia do Caboclo surgiu nas celebrações pós-1823 no contexto do Império do Brasil e não em 1808 como adesão aos EUA."
+        },
+        {
+          "letter": "E",
+          "text": "a celebração exclusiva da vitória dos fazendeiros paulistas e mineiros na consolidação do café como base econômica da Bahia.",
+          "distractorAnalysis": "Incorreta. Não possui relação com cafeicultores paulistas/mineiros nem com a economia cafeeira."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Significado histórico-cultural da iconografia do Caboclo e da Cabocla no 2 de Julho."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-024",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 24,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Após dissolver a Assembleia Constituinte em novembro de 1823, D. Pedro I outorgou a Constituição Imperial de 1824. A principal característica político-institucional dessa Carta que assegurava a concentração de poder nas mãos do Imperador era:",
+      "objectiveExplanation": "A Constituição de 1824 instituiu quatro poderes — Executivo, Legislativo, Judiciário e Moderador —, sendo o Poder Moderador exercido privativamente pelo Imperador para intervir sobre os demais.",
+      "deepExplanation": "Inspirada parcialmente na teoria do 'poder neutro' de Benjamin Constant, a Constituição de 1824 organizou o Estado brasileiro em regime monárquico unitário e hereditário, com religião oficial (Catolicismo Apostólico Romano), voto censitário e indireto, e quatro poderes. O Poder Moderador foi a grande marca do centralismo imperial: definia o Imperador como 'chave de toda a organização política', permitindo-lhe nomear senadores vitalícios (a partir de lista tríplice), dissolver a Câmara dos Deputados, nomear e demitir livremente ministros e conceder indultos.",
+      "conceptualFoundation": "Constituição Imperial de 1824: Poder Moderador, centralismo unitário e voto censitário.",
+      "resolutionStrategy": "1. Associe imediatamente 1824 a 'outorgada' (imposta pelo Imperador) + 'quatro poderes' (Poder Moderador). 2. Lembre-se de que o Brasil Imperial era Estado Unitário (não federativo).",
+      "trapAnalysis": "Armadilha clássica: dizer que a Constituição de 1824 criou um Estado federativo com voto universal secreto ou que foi promulgada democraticamente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a adoção de um sistema federativo pleno, no qual cada província elegia seu próprio presidente e possuía constituição independente.",
+          "distractorAnalysis": "Incorreta. O Império adotou Estado unitário e centralizado; os presidentes de província eram nomeados pelo governo central."
+        },
+        {
+          "letter": "B",
+          "text": "a instituição do sufrágio universal direto e secreto, incluindo mulheres e africanos libertos sem exigência de renda mínima.",
+          "distractorAnalysis": "Incorreta. O voto na Carta de 1824 era indireto, aberto e censitário (exigia renda mínima comprovada), excluindo mulheres, escravizados e pobres."
+        },
+        {
+          "letter": "C",
+          "text": "a separação total entre Igreja e Estado, proibindo qualquer interferência do governo imperial na nomeação de bispos.",
+          "distractorAnalysis": "Incorreta. O catolicismo era a religião oficial e vigoravam os regimes do padroado e do beneplácito (subordinação administrativa da Igreja ao Imperador)."
+        },
+        {
+          "letter": "D",
+          "text": "a promulgação por uma assembleia popular eleita com participação direta das províncias nordestinas.",
+          "distractorAnalysis": "Incorreta. A Constituição de 1824 foi OUTORGADA (imposta) por D. Pedro I após dissolver a Assembleia Constituinte de 1823."
+        },
+        {
+          "letter": "E",
+          "text": "a criação do Poder Moderador, exercido privativamente pelo Imperador e sobreposto aos poderes Executivo, Legislativo e Judiciário.",
+          "distractorAnalysis": "Correta. O Poder Moderador materializava o centralismo e a preeminência pessoal do Imperador no arranjo constitucional de 1824."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Fundamento institucional do Poder Moderador na Constituição outorgada de 1824."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-025",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 25,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A outorga da Constituição de 1824 e o autoritarismo centralizador de D. Pedro I detonaram forte reação no Nordeste, especialmente com a Confederação do Equador (1824). Sobre esse movimento e a crise do Primeiro Reinado, assinale a afirmativa correta.",
+      "objectiveExplanation": "A Confederação do Equador foi um movimento separatista, republicano e federalista deflagrado em Pernambuco (com adesões no Ceará, Paraíba e Rio Grande do Norte) em reação ao fechamento da Constituinte e à imposição da Carta de 1824.",
+      "deepExplanation": "Liderada por nomes como Manuel de Carvalho Paes de Andrade e o frade carmelita Joaquim do Amor Divino (Frei Caneca), a Confederação do Equador (1824) expressou o descontentamento regional nordestino contra o centralismo do Rio de Janeiro, a nomeação de presidentes de província não desejados localmente e os encargos tributários. Diferentemente do que às vezes se supõe, a Bahia não aderiu formalmente à Confederação (estava em processo de recomposição pós-guerra da independência, embora contasse com simpatias liberais). A repressão imperial foi violenta, culminando no fuzilamento de Frei Caneca em 1825.",
+      "conceptualFoundation": "Confederação do Equador (1824) e crise do Primeiro Reinado.",
+      "resolutionStrategy": "1. Associe Confederação do Equador a 1824, Pernambuco, Frei Caneca, federalismo e república. 2. Verifique que foi reprimida brutalmente por D. Pedro I (inclusive com tropas navais de Cochrane).",
+      "trapAnalysis": "A banca costuma situar o epicentro da Confederação do Equador na Bahia ou dizer que ela conseguiu derrubar D. Pedro I (o que ocorreu apenas na Abdicação em 7 de abril de 1831).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Teve início na Bahia sob o comando de Francisco Sabino e obteve sucesso ao obrigar D. Pedro I a abdicar ainda em 1824.",
+          "distractorAnalysis": "Incorreta. Mistura a Confederação do Equador (Pernambuco, 1824) com a Sabinada (Bahia, 1837–1838) e a Abdicação de D. Pedro I (1831)."
+        },
+        {
+          "letter": "B",
+          "text": "Tratou-se de uma insurreição republicana e federalista iniciada em Pernambuco, contrária ao centralismo da Constituição de 1824, duramente reprimida pelo Império.",
+          "distractorAnalysis": "Correta. Resume corretamente a natureza, a origem geográfica, a motivação e o desfecho da Confederação do Equador."
+        },
+        {
+          "letter": "C",
+          "text": "Defendia o retorno imediato do Brasil à condição de colônia unida a Portugal sob a chefia de D. João VI.",
+          "distractorAnalysis": "Incorreta. Seu programa era republicano e separatista em relação ao Rio de Janeiro, não recolonizador pró-Lisboa."
+        },
+        {
+          "letter": "D",
+          "text": "Foi pacificada por meio de acordo diplomático que garantiu a permanência de Frei Caneca como senador vitalício no Rio de Janeiro.",
+          "distractorAnalysis": "Incorreta. Frei Caneca foi condenado à morte e fuzilado no Recife em janeiro de 1825."
+        },
+        {
+          "letter": "E",
+          "text": "Consolidou uma aliança militar com a Argentina na Guerra da Cisplatina para derrotar o exército imperial na Bahia.",
+          "distractorAnalysis": "Incorreta. A Guerra da Cisplatina (1825–1828) ocorreu no extremo sul do continente e foi episódio distinto da Confederação do Equador."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Natureza política, geográfica e desfecho da Confederação do Equador (1824)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-026",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 26,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Período Regencial (1831–1840) caracterizou-se por intensa experimentação institucional e eclosão de diversas revoltas provinciais. A reforma constitucional de 1834 conhecida como Ato Adicional promoveu, entre outras alterações:",
+      "objectiveExplanation": "O Ato Adicional de 1834 substituiu a Regência Trina pela Regência Una eletiva, criou as Assembleias Legislativas Provinciais (ampliando a descentralização), suprimiu o Conselho de Estado e transformou o Rio de Janeiro em Município Neutro.",
+      "deepExplanation": "Aprovado sob hegemonia dos liberais moderados (como Diogo Antônio Feijó), o Ato Adicional de 1834 tentou equilibrar as pressões federalistas das províncias com a manutenção da unidade territorial do Império. Ele extinguiu o Conselho de Estado (órgão conservador), substituiu a Regência Trina por uma Regência Una eleita por voto direto e censitário para mandato de quatro anos e instituiu as Assembleias Legislativas Provinciais com autonomia fiscal e administrativa limitada. Contudo, essa descentralização não impediu a eclosão de revoltas como a Cabanagem, Farroupilha, Sabinada e Balaiada.",
+      "conceptualFoundation": "Ato Adicional de 1834 e reformas institucionais do Período Regencial.",
+      "resolutionStrategy": "1. Memorize os 4 pilares do Ato Adicional de 1834: Regência Una eletiva, Assembleias Provinciais, fim do Conselho de Estado, Município Neutro. 2. Não confunda com a Lei Interpretativa de 1840 (centralizadora).",
+      "trapAnalysis": "A banca costuma trocar o sentido do Ato Adicional de 1834 (descentralizador) pelo da Lei Interpretativa do Ato Adicional de 1840 (regressista/centralizador).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a substituição da Regência Trina pela Regência Una eletiva, a criação das Assembleias Legislativas Provinciais e a extinção do Conselho de Estado.",
+          "distractorAnalysis": "Correta. Elenca exatamente três das reformas centrais instituídas pelo Ato Adicional de 1834."
+        },
+        {
+          "letter": "B",
+          "text": "a restauração do Poder Moderador exercido diretamente pelo futuro D. Pedro II, ainda criança, e o fechamento definitivo da Câmara dos Deputados.",
+          "distractorAnalysis": "Incorreta. Durante a Regência, o Poder Moderador ficou suspenso; D. Pedro II só assumiu plenos poderes em 1840 (Golpe da Maioridade)."
+        },
+        {
+          "letter": "C",
+          "text": "a extinção da Guarda Nacional e o fim imediato do trabalho escravizado em todas as províncias do Norte e Nordeste.",
+          "distractorAnalysis": "Incorreta. A Guarda Nacional (criada em 1831) continuou existindo e atuando na repressão às revoltas, e a escravidão foi preservada."
+        },
+        {
+          "letter": "D",
+          "text": "a centralização total do Judiciário e da polícia nas mãos do ministro da Justiça no Rio de Janeiro, suprimindo as autonomias provinciais.",
+          "distractorAnalysis": "Incorreta. Essa tendência centralizadora pertence ao Regresso Conservador (Lei Interpretativa do Ato Adicional de 1840 e reforma do Código de Processo Criminal de 1841)."
+        },
+        {
+          "letter": "E",
+          "text": "a proclamação da República Federativa do Brasil por quatro anos, com eleição direta de um presidente sem exigência de renda.",
+          "distractorAnalysis": "Incorreta. O Ato Adicional manteve a monarquia constitucional e o voto censitário; a República só seria proclamada em 1889."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Dispositivos centrais do Ato Adicional à Constituição de 1824 (Lei de 12 de agosto de 1834)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-027",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 27,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na madrugada de 24 para 25 de janeiro de 1835, durante o mês sagrado do Ramadã e coincidindo com os festejos de Nossa Senhora da Guia no Bonfim, eclodiu em Salvador a Revolta dos Malês. De acordo com a historiografia especializada (como os estudos de João José Reis), uma característica distintiva desse levante foi:",
+      "objectiveExplanation": "A Revolta dos Malês foi liderada principalmente por africanos escravizados e libertos islamizados (nagôs e hausás), alfabetizados em árabe, combinando resistência à escravidão com afirmação étnico-religiosa islâmica.",
+      "deepExplanation": "A palavra 'malê' derivava do termo iorubá *imale* (muçulmano). Diferentemente da visão simplista de uma revolta genericamente 'abolicionista de todos os negros', o levante de 1835 foi planejado por africanos — notadamente nagôs (iorubás) e hausás — instruídos no Islã por mestres religiosos (alufás) e portadores de amuletos escritos em árabe (mandigos/patuás). Eles aspiravam libertar-se do cativeiro e da dominação dos brancos, mas havia tensões reais entre africanos e negros nascidos no Brasil (crioulos), razão pela qual o plano não unificou plenamente a população negra de Salvador. Descoberto por delação horas antes, o levante foi esmagado violentamente nas ruas.",
+      "conceptualFoundation": "Revolta dos Malês (Salvador, janeiro de 1835): identidade étnico-religiosa islâmica e africanos nagôs/hausás.",
+      "resolutionStrategy": "1. Associe Malês = africanos muçulmanos (*imale*), sobretudo nagôs e hausás, alfabetizados em árabe. 2. Reconheça a presença de libertos E escravizados. 3. Evite confundir com Sabinada ou Conjuração Baiana.",
+      "trapAnalysis": "Armadilha recorrente: dizer que a Revolta dos Malês foi exclusivamente de escravizados analfabetos ou liderada por crioulos católicos em aliança com oficiais militares brancos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a liderança exclusiva de soldados brancos e crioulos católicos insatisfeitos com o recrutamento forçado para a Guerra da Cisplatina.",
+          "distractorAnalysis": "Incorreta. A revolta foi protagonizada por africanos islamizados (sobretudo nagôs e hausás), não por militares brancos ou crioulos católicos."
+        },
+        {
+          "letter": "B",
+          "text": "o apoio formal dos senhores de engenho do Recôncavo, que financiavam o levante para proclamar uma república provisória até a maioridade de D. Pedro II.",
+          "distractorAnalysis": "Incorreta. Confunde a Revolta dos Malês (1835) com aspectos da Sabinada (1837–1838), e nem na Sabinada houve apoio firme dos grandes senhores de engenho."
+        },
+        {
+          "letter": "C",
+          "text": "a restrição absoluta aos trabalhadores rurais dos engenhos do interior, não havendo nenhum foco de combate urbano nas ruas de Salvador.",
+          "distractorAnalysis": "Incorreta. O levante foi eminentemente urbano, eclodindo nas ruas de Salvador (Ladeira da Praça, Vitória, Água de Meninos)."
+        },
+        {
+          "letter": "D",
+          "text": "o protagonismo de africanos escravizados e libertos islamizados — sobretudo nagôs e hausás —, muitos alfabetizados em árabe, unindo luta contra a opressão escravista e afirmação étnico-religiosa.",
+          "distractorAnalysis": "Correta. Expressa com rigor o diagnóstico consagrado pela historiografia (João José Reis) sobre a Revolta dos Malês."
+        },
+        {
+          "letter": "E",
+          "text": "a conquista duradoura de Salvador por três anos, período no qual foi instaurado um sultanato independente reconhecido pela Inglaterra.",
+          "distractorAnalysis": "Incorreta. Denunciado antes de começar integralmente, o levante foi derrotado pelas forças policiais e militares em poucas horas na madrugada e manhã de 25 de janeiro de 1835."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Perfil social, étnico, religioso e intelectual da Revolta dos Malês em Salvador (1835)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-028",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 28,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Após a derrota da Revolta dos Malês em janeiro de 1835, as autoridades provinciais da Bahia e o governo imperial adotaram medidas repressivas severas e reformas na legislação. Entre as consequências imediatas desse episódio, destaca-se:",
+      "objectiveExplanation": "A repressão pós-1835 incluiu penas de morte, açoites, prisão, deportação de africanos libertos suspeitos para a África Ocidental, maior vigilância policial urbana e o endurecimento das restrições aos 'escravos de ganho' e às reuniões africanas.",
+      "deepExplanation": "A descoberta de que muitos líderes do levante eram africanos libertos que transitavam livremente pelas ruas de Salvador (especialmente trabalhadores 'de ganho', carregadores, artesãos, costureiros) e possuíam capacidade de leitura e escrita em árabe intensificou o medo das elites. Em 1835, a província promoveu prisões em massa, execuções públicas, condenações a centenas de açoites e a deportação forçada de libertos suspeitos de volta à África. Também em 1835 (em âmbito nacional), aprovou-se a rígida Lei nº 4/1835 (10 de junho), prevendo pena de morte para escravizados que matassem ou ferissem gravemente senhores, feitores ou familiares. Ao mesmo tempo, o pavor de novas rebeliões africanas continuou influenciando o debate político baiano durante toda a década seguinte.",
+      "conceptualFoundation": "Consequências jurídicas, policiais e sociais da Revolta dos Malês (1835).",
+      "resolutionStrategy": "1. Relacione o pânico pós-1835 às medidas de controle sobre africanos libertos e 'escravos de ganho'. 2. Identifique a deportação para a África e a Lei de 10 de junho de 1835.",
+      "trapAnalysis": "A banca costuma inverter a resposta estatal, sugerindo que a revolta levou à abolição gradual imediata ou à concessão de liberdade religiosa islâmica em Salvador.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a revogação imediata da escravidão em Salvador e o reconhecimento oficial da religião islâmica na Constituição do Império.",
+          "distractorAnalysis": "Incorreta. A reação estatal foi extremamente repressiva contra africanos, islamismo e escravizados urbanos."
+        },
+        {
+          "letter": "B",
+          "text": "a concessão de direito de voto direto aos africanos libertos residentes na Bahia para apaziguar as tensões urbanas.",
+          "distractorAnalysis": "Incorreta. Africanos libertos não tinham direito de votar segundo a Constituição de 1824 e sofreram ainda mais perseguições e restrições após 1835."
+        },
+        {
+          "letter": "C",
+          "text": "o recrudescimento da vigilância policial urbana, prisões, açoites, execuções e a deportação de africanos libertos suspeitos para a costa africana.",
+          "distractorAnalysis": "Correta. Descreve com fidelidade o pacote repressivo provincial e imperial imediatamente posterior a janeiro de 1835."
+        },
+        {
+          "letter": "D",
+          "text": "a extinção da Guarda Nacional na Bahia e a entrega do policiamento de Salvador aos mestres religiosos alufás.",
+          "distractorAnalysis": "Incorreta. Os alufás foram presos, condenados ou deportados; a força policial e militar foi ampliada, não dissolvida."
+        },
+        {
+          "letter": "E",
+          "text": "o encerramento definitivo da entrada de africanos escravizados no porto de Salvador em fevereiro de 1835.",
+          "distractorAnalysis": "Incorreta. Embora oficialmente proibido desde 1831 (lei 'para inglês ver'), o tráfico ilegal prosseguiu com vigor até a Lei Eusébio de Queirós (1850)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Impacto repressivo e institucional da Revolta dos Malês na Bahia e na legislação penal escravista de 1835."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-029",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-IMP-01"],
+      "questionNumber": 29,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre novembro de 1837 e março de 1838, Salvador foi palco da Sabinada, movimento liderado pelo médico e jornalista Francisco Sabino Álvares da Rocha Vieira. Uma característica política singular que diferenciava a Sabinada de outras revoltas regenciais como a Farroupilha era:",
+      "objectiveExplanation": "A Sabinada proclamou uma república baiana expressamente provisória — a província deveria permanecer desligada do governo regencial 'apenas enquanto durasse a menoridade de D. Pedro II' —, não configurando separatismo definitivo em relação à monarquia brasileira.",
+      "deepExplanation": "Eclodida em 7 de novembro de 1837 a partir da insatisfação de tropas militares baianas (convocadas para lutar contra os farroupilhas no Sul), camadas médias urbanas e intelectuais liberais, a Sabinada depôs as autoridades provinciais e proclamou a 'República Baiense'. Diferentemente da Farroupilha (que buscou autonomia/separação prolongada no Rio Grande do Sul), o decreto de Sabino estabelecia uma separação transitória até que D. Pedro II atingisse a maioridade. Contudo, os grandes senhores de engenho do Recôncavo recusaram apoio por medo de perder controle sobre os escravizados e uniram-se às forças legalistas para sitiar e retomar Salvador em março de 1838.",
+      "conceptualFoundation": "Sabinada (1837–1838): caráter republicano provisório até a maioridade de D. Pedro II.",
+      "resolutionStrategy": "1. Memorize a fórmula da Sabinada: 'República provisória enquanto durar a menoridade de D. Pedro II'. 2. Identifique sua base social: camadas médias urbanas e tropas insatisfeitas (sem apoio dos barões do Recôncavo).",
+      "trapAnalysis": "A banca costuma afirmar que a Sabinada propunha a anexação da Bahia a Portugal ou uma república definitiva e abolicionista liderada pelos senhores de engenho.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a defesa de uma república definitiva ligada aos Estados Unidos e apoiada incondicionalmente pelos senhores de engenho do Recôncavo.",
+          "distractorAnalysis": "Incorreta. A república era declarada provisória e não teve apoio firme da aristocracia açucareira do Recôncavo."
+        },
+        {
+          "letter": "B",
+          "text": "a proposta de reanexar a Bahia ao Reino de Portugal sob a liderança de D. Miguel.",
+          "distractorAnalysis": "Incorreta. Não houve caráter restaurador ou pró-português na Sabinada."
+        },
+        {
+          "letter": "C",
+          "text": "a implantação imediata de um regime teocrático islâmico em aliança com os sobreviventes da Revolta dos Malês.",
+          "distractorAnalysis": "Incorreta. Confunde a Sabinada com a Revolta dos Malês (1835)."
+        },
+        {
+          "letter": "D",
+          "text": "a conquista de todo o Nordeste brasileiro e a duração de quase dez anos até a assinatura da paz de Ponche Verde.",
+          "distractorAnalysis": "Incorreta. A Sabinada ficou restrita a Salvador e durou cerca de quatro meses; a Paz de Ponche Verde (1845) encerrou a Revolução Farroupilha no Rio Grande do Sul."
+        },
+        {
+          "letter": "E",
+          "text": "a proclamação de uma república de caráter provisório, válida apenas enquanto durasse a menoridade do imperador D. Pedro II.",
+          "distractorAnalysis": "Correta. Esse caráter transitório/provisório é a marca clássica cobrada por FCC e IBFC sobre a Sabinada."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Natureza política provisória da República Baiense proclamada na Sabinada (1837–1838)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-030",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01"],
+      "questionNumber": 30,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em março de 1838, a Sabinada foi esmagada após violento cerco e combates rua a rua em Salvador, deixando mais de mil mortos. Do ponto de vista social e econômico, um fator decisivo para a derrota dos sabinistas foi:",
+      "objectiveExplanation": "A ausência de apoio dos grandes proprietários de engenho do Recôncavo — que temiam a radicalização popular e uma nova revolta escrava após o trauma dos Malês (1835) — isolou Salvador e viabilizou o bloqueio de alimentos e a ofensiva das forças legalistas.",
+      "deepExplanation": "A Sabinada reuniu principalmente militares de média e baixa patente, profissionais liberais, empregados públicos, artesãos e setores pobres urbanos de Salvador (inclusive com alguma promessa posterior de libertação de escravizados que combatessem pelo governo rebelde — o que agravou o pânico senhorial). Os grandes proprietários de terra e açúcar do Recôncavo Baiano, temendo tanto o Regresso conservador quanto uma insurreição servil a apenas dois anos da Revolta dos Malês, organizaram forças legalistas em Cachoeira e Santo Amaro, cortaram o abastecimento de alimentos para a capital e apoiaram a retomada militar comandada por tropas regenciais.",
+      "conceptualFoundation": "Isolamento social da Sabinada e aliança dos barões do Recôncavo com as forças legalistas.",
+      "resolutionStrategy": "1. Lembre-se da proximidade temporal entre Malês (1835) e Sabinada (1837). 2. Associe o medo de rebelião escrava ao alinhamento do Recôncavo contra Salvador. 3. Elimine fatores externos inexistentes (invasão inglesa, seca de 1877).",
+      "trapAnalysis": "A banca costuma sugerir que a Sabinada caiu apenas por intervenção direta da marinha britânica ou que recebeu pleno apoio dos barões açucareiros.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a intervenção militar direta da armada britânica, interessada em anexar Salvador como base naval contra o tráfico de escravizados.",
+          "distractorAnalysis": "Incorreta. A repressão à Sabinada foi conduzida por forças legalistas brasileiras (exército imperial, Guarda Nacional e proprietários do Recôncavo), sem anexação britânica."
+        },
+        {
+          "letter": "B",
+          "text": "o isolamento da capital diante da oposição dos grandes senhores de engenho do Recôncavo, que temiam uma rebelião escrava e apoiaram o cerco das forças legalistas.",
+          "distractorAnalysis": "Correta. O medo da sublevação popular e escrava afastou a elite agrária e viabilizou o bloqueio e derrota de Salvador."
+        },
+        {
+          "letter": "C",
+          "text": "o apoio maciço prestado por D. Pedro II aos rebeldes, o que dissolveu a necessidade de manter o governo rebelde de Francisco Sabino.",
+          "distractorAnalysis": "Incorreta. Em 1838 D. Pedro II ainda tinha apenas 12 anos e não apoiou o levante sabinista."
+        },
+        {
+          "letter": "D",
+          "text": "a adesão voluntária e pacífica de Francisco Sabino às tropas legalistas antes que ocorresse qualquer combate armado em Salvador.",
+          "distractorAnalysis": "Incorreta. Houve combates extremamente sangrentos entre 13 e 16 de março de 1838, com centenas de mortos e destruição urbana."
+        },
+        {
+          "letter": "E",
+          "text": "a fuga imediata dos líderes da Sabinada para Portugal após perderem o apoio das tropas portuguesas de Madeira de Melo.",
+          "distractorAnalysis": "Incorreta. Madeira de Melo havia sido expulso em 1823; Francisco Sabino foi preso e exilado para o Mato Grosso (onde morreu em 1846)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Isolamento socioeconômico da Sabinada em Salvador frente à elite agrária legalista do Recôncavo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-031",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 31,
+      "questionType": "associacao",
+      "commandType": "association",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Período Regencial (1831–1840) foi marcado por revoltas regionais com perfis sociais distintos. Associe corretamente a revolta à sua respectiva província e característica central:\n\n1. Cabanagem (1835–1840)\n2. Balaiada (1838–1841)\n3. Revolução Farroupilha (1835–1845)\n\n( ) Movimento de estancieiros e setores médios no Rio Grande do Sul e Santa Catarina, motivado por impostos sobre o charque e defesa de autonomia federativa.\n( ) Revolta popular de indígenas, caboclos, negros e trabalhadores pobres no Grão-Pará, que chegou a tomar a capital Belém.\n( ) Insurreição sertaneja e popular no Maranhão (com reflexos no Piauí), envolvendo artesãos, vaqueiros e escravizados fugidos ('quilombolas de Cosme Bento').",
+      "objectiveExplanation": "A sequência correta é 3 – 1 – 2: Farroupilha no Sul/charque (3), Cabanagem no Grão-Pará/Belém (1) e Balaiada no Maranhão/Cosme Bento (2).",
+      "deepExplanation": "Diferenciar as grandes revoltas regenciais é competência clássica de concursos: (1) Cabanagem (Grão-Pará): única revolta popular do período que efetivamente tomou e governou uma capital provincial (Belém) por vários meses, brutalmente reprimida; (2) Balaiada (Maranhão/Piauí): uniu diferentes segmentos empobrecidos (balaios, vaqueiros como Raimundo Gomes e quilombolas liderados por Cosme Bento) contra as oligarquias locais ('bem-te-vis' e 'cabanos'); (3) Farroupilha (RS/SC): revolta elitista de charqueadores e estancieiros contra a concorrência platina e os altos impostos, encerrada de forma negociada na Paz de Ponche Verde (1845).",
+      "conceptualFoundation": "Quadro comparativo das revoltas do Período Regencial (Cabanagem, Balaiada e Farroupilha).",
+      "resolutionStrategy": "1. Charque / Rio Grande do Sul -> Farroupilha (3). 2. Grão-Pará / Belém -> Cabanagem (1). 3. Maranhão / Cosme Bento -> Balaiada (2). 4. Sequência final: 3 – 1 – 2.",
+      "trapAnalysis": "A banca costuma trocar o caráter popular da Cabanagem e Balaiada com o caráter elitista da Farroupilha, ou misturar nomes de províncias (Pará vs Maranhão).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1 – 2 – 3",
+          "distractorAnalysis": "Incorreta. Coloca a Cabanagem no Rio Grande do Sul e a Farroupilha no Maranhão."
+        },
+        {
+          "letter": "B",
+          "text": "2 – 1 – 3",
+          "distractorAnalysis": "Incorreta. Atribui o charque do Sul à Balaiada e a liderança de Cosme Bento à Farroupilha."
+        },
+        {
+          "letter": "C",
+          "text": "3 – 1 – 2",
+          "distractorAnalysis": "Correta. Corresponde exatamente à geografia, base social e motivações da Farroupilha (3), Cabanagem (1) e Balaiada (2)."
+        },
+        {
+          "letter": "D",
+          "text": "3 – 2 – 1",
+          "distractorAnalysis": "Incorreta. Inverte Cabanagem (Pará) e Balaiada (Maranhão)."
+        },
+        {
+          "letter": "E",
+          "text": "1 – 3 – 2",
+          "distractorAnalysis": "Incorreta. Troca a Cabanagem (Pará) pela Farroupilha (Sul)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Mapeamento geográfico e social comparativo das revoltas regenciais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-032",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 32,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em julho de 1840, o chamado 'Golpe da Maioridade' antecipou a maioridade de D. Pedro II para os 14 anos, encerrando o Período Regencial. A principal motivação política das elites parlamentares ao apoiarem essa manobra foi:",
+      "objectiveExplanation": "As elites políticas buscavam restaurar a estabilidade institucional e a autoridade centralizadora da figura do Imperador (e do Poder Moderador) como forma de conter as revoltas provinciais e preservar a unidade territorial e a ordem escravista.",
+      "deepExplanation": "Em 1840, o Império atravessava fortes abalos: a Guerra dos Farrapos seguia aberta no Sul, a Balaiada ainda resistia no Maranhão e o temor da fragmentação territorial (a exemplo da América espanhola) assustava os setores dirigentes. Embora o Clube da Maioridade tivesse iniciativa ligada a liberais (como os irmãos Andrada e Antônio Carlos), muitos conservadores também viram na restauração precoce do trono a garantia de ordem social e unidade imperial. Logo em seguida, o Regresso Conservador consolidou a centralização com a reforma do Código de Processo Criminal (1841) e o restabelecimento do Conselho de Estado.",
+      "conceptualFoundation": "Golpe da Maioridade (1840) e restauração da centralização monárquica.",
+      "resolutionStrategy": "1. Lembre-se de que a Maioridade antecipada buscou ESTABILIDADE, UNIDADE e CONTROLE DAS REVOLTAS. 2. Rejeite alternativas sobre abolição imediata ou federalismo radical.",
+      "trapAnalysis": "A banca costuma afirmar que o Golpe da Maioridade visava instituir uma república ou dar plena autonomia às províncias rebeldes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "fortalecer a autoridade central da monarquia para conter as revoltas regenciais e assegurar a unidade territorial e a ordem escravista.",
+          "distractorAnalysis": "Correta. Resume o objetivo político compartilhado pela maioria das elites em 1840."
+        },
+        {
+          "letter": "B",
+          "text": "atender às reivindicações populares da Sabinada e da Cabanagem por eleições presidenciais diretas e voto feminino.",
+          "distractorAnalysis": "Incorreta. As duas revoltas haviam sido esmagadas militarmente e não havia pauta de voto feminino ou presidência direta no Império."
+        },
+        {
+          "letter": "C",
+          "text": "aprovar imediatamente a abolição total do trabalho escravizado no Brasil antes que a Inglaterra invadisse o Rio de Janeiro.",
+          "distractorAnalysis": "Incorreta. A antecipação da maioridade preservou a estrutura escravista por quase mais meio século (até 1888)."
+        },
+        {
+          "letter": "D",
+          "text": "permitir que D. Pedro II negociasse a reunificação política do Brasil com Portugal sob a Constituição do Porto.",
+          "distractorAnalysis": "Incorreta. A independência já estava reconhecida desde 1825 e não havia projeto de reunificação com Portugal."
+        },
+        {
+          "letter": "E",
+          "text": "desmilitarizar completamente o Império e conceder independência formal imediata ao Rio Grande do Sul e ao Pará.",
+          "distractorAnalysis": "Incorreta. O objetivo era exatamente o oposto: preservar a integridade territorial e reprimir/pacificar as províncias insurgentes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Motivação centralizadora e preservacionista do Golpe da Maioridade (julho de 1840)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-033",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 33,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante o Segundo Reinado (1840–1889), consolidou-se um arranjo político conhecido pela historiografia como 'parlamentarismo às avessas'. Essa expressão refere-se ao fato de que, no Brasil Imperial:",
+      "objectiveExplanation": "No parlamentarismo britânico, a maioria eleita na Câmara define o primeiro-ministro; no Brasil Imperial ('às avessas'), o Imperador — usando o Poder Moderador — escolhia primeiro o presidente do Conselho de Ministros, que então convocava eleições (frequentemente fraudulentas) para formar sua maioria.",
+      "deepExplanation": "Em 1847, foi criado o cargo de Presidente do Conselho de Ministros. Contudo, o funcionamento diferia radicalmente do modelo inglês: em vez de o eleitorado escolher a maioria parlamentar e desta emergir o gabinete, era D. Pedro II quem demitia um gabinete e nomeava o novo chefe (alternando entre Liberais e Conservadores). Cabia ao novo gabinete organizar as eleições seguintes — muitas vezes mediante violência e fraude eleitoral ('eleições do cacete') — para assegurar a maioria na Câmara. Daí a crítica famosa de que ambos os partidos eram muito parecidos ('nada mais parecido com um saquarema do que um luzia no poder').",
+      "conceptualFoundation": "Funcionamento do 'parlamentarismo às avessas' no Segundo Reinado (criado em 1847).",
+      "resolutionStrategy": "1. Compare Reino Unido (voto -> Câmara -> Primeiro-Ministro) com Brasil (Imperador/Moderador -> Primeiro-Ministro -> eleições controladas -> Câmara). 2. Lembre-se de Liberais ('luzias') e Conservadores ('saquaremas').",
+      "trapAnalysis": "A banca costuma inverter a ordem dizendo que no Brasil a Câmara de deputados destituía o Imperador livremente ou que não existiam partidos políticos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o Poder Legislativo era composto exclusivamente por senadores eleitos para mandatos bienais com direito de destituir o Imperador.",
+          "distractorAnalysis": "Incorreta. Os senadores eram vitalícios, escolhidos pelo Imperador em lista tríplice, e o Legislativo não podia destituir o monarca."
+        },
+        {
+          "letter": "B",
+          "text": "existia um regime presidencialista disfarçado no qual os presidentes de província alternavam-se anualmente na chefia do governo nacional.",
+          "distractorAnalysis": "Incorreta. O regime era monárquico constitucional centralizado; não havia rodízio presidencial entre províncias."
+        },
+        {
+          "letter": "C",
+          "text": "os partidos políticos eram proibidos pela Constituição de 1824, substituídos por associações sindicais e clubes republicanos.",
+          "distractorAnalysis": "Incorreta. Havia os dois grandes partidos imperiais — Partido Conservador (saquaremas) e Partido Liberal (luzias) — que se alternavam no poder."
+        },
+        {
+          "letter": "D",
+          "text": "o Imperador, por meio do Poder Moderador, nomeava primeiro o chefe do gabinete ministerial, que posteriormente controlava as eleições para formar sua maioria na Câmara.",
+          "distractorAnalysis": "Correta. Expressa com precisão por que o modelo brasileiro foi chamado de 'parlamentarismo às avessas'."
+        },
+        {
+          "letter": "E",
+          "text": "o voto feminino secreto garantia a vitória automática da oposição sempre que o Imperador propunha o aumento de impostos.",
+          "distractorAnalysis": "Incorreta. Mulheres não votavam no Império, o voto não era secreto nem universal, e as eleições eram frequentemente manipuladas pelo partido no poder."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Mecânica política do 'parlamentarismo às avessas' em contraste com o modelo parlamentarista clássico."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-034",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 34,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 1850, sob forte pressão diplomática e naval britânica (como a Lei Bill Aberdeen de 1845), o Império promulgou a Lei Eusébio de Queirós, extinguindo definitivamente o tráfico atlântico de escravizados para o Brasil. Uma consequência econômica e demográfica imediata dessa lei, que afetou diretamente a Bahia e o Nordeste, foi:",
+      "objectiveExplanation": "Com o fim do tráfico transatlântico, cresceu o tráfico interprovincial interno (vendendo escravizados do Nordeste açucareiro decadente para as lavouras de café do Sudeste) e liberaram-se capitais antes investidos no tráfico para obras de modernização e bancos.",
+      "deepExplanation": "Diferentemente da lei de 1831 ('para inglês ver'), a Lei Eusébio de Queirós (4 de setembro de 1850) foi efetivamente aplicada e acabou com a importação legal e ilegal de africanos em poucos anos. Com a escassez de oferta externa, o preço dos escravizados disparou. Como resultado, estruturou-se o intenso tráfico interprovincial (sobretudo de províncias como Bahia, Pernambuco e Ceará para o Vale do Paraíba e Oeste Paulista cafeeiro). Ao mesmo tempo, os capitais acumulados pelos antigos traficantes foram redirecionados para estradas de ferro, iluminação pública, bancos e pequenas indústrias (o surto de modernização conhecido como 'Era Mauá').",
+      "conceptualFoundation": "Lei Eusébio de Queirós (1850): fim do tráfico atlântico, tráfico interprovincial e Era Mauá.",
+      "resolutionStrategy": "1. Separe 1850 (fim do TRÁFICO atlântico) de 1888 (fim da ESCRAVIDÃO). 2. Associe 1850 ao tráfico interprovincial (Nordeste -> Sudeste cafeeiro) e ao desvio de capitais para modernização.",
+      "trapAnalysis": "Erro frequente: dizer que a Lei Eusébio de Queirós libertou todos os escravizados em 1850 ou que a Bahia passou a importar mão de obra escravizada do Sudeste.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a abolição imediata da escravidão em todo o território nacional e a queda abrupta do preço dos escravizados.",
+          "distractorAnalysis": "Incorreta. A escravidão prosseguiu até 1888 e, com o fim da oferta externa, o preço dos cativos subiu fortemente."
+        },
+        {
+          "letter": "B",
+          "text": "o fortalecimento do tráfico interprovincial, deslocando escravizados do Nordeste para a cafeicultura do Sudeste, e a realocação de capitais para ferrovias, bancos e serviços.",
+          "distractorAnalysis": "Correta. Resume as duas grandes consequências estruturais pós-1850."
+        },
+        {
+          "letter": "C",
+          "text": "a aprovação simultânea do direito à propriedade de terra gratuita para todos os trabalhadores livres pobres e ex-escravizados.",
+          "distractorAnalysis": "Incorreta. Ao contrário: também em 1850 foi promulgada a Lei de Terras, que determinou que terras devolutas só poderiam ser adquiridas mediante compra em dinheiro, dificultando o acesso de pobres e futuros libertos."
+        },
+        {
+          "letter": "D",
+          "text": "a declaração de guerra naval do Brasil contra a Inglaterra, levando à ocupação militar de Salvador pela Marinha Real britânica.",
+          "distractorAnalysis": "Incorreta. O Brasil cedeu à pressão inglesa promulgando a lei de 1850; não houve guerra naval nem ocupação de Salvador."
+        },
+        {
+          "letter": "E",
+          "text": "a transferência imediata da economia cafeeira de São Paulo para o sertão de Canudos na Bahia.",
+          "distractorAnalysis": "Incorreta. A cafeicultura expandiu-se no Sudeste (Vale do Paraíba e Oeste Paulista), não no sertão semiárido baiano."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Impactos econômicos e demográficos da Lei Eusébio de Queirós (1850) no Brasil e na Bahia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-035",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 35,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No mesmo mês e ano da Lei Eusébio de Queirós (setembro de 1850), o governo imperial promulgou a Lei de Terras (Lei nº 601/1850). Avaliada em conjunto com a transição gradual do trabalho escravizado para o livre no Segundo Reinado, a Lei de Terras teve como principal efeito social:",
+      "objectiveExplanation": "Ao determinar que as terras públicas (devolutas) só poderiam ser obtidas por meio de compra paga ao Estado — e não mais por posse ou sesmaria —, a Lei de Terras dificultou o acesso à propriedade por imigrantes pobres e futuros ex-escravizados, preservando a concentração fundiária.",
+      "deepExplanation": "Com a perspectiva de fim da escravidão no longo prazo, os grandes proprietários temiam que trabalhadores libertos e imigrantes europeus ocupassem terras livres para trabalhar por conta própria, desfalcando a oferta de mão de obra nas fazendas de café e açúcar. A Lei nº 601/1850 (Lei de Terras) resolveu essa preocupação da elite: fechou a fronteira agrária aos despossuídos, estabelecendo a compra como única via legal de acesso às terras devolutas (além de legitimar antigas posses e sesmarias). Isso garantiu mão de obra dependente e consolidou a histórica estrutura latifundiária brasileira.",
+      "conceptualFoundation": "Lei de Terras de 1850 (Lei nº 601/1850) e concentração fundiária na transição para o trabalho livre.",
+      "resolutionStrategy": "1. Lembre-se do binômio de 1850: Lei Eusébio de Queirós + Lei de Terras. 2. A Lei de Terras substituiu a posse/sesmaria pela COMPRA. 3. Conecte esse critério financeiro à preservação do latifúndio.",
+      "trapAnalysis": "A banca costuma descrever a Lei de Terras como uma reforma agrária democrática destinada a distribuir lotes gratuitos a negros libertos e pequenos agricultores.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a promoção de ampla reforma agrária distributiva que garantiu lotes gratuitos aos futuros ex-escravizados.",
+          "distractorAnalysis": "Incorreta. A lei operou exatamente em sentido contrário, dificultando o acesso à terra para pobres e ex-escravizados."
+        },
+        {
+          "letter": "B",
+          "text": "a retomada do sistema colonial de capitanias hereditárias e doação de sesmarias pela Coroa.",
+          "distractorAnalysis": "Incorreta. O regime de sesmarias fora extinto em 1822; a Lei de Terras impôs a aquisição mercantil (compra)."
+        },
+        {
+          "letter": "C",
+          "text": "a estatização imediata de todos os engenhos do Recôncavo Baiano e fazendas cafeeiras do Rio de Janeiro.",
+          "distractorAnalysis": "Incorreta. A propriedade privada latifundiária foi legitimada e protegida pela Lei de Terras, jamais estatizada."
+        },
+        {
+          "letter": "D",
+          "text": "a permissão ilimitada para que qualquer ocupante sem recursos tomasse posse definitiva de terras devolutas sem custo algum.",
+          "distractorAnalysis": "Incorreta. A Lei de Terras proibiu justamente a aquisição gratuita por simples posse de terras públicas devolutas."
+        },
+        {
+          "letter": "E",
+          "text": "a restrição do acesso legal às terras devolutas mediante compra, dificultando a propriedade por trabalhadores pobres, imigrantes e futuros libertos e reforçando a concentração fundiária.",
+          "distractorAnalysis": "Correta. Expressa o consenso historiográfico sobre o papel social e econômico da Lei nº 601/1850."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Mecanismo mercantil e efeito concentrador da Lei de Terras de 1850."
+      }
+    }
+  ]
+}

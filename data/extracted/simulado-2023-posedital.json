@@ -1,0 +1,3446 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "user_archive",
+    "title": "Simulado Acervo PMBA Pós-Edital 14/01/2023 (Gabarito Pendente)",
+    "boardName": "FCC-REF",
+    "examYear": 2023,
+    "documentFilename": "sem_comentario_simulado_pm_ba_cargo_soldado_pos-edital14-01.pdf",
+    "licenseNotes": "Simulado do acervo em storage/ sem gabarito no arquivo — importado como draft.",
+    "validationLevel": "C"
+  },
+  "questions": [
+    {
+      "externalCode": "SIM-2023-POS-Q001",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 1,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Abaixo foram reescritos três trechos do texto. I. O pai tinha recomendado-lhes (1ª parág.) II. trouxe água e ela bebeu a fartar-se (3º parág.) III. A moça subiu e escondeu-se nas ramagens (3ª parág.) A correção gramatical se mantém em:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e II"
+        },
+        {
+          "letter": "B",
+          "text": "II e III"
+        },
+        {
+          "letter": "C",
+          "text": "I"
+        },
+        {
+          "letter": "D",
+          "text": "II"
+        },
+        {
+          "letter": "E",
+          "text": "I, II, III"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q002",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-REG-01"
+      ],
+      "questionNumber": 2,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "... não se conteve e abriu a sua melancia. Para ocorrer acento de crase, a expressão sublinhada deveria ser substituída por:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ficou perante"
+        },
+        {
+          "letter": "B",
+          "text": "devolveu"
+        },
+        {
+          "letter": "C",
+          "text": "entregou"
+        },
+        {
+          "letter": "D",
+          "text": "fez alusão"
+        },
+        {
+          "letter": "E",
+          "text": "comeu"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q003",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 3,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Dai-me água. Qual verbo a seguir apresenta exatamente a mesma relação com o(s) seu(s) complemento(s) que o verbo acima:",
+      "sourcePage": 3,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Devolvi a fita na mesma hora."
+        },
+        {
+          "letter": "B",
+          "text": "Ele se interessa por artes."
+        },
+        {
+          "letter": "C",
+          "text": "Informaram o policial daquele assalto."
+        },
+        {
+          "letter": "D",
+          "text": "Ele se esqueceu do nome do diretor."
+        },
+        {
+          "letter": "E",
+          "text": "De dinheiro todos dependem."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q004",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 4,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "“quando chegou a sua vez”. (2º parágrafo) A oração acima poderia ser reescrita, com correção e manutenção do sentido, da seguinte forma:]",
+      "sourcePage": 3,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "logo que chegou"
+        },
+        {
+          "letter": "B",
+          "text": "desde que chegou"
+        },
+        {
+          "letter": "C",
+          "text": "já que chegou"
+        },
+        {
+          "letter": "D",
+          "text": "enquanto chegou"
+        },
+        {
+          "letter": "E",
+          "text": "embora chegou 4"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q005",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 5,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Verifica-se o emprego de voz passiva no seguinte trecho:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O técnico tinha devolvido a dignidade ao time."
+        },
+        {
+          "letter": "B",
+          "text": "Estamos vivenciando verdadeiros absurdos."
+        },
+        {
+          "letter": "C",
+          "text": "Ele há de se arrepender de tudo isso."
+        },
+        {
+          "letter": "D",
+          "text": "A vítima foi prontamente atendida pelos paramédicos."
+        },
+        {
+          "letter": "E",
+          "text": "Todos se conhecem muito bem."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q006",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 6,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "deu a cada um uma melancia, quando eles quiseram sair de casa para ganhar a sua vida Em relação à oração que o antecede, o trecho sublinhado exprime ideia de:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "causa"
+        },
+        {
+          "letter": "B",
+          "text": "proporcionalidade"
+        },
+        {
+          "letter": "C",
+          "text": "condição"
+        },
+        {
+          "letter": "D",
+          "text": "concessão"
+        },
+        {
+          "letter": "E",
+          "text": "finalidade"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q007",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 7,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Ao ser transposto para o discurso indireto, o trecho – “uma moça ainda mais bonita do que as duas primeiras, e foi dizendo: ‘Quero água ou leite.’” assume a seguinte redação:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "uma moça ainda mais bonita do que as duas primeiras, e foi dizendo que vai querer água ou leite."
+        },
+        {
+          "letter": "B",
+          "text": "uma moça ainda mais bonita do que as duas primeiras, e diz que ia querer água ou leite."
+        },
+        {
+          "letter": "C",
+          "text": "uma moça ainda mais bonita do que as duas primeiras, e foi dizendo que queria água ou leite."
+        },
+        {
+          "letter": "D",
+          "text": "uma moça ainda mais bonita do que as duas primeiras, e “Quero água ou leite”"
+        },
+        {
+          "letter": "E",
+          "text": "uma moça ainda mais bonita do que as duas primeiras, e foi dizendo que quisesse água ou leite."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q008",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 8,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Que desaforo! Pois eu, sendo uma moça tão bonita Os termos sublinhados constituem, respectivamente:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "pronome indefinido e pronome demonstrativo"
+        },
+        {
+          "letter": "B",
+          "text": "advérbio de intensidade e advérbio de intensidade"
+        },
+        {
+          "letter": "C",
+          "text": "pronome relativo e pronome demonstrativo"
+        },
+        {
+          "letter": "D",
+          "text": "conjunção integrante e adjetivo"
+        },
+        {
+          "letter": "E",
+          "text": "pronome indefinido e advérbio de intensidade"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q009",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 9,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O verbo em negrito deve sua flexão ao termo sublinhado em:",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O rei conheceu a sua bela princesa."
+        },
+        {
+          "letter": "B",
+          "text": "Tudo o que havia de mais aborrecido e trabalhoso no trato da casa era a órfã que fazia"
+        },
+        {
+          "letter": "C",
+          "text": "Permita a Deus que quem tanto bem nos fez lhe apareçam uns chapins de ouro nos pés."
+        },
+        {
+          "letter": "D",
+          "text": "Quando lá chegou, entregou o fato."
+        },
+        {
+          "letter": "E",
+          "text": "As moças contaram à mãe, e ela lhes deu um fato."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q010",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 10,
+      "questionType": "historico_fcc-ref",
+      "commandType": "complete",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "As lacunas I, II e III devem ser preenchidas, respectivamente, por: Sentou-se __I_ mesa e pôs-se _II__ comer a fruta como se estivesse perante _III__ melhor pizza da cidade.",
+      "sourcePage": 4,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a – à – a"
+        },
+        {
+          "letter": "B",
+          "text": "à – à - a"
+        },
+        {
+          "letter": "C",
+          "text": "à – a - a"
+        },
+        {
+          "letter": "D",
+          "text": "a – a - a"
+        },
+        {
+          "letter": "E",
+          "text": "à – à - à 5"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q011",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 11,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Está empregado em sentido figurado o seguinte termo:",
+      "sourcePage": 5,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A moça subiu e se escondeu nas ramagens."
+        },
+        {
+          "letter": "B",
+          "text": "não tendo outra coisa que lhes dar, deu a cada um uma melancia."
+        },
+        {
+          "letter": "C",
+          "text": "Na cama fingiu que dormia, pôs-se a gritar."
+        },
+        {
+          "letter": "D",
+          "text": "Chegando à casa de um senhor de engenho, pediu serviço, e o dono da casa o aceitou."
+        },
+        {
+          "letter": "E",
+          "text": "O rei sempre foi um espelho para o seu povo."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q012",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 12,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Eu estou passando muitos trabalhos; por isso vou procurar um lugar para fazer a minha casa.” Foi pela banda do rio, achou um lugar bom e disse: “Há de ser aqui.” A onça disse também um dia: “Estou passando muitos vexames e quero por isso procurar um lugar para fazer a minha casa.” Saiu e foi dar no mesmo lugar que o veado já tinha escolhido, e disse: “Que bom lugar! Vou fazer aqui a minha casa.” No trecho acima, o pronome relativo “que” retoma o seguinte termo antecedente:",
+      "sourcePage": 5,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "veado"
+        },
+        {
+          "letter": "B",
+          "text": "onça"
+        },
+        {
+          "letter": "C",
+          "text": "casa"
+        },
+        {
+          "letter": "D",
+          "text": "lugar"
+        },
+        {
+          "letter": "E",
+          "text": "rio"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q013",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 13,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Exprime noção de finalidade o elemento sublinhado em:",
+      "sourcePage": 5,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Esta obra de Sílvio Vasconcelos da Silveira Ramos Romero é fundamental para as letras nacionais e para a ideia mais sofisticada de cultura popular."
+        },
+        {
+          "letter": "B",
+          "text": "Para que se fizesse este volume, recorreu-se à edição portuguesa, cheia de deturpações e erros grosseiros como denunciaria mais tarde o autor."
+        },
+        {
+          "letter": "C",
+          "text": "O fato das classes diretoras das suas colônias serem sempre compostas de indivíduos da metrópole, que para ali voltavam."
+        },
+        {
+          "letter": "D",
+          "text": "Pode, entretanto, bem ser que o conto de que falamos seja de origem europeia estivesse errado."
+        },
+        {
+          "letter": "E",
+          "text": "Sobre nossos contos haverá muito o que dizer no tocante comparações de mitos de outros países."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q014",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 14,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Está correta a redação do livre comentário que se encontra em:",
+      "sourcePage": 5,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "De um lado à outro da Bíblia, somos ordenados a sermos gratos. A gratidão é o fluxo natural de um coração que está sintonizado com Deus."
+        },
+        {
+          "letter": "B",
+          "text": "Quando não saber o que fazer, apenas feche os olhos, sorria e agradeça por ter Deus em sua vida: ele saberá como te acolher."
+        },
+        {
+          "letter": "C",
+          "text": "O Brasil precisa explorar com urgência a sua riqueza, porque a pobreza não aguenta mais ser explorada."
+        },
+        {
+          "letter": "D",
+          "text": "A prosperidade de alguns homens públicos do Brasil é uma prova evidente de que eles vem lutando pelo progresso do nosso subdesenvolvimento."
+        },
+        {
+          "letter": "E",
+          "text": "A ocorrência de interferências levam-nos a concluir que existe uma relação profunda entre homem e sociedade. 6 Em 2011, no início da atual gestão, o programa do Governo do Distrito Federal apontava entre suas prioridades a implementação de uma política de desenvolvimento humano, de modo a conectar o DF às políticas sociais adotadas com sucesso pelo Governo Federal a partir de 2003. Durante esses três anos, o GDF fez, por meio da Casa Civil, o acompanhamento e o monitoramento das agendas sociais de governo. A Companhia de Planejamento do Distrito Federal (Codeplan), por outro lado, realizou diversos estudos que subsidiaram o governo na promoção de ajustes e melhorias de suas ações. Segundo a Pesquisa Nacional de Amostra por Domicílio (PNAD/IBGE), a taxa de crescimento da população do Distrito Federal superou a do Brasil, ao alcançar variação de 1,53%, de 2011 para 2012, chegando a pouco mais de 2,7 milhões de habitantes. Estes demonstram que a população do DF, com idade superior a 10 anos, apresentou melhoras na quantidade de anos de estudo e, em pouco tempo, o Distrito Federal poderá ser considerado território livre do analfabetismo."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q015",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-01"
+      ],
+      "questionNumber": 15,
+      "questionType": "historico_fcc-ref",
+      "commandType": "inference",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Depreende-se do texto que",
+      "sourcePage": 6,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A implementação de uma política de desenvolvimento humano sempre foi a principal prioridade do governo do DF."
+        },
+        {
+          "letter": "B",
+          "text": "O GDF foi o responsável pelo deslocamento de funções de programas da agenda social."
+        },
+        {
+          "letter": "C",
+          "text": "A Codeplan realizou estudos independentemente do governo."
+        },
+        {
+          "letter": "D",
+          "text": "A taxa de crescimento do Brasil, no período citado no texto, foi inferior à do DF."
+        },
+        {
+          "letter": "E",
+          "text": "O DF conseguiu erradicar o analfabetismo. Carlos Henrique Utilize o texto abaixo para resolver as questões 16 e 17 O Estratégia Concursos resolveu criar imagens natalinas decorativas para o final de 2021. A soma das medidas das alturas das duas imagens natalinas é igual a 8 m."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q016",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 16,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A área do triângulo menor é, em m2, igual a:",
+      "sourcePage": 6,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2,0"
+        },
+        {
+          "letter": "B",
+          "text": "1,8"
+        },
+        {
+          "letter": "C",
+          "text": "1,5"
+        },
+        {
+          "letter": "D",
+          "text": "1,2"
+        },
+        {
+          "letter": "E",
+          "text": "0,9"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q017",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 17,
+      "questionType": "historico_fcc-ref",
+      "commandType": "inference",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Se em cada imagem natalina foram instaladas 400 lampadazinhas coloridas por metro quadrado, pode-se concluir que o número de lâmpadas instaladas na imagem de maior altura é igual a:",
+      "sourcePage": 6,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "800."
+        },
+        {
+          "letter": "B",
+          "text": "1100."
+        },
+        {
+          "letter": "C",
+          "text": "1000."
+        },
+        {
+          "letter": "D",
+          "text": "1200."
+        },
+        {
+          "letter": "E",
+          "text": "900. 7"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q018",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 18,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "No plano cartesiano, os pontos (-1, 8), (2, 6) e (11, k) são colineares. O valor de k é:",
+      "sourcePage": 7,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0"
+        },
+        {
+          "letter": "B",
+          "text": "1"
+        },
+        {
+          "letter": "C",
+          "text": "– 1"
+        },
+        {
+          "letter": "D",
+          "text": "2"
+        },
+        {
+          "letter": "E",
+          "text": "– 2"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q019",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 19,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Um monumento foi construído com blocos de pedras em cada um de seus patamares. De cima para baixo, no primeiro patamar há um bloco, no segundo quatro blocos, no terceiro sete blocos e, assim sucessivamente, cada patamar com três blocos a mais que o anterior. Se no último patamar há 85 blocos, o número total de blocos de pedra neste monumento é de:",
+      "sourcePage": 7,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1080"
+        },
+        {
+          "letter": "B",
+          "text": "1162"
+        },
+        {
+          "letter": "C",
+          "text": "1247"
+        },
+        {
+          "letter": "D",
+          "text": "1290"
+        },
+        {
+          "letter": "E",
+          "text": "1335"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q020",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 20,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Joana, uma moça que possui 24 anos, perguntou a idade de Cecília. Esta lhe respondeu: “Se do quadrado da minha idade, você subtrair o dobro dessa mesma idade, o resultado encontrado será igual ao quíntuplo da sua idade”. A soma das idades de Joana e de Cecília é igual a:",
+      "sourcePage": 7,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "32 anos"
+        },
+        {
+          "letter": "B",
+          "text": "36 anos"
+        },
+        {
+          "letter": "C",
+          "text": "42 anos"
+        },
+        {
+          "letter": "D",
+          "text": "48 anos"
+        },
+        {
+          "letter": "E",
+          "text": "50 anos"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q021",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 21,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Um reservatório tem a forma de um paralelepípedo reto-retângulo e mede 0,50m de largura, 1,20 m de comprimento e 0,70m de altura. Estando o reservatório com certa quantidade de água, coloca-se dentro dele uma pedra com forma irregular, que fica totalmente coberta pela água. Observa-se, então, que o nível de água sobe 1cm. Isto significa que o volume da pedra mede, em centímetros cúbicos:",
+      "sourcePage": 7,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0,42"
+        },
+        {
+          "letter": "B",
+          "text": "60"
+        },
+        {
+          "letter": "C",
+          "text": "600"
+        },
+        {
+          "letter": "D",
+          "text": "6000"
+        },
+        {
+          "letter": "E",
+          "text": "420.000"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q022",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 22,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Em outra filial do Estratégia Concursos, há 20 funcionários, sendo que 10 são mulheres e 10 são homens. Quantas comissões podem ser formadas com três mulheres e dois homens?",
+      "sourcePage": 7,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1650"
+        },
+        {
+          "letter": "B",
+          "text": "1750"
+        },
+        {
+          "letter": "C",
+          "text": "5800"
+        },
+        {
+          "letter": "D",
+          "text": "5400"
+        },
+        {
+          "letter": "E",
+          "text": "5600"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q023",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 23,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Em um órgão público com 1000 servidores, 40% são policiais. O quadro de servidores é formado por 480 homens, sendo que 200 mulheres não são policiais. Escolhendo aleatoriamente 1 servidor desse órgão e verificando que é homem, a probabilidade de ele NÃO ser policial é igual a:",
+      "sourcePage": 7,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1/3"
+        },
+        {
+          "letter": "B",
+          "text": "2/5"
+        },
+        {
+          "letter": "C",
+          "text": "5/6"
+        },
+        {
+          "letter": "D",
+          "text": "7/8"
+        },
+        {
+          "letter": "E",
+          "text": "8/9 8 O enunciado a seguir refere-se às questões 24 e 25 Se x ≥ 0 representa a quantidade de quilômetros percorridos por um veículo em determinado dia, então: • ƒ(x) = x/12 representa a quantidade de litros de combustível consumido pelo veículo para percorrer x quilômetros; • g(x) = 60 - x/12 representa a quantidade de litros de combustível que restam no tanque do veículo depois de percorridos x quilômetros."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q024",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 24,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Se f(x) e g(x) são as funções definidas no texto acima e se K(x) = f(x)/g(x) , então a função inversa K- 1 (x) pode ser expressa por: 60+𝑥",
+      "sourcePage": 8,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "12 60𝑥+20"
+        },
+        {
+          "letter": "B",
+          "text": "72 𝑥+1"
+        },
+        {
+          "letter": "C",
+          "text": "720𝑥 720 𝑥"
+        },
+        {
+          "letter": "D",
+          "text": "𝑥+1 12 𝑥"
+        },
+        {
+          "letter": "E",
+          "text": "60+𝑥"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q025",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 25,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Tendo como referência as informações do texto acima e considerando que o veículo tenha iniciado o percurso com o tanque de combustível cheio, se, no dia mencionado, o condutor parar o veículo para abastecer quando restarem exatamente 15 litros de combustível no tanque. Quantos quilômetros o veículo percorreu até aquele instante?",
+      "sourcePage": 8,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "540"
+        },
+        {
+          "letter": "B",
+          "text": "550"
+        },
+        {
+          "letter": "C",
+          "text": "560"
+        },
+        {
+          "letter": "D",
+          "text": "570"
+        },
+        {
+          "letter": "E",
+          "text": "580 Leandro Signori"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q026",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 26,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Foi realizada no mês de novembro a COP-27, a maior e mais importante conferência anual sobre mudanças climáticas e impactos ambientais no planeta. A respeito desse evento e das mudanças climáticas, é correto afirmar que:",
+      "sourcePage": 8,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O aumento da produção de petróleo no pré-sal tornou o setor de energia o maior emissor de gases estufa no Brasil."
+        },
+        {
+          "letter": "B",
+          "text": "O gás metano, maior poluidor da atmosfera, já tem sua emissão regulamentada em cotas anuais específicas para cada país, de acordo com sua quantidade emitida ao longo dos séculos."
+        },
+        {
+          "letter": "C",
+          "text": "Os Estados Unidos, maior economia do mundo, são o país que mais emite anualmente gases do efeito estufa. Nas emissões acumuladas desde os primórdios da era industrial, a China é o maior emissor de gases estufa."
+        },
+        {
+          "letter": "D",
+          "text": "É crescente na comunidade científica a tese de que as mudanças climáticas não são causadas pela ação antrópica, contudo, devem ser evitadas para manter o equilíbrio natural do planeta."
+        },
+        {
+          "letter": "E",
+          "text": "O principal ponto acordado na conferência foi a implementação de um financiamento a países vulneráveis a fenômenos extremos relacionados às mudanças climáticas. 9"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q027",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 27,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O Peru atravessou ao longo das últimas semanas uma grave crise política, que culminou com a aprovação, pelo Congresso peruano, de um impeachment contra o agora ex-presidente Pedro Castillo. Um fato que antecedeu à aprovação de seu impeachment e contribuiu para a turbulência no país foi a sua tentativa de:",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ordenar a prisão dos relatores do processo de impeachment, sob acusação de traição contra a pátria."
+        },
+        {
+          "letter": "B",
+          "text": "subornar membros do congresso nacional para cassar o mandato de juízes da suprema corte peruana."
+        },
+        {
+          "letter": "C",
+          "text": "dissolver os poderes Legislativo e Judiciário e convocar eleições para uma assembleia constituinte."
+        },
+        {
+          "letter": "D",
+          "text": "suspender temporariamente a assembleia nacional e outorgar a capacidade legislativa máxima para si."
+        },
+        {
+          "letter": "E",
+          "text": "convocar a população para um plebiscito, perguntando se era a favor ou contra a realização de novas eleições."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q028",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 28,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Observe a charge a seguir, feita pelo cartunista holandês Tjeerd Royaards: No cartaz da charge, está escrito: Data Mining (‘mineração de dados’ em tradução livre) Com base na realidade atual sobre as tecnologias da informação, a ideia que o autor busca enfatizar com a charge é de que:",
+      "sourcePage": 9,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a nova estratégia de ampliação global de mercado da China está amparada na disseminação de seus aplicativos pelo mundo, como o TikTok."
+        },
+        {
+          "letter": "B",
+          "text": "o TikTok realiza a coleta de informações e comportamento de seus usuários, existindo suspeitas de que os compartilha com o governo chinês."
+        },
+        {
+          "letter": "C",
+          "text": "o TikTok é uma tecnologia disruptiva, na medida em que coleta dados de seus usuários para fornecer-lhes uma melhor experiência de uso e de publicidade direcionada."
+        },
+        {
+          "letter": "D",
+          "text": "o TikTok apresenta um risco para a segurança nacional dos países, tornando os jovens da população consumidores passivos."
+        },
+        {
+          "letter": "E",
+          "text": "deve-se buscar implementar controles mais rígidos para a utilização das redes sociais, pois estão levando ao empobrecimento mental da população. 10"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q029",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 29,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "“A globalização é um processo de aprofundamento internacional da integração econômica, social, cultural e política que teria sido impulsionado pela redução de custos dos meios de transporte e comunicação dos países no final do século XX e início do século XXI. Embora vários estudiosos situem a origem da globalização em tempos modernos, outros traçam a sua história muito antes da era das descobertas e viagens ao Novo Mundo pelos europeus. Alguns até mesmo traçam as origens ao terceiro milênio a.C.” Disponível em: (com adaptações) Com base nesse assunto, são feitas as seguintes afirmações: I - A difusão de grandes empresas transnacionais e a divisão de suas atividades econômicas para qualquer parte da Terra se deve, sobretudo, ao avanço das tecnologias de informação, de comunicação e de transportes, oriundas em grande parte da Revolução Técnico-Científico- Informacional. II - A integração dos mercados, por meio dos blocos econômicos, é uma contestação dos países à globalização, recusando-se a exercerem atividades comerciais com aqueles que não participam do seu bloco econômico. III - A fragmentação das grandes corporações transnacionais aponta para o eminente fim dos Estados nacionais e para uma economia totalmente descentralizada, favorecida pelo contínuo avanço e valorização das moedas digitais, como o Bitcoin. Está correto o que se afirma em:",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I."
+        },
+        {
+          "letter": "B",
+          "text": "II."
+        },
+        {
+          "letter": "C",
+          "text": "III."
+        },
+        {
+          "letter": "D",
+          "text": "I e II."
+        },
+        {
+          "letter": "E",
+          "text": "I e III."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q030",
+      "subjectSlug": "atualidades",
+      "skillCodes": [
+        "ATUAL-GLOB-01"
+      ],
+      "questionNumber": 30,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Elemento marcante da cultura baiana, o sincretismo religioso pode ser melhor definido como:",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a resistência de culto dos povos etnicamente excluídos da sociedade em resistência aos colonizadores."
+        },
+        {
+          "letter": "B",
+          "text": "a liberdade de manifestação religiosa por meio das diferentes formas."
+        },
+        {
+          "letter": "C",
+          "text": "a fusão de diferentes rituais e símbolos da religião indígena, africana e portuguesa em uma manifestação própria do povo brasileiro."
+        },
+        {
+          "letter": "D",
+          "text": "a incorporação de atributos originários e característicos de uma religião à outra religião."
+        },
+        {
+          "letter": "E",
+          "text": "a busca pela performance artística nos cultos religiosos com a retomada crítica ao passado escravocrata brasileiro. Emannuelle Gouveia"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q031",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 31,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Ao clicar no botão ,existente na barra de tarefas do Windows, o usuário terá acesso:",
+      "sourcePage": 10,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "aos aplicativos instalados na máquina."
+        },
+        {
+          "letter": "B",
+          "text": "a barra de localização do Windows que pode ser utilizada para localizar arquivos localmente, aplicativos, ou fazer buscas na web."
+        },
+        {
+          "letter": "C",
+          "text": "a barra de localização do Windows que pode ser utilizada para localizar arquivos apenas na web."
+        },
+        {
+          "letter": "D",
+          "text": "a barra de localização do Windows que pode ser utilizada para localizar arquivos apenas localmente."
+        },
+        {
+          "letter": "E",
+          "text": "localiza apenas usuários na rede.. 11"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q032",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 32,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O usuário deseja desativar a reprodução automática no Windows. Para isso deve acessar o menu:",
+      "sourcePage": 11,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aplicativos e Recursos."
+        },
+        {
+          "letter": "B",
+          "text": "Dispositivos"
+        },
+        {
+          "letter": "C",
+          "text": "Cortana"
+        },
+        {
+          "letter": "D",
+          "text": "Área de Trabalho."
+        },
+        {
+          "letter": "E",
+          "text": "Facilidade de Acesso"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q033",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 33,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "No Word, quando clicamos uma vez sobre uma determinada palavra, iremos:",
+      "sourcePage": 11,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "selecionar todo o parágrafo."
+        },
+        {
+          "letter": "B",
+          "text": "selecionar a palavra."
+        },
+        {
+          "letter": "C",
+          "text": "posicionar o cursor no local clicado."
+        },
+        {
+          "letter": "D",
+          "text": "selecionar a linha."
+        },
+        {
+          "letter": "E",
+          "text": "selecionar todo o texto."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q034",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 34,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O Texto abaixo, feito no Word, pode ter sido feito utilizando que recurso de formatação:",
+      "sourcePage": 11,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o efeito tachado existente na guia Página Inicial"
+        },
+        {
+          "letter": "B",
+          "text": "o efeito de texto horizontal existente na guia Página Inicial."
+        },
+        {
+          "letter": "C",
+          "text": "o efeito WordArt existente na guia Página Inicial."
+        },
+        {
+          "letter": "D",
+          "text": "o efeito WordArt existente na guia Inserir"
+        },
+        {
+          "letter": "E",
+          "text": "o efeito Quebra de Página existente na guia Inserir"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q035",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-PLAN-01"
+      ],
+      "questionNumber": 35,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Uma planilha no Excel tem os valores Ao digitarmos na célula D4 a seguinte fórmula =SE(B1<10;C2/2;A1/2), O valor obtido será:",
+      "sourcePage": 11,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "5"
+        },
+        {
+          "letter": "B",
+          "text": "4"
+        },
+        {
+          "letter": "C",
+          "text": "3"
+        },
+        {
+          "letter": "D",
+          "text": "2"
+        },
+        {
+          "letter": "E",
+          "text": "1"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q036",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-PLAN-01"
+      ],
+      "questionNumber": 36,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "No Excel o usuário digitou a função =Agora() . O que será apresentado na mesma célula quando ele apertar enter:",
+      "sourcePage": 11,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nada. O Excel não reconhece essa função e ignora o comando"
+        },
+        {
+          "letter": "B",
+          "text": "A data e a hora do sistema."
+        },
+        {
+          "letter": "C",
+          "text": "A data e a hora do sistema atualizadas"
+        },
+        {
+          "letter": "D",
+          "text": "A data atual apenas"
+        },
+        {
+          "letter": "E",
+          "text": "Uma mensagem de erro."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q037",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 37,
+      "questionType": "historico_fcc-ref",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Em relação a redes de computadores, julgue os itens a seguir",
+      "sourcePage": 11,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A intranet pode ser considerada a extensão da LAN da empresa."
+        },
+        {
+          "letter": "B",
+          "text": "A WAN é a rede metropolitana e possui a abrangência de uma cidade."
+        },
+        {
+          "letter": "C",
+          "text": "A LAN é a rede local, apresenta um pequeno alcance e, por isso, conecta uma pequena quantidade de máquinas."
+        },
+        {
+          "letter": "D",
+          "text": "a Man é a rede metropolitana e possui a abrangência de uma cidade"
+        },
+        {
+          "letter": "E",
+          "text": "A WAN é a rede de longa distância e é bastante por isso não deve ser utilizada nas Intranets 12"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q038",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 38,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Um soldado recebeu uma mensagem de email que continha um anexo e encaminhou para um outro setor, para que o mesmo tivesse acesso ao conteúdo completo da mensagem. Podemos afirmar que ao apertar no menu para encaminhar:",
+      "sourcePage": 12,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A nova mensagem aparece já com o campo assunto em branco."
+        },
+        {
+          "letter": "B",
+          "text": "A nova mensagem já vai ter o campo “Para” preenchido como sugestão."
+        },
+        {
+          "letter": "C",
+          "text": "O anexo fica bloqueado para envio para evitar a contaminação da máquina e da rede."
+        },
+        {
+          "letter": "D",
+          "text": "O Assunto deve ser o mesmo da mensagem original, ficando bloqueado para edição."
+        },
+        {
+          "letter": "E",
+          "text": "O anexo pode ser mantido na nova mensagem e pode também ser enviado na mesma."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q039",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 39,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Um usuário no Google Chrome ativou o modo de navegação anônimo. Isso significa dizer que:",
+      "sourcePage": 12,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apenas o seu histórico será apagado."
+        },
+        {
+          "letter": "B",
+          "text": "Os seus dados de navegação serão apagados quando ele encerrar a sessão de navegação."
+        },
+        {
+          "letter": "C",
+          "text": "Não significa nada, porque a navegação acontecerá da mesma forma."
+        },
+        {
+          "letter": "D",
+          "text": "Todos os dados de personalização do seu navegador serão apagados."
+        },
+        {
+          "letter": "E",
+          "text": "Ele não deixará rastro nenhum para impedir futuras perícias e investigações."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q040",
+      "subjectSlug": "informatica",
+      "skillCodes": [
+        "INFO-SEG-01"
+      ],
+      "questionNumber": 40,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Um usuário, estava com o Google Chrome aberto e, por curiosidade, digitou: 60+30 na barra de endereços do referido navegador. Após apertar ‘enter’ teremos como resultado:",
+      "sourcePage": 12,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Uma explicação sobre os números digitados."
+        },
+        {
+          "letter": "B",
+          "text": "O primeiro resultado exibido é uma calculadora com a soma dos valores, no caso 90."
+        },
+        {
+          "letter": "C",
+          "text": "Uma tabuada com todas os elementos básicos do sistema decimal."
+        },
+        {
+          "letter": "D",
+          "text": "A etmologia da escrita cardinal desses números."
+        },
+        {
+          "letter": "E",
+          "text": "Uma mensagem de erro, pois o intuito da ferramenta é trabalhar com caracteres. Sérgio Henrique"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q041",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-HUM-01"
+      ],
+      "questionNumber": 41,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Acerca da Geografia baiana, leia os itens que seguem. I. A diversidade de biomas se traduz pela presença de ambientes como a Mata Atlântica, o Cerrado e a Caatinga, localizados no Litoral, Oeste e Interior, respectivamente. A vegetação varia de acordo com as variações do clima e do relevo. II. Os efeitos das secas no semiárido baiano são agravados pelas limitações históricas dos investimentos econômicos nesta área, estes explicados por questões políticas como o uso político da seca pelas oligarquias políticas regionais. III. No Recôncavo, a modernização da cultura da cana-de-açúcar transformou a região na maior produtora mundial desse produto nas últimas décadas e corresponde ao principal produto agrícola baiano. IV. Apesar da regressão no desenvolvimento da região cacaueira no último século, na atualidade ela se configura como a área com maiores investimentos agrícolas e industriais, tendo como reflexo a construção da ferrovia Oeste-Leste. V. A Região Metropolitana de Salvador tem a maior concentração industrial do estado, representada principalmente pelo Centro Industrial de Aratu e pelo Polo Industrial de Camaçari. É também o maior aglomerado populacional da Bahia com o espaço socialmente segregado. A partir de leitura das afirmativas, pode-se dizer que a alternativa que contém apenas verdadeiras é:",
+      "sourcePage": 12,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e II"
+        },
+        {
+          "letter": "B",
+          "text": "II e III"
+        },
+        {
+          "letter": "C",
+          "text": "I, II e III."
+        },
+        {
+          "letter": "D",
+          "text": "I, III e IV."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e V. 13"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q042",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 42,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Analise o mapa sobre o potencial dos recursos energéticos renováveis e limpos: Considerando a distribuição dos recursos energéticos brasileiros, as áreas indicadas por 1 e 2 correspondem, respectivamente,",
+      "sourcePage": 13,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "à energia eólica e às hidrelétricas. A Bahia é o segundo na produção de energia eólica e a maior produção de hidreletricidade brasileira."
+        },
+        {
+          "letter": "B",
+          "text": "ao biocombustível e à energia eólica. A Bahia é o maior produtor nacional de energia eólica."
+        },
+        {
+          "letter": "C",
+          "text": "ao biocombustível e às bacias petrolíferas. A Bahia é o maior produtor nacional de energia eólica e o maior produtor de petróleo terrestre."
+        },
+        {
+          "letter": "D",
+          "text": "às hidrelétricas e à energia solar. A Bahia importa energia elétrica e é o maior produtor nordestino de energia eólica."
+        },
+        {
+          "letter": "E",
+          "text": "à energia eólica e à energia solar. A Bahia é o segundo na produção brasileira de energia eólica e Minas Gerais lidera a produção de energia solar."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q043",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-HUM-01"
+      ],
+      "questionNumber": 43,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Com relação ao papel desempenhado pela agricultura e pela indústria na organização do espaço geográfico brasileiro, é correto afirmar:",
+      "sourcePage": 13,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A estrutura fundiária brasileira sofreu uma modificação estrutural importante na passagem do século XIX para o século XX, quando deixou de ser do tipo arquipélago."
+        },
+        {
+          "letter": "B",
+          "text": "Devido ao processo histórico da formação do espaço geográfico brasileiro, a agricultura praticada desde o período colonial tem se caracterizado como sistema intensivo de exploração da terra, através do plantation."
+        },
+        {
+          "letter": "C",
+          "text": "Os principais produtos produzidos em valor na Bahia são a soja e o algodão, ambos cultivos transgênicos e destaca-se a fruticultura irrigada"
+        },
+        {
+          "letter": "D",
+          "text": "A modernização da agricultura brasileira tem relação com o papel desempenhado pela EMBRAPA, ao desenvolver pesquisas com a finalidade de aperfeiçoar a produção de sementes no Brasil, mas também com a reestruturação da estrutura fundiária, como foi acordado com o MST."
+        },
+        {
+          "letter": "E",
+          "text": "O oeste baiano, a partir de meados da década de 70, começou a se inserir como polo produtor de commodities importantes devido à migração da população gaúcha, que aí desenvolveu a fruticultura irrigada e a cana de açúcar para a produção de etanol. 14"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q044",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 44,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Uma família resolve viajar pelo Nordeste, fotografando a diversidade de sua paisagem natural. Saindo de Barreiras (BA), a família viajou por quatro dias, parando em alguns pontos destacados no mapa a seguir. Considerando as características naturais do nordeste brasileiro, por quais domínios passaram entre o trajeto I e II e o trajeto IV e V?",
+      "sourcePage": 14,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "domínio da Caatinga, e da Mata Atlântica, em que há florestas e ecossistemas marinhos como mangues e restingas."
+        },
+        {
+          "letter": "B",
+          "text": "domínio do Cerrado e da Mata Atlântica. O cerrado é onde se expandiu a fruticultura irrigada da cana e do cacau."
+        },
+        {
+          "letter": "C",
+          "text": "domínio da Caatinga, e na Mata dos Cocais, onde há a produção de carnaúba e babaçu."
+        },
+        {
+          "letter": "D",
+          "text": "domínio do Cerrado, e o da Mata dos Cocais. O cerrado é onde se expandiu a fruticultura irrigada da cana e do cacau."
+        },
+        {
+          "letter": "E",
+          "text": "domínio do Cerrado, e da Mata Atlântica, em que há florestas e ecossistemas marinhos como mangues e restingas."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q045",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 45,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Para os Sabinos, o que prevalecia no Brasil após a independência do país era o “colonialismo de Corte”. O que isso significava?",
+      "sourcePage": 14,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Que não houve independência, pois a situação de dependência de Portugal se mantinha. Foi uma revolta liberal que não reconhecia a Regência e foi apoiada pelos portugueses."
+        },
+        {
+          "letter": "B",
+          "text": "Uma expressão de uma insatisfação com a centralização política no Rio de Janeiro e com o crescente abafamento de pleitos locais em nome da unidade nacional. Foi uma revolta liberal que não reconhecia a Regência."
+        },
+        {
+          "letter": "C",
+          "text": "A insatisfação com o fato de a regência no Rio de Janeiro ficar, desde a abdicação de Pedro I, sob o controle dos restauracionistas, que pretendiam a volta à colonização. Foi uma revolta liberal que não reconhecia a Regência."
+        },
+        {
+          "letter": "D",
+          "text": "Que os sabinos eram a expressão dos “Exaltados” já que, durante a sublevação, em nenhum momento abriram mão de proclamarem uma República e se separarem do Brasil."
+        },
+        {
+          "letter": "E",
+          "text": "Apesar das intensas lutas federalistas que antecederam a Sabinada, aquelas não tinham nenhuma conexão com esta, já que criticavam a separação da província da Bahia do restante do Brasil, especialmente pois já haviam sido pacificadas as relações com os portugueses. 15"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q046",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 46,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Após a leitura do texto abaixo e dos seus conhecimentos sobre o tema, responda a questão abaixo: “A Inconfidência Mineira (1789) e a Inconfidência Baiana (1798) têm em comum o fato de serem reprimidas pela Coroa Portuguesa ainda na fase de preparativos e o desejo de autonomia de seus participantes, pois consideravam-se prejudicados e excluídos dos benefícios pelos quais acreditavam ter direito de usufruir em sua plenitude. Apesar de algumas opiniões contraditórias, percebe-se que o diferencial entre as duas conjurações é o fato de que a Conjuração Mineira teve um caráter elitista em sua organização e execução até o fim, enquanto a Conjuração Baiana, ao adquirir contornos mais radicais e populares, causou o afastamento dos líderes intelectuais da elite local que organizaram inicialmente o movimento, fazendo com que mulatos, escravos, brancos pobres e negros libertos se transformassem nos cabeças do levante.” Disponível em: http://historiasylvio.blogspot.com.br/2013/inconfidencia- mineira-x-inconfidenciabaiana. Acesso em: 02/09/2016. Fazendo um paralelo entre os movimentos revolucionários, a Inconfidência Mineira e a Conjuração Baiana, podemos afirmar que:",
+      "sourcePage": 15,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Enquanto os participantes da Inconfidência Mineira, em geral buscaram como modelo político a república organizada nos Estados Unidos, na Conjuração Baiana foi clara a inspiração na Revolução Francesa. A Revolta dos Búzios teve apoio popular dos negros e índios, era radical e abolicionista."
+        },
+        {
+          "letter": "B",
+          "text": "A existência da imprensa livre no século XVIII no Brasil possibilitou a difusão dos ideais de liberdade e igualdade na Bahia e nas outras as regiões do país, possibilitando o êxito dos revoltos."
+        },
+        {
+          "letter": "C",
+          "text": "Na capitania das Minas Gerais o movimento foi popular e abolicionista, enquanto na Revolta dos Alfaiates foi elitista e não tinham consenso quanto à abolição."
+        },
+        {
+          "letter": "D",
+          "text": "Na Inconfidência Mineira, houve um amplo apoio das camadas populares, dando maior força ao movimento, enquanto a Conjuração Baiana ficou restrita a intelectuais e com forte participação da maçonaria."
+        },
+        {
+          "letter": "E",
+          "text": "Na conjuração baiana os envolvidos restringiram suas ações a reuniões secretas coordenadas pela loja maçônica Cavaleiros da Luz, sem nenhuma iniciativa de convocação pública para a luta, pois foram delatados antes de eclodir."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q047",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 47,
+      "questionType": "historico_fcc-ref",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Os negros livres e libertos preocuparam os observadores do acaso do Império português no Brasil, mas foi, sobretudo, pensando nos escravos que eles distinguiram a atuação de um “partido negro”. Um anônimo informante da Coroa portuguesa escreveria numa data entre 1822 e 1823: (...) embora havendo no Brasil aparentemente só dois partidos [portugueses e brasileiros], existe também um terceiro: o partido dos negros e das pessoas de cor, que é o mais perigoso, pois se trata do mais forte numericamente falando. Tal partido vê com prazer e com esperanças criminosas as dissensões existentes entre os brancos, os quais dia a dia têm seus números reduzidos”. Fonte: REIS, João José. O Jogo Duro do Dois de Julho: o “Partido Negro” da Independência da Bahia. In: REIS, João José & SILVA, Eduardo. Negociação e Conflito. A resistência negra no Brasil escravista. São Paulo: Companhia das Letras, 1989. p. 79-98. A denúncia da existência de um perigoso “partido negro”, no contexto da luta pela independência na Bahia, pode ser explicada pela:",
+      "sourcePage": 15,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ameaça dos negros, escravizados e libertos, de se revoltarem contra os brancos e lutarem ao lado de Portugal, o que colocaria em risco a independência."
+        },
+        {
+          "letter": "B",
+          "text": "existência de uma organização partidária de negros livres e escravizados, que regulava ações conjugadas em toda a colônia pela extinção do trabalho escravo, como a que originou a Revolta dos Malês."
+        },
+        {
+          "letter": "C",
+          "text": "participação de grande número de escravizados e negros livres na guerra de independência do Brasil, que poderia evoluir para uma luta contra o regime de escravidão. Eram cada vez mais frequentes as 16 revoltas dos escravizados, como a dos Malês, em 1835."
+        },
+        {
+          "letter": "D",
+          "text": "Ameaça de união entre as organizações antiescravistas brasileiras e os grupos revolucionários que estabeleceram uma República de negros no Haiti, no final do século XVIII, que influenciou as grandes revoltas, como a dos Malês."
+        },
+        {
+          "letter": "E",
+          "text": "aliança firmada entre os negros libertos e os portugueses contra os proprietários de terras brasileiros sob o comando de Maria Quitéria."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q048",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-HUM-01"
+      ],
+      "questionNumber": 48,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A Bahia é um exemplo de Estado que possui pequeno número de indústrias, com grande concentração operária: em 1910, existem 7 fábricas de tecidos com 5.230 operários, o que dá a média de 744; em 1920, em 9 fábricas, temos 7.220 trabalhadores, com a média de 802. Na fábrica de charutos Costa, trabalham 1.300 operários. Como na Bahia – poucas indústrias e grandes concentrações – são as indústrias Lündgrem, na Paraíba. CARONE, Edgar. A República Velha. São Paulo: Difusão Europeia do Livro, 1970, p.191. O grande número de operários nas fábricas da Bahia, como indicado no texto, expressa",
+      "sourcePage": 16,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a vigência de um conjunto de leis que, desde a abolição da escravidão, regulamentou os direitos trabalhistas e sociais dos operários que foram escravos libertos, estendido às suas famílias."
+        },
+        {
+          "letter": "B",
+          "text": "o fenômeno do crescimento do operariado urbano nos maiores centros brasileiros até 1930, assinalando a ascensão do trabalho assalariado nesses centros, que passaram por modernização, por exemplo, pelos bondes."
+        },
+        {
+          "letter": "C",
+          "text": "a implantação de um parque industrial na Bahia, voltado para a exploração do petróleo e do gás, que originou o polo industrial de Camaçari."
+        },
+        {
+          "letter": "D",
+          "text": "O projeto de desenvolvimento industrial apoiado pelos militares proclamadores da República, que estimulou o desenvolvimento de uma classe operária."
+        },
+        {
+          "letter": "E",
+          "text": "a predominância de operários estrangeiros nas fábricas pela alta qualificação, em prejuízo dos trabalhadores de origem local."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q049",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-FIS-01"
+      ],
+      "questionNumber": 49,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Se, atualmente, a sociedade trava debates sobre o tráfico de drogas, o crime organizado, o alto índice de menores infratores, a violência doméstica e outras formas de violência, até décadas atrás, o país convivia com um certo tipo de “marginal”, misto de justiceiro e vingador: o bandido social. Disponível em: UIVO_ARTIGOBanditismoSocial.pdf>. O conceito de banditismo social, tal como apresentando no texto, aplicado ao Brasil do início do século XX, pode ser exemplificado",
+      "sourcePage": 16,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "pela guerra civil, no Rio Grande do Sul, entre federalistas (“maragatos”) e republicanos (“pica- paus”), chamada de Revolução Federalista, também conhecida como “guerra da degola”."
+        },
+        {
+          "letter": "B",
+          "text": "pelo movimento operário, de orientação anarcossindicalista, que culminou com a organização da greve de 1917, em São Paulo, feita por anarquistas italianos influenciados pela Revolução Russa."
+        },
+        {
+          "letter": "C",
+          "text": "pela revolta organizada pelos moradores do centro do Rio de Janeiro, contra a demolição dos cortiços, operação denominada de Bota-Abaixo, entre elas a Revolta da Vacina."
+        },
+        {
+          "letter": "D",
+          "text": "pelo fenômeno de grupos armados que percorriam o Nordeste, com origens associadas a questões sociais e fundiárias, conhecido como Cangaço, que foi muito forte na primeira República e duramente combatido na Era Vargas."
+        },
+        {
+          "letter": "E",
+          "text": "pela rebelião armada contra castigos físicos, organizada por marinheiros do Rio de Janeiro, nomeada de Revolta da Chibata, liderada por Antônio Conselheiro. 17"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q050",
+      "subjectSlug": "geografia-do-brasil",
+      "skillCodes": [
+        "GEO-HUM-01"
+      ],
+      "questionNumber": 50,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Em um recenseamento realizado em 1872 como parte das políticas do Segundo Reinado, 58% dos residentes no país (que responderam ao recenseamento) declaravam-se pardos ou pretos e 38% se diziam brancos. Apesar da superioridade numérica, existe muito desconhecimento no que diz respeito às condições de vida das populações africanas e afrodescendentes que residiam no Brasil, durante o Período Imperial. A respeito destas condições e a partir de seus conhecimentos, analise as proposições. I. Inexistiam possibilidades de conquista da liberdade por parte dos escravizados e das escravizadas e contra isso lutavam os abolicionistas. II. Os escravos de ganho eram aqueles que realizavam artesanatos, serviços e especialmente comércio de rua e compravam sua alforria ao longo do tempo. III. A “Revolta dos Malês”, ocorrida no século XIX, é um exemplo contundente da diversidade existente entre africanos e afrodescendentes escravizados e escravizadas. Assinale a alternativa correta.",
+      "sourcePage": 17,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Somente a afirmativa I é verdadeira."
+        },
+        {
+          "letter": "B",
+          "text": "Somente a afirmativa II é verdadeira."
+        },
+        {
+          "letter": "C",
+          "text": "Somente a afirmativa III é verdadeira."
+        },
+        {
+          "letter": "D",
+          "text": "Somente as afirmativas I e III são verdadeiras."
+        },
+        {
+          "letter": "E",
+          "text": "Somente as afirmativas II e III são verdadeiras. Emerson Bruno"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q051",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 51,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Nos termos da Constituição Federal, a República Federativa do Brasil tem como um de seus fundamentos:",
+      "sourcePage": 17,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+        },
+        {
+          "letter": "B",
+          "text": "constituir uma sociedade livre, justa e solidária."
+        },
+        {
+          "letter": "C",
+          "text": "o repúdio ao terrorismo e ao racismo."
+        },
+        {
+          "letter": "D",
+          "text": "os valores sociais do trabalho e da livre iniciativa."
+        },
+        {
+          "letter": "E",
+          "text": "a cooperação entre os povos para o progresso da humanidade."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q052",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 52,
+      "questionType": "historico_fcc-ref",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "De acordo com a Constituição Federal, assinale a alternativa incorreta.",
+      "sourcePage": 17,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Em regra, ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente."
+        },
+        {
+          "letter": "B",
+          "text": "São gratuitos para os reconhecidamente pobres, na forma da lei, o registro civil de nascimento e a certidão de óbito."
+        },
+        {
+          "letter": "C",
+          "text": "Com fundamento na soberania, o Brasil não se submete à jurisdição do Tribunal Penal Internacional."
+        },
+        {
+          "letter": "D",
+          "text": "Ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança."
+        },
+        {
+          "letter": "E",
+          "text": "A prisão ilegal será imediatamente relaxada pela autoridade judiciária. 18"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q053",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 53,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "De acordo com as disposições da Constituição Federal, sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder, conceder-se-á:",
+      "sourcePage": 18,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mandado de Injunção"
+        },
+        {
+          "letter": "B",
+          "text": "Mandado de Segurança Coletivo"
+        },
+        {
+          "letter": "C",
+          "text": "“Habeas Data”"
+        },
+        {
+          "letter": "D",
+          "text": "''Habeas Corpus”"
+        },
+        {
+          "letter": "E",
+          "text": "Ação Popular"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q054",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-DIRF-01"
+      ],
+      "questionNumber": 54,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "As normas constitucionais determinam alguns cargos que são privativos de brasileiro nato. Dentre eles, está o cargo de",
+      "sourcePage": 18,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Oficial das Forças Armadas."
+        },
+        {
+          "letter": "B",
+          "text": "Ministro do Tribunal Superior do Trabalho."
+        },
+        {
+          "letter": "C",
+          "text": "Vice-Governador de Estado."
+        },
+        {
+          "letter": "D",
+          "text": "Ministro da Justiça e Segurança Pública."
+        },
+        {
+          "letter": "E",
+          "text": "Procurador-Geral da República."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q055",
+      "subjectSlug": "direito-constitucional",
+      "skillCodes": [
+        "DCON-SEG-01"
+      ],
+      "questionNumber": 55,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Em relação às atribuições dos órgãos de segurança pública, constitucionalmente previstas, é correto afirmar.",
+      "sourcePage": 18,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A polícia federal exerce as funções de polícia marítima, aeroportuária e de fronteiras."
+        },
+        {
+          "letter": "B",
+          "text": "Às polícias militares cabem a polícia ostensiva, investigativa e a preservação da ordem pública."
+        },
+        {
+          "letter": "C",
+          "text": "Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, inclusive as militares."
+        },
+        {
+          "letter": "D",
+          "text": "Os corpos de bombeiros militares, além das atribuições definidas em lei, são forças reservas e auxiliares das Forças Armadas."
+        },
+        {
+          "letter": "E",
+          "text": "As polícias militares e corpos de bombeiros militares,subordinam-se, juntamente com as polícias civis e penais, ao Ministro da Justiça. E DE GÊNERO Lilian Novakoski"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q057",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TRAT-01"
+      ],
+      "questionNumber": 57,
+      "questionType": "historico_fcc-ref",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A Pena de Morte é pena que ainda se aplica em diversos países, mesmo fortemente criticada. Sobre o que prevê a Convenção Americana de Direitos Civis e Políticos sobre pena de morte, julgue a Incorreta:",
+      "sourcePage": 18,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O PIDCP prevê que os países em que a pena de morte não tenha sido abolida, esta poderá ser imposta apenas nos casos de crimes mais graves, em conformidade com legislação vigente na época em que o crime foi cometido e que não esteja em conflito com as disposições do presente Pacto, nem com a Convenção sobre a Prevenção e a Punição do Crime de Genocídio."
+        },
+        {
+          "letter": "B",
+          "text": "A aplicação desta pena está condicionada a uma sentença final/transitada em julgado e proferida por tribunal competente."
+        },
+        {
+          "letter": "C",
+          "text": "Qualquer condenado à morte terá o direito de pedir indulto ou comutação da pena."
+        },
+        {
+          "letter": "D",
+          "text": "Não pode ser imposta aos menores de dezoito anos"
+        },
+        {
+          "letter": "E",
+          "text": "Pode ser restabelecida por estado que tenha abolido em situações excepcionais. 19"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q058",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TEO-01"
+      ],
+      "questionNumber": 58,
+      "questionType": "historico_fcc-ref",
+      "commandType": "judge",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A Declaração de Pequim, adotada pela Quarta Conferência Mundial sobre Mulheres, em 1995, apresentam eixos abrangentes e norteadores para a alteração da situação das mulheres na sociedade. Tendo como referência este documento, julgue I – As nações devem promover a independência econômica das mulheres, incluindo o emprego, e erradicar a persistente e crescente pobreza que recai sobre as mulheres, combatendo as causas estruturais da pobreza através de transformações nas estruturas econômicas, assegurando acesso igualitário a todas as mulheres, incluindo as mulheres da área rural, como agentes vitais do desenvolvimento, dos recursos produtivos, oportunidades e dos serviços públicos II - O reconhecimento explícito e a reafirmação do direito de todas as mulheres de controlar todos os aspectos de sua saúde, em particular sua própria fertilidade, é básico para seu fortalecimento, inclusive a garantia de aborto legal. III - A erradicação da pobreza baseada no crescimento econômico sustentado, no desenvolvimento social, na proteção do meio ambiente e na justiça social requer a participação das mulheres no desenvolvimento econômico e social, a igualdade de oportunidades e a plena e equânime participação de mulheres e homens como agentes beneficiários de um desenvolvimento sustentado, centrado na pessoa. Estão corretas",
+      "sourcePage": 19,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e II"
+        },
+        {
+          "letter": "B",
+          "text": "I e III"
+        },
+        {
+          "letter": "C",
+          "text": "I"
+        },
+        {
+          "letter": "D",
+          "text": "III"
+        },
+        {
+          "letter": "E",
+          "text": "Todas estão corretas"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q059",
+      "subjectSlug": "direitos-humanos",
+      "skillCodes": [
+        "DHUM-TRAT-01"
+      ],
+      "questionNumber": 59,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "O Pacto de São José da Costa Rica estipula que os Estados-Partes podem suspender as obrigações contraídas em virtude do referido Pacto em situações específicas, como por exemplo em situação de guerra ou perigo público, porém, dentre os direitos que não podem ser suspensos nessas hipóteses está:",
+      "sourcePage": 19,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Direito de Circulação"
+        },
+        {
+          "letter": "B",
+          "text": "Direito à Liberdade Pessoal"
+        },
+        {
+          "letter": "C",
+          "text": "Direito à Vida"
+        },
+        {
+          "letter": "D",
+          "text": "Direito à Liberdade de Pensamento e Expressão"
+        },
+        {
+          "letter": "E",
+          "text": "Direito de Reunião."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q061",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 61,
+      "questionType": "historico_fcc-ref",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Determinado município decidiu criar um órgão para aprimorar a vigilância sanitária e o atendimento a pessoas contaminadas pela dengue. Diante da situação hipotética, o Município utilizou a técnica administrativa conhecida por",
+      "sourcePage": 20,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "centralização."
+        },
+        {
+          "letter": "B",
+          "text": "desconcentração política."
+        },
+        {
+          "letter": "C",
+          "text": "descentralização."
+        },
+        {
+          "letter": "D",
+          "text": "concentração."
+        },
+        {
+          "letter": "E",
+          "text": "desconcentração administrativa."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q062",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 62,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Assinale a alternativa que corresponde ao princípio que preza pela probidade dentro da Administração como uma das diretrizes a ser seguida.",
+      "sourcePage": 20,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Discricionariedade."
+        },
+        {
+          "letter": "B",
+          "text": "Eficiência."
+        },
+        {
+          "letter": "C",
+          "text": "Legalidade."
+        },
+        {
+          "letter": "D",
+          "text": "Moralidade."
+        },
+        {
+          "letter": "E",
+          "text": "Supremacia."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q063",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-ATO-01"
+      ],
+      "questionNumber": 63,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "A súmula 473 do Supremo Tribunal Federal, ao tratar da autotutela administrativa, dispõe que: \"A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque dêles não se originam direitos; ou revogá- los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial”. Essa atribuição é relacionada com qual poder administrativo?",
+      "sourcePage": 20,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "regulamentar."
+        },
+        {
+          "letter": "B",
+          "text": "de polícia."
+        },
+        {
+          "letter": "C",
+          "text": "hierárquico."
+        },
+        {
+          "letter": "D",
+          "text": "disciplinar."
+        },
+        {
+          "letter": "E",
+          "text": "vinculado."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q064",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 64,
+      "questionType": "historico_fcc-ref",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Tício estacionou o seu veículo em local onde era proibido parar e estacionar. Duas horas depois, ao retornar ao local, foi informado que agentes de trânsito haviam guinchado o seu veículo para um depósito público, ante ao fato de seu carro estar impedindo a circulação de outros veículos. Diante do fato hipotético, assinale a alternativa que contém o atributo que autoriza os agentes públicos a executar diretamente suas decisões e o poder administrativo correspondente.",
+      "sourcePage": 20,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "discricionariedade; poder de polícia."
+        },
+        {
+          "letter": "B",
+          "text": "coercibilidade; poder vinculado."
+        },
+        {
+          "letter": "C",
+          "text": "tipicidade; poder disciplinar."
+        },
+        {
+          "letter": "D",
+          "text": "autoexecutoriedade; poder de polícia."
+        },
+        {
+          "letter": "E",
+          "text": "imperatividade; poder de polícia."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q065",
+      "subjectSlug": "direito-administrativo",
+      "skillCodes": [
+        "DADM-POD-01"
+      ],
+      "questionNumber": 65,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Nos termos da Lei Nº 7.990 de 27 de Dezembro de 2001, que dispõe sobre o Estatuto dos Policiais Miliares do Estado da Bahia, assinale os seguintes itens. I - ter o mínimo de dezoito e o máximo de trinta anos de idade; II - estar em dia com o Serviço Militar Obrigatório; III - ser eleitor e achar-se em gozo dos seus direitos políticos; IV - possuir Carteira Nacional de Habilitação válida, categoria B. Dentre outros, são requisitos e condições para o ingresso na Polícia Militar apenas os indicados em:",
+      "sourcePage": 20,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "todos os itens."
+        },
+        {
+          "letter": "B",
+          "text": "apenas os itens I, II e III."
+        },
+        {
+          "letter": "C",
+          "text": "apenas os itens II e IV."
+        },
+        {
+          "letter": "D",
+          "text": "apenas os itens II e III."
+        },
+        {
+          "letter": "E",
+          "text": "apenas os itens I, III e IV. 21 Antônio Pequeno"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q066",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 66,
+      "questionType": "historico_fcc-ref",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Sobre os crimes contra a autoridade ou a disciplina militar, assinale a afirmativa incorreta.",
+      "sourcePage": 21,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O crime de motim não pode ser cometido por civil."
+        },
+        {
+          "letter": "B",
+          "text": "A diferença entre motim e revolta é que, no crime de revolta, os agentes estão armados."
+        },
+        {
+          "letter": "C",
+          "text": "É crime militar usar, indevidamente, uniforme, distintivo ou insígnia a que o militar não tenha direito."
+        },
+        {
+          "letter": "D",
+          "text": "Recusar-se a obedecer a uma ordem do superior sobre assunto ou matéria de serviço, ou a dever imposto em lei, regulamento ou instrução, é crime previsto no CPM."
+        },
+        {
+          "letter": "E",
+          "text": "Desrespeitar superior diante de outro militar é conduta considerada transgressão disciplinar, punida administrativamente, o que exclui a incidência da esfera penal."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q067",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 67,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Com relação aos crimes contra a Autoridade ou Disciplina Militar, é correto afirmar:",
+      "sourcePage": 21,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o simples concerto de militares para a prática do crime de motim não é punível, nos termos da lei penal militar, se estes não iniciarem, ao menos, os atos executórios do crime de motim."
+        },
+        {
+          "letter": "B",
+          "text": "militares que apenas se utilizam de viatura militar para ação militar, em detrimento da ordem ou disciplina militar, mas sem ocupar quartel, cometem o crime de motim."
+        },
+        {
+          "letter": "C",
+          "text": "o militar que, estando presente no momento da prática do crime de motim, não usar de todos os meios ao seu alcance para impedi-lo, será responsabilizado como partícipe deste."
+        },
+        {
+          "letter": "D",
+          "text": "O militar que, antes da execução do crime de motim e quando era ainda possível evitar-lhe as consequências, denuncia o ajuste de que participou terá a pena diminuída pela metade com relação ao referido crime militar."
+        },
+        {
+          "letter": "E",
+          "text": "a reunião de dois ou mais militares com armamento ou material bélico, de propriedade militar, para a prática de violência contra coisa particular, só caracterizará o crime de organização de grupo para a prática de violência se a coisa se encontrar em lugar sujeito à administração militar."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q068",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 68,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "É correto afirmar que",
+      "sourcePage": 21,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ausentar-se o militar, sem licença, da unidade em que serve, ou do lugar em que deve permanecer, por mais de oito dias, configurará o crime de deserção."
+        },
+        {
+          "letter": "B",
+          "text": "Deixar o militar de apresentar-se no momento da partida do navio ou aeronave, de que é tripulante, ou do deslocamento da unidade ou força em que serve será considerada uma infração administrativa e não crime."
+        },
+        {
+          "letter": "C",
+          "text": "o simples concerto para deserção não é crime militar."
+        },
+        {
+          "letter": "D",
+          "text": "Deixar o oficial de proceder contra desertor, sabendo, ou devendo saber encontrar-se entre os seus comandados será responsabilizado pelo crime de condescendência criminosa."
+        },
+        {
+          "letter": "E",
+          "text": "Evadir-se o militar do poder da escolta, ou de recinto de detenção ou de prisão, ou fugir em seguida à prática de crime para evitar prisão, permanecendo ausente por mais de cinco dias:"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q069",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 69,
+      "questionType": "historico_fcc-ref",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Com relação ao crime de violência contra superior, é incorreto afirmar:",
+      "sourcePage": 21,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "De acordo com a doutrina penal comum é um crime propriamente militar."
+        },
+        {
+          "letter": "B",
+          "text": "Se o sujeito passivo é comandante da unidade a que pertence o agente ou oficial general, configura a forma qualificada"
+        },
+        {
+          "letter": "C",
+          "text": "Se da violência resulta morte, configura a forma qualificada"
+        },
+        {
+          "letter": "D",
+          "text": "A pena é aumentada da metade se o crime ocorre em serviço."
+        },
+        {
+          "letter": "E",
+          "text": "Se a violência é praticada com arma, a pena é aumentada de um terço. 22"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q070",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 70,
+      "questionType": "historico_fcc-ref",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Com relação ao crime de desrespeito ao superior, é incorreto afirmar:",
+      "sourcePage": 22,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "De acordo com a doutrina penal comum é um crime propriamente militar."
+        },
+        {
+          "letter": "B",
+          "text": "É um crime doloso"
+        },
+        {
+          "letter": "C",
+          "text": "Pode ser praticado na forma culposa"
+        },
+        {
+          "letter": "D",
+          "text": "tem que ser praticado diante de outro militar"
+        },
+        {
+          "letter": "E",
+          "text": "Não pode ser praticado a título de culpa."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q071",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-ESP-01"
+      ],
+      "questionNumber": 71,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Com relação ao crime de dormir em serviço é correto afirmar:",
+      "sourcePage": 22,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É um crime doloso"
+        },
+        {
+          "letter": "B",
+          "text": "Pode ser praticado por um servidor civil"
+        },
+        {
+          "letter": "C",
+          "text": "Pode ser praticado na forma culposa"
+        },
+        {
+          "letter": "D",
+          "text": "É punido com pena de reclusão"
+        },
+        {
+          "letter": "E",
+          "text": "É punido com a pena de detenção de 1 ano a 3 anos."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q072",
+      "subjectSlug": "direito-penal-militar",
+      "skillCodes": [
+        "DPM-CRMIL-01"
+      ],
+      "questionNumber": 72,
+      "questionType": "historico_fcc-ref",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Com relação ao crime de embriaguez em serviço é incorreto afirmar:",
+      "sourcePage": 22,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É um crime doloso"
+        },
+        {
+          "letter": "B",
+          "text": "Pode ser praticado por um servidor civil"
+        },
+        {
+          "letter": "C",
+          "text": "É punido com a pena de detenção"
+        },
+        {
+          "letter": "D",
+          "text": "Cabe na forma culposa"
+        },
+        {
+          "letter": "E",
+          "text": "Só pode ser praticado por militar. Priscila Silveira"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q073",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 73,
+      "questionType": "historico_fcc-ref",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Assinale a opção INCORRETA no que diz respeito ao instituto da tentativa:",
+      "sourcePage": 22,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime."
+        },
+        {
+          "letter": "B",
+          "text": "o agente que, embora tenha iniciado a execução do crime, voluntariamente impeça o resultado danoso responderá somente pelos atos por ele já praticados."
+        },
+        {
+          "letter": "C",
+          "text": "nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de 1/3 a 1/2."
+        },
+        {
+          "letter": "D",
+          "text": "o arrependimento eficaz é hipótese de tentativa abandona, e se o sujeito impede que o resultado se produza, só responde pelos atos já praticados."
+        },
+        {
+          "letter": "E",
+          "text": "A tentativa, salvo disposição legal em contrário, é punida com a pena correspondente à prevista para o crime consumado, diminuída de um dois terços."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q074",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 74,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Sobre a imputabilidade é correto afirmar:",
+      "sourcePage": 22,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A a emoção ou a paixão excluem a imputabilidade penal."
+        },
+        {
+          "letter": "B",
+          "text": "Se o agente, por embriaguez proveniente de caso fortuito ou força maior, não possuía, ao tempo da ação ou da omissão, a plena capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento, a pena pode ser reduzida de um terço à metade."
+        },
+        {
+          "letter": "C",
+          "text": "C-O agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento, pode ter a sua pena reduzida de um a dois terços."
+        },
+        {
+          "letter": "D",
+          "text": "Os menores de dezoito anos são penalmente imputáveis."
+        },
+        {
+          "letter": "E",
+          "text": "E-A embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos, não exclui a imputabilidade penal. 23"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q075",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 75,
+      "questionType": "historico_fcc-ref",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Considerando a situação hipotética acima descrita, assinale a opção correta no referente aos crimes contra o patrimônio.",
+      "sourcePage": 23,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o emprego de arma de fogo para a prática do crime de roubo não implica a majoração da pena cominada."
+        },
+        {
+          "letter": "B",
+          "text": "no roubo, caso o agente seja primário e tenha sido de pequeno valor a coisa subtraída, o juiz poderá substituir a pena de reclusão pela de detenção, diminuí-la de um a dois terços ou aplicar somente a pena de multa."
+        },
+        {
+          "letter": "C",
+          "text": "No estelionato, a reparação espontânea do dano antes do recebimento da denúncia antes do julgamento de primeiro grau extingue a punibilidade. ."
+        },
+        {
+          "letter": "D",
+          "text": "Se o agente praticar o crime sem violência ou grave ameaça contra ascendente, estará isento de pena ocorrendo, assim ocorrendo causa de escusa absolutória legalmente prevista."
+        },
+        {
+          "letter": "E",
+          "text": "O crime de latrocínio se consuma com a inversão da posse, não sendo necessário a ocorrência da morte."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q076",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 76,
+      "questionType": "historico_fcc-ref",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Maria, após uma briga com seu namorado, tentou suicidar-se por meio de medicamentos, no entanto, se arrependeu em seguida e chamou a ambulância. Ana, que tinha conhecimento da intenção de Maria de se suicidar, impediu dolosamente que o socorro chegasse e, em decorrência desta conduta, Maria veio a falecer. Na situação hipotética, Ana responderia por:",
+      "sourcePage": 23,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "instigação ao suicídio."
+        },
+        {
+          "letter": "B",
+          "text": "homicídio culposo."
+        },
+        {
+          "letter": "C",
+          "text": "induzimento ao suicídio."
+        },
+        {
+          "letter": "D",
+          "text": "homicídio doloso."
+        },
+        {
+          "letter": "E",
+          "text": "auxílio ao suicídio."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q077",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 77,
+      "questionType": "historico_fcc-ref",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Durante uma visita a um zoológico, Junior se desequilibrou e caiu no interior da jaula de uma onça, em clara situação de perigo atual. Diante disso, Tobias, que possui porte de arma de fogo, estava no local juntamente com sua família e ao verificar a situação, realiza um disparo de fogo letal contra o animal. Considerando a situação hipotética, a conduta de Tobias:",
+      "sourcePage": 23,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "configura exercício regular de um direito."
+        },
+        {
+          "letter": "B",
+          "text": "configura legítima defesa de um terceiro."
+        },
+        {
+          "letter": "C",
+          "text": "configura estado de necessidade de terceiro."
+        },
+        {
+          "letter": "D",
+          "text": "configura crime ambiental."
+        },
+        {
+          "letter": "E",
+          "text": "configura estrito cumprimento do dever legal."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q078",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 78,
+      "questionType": "historico_fcc-ref",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Tício, ao passar por uma joalheria, percebe que o vendedor da loja havia ido no banheiro e não tinha ninguém no interior do recinto. Diante disso, Tício entra na loja e subtrai uma pulseira e um anel de ouro. Entretanto, quando Tício estava saindo da loja, o vendedor retorna e percebe a conduta, tentando reaver os objetos subtraídos. Nesse momento, Tício saca uma pistola e ameaça o vendedor para que este não o impeça de sair com os bens subtraídos. Levando-se em conta o caso hipotético, a conduta de Tício configura o crime de:",
+      "sourcePage": 23,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "furto tentado."
+        },
+        {
+          "letter": "B",
+          "text": "roubo impróprio."
+        },
+        {
+          "letter": "C",
+          "text": "furto majorado."
+        },
+        {
+          "letter": "D",
+          "text": "roubo próprio."
+        },
+        {
+          "letter": "E",
+          "text": "roubo com violência imprópria. 24"
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q079",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-ESP-01"
+      ],
+      "questionNumber": 79,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "Assinale a alternativa que contém apenas hipóteses de lesão corporal de natureza grave.",
+      "sourcePage": 24,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aborto, perigo de vida e aceleração de parto."
+        },
+        {
+          "letter": "B",
+          "text": "Incapacidade para as ocupações habituais, por mais de trinta dias, perigo de vida e deformidade permanente."
+        },
+        {
+          "letter": "C",
+          "text": "Incapacidade permanente para o trabalho, enfermidade incurável e perda ou inutilização do membro, sentido ou função."
+        },
+        {
+          "letter": "D",
+          "text": "Incapacidade permanente para o trabalho, perigo de vida e aceleração de parto."
+        },
+        {
+          "letter": "E",
+          "text": "Incapacidade para as ocupações habituais, por mais de trinta dias, debilidade permanente de membro, sentido ou função e aceleração de parto."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    },
+    {
+      "externalCode": "SIM-2023-POS-Q080",
+      "subjectSlug": "direito-penal",
+      "skillCodes": [
+        "DPEN-CRIM-01"
+      ],
+      "questionNumber": 80,
+      "questionType": "historico_fcc-ref",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 150,
+      "validationLevel": "C",
+      "status": "draft",
+      "stem": "No que se refere aos crimes contra o patrimônio, assinale a opção correta:",
+      "sourcePage": 24,
+      "objectiveExplanation": "Questão extraída de PDF sem gabarito definitivo embutido — aguardando conferência.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o concurso de duas ou mais pessoas é causa de aumento de pena do furto e circunstância qualificadora do roubo;"
+        },
+        {
+          "letter": "B",
+          "text": "A receptação é punível, ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa."
+        },
+        {
+          "letter": "C",
+          "text": "O roubo impróprio poderá ser cometido mediante violência, grave ameaça ou qualquer outro meio que reduza a vítima à impossibilidade de resistência."
+        },
+        {
+          "letter": "D",
+          "text": "O crime de estelionato é praticado quando alguém subtrai, para si ou para outrem, coisa alheia móvel consistente em vantagem ilícita, em prejuízo alheio, com abuso de confiança, ou mediante fraude;"
+        },
+        {
+          "letter": "E",
+          "text": "É considerado qualificado o crime de furto (CP, art. 155, § 4° ) praticado por funcionário público (ou equiparado) no exercício da função."
+        }
+      ],
+      "answerKey": {
+        "status": "preliminary",
+        "correctLetter": "A",
+        "officialReason": "Gabarito oficial pendente de inserção e validação humana."
+      }
+    }
+  ]
+}

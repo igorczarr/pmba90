@@ -1,0 +1,1513 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Atualidades)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-001",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 1,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No debate internacional sobre transição energética e descarbonização industrial, o chamado hidrogênio verde (H₂V) é apontado como vetor estratégico, especialmente para o Nordeste brasileiro, incluindo a Bahia. A classificação do hidrogênio como 'verde' refere-se corretamente ao combustível obtido por meio de:",
+      "objectiveExplanation": "O hidrogênio verde é produzido pela eletrólise da água utilizando exclusivamente eletricidade proveniente de fontes renováveis, como solar e eólica, sem emissão direta de gases de efeito estufa no processo produtivo.",
+      "deepExplanation": "A convenção de cores do hidrogênio distingue sua rota tecnológica e pegada de carbono. O hidrogênio cinza provém da reforma a vapor do gás natural sem captura de carbono; o azul utiliza o mesmo processo fóssil, porém associado a tecnologias de captura, utilização e armazenamento de carbono (CCUS); o rosa (ou púrpura) emprega energia nuclear na eletrólise; e o verde é gerado pela quebra da molécula de água (H₂O) via eletrólise alimentada por fontes renováveis (solar, eólica, hidráulica). O Nordeste brasileiro destaca-se por concentrar alto fator de capacidade eólica e elevada irradiação solar, favorecendo custos competitivos.",
+      "conceptualFoundation": "Transição energética global e rota tecnológica de produção de hidrogênio de baixa emissão de carbono (Programa Nacional do Hidrogênio — Lei nº 14.948/2024).",
+      "resolutionStrategy": "Identifique a palavra-chave 'verde' associada simultaneamente ao processo (eletrólise da água) e à origem renovável da energia elétrica (solar/eólica). Descarte alternativas que citem gás natural, carvão mineral ou energia nuclear.",
+      "trapAnalysis": "A banca costuma trocar 'eletrólise com energia renovável' por 'reforma do gás natural com captura de carbono' (definição de hidrogênio azul) ou 'energia nuclear' (hidrogênio rosa), além de sugerir erroneamente que o combustível já ocorre livremente na natureza em estado gasoso abundante.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "eletrólise da água alimentada por eletricidade gerada a partir de fontes renováveis, como energia solar e eólica.",
+          "distractorAnalysis": "Correta. Define com exatidão técnica o hidrogênio verde: separação de hidrogênio e oxigênio da água (eletrólise) movida por fontes limpas e renováveis, resultando em emissões nulas ou quase nulas."
+        },
+        {
+          "letter": "B",
+          "text": "reforma a vapor do gás natural associada a sistemas industriais de captura e armazenamento geológico de carbono.",
+          "distractorAnalysis": "Incorreta. Essa é a definição de hidrogênio azul, que ainda parte de combustível fóssil (gás natural), embora mitigue parte do CO₂ emitido mediante captura."
+        },
+        {
+          "letter": "C",
+          "text": "gaseificação do carvão mineral em usinas termelétricas equipadas com filtros de particulados sólidos.",
+          "distractorAnalysis": "Incorreta. A gaseificação do carvão mineral produz hidrogênio marrom ou preto, a rota mais emissora de gases de efeito estufa."
+        },
+        {
+          "letter": "D",
+          "text": "extração direta de jazidas subterrâneas profundas onde o hidrogênio molecular puro é estocado com metano.",
+          "distractorAnalysis": "Incorreta. O hidrogênio geológico encontrado livre na crosta é classificado como hidrogênio branco (ou natural), não verde, e ainda está em fase inicial de prospecção."
+        },
+        {
+          "letter": "E",
+          "text": "eletrólise da água utilizando exclusivamente a eletricidade produzida em reatores de fissão nuclear.",
+          "distractorAnalysis": "Incorreta. A eletrólise movida por energia nuclear classifica o hidrogênio como rosa (ou púrpura), e não verde."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O hidrogênio verde caracteriza-se pela obtenção via eletrólise da água com uso de energia elétrica oriunda de fontes renováveis."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-002",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 2,
+      "questionType": "interpretacao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinado em 2015 durante a COP21 e em vigor internacionalmente desde 2016, o Acordo de Paris substituiu a lógica rígida do Protocolo de Kyoto por uma arquitetura flexível baseada na cooperação universal. Sobre os mecanismos e metas centrais desse tratado, assinale a alternativa correta:",
+      "objectiveExplanation": "O Acordo de Paris adota as Contribuições Nacionalmente Determinadas (NDCs), metas voluntárias apresentadas e revisadas periodicamente por cada país, sob o objetivo de manter o aquecimento global bem abaixo de 2 °C, envidando esforços para limitá-lo a 1,5 °C.",
+      "deepExplanation": "Diferentemente do Protocolo de Kyoto (1997), que impunha metas vinculantes apenas a um grupo específico de países industrializados (Anexo I), o Acordo de Paris adotou o modelo 'bottom-up' (de baixo para cima). Todos os signatários — desenvolvidos e em desenvolvimento — submetem suas NDCs (Nationally Determined Contributions), guiados pelo princípio das responsabilidades comuns, porém diferenciadas e respectivas capacidades. A revisão ocorre em ciclos de cinco anos com o princípio da progressão (cada nova NDC deve ser mais ambiciosa que a anterior) e é monitorada pelo Balanço Global (Global Stocktake).",
+      "conceptualFoundation": "Acordo de Paris (Decreto nº 9.073/2017), art. 2º (meta de temperatura) e art. 4º (NDCs e progressão).",
+      "resolutionStrategy": "Busque a alternativa que articule corretamente três elementos: meta térmica (abaixo de 2 °C / esforços para 1,5 °C), instrumento de compromisso (NDCs) e universalidade da participação.",
+      "trapAnalysis": "Erro clássico de bancas é misturar Kyoto com Paris, afirmando que o Acordo de Paris impõe cotas obrigatórias iguais apenas aos países desenvolvidos ou que prevê sanções comerciais automáticas e expulsão militar em caso de descumprimento.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Estabelece metas obrigatórias e idênticas de corte de emissões exclusivamente para os países em desenvolvimento, isentando economias industrializadas.",
+          "distractorAnalysis": "Incorreta. Inverte a lógica histórica da ONU e contraria o princípio das responsabilidades comuns, porém diferenciadas; todos os países participam com compromissos diferenciados."
+        },
+        {
+          "letter": "B",
+          "text": "Orienta os países a apresentarem Contribuições Nacionalmente Determinadas (NDCs) progressivas, visando manter o aquecimento global bem abaixo de 2 °C, com esforços para limitá-lo a 1,5 °C.",
+          "distractorAnalysis": "Correta. Sintetiza com precisão o núcleo normativo do Acordo de Paris: NDCs revisáveis e progressivas, meta climática de 2 °C / 1,5 °C em relação aos níveis pré-industriais."
+        },
+        {
+          "letter": "C",
+          "text": "Impõe embargo econômico automático e perda do direito de voto na ONU ao Estado signatário que ultrapassar sua cota anual de emissões.",
+          "distractorAnalysis": "Incorreta. O Acordo de Paris não prevê sanções punitivas comerciais automáticas; sua governança apoia-se em transparência, revisão periódica e pressão diplomática."
+        },
+        {
+          "letter": "D",
+          "text": "Determina a proibição imediata da geração de energia termelétrica a gás natural e petróleo em todos os países signatários a partir de 2030.",
+          "distractorAnalysis": "Incorreta. O tratado não impõe proibição imediata e uniforme de combustíveis fósseis em 2030, mas metas de redução progressiva e neutralidade de carbono ao longo da segunda metade do século."
+        },
+        {
+          "letter": "E",
+          "text": "Restringe o financiamento climático a empréstimos privados com juros de mercado, vedando doações ou fundos públicos multilaterais.",
+          "distractorAnalysis": "Incorreta. O Acordo de Paris reforça explicitamente que os países desenvolvidos devem prover recursos financeiros para apoiar mitigação e adaptação em países em desenvolvimento."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "As NDCs progressivas e a meta de contenção do aquecimento bem abaixo de 2 °C (com esforços para 1,5 °C) constituem os pilares do Acordo de Paris."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-003",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 3,
+      "questionType": "geopolitica_contemporanea",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A expansão do BRICS, efetivada a partir de janeiro de 2024 após a Cúpula de Joanesburgo, alterou o peso demográfico e energético do grupo no cenário internacional. Em relação à natureza do agrupamento e aos seus desdobramentos estratégicos, é correto afirmar que o BRICS:",
+      "objectiveExplanation": "O BRICS é um foro de cooperação político-diplomática e econômica do Sul Global — não uma aliança militar — que se ampliou em 2024 com a entrada efetiva de países como Egito, Etiópia, Irã e Emirados Árabes Unidos, buscando maior representatividade multipolar e incentivo ao uso de moedas locais no comércio.",
+      "deepExplanation": "Originalmente formado por Brasil, Rússia, Índia, China e África do Sul (esta última incorporada em 2011), o BRICS expandiu-se a partir de 2024 com a adesão confirmada de Egito, Etiópia, Irã e Emirados Árabes Unidos (a Argentina declinou do convite no final de 2023). O bloco criou instituições como o Novo Banco de Desenvolvimento (NBD) para financiar infraestrutura e sustentabilidade em economias emergentes e defende a reforma de órgãos multilaterais (ONU, FMI, Banco Mundial) e a ampliação de pagamentos em moedas locais, sem adotar moeda única de circulação obrigatória nem cláusula de defesa militar coletiva.",
+      "conceptualFoundation": "Geopolítica do Sul Global, multipolaridade e arquitetura financeira internacional (BRICS e Novo Banco de Desenvolvimento).",
+      "resolutionStrategy": "Diferencie claramente foro de cooperação econômica/política de bloco militar (como a OTAN) ou união monetária supranacional (como a Zona do Euro).",
+      "trapAnalysis": "Distratores recorrentes atribuem ao BRICS características que pertencem a outras organizações: defesa militar mútua (OTAN), tarifa externa comum (Mercosul) ou substituição imediata do dólar por moeda física única.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "constitui uma aliança militar de defesa coletiva equivalente à OTAN, obrigando o Brasil a intervir em conflitos armados envolvendo qualquer membro.",
+          "distractorAnalysis": "Incorreta. O BRICS não possui pacto de defesa militar mútua nem estrutura de comando armado integrado."
+        },
+        {
+          "letter": "B",
+          "text": "adotou, em 2024, uma moeda única física obrigatória e extinguiu as moedas nacionais dos países integrantes para comércio interno.",
+          "distractorAnalysis": "Incorreta. O bloco debate alternativas para transações em moedas locais e redução de custos cambiais, mas não criou moeda única substitutiva das divisas nacionais."
+        },
+        {
+          "letter": "C",
+          "text": "ampliou sua composição com nações como Egito, Etiópia, Irã e Emirados Árabes Unidos, reforçando a pauta de multipolaridade e reforma das instituições de governança global.",
+          "distractorAnalysis": "Correta. Descreve fielmente a expansão confirmada em 2024 e o posicionamento estratégico do agrupamento no cenário geopolítico."
+        },
+        {
+          "letter": "D",
+          "text": "funciona como uma união aduaneira com tarifa externa comum e livre circulação irrestrita de trabalhadores entre todos os membros.",
+          "distractorAnalysis": "Incorreta. União aduaneira e livre circulação de pessoas são estágios de integração regional (ex.: Mercosul/União Europeia), inexistentes no BRICS."
+        },
+        {
+          "letter": "E",
+          "text": "restringe sua atuação exclusivamente a economias latino-americanas e europeias com foco no comércio de produtos de alta tecnologia.",
+          "distractorAnalysis": "Incorreta. Os membros estão distribuídos majoritariamente por Ásia, África, América do Sul e Oriente Médio, abrangendo forte presença em commodities, energia e manufaturas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O BRICS incorporou novos membros em 2024 (como Egito, Etiópia, Irã e Emirados Árabes Unidos) mantendo caráter de cooperação multipolar voltada à reforma da governança global."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-004",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 4,
+      "questionType": "politica_internacional",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante a presidência rotativa brasileira do G20, culminando na Cúpula de Líderes no Rio de Janeiro em novembro de 2024, o Brasil estruturou a agenda em torno de três grandes eixos prioritários. Um dos principais resultados institucionais lançados nessa cúpula foi:",
+      "objectiveExplanation": "A Cúpula do G20 no Rio de Janeiro lançou a Aliança Global contra a Fome e a Pobreza, mecanismo destinado a mobilizar recursos financeiros e compartilhar políticas públicas comprovadas para acelerar a erradicação da pobreza extrema.",
+      "deepExplanation": "Sob o lema 'Construindo um mundo justo e um planeta sustentável', a presidência brasileira do G20 priorizou: (1) inclusão social e combate à fome e à pobreza; (2) transições energéticas e desenvolvimento sustentável; e (3) reforma das instituições de governança global. Além do lançamento da Aliança Global contra a Fome e a Pobreza — aberta à adesão de países, organismos multilaterais e instituições filantrópicas —, a declaração final incluiu também referência à cooperação internacional para tributação efetiva de indivíduos de altíssima renda (bilionários), porém sem caráter de imposto global obrigatório imediato.",
+      "conceptualFoundation": "Agenda multilateral do G20 (Cúpula do Rio de Janeiro, 2024) e Objetivos de Desenvolvimento Sustentável (ODS 1 e 2 da ONU).",
+      "resolutionStrategy": "Associe a presidência brasileira do G20 em 2024 ao seu carro-chefe diplomático concreto: a Aliança Global contra a Fome e a Pobreza, diferenciando fórum de cooperação de órgão legiferante vinculante.",
+      "trapAnalysis": "A banca costuma exagerar decisões do G20 como se o grupo tivesse poder de aprovar leis tributárias globais obrigatórias, anular dívidas soberanas unilateralmente ou expulsar membros permanentes do Conselho de Segurança da ONU.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a criação de um tribunal internacional permanente com poder para julgar e prender governantes que descumprirem metas fiscais internas.",
+          "distractorAnalysis": "Incorreta. O G20 é um fórum de coordenação econômico-financeira e diplomática, sem competência jurisdicional penal."
+        },
+        {
+          "letter": "B",
+          "text": "a instituição obrigatória de um imposto global único sobre fortunas, cobrado diretamente pela Organização Mundial do Comércio.",
+          "distractorAnalysis": "Incorreta. Houve declaração de cooperação para tributação progressiva de super-ricos, não a criação de um tributo único compulsório cobrado pela OMC."
+        },
+        {
+          "letter": "C",
+          "text": "a exclusão definitiva da União Africana das reuniões do grupo, restringindo os debates apenas aos países da OCDE.",
+          "distractorAnalysis": "Incorreta. Ocorre exatamente o oposto: a União Africana tornou-se membro permanente do G20 (admitida em 2023) e participou ativamente no Rio de Janeiro."
+        },
+        {
+          "letter": "D",
+          "text": "o lançamento da Aliança Global contra a Fome e a Pobreza, articulando governos e instituições financeiras em torno de políticas públicas e financiamento.",
+          "distractorAnalysis": "Correta. Foi o principal entregável institucional da presidência brasileira do G20 em 2024."
+        },
+        {
+          "letter": "E",
+          "text": "a assinatura de um tratado vinculante que substitui o Acordo de Paris e transfere o controle da Amazônia para gestão multilateral.",
+          "distractorAnalysis": "Incorreta. O G20 reafirmou o Acordo de Paris e respeita a soberania nacional sobre florestas e recursos naturais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A Aliança Global contra a Fome e a Pobreza foi o principal lançamento estruturante da Cúpula do G20 no Rio de Janeiro em 2024."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-005",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 5,
+      "questionType": "tecnologia_sociedade",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A popularização de sistemas de inteligência artificial (IA) generativa trouxe avanços em produtividade, mas também ampliou a disseminação de conteúdos sintéticos ultrarrealistas conhecidos como deepfakes. No âmbito da integridade informacional, dos direitos fundamentais e da atuação estatal, assinale a alternativa correta:",
+      "objectiveExplanation": "Os deepfakes representam risco significativo à honra, à privacidade, à confiabilidade de provas digitais e à integridade dos processos democráticos, exigindo medidas de identificação de origem, transparência algorítmica, responsabilização jurídica e educação midiática.",
+      "deepExplanation": "Deepfakes combinam redes neurais profundas (deep learning) para falsificar voz, imagem ou vídeo com alto grau de realismo. Além do impacto em eleições (propaganda enganosa e desinformação coordenada), são empregados em golpes financeiros (clonagem de voz de familiares), fraudes biométricas e crimes contra a dignidade sexual e a honra. Do ponto de vista jurídico e regulatório (inclusive na Justiça Eleitoral brasileira e em debates internacionais como o AI Act europeu), não se busca proibir indiscriminadamente a IA, mas exigir rotulagem clara de conteúdos sintéticos, responsabilização por uso ilícito e salvaguardas de verificação de autenticidade.",
+      "conceptualFoundation": "Ética e regulação da inteligência artificial, proteção de direitos da personalidade e integridade eleitoral (ex.: restrições ao uso de conteúdo sintético manipulado em propaganda eleitoral — Resolução TSE nº 23.732/2024).",
+      "resolutionStrategy": "Identifique a alternativa equilibrada e tecnicamente precisa: reconhecimento dos riscos reais (fraudes, desinformação, manipulação de provas) combinado a respostas proporcionais (transparência, rotulagem, responsabilização e letramento).",
+      "trapAnalysis": "Bancas rejeitam soluções extremas (proibição total de qualquer IA ou negação do risco) e afirmações tecnicamente falsas (como dizer que deepfakes só funcionam em áudio ou são imunes a qualquer perícia forense).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Por serem produzidos por algoritmos abertos, os conteúdos deepfake não geram responsabilização civil ou criminal para quem os cria e divulga com intuito fraudulento.",
+          "distractorAnalysis": "Incorreta. O uso de ferramentas tecnológicas não afasta a responsabilidade civil, eleitoral ou penal por fraudes, estelionato, calúnia ou violação de imagem."
+        },
+        {
+          "letter": "B",
+          "text": "A tecnologia de deepfake restringe-se exclusivamente à geração de textos escritos, sendo tecnicamente incapaz de simular rostos humanos ou vozes em tempo real.",
+          "distractorAnalysis": "Incorreta. Deepfakes são notórios justamente pela capacidade de sintetizar imagem, vídeo e voz ultrarrealistas, inclusive em tempo real."
+        },
+        {
+          "letter": "C",
+          "text": "O consenso regulatório adotado nas democracias ocidentais determina a proibição absoluta do desenvolvimento e uso comercial de toda inteligência artificial generativa.",
+          "distractorAnalysis": "Incorreta. A abordagem predominante é baseada em risco (risk-based approach), regulando usos perigosos e exigindo transparência sem banir toda a inovação tecnológica."
+        },
+        {
+          "letter": "D",
+          "text": "A presença de marcas d'água digitais torna matematicamente impossível qualquer manipulação enganosa, eliminando a necessidade de checagem de fatos e perícia digital.",
+          "distractorAnalysis": "Incorreta. Marcas d'água e metadados de proveniência ajudam na rastreabilidade, mas podem ser removidos ou burlados, não dispensando perícia nem letramento midiático."
+        },
+        {
+          "letter": "E",
+          "text": "O uso malicioso de deepfakes ameaça a honra individual, favorece golpes financeiros e desafia a confiabilidade de processos eleitorais e evidências digitais, exigindo rotulagem, perícia técnica e responsabilização legal.",
+          "distractorAnalysis": "Correta. Abrange de forma precisa os impactos sociais, jurídicos e de segurança pública decorrentes dos conteúdos sintéticos manipulados."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Deepfakes impactam direitos individuais, segurança contra fraudes e integridade informacional, demandando transparência, rotulagem, perícia e responsabilização."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-006",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 6,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em um mundo hiperconectado, a Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018) consolidou diretrizes para o tratamento de informações de cidadãos por órgãos públicos e empresas privadas. No que concerne ao escopo da LGPD e sua relação com atividades de segurança pública, assinale a alternativa correta:",
+      "objectiveExplanation": "Conforme o art. 4º, III, da LGPD, a lei não se aplica ao tratamento de dados realizado para fins exclusivos de segurança pública, defesa nacional, segurança do Estado ou atividades de investigação e repressão de infrações penais, que devem ser regidos por legislação específica com medidas proporcionais e observância do devido processo legal.",
+      "deepExplanation": "A LGPD (Lei nº 13.709/2018) busca proteger os direitos fundamentais de liberdade e privacidade (art. 5º, LXXIX, CF/88, inserido pela EC nº 115/2022). Entretanto, o legislador reconheceu exceções delimitadas: no art. 4º, III, exclui da incidência direta da LGPD o tratamento voltado exclusivamente à segurança pública, defesa nacional, segurança do Estado e investigação/repressão penal, exigindo lei específica que observe garantias constitucionais. Já nos demais setores públicos e privados, a coleta de dados biométricos (como reconhecimento facial) é considerada tratamento de dado pessoal sensível (art. 5º, II), demandando base legal robusta, finalidade legítima e segurança.",
+      "conceptualFoundation": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018, arts. 4º, III, e 5º, II) e art. 5º, LXXIX, da Constituição Federal.",
+      "resolutionStrategy": "Lembre-se da regra de ouro para concursos policiais: segurança pública/investigação penal está fora do regime geral da LGPD (art. 4º, III), mas NÃO está livre de limites constitucionais e princípios de necessidade e proporcionalidade.",
+      "trapAnalysis": "A armadilha dupla consiste em dizer que a LGPD se aplica integralmente a investigações criminais (exigindo consentimento do suspeito!) ou, no extremo oposto, afirmar que a exclusão autoriza vigilância estatal sem limites constitucionais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O tratamento de dados para fins exclusivos de segurança pública e investigação penal não é regido diretamente pela LGPD, devendo ser disciplinado por legislação específica que observe o devido processo legal e a proporcionalidade.",
+          "distractorAnalysis": "Correta. Reflete exatamente o disposto no art. 4º, inciso III e § 1º, da Lei nº 13.709/2018."
+        },
+        {
+          "letter": "B",
+          "text": "A coleta de informações biométricas por forças policiais ou empresas privadas é livre de controle legal, pois dados biométricos são classificados pela LGPD como dados públicos anonimizados.",
+          "distractorAnalysis": "Incorreta. Dados biométricos vinculados a pessoa natural são expressamente classificados como dados pessoais sensíveis (art. 5º, II, da LGPD)."
+        },
+        {
+          "letter": "C",
+          "text": "Toda investigação criminal depende de consentimento prévio, livre e informado do investigado para consultar bancos de dados governamentais, sob pena de multa da ANPD.",
+          "distractorAnalysis": "Incorreta. Inviabilizaria a persecução penal; atividades exclusivas de investigação e repressão penal estão fora do escopo ordinário da LGPD."
+        },
+        {
+          "letter": "D",
+          "text": "A LGPD aplica-se apenas a empresas estrangeiras de redes sociais, dispensando órgãos da administração pública brasileira e hospitais privados de seu cumprimento.",
+          "distractorAnalysis": "Incorreta. A LGPD obriga pessoas naturais e jurídicas de direito público ou privado que realizem tratamento de dados no Brasil ou visando oferta de bens/serviços a indivíduos no território nacional."
+        },
+        {
+          "letter": "E",
+          "text": "O direito fundamental à proteção de dados pessoais não possui previsão na Constituição Federal brasileira, existindo apenas em portarias da Autoridade Nacional de Proteção de Dados.",
+          "distractorAnalysis": "Incorreta. A Emenda Constitucional nº 115/2022 incluiu expressamente a proteção de dados pessoais no rol de direitos fundamentais (art. 5º, LXXIX, CF/88)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 4º, III, e § 1º da LGPD exclui do âmbito direto da lei o tratamento voltado exclusivamente à segurança pública e à investigação penal, submetendo-o a legislação específica com garantias constitucionais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-007",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 7,
+      "questionType": "literalidade_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em dezembro de 2024, foi sancionada a Lei nº 15.042/2024, que instituiu o Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa (SBCE), criando o mercado regulado de carbono no país. Sobre o modelo adotado e suas faixas de incidência, assinale a alternativa correta:",
+      "objectiveExplanation": "O SBCE adota o modelo cap-and-trade para instalações de alta emissão: acima de 10.000 tCO₂e/ano há obrigação de monitoramento e relato, e acima de 25.000 tCO₂e/ano incidem metas e conciliação periódica; a produção primária agropecuária não foi classificada como atividade regulada obrigatória.",
+      "deepExplanation": "A Lei nº 15.042/2024 estabeleceu o marco do mercado regulado de carbono brasileiro. No sistema cap-and-trade (teto e comércio), o Estado define um limite global de emissões e distribui ou negocia Cotas Brasileiras de Emissões (CBEs). Operadores que emitem menos que seu limite podem vender excedentes; os que emitem mais precisam adquirir CBEs ou Certificados de Redução ou Remoção Verificada de Emissões (CRVEs). A lei fixa dois patamares: instalações a partir de 10.000 tCO₂e/ano devem monitorar e reportar emissões; acima de 25.000 tCO₂e/ano passam ao cumprimento obrigatório de metas. Por decisão legislativa (art. 1º, § 2º), a produção primária agropecuária ficou fora das obrigações compulsórias do SBCE, podendo, porém, gerar créditos voluntariamente.",
+      "conceptualFoundation": "Lei nº 15.042/2024 — Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa (SBCE).",
+      "resolutionStrategy": "Verifique os três pilares da Lei 15.042/2024: (1) modelo cap-and-trade com ativos CBE/CRVE; (2) limiares de 10 mil (relato) e 25 mil tCO₂e/ano (metas); (3) exclusão da produção primária agropecuária das obrigações reguladas.",
+      "trapAnalysis": "A banca costuma incluir a agropecuária primária como principal alvo compulsório do mercado regulado ou trocar cap-and-trade por imposto único fixo sobre o consumo doméstico de energia elétrica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Submete compulsoriamente pequenos produtores rurais de agricultura familiar ao teto máximo de emissões, isentando a indústria siderúrgica e termelétrica.",
+          "distractorAnalysis": "Incorreta. Ocorre o inverso: a produção primária agropecuária foi excluída das atividades reguladas obrigatórias, enquanto setores industriais e de energia de grande porte são os principais alcançados."
+        },
+        {
+          "letter": "B",
+          "text": "Adota o modelo cap-and-trade, exigindo relato de emissões a partir de 10.000 tCO₂e/ano e cumprimento de metas acima de 25.000 tCO₂e/ano, excluindo a produção primária agropecuária das obrigações reguladas.",
+          "distractorAnalysis": "Correta. Expressa com precisão os limiares técnicos, o modelo de mercado e o tratamento dado ao setor agropecuário pela Lei nº 15.042/2024."
+        },
+        {
+          "letter": "C",
+          "text": "Substitui integralmente o mercado voluntário de carbono, tornando ilegal qualquer compra privada de créditos para compensação ambiental.",
+          "distractorAnalysis": "Incorreta. O mercado regulado coexiste com o mercado voluntário, que continua permitido."
+        },
+        {
+          "letter": "D",
+          "text": "Veda a comercialização de ativos de conformidade entre empresas privadas, permitindo apenas o pagamento de multas diretas ao Tesouro Nacional.",
+          "distractorAnalysis": "Incorreta. O núcleo do sistema de comércio de emissões é exatamente a negociação de cotas (CBEs) e certificados (CRVEs) entre operadores."
+        },
+        {
+          "letter": "E",
+          "text": "Impede que propriedades rurais com práticas sustentáveis gerem créditos de carbono para negociação no mercado.",
+          "distractorAnalysis": "Incorreta. Embora isenta de metas obrigatórias, a agropecuária pode voluntariamente estruturar projetos de remoção/redução e comercializar créditos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A Lei nº 15.042/2024 instituiu o SBCE no modelo cap-and-trade com patamares de 10.000 e 25.000 tCO₂e/ano e exclusão da produção primária agropecuária das obrigações reguladas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-008",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 8,
+      "questionType": "geopolitica_economica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A corrida global por energias limpas, veículos elétricos e semicondutores intensificou a disputa geopolítica pelos chamados minerais críticos e terras raras. Sobre o papel estratégico desses insumos e a inserção do Brasil nesse cenário, assinale a alternativa correta:",
+      "objectiveExplanation": "Minerais críticos (como lítio, níquel, cobalto e grafite) e terras raras são essenciais para baterias, turbinas eólicas e eletrônica de ponta; embora o Brasil detenha reservas relevantes, o grande desafio é agregar valor por meio do refino e da industrialização local em vez de exportar apenas matéria-prima bruta.",
+      "deepExplanation": "A transição energética não elimina a dependência mineral: enquanto o século XX foi marcado pela geopolítica do petróleo, o século XXI destaca minerais estratégicos como lítio, cobre, níquel, cobalto, manganês e elementos de terras raras (usados em ímãs permanentes de aerogeradores e motores elétricos). Atualmente, o processamento/refino global concentra-se fortemente na China, criando vulnerabilidades de cadeia de suprimentos para EUA e União Europeia. O Brasil possui importantes reservas (como lítio no Vale do Jequitinhonha, níquel, nióbio e terras raras), mas enfrenta o desafio de superar a reprimarização e compatibilizar mineração com rigor socioambiental.",
+      "conceptualFoundation": "Geoeconomia da transição energética, cadeias de suprimentos de minerais críticos e terras raras.",
+      "resolutionStrategy": "Relacione minerais críticos (lítio, cobalto, níquel, terras raras) às tecnologias de baixa emissão (baterias, ímãs, eólica, solar) e identifique o gargalo real brasileiro: refino e agregação de valor industrial.",
+      "trapAnalysis": "Erro frequente é confundir 'terras raras' com 'solos agrícolas raros' ou acreditar que a energia solar/eólica prescinde de mineração e processamento industrial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O termo 'terras raras' designa solos agrícolas altamente férteis reservados exclusivamente à produção de grãos orgânicos em regiões temperadas.",
+          "distractorAnalysis": "Incorreta. Terras raras são um grupo de 17 elementos químicos metálicos (lantanídeos, escândio e ítrio) fundamentais para ímãs, lasers e eletrônicos."
+        },
+        {
+          "letter": "B",
+          "text": "A substituição dos combustíveis fósseis por painéis solares, baterias e aerogeradores elimina completamente a necessidade de extração mineral no planeta.",
+          "distractorAnalysis": "Incorreta. Tecnologias limpas são altamente intensivas em minerais como cobre, lítio, níquel, silício e terras raras."
+        },
+        {
+          "letter": "C",
+          "text": "Elementos como lítio, níquel, cobalto e terras raras são indispensáveis para baterias e motores elétricos, e o desafio brasileiro consiste em avançar do papel de exportador primário para o processamento industrial sustentável.",
+          "distractorAnalysis": "Correta. Captura com precisão o conceito técnico, a utilidade estratégica e o dilema industrial/mineral do Brasil."
+        },
+        {
+          "letter": "D",
+          "text": "O processamento e refino mundial de terras raras e baterias de lítio concentram-se atualmente de modo quase absoluto nos países da União Europeia.",
+          "distractorAnalysis": "Incorreta. A liderança dominante no refino e processamento global desses insumos pertence à China, motivo de preocupação estratégica para EUA e UE."
+        },
+        {
+          "letter": "E",
+          "text": "O Brasil não possui reservas conhecidas de lítio, níquel ou terras raras em seu território, dependendo integralmente da importação de minério bruto.",
+          "distractorAnalysis": "Incorreta. O Brasil figura entre os países com importantes reservas geológicas de diversos minerais críticos, incluindo lítio, grafite, níquel e terras raras."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Lítio, níquel, cobalto e terras raras sustentam a cadeia de descarbonização; o Brasil detém reservas relevantes e busca agregar valor industrial com sustentabilidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-009",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 9,
+      "questionType": "relacoes_internacionais",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "As Conferências das Partes (COP) da Convenção-Quadro das Nações Unidas sobre Mudança do Clima têm colocado o financiamento climático no centro dos impasses entre Norte e Sul Global. Sobre os mecanismos de Perdas e Danos e de financiamento aos países em desenvolvimento, é correto afirmar que:",
+      "objectiveExplanation": "O Fundo de Perdas e Danos (criado na COP27 e operacionalizado na COP28) destina-se a auxiliar países altamente vulneráveis a enfrentar danos climáticos já inevitáveis; adicionalmente, a Nova Meta Coletiva Quantificada (NCQG) debate a ampliação do financiamento anual dos países desenvolvidos aos em desenvolvimento para mitigação e adaptação.",
+      "deepExplanation": "O financiamento climático internacional organiza-se em três frentes complementares: (1) mitigação (redução de emissões, transição energética); (2) adaptação (obras de resiliência, contenção de enchentes, agricultura resistente à seca); e (3) perdas e danos (Loss and Damage), voltado a reparar impactos extremos que ultrapassam a capacidade de adaptação — como o desaparecimento de territórios insulares ou desastres devastadores. Após o antigo compromisso de US$ 100 bilhões/ano firmado para 2020, a COP29 (Baku, 2024) estabeleceu nova meta (NCQG) de pelo menos US$ 300 bilhões anuais até 2035 liderada por países desenvolvidos, com horizonte mais amplo de mobilização global de US$ 1,3 trilhão.",
+      "conceptualFoundation": "Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC), Fundo de Perdas e Danos (COP27/COP28) e Nova Meta Coletiva Quantificada — NCQG (COP29).",
+      "resolutionStrategy": "Diferencie mitigação, adaptação e perdas e danos, identificando a responsabilidade histórica no financiamento climático em direção aos países em desenvolvimento.",
+      "trapAnalysis": "Armadilha recorrente é atribuir ao Fundo de Perdas e Danos caráter punitivo judicial (indenização civil obrigatória com reconhecimento de culpa estatal) ou afirmar que ele substitui metas de redução de emissões.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o Fundo de Perdas e Danos estabeleceu indenização judicial compulsória com reconhecimento de responsabilidade jurídica internacional dos países ricos por cada desastre climático.",
+          "distractorAnalysis": "Incorreta. A decisão que criou o fundo excluiu expressamente qualquer base de responsabilidade jurídica legal ou indenização compensatória vinculante."
+        },
+        {
+          "letter": "B",
+          "text": "a pauta de adaptação climática visa exclusivamente à fabricação de foguetes de geoengenharia, sendo proibida sua aplicação em saneamento e drenagem urbana.",
+          "distractorAnalysis": "Incorreta. Adaptação inclui obras concretas de resiliência local, como drenagem, contenção de encostas, irrigação eficiente e sistemas de alerta precoce."
+        },
+        {
+          "letter": "C",
+          "text": "as COPs aboliram definitivamente qualquer contribuição financeira dos países desenvolvidos, transferindo todo o custo da descarbonização aos bancos centrais emergentes.",
+          "distractorAnalysis": "Incorreta. As negociações mantêm o compromisso de liderança financeira dos países desenvolvidos em prol dos em desenvolvimento."
+        },
+        {
+          "letter": "D",
+          "text": "o financiamento climático busca equilibrar ações de mitigação, adaptação e o apoio por meio do Fundo de Perdas e Danos para nações vulneráveis atingidas por eventos extremos já inevitáveis.",
+          "distractorAnalysis": "Correta. Resume corretamente os três pilares financeiros das negociações climáticas da ONU e o objetivo do Fundo de Perdas e Danos."
+        },
+        {
+          "letter": "E",
+          "text": "os países em desenvolvimento concordaram em substituir o Acordo de Paris por empréstimos comerciais privados de curto prazo sem metas de transferência tecnológica.",
+          "distractorAnalysis": "Incorreta. Os países em desenvolvimento defendem financiamento concessional/doações (não apenas dívida cara) e transferência tecnológica no âmbito do Acordo de Paris."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "As negociações climáticas estruturam o financiamento em mitigação, adaptação e reparação via Fundo de Perdas e Danos para apoiar países vulneráveis."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-010",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 10,
+      "questionType": "seguranca_digital",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos últimos anos, órgãos públicos, tribunais, hospitais e concessionárias de energia sofreram ataques cibernéticos classificados como ransomware, que paralisam serviços essenciais à população. Sobre a natureza dessa ameaça e as estratégias eficazes de proteção de infraestruturas críticas, é correto afirmar que:",
+      "objectiveExplanation": "O ransomware é um software malicioso que criptografa dados e sistemas da vítima, exigindo pagamento de resgate (frequentemente em criptoativos) para restauração; sua mitigação eficaz envolve backups isolados (offline), atualizações de segurança, autenticação multifator e planos de resposta a incidentes.",
+      "deepExplanation": "Ransomware figura entre as maiores ameaças contemporâneas à segurança pública digital e às infraestruturas críticas (saúde, energia, telecomunicações, transportes e serviços financeiros). Além da criptografia que paralisa operações, grupos criminosos praticam a 'dupla extorsão', ameaçando vazar dados sensíveis exfiltrados caso o resgate não seja pago. As autoridades de cibersegurança desaconselham o pagamento do resgate, pois não há garantia de recuperação e financia a continuidade da atividade criminosa. A defesa baseia-se em higiene cibernética, segmentação de rede, backups imutáveis/offline e cooperação internacional.",
+      "conceptualFoundation": "Cibersegurança, Política Nacional de Cibersegurança (Decreto nº 11.856/2023) e proteção de infraestruturas críticas.",
+      "resolutionStrategy": "Identifique o mecanismo típico do ransomware (sequestro digital por criptografia + pedido de resgate) e boas práticas preventivas consolidadas (backups offline, atualização e autenticação multifator).",
+      "trapAnalysis": "Distratores confundem ransomware com phishing simples ou DDoS (negação de serviço distribuída), ou recomendam erroneamente o pagamento imediato do resgate como protocolo oficial do Estado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o protocolo oficial recomendado por agências de cibersegurança consiste no pagamento imediato do resgate para garantir o apagamento definitivo dos dados copiados pelos atacantes.",
+          "distractorAnalysis": "Incorreta. Recomenda-se não pagar o resgate, pois o pagamento financia o crime organizado e não assegura a descriptografia nem a exclusão das cópias furtadas."
+        },
+        {
+          "letter": "B",
+          "text": "o ataque ransomware resume-se ao envio de propagandas comerciais indesejadas por correio eletrônico, sem capacidade de paralisar redes hospitalares ou sistemas judiciais.",
+          "distractorAnalysis": "Incorreta. Propaganda não solicitada é spam; o ransomware causa indisponibilidade grave e paralisação de serviços críticos."
+        },
+        {
+          "letter": "C",
+          "text": "a criptografia utilizada por cibercriminosos só afeta computadores pessoais domésticos, sendo sistemas conectados em nuvem totalmente imunes a esse tipo de incidente.",
+          "distractorAnalysis": "Incorreta. Ambientes corporativos, órgãos governamentais e serviços em nuvem mal configurados são alvos frequentes e lucrativos de ransomware."
+        },
+        {
+          "letter": "D",
+          "text": "a defesa contra ataques cibernéticos depende exclusivamente de proibir o uso da internet em hospitais e delegacias, dispensando capacitação de servidores.",
+          "distractorAnalysis": "Incorreta. O isolamento total inviabilizaria serviços digitais modernos; a solução é gestão de riscos, cultura de segurança e treinamento contínuo."
+        },
+        {
+          "letter": "E",
+          "text": "o ransomware sequestra digitalmente dados por meio de criptografia mediante exigência de resgate, sendo prevenido e mitigado com backups isolados, autenticação multifator, atualizações e resposta rápida a incidentes.",
+          "distractorAnalysis": "Correta. Define corretamente o ataque e elenca medidas técnicas padrão reconhecidas internacionalmente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O ransomware bloqueia o acesso a dados via criptografia exigindo resgate; a prevenção exige backups offline, MFA, patching e planos de contingência."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-011",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 11,
+      "questionType": "politicas_publicas",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O saneamento básico é reconhecido como determinante essencial de saúde pública, dignidade humana e preservação ambiental no Brasil. De acordo com o Novo Marco Legal do Saneamento Básico (Lei nº 14.026/2020), uma das principais diretrizes estabelecidas para o país até 31 de dezembro de 2033 é alcançar:",
+      "objectiveExplanation": "A Lei nº 14.026/2020 (art. 11-B da Lei nº 11.445/2007 atualizado) fixou metas de universalização até 31 de dezembro de 2033 de 99% da população com acesso à água potável e 90% com coleta e tratamento de esgotos.",
+      "deepExplanation": "A atualização do Marco Legal do Saneamento (Lei nº 14.026/2020) buscou superar o histórico déficit brasileiro no setor, incentivando a prestação regionalizada (ganhos de escala e subsídio cruzado para municípios menores e mais pobres), licitações competitivas (vedando novos contratos de programa sem licitação), papel central de normas de referência da Agência Nacional de Águas e Saneamento Básico (ANA) e comprovação de capacidade econômico-financeira dos prestadores. As metas legais para 31/12/2033 são: 99% de cobertura de água potável e 90% de coleta e tratamento de esgoto (admitida prorrogação excepcional até 2040 em casos justificados).",
+      "conceptualFoundation": "Novo Marco Legal do Saneamento Básico (Lei nº 14.026/2020, que alterou a Lei nº 11.445/2007, art. 11-B).",
+      "resolutionStrategy": "Memorize o par numérico clássico de provas: 99% água potável e 90% coleta e tratamento de esgoto até 2033, associado à regionalização e normas de referência da ANA.",
+      "trapAnalysis": "A banca costuma inverter os percentuais (90% água e 99% esgoto), trocar a data-limite (2025, 2030 ou 2050) ou afirmar erroneamente que a lei privatizou compulsoriamente todas as companhias estaduais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "atendimento de 99% da população com água potável e de 90% com coleta e tratamento de esgotos, estimulando a prestação regionalizada e licitações competitivas.",
+          "distractorAnalysis": "Correta. Reproduz exatamente as metas de universalização de 2033 e os instrumentos centrais da Lei nº 14.026/2020."
+        },
+        {
+          "letter": "B",
+          "text": "atendimento de 100% com água potável apenas em capitais estaduais, mantendo áreas rurais e municípios pequenos dispensados de políticas de esgotamento.",
+          "distractorAnalysis": "Incorreta. As metas visam universalização nacional, e a regionalização justamente integra municípios menores e áreas menos rentáveis para garantir viabilidade."
+        },
+        {
+          "letter": "C",
+          "text": "atendimento de 90% com água potável e de 99% com tratamento industrial de esgoto, com extinção da Agência Nacional de Águas e Saneamento Básico (ANA).",
+          "distractorAnalysis": "Incorreta. Inverte os percentuais (o correto é 99% água e 90% esgoto) e a lei reforçou — não extinguiu — as competências regulatórias da ANA."
+        },
+        {
+          "letter": "D",
+          "text": "estatização obrigatória de todas as concessionárias privadas de água até 2030, vedando parcerias público-privadas no setor.",
+          "distractorAnalysis": "Incorreta. A lei ampliou a abertura à concorrência e às parcerias/concessões com o setor privado, extinguindo novos contratos de programa sem licitação."
+        },
+        {
+          "letter": "E",
+          "text": "vinculação exclusiva das metas ao combate à poluição sonora urbana, desconsiderando abastecimento hídrico e drenagem pluvial.",
+          "distractorAnalysis": "Incorreta. Saneamento básico abrange abastecimento de água, esgotamento sanitário, limpeza urbana/resíduos sólidos e drenagem de águas pluviais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A Lei nº 14.026/2020 fixou as metas de 99% de água potável e 90% de coleta e tratamento de esgoto até o fim de 2033."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-012",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 12,
+      "questionType": "politicas_publicas",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No campo das políticas contemporâneas de segurança cidadã no Brasil, o Sistema Único de Segurança Pública — SUSP (Lei nº 13.675/2018) propôs um novo modelo de articulação entre União, Estados, Distrito Federal e Municípios. Assinale a alternativa que expressa corretamente a lógica estruturante do SUSP:",
+      "objectiveExplanation": "O SUSP busca atuação conjunta, coordenada, sistêmica e integrada dos órgãos de segurança pública e defesa social de todos os entes federativos, aliando policiamento repressivo à prevenção social, inteligência compartilhada e valorização profissional, sem fundir nem extinguir as corporações existentes.",
+      "deepExplanation": "Inspirado conceitualmente na integração interfederativa do SUS, o SUSP (Lei nº 13.675/2018) estabelece o Ministério da Justiça e Segurança Pública como órgão central e integra polícias federais, civis, militares, penais, bombeiros militares, guardas municipais e órgãos periciais. Seus objetivos incluem interoperabilidade de dados e inteligência, policiamento orientado à resolução de problemas, combate qualificado ao crime organizado, proteção de grupos vulneráveis e prevenção da violência articulada com educação, saúde e assistência social — sempre preservando a autonomia constitucional de cada corporação e dos estados.",
+      "conceptualFoundation": "Lei nº 13.675/2018 (Política Nacional de Segurança Pública e Defesa Social — PNSPDS e Sistema Único de Segurança Pública — SUSP).",
+      "resolutionStrategy": "Lembre-se da palavra-chave 'integração federativa sem extinção das corporações' e da visão de segurança cidadã (prevenção + repressão qualificada + inteligência + intersetorialidade).",
+      "trapAnalysis": "Armadilha clássica de concurso policial é afirmar que o SUSP unificou todas as polícias estaduais em uma única força nacional ou excluiu as guardas municipais e polícias penais do sistema.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Extingue as polícias militares e civis estaduais, unificando-as sob comando direto e exclusivo das Forças Armadas.",
+          "distractorAnalysis": "Incorreta. O SUSP preserva a existência, a subordinação constitucional e a identidade de cada instituição policial."
+        },
+        {
+          "letter": "B",
+          "text": "Promove atuação integrada, sistêmica e cooperativa entre União, Estados, DF e Municípios, articulando inteligência, prevenção social e repressão qualificada sem suprimir a autonomia das corporações.",
+          "distractorAnalysis": "Correta. Expressa fielmente a concepção legal e doutrinária do SUSP e da segurança cidadã."
+        },
+        {
+          "letter": "C",
+          "text": "Substitui o trabalho policial ostensivo e investigativo pela atuação exclusiva de empresas privadas de vigilância patrimonial.",
+          "distractorAnalysis": "Incorreta. Segurança pública é dever do Estado (art. 144 da CF/88) e não pode ser substituída pela vigilância privada."
+        },
+        {
+          "letter": "D",
+          "text": "Impede o compartilhamento de bancos de dados criminais entre órgãos federais e estaduais para resguardar sigilo federativo absoluto.",
+          "distractorAnalysis": "Incorreta. Um dos pilares do SUSP é justamente a interoperabilidade de sistemas, dados e inteligência policial."
+        },
+        {
+          "letter": "E",
+          "text": "Restringe a segurança pública apenas ao policiamento reativo pós-crime, vedando programas intersetoriais com educação e assistência social.",
+          "distractorAnalysis": "Incorreta. A segurança cidadã e a PNSPDS valorizam explicitamente a prevenção primária e a cooperação intersetorial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O SUSP (Lei nº 13.675/2018) promove cooperação sistêmica, inteligência compartilhada e prevenção/repressão qualificada respeitando a autonomia federativa."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-013",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 13,
+      "questionType": "economia_global",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Após choques provocados pela pandemia de covid-19, gargalos logísticos marítimos e tensões geopolíticas entre grandes potências, empresas e governos passaram a reorganizar suas cadeias globais de suprimentos com base em conceitos como reshoring, nearshoring e friendshoring. Assinale a alternativa que associa corretamente esses termos ao fenômeno observado:",
+      "objectiveExplanation": "Nearshoring significa deslocar parte da produção para países geograficamente próximos ao mercado consumidor; reshoring é o retorno ao país de origem; e friendshoring consiste em concentrar fornecedores em nações consideradas aliadas geopoliticamente.",
+      "deepExplanation": "Durante décadas, a hiperglobalização privilegiou o offshoring guiado quase exclusivamente pelo menor custo salarial (eficiência máxima, estoques mínimos / just-in-time). Diante de disrupções graves (pandemia, bloqueio de rotas marítimas, guerras comerciais e sanções), as cadeias globais passaram a priorizar resiliência e segurança estratégica (just-in-case): (1) reshoring — trazer fábricas de volta ao território doméstico; (2) nearshoring — realocar produção para países vizinhos ou próximos (ex.: EUA ampliando integração com o México); (3) friendshoring — priorizar cadeias localizadas em países parceiros confiáveis politicamente.",
+      "conceptualFoundation": "Reorganização das cadeias globais de valor (globalização fragmentada, resiliência logística e geoeconomia contemporânea).",
+      "resolutionStrategy": "Use as raízes em inglês como pista infalível: re- (de volta ao país de origem), near- (perto geograficamente), friend- (países aliados/amigos).",
+      "trapAnalysis": "A banca costuma trocar as definições entre si — chamando transferência para país próximo de friendshoring ou definindo reshoring como fechamento total do comércio internacional (autarquia absoluta).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reshoring indica o fechamento permanente de todas as fronteiras comerciais de um país; nearshoring significa importar apenas da Ásia.",
+          "distractorAnalysis": "Incorreta. Reshoring é o retorno de etapas produtivas ao país de origem (não autarquia absoluta), e nearshoring aproxima geograficamente a produção do mercado consumidor."
+        },
+        {
+          "letter": "B",
+          "text": "Friendshoring refere-se exclusivamente à prática de vender commodities agrícolas sem tarifas para qualquer nação, independentemente de alinhamento político.",
+          "distractorAnalysis": "Incorreta. Friendshoring pressupõe justamente selecionar fornecedores e parceiros com alinhamento geopolítico e confiabilidade institucional."
+        },
+        {
+          "letter": "C",
+          "text": "Reshoring é o retorno da produção ao país de origem, nearshoring é a transferência para países geograficamente próximos e friendshoring privilegia fornecedores em nações geopoliticamente aliadas.",
+          "distractorAnalysis": "Correta. Apresenta de forma exata e diferenciada os três conceitos contemporâneos de reestruturação das cadeias globais."
+        },
+        {
+          "letter": "D",
+          "text": "Os três conceitos descrevem o aprofundamento do modelo de concentração fabril única em um único país distante para maximizar o menor custo salarial.",
+          "distractorAnalysis": "Incorreta. Esse era o modelo anterior (offshoring hiperconcentrado), que justamente vem sendo mitigado em busca de resiliência e diversificação."
+        },
+        {
+          "letter": "E",
+          "text": "Nearshoring aplica-se apenas a serviços digitais gratuitos de redes sociais, não tendo relação com indústria manufatureira ou logística.",
+          "distractorAnalysis": "Incorreta. Nearshoring é amplamente aplicado à manufatura (autopeças, eletrônicos, vestuário) e também a serviços de tecnologia e atendimento."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "As estratégias de reshoring (retorno doméstico), nearshoring (proximidade geográfica) e friendshoring (alianças geopolíticas) visam aumentar a resiliência das cadeias globais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-014",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 14,
+      "questionType": "relacoes_internacionais",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A persistência de guerras e crises humanitárias tem reaceso críticas sobre a paralisia e a baixa representatividade do Conselho de Segurança da Organização das Nações Unidas (ONU). Considerando sua estrutura desde 1945 e as propostas de reforma defendidas por países como o Brasil, assinale a alternativa correta:",
+      "objectiveExplanation": "O Conselho de Segurança possui 15 membros — 5 permanentes com poder de veto (EUA, Rússia, China, França e Reino Unido) e 10 rotativos eleitos para mandatos de 2 anos; as reformas propostas visam ampliar a representatividade geográfica de regiões como América Latina e África.",
+      "deepExplanation": "Criado no pós-Segunda Guerra Mundial, o Conselho de Segurança da ONU (CSNU) é o único órgão da organização com competência para aprovar resoluções vinculantes sobre paz e segurança internacional, inclusive sanções e autorização de uso da força. É composto por 5 membros permanentes (P5: Estados Unidos, Rússia, China, França e Reino Unido), dotados de poder de veto, e 10 membros não permanentes eleitos pela Assembleia Geral para mandatos de dois anos sem reeleição imediata. O Brasil, tradicionalmente integrado ao grupo G4 (com Alemanha, Índia e Japão), defende a ampliação dos assentos permanentes e não permanentes para refletir a realidade geopolítica do século XXI.",
+      "conceptualFoundation": "Carta das Nações Unidas (art. 23 e art. 27) — composição e poder de veto no Conselho de Segurança.",
+      "resolutionStrategy": "Confira sempre os números oficiais do CSNU: 5 permanentes com veto + 10 não permanentes (total 15) e o cerne da reforma (representatividade de países em desenvolvimento / limitação do uso abusivo do veto).",
+      "trapAnalysis": "A banca costuma trocar o número total de membros (dizendo 20 ou 50), incluir Alemanha, Japão ou Brasil como membros permanentes atuais ou afirmar que a Assembleia Geral possui poder de veto vinculante.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Conselho de Segurança conta atualmente com 10 membros permanentes, incluindo Brasil, Índia, Alemanha e Japão, todos com poder de veto individual.",
+          "distractorAnalysis": "Incorreta. Esses quatro países compõem o G4, que pleiteia assento permanente, mas ainda não integram o quadro permanente do Conselho."
+        },
+        {
+          "letter": "B",
+          "text": "Qualquer resolução aprovada por maioria simples na Assembleia Geral da ONU anula automaticamente um veto proferido por membro permanente do Conselho de Segurança.",
+          "distractorAnalysis": "Incorreta. Resoluções da Assembleia Geral têm caráter recomendatório e não revogam juridicamente o veto no CSNU."
+        },
+        {
+          "letter": "C",
+          "text": "O Brasil defende o fim integral da ONU e sua substituição por uma federação global controlada exclusivamente pelo FMI.",
+          "distractorAnalysis": "Incorreta. A diplomacia brasileira defende historicamente o fortalecimento e a reforma do multilateralismo da ONU, jamais sua extinção."
+        },
+        {
+          "letter": "D",
+          "text": "Composto por cinco membros permanentes com poder de veto e dez rotativos, o Conselho reflete a ordem de 1945, motivando propostas de ampliação de assentos para maior representatividade do Sul Global.",
+          "distractorAnalysis": "Correta. Descreve com rigor a composição vigente e o eixo central do debate contemporâneo de reforma."
+        },
+        {
+          "letter": "E",
+          "text": "A África do Sul e o Egito já detêm assentos permanentes com direito de veto desde a assinatura da Carta de São Francisco em 1945.",
+          "distractorAnalysis": "Incorreta. Nenhum país da África ou da América Latina ocupa assento permanente no Conselho de Segurança."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O CSNU reúne 5 membros permanentes com poder de veto (EUA, Rússia, China, França e Reino Unido) e 10 não permanentes, e sua reforma busca refletir a geopolítica atual."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-015",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 15,
+      "questionType": "urbanizacao_mobilidade",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nas grandes regiões metropolitanas brasileiras, o modelo histórico de expansão urbana espraiada — marcado pela segregação socioespacial e priorização do automóvel individual — aprofunda desigualdades no acesso ao trabalho, à saúde e à educação. Segundo diretrizes contemporâneas de mobilidade sustentável e da Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012), deve-se priorizar:",
+      "objectiveExplanation": "A Política Nacional de Mobilidade Urbana determina a prioridade dos modos de transporte não motorizados sobre os motorizados e dos serviços de transporte público coletivo sobre o transporte individual motorizado.",
+      "deepExplanation": "A chamada 'crise da mobilidade urbana' está diretamente ligada à desigualdade espacial: populações de baixa renda vivem frequentemente em periferias distantes dos polos de emprego, gastando horas em deslocamentos pendulares caros e precários. A Lei nº 12.587/2012 consolida uma inversão da pirâmide viária tradicional, priorizando pedestres, ciclistas (mobilidade ativa) e transporte coletivo de qualidade (metrôs, VLTs, BRTs, corredores exclusivos de ônibus) em detrimento do automóvel particular, reduzindo também emissões de carbono e sinistros de trânsito.",
+      "conceptualFoundation": "Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012, art. 6º, II) e direito à cidade.",
+      "resolutionStrategy": "Aplique a pirâmide invertida da mobilidade urbana: primeiro pedestres e mobilidade ativa (não motorizados), depois transporte público coletivo e, por último, transporte individual motorizado.",
+      "trapAnalysis": "A alternativa errada costuma apresentar o alargamento incessante de avenidas e a construção de viadutos para carros particulares como solução definitiva para congestionamentos — fenômeno refutado pelo conceito de 'demanda induzida'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a expansão contínua de vias expressas exclusivas para automóveis particulares em detrimento de calçadas e ciclovias, eliminando permanentemente o trânsito.",
+          "distractorAnalysis": "Incorreta. Mais espaço viário tende a gerar demanda induzida de carros individuais, agravando congestionamentos e poluição."
+        },
+        {
+          "letter": "B",
+          "text": "o financiamento integral do transporte público exclusivamente pelo aumento de tarifa paga pelos usuários periféricos de baixa renda.",
+          "distractorAnalysis": "Incorreta. A modicidade tarifária e alternativas de financiamento/subsídio público são diretrizes para assegurar inclusão e acesso universal ao transporte coletivo."
+        },
+        {
+          "letter": "C",
+          "text": "a transferência compulsória de todos os moradores de periferias para áreas rurais agrícolas distantes dos centros metropolitanos.",
+          "distractorAnalysis": "Incorreta. Viola o direito à cidade e aprofunda a segregação socioespacial; o objetivo é integrar habitação, serviços e mobilidade."
+        },
+        {
+          "letter": "D",
+          "text": "a restrição do investimento público em transporte coletivo de massa até que a frota nacional seja integralmente composta por veículos particulares elétricos.",
+          "distractorAnalysis": "Incorreta. Mesmo carros elétricos particulares mantêm congestionamento e ocupação ineficiente do espaço urbano."
+        },
+        {
+          "letter": "E",
+          "text": "os modos não motorizados sobre os motorizados e o transporte público coletivo sobre o individual motorizado, promovendo inclusão, eficiência energética e segurança viária.",
+          "distractorAnalysis": "Correta. Reflete literalmente o art. 6º, II, da Lei nº 12.587/2012 e os princípios contemporâneos de mobilidade sustentável."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A Lei nº 12.587/2012 prioriza explicitamente modos não motorizados e transporte público coletivo sobre o transporte individual motorizado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-016",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 16,
+      "questionType": "interpretacao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No ecossistema digital contemporâneo, pesquisas de comunicação política e ciência da informação apontam que algoritmos de recomendação baseados em engajamento emocional podem intensificar fenômenos como as 'câmaras de eco' (echo chambers). Esse conceito refere-se ao processo pelo qual:",
+      "objectiveExplanation": "Câmaras de eco são ambientes informacionais nos quais indivíduos são expostos predominantemente a opiniões, narrativas e fontes que confirmam suas crenças prévias, reforçando o viés de confirmação e reduzindo o contato com pontos de vista divergentes.",
+      "deepExplanation": "As plataformas digitais otimizam a permanência do usuário na tela priorizando conteúdos que provocam reações emocionais intensas (indignação, raiva, identificação tribal). Isso potencializa o viés de confirmação humano e forma câmaras de eco e bolhas de filtro: ambientes fechados em que notícias falsas ou distorcidas circulam com aparência de consenso unânime, favorecendo a polarização afetiva e dificultando o diálogo democrático e o trabalho de checagem de fatos (fact-checking).",
+      "conceptualFoundation": "Desinformação digital, economia da atenção, viés de confirmação e polarização em redes sociais.",
+      "resolutionStrategy": "Associe 'eco' à repetição da mesma voz/ideia dentro de um espaço fechado: reforço de crenças prévias e isolamento frente ao contraditório.",
+      "trapAnalysis": "Não confunda câmaras de eco com fenômenos acústicos físicos, censura estatal prévia ou compartilhamento equilibrado de fontes jornalísticas plurais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "usuários passam a consumir e compartilhar majoritariamente conteúdos que reforçam suas crenças prévias, isolando-se de informações contraditórias e ampliando a polarização.",
+          "distractorAnalysis": "Correta. Define de forma precisa o conceito sociocomunicacional de câmara de eco e seus efeitos no ambiente digital."
+        },
+        {
+          "letter": "B",
+          "text": "agências de checagem de fatos suprimem tecnicamente sinais de áudio em transmissões ao vivo para impedir debates públicos.",
+          "distractorAnalysis": "Incorreta. Não há relação com supressão técnica de áudio; agências de fact-checking atuam verificando a veracidade de afirmações com base em evidências."
+        },
+        {
+          "letter": "C",
+          "text": "plataformas digitais garantem automaticamente que todos os usuários recebam, em igual proporção, fontes científicas revisadas e opiniões divergentes.",
+          "distractorAnalysis": "Incorreta. Algoritmos orientados por engajamento costumam fazer exatamente o oposto, entregando conteúdos que agradam ou indignam o perfil do usuário."
+        },
+        {
+          "letter": "D",
+          "text": "servidores de internet replicam cópias de segurança de bancos de dados governamentais para prevenir apagões elétricos em telecomunicações.",
+          "distractorAnalysis": "Incorreta. Isso descreve redundância ou backup de infraestrutura de TI, não o fenômeno das câmaras de eco."
+        },
+        {
+          "letter": "E",
+          "text": "cidadãos desconectados da internet formam assembleias comunitárias presenciais sem acesso a dispositivos eletrônicos.",
+          "distractorAnalysis": "Incorreta. O conceito é característico da mediação algorítmica e da comunicação em rede."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Câmaras de eco designam ambientes informacionais onde opiniões semelhantes se retroalimentam, fortalecendo o viés de confirmação e a polarização."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-017",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 17,
+      "questionType": "matriz_energetica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Brasil possui uma das matrizes energéticas e elétricas mais renováveis entre as grandes economias mundiais e busca ampliar sua liderança na chamada mobilidade de baixo carbono por meio de biocombustíveis. Sobre a política brasileira de biocombustíveis e o Combustível Sustentável de Aviação (SAF), assinale a alternativa correta:",
+      "objectiveExplanation": "A combinação de etanol, biodiesel, biometano e SAF — estimulada por políticas como o RenovaBio e a Lei do Combustível do Futuro (Lei nº 14.993/2024) — permite reduzir emissões em setores de difícil eletrificação, como aviação e transporte pesado de cargas.",
+      "deepExplanation": "Diferentemente de países cuja matriz elétrica depende fortemente de carvão ou gás natural, o Brasil conta com grande participação hidrelétrica, eólica, solar e de bioenergia. No setor de transportes — especialmente transporte aéreo, marítimo e caminhões pesados —, a eletrificação direta enfrenta limites de peso e densidade energética de baterias. Por isso, biocombustíveis avançados como o SAF (Sustainable Aviation Fuel), o diesel verde (HVO) e o biometano ganham protagonismo global e nacional, reforçados pela Lei do Combustível do Futuro (Lei nº 14.993/2024), em sinergia com a preservação de áreas florestais.",
+      "conceptualFoundation": "Transição energética brasileira, RenovaBio (Lei nº 13.576/2017) e Lei do Combustível do Futuro (Lei nº 14.993/2024).",
+      "resolutionStrategy": "Relacione biocombustíveis avançados (SAF, biometano, etanol de 2ª geração) ao conceito de setores 'hard-to-abate' (difícil eletrificação), como aviação e transporte rodoviário pesado.",
+      "trapAnalysis": "Armadilha comum é dizer que o etanol ou o SAF dependem exclusivamente de petróleo refinado ou afirmar que a matriz elétrica brasileira é majoritariamente termelétrica a carvão.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Brasil apresenta matriz elétrica majoritariamente movida a carvão mineral, motivo pelo qual abandonou o uso de etanol e biodiesel em sua frota.",
+          "distractorAnalysis": "Incorreta. A matriz elétrica brasileira é amplamente dominada por fontes renováveis (hidráulica, eólica, solar e biomassa)."
+        },
+        {
+          "letter": "B",
+          "text": "Biocombustíveis como etanol, biodiesel, biometano e Combustível Sustentável de Aviação (SAF) representam rotas estratégicas para descarbonizar setores de difícil eletrificação, como aviação e transporte pesado.",
+          "distractorAnalysis": "Correta. Descreve corretamente a vantagem comparativa brasileira e o papel estratégico dos biocombustíveis avançados na descarbonização."
+        },
+        {
+          "letter": "C",
+          "text": "O Combustível Sustentável de Aviação (SAF) é obtido diretamente do fraturamento hidráulico de xisto betuminoso sem redução líquida de carbono.",
+          "distractorAnalysis": "Incorreta. O SAF é produzido a partir de matérias-primas renováveis ou residuais (óleos vegetais, biomassa, etanol, resíduos) com significativa redução de emissões no ciclo de vida."
+        },
+        {
+          "letter": "D",
+          "text": "A Lei do Combustível do Futuro proibiu a pesquisa em captura de carbono e determinou a redução imediata da mistura de etanol na gasolina brasileira.",
+          "distractorAnalysis": "Incorreta. A Lei nº 14.993/2024 incentivou justamente o aumento gradual de biocombustíveis, SAF, biometano e regulação da captura e estocagem geológica de carbono."
+        },
+        {
+          "letter": "E",
+          "text": "O biometano é um combustível fóssil importado de plataformas marítimas profundas, sem conexão com resíduos orgânicos urbanos ou agropecuários.",
+          "distractorAnalysis": "Incorreta. O biometano é obtido pela purificação do biogás gerado na digestão anaeróbia de resíduos orgânicos (aterros, saneamento, dejetos rurais e vinhaça)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Biocombustíveis avançados (como SAF e biometano) permitem descarbonizar setores difíceis de eletrificar, aproveitando a vantagem agroenergética brasileira."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-018",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 18,
+      "questionType": "politicas_publicas",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Consolidado pela Constituição de 1988 como patrimônio público de acesso universal, o Sistema Único de Saúde (SUS) enfrenta desafios estruturais como subfinanciamento, envelhecimento populacional e desigualdades regionais de acesso. Nesse contexto, a expansão da telessaúde no SUS tem como principal potencial:",
+      "objectiveExplanation": "A telessaúde amplia o acesso de populações em áreas remotas e periferias a consultas, telediagnóstico e segunda opinião médica especializada, reduzindo custos de deslocamento e otimizando filas sem substituir a atenção presencial quando clinicamente necessária.",
+      "deepExplanation": "Regulamentada permanentemente pela Lei nº 14.510/2022, a telessaúde integra o esforço de transformação digital do SUS (junto à Rede Nacional de Dados em Saúde — RNDS). Permite teleconsultas, telemonitoramento, emissão digital de receitas/atestados e apoio matricial de especialistas a médicos da Atenção Primária em municípios distantes ou ribeirinhos. Seus principais desafios são conectividade desigual, letramento digital dos usuários e segurança dos dados sensíveis de saúde.",
+      "conceptualFoundation": "SUS (Lei nº 8.080/1990) e regulamentação permanente da telessaúde (Lei nº 14.510/2022).",
+      "resolutionStrategy": "Busque a alternativa que apresente a telessaúde como ferramenta complementar de equidade e ampliação de acesso — não como substituta total de hospitais ou atendimentos presenciais de urgência.",
+      "trapAnalysis": "Distratores extremos sugerem o fechamento de postos de saúde físicos ou afirmam que a telessaúde é vedada no setor público brasileiro.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "substituir integralmente todas as unidades de urgência, cirurgias e hospitais físicos, encerrando o atendimento presencial na rede pública.",
+          "distractorAnalysis": "Incorreta. A telessaúde é complementar e não substitui exames físicos essenciais, emergências nem procedimentos hospitalares."
+        },
+        {
+          "letter": "B",
+          "text": "restringir o atendimento digital exclusivamente a beneficiários de planos privados, vedando seu uso em municípios da Amazônia e do semiárido.",
+          "distractorAnalysis": "Incorreta. A telessaúde é autorizada e estratégica justamente no SUS, sobretudo em regiões remotas e com escassez de especialistas."
+        },
+        {
+          "letter": "C",
+          "text": "reduzir barreiras geográficas e tempo de espera por especialistas em regiões vulneráveis ou remotas, fortalecendo a atenção primária de forma complementar ao atendimento presencial.",
+          "distractorAnalysis": "Correta. Aponta o ganho real de equidade, resolutividade e eficiência assistencial da saúde digital no SUS."
+        },
+        {
+          "letter": "D",
+          "text": "transferir automaticamente prontuários médicos públicos para empresas de publicidade comercial como forma de custear servidores.",
+          "distractorAnalysis": "Incorreta. Dados de saúde são dados pessoais sensíveis e protegidos por sigilo médico e pela LGPD; seu uso publicitário indevido é ilícito."
+        },
+        {
+          "letter": "E",
+          "text": "eliminar a necessidade de saneamento básico e vacinação, visto que diagnósticos remotos impedem a transmissão biológica de doenças infecciosas.",
+          "distractorAnalysis": "Incorreta. Prevenção primária (vacinas, saneamento) permanece indispensável para reduzir carga de doenças."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A telessaúde amplia o acesso a especialistas e qualifica a atenção primária de maneira complementar ao cuidado presencial."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-019",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 19,
+      "questionType": "educacao_tecnologia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O avanço da educação digital e do letramento midiático nas escolas públicas brasileiras tornou-se prioridade diante da disseminação de desinformação, golpes virtuais e mudanças no mercado de trabalho. Sobre o conceito contemporâneo de educação digital no Brasil, assinale a alternativa correta:",
+      "objectiveExplanation": "Educação digital vai além de entregar equipamentos ou ensinar aplicativos básicos: envolve pensamento computacional, cultura digital crítica, segurança online, proteção de dados pessoais e capacidade de avaliar fontes informacionais.",
+      "deepExplanation": "A Política Nacional de Educação Digital (Lei nº 14.533/2023) e o complemento à BNCC para a Computação estruturam a formação de crianças e jovens em eixos que vão muito além do acesso instrumental à internet. A simples entrega de tablets ou laboratórios sem formação docente, conectividade pedagógica de qualidade e currículo crítico não resolve o fosso digital (digital divide). A escola assume papel crucial na formação de cidadãos capazes de identificar discursos de ódio, desinformação, riscos de exposição excessiva e uso ético da tecnologia.",
+      "conceptualFoundation": "Política Nacional de Educação Digital (Lei nº 14.533/2023) e BNCC Computação.",
+      "resolutionStrategy": "Diferencie 'acesso físico a telas' de 'educação digital crítica e cidadã' (pensamento computacional, letramento midiático, ética e segurança online).",
+      "trapAnalysis": "A banca explora o mito de que jovens 'nativos digitais' já dominam naturalmente leitura crítica de fontes, segurança cibernética e pensamento computacional sem mediação escolar.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Limita-se à distribuição de smartphones aos alunos para uso livre durante as aulas, prescindindo de formação docente e mediação pedagógica.",
+          "distractorAnalysis": "Incorreta. Equipamento sem propósito pedagógico e formação de professores tende a gerar distração e não reduz desigualdades de aprendizagem."
+        },
+        {
+          "letter": "B",
+          "text": "É considerada desnecessária para crianças e adolescentes, uma vez que os chamados 'nativos digitais' desenvolvem espontaneamente senso crítico e domínio de segurança cibernética.",
+          "distractorAnalysis": "Incorreta. Familiaridade operacional com redes sociais não equivale a letramento midiático, checagem de fatos ou proteção contra golpes virtuais."
+        },
+        {
+          "letter": "C",
+          "text": "Substitui o ensino de leitura, escrita e matemática básica, pois sistemas de inteligência artificial eliminaram a utilidade da alfabetização tradicional.",
+          "distractorAnalysis": "Incorreta. A leitura crítica e o raciocínio lógico-matemático são pré-requisitos ainda mais essenciais para operar criticamente tecnologias de IA."
+        },
+        {
+          "letter": "D",
+          "text": "Integra inclusão digital, pensamento computacional, ética tecnológica e letramento midiático, capacitando o estudante a avaliar fontes, proteger dados e utilizar ferramentas digitais de forma crítica e cidadã.",
+          "distractorAnalysis": "Correta. Captura fielmente os eixos estruturais da educação digital contemporânea previstos na Lei nº 14.533/2023."
+        },
+        {
+          "letter": "E",
+          "text": "Tem por meta exclusivamente formar programadores para empresas estrangeiras, descartando temas como cidadania digital e combate ao cyberbullying.",
+          "distractorAnalysis": "Incorreta. A educação digital possui forte dimensão cidadã, socioemocional e ética (privacidade, cyberbullying, desinformação)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A educação digital abrange conectividade com fins pedagógicos, pensamento computacional, ética, segurança online e letramento midiático."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-020",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 20,
+      "questionType": "meio_ambiente_desenvolvimento",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No enfrentamento ao desmatamento ilegal e à degradação de biomas brasileiros como a Amazônia, o Cerrado e a Caatinga, políticas modernas vêm associando fiscalização ambiental à promoção da bioeconomia e do Pagamento por Serviços Ambientais (PSA). Essa abordagem busca:",
+      "objectiveExplanation": "A bioeconomia e o PSA buscam gerar renda sustentável com a floresta em pé, valorizando economicamente serviços ecossistêmicos (regulação climática, água, biodiversidade) e cadeias produtivas locais de comunidades tradicionais e produtores responsáveis.",
+      "deepExplanation": "A repressão ao desmatamento ilegal (grilagem, garimpo ilícito, extração clandestina de madeira) é indispensável, mas especialistas apontam que precisa ser acompanhada por alternativas econômicas viáveis. A bioeconomia utiliza recursos biológicos de forma sustentável e intensiva em ciência, inovação e saberes tradicionais (açaí, cacau, castanha, óleos vegetais, fármacos, biotecnologia). Já o Pagamento por Serviços Ambientais (Lei nº 14.119/2021) remunera quem preserva ou recupera áreas que geram benefícios coletivos, como manutenção de nascentes e estoque de carbono.",
+      "conceptualFoundation": "Política Nacional de Pagamento por Serviços Ambientais (Lei nº 14.119/2021) e bioeconomia sustentável.",
+      "resolutionStrategy": "Identifique a lógica de conciliação entre conservação ambiental e desenvolvimento socioeconômico ('floresta em pé valendo mais do que derrubada').",
+      "trapAnalysis": "A banca costuma contrapor preservação ambiental ao desenvolvimento econômico como se fossem incompatíveis, ou definir bioeconomia erroneamente como conversão de florestas nativas em monoculturas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "extinguir toda atividade humana em áreas rurais da Amazônia e do Cerrado, proibindo o extrativismo sustentável praticado por comunidades tradicionais.",
+          "distractorAnalysis": "Incorreta. A bioeconomia valoriza exatamente o protagonismo e a geração de renda de populações locais e comunidades tradicionais com manejo sustentável."
+        },
+        {
+          "letter": "B",
+          "text": "substituir a fiscalização ambiental pública por incentivos exclusivos ao desmatamento planejado para ampliação de pastagens extensivas.",
+          "distractorAnalysis": "Incorreta. Contraria frontalmente a política de desmatamento zero e a conservação de serviços ecossistêmicos."
+        },
+        {
+          "letter": "C",
+          "text": "concentrar os recursos de preservação exclusivamente em países europeus temperados, excluindo biomas tropicais brasileiros como a Caatinga.",
+          "distractorAnalysis": "Incorreta. A Caatinga, o Cerrado e a Amazônia são biomas estratégicos brasileiros para clima, biodiversidade e PSA."
+        },
+        {
+          "letter": "D",
+          "text": "definir bioeconomia como a conversão de mata nativa em mineração ilegal e monoculturas exportadoras de baixa tecnologia.",
+          "distractorAnalysis": "Incorreta. Bioeconomia sustentável baseia-se em biodiversidade conservada, inovação científica e baixo impacto ambiental."
+        },
+        {
+          "letter": "E",
+          "text": "gerar renda e inovação com a vegetação conservada, remunerando agentes que protegem serviços ecossistêmicos — como recursos hídricos e carbono — e fortalecendo cadeias produtivas sustentáveis.",
+          "distractorAnalysis": "Correta. Sintetiza perfeitamente o papel complementar da bioeconomia e do PSA no desenvolvimento sustentável."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Bioeconomia e PSA valorizam economicamente a conservação da vegetação nativa e remuneram serviços ecossistêmicos estratégicos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-021",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 21,
+      "questionType": "geopolitica_tecnologica",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A rivalidade estratégica entre Estados Unidos e China tem assumido forte dimensão tecnológica, tendo os semicondutores (chips avançados) como um de seus principais pontos de tensão. A importância crítica dessa indústria decorre do fato de que os semicondutores:",
+      "objectiveExplanation": "Semicondutores de ponta são componentes essenciais para inteligência artificial, telecomunicações 5G, indústria automotiva, sistemas de defesa e computação em nuvem; sua produção mais avançada é altamente concentrada geograficamente, especialmente em Taiwan e na Coreia do Sul.",
+      "deepExplanation": "A chamada 'guerra dos chips' envolve controles de exportação, restrições a máquinas de litografia avançada (produzidas, por exemplo, pela holandesa ASML) e subsídios bilionários para industrialização doméstica (como o CHIPS and Science Act nos EUA). O risco geopolítico concentra-se sobretudo no Estreito de Taiwan, pois a ilha abriga a principal fundição global de chips sub-nanométricos (TSMC). Assim, semicondutores deixaram de ser mero item comercial e passaram a ser tratados como ativo de segurança nacional.",
+      "conceptualFoundation": "Geopolítica dos semicondutores, segurança nacional tecnológica e rivalidade sino-americana.",
+      "resolutionStrategy": "Identifique a dupla característica que torna os semicondutores foco de tensão: ubiquidade estratégica (IA, defesa, carros, telecom) + concentração extrema da cadeia produtiva (especialmente Taiwan).",
+      "trapAnalysis": "Armadilha comum é afirmar que o Brasil ou a África lideram a fabricação de chips de última geração, ou que os EUA deixaram de adotar medidas protecionistas/subsídios em nome do livre-comércio absoluto.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "sustentam setores essenciais como inteligência artificial, defesa, telecomunicações e indústria automotiva, ao passo que a fabricação dos chips mais avançados apresenta extrema concentração geográfica, gerando vulnerabilidade estratégica.",
+          "distractorAnalysis": "Correta. Explica com precisão tanto o papel tecnológico transversal dos chips quanto o risco geopolítico derivado da concentração fabril (como em Taiwan)."
+        },
+        {
+          "letter": "B",
+          "text": "são utilizados unicamente em aparelhos de entretenimento doméstico sem relevância para sistemas militares, aeroespaciais ou de computação em nuvem.",
+          "distractorAnalysis": "Incorreta. Chips avançados são o coração da defesa moderna, satélites, data centers de IA e redes de telecomunicações."
+        },
+        {
+          "letter": "C",
+          "text": "têm sua produção mais avançada pulverizada de modo equilibrado entre todos os países sul-americanos e africanos, eliminando riscos de interrupção.",
+          "distractorAnalysis": "Incorreta. A manufatura de ponta é altamente concentrada em poucos polos no Leste Asiático (sobretudo Taiwan e Coreia do Sul), EUA e Europa em equipamentos específicos."
+        },
+        {
+          "letter": "D",
+          "text": "são comercializados em regime de livre-comércio irrestrito, sem qualquer subsídio estatal ou restrição de exportação imposta por grandes potências.",
+          "distractorAnalysis": "Incorreta. O setor é alvo intenso de subsídios industriais bilionários e controles rígidos de exportação por razões de segurança nacional."
+        },
+        {
+          "letter": "E",
+          "text": "serão completamente substituídos por engrenagens mecânicas analógicas até o final desta década devido às metas do Acordo de Paris.",
+          "distractorAnalysis": "Incorreta. A transição energética e a digitalização aumentam — e não reduzem — a demanda por semicondutores eficientes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Semicondutores são críticos para IA, defesa e infraestrutura digital, e sua concentração produtiva os transforma em eixo central da rivalidade geopolítica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-022",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 22,
+      "questionType": "demografia_politicas_publicas",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Os dados definitivos do Censo Demográfico de 2022, divulgados pelo IBGE, confirmaram o ritmo acelerado de envelhecimento populacional e a queda da fecundidade no Brasil, aproximando o país do fim do chamado 'bônus demográfico'. Do ponto de vista das políticas públicas, essa transformação impõe principalmente o desafio de:",
+      "objectiveExplanation": "O envelhecimento acelerado altera a razão de dependência: menos jovens ingressando no mercado de trabalho e mais idosos demandando aposentadoria, cuidados continuados e serviços de saúde voltados a doenças crônicas.",
+      "deepExplanation": "O Censo 2022 registrou população brasileira de cerca de 203 milhões de habitantes, menor taxa de crescimento demográfico da série histórica e expressivo aumento da idade mediana (35 anos). A redução da base da pirâmide etária e o alargamento do topo pressionam o financiamento previdenciário de repartição (menos contribuintes ativos por beneficiário), exigem reestruturação do SUS para atendimento geriátrico e doenças crônicas, além de políticas de produtividade, qualificação e economia do cuidado (care economy).",
+      "conceptualFoundation": "Transição demográfica brasileira — Censo Demográfico IBGE 2022.",
+      "resolutionStrategy": "Relacione queda da natalidade + aumento da expectativa de vida = envelhecimento populacional = pressão sobre Previdência, saúde crônica e produtividade econômica.",
+      "trapAnalysis": "A banca costuma sugerir que o Censo 2022 apontou explosão demográfica jovem ou que o envelhecimento reduz a demanda por serviços públicos de saúde.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "reduzir drasticamente os investimentos no SUS, uma vez que a população idosa apresenta menor incidência de doenças crônicas e internações hospitalares.",
+          "distractorAnalysis": "Incorreta. Populações mais envelhecidas tendem a demandar mais cuidados contínuos, atenção a doenças crônicas e reabilitação."
+        },
+        {
+          "letter": "B",
+          "text": "adaptar a Previdência Social, ampliar serviços de saúde para condições crônicas e cuidados de longa duração e elevar a produtividade da força de trabalho.",
+          "distractorAnalysis": "Correta. Resume com clareza os impactos fiscais, sanitários e econômicos do envelhecimento apontado pelo Censo 2022."
+        },
+        {
+          "letter": "C",
+          "text": "expandir imediatamente creches e maternidades públicas em ritmo superior ao do século XX devido ao forte aumento da taxa de fecundidade.",
+          "distractorAnalysis": "Incorreta. A taxa de fecundidade brasileira caiu abaixo da taxa de reposição (2,1 filhos por mulher)."
+        },
+        {
+          "letter": "D",
+          "text": "encerrar políticas de qualificação profissional para trabalhadores acima de 50 anos, considerando a ampliação permanente da base jovem da pirâmide etária.",
+          "distractorAnalysis": "Incorreta. Com a força de trabalho mais velha, políticas de aprendizagem ao longo da vida e inclusão etária tornam-se estratégicas."
+        },
+        {
+          "letter": "E",
+          "text": "preparar a infraestrutura urbana para um crescimento populacional explosivo, pois o Censo 2022 registrou a maior taxa de crescimento anual da história brasileira.",
+          "distractorAnalysis": "Incorreta. O Censo 2022 registrou a menor taxa média geométrica de crescimento anual desde o primeiro censo de 1872 (0,52% ao ano)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O Censo 2022 confirmou a aceleração do envelhecimento populacional, exigindo adaptação previdenciária, sanitária e de produtividade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-023",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 23,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A transição do modelo produtivo tradicional para a chamada economia circular é apontada como estratégia central para reduzir a pressão sobre recursos naturais e o volume de resíduos urbanos. Em contraste com a economia linear, a economia circular prioriza:",
+      "objectiveExplanation": "Enquanto a economia linear segue o fluxo 'extrair–produzir–descartar', a economia circular busca manter produtos, componentes e materiais em uso pelo maior tempo possível por meio de ecodesign, durabilidade, reparo, reutilização, logística reversa e reciclagem.",
+      "deepExplanation": "A economia circular dialoga diretamente com a Política Nacional de Resíduos Sólidos brasileira (Lei nº 12.305/2010), que consagra a responsabilidade compartilhada pelo ciclo de vida dos produtos e instrumentos como a logística reversa (obrigatória para agrotóxicos, pilhas, baterias, pneus, óleos lubrificantes, lâmpadas e eletroeletrônicos). Na lógica circular, o resíduo de um processo torna-se insumo de outro, reduzindo aterros e lixões, além de diminuir a extração de matéria-prima virgem e a emissão de metano.",
+      "conceptualFoundation": "Economia circular e Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010 — logística reversa).",
+      "resolutionStrategy": "Lembre-se do contraste clássico: linear = linha reta até o lixo (extrair, produzir, descartar); circular = ciclo contínuo (projetar para durar, reparar, reutilizar, reciclar).",
+      "trapAnalysis": "A banca costuma reduzir a economia circular apenas à queima de lixo ou à reciclagem pós-descarte, ignorando as etapas prioritárias de redução, durabilidade e combate à obsolescência programada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o encurtamento planejado da vida útil dos produtos (obsolescência programada) para estimular compras contínuas e maior giro industrial.",
+          "distractorAnalysis": "Incorreta. A obsolescência programada é característica típica da economia linear predatória, combatida pela economia circular."
+        },
+        {
+          "letter": "B",
+          "text": "o depósito de todos os resíduos sólidos urbanos e industriais em lixões a céu aberto para reduzir custos imediatos de coleta seletiva.",
+          "distractorAnalysis": "Incorreta. Lixões são proibidos pela PNRS e causam grave contaminação ambiental e problemas de saúde pública."
+        },
+        {
+          "letter": "C",
+          "text": "a extensão da vida útil dos materiais por meio de projeto durável, reparo, reutilização, logística reversa e reciclagem, minimizando o descarte e a extração de matéria-prima virgem.",
+          "distractorAnalysis": "Correta. Expressa com precisão o conceito ampliado e correto de economia circular."
+        },
+        {
+          "letter": "D",
+          "text": "a substituição imediata de toda reciclagem pela incineração simples de plásticos e resíduos eletrônicos em áreas residenciais.",
+          "distractorAnalysis": "Incorreta. Queima sem controle gera poluentes tóxicos e desperdiça materiais recuperáveis; a hierarquia prioriza não geração, redução, reutilização e reciclagem."
+        },
+        {
+          "letter": "E",
+          "text": "a transferência integral dos custos de descarte de embalagens e baterias exclusivamente aos cidadãos consumidores, isentando fabricantes e importadores.",
+          "distractorAnalysis": "Incorreta. A PNRS adota responsabilidade compartilhada pelo ciclo de vida, envolvendo fabricantes, importadores, distribuidores, comerciantes, poder público e consumidores."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A economia circular rompe a lógica linear de descarte, priorizando durabilidade, reutilização, reparo, logística reversa e reciclagem."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-024",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01", "ATUAL-SOC-01"],
+      "questionNumber": 24,
+      "questionType": "meio_ambiente_urbano",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O aumento da frequência e intensidade de eventos climáticos extremos no Brasil — como chuvas concentradas devastadoras, enchentes urbanas e secas históricas em diferentes regiões — evidencia a urgência de políticas de adaptação climática. Em relação ao conceito de 'cidades-esponja' e soluções baseadas na natureza (SbN), assinale a alternativa correta:",
+      "objectiveExplanation": "Soluções baseadas na natureza e o conceito de 'cidades-esponja' buscam restaurar a permeabilidade do solo e a absorção hídrica urbana por meio de parques alagáveis, jardins de chuva, preservação de matas ciliares e drenagem sustentável, reduzindo o impacto de enchentes.",
+      "deepExplanation": "A urbanização tradicional impermeabiliza o solo com asfalto e concreto e canaliza rios em galerias rígidas, acelerando o escoamento superficial e agravando inundações durante chuvas extremas. O modelo de 'cidade-esponja' combina infraestrutura cinza (drenagem e diques) com infraestrutura verde e azul: pavimentos permeáveis, telhados verdes, biovaletas, parques lineares que armazenam água temporariamente e renaturalização de cursos d'água. Além de conter cheias, essas medidas amenizam ilhas de calor e recarregam lençóis freáticos em períodos de estiagem.",
+      "conceptualFoundation": "Adaptação climática urbana, resiliência hídrica e Soluções baseadas na Natureza (SbN / cidades-esponja).",
+      "resolutionStrategy": "Associe 'esponja' à capacidade de absorver, reter e infiltrar água no solo urbano, em oposição à impermeabilização excessiva de asfalto e concreto.",
+      "trapAnalysis": "Erro frequente é imaginar que 'cidades-esponja' envolve impermeabilizar ainda mais o solo, retificar/tampar rios ou erguer apenas grandes muros de concreto.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Consistem em canalizar subterraneamente todos os rios urbanos sob avenidas asfaltadas para eliminar qualquer área vegetada em fundos de vale.",
+          "distractorAnalysis": "Incorreta. A canalização rígida e o tamponamento de rios são práticas tradicionais que frequentemente agravam inundações a jusante."
+        },
+        {
+          "letter": "B",
+          "text": "Baseiam-se exclusivamente na construção de represas hidrelétricas gigantes em áreas centrais de alta densidade habitacional.",
+          "distractorAnalysis": "Incorreta. Não se trata de grandes hidrelétricas urbanas, mas de pequenas e médias soluções distribuídas de retenção e infiltração hídrica."
+        },
+        {
+          "letter": "C",
+          "text": "Têm por objetivo aumentar a impermeabilização de calçadas e praças para acelerar ao máximo o escoamento de água até os córregos.",
+          "distractorAnalysis": "Incorreta. O objetivo é desacelerar e absorver parte da água da chuva, reduzindo o pico de vazão que provoca alagamentos."
+        },
+        {
+          "letter": "D",
+          "text": "Utilizam infraestrutura verde e azul — como parques alagáveis, jardins de chuva e pavimentos permeáveis — para absorver e reter água pluvial, mitigando enchentes e ilhas de calor.",
+          "distractorAnalysis": "Correta. Define com exatidão o conceito de cidades-esponja e soluções baseadas na natureza."
+        },
+        {
+          "letter": "E",
+          "text": "Eliminam integralmente a necessidade de defesa civil, alertas meteorológicos e planos de retirada de famílias em áreas de encosta íngreme.",
+          "distractorAnalysis": "Incorreta. Adaptação urbana e gestão de risco são complementares: sistemas de alerta precoce, defesa civil e realocação de áreas de risco continuam essenciais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Cidades-esponja e SbN integram áreas permeáveis, parques alagáveis e vegetação para reter águas pluviais e aumentar a resiliência climática urbana."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-025",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01", "ATUAL-GLOB-01"],
+      "questionNumber": 25,
+      "questionType": "conceito_socioambiental",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos debates contemporâneos da ONU e da sociedade civil brasileira sobre mudanças climáticas, ganhou destaque a expressão 'racismo ambiental' no interior da agenda de justiça climática. Esse conceito descreve:",
+      "objectiveExplanation": "Racismo ambiental refere-se à distribuição desigual e desproporcional dos impactos ambientais negativos e da falta de infraestrutura de proteção, que atingem com maior severidade populações periféricas, negras, indígenas e tradicionais.",
+      "deepExplanation": "Cunhado nos Estados Unidos na década de 1980 pelo ativista Benjamin Chavis e amplamente consolidado nos estudos socioambientais e relatórios climáticos globais, o conceito de racismo ambiental evidencia que eventos climáticos e riscos ecológicos não afetam todos os grupos sociais da mesma forma. Embora contribuam menos para as emissões globais de carbono, comunidades negras, indígenas, quilombolas e moradores de periferias urbanas concentram maior exposição a enchentes, deslizamentos, escassez de saneamento, ilhas de calor e instalações poluentes, somada a menor capacidade de recuperação pós-desastre.",
+      "conceptualFoundation": "Justiça climática, desigualdade socioespacial e conceito sociológico de racismo ambiental.",
+      "resolutionStrategy": "Identifique o eixo sociológico central: assimetria de vulnerabilidade (quem menos emite ou tem menos poder político frequentemente sofre mais com desastres, poluição e falta de saneamento).",
+      "trapAnalysis": "Armadilha comum é interpretar literalmente 'racismo' como fenômeno biológico da natureza ou dizer que o conceito implica culpabilizar fenômenos meteorológicos por intenção discriminatória.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a afirmação de que fenômenos climáticos naturais, como tempestades e furacões, possuem capacidade biológica de selecionar vítimas por critérios genéticos.",
+          "distractorAnalysis": "Incorreta. Os eventos físicos são cegos; a desigualdade decorre de fatores sociais, urbanos, históricos e de infraestrutura que determinam onde cada grupo vive e qual proteção recebe."
+        },
+        {
+          "letter": "B",
+          "text": "a proibição legal de comunidades indígenas e quilombolas participarem de audiências públicas sobre licenciamento ambiental em seus territórios.",
+          "distractorAnalysis": "Incorreta. Ao contrário, normas internacionais como a Convenção 169 da OIT garantem consulta prévia, livre e informada a povos indígenas e tradicionais."
+        },
+        {
+          "letter": "C",
+          "text": "um programa governamental que prioriza obras de drenagem exclusivamente em bairros de alto padrão para aumentar a arrecadação imobiliária.",
+          "distractorAnalysis": "Incorreta. Isso seria exemplo de desigualdade de política pública, não a definição de programa oficial denominado racismo ambiental."
+        },
+        {
+          "letter": "D",
+          "text": "a tese de que países industrializados não sofrem nenhum tipo de impacto econômico em decorrência do aquecimento global.",
+          "distractorAnalysis": "Incorreta. Países ricos também enfrentam perdas com calor extremo, incêndios e inundações, embora possuam maior capacidade financeira e tecnológica de adaptação."
+        },
+        {
+          "letter": "E",
+          "text": "a incidência desproporcional de riscos ambientais, poluição, precariedade de saneamento e impactos de eventos climáticos extremos sobre populações negras, indígenas, tradicionais e periféricas.",
+          "distractorAnalysis": "Correta. Expressa de maneira técnica e consagrada o conceito de racismo ambiental no debate sobre justiça climática."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O conceito de racismo ambiental descreve como injustiças socioespaciais e climáticas recaem desproporcionalmente sobre grupos racializados e vulneráveis."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-026",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 26,
+      "questionType": "geopolitica_alimentos",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Conflitos armados recentes em regiões estratégicas — como a guerra na Ucrânia e tensões no Mar Vermelho — reacenderam o alerta internacional sobre a segurança alimentar global. Considerando a inserção do agronegócio brasileiro nesse cenário, assinale a alternativa correta:",
+      "objectiveExplanation": "Embora seja um dos maiores produtores e exportadores mundiais de alimentos (como soja, milho, café e carnes), o Brasil apresenta alta dependência de importações de fertilizantes minerais (especialmente potássio e nitrogenados), o que o torna vulnerável a choques geopolíticos e logísticos externos.",
+      "deepExplanation": "A guerra na Ucrânia evidenciou uma vulnerabilidade estrutural do sistema alimentar mundial: tanto Rússia quanto Ucrânia são grandes exportadores de grãos, e Rússia e Belarus respondem por parcela relevante dos fertilizantes globais. Mesmo sendo potência agroexportadora essencial à segurança alimentar de dezenas de países, o Brasil importa mais de 80% dos fertilizantes que consome (com destaque para cloreto de potássio, ureia/nitrogenados e fosfatados). Por isso, o Plano Nacional de Fertilizantes busca ampliar produção doméstica, diversificar fornecedores e estimular bioinsumos.",
+      "conceptualFoundation": "Segurança alimentar global, comércio agrícola internacional e vulnerabilidade externa em fertilizantes (Plano Nacional de Fertilizantes).",
+      "resolutionStrategy": "Identifique o paradoxo clássico cobrado em concursos sobre o Brasil: grande potência exportadora de alimentos, porém fortemente dependente da importação de fertilizantes.",
+      "trapAnalysis": "A banca costuma induzir o candidato a pensar que, por ser grande exportador de alimentos, o Brasil é autossuficiente em toda a cadeia agrícola (inclusive adubos e defensivos).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apesar de atuar como grande exportador mundial de alimentos, o Brasil depende fortemente da importação de fertilizantes minerais, ficando exposto a choques de preço e rupturas logísticas causadas por conflitos externos.",
+          "distractorAnalysis": "Correta. Retrata fielmente o paradoxo estrutural do agronegócio brasileiro frente às crises geopolíticas globais."
+        },
+        {
+          "letter": "B",
+          "text": "O Brasil é autossuficiente na produção de potássio, nitrogênio e fósforo, não sofrendo qualquer impacto de guerras ou sanções no mercado de fertilizantes.",
+          "distractorAnalysis": "Incorreta. O Brasil importa mais de 80% dos fertilizantes utilizados em suas lavouras."
+        },
+        {
+          "letter": "C",
+          "text": "Conflitos no Leste Europeu afetam exclusivamente a indústria de moda e turismo, sem repercussão sobre preços de trigo, milho ou óleos vegetais.",
+          "distractorAnalysis": "Incorreta. Ucrânia e Rússia são atores-chave na exportação de trigo, milho, óleo de girassol e fertilizantes."
+        },
+        {
+          "letter": "D",
+          "text": "A insegurança alimentar contemporânea resulta exclusivamente da falta física absoluta de produção mundial de calorias, inexistindo fatores de desigualdade de renda ou conflito.",
+          "distractorAnalysis": "Incorreta. Segundo a FAO/ONU, o mundo produz alimentos suficientes; a fome decorre sobretudo de conflitos, pobreza, desigualdade de acesso e choques climáticos."
+        },
+        {
+          "letter": "E",
+          "text": "O bloqueio de rotas marítimas estratégicas reduz os custos de frete internacional de grãos e acelera o abastecimento de países dependentes de importações.",
+          "distractorAnalysis": "Incorreta. Bloqueios obrigam desvios mais longos (ex.: contorno da África pelo Cabo da Boa Esperança), elevando seguros, fretes e prazos de entrega."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O Brasil é grande exportador agrícola, mas altamente dependente de fertilizantes importados, expondo-se a choques geopolíticos internacionais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-027",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 27,
+      "questionType": "trabalho_sociedade",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A expansão das plataformas digitais de intermediação de transporte, entregas e serviços deu origem à chamada gig economy (ou 'uberização' do trabalho). Esse fenômeno tem gerado intensos debates jurídicos e sociais no Brasil e no mundo principalmente em torno:",
+      "objectiveExplanation": "A discussão central envolve o equilíbrio entre flexibilidade de horários e geração de renda, de um lado, e proteção previdenciária, remuneração mínima, transparência dos algoritmos de bloqueio/avaliação e segurança no trabalho, de outro.",
+      "deepExplanation": "A plataformização do trabalho ampliou a absorção de mão de obra em momentos de desemprego e trouxe autonomia aparente na definição de jornadas. Entretanto, estudos da OIT e do IBGE apontam desafios relevantes: longas jornadas efetivas para compensar taxas e custos operacionais, ausência de cobertura previdenciária regular (quando o trabalhador não contribui como MEI ou individual), exposição a acidentes viários e o chamado 'gerenciamento algorítmico' opaco (definição dinâmica de tarifas, distribuição de corridas e descredenciamento unilateral).",
+      "conceptualFoundation": "Mundo do trabalho contemporâneo, plataformização/gig economy e debates sobre proteção previdenciária e transparência algorítmica.",
+      "resolutionStrategy": "Busque a alternativa que retrate a tensão real do fenômeno (autonomia/renda vs. precarização/proteção social/opacidade algorítmica), evitando extremos ideológicos.",
+      "trapAnalysis": "A banca costuma oferecer alternativas caricatas que dizem que motoristas e entregadores possuem vínculo estatutário público ou que todos os aplicativos já foram banidos no Brasil.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "da proibição definitiva de aplicativos de transporte individual e entrega de alimentos em todo o território brasileiro desde 2020.",
+          "distractorAnalysis": "Incorreta. Os aplicativos operam legalmente e com grande penetração econômica no país."
+        },
+        {
+          "letter": "B",
+          "text": "da busca de equilíbrio entre flexibilidade operacional e garantias sociais, abrangendo contribuição previdenciária, remuneração justa, segurança viária e transparência nas decisões algorítmicas.",
+          "distractorAnalysis": "Correta. Expressa com sobriedade e precisão técnica o cerne do debate contemporâneo sobre o trabalho por plataformas."
+        },
+        {
+          "letter": "C",
+          "text": "da redução automática de jornadas semanais para menos de 10 horas com garantia salarial vitalícia paga pelo Tesouro Nacional.",
+          "distractorAnalysis": "Incorreta. Trabalhadores de plataforma frequentemente cumprem jornadas extensas para compor renda e não recebem salário vitalício estatal."
+        },
+        {
+          "letter": "D",
+          "text": "da inexistência de qualquer controle ou incentivo algorítmico sobre preços, metas, aceitação de corridas ou permanência do trabalhador na plataforma.",
+          "distractorAnalysis": "Incorreta. As plataformas exercem forte gestão algorítmica sobre preços dinâmicos, ranqueamentos, incentivos e suspensões."
+        },
+        {
+          "letter": "E",
+          "text": "da conversão automática de todos os entregadores e motoristas em servidores públicos efetivos submetidos ao regime estatutário federal.",
+          "distractorAnalysis": "Incorreta. Trata-se de atividade privada de intermediação digital, sem qualquer relação com ingresso no serviço público estatutário."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O debate sobre a gig economy concentra-se em conciliar flexibilidade de trabalho com proteção previdenciária, segurança, remuneração e transparência algorítmica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-028",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01", "ATUAL-SOC-01"],
+      "questionNumber": 28,
+      "questionType": "conceito_estrategico",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos acordos internacionais sobre descarbonização e nas diretrizes da Organização Internacional do Trabalho (OIT), consolidou-se o conceito de 'transição justa' (just transition). Esse princípio orienta que a passagem para uma economia de baixo carbono deve:",
+      "objectiveExplanation": "A transição justa assegura que a substituição de setores fósseis e altamente emissores seja socialmente inclusiva, promovendo requalificação profissional, proteção social, diálogo com trabalhadores e diversificação econômica das regiões afetadas.",
+      "deepExplanation": "A transição energética e ecológica gera novos empregos verdes (instalação solar/eólica, manutenção de redes, bioeconomia, eficiência energética), mas também pode extinguir ou reduzir postos de trabalho em setores intensivos em carbono (carvão mineral, petróleo, gás e parte da indústria tradicional). O princípio da transição justa — incluído no preâmbulo do Acordo de Paris — estabelece que o ônus da descarbonização não deve recair sobre trabalhadores e comunidades mais vulneráveis, exigindo planejamento estatal, qualificação técnica, proteção social e desenvolvimento econômico regional alternativo.",
+      "conceptualFoundation": "Princípio da Transição Justa (Preâmbulo do Acordo de Paris e Diretrizes da OIT para uma transição justa para todos).",
+      "resolutionStrategy": "Lembre-se do adjetivo 'justa': conecta meio ambiente (economia verde) à justiça social (proteção e requalificação de trabalhadores e regiões dependentes de fósseis).",
+      "trapAnalysis": "Armadilha comum é confundir transição justa com adiamento indefinido das metas climáticas ou com a demissão abrupta de trabalhadores de setores fósseis sem qualquer política de recolocação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "adiar indefinidamente qualquer redução no uso de carvão e petróleo até que não existam mais trabalhadores empregados globalmente.",
+          "distractorAnalysis": "Incorreta. A transição justa busca acelerar a descarbonização com inclusão social, não paralisar a ação climática."
+        },
+        {
+          "letter": "B",
+          "text": "substituir instantaneamente toda a força de trabalho de áreas petrolíferas por automação robótica, sem oferecer proteção social ou formação técnica.",
+          "distractorAnalysis": "Incorreta. Essa medida geraria exclusão e resistência social, contradizendo diretamente o conceito da OIT."
+        },
+        {
+          "letter": "C",
+          "text": "combinar a descarbonização econômica com requalificação profissional, proteção social, diálogo tripartite e criação de empregos decentes nas regiões e setores afetados.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão os pilares consagrados pela OIT e pelo Acordo de Paris para a transição justa."
+        },
+        {
+          "letter": "D",
+          "text": "restringir os benefícios dos empregos verdes apenas aos países de renda alta, mantendo economias emergentes presas a atividades altamente poluentes.",
+          "distractorAnalysis": "Incorreta. A transição justa possui também dimensão internacional de equidade e apoio ao desenvolvimento sustentável no Sul Global."
+        },
+        {
+          "letter": "E",
+          "text": "transferir os custos integrais da requalificação trabalhista apenas para os sindicatos locais, proibindo políticas públicas de fomento regional.",
+          "distractorAnalysis": "Incorreta. Políticas públicas de financiamento, educação técnica e diversificação regional são elementos essenciais da transição justa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Transição justa integra descarbonização com proteção social, requalificação profissional, diálogo social e criação de empregos decentes."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-029",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 29,
+      "questionType": "seguranca_tecnologia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A incorporação de novas tecnologias nas polícias brasileiras — como câmeras corporais (bodycams) e sistemas de reconhecimento facial em espaços públicos — suscita debates entre eficiência operacional e direitos fundamentais. Sobre os benefícios e limites apontados por especialistas e diretrizes públicas (como as do Ministério da Justiça e Segurança Pública), é correto afirmar que:",
+      "objectiveExplanation": "Câmeras corporais reforçam transparência, cadeia de custódia da prova e proteção tanto do cidadão quanto do policial; já sistemas de reconhecimento facial exigem governança rigorosa, auditoria contra vieses algorítmicos, supervisão humana e respeito a garantias constitucionais para evitar abordagens indevidas.",
+      "deepExplanation": "A segurança pública contemporânea baseia-se em evidências. As câmeras operacionais portáteis (COPs/bodycams) têm potencial comprovado para reduzir uso excessivo da força, diminuir falsas acusações contra policiais e fortalecer a qualidade probatória em processos criminais. O reconhecimento facial, por sua vez, tem auxiliado na localização de foragidos com mandados de prisão em grandes eventos e vias públicas (como no próprio sistema de videomonitoramento inteligente implantado na Bahia), mas estudos técnicos alertam que a tecnologia deve ser usada apenas como indício inicial sujeito à conferência humana rigorosa, dado o risco de falsos positivos e vieses raciais nos bancos de treinamento.",
+      "conceptualFoundation": "Diretrizes sobre uso de câmeras corporais na segurança pública (Portaria MJSP nº 648/2024), reconhecimento facial e direitos fundamentais.",
+      "resolutionStrategy": "Identifique o equilíbrio próprio de provas policiais modernas: valorização da tecnologia para eficiência e transparência, somada à supervisão humana e respeito aos direitos fundamentais.",
+      "trapAnalysis": "Armadilha clássica é tratar o reconhecimento facial como infalível (suficiente para prisão sem verificação) ou afirmar que câmeras corporais servem apenas para punir policiais, desconsiderando a proteção jurídica ao agente de segurança.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "sistemas de reconhecimento facial são matematicamente infalíveis, permitindo a prisão imediata sem qualquer confirmação documental ou verificação humana.",
+          "distractorAnalysis": "Incorreta. Há registros reais de falsos positivos e vieses algorítmicos; a abordagem baseada exclusivamente no alerta eletrônico sem conferência viola o devido processo e a legalidade."
+        },
+        {
+          "letter": "B",
+          "text": "o uso de câmeras corporais prejudica juridicamente o policial honesto, pois gravações de vídeo não podem ser utilizadas como prova de legítima defesa em juízo.",
+          "distractorAnalysis": "Incorreta. Registros audiovisuais preservados sob cadeia de custódia constituem meio legítimo de prova que inclusive respalda a atuação regular e a legítima defesa policial."
+        },
+        {
+          "letter": "C",
+          "text": "tecnologias digitais de vigilância pública dispensam qualquer norma de proteção de dados ou supervisão institucional em razão da prevalência absoluta da eficiência policial.",
+          "distractorAnalysis": "Incorreta. A eficiência não é absoluta; deve harmonizar-se com legalidade, proporcionalidade, privacidade e controle institucional."
+        },
+        {
+          "letter": "D",
+          "text": "câmeras corporais ampliam transparência, qualidade probatória e proteção mútua de cidadãos e agentes, enquanto o reconhecimento facial exige supervisão humana rigorosa e mitigação de vieses para evitar falsos positivos.",
+          "distractorAnalysis": "Correta. Equilibra rigorosamente o potencial operacional da tecnologia com as salvaguardas constitucionais e técnicas indispensáveis."
+        },
+        {
+          "letter": "E",
+          "text": "a utilização de videomonitoramento e reconhecimento facial foi declarada integralmente proibida pelo Congresso Nacional em qualquer situação ou grande evento público.",
+          "distractorAnalysis": "Incorreta. Não há proibição legal absoluta; debate-se a regulamentação com salvaguardas, transparência e auditoria."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "As bodycams qualificam transparência e provas protegendo cidadãos e policiais; o reconhecimento facial exige verificação humana e controle de vieses."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-030",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 30,
+      "questionType": "comercio_internacional",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Concluídas as negociações do texto geral do acordo de associação entre Mercosul e União Europeia em dezembro de 2024 (sujeito a tradução jurídica e ratificação interna pelos parlamentos), intensificou-se o debate sobre seus impactos econômicos e ambientais. Sobre esse acordo birregional, assinale a alternativa correta:",
+      "objectiveExplanation": "Trata-se de um dos maiores acordos comerciais inter-regionais do mundo, combinando redução gradual de tarifas comerciais, diálogo político e compromissos socioambientais — com resistências relevantes sobretudo de setores agrícolas europeus e preocupações industriais em países sul-americanos.",
+      "deepExplanation": "Após cerca de 25 anos de negociações, Mercosul e União Europeia alcançaram conclusão política do acordo em Montevidéu (dezembro de 2024), ainda dependente de processos formais de assinatura e ratificação parlamentar. O tratado visa criar uma ampla área de livre comércio abrangendo mais de 700 milhões de pessoas, reduzindo gradualmente tarifas sobre bens industriais e agropecuários (com cotas específicas para produtos sensíveis como carne bovina e açúcar). No campo ambiental, reforça o compromisso com o Acordo de Paris e regras contra o desmatamento ilegal, embora desperte debates sobre assimetria competitiva industrial e exigências regulatórias europeias.",
+      "conceptualFoundation": "Comércio internacional, integração regional (Mercosul–União Europeia) e cláusulas socioambientais no comércio exterior.",
+      "resolutionStrategy": "Diferencie conclusão política das negociações de vigência automática imediata (exige ratificação) e reconheça as sensibilidades reais dos dois blocos (agro europeu e indústria sul-americana).",
+      "trapAnalysis": "Armadilhas frequentes são afirmar que o acordo já entrou em vigor pleno dispensando parlamentos, que criou moeda única entre os dois blocos ou que eliminou de imediato todas as tarifas e cotas agrícolas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Com a conclusão política das negociações, o acordo passou a vigorar imediatamente sem necessidade de revisão jurídica ou aprovação parlamentar nos países envolvidos.",
+          "distractorAnalysis": "Incorreta. Acordos internacionais dessa magnitude dependem de revisão técnica, assinatura formal e ratificação parlamentar conforme o rito de cada parte."
+        },
+        {
+          "letter": "B",
+          "text": "O tratado prevê a unificação monetária entre os países do Mercosul e da União Europeia, substituindo o real pelo euro até 2030.",
+          "distractorAnalysis": "Incorreta. Trata-se de um acordo de associação e livre comércio, não de união monetária nem integração política supranacional."
+        },
+        {
+          "letter": "C",
+          "text": "O texto extingue quaisquer compromissos climáticos, impedindo que as partes mencionem o Acordo de Paris ou o combate ao desmatamento ilegal em suas relações comerciais.",
+          "distractorAnalysis": "Incorreta. A sustentabilidade ambiental e o cumprimento do Acordo de Paris constituem elementos centrais das negociações e das exigências europeias."
+        },
+        {
+          "letter": "D",
+          "text": "O acordo abrange exclusivamente comércio de serviços digitais, mantendo inalteradas todas as tarifas incidentes sobre bens industriais e produtos agropecuários.",
+          "distractorAnalysis": "Incorreta. A redução gradual e negociada de tarifas de mercadorias industriais e agrícolas é o núcleo econômico do acordo."
+        },
+        {
+          "letter": "E",
+          "text": "Busca reduzir gradualmente barreiras tarifárias e integrar dois grandes mercados sob compromissos socioambientais, enfrentando debates sobre proteção agrícola na Europa e competitividade industrial na América do Sul.",
+          "distractorAnalysis": "Correta. Retrata com equilíbrio e exatidão o estágio, o escopo e as principais tensões político-econômicas do acordo Mercosul–UE."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O acordo Mercosul–UE visa ampliar o comércio birregional com compromissos ambientais, enfrentando sensibilidades agrícolas europeias e industriais sul-americanas."
+      }
+    }
+  ]
+}

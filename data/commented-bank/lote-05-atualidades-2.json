@@ -1,0 +1,1513 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Atualidades)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-031",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01", "ATUAL-SOC-01"],
+      "questionNumber": 31,
+      "questionType": "literalidade_conceitual",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Agenda 2030 da Organização das Nações Unidas (ONU), adotada em 2015, estabeleceu 17 Objetivos de Desenvolvimento Sustentável (ODS) e 169 metas integradas. Sobre os princípios e objetivos da Agenda 2030, assinale a alternativa INCORRETA:",
+      "objectiveExplanation": "A alternativa A está incorreta porque a Agenda 2030 é universal e se aplica tanto a países em desenvolvimento quanto a países desenvolvidos, além de reconhecer que desenvolvimento econômico, inclusão social e proteção ambiental são dimensões indivisíveis.",
+      "deepExplanation": "Diferentemente dos antigos Objetivos de Desenvolvimento do Milênio (ODM, 2000–2015), voltados prioritariamente a nações mais pobres, os 17 ODS da Agenda 2030 possuem caráter universal, integrado e indivisível. Contemplam erradicação da pobreza (ODS 1), fome zero (ODS 2), saúde e bem-estar (ODS 3), educação de qualidade (ODS 4), igualdade de gênero (ODS 5), água potável e saneamento (ODS 6), energia limpa (ODS 7), ação climática (ODS 13), vida na água e terrestre (ODS 14 e 15), paz, justiça e instituições eficazes (ODS 16), entre outros.",
+      "conceptualFoundation": "Agenda 2030 das Nações Unidas — 17 Objetivos de Desenvolvimento Sustentável (ODS).",
+      "resolutionStrategy": "Atenção ao comando negativo ('INCORRETA'). Desconfie de restrições absolutas como 'destinados exclusivamente aos países pobres' ou 'dispensam países ricos'.",
+      "trapAnalysis": "A banca explora a confusão entre os antigos ODM (focados em países em desenvolvimento) e os atuais ODS (universais e obrigatórios como horizonte ético-político para todos os Estados).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os ODS destinam-se exclusivamente aos países de baixa renda, ficando as economias desenvolvidas dispensadas de reduzir desigualdades internas e padrões insustentáveis de consumo.",
+          "distractorAnalysis": "Incorreta (gabarito). A Agenda 2030 é expressamente universal e exige esforços também dos países desenvolvidos (inclusive no ODS 12 — consumo e produção responsáveis)."
+        },
+        {
+          "letter": "B",
+          "text": "A Agenda 2030 integra as dimensões econômica, social e ambiental do desenvolvimento sustentável, adotando o lema de 'não deixar ninguém para trás'.",
+          "distractorAnalysis": "Correta quanto ao fato, logo não é a resposta pedida. Expressa fielmente o tripé integrado e o princípio central de inclusão dos ODS."
+        },
+        {
+          "letter": "C",
+          "text": "O ODS 16 abrange a promoção de sociedades pacíficas e inclusivas, o acesso à justiça para todos e a construção de instituições eficazes e transparentes.",
+          "distractorAnalysis": "Correta quanto ao fato, logo não é a resposta pedida. Reproduz o enunciado oficial do Objetivo 16."
+        },
+        {
+          "letter": "D",
+          "text": "O ODS 6 trata especificamente de assegurar a disponibilidade e a gestão sustentável da água e do saneamento básico para todos.",
+          "distractorAnalysis": "Correta quanto ao fato, logo não é a resposta pedida. Corresponde exatamente ao escopo do Objetivo 6."
+        },
+        {
+          "letter": "E",
+          "text": "A realização das metas da Agenda 2030 pressupõe parcerias globais envolvendo governos, setor privado, academia e sociedade civil (ODS 17).",
+          "distractorAnalysis": "Correta quanto ao fato, logo não é a resposta pedida. O ODS 17 consolida os meios de implementação e parcerias multissetoriais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Ao contrário dos antigos ODM, os ODS da Agenda 2030 são universais e aplicáveis a todos os países, inclusive desenvolvidos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-032",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 32,
+      "questionType": "energia_regional",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A região Nordeste — com destaque para estados como Bahia, Rio Grande do Norte, Piauí e Ceará — consolidou-se como polo nacional de geração de energia eólica e solar fotovoltaica. Contudo, a rápida expansão dessas fontes intermitentes trouxe um desafio técnico e de infraestrutura frequentemente debatido no setor elétrico brasileiro, conhecido como curtailment (corte de geração). Esse fenômeno ocorre quando:",
+      "objectiveExplanation": "O curtailment consiste na redução ou corte compulsório da geração de energia renovável (mesmo havendo vento ou sol disponível), geralmente em razão de limitações nas linhas de transmissão ou de excesso instantâneo de oferta frente à demanda no sistema elétrico.",
+      "deepExplanation": "A intermitência de fontes solar e eólica impõe novos requisitos ao Sistema Interligado Nacional (SIN). A Bahia tornou-se um dos maiores produtores brasileiros de energia eólica e solar, mas a instalação de parques ocorreu em ritmo mais rápido do que a construção de novas linhas de transmissão de alta tensão para escoar essa eletricidade até os grandes centros consumidores do Sudeste/Sul. Quando há congestionamento na rede, o Operador Nacional do Sistema (ONS) determina cortes temporários (curtailment). As soluções estruturais envolvem expansão da transmissão, sistemas de armazenamento em baterias (BESS), gestão da demanda e usos locais como hidrogênio verde e data centers.",
+      "conceptualFoundation": "Transição energética brasileira, integração de fontes renováveis intermitentes ao Sistema Interligado Nacional (SIN) e gargalos de transmissão.",
+      "resolutionStrategy": "Associe curtailment à expressão em inglês 'curtail' (reduzir/cortar): geração disponível desperdiçada por falta de escoamento na rede ou excesso de oferta momentânea.",
+      "trapAnalysis": "A banca pode confundir curtailment com falta de vento/sol por seca ou com proibição ambiental permanente de instalar aerogeradores no Nordeste.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "há ausência total de ventos e radiação solar no semiárido nordestino durante mais de seis meses consecutivos por ano.",
+          "distractorAnalysis": "Incorreta. O semiárido brasileiro destaca-se exatamente pelos altos níveis anuais de irradiação solar e regularidade dos ventos."
+        },
+        {
+          "letter": "B",
+          "text": "o operador do sistema elétrico determina redução temporária da energia gerada por usinas eólicas e solares devido a restrições nas linhas de transmissão ou excesso de oferta em relação à carga consumida.",
+          "distractorAnalysis": "Correta. Define tecnicamente o fenômeno do curtailment e sua relação direta com os gargalos de escoamento e balanceamento do SIN."
+        },
+        {
+          "letter": "C",
+          "text": "a energia produzida por painéis solares é legalmente impedida de ser consumida no mesmo estado onde foi gerada.",
+          "distractorAnalysis": "Incorreta. A energia gerada é integrada ao SIN e pode abastecer consumidores locais e de outras regiões conforme a capacidade da rede."
+        },
+        {
+          "letter": "D",
+          "text": "usinas hidrelétricas são proibidas de operar simultaneamente com usinas solares por risco de combustão espontânea nos reservatórios.",
+          "distractorAnalysis": "Incorreta. Ao contrário, reservatórios hidrelétricos funcionam como importantes 'baterias' complementares às fontes intermitentes."
+        },
+        {
+          "letter": "E",
+          "text": "consumidores residenciais são obrigados por lei a desligar todos os eletrodomésticos sempre que a geração solar atinge seu pico ao meio-dia.",
+          "distractorAnalysis": "Incorreta. O pico solar gera excedente de oferta, incentivando inclusive o consumo e o armazenamento nesse horário, nunca o desligamento forçado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Curtailment é o corte operacional da geração renovável motivado por congestionamento na transmissão ou excesso instantâneo de oferta."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-033",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 33,
+      "questionType": "geopolitica_maritima",
+      "commandType": "complete",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No comércio marítimo global, passagens estreitas conhecidas como chokepoints (gargalos estratégicos) têm enorme impacto sobre os preços de energia e fretes. Analise a sentença: 'O __________ conecta o Golfo Pérsico ao Golfo de Omã, sendo rota vital para exportação mundial de petróleo e gás natural liquefeito; já o __________ liga o Mar Vermelho ao Golfo de Áden, onde ataques e tensões recentes forçaram desvios de navios comerciais pelo sul da África'. As lacunas são corretamente preenchidas, respectivamente, por:",
+      "objectiveExplanation": "O Estreito de Ormuz liga o Golfo Pérsico ao Golfo de Omã (vital para petróleo e GNL); o Estreito de Bab el-Mandeb liga o Mar Vermelho ao Golfo de Áden, dando acesso ao Canal de Suez.",
+      "deepExplanation": "Conhecer os principais gargalos marítimos (chokepoints) é clássico em provas de Atualidades e Geopolítica: (1) Estreito de Ormuz — entre o Irã e Omã/Emirados, escoando cerca de um quinto do petróleo comercializado por mar no mundo; (2) Bab el-Mandeb — entrada sul do Mar Vermelho (entre Iêmen e Djibuti/Eritreia), que alimenta a rota do Canal de Suez entre Ásia e Europa; (3) Estreito de Malaca — entre Indonésia e Malásia, crucial para China, Japão e Coreia do Sul; (4) Canal do Panamá — elo entre Atlântico e Pacífico, afetado recentemente por secas ligadas à variabilidade climática.",
+      "conceptualFoundation": "Geopolítica dos chokepoints marítimos e rotas globais de comércio e energia.",
+      "resolutionStrategy": "Ligue 'Golfo Pérsico' imediatamente a 'Ormuz' e 'Mar Vermelho / Golfo de Áden / rota do Canal de Suez' a 'Bab el-Mandeb'.",
+      "trapAnalysis": "A banca mistura estreitos de continentes distintos — como Gibraltar (Atlântico–Mediterrâneo), Bósforo (Mar Negro–Mármara) e Malaca (Índico–Mar da China Meridional).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Estreito de Gibraltar — Canal do Panamá",
+          "distractorAnalysis": "Incorreta. Gibraltar liga o Atlântico ao Mediterrâneo; o Canal do Panamá liga o Atlântico ao Pacífico na América Central."
+        },
+        {
+          "letter": "B",
+          "text": "Estreito de Malaca — Estreito de Bósforo",
+          "distractorAnalysis": "Incorreta. Malaca situa-se no Sudeste Asiático e o Bósforo localiza-se na Turquia (ligando o Mar Negro ao Mar de Mármara)."
+        },
+        {
+          "letter": "C",
+          "text": "Estreito de Ormuz — Estreito de Bab el-Mandeb",
+          "distractorAnalysis": "Correta. Identifica exatamente as duas passagens marítimas estratégicas do Oriente Médio descritas no enunciado."
+        },
+        {
+          "letter": "D",
+          "text": "Estreito de Bering — Canal da Mancha",
+          "distractorAnalysis": "Incorreta. Bering separa Rússia e Alasca; o Canal da Mancha separa Reino Unido e França."
+        },
+        {
+          "letter": "E",
+          "text": "Canal de Suez — Estreito de Magalhães",
+          "distractorAnalysis": "Incorreta. O Canal de Suez liga o Mar Vermelho ao Mediterrâneo (não o Golfo Pérsico), e Magalhães situa-se no extremo sul da América do Sul."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O Estreito de Ormuz escoa o petróleo do Golfo Pérsico, e o Estreito de Bab el-Mandeb conecta o Mar Vermelho ao Golfo de Áden."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-034",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 34,
+      "questionType": "economia_internacional",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Após sanções financeiras internacionais decorrentes de conflitos geopolíticos e a elevação da tensão comercial entre grandes potências, ampliou-se o debate sobre a chamada 'desdolarização' relativa da economia global. Sobre o papel atual do dólar norte-americano e as iniciativas em curso, assinale a alternativa correta:",
+      "objectiveExplanation": "Embora países emergentes ampliem acordos bilaterais em moedas locais, diversifiquem reservas em ouro e desenvolvam sistemas alternativos de mensagens bancárias, o dólar norte-americano ainda mantém ampla liderança como moeda de reserva global, comércio internacional e precificação financeira.",
+      "deepExplanation": "A hegemonia do dólar deriva da profundidade e liquidez dos mercados financeiros dos EUA, da segurança jurídica percebida, da rede de confiança acumulada desde Bretton Woods (1944) e da infraestrutura de pagamentos interbancários (como o sistema SWIFT). A 'desdolarização' observada hoje é gradual e parcial: bancos centrais têm aumentado compras de ouro e países como China, Rússia, Índia e Brasil firmam acordos para liquidar parte do comércio bilateral em moedas locais, sem que exista hoje uma divisa única substituta com mesma liquidez e conversibilidade global.",
+      "conceptualFoundation": "Arquitetura monetária internacional, reservas cambiais, sistema SWIFT e hegemonia do dólar.",
+      "resolutionStrategy": "Evite extremos absolutos ('o dólar já acabou' ou 'não existe nenhum movimento de diversificação'). A realidade econômica aponta predominância ainda ampla do dólar combinada a diversificação gradual.",
+      "trapAnalysis": "Armadilha clássica é exagerar acordos bilaterais de comércio como se já tivessem substituído completamente o dólar nas reservas internacionais mundiais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O dólar norte-americano deixou de compor as reservas internacionais de bancos centrais em 2024, sendo substituído integralmente por criptomoedas privadas descentralizadas.",
+          "distractorAnalysis": "Incorreta. Segundo dados do FMI, o dólar ainda responde por mais da metade (cerca de 57%–59%) das reservas cambiais globais alocadas."
+        },
+        {
+          "letter": "B",
+          "text": "O sistema SWIFT é uma aliança militar voltada ao patrulhamento do Oceano Atlântico, sem relação com transferências financeiras internacionais.",
+          "distractorAnalysis": "Incorreta. O SWIFT é uma cooperativa internacional de mensagens financeiras usada por bancos para viabilizar transações globais."
+        },
+        {
+          "letter": "C",
+          "text": "O acordo que permite comércio bilateral em moedas locais entre dois países obriga automaticamente todos os demais membros da OMC a abandonar o dólar.",
+          "distractorAnalysis": "Incorreta. Acordos em moedas locais são bilaterais e voluntários, coexistindo com operações em dólar e euro."
+        },
+        {
+          "letter": "D",
+          "text": "Apesar do avanço gradual de acordos comerciais em moedas locais e do aumento de reservas em ouro por bancos centrais, o dólar permanece amplamente predominante nas reservas, finanças e trocas globais.",
+          "distractorAnalysis": "Correta. Descreve com rigor técnico e equilíbrio o quadro monetário internacional contemporâneo."
+        },
+        {
+          "letter": "E",
+          "text": "A diversificação de reservas cambiais pelos países emergentes é proibida pelo Conselho de Segurança da ONU desde o fim da Guerra Fria.",
+          "distractorAnalysis": "Incorreta. A gestão e diversificação de reservas internacionais decorre da soberania econômica de cada país."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O dólar mantém hegemonia nas reservas e mercados globais, coexistindo com diversificação gradual em ouro e moedas locais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-035",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 35,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma rede privada de clínicas médicas sofreu invasão digital que resultou na exposição na internet de prontuários, laudos laboratoriais e dados biométricos de milhares de pacientes, gerando risco relevante de fraudes e discriminação. À luz da Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018), a conduta juridicamente adequada pelo controlador dos dados consiste em:",
+      "objectiveExplanation": "Diante de incidente de segurança capaz de acarretar risco ou dano relevante aos titulares (especialmente envolvendo dados pessoais sensíveis de saúde e biometria), o controlador deve comunicar o fato à Autoridade Nacional de Proteção de Dados (ANPD) e aos titulares em prazo razoável, adotando medidas de contenção e mitigação.",
+      "deepExplanation": "Nos termos do art. 5º, II, da LGPD, dados referentes à saúde e dados biométricos são classificados como dados pessoais sensíveis, exigindo nível reforçado de proteção. Configurado um incidente de segurança (art. 48) com potencial de risco ou dano relevante, é dever legal do controlador comunicar à ANPD e aos titulares afetados — indicando a natureza dos dados, medidas técnicas de segurança adotadas, riscos envolvidos e providências para reverter ou mitigar prejuízos. O sigilo absoluto para evitar danos reputacionais viola frontalmente o princípio da transparência e responsabilização (accountability).",
+      "conceptualFoundation": "LGPD (Lei nº 13.709/2018), art. 5º, II (dados sensíveis) e art. 48 (comunicação de incidente de segurança).",
+      "resolutionStrategy": "Analise a gravidade dos dados (saúde + biometria = sensíveis) e aplique a obrigação legal de transparência e comunicação do art. 48 da LGPD.",
+      "trapAnalysis": "A banca tenta seduzir o candidato com a ideia de 'sigilo interno para evitar pânico' ou com a alegação falsa de que o incidente afasta responsabilidade se foi praticado por hacker terceiro.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "manter o incidente sob sigilo absoluto por cinco anos para proteger a reputação comercial da rede clínica e evitar pânico entre os pacientes.",
+          "distractorAnalysis": "Incorreta. Ocultar incidente grave viola o art. 48 da LGPD e agrava sanções administrativas e civis, impedindo os titulares de se protegerem contra fraudes."
+        },
+        {
+          "letter": "B",
+          "text": "transferir integralmente a obrigação de notificação às vítimas para a empresa provedora de energia elétrica que abastece a clínica.",
+          "distractorAnalysis": "Incorreta. O dever de comunicar o incidente recai sobre o controlador dos dados pessoais afetados."
+        },
+        {
+          "letter": "C",
+          "text": "comunicar apenas a prefeitura local, dispensando a ciência aos pacientes, visto que laudos médicos não são protegidos pela legislação de dados.",
+          "distractorAnalysis": "Incorreta. Dados de saúde são dados pessoais sensíveis com proteção reforçada, e os titulares devem ser comunicados."
+        },
+        {
+          "letter": "D",
+          "text": "apagar definitivamente todos os registros internos do ataque sem apurar causas nem reforçar controles, evitando deixar evidências para auditoria.",
+          "distractorAnalysis": "Incorreta. Destruir logs forenses impede remediação, viola a responsabilização e pode configurar má-fé perante a ANPD e o Judiciário."
+        },
+        {
+          "letter": "E",
+          "text": "adotar medidas imediatas de contenção e comunicar o incidente, em prazo razoável, à ANPD e aos titulares afetados, informando a natureza dos dados sensíveis expostos, os riscos e as medidas de mitigação.",
+          "distractorAnalysis": "Correta. Cumpre exatamente o comando legal do art. 48 da LGPD para incidentes com risco ou dano relevante."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 48 da LGPD impõe ao controlador comunicar à ANPD e aos titulares os incidentes de segurança que possam acarretar risco ou dano relevante."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-036",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 36,
+      "questionType": "tecnologia_regulacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 2024, a União Europeia aprovou o Regulamento de Inteligência Artificial (AI Act), considerado o primeiro marco legal abrangente sobre o tema no mundo e referência nos debates regulatórios de outros países, inclusive o Brasil. A característica metodológica central desse modelo regulatório é:",
+      "objectiveExplanation": "O AI Act europeu adota uma abordagem baseada em risco (risk-based approach), classificando sistemas de IA em níveis (inaceitável, alto, limitado e mínimo) e impondo proibições ou exigências proporcionais ao potencial de dano a direitos fundamentais e à segurança.",
+      "deepExplanation": "Em vez de tratar todos os algoritmos da mesma maneira, o modelo baseado em risco diferencia um filtro simples de spam (risco mínimo) de sistemas usados em recrutamento, concessão de crédito, saúde, educação ou aplicação da lei (alto risco), que passam a exigir avaliação de impacto, documentação técnica, qualidade dos dados para reduzir vieses e supervisão humana. Práticas consideradas incompatíveis com direitos fundamentais — como pontuação social (social scoring) generalizada ou manipulação subliminar exploradora de vulnerabilidades — são enquadradas como risco inaceitável e proibidas.",
+      "conceptualFoundation": "Regulação internacional da inteligência artificial — AI Act da União Europeia (abordagem baseada em risco).",
+      "resolutionStrategy": "Identifique o conceito-chave que rege o AI Act e os principais projetos modernos de regulação de IA: abordagem baseada em risco (risk-based approach) com obrigações proporcionais.",
+      "trapAnalysis": "A banca costuma sugerir que o AI Act proíbe toda IA ou que dispensa qualquer supervisão humana em decisões sensíveis como concessão de crédito ou triagem judicial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a abordagem baseada em risco, que gradua exigências de transparência, auditoria e supervisão humana conforme o potencial de dano do sistema aos direitos fundamentais, proibindo usos considerados de risco inaceitável.",
+          "distractorAnalysis": "Correta. Expressa com precisão a arquitetura regulatória pioneira adotada pelo AI Act europeu."
+        },
+        {
+          "letter": "B",
+          "text": "o banimento indistinto de qualquer algoritmo de aprendizagem de máquina em território europeu, incluindo ferramentas médicas de diagnóstico por imagem.",
+          "distractorAnalysis": "Incorreta. Aplicações médicas benéficas não são banidas; são reguladas como sistemas de alto risco com requisitos rigorosos de segurança e validação."
+        },
+        {
+          "letter": "C",
+          "text": "a autorização irrestrita de sistemas governamentais de pontuação social (social scoring) de cidadãos para restringir acesso a transporte e crédito.",
+          "distractorAnalysis": "Incorreta. O social scoring discriminatório é expressamente listado como prática de risco inaceitável e proibida pelo regulamento."
+        },
+        {
+          "letter": "D",
+          "text": "a isenção total de deveres de transparência e explicabilidade quando decisões automatizadas impactam saúde, educação ou emprego.",
+          "distractorAnalysis": "Incorreta. Exatamente nessas áreas sensíveis incidem obrigações reforçadas de transparência, governança de dados e supervisão humana."
+        },
+        {
+          "letter": "E",
+          "text": "a substituição das leis de proteção de dados (GDPR) por um sistema aberto de comercialização livre de dados pessoais para treinamento algorítmico.",
+          "distractorAnalysis": "Incorreta. O AI Act soma-se — e não substitui — ao Regulamento Geral de Proteção de Dados (GDPR) europeu."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O AI Act adota abordagem proporcional baseada em níveis de risco, vedando práticas inaceitáveis e impondo governança rigorosa a sistemas de alto risco."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-037",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 37,
+      "questionType": "politicas_publicas",
+      "commandType": "except",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O enfrentamento à violência doméstica e familiar contra a mulher no Brasil constitui prioridade das políticas públicas de segurança cidadã, envolvendo rede intersetorial de prevenção, acolhimento e repressão. Fazem parte dessa rede integrada e de suas evoluções institucionais recentes as seguintes medidas, EXCETO:",
+      "objectiveExplanation": "A alternativa B é a exceção porque a ação penal nos crimes de lesão corporal praticados no âmbito de violência doméstica e familiar contra a mulher é pública incondicionada, e não depende de autorização/representação da vítima.",
+      "deepExplanation": "A rede de enfrentamento reúne canais de denúncia e emergência (Ligue 180 e 190), Delegacias Especializadas de Atendimento à Mulher (DEAMs), Casas da Mulher Brasileira, patrulhas especializadas (como a Ronda Maria da Penha, experiência reconhecida na Bahia e em diversos estados), casas-abrigo e instrumentos legais reforçados pela Lei Maria da Penha (Lei nº 11.340/2006) — como o afastamento imediato do agressor (art. 12-C) e a concessão de medidas protetivas mesmo sem registro de boletim de ocorrência ou inquérito policial (Lei nº 14.550/2023). Conforme a Súmula 542 do STJ, lesão corporal em violência doméstica é de ação penal pública incondicionada.",
+      "conceptualFoundation": "Rede de enfrentamento à violência doméstica — Lei Maria da Penha (Lei nº 11.340/2006, com alterações da Lei nº 14.550/2023) e Súmula 542 do STJ.",
+      "resolutionStrategy": "Identifique o comando 'EXCETO'. Procure o erro clássico de concurso policial sobre ação penal ou exigência burocrática que dificulta a proteção da vítima.",
+      "trapAnalysis": "A banca costuma afirmar que a mulher só pode obter medida protetiva se já houver processo criminal em andamento ou que lesão corporal doméstica exige representação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "atuação de patrulhas policiais especializadas no acompanhamento e fiscalização de medidas protetivas de urgência.",
+          "distractorAnalysis": "Medida válida e integrada (ex.: Ronda Maria da Penha), logo não é a exceção."
+        },
+        {
+          "letter": "B",
+          "text": "exigência de autorização expressa e escrita da vítima para instauração de ação penal nos casos de lesão corporal praticada em contexto de violência doméstica.",
+          "distractorAnalysis": "Exceção (gabarito). Conforme entendimento consolidado do STF e Súmula 542 do STJ, a ação penal nesses casos é pública incondicionada."
+        },
+        {
+          "letter": "C",
+          "text": "disponibilização de centrais telefônicas de orientação, acolhimento e denúncia, como o Ligue 180 e o acionamento emergencial pelo 190.",
+          "distractorAnalysis": "Medida válida da rede nacional de atendimento, logo não é a exceção."
+        },
+        {
+          "letter": "D",
+          "text": "concessão de medidas protetivas de urgência independentemente da tipificação penal da violência, do ajuizamento de ação penal ou de registro de boletim de ocorrência.",
+          "distractorAnalysis": "Medida válida, incluída expressamente pela Lei nº 14.550/2023 no art. 19, § 5º, da Lei Maria da Penha, logo não é a exceção."
+        },
+        {
+          "letter": "E",
+          "text": "articulação intersetorial entre segurança pública, saúde, assistência social, Defensoria Pública, Ministério Público e Judiciário.",
+          "distractorAnalysis": "Medida válida e pilar estrutural da política de proteção integral à mulher, logo não é a exceção."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A ação penal em crime de lesão corporal no contexto da Lei Maria da Penha é pública incondicionada (Súmula 542 do STJ)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-038",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 38,
+      "questionType": "seguranca_digital",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Com o avanço dos pagamentos instantâneos e dos serviços bancários por celular, multiplicaram-se os golpes de engenharia social — como phishing, smishing e falsas centrais telefônicas — que exploram a confiança ou a urgência das vítimas. Para reduzir a ocorrência e mitigar prejuízos desses crimes, uma prática adequada é:",
+      "objectiveExplanation": "A engenharia social explora o fator humano; sua prevenção envolve autenticação em duas etapas, desconfiança de links e solicitações urgentes fora de canais oficiais, além do uso rápido do Mecanismo Especial de Devolução (MED) em casos de fraude via Pix.",
+      "deepExplanation": "Diferentemente de invasões puramente técnicas, ataques de engenharia social manipulam psicologicamente o usuário (medo de bloqueio de conta, falsa oferta, pedido urgente de parente com número trocado) para que entregue senhas, códigos de verificação ou transfira dinheiro. Bancos não solicitam senhas ou instalação de aplicativos de acesso remoto por telefone. Em fraudes via Pix, o Banco Central disponibiliza o MED (Mecanismo Especial de Devolução), que permite tentar bloquear e recuperar valores ainda disponíveis na conta receptora mediante contestação ágil.",
+      "conceptualFoundation": "Engenharia social, crimes cibernéticos financeiros e Mecanismo Especial de Devolução (MED) do Pix (Banco Central).",
+      "resolutionStrategy": "Reconheça que a defesa contra engenharia social combina cautela comportamental + autenticação multifator + acionamento rápido dos canais oficiais do banco e registro policial.",
+      "trapAnalysis": "Não confunda engenharia social com falha física de hardware nem recomende informar códigos recebidos por SMS para 'cancelar' compras suspeitas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "fornecer o código numérico recebido por SMS ao suposto atendente telefônico para que o banco possa cancelar imediatamente uma transação indevida.",
+          "distractorAnalysis": "Incorreta. Códigos SMS de verificação nunca devem ser compartilhados; geralmente são usados para clonar aplicativos ou autorizar fraudes."
+        },
+        {
+          "letter": "B",
+          "text": "instalar aplicativos de acesso remoto recomendados por desconhecidos em ligações telefônicas para 'limpar vírus' do aplicativo bancário.",
+          "distractorAnalysis": "Incorreta. Essa é a técnica clássica do 'golpe da falsa central', que entrega o controle total do celular ao criminoso."
+        },
+        {
+          "letter": "C",
+          "text": "ativar autenticação em duas etapas, validar contatos por canais oficiais antes de transferir valores e acionar imediatamente o banco (inclusive via MED no Pix) e a polícia em caso de fraude.",
+          "distractorAnalysis": "Correta. Reúne as principais medidas preventivas e reativas recomendadas por órgãos de cibersegurança e pelo Banco Central."
+        },
+        {
+          "letter": "D",
+          "text": "utilizar a mesma senha simples em todos os aplicativos financeiros e redes sociais para facilitar a memorização e evitar bloqueios.",
+          "distractorAnalysis": "Incorreta. A reutilização de senhas favorece ataques em cascata (credential stuffing) quando ocorre vazamento em qualquer serviço."
+        },
+        {
+          "letter": "E",
+          "text": "clicar rapidamente em links enviados por SMS que alertam sobre cancelamento urgente de CPF para regularizar os dados na página indicada.",
+          "distractorAnalysis": "Incorreta. Essa é a definição típica de smishing (phishing via SMS), que direciona a páginas falsas para roubo de credenciais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Autenticação em duas etapas, verificação por canais oficiais e acionamento rápido do MED/autoridades combatem e mitigam golpes de engenharia social."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-039",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 39,
+      "questionType": "association",
+      "commandType": "association",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No vocabular das finanças verdes, da governança corporativa ESG e da diplomacia climática, alguns conceitos são frequentemente confundidos. Associe os conceitos da Coluna 1 às suas respectivas definições na Coluna 2:\n\nColuna 1\n1. Greenwashing\n2. Net Zero (Emissões Líquidas Zero)\n3. Efeito estufa antrópico\n4. Compensação (offsetting) de carbono\n\nColuna 2\n( ) Equilíbrio em que as emissões residuais de gases de efeito estufa são integralmente compensadas por remoções equivalentes da atmosfera.\n( ) Prática de promover imagem enganosa de sustentabilidade sem respaldo real em práticas ambientais efetivas.\n( ) Intensificação do aquecimento atmosférico causada por atividades humanas, como queima de combustíveis fósseis e desmatamento.\n( ) Aquisição de créditos provenientes de projetos que evitam ou removem emissões para contrabalançar emissões próprias.\n\nA sequência correta, de cima para baixo, é:",
+      "objectiveExplanation": "A sequência correta é 2 – 1 – 3 – 4, correspondendo exatamente às definições técnicas de Net Zero, greenwashing, efeito estufa antrópico e compensação de carbono.",
+      "deepExplanation": "A precisão terminológica é essencial em provas de Atualidades: (1) Greenwashing ('lavagem verde') designa propaganda ambiental enganosa ou exagerada; (2) Net Zero exige primeiro cortes profundos e reais de emissões, neutralizando apenas o saldo residual inevitável; (3) Efeito estufa natural é vital para manter a temperatura da Terra habitável, mas o antrópico (intensificado pela ação humana desde a Revolução Industrial) provoca aquecimento acelerado; (4) Compensação (offsetting) utiliza créditos verificáveis de projetos de reflorestamento, conservação ou energia limpa, sem substituir o dever de descarbonizar diretamente a cadeia produtiva.",
+      "conceptualFoundation": "Terminologia consolidada de mudanças climáticas, mercado de carbono e governança ambiental ESG.",
+      "resolutionStrategy": "Comece pelo par mais inequívoco — 'propaganda enganosa de sustentabilidade' = 1 (Greenwashing) na segunda posição — e elimine de imediato alternativas que não tenham o '1' na segunda casa.",
+      "trapAnalysis": "A banca costuma trocar Net Zero (equilíbrio líquido após cortes) com compensação simples (offsetting) ou sugerir que todo efeito estufa é maléfico (ignorando a diferença entre natural e antrópico).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1 – 2 – 4 – 3",
+          "distractorAnalysis": "Incorreta. Inverte todos os pares conceituais."
+        },
+        {
+          "letter": "B",
+          "text": "2 – 4 – 3 – 1",
+          "distractorAnalysis": "Incorreta. Troca greenwashing (1) por compensação de carbono (4)."
+        },
+        {
+          "letter": "C",
+          "text": "4 – 1 – 2 – 3",
+          "distractorAnalysis": "Incorreta. Confunde Net Zero com compensação e efeito estufa antrópico com Net Zero."
+        },
+        {
+          "letter": "D",
+          "text": "2 – 1 – 3 – 4",
+          "distractorAnalysis": "Correta. Cada definição corresponde com exatidão ao conceito numerado: Net Zero (2), greenwashing (1), efeito estufa antrópico (3) e compensação (4)."
+        },
+        {
+          "letter": "E",
+          "text": "3 – 1 – 4 – 2",
+          "distractorAnalysis": "Incorreta. Associa erradamente efeito estufa antrópico ao equilíbrio de emissões residuais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A ordem exata das definições apresentadas é: 2 (Net Zero), 1 (greenwashing), 3 (efeito estufa antrópico) e 4 (compensação de carbono)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-040",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 40,
+      "questionType": "politicas_sociais",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos estudos contemporâneos sobre segurança alimentar urbana e saúde pública no Brasil, tem ganhado destaque o conceito de 'desertos alimentares'. Essa expressão é utilizada para designar:",
+      "objectiveExplanation": "Desertos alimentares são áreas — geralmente bairros periféricos e de baixa renda — onde há escassez ou difícil acesso físico e econômico a estabelecimentos que vendem alimentos frescos e minimamente processados (frutas, verduras, legumes), coexistindo muitas vezes com ampla oferta de ultraprocessados.",
+      "deepExplanation": "A segurança alimentar não se mede apenas pelo volume de calorias, mas pela qualidade nutricional e regularidade do acesso. Estudos urbanos e dados ligados à Política Nacional de Segurança Alimentar e Nutricional (Lei nº 11.346/2006) distinguem 'desertos alimentares' (baixa disponibilidade física de alimentos saudáveis in natura) de 'pântanos alimentares' (forte predominância de produtos ultraprocessados ricos em açúcar, sódio e gorduras). O fenômeno contribui simultaneamente para má nutrição, obesidade, diabetes e hipertensão nas periferias, demandando feiras livres, agricultura urbana, cozinhas solidárias e fortalecimento da alimentação escolar (PNAE).",
+      "conceptualFoundation": "Segurança Alimentar e Nutricional (Lei nº 11.346/2006) e geografia da alimentação urbana ('desertos alimentares').",
+      "resolutionStrategy": "Diferencie 'deserto climático/geográfico' (clima árido natural) de 'deserto alimentar' (ausência socioespacial de oferta acessível de comida fresca e saudável em áreas urbanas).",
+      "trapAnalysis": "A banca costuma induzir o candidato a associar 'deserto' apenas ao clima semiárido nordestino ou à falta total de qualquer ponto comercial (quando na verdade costuma haver oferta de ultraprocessados).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "biomas naturalmente áridos onde é cientificamente impossível desenvolver qualquer tipo de irrigação ou cultivo agrícola.",
+          "distractorAnalysis": "Incorreta. Trata-se de um conceito urbano e socioeconômico de acesso nutricional, não de classificação climática ou geomorfológica."
+        },
+        {
+          "letter": "B",
+          "text": "propriedades rurais mecanizadas voltadas à exportação de soja e milho que empregam agricultura de precisão.",
+          "distractorAnalysis": "Incorreta. Isso descreve o agronegócio tecnificado de commodities, sem relação com desertos alimentares urbanos."
+        },
+        {
+          "letter": "C",
+          "text": "regiões metropolitanas com excesso de feiras orgânicas gratuitas e proibição legal de supermercados convencionais.",
+          "distractorAnalysis": "Incorreta. Descreve situação oposta à de deserto alimentar."
+        },
+        {
+          "letter": "D",
+          "text": "áreas urbanas onde há proibição sanitária de comercializar alimentos industrializados embalados.",
+          "distractorAnalysis": "Incorreta. Pelo contrário, nos desertos e pântanos alimentares costuma prevalecer a oferta barata de ultraprocessados."
+        },
+        {
+          "letter": "E",
+          "text": "territórios — frequentemente periféricos e de menor renda — marcados pela escassez de oferta acessível de alimentos frescos e in natura, elevando riscos de insegurança nutricional e doenças crônicas.",
+          "distractorAnalysis": "Correta. Reproduz com exatidão técnica o conceito consolidado de deserto alimentar em políticas públicas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Desertos alimentares são áreas urbanas com baixa disponibilidade e difícil acesso a alimentos in natura e saudáveis."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-041",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 41,
+      "questionType": "politica_economica_brasil",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Promulgada em dezembro de 2023, a Reforma Tributária sobre o consumo (Emenda Constitucional nº 132/2023) promoveu a mais profunda reestruturação do sistema fiscal brasileiro desde a Constituição de 1988. Assinale a alternativa que apresenta corretamente um dos pilares estruturais dessa reforma:",
+      "objectiveExplanation": "A EC nº 132/2023 substitui cinco tributos sobre o consumo (PIS, Cofins, IPI, ICMS e ISS) por um IVA dual — CBS (federal) e IBS (estadual/municipal) —, adota o princípio do destino (reduzindo a 'guerra fiscal') e prevê mecanismos de cashback para famílias de baixa renda.",
+      "deepExplanation": "A Reforma Tributária sobre o consumo simplifica o sistema ao unificar tributos fragmentados em um Imposto sobre Valor Agregado (IVA) dual não cumulativo: a CBS (Contribuição sobre Bens e Serviços, de competência federal, substituindo PIS e Cofins) e o IBS (Imposto sobre Bens e Serviços, de competência compartilhada de estados e municípios, substituindo ICMS e ISS), além de um Imposto Seletivo (IS) sobre bens prejudiciais à saúde ou ao meio ambiente. A cobrança passa a ocorrer no destino (onde o bem/serviço é consumido), encerrando disputas de guerra fiscal na origem, e o cashback visa devolver parte dos impostos pagos por famílias de baixa renda para atenuar a regressividade.",
+      "conceptualFoundation": "Emenda Constitucional nº 132/2023 (Reforma Tributária sobre o consumo — IVA dual, CBS, IBS, princípio do destino e cashback).",
+      "resolutionStrategy": "Verifique os pontos-chave corretos: 5 tributos -> IVA dual (CBS + IBS) + Imposto Seletivo + cobrança no destino + cashback. Rejeite confusões com imposto de renda ou extinção de tributos municipais sem compensação.",
+      "trapAnalysis": "A banca costuma trocar 'destino' por 'origem', dizer que a reforma extinguiu o Imposto de Renda da Pessoa Física (IRPF) ou atribuir a CBS aos municípios e o IBS à União.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Institui um IVA dual composto pela CBS (federal) e pelo IBS (estadual e municipal), adotando a tributação no destino para reduzir a guerra fiscal e prevendo mecanismo de devolução (cashback) para famílias de baixa renda.",
+          "distractorAnalysis": "Correta. Sintetiza com exatidão os principais eixos da Emenda Constitucional nº 132/2023."
+        },
+        {
+          "letter": "B",
+          "text": "Aboliu o Imposto de Renda de pessoas físicas e jurídicas, transferindo toda a arrecadação nacional para taxas de importação.",
+          "distractorAnalysis": "Incorreta. A EC nº 132/2023 trata da tributação sobre o consumo, não tendo extinguido o Imposto de Renda."
+        },
+        {
+          "letter": "C",
+          "text": "Determina a cobrança integral do novo imposto exclusivamente no estado de origem da produção industrial, estimulando a competição fiscal por isenções.",
+          "distractorAnalysis": "Incorreta. A reforma inverteu exatamente essa lógica, adotando o princípio do destino para encerrar a guerra fiscal."
+        },
+        {
+          "letter": "D",
+          "text": "Extingue definitivamente a autonomia tributária de estados e municípios, proibindo que arrecadem qualquer receita própria após a transição.",
+          "distractorAnalysis": "Incorreta. Estados e municípios continuam detendo receitas tributárias relevantes, inclusive via IBS (substituto de ICMS e ISS), IPTU e IPVA."
+        },
+        {
+          "letter": "E",
+          "text": "Cria um imposto adicional obrigatório sobre alimentos da cesta básica nacional para financiar subsídios a combustíveis fósseis.",
+          "distractorAnalysis": "Incorreta. A reforma criou a Cesta Básica Nacional de Alimentos com alíquota reduzida a zero e instituiu o Imposto Seletivo com viés extrafiscal voltado a bens nocivos à saúde ou ao meio ambiente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A EC nº 132/2023 instituiu o IVA dual (CBS federal e IBS estadual/municipal), com cobrança no destino e previsão de cashback."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-042",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 42,
+      "questionType": "direitos_humanos_migracoes",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Conflitos armados, perseguições políticas, crises econômicas e eventos climáticos extremos têm levado o deslocamento forçado mundial a patamares históricos segundo relatórios do ACNUR (Agência da ONU para Refugiados). Sobre o regime jurídico internacional e os deslocados climáticos, assinale a alternativa INCORRETA:",
+      "objectiveExplanation": "A alternativa B é incorreta porque a Convenção de Genebra de 1951 sobre o Estatuto dos Refugiados não inclui expressamente desastres ambientais ou mudanças climáticas como causa autônoma de reconhecimento do status de refugiado.",
+      "deepExplanation": "O regime clássico de refúgio (Convenção de 1951 e Protocolo de 1967) protege pessoas com fundado temor de perseguição por raça, religião, nacionalidade, grupo social ou opinião política, consagrando o princípio da não devolução (non-refoulement). A maioria dos deslocados forçados no mundo é composta por deslocados internos (que permanecem dentro das fronteiras do próprio país). Já os chamados 'deslocados climáticos' ou 'refugiados ambientais' ainda enfrentam uma lacuna normativa no direito internacional vinculante, não possuindo status automático sob a Convenção de 1951 — embora muitos países e a Declaração de Cartagena adotem interpretações humanitárias complementares.",
+      "conceptualFoundation": "Convenção relativa ao Estatuto dos Refugiados (1951), princípio do non-refoulement e lacuna jurídica dos deslocados climáticos (ACNUR).",
+      "resolutionStrategy": "Fique atento ao comando 'INCORRETA'. Verifique o rol estrito da Convenção de 1951: raça, religião, nacionalidade, grupo social ou opinião política (não inclui clima expressamente).",
+      "trapAnalysis": "Armadilha sofisticada: como o termo midiático 'refugiado climático' é muito usado no noticiário, o candidato tende a supor que ele já possui previsão expressa na Convenção de 1951.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O princípio da não devolução (non-refoulement) proíbe os Estados de repatriarem refugiados para países onde sua vida ou liberdade estejam ameaçadas.",
+          "distractorAnalysis": "Afirmação correta, logo não é o gabarito. É a pedra angular do direito internacional dos refugiados."
+        },
+        {
+          "letter": "B",
+          "text": "A Convenção de Genebra de 1951 reconhece expressa e automaticamente as mudanças climáticas e as secas severas como critério jurídico suficiente para concessão global do status de refugiado.",
+          "distractorAnalysis": "Incorreta (gabarito). Os deslocados climáticos não constam expressamente no texto clássico de 1951, configurando lacuna ainda debatida na comunidade internacional."
+        },
+        {
+          "letter": "C",
+          "text": "A maior parcela das pessoas deslocadas à força no mundo permanece dentro do próprio país de origem, sendo classificada como deslocados internos.",
+          "distractorAnalysis": "Afirmação correta, logo não é o gabarito. Relatórios globais anuais do ACNUR confirmam que deslocados internos superam numericamente os refugiados internacionais."
+        },
+        {
+          "letter": "D",
+          "text": "A Lei de Migração brasileira (Lei nº 13.445/2017) e a Lei do Refúgio (Lei nº 9.474/1997) consagram acolhimento humanitário e garantias contra criminalização da migração.",
+          "distractorAnalysis": "Afirmação correta, logo não é o gabarito. O Brasil adota abordagem humanitária reconhecida internacionalmente."
+        },
+        {
+          "letter": "E",
+          "text": "A Declaração de Cartagena (1984) ampliou o conceito regional de refugiado na América Latina para abarcar situações de grave e generalizada violação de direitos humanos.",
+          "distractorAnalysis": "Afirmação correta, logo não é o gabarito. O Brasil incorporou essa hipótese expressamente em sua Lei nº 9.474/1997 (art. 1º, III)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A Convenção de 1951 não prevê expressamente fatores climáticos ou ambientais como fundamento jurídico autônomo de refúgio."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-043",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 43,
+      "questionType": "desigualdades_sociais",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Indicadores do IBGE e debates de organismos internacionais como a OIT têm dado visibilidade à chamada 'economia do cuidado' (care economy). A valorização dessa agenda nas políticas públicas brasileiras justifica-se principalmente pelo fato de que:",
+      "objectiveExplanation": "O trabalho de cuidado doméstico e assistencial — muitas vezes não remunerado ou informal — recai de forma fortemente desigual sobre as mulheres, limitando sua inserção plena no mercado de trabalho formal e tornando essencial a ampliação de creches, centros-dia e políticas públicas de apoio.",
+      "deepExplanation": "Com o envelhecimento populacional e a queda da fecundidade, a demanda por cuidados de idosos, crianças e pessoas com deficiência cresce aceleradamente. Pesquisas do IBGE (PNAD Contínua — Outras formas de trabalho) demonstram que mulheres dedicam quase o dobro de horas semanais aos afazeres domésticos e cuidados de pessoas em comparação aos homens, fenômeno ainda mais intenso entre mulheres negras e de baixa renda. Políticas de cuidado (corresponsabilidade entre Estado, famílias, mercado e comunidades) elevam a participação econômica feminina, reduzem desigualdades e criam empregos formais qualificados.",
+      "conceptualFoundation": "Economia do cuidado, divisão sexual do trabalho e Política Nacional de Cuidados (Lei nº 15.069/2024).",
+      "resolutionStrategy": "Relacione 'economia do cuidado' à assimetria de gênero no trabalho não remunerado e ao papel de creches e serviços públicos no enfrentamento ao envelhecimento populacional.",
+      "trapAnalysis": "A banca costuma reduzir o conceito a 'ajuda voluntária eventual sem relevância econômica' ou afirmar que o envelhecimento reduz a demanda por cuidados.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o envelhecimento da população brasileira eliminou a necessidade de políticas públicas voltadas ao cuidado de idosos e pessoas com deficiência.",
+          "distractorAnalysis": "Incorreta. O envelhecimento amplia expressivamente a necessidade de redes estruturadas de cuidado."
+        },
+        {
+          "letter": "B",
+          "text": "as tarefas domésticas e de cuidado distribuem-se de forma exatamente igualitária em horas trabalhadas entre homens e mulheres no Brasil.",
+          "distractorAnalysis": "Incorreta. Levantamentos do IBGE mostram sobrecarga acentuada e persistente sobre as mulheres."
+        },
+        {
+          "letter": "C",
+          "text": "a sobrecarga desproporcional do trabalho de cuidado não remunerado sobre mulheres restringe oportunidades de emprego formal e renda, exigindo redes públicas de apoio como creches, centros-dia e corresponsabilização social.",
+          "distractorAnalysis": "Correta. Explica com rigor socioeconômico a centralidade da economia do cuidado na agenda contemporânea."
+        },
+        {
+          "letter": "D",
+          "text": "o trabalho de cuidado é completamente substituível por aplicativos bancários digitais, dispensando profissionais de saúde ou assistência.",
+          "distractorAnalysis": "Incorreta. O cuidado envolve interação humana, saúde, vínculo afetivo e assistência física insubstituíveis por apps financeiros."
+        },
+        {
+          "letter": "E",
+          "text": "a economia do cuidado refere-se unicamente à conservação de parques nacionais e florestas tropicais contra incêndios.",
+          "distractorAnalysis": "Incorreta. Isso pertence à esfera ambiental/conservação; economia do cuidado refere-se a atividades de manutenção da vida e bem-estar de pessoas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O trabalho de cuidado recai desproporcionalmente sobre as mulheres e demanda corresponsabilidade estatal e social, sobretudo diante do envelhecimento populacional."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-044",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 44,
+      "questionType": "inference",
+      "commandType": "inference",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A expansão da rede 5G no Brasil, caracterizada por maior velocidade de transmissão, baixa latência e alta densidade de conexões simultâneas, impulsiona projetos de cidades inteligentes (smart cities) e Internet das Coisas (IoT). Infere-se corretamente que a consolidação efetiva desses avanços no espaço urbano:",
+      "objectiveExplanation": "A infraestrutura 5G e a IoT oferecem ganhos reais em gestão de trânsito, iluminação inteligente, monitoramento ambiental e segurança pública, mas dependem de inclusão digital, interoperabilidade de sistemas, cibersegurança e proteção de dados para evitar aprofundamento das desigualdades urbanas.",
+      "deepExplanation": "A latência ultrabaixa do 5G permite comunicação quase instantânea entre milhares de sensores por quilômetro quadrado (semáforos inteligentes, câmeras conectadas, medidores de vazão hídrica, telemedicina remota e automação industrial). Contudo, especialistas alertam que uma 'cidade inteligente' que conecta apenas bairros centrais de alta renda reproduz a segregação socioespacial já existente. Além disso, ampliar a superfície de dispositivos conectados (IoT) aumenta os pontos potenciais de ataque cibernético, exigindo segurança desde o projeto (security by design) e governança ética dos dados urbanos.",
+      "conceptualFoundation": "Conectividade 5G, Internet das Coisas (IoT), cidades inteligentes (smart cities) e inclusão/segurança digital.",
+      "resolutionStrategy": "Em questões de inferência equilibrada, selecione a opção que reconhece tanto o potencial técnico (eficiência urbana, IoT, serviços públicos) quanto as condições sociais/técnicas indispensáveis (conectividade inclusiva e cibersegurança).",
+      "trapAnalysis": "Descarte afirmações mágicas (como 'o 5G extingue sozinho a pobreza urbana') ou falsas afirmações técnicas ('5G serve apenas para aumentar o brilho da tela de celulares').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "elimina automaticamente a falta de saneamento básico e moradia em áreas periféricas, tornando dispensáveis investimentos físicos de infraestrutura urbana.",
+          "distractorAnalysis": "Incorreta. Sensores e conectividade não substituem encanamento, esgoto, drenagem ou habitação digna."
+        },
+        {
+          "letter": "B",
+          "text": "dispensa preocupações com segurança cibernética, uma vez que dispositivos conectados por IoT são imunes a invasões ou uso malicioso em ataques distribuídos.",
+          "distractorAnalysis": "Incorreta. Dispositivos IoT mal configurados estão entre os vetores mais explorados por botnets e ataques DDoS."
+        },
+        {
+          "letter": "C",
+          "text": "restringe-se exclusivamente a jogos eletrônicos residenciais, sem aplicabilidade em logística, telemedicina, agronegócio ou videomonitoramento público.",
+          "distractorAnalysis": "Incorreta. O maior impacto econômico e social do 5G concentra-se justamente em aplicações industriais, agrícolas, médicas e urbanas."
+        },
+        {
+          "letter": "D",
+          "text": "pode qualificar serviços públicos como trânsito, iluminação, alertas de desastres e segurança, desde que acompanhada de inclusão digital territorial, cibersegurança e proteção de dados pessoais.",
+          "distractorAnalysis": "Correta. Apresenta inferência precisa, realista e coerente com o debate técnico sobre cidades inteligentes."
+        },
+        {
+          "letter": "E",
+          "text": "torna ilegal a operação de redes de fibra óptica e satélites de baixa órbita no território brasileiro.",
+          "distractorAnalysis": "Incorreta. O 5G atua de forma complementar à fibra óptica (que conecta as antenas — backhaul) e a satélites em áreas remotas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O 5G e a IoT potencializam serviços urbanos inteligentes, mas exigem inclusão territorial, cibersegurança e governança de dados."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-045",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 45,
+      "questionType": "geopolitica_ambiental",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O aquecimento acelerado do Ártico — fenômeno conhecido como 'amplificação ártica' — vem provocando recuo acentuado da calota de gelo marinho e transformando a região em novo tabuleiro de disputas geopolíticas e econômicas. Esse interesse crescente decorre principalmente:",
+      "objectiveExplanation": "O degelo no Ártico abre rotas marítimas potencialmente mais curtas entre Ásia e Europa (como a Rota do Mar do Norte) e facilita o acesso prospectivo a vastas reservas de petróleo, gás natural, minerais e estoques pesqueiros, elevando tensões estratégicas entre potências.",
+      "deepExplanation": "O Ártico aquece em ritmo significativamente superior à média global (amplificação ártica). Paradoxalmente, a crise climática desperta apetite geoeconômico: a navegação sazonal pela Rota do Mar do Norte (ao longo da costa russa) pode encurtar drasticamente o trajeto marítimo entre o Leste Asiático e a Europa em comparação ao Canal de Suez. Além disso, estimativas geológicas apontam grandes reservas não exploradas de gás, petróleo e minerais críticos. Países árticos (Rússia, EUA, Canadá, Noruega, Dinamarca/Groenlândia, Suécia, Finlândia e Islândia) e atores não árticos (como a China, autodeclarada 'Estado próximo do Ártico') ampliam investimentos em quebra-gelos, bases e ciência.",
+      "conceptualFoundation": "Geopolítica do Ártico, amplificação ártica, rotas marítimas polares e Conselho do Ártico.",
+      "resolutionStrategy": "Identifique o duplo motor geopolítico do degelo ártico: encurtamento de rotas comerciais marítimas + acesso a recursos energéticos e minerais.",
+      "trapAnalysis": "Não confunda o Ártico (oceano congelado cercado por continentes, onde há soberanias nacionais e interesse petrolífero/naval) com a Antártida (continente regido pelo Tratado da Antártida, voltado à paz e à ciência, com exploração mineral proibida).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "da existência de um tratado global que proíbe permanentemente qualquer presença naval, comercial ou energética de países do Hemisfério Norte no Oceano Ártico.",
+          "distractorAnalysis": "Incorreta. Esse regime desmilitarizado e de proibição mineral aplica-se à Antártida (Protocolo de Madri), não ao Ártico."
+        },
+        {
+          "letter": "B",
+          "text": "da formação recente de novas barreiras de gelo permanente que fecharam definitivamente todos os portos da Europa Ocidental.",
+          "distractorAnalysis": "Incorreta. O fenômeno observado é o oposto: recuo e afinamento do gelo marinho devido ao aquecimento acelerado."
+        },
+        {
+          "letter": "C",
+          "text": "da transferência do Conselho do Ártico exclusivamente para nações sul-americanas, excluindo Rússia, Canadá e países nórdicos.",
+          "distractorAnalysis": "Incorreta. O Conselho do Ártico é integrado pelos oito Estados com território acima do Círculo Polar Ártico."
+        },
+        {
+          "letter": "D",
+          "text": "do fato de o degelo polar não gerar impacto sobre o nível dos oceanos nem sobre padrões climáticos do restante do planeta.",
+          "distractorAnalysis": "Incorreta. A perda de gelo reduz o albedo (capacidade de refletir luz solar), acelerando o aquecimento global e alterando correntes atmosféricas."
+        },
+        {
+          "letter": "E",
+          "text": "da abertura gradual de rotas marítimas mais curtas entre Ásia e Europa e da disputa pelo acesso a reservas de hidrocarbonetos, minerais e pesca, acompanhada por maior militarização estratégica.",
+          "distractorAnalysis": "Correta. Descreve com precisão os interesses geoeconômicos e militares mobilizados pelo degelo ártico."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O recuo do gelo no Ártico abre novas rotas navais e amplia a disputa por energia, minerais e segurança estratégica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-046",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 46,
+      "questionType": "meio_ambiente_brasil",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Estudos climatológicos demonstram que a conservação da Floresta Amazônica vai muito além do estoque de carbono e da biodiversidade, sendo decisiva para o regime de chuvas de outras regiões do Brasil e da América do Sul por meio do fenômeno dos 'rios voadores'. Sobre esse mecanismo, assinale a alternativa correta:",
+      "objectiveExplanation": "Os 'rios voadores' são fluxos aéreos de vapor d'água alimentados pela evapotranspiração da Floresta Amazônica que, transportados pelos ventos e desviados pela Cordilheira dos Andes, levam umidade e chuvas para o Centro-Oeste, Sudeste e Sul do Brasil.",
+      "deepExplanation": "Uma grande árvore amazônica pode bombear centenas de litros de água por dia do solo para a atmosfera por meio da evapotranspiração. Esse volume gigantesco de umidade soma-se aos ventos alísios vindos do Atlântico, encontra a barreira natural dos Andes e é redirecionado em direção ao Centro-Sul do continente sul-americano. Portanto, o desmatamento em larga escala ameaça diretamente a geração hidrelétrica, o abastecimento urbano de água e a produtividade agrícola do Cerrado e do Sudeste — demonstrando a interdependência climática nacional.",
+      "conceptualFoundation": "Serviços ecossistêmicos da Amazônia, evapotranspiração e dinâmica climática dos 'rios voadores'.",
+      "resolutionStrategy": "Associe 'rios voadores' a vapor d'água/evapotranspiração florestal + transporte atmosférico rumo ao Centro-Sul, barrados/desviados pelos Andes.",
+      "trapAnalysis": "Armadilha comum é atribuir o fenômeno a dutos artificiais construídos pelo homem ou a cursos d'água subterrâneos como o Aquífero Guarani.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Consistem em massas de vapor d'água liberadas principalmente pela evapotranspiração da Amazônia que, desviadas pelos Andes, abastecem de chuvas regiões como o Centro-Oeste, o Sudeste e o Sul.",
+          "distractorAnalysis": "Correta. Define de forma exata o fenômeno climático dos rios voadores e sua importância hídrica e agrícola para o país."
+        },
+        {
+          "letter": "B",
+          "text": "Designam grandes aquedutos aéreos de engenharia civil instalados para bombear água do Rio Amazonas até reservatórios no interior paulista.",
+          "distractorAnalysis": "Incorreta. Trata-se de um fenômeno atmosférico natural, não de obra de engenharia."
+        },
+        {
+          "letter": "C",
+          "text": "Referem-se ao aquífero subterrâneo formado sob a Bacia do Paraná, sem qualquer relação com vegetação florestal ou ventos atmosféricos.",
+          "distractorAnalysis": "Incorreta. As águas subterrâneas da Bacia do Paraná correspondem ao Aquífero Guarani, fenômeno hidrológico distinto."
+        },
+        {
+          "letter": "D",
+          "text": "São intensificados positivamente pelo desmatamento total da Amazônia, pois a ausência de árvores aumenta a evapotranspiração e a regularidade das chuvas.",
+          "distractorAnalysis": "Incorreta. O desmatamento reduz a evapotranspiração e fragiliza a reciclagem de umidade, ameaçando o regime de chuvas."
+        },
+        {
+          "letter": "E",
+          "text": "Limitam seus efeitos apenas ao litoral norte do país, não exercendo qualquer influência sobre hidrelétricas e lavouras do Centro-Sul.",
+          "distractorAnalysis": "Incorreta. Justamente a conectividade entre a Amazônia e o Centro-Sul torna o fenômeno estratégico para energia e agronegócio brasileiros."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Rios voadores são corredores atmosféricos de vapor d'água originados pela umidade oceânica e evapotranspiração amazônica, vitais às chuvas do Centro-Sul."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-047",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 47,
+      "questionType": "saude_sociedade",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No Brasil, a rápida expansão das plataformas digitais de apostas esportivas e jogos online (popularmente conhecidas como bets) gerou amplo debate de saúde pública, proteção do consumidor e política econômica. À luz da regulamentação federal (Lei nº 14.790/2023) e de evidências clínicas sobre o fenômeno, assinale a alternativa correta:",
+      "objectiveExplanation": "A disseminação de apostas online amplia riscos de ludopatia (transtorno do jogo), ansiedade, depressão e endividamento familiar; a Lei nº 14.790/2023 busca regulamentar o setor com regras de jogo responsável, publicidade restrita e proibição expressa de apostas por menores de 18 anos.",
+      "deepExplanation": "A disponibilidade 24 horas por dia no celular, combinada a estímulos gamificados e publicidade maciça por influenciadores, potencializa comportamentos compulsivos. A Organização Mundial da Saúde (OMS) reconhece o transtorno do jogo como condição de saúde mental que exige prevenção, acolhimento e tratamento (no Brasil, via Rede de Atenção Psicossocial — RAPS/SUS). Regulamentada pela Lei nº 14.790/2023, a atividade passou a exigir autorização estatal, tributação, prevenção à lavagem de dinheiro, verificação facial/identidade para impedir menores de 18 anos e restrições publicitárias.",
+      "conceptualFoundation": "Lei nº 14.790/2023 (apostas de quota fixa), saúde mental/ludopatia (OMS) e endividamento das famílias.",
+      "resolutionStrategy": "Busque a alternativa que articule corretamente os riscos sanitários/sociais (transtorno do jogo e endividamento) às diretrizes legais de proteção (jogo responsável e vedação a menores).",
+      "trapAnalysis": "Armadilha comum é tratar apostas como 'fonte garantida de renda familiar' ou afirmar que a lei brasileira liberou apostas para adolescentes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Lei nº 14.790/2023 autorizou expressamente que menores de 18 anos realizem apostas esportivas online como forma de educação financeira escolar.",
+          "distractorAnalysis": "Incorreta. A legislação proíbe terminantemente a participação de menores de 18 anos em apostas de quota fixa."
+        },
+        {
+          "letter": "B",
+          "text": "O acesso contínuo por celular amplia riscos de transtorno do jogo (ludopatia), sofrimento psíquico e endividamento familiar, motivando regras de jogo responsável, vedação a menores e controles contra lavagem de dinheiro.",
+          "distractorAnalysis": "Correta. Retrata com equilíbrio técnico os impactos em saúde pública e os eixos centrais da regulamentação brasileira."
+        },
+        {
+          "letter": "C",
+          "text": "Estudos econômicos indicam que jogos de apostas constituem estratégia estatisticamente segura para multiplicação de salário e eliminação da inadimplência popular.",
+          "distractorAnalysis": "Incorreta. Estatisticamente, a vantagem matemática favorece o operador (margem da casa), aumentando risco de perdas e endividamento."
+        },
+        {
+          "letter": "D",
+          "text": "A Organização Mundial da Saúde classifica a dependência de jogos apenas como hábito saudável de lazer, inexistindo previsão em manuais diagnósticos clínicos.",
+          "distractorAnalysis": "Incorreta. O transtorno do jogo consta expressamente na Classificação Internacional de Doenças (CID-11) da OMS."
+        },
+        {
+          "letter": "E",
+          "text": "A regulamentação das apostas impediu a atuação do Ministério da Fazenda e retirou qualquer obrigação de identificação de apostadores para prevenção de crimes financeiros.",
+          "distractorAnalysis": "Incorreta. A lei atribuiu fiscalização ao Ministério da Fazenda (Secretaria de Prêmios e Apostas) com rígidos deveres de compliance e prevenção à lavagem de dinheiro."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A expansão das bets eleva riscos de ludopatia e endividamento, exigindo medidas de jogo responsável, proibição a menores e fiscalização estatal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-048",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 48,
+      "questionType": "saude_publica",
+      "commandType": "except",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Programa Nacional de Imunizações (PNI), criado em 1973 e integrado ao SUS, é reconhecido internacionalmente por erradicar e controlar doenças evitáveis. Entretanto, a queda das coberturas vacinais observada na última década acendeu alerta para o risco de retorno de enfermidades como sarampo e poliomielite. Apontam-se como fatores associados à hesitação vacinal e à baixa adesão, EXCETO:",
+      "objectiveExplanation": "A alternativa C é a exceção porque a eficácia científica comprovada e a oferta gratuita de vacinas no SUS não provocam hesitação vacinal — ao contrário, são os principais pilares de confiança e sucesso histórico do PNI.",
+      "deepExplanation": "A queda vacinal é multifatorial: (1) desinformação e teorias conspiratórias disseminadas em redes sociais; (2) falsa sensação de segurança gerada pelo próprio sucesso das vacinas (novas gerações que nunca presenciaram paralisia infantil ou sarampo grave); (3) barreiras de acesso e horários restritos em postos de saúde para pais que trabalham; (4) fragilidades temporárias de comunicação pública e logística em territórios distantes. Por isso, ações de microplanejamento, busca ativa escolar e comunicação científica clara têm sido reforçadas pelo Ministério da Saúde.",
+      "conceptualFoundation": "Programa Nacional de Imunizações (PNI/SUS), hesitação vacinal e determinantes de saúde pública.",
+      "resolutionStrategy": "Identifique o comando 'EXCETO' e selecione o único fator positivo (que fortalece, em vez de prejudicar, a cobertura vacinal).",
+      "trapAnalysis": "Atenção para não marcar desinformação ou horários rígidos de postos, que são causas reais apontadas por epidemiologistas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a circulação de desinformação sobre falsos efeitos adversos graves em aplicativos de mensagens e redes sociais.",
+          "distractorAnalysis": "Fator real da hesitação vacinal, logo não é a exceção."
+        },
+        {
+          "letter": "B",
+          "text": "a redução da percepção de risco em razão do sucesso histórico da vacinação, que tornou raras doenças antes temidas pela população.",
+          "distractorAnalysis": "Fator real ('paradoxo do sucesso vacinal'), logo não é a exceção."
+        },
+        {
+          "letter": "C",
+          "text": "a gratuidade universal das vacinas do calendário básico nos postos do SUS respaldada por rigorosos ensaios clínicos de segurança e eficácia.",
+          "distractorAnalysis": "Exceção (gabarito). Gratuidade e comprovação científica são virtudes que promovem — não reduzem — a vacinação."
+        },
+        {
+          "letter": "D",
+          "text": "dificuldades logísticas e horários restritos de funcionamento das salas de vacina para famílias que trabalham em turno integral.",
+          "distractorAnalysis": "Fator real que afeta o acesso oportuno à vacinação, logo não é a exceção."
+        },
+        {
+          "letter": "E",
+          "text": "desigualdades territoriais e barreiras de acesso enfrentadas por populações em áreas remotas, rurais ou de alta vulnerabilidade.",
+          "distractorAnalysis": "Fator real apontado por relatórios sanitários, logo não é a exceção."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Gratuidade no SUS e comprovação científica são pilares de proteção, e não causas de queda nas coberturas vacinais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-049",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 49,
+      "questionType": "comercio_clima",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No encontro entre comércio internacional e agenda climática, a União Europeia aprovou o Mecanismo de Ajuste de Carbono na Fronteira (CBAM — Carbon Border Adjustment Mechanism). Esse instrumento, que gera debates acirrados na Organização Mundial do Comércio (OMC) e preocupações em exportadores emergentes como Brasil, Índia e China, tem por objetivo declarado:",
+      "objectiveExplanation": "O CBAM aplica uma precificação de carbono equivalente às importações de setores intensivos em emissões (como aço, alumínio, cimento, fertilizantes, eletricidade e hidrogênio), buscando evitar o chamado 'vazamento de carbono' (carbon leakage).",
+      "deepExplanation": "O 'vazamento de carbono' ocorre quando indústrias de uma região com metas climáticas rígidas (e alto preço de carbono no mercado regulado europeu — EU ETS) transferem sua produção para países com regulação ambiental mais frouxa, mantendo ou até aumentando as emissões globais. Para equalizar a competitividade, o CBAM exige que importadores europeus comprem certificados referentes às emissões embutidas em bens como aço, alumínio, cimento e fertilizantes. Países em desenvolvimento criticam o mecanismo como potencial forma de 'protecionismo verde', defendendo o reconhecimento de suas próprias matrizes limpas e sistemas nacionais de precificação (como o SBCE brasileiro).",
+      "conceptualFoundation": "Mecanismo de Ajuste de Carbono na Fronteira da UE (CBAM), conceito de carbon leakage e tensões comerciais na OMC.",
+      "resolutionStrategy": "Associe CBAM (ajuste de carbono na fronteira) ao combate ao 'vazamento de carbono' e à equalização do custo ambiental entre bens produzidos na Europa e bens importados.",
+      "trapAnalysis": "Não confunda CBAM com embargo total de alimentos tropicais ou com subsídio europeu para exportação de petróleo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "subsidiar exportações europeias de carvão mineral para países em desenvolvimento sem qualquer controle de emissões.",
+          "distractorAnalysis": "Incorreta. O CBAM atua sobre importações de produtos intensivos em carbono e busca reforçar a política climática europeia, não subsidiar carvão."
+        },
+        {
+          "letter": "B",
+          "text": "extinguir completamente todas as tarifas alfandegárias e exigências ambientais para o comércio de aço e cimento importados.",
+          "distractorAnalysis": "Incorreta. Faz exatamente o oposto: impõe exigências de relato e pagamento de ajuste de carbono sobre esses produtos."
+        },
+        {
+          "letter": "C",
+          "text": "transferir a gestão do mercado de carbono europeu diretamente para o Banco Mundial em Washington.",
+          "distractorAnalysis": "Incorreta. O CBAM é instrumento regulatório autônomo da União Europeia, articulado ao seu próprio sistema EU ETS."
+        },
+        {
+          "letter": "D",
+          "text": "precificar as emissões embutidas em bens importados intensivos em carbono — como aço, alumínio, cimento e fertilizantes — para evitar o 'vazamento de carbono' e equalizar custos com a indústria europeia.",
+          "distractorAnalysis": "Correta. Descreve com rigor técnico o objetivo, os setores iniciais e a lógica econômica do CBAM."
+        },
+        {
+          "letter": "E",
+          "text": "substituir integralmente a Organização Mundial do Comércio por um tribunal ambiental vinculado à OTAN.",
+          "distractorAnalysis": "Incorreta. Não há extinção da OMC nem vinculação do mecanismo à organização militar OTAN."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O CBAM busca equalizar custos de carbono entre produtos europeus e importados de setores intensivos em emissões, combatendo o vazamento de carbono."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-050",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 50,
+      "questionType": "geopolitica_global",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Lançada em 2013, a Iniciativa Cinturão e Rota (Belt and Road Initiative — BRI), frequentemente chamada de 'Nova Rota da Seda', consolidou-se como um dos principais instrumentos de projeção geoeconômica da China no século XXI. Em linhas gerais, essa iniciativa busca:",
+      "objectiveExplanation": "A Iniciativa Cinturão e Rota financia e constrói corredores de infraestrutura terrestre e marítima (portos, ferrovias, energia, telecomunicações) conectando a China à Ásia, África, Europa e América Latina, ampliando influência comercial, logística e diplomática.",
+      "deepExplanation": "Inspirada nas antigas rotas comerciais euroasiáticas, a BRI possui dois eixos originais: o Cinturão Econômico da Rota da Seda (terrestre) e a Rota da Seda Marítima do século XXI (portos e rotas oceânicas). Em mais de uma década, mais de 140 países firmaram memorandos de adesão, incluindo nações latino-americanas e africanas. Enquanto defensores destacam o fechamento de lacunas de infraestrutura em países em desenvolvimento, críticos ocidentais apontam riscos de endividamento excessivo ('armadilha da dívida') e dependência geopolítica, levando EUA e UE a lançarem projetos concorrentes (como o Global Gateway europeu).",
+      "conceptualFoundation": "Geopolítica chinesa contemporânea — Iniciativa Cinturão e Rota (Belt and Road Initiative — BRI).",
+      "resolutionStrategy": "Identifique a essência da BRI: financiamento e infraestrutura de conectividade global (ferrovias, portos, energia e redes digitais) liderados pela China.",
+      "trapAnalysis": "Erro comum é restringir a iniciativa ao comércio antigo de tecidos de seda ou dizer que o Brasil já integra formalmente o pacto como membro fundador desde 2013.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "restringir as exportações chinesas exclusivamente ao mercado doméstico, desfazendo conexões portuárias e ferroviárias com outros continentes.",
+          "distractorAnalysis": "Incorreta. A BRI tem finalidade oposta: expandir conectividade, infraestrutura e comércio internacional chinês."
+        },
+        {
+          "letter": "B",
+          "text": "recriar uma rota restrita à troca artesanal de tecidos de seda por especiarias apenas entre cidades do interior da Ásia Central.",
+          "distractorAnalysis": "Incorreta. O nome evoca simbolicamente a antiga rota, mas a iniciativa atual abrange infraestrutura pesada, energia, logística marítima e tecnologia digital."
+        },
+        {
+          "letter": "C",
+          "text": "unificar formalmente o sistema monetário e as forças armadas de todos os países asiáticos e europeus sob o comando do Banco Central Europeu.",
+          "distractorAnalysis": "Incorreta. Trata-se de rede de acordos e investimentos em infraestrutura, não unificação militar nem monetária europeia."
+        },
+        {
+          "letter": "D",
+          "text": "financiar a remoção de ferrovias na África para substituir o transporte de cargas por caravanas rodoviárias não pavimentadas.",
+          "distractorAnalysis": "Incorreta. A China financiou exatamente a construção de novas ferrovias, portos e usinas em vários países africanos."
+        },
+        {
+          "letter": "E",
+          "text": "ampliar a conectividade comercial e a influência geoeconômica chinesa por meio de investimentos em portos, ferrovias, energia e infraestrutura digital em diversos continentes.",
+          "distractorAnalysis": "Correta. Define com exatidão o escopo estratégico e econômico da Nova Rota da Seda."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A BRI projeta influência chinesa financiando infraestrutura logística, energética e digital na Ásia, África, Europa e América Latina."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-051",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 51,
+      "questionType": "politicas_urbanas",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O enfrentamento ao déficit habitacional nas cidades brasileiras envolve tanto a construção de novas moradias quanto o combate à inadequação de domicílios já existentes. Nesse contexto, a Regularização Fundiária Urbana — Reurb (Lei nº 13.465/2017) tem como função primordial:",
+      "objectiveExplanation": "A Reurb reúne medidas jurídicas, urbanísticas, ambientais e sociais destinadas à incorporação de núcleos urbanos informais ao ordenamento territorial urbano e à titulação de seus ocupantes, garantindo segurança jurídica da posse e acesso a serviços públicos.",
+      "deepExplanation": "Grande parte das cidades brasileiras cresceu com loteamentos irregulares e ocupações informais desprovidos de registro imobiliário formal. A Lei nº 13.465/2017 distingue duas modalidades principais: Reurb-S (de Interesse Social, voltada predominantemente à população de baixa renda, com gratuidade de atos registrais) e Reurb-E (de Interesse Específico, para os demais casos). Além do título de propriedade ou posse regularizada, o processo busca integrar o bairro à cidade formal — favorecendo chegada de saneamento, iluminação, endereço postal, crédito e redução de vulnerabilidades.",
+      "conceptualFoundation": "Regularização Fundiária Urbana — Reurb (Lei nº 13.465/2017) e direito social à moradia (art. 6º da CF/88).",
+      "resolutionStrategy": "Lembre-se que Reurb não se resume a entregar papel/escritura: envolve medidas jurídicas, urbanísticas, ambientais e sociais para integrar núcleos informais à cidade formal.",
+      "trapAnalysis": "Armadilha recorrente é sugerir que a Reurb visa à demolição indiscriminada de bairros consolidados ou à legalização de invasões em áreas de risco geológico extremo sem qualquer avaliação técnica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "integrar núcleos urbanos informais ao ordenamento oficial por meio de medidas jurídicas, urbanísticas, ambientais e sociais, conferindo segurança da posse e favorecendo acesso a infraestrutura.",
+          "distractorAnalysis": "Correta. Reflete exatamente a definição legal do art. 9º da Lei nº 13.465/2017."
+        },
+        {
+          "letter": "B",
+          "text": "substituir obrigatoriamente todas as moradias populares consolidadas por empreendimentos comerciais de luxo em até dois anos.",
+          "distractorAnalysis": "Incorreta. A Reurb visa proteger e regularizar os ocupantes de núcleos urbanos consolidados, prevenindo deslocamentos injustificados."
+        },
+        {
+          "letter": "C",
+          "text": "anular o registro de imóveis em bairros planejados para redistribuir terras exclusivamente para especulação imobiliária.",
+          "distractorAnalysis": "Incorreta. Não há anulação de propriedades regulares nem incentivo à especulação."
+        },
+        {
+          "letter": "D",
+          "text": "cobrar integralmente todas as taxas cartorárias e impostos atrasados de famílias de baixa renda enquadradas na Reurb-S como condição para participação.",
+          "distractorAnalysis": "Incorreta. A Reurb-S (Interesse Social) assegura isenção de custas e emolumentos registrais para a população de baixa renda."
+        },
+        {
+          "letter": "E",
+          "text": "determinar a ocupação permanente de encostas com risco iminente de deslizamento sem obras de contenção ou avaliação ambiental.",
+          "distractorAnalysis": "Incorreta. Áreas de risco não mitigável exigem medidas de segurança e eventual realocação habitacional, nunca exposição permanente ao perigo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A Reurb articula ações jurídicas, urbanísticas, ambientais e sociais para regularizar núcleos urbanos informais e titular ocupantes."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-052",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 52,
+      "questionType": "transicao_energetica",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A corrida por descarbonização e pela enorme demanda elétrica de data centers voltados à inteligência artificial reaqueceu o interesse global pela energia nuclear, incluindo o desenvolvimento dos chamados Pequenos Reatores Modulares (SMRs — Small Modular Reactors). A principal característica que explica o destaque atribuído aos SMRs é:",
+      "objectiveExplanation": "Os SMRs têm menor porte (geralmente até 300 MW), podem ser fabricados em módulos padronizados em fábrica e instalados gradualmente, gerando energia despachável (contínua) sem emissão direta de gases de efeito estufa na operação — embora ainda exijam gestão rigorosa de rejeitos radioativos e elevados investimentos iniciais.",
+      "deepExplanation": "A energia nuclear voltou ao centro do debate climático (inclusive com compromisso internacional na COP28 de triplicar a capacidade nuclear global até 2050) por fornecer geração firme e contínua (energia de base), complementar à intermitência solar e eólica. Os SMRs prometem reduzir prazos e riscos de construção de grandes usinas convencionais graças ao design modular e sistemas de segurança passiva. Contudo, desafios relevantes permanecem: custos competitivos em escala, licenciamento regulatório rigoroso, não proliferação nuclear e destino final seguro do combustível irradiado.",
+      "conceptualFoundation": "Energia nuclear de nova geração (SMRs), energia de base despachável e descarbonização de data centers/indústria.",
+      "resolutionStrategy": "Identifique a combinação exata: porte menor + fabricação modular + geração contínua de baixo carbono + permanência do desafio dos rejeitos radioativos e segurança.",
+      "trapAnalysis": "A banca costuma afirmar erroneamente que a energia nuclear emite mais CO₂ que termelétricas a carvão ou que SMRs dispensam integralmente controle regulatório de rejeitos radioativos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "queimam gás natural e carvão mineral com maior eficiência, elevando em dez vezes as emissões de CO₂ por megawatt gerado.",
+          "distractorAnalysis": "Incorreta. Reatores nucleares operam por fissão nuclear (não combustão fóssil) e não emitem CO₂ diretamente durante a geração."
+        },
+        {
+          "letter": "B",
+          "text": "oferecem geração contínua e de baixa emissão de carbono com design modular escalável, embora ainda enfrentem desafios de custos, licenciamento e gestão de rejeitos radioativos.",
+          "distractorAnalysis": "Correta. Equilibra precisamente as vantagens técnicas prometidas pelos SMRs e os desafios reais que ainda acompanham o setor nuclear."
+        },
+        {
+          "letter": "C",
+          "text": "não produzem nenhum tipo de resíduo radioativo nem exigem fiscalização por agências de energia atômica ou normas de segurança nuclear.",
+          "distractorAnalysis": "Incorreta. Reatores de fissão produzem rejeitos radioativos e exigem estrito licenciamento e segurança nuclear."
+        },
+        {
+          "letter": "D",
+          "text": "dependem exclusivamente da intensidade diária de ventos costeiros para manter sua turbina em funcionamento contínuo.",
+          "distractorAnalysis": "Incorreta. A energia nuclear é despachável e independente de vento ou luz solar."
+        },
+        {
+          "letter": "E",
+          "text": "foram integralmente proibidos pelo Acordo de Paris como condição para o financiamento climático global.",
+          "distractorAnalysis": "Incorreta. O Acordo de Paris não proíbe energia nuclear; na COP28, mais de duas dezenas de países inclusive apoiaram sua expansão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "SMRs combinam modularidade e geração firme de baixo carbono, mantendo desafios de custo, regulação e destinação de rejeitos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-053",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01", "ATUAL-SOC-01"],
+      "questionNumber": 53,
+      "questionType": "seguranca_internacional",
+      "commandType": "incorrect",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O crime organizado transnacional contemporâneo opera em rede e diversifica suas fontes ilícitas de financiamento, conectando tráfico de drogas e armas a crimes ambientais (como garimpo e extração ilegal de madeira na Amazônia), fraudes digitais e lavagem de dinheiro. Sobre o enfrentamento internacional e brasileiro a esse fenômeno, assinale a alternativa INCORRETA:",
+      "objectiveExplanation": "A alternativa C é incorreta porque o combate ao crime organizado transnacional exige fortalecimento da inteligência financeira (rastreamento e asfixia do fluxo de dinheiro ilícito), e não o afrouxamento dos controles sobre lavagem de dinheiro e paraísos fiscais.",
+      "deepExplanation": "Organizações criminosas contemporâneas funcionam como conglomerados econômicos transnacionais que movimentam recursos por meio de criptoativos, empresas de fachada, bancos digitais e comércio internacional de commodities ilegais (ex.: ouro extraído ilegalmente). Por isso, a estratégia moderna ('follow the money') integra órgãos de inteligência financeira (como o COAF no Brasil), cooperação policial internacional (Interpol, Ameripol, Europol), proteção de fronteiras e ações conjuntas com órgãos ambientais e fiscais.",
+      "conceptualFoundation": "Crime organizado transnacional, inteligência financeira (COAF), cooperação policial internacional e crimes ambientais conexos.",
+      "resolutionStrategy": "Atenção ao comando negativo ('INCORRETA'). Desconfie de afirmações que sugiram dispensar o rastreamento financeiro ou isolar a polícia em fronteiras rígidas sem cooperação.",
+      "trapAnalysis": "A banca explora o erro de imaginar que prender operadores de baixo escalão basta, dispensando cooperação internacional e bloqueio patrimonial das lideranças financeiras.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A integração entre repressão policial, órgãos ambientais e fiscalização aduaneira é essencial para combater a convergência entre facções criminosas, garimpo ilegal e tráfico internacional.",
+          "distractorAnalysis": "Afirmação correta, logo não é o gabarito. Reconhece a chamada 'convergência criminal' em regiões de fronteira e biomas."
+        },
+        {
+          "letter": "B",
+          "text": "Mecanismos de cooperação internacional, como a troca de informações via Interpol e Ameripol, fortalecem a localização de foragidos e o desmantelamento de redes transnacionais.",
+          "distractorAnalysis": "Afirmação correta, logo não é o gabarito. O crime transnacional exige resposta coordenada para além das fronteiras nacionais."
+        },
+        {
+          "letter": "C",
+          "text": "O combate eficaz às organizações criminosas recomenda suspender o monitoramento de transações atípicas e eliminar o sigilo cooperativo entre unidades de inteligência financeira.",
+          "distractorAnalysis": "Incorreta (gabarito). Enfraquecer a inteligência financeira (como o COAF) favorece diretamente a lavagem de dinheiro e a expansão do crime organizado."
+        },
+        {
+          "letter": "D",
+          "text": "A descapitalização patrimonial e o bloqueio de ativos ilícitos atingem o núcleo estratégico das facções, reduzindo sua capacidade logística e de corrupção.",
+          "distractorAnalysis": "Afirmação correta, logo não é o gabarito. Resume a diretriz contemporânea de asfixia financeira ('follow the money')."
+        },
+        {
+          "letter": "E",
+          "text": "A utilização ilícita de plataformas digitais e criptoativos para ocultação de recursos exige capacitação tecnológica contínua e perícia cibernética nas forças de segurança.",
+          "distractorAnalysis": "Afirmação correta, logo não é o gabarito. Cibersegurança e análise de blockchain tornaram-se ferramentas essenciais na investigação criminal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A asfixia financeira depende do fortalecimento — e nunca da suspensão — do monitoramento de operações suspeitas e da inteligência financeira."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-054",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 54,
+      "questionType": "meio_ambiente_global",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Aprovado no âmbito da ONU em junho de 2023 após quase duas décadas de negociações, o Tratado do Alto-Mar (Acordo BBNJ — Biodiversidade Além da Jurisdição Nacional) representou marco histórico para a governança dos oceanos. O principal avanço pretendido por esse acordo é:",
+      "objectiveExplanation": "O Tratado do Alto-Mar cria mecanismos jurídicos para proteger e usar de forma sustentável a biodiversidade marinha em águas internacionais (que cobrem cerca de dois terços dos oceanos), permitindo estabelecer áreas marinhas protegidas, avaliações de impacto ambiental e repartição justa de benefícios de recursos genéticos.",
+      "deepExplanation": "Até o Acordo BBNJ (sob a Convenção das Nações Unidas sobre o Direito do Mar — UNCLOS), o alto-mar — área situada além das Zonas Econômicas Exclusivas (200 milhas náuticas) dos países — carecia de um marco abrangente de conservação da biodiversidade. O tratado viabiliza a meta global '30x30' (proteger 30% das áreas terrestres e marinhas até 2030, firmada no Marco Global de Biodiversidade de Kunming-Montreal), disciplina pesquisas e benefícios de recursos genéticos marinhos e exige estudos prévios de impacto ambiental para grandes atividades oceânicas.",
+      "conceptualFoundation": "Tratado do Alto-Mar / Acordo BBNJ (ONU, 2023) e Convenção sobre o Direito do Mar (UNCLOS).",
+      "resolutionStrategy": "Identifique o espaço geográfico exato ('alto-mar' / além da jurisdição nacional = além de 200 milhas náuticas) e o objetivo central (conservação da biodiversidade, áreas protegidas e repartição de benefícios).",
+      "trapAnalysis": "A banca costuma afirmar que o tratado estendeu a soberania exclusiva de países ricos sobre todo o oceano ou que se limita ao combate à poluição de rios urbanos interiores.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "anexar todo o Oceano Atlântico e o Pacífico à soberania exclusiva dos cinco membros permanentes do Conselho de Segurança da ONU.",
+          "distractorAnalysis": "Incorreta. O tratado reforça a governança multilateral e o patrimônio/interesse comum da humanidade, não apropriação unilateral."
+        },
+        {
+          "letter": "B",
+          "text": "proibir imediatamente a navegação comercial marítima internacional e a instalação de cabos submarinos de fibra óptica.",
+          "distractorAnalysis": "Incorreta. A navegação comercial e as telecomunicações submarinas continuam permitidas conforme o Direito do Mar."
+        },
+        {
+          "letter": "C",
+          "text": "extinguir as Zonas Econômicas Exclusivas de 200 milhas náuticas de países costeiros como o Brasil (Amazônia Azul).",
+          "distractorAnalysis": "Incorreta. O tratado aplica-se especificamente às áreas ALÉM da jurisdição nacional, preservando a soberania e os direitos soberanos costeiros."
+        },
+        {
+          "letter": "D",
+          "text": "viabilizar a criação de áreas marinhas protegidas, avaliações de impacto ambiental e repartição justa de benefícios de recursos genéticos em águas internacionais além da jurisdição nacional.",
+          "distractorAnalysis": "Correta. Expressa com exatidão os pilares jurídicos e ambientais do Acordo BBNJ."
+        },
+        {
+          "letter": "E",
+          "text": "regular apenas bacias hidrográficas continentais fechadas, deixando oceanos abertos fora do escopo da ONU.",
+          "distractorAnalysis": "Incorreta. O foco exclusivo do tratado é justamente a biodiversidade marinha do alto-mar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O Tratado do Alto-Mar (BBNJ) permite criar áreas marinhas protegidas, avaliar impactos e repartir benefícios genéticos em águas internacionais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-055",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 55,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma forte tempestade que provoca risco real de alagamento em um município, circula rapidamente em grupos de mensagens um vídeo manipulado por inteligência artificial simulando o pronunciamento do prefeito anunciando o rompimento imediato de uma barragem e ordenando a evacuação caótica de todo o centro urbano. Diante desse cenário de desinformação em crise pública, a resposta institucional mais adequada envolve:",
+      "objectiveExplanation": "Em situações de emergência agravadas por desinformação sintética, o Estado deve publicar desmentido oficial rápido, claro e multicanal baseado em laudos técnicos, orientar a população por fontes oficiais da Defesa Civil e acionar investigação para responsabilização penal e civil dos autores.",
+      "deepExplanation": "Desastres climáticos e emergências de segurança pública são ambientes altamente vulneráveis a boatos e deepfakes, capazes de gerar pânico coletivo, atropelamentos, congestionamentos que impedem viaturas de socorro e desvio de atenção das equipes de resgate. Protocolos modernos de comunicação de crise combinam: (1) resposta rápida com dados verificáveis (imagens reais em tempo real, boletins técnicos); (2) centralização de avisos em canais oficiais confiáveis (incluindo alertas por transmissão celular — Cell Broadcast); (3) cooperação com plataformas para contenção de conteúdo fraudulento que gera risco iminente à vida; e (4) investigação de autoria e responsabilização.",
+      "conceptualFoundation": "Comunicação pública de crise, defesa civil, combate à desinformação e integridade informacional em emergências.",
+      "resolutionStrategy": "Escolha a conduta que alia agilidade informacional oficial, segurança física da população e responsabilização legal — sem pânico nem omissão estatal.",
+      "trapAnalysis": "Armadilha comum é sugerir o corte total da rede de energia e internet da cidade (que prejudicaria os próprios serviços de socorro) ou aguardar dias em silêncio até encerrar o inquérito policial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "desligar imediatamente todas as antenas de telefonia celular e serviços de emergência do município durante uma semana.",
+          "distractorAnalysis": "Incorreta. Interromper telecomunicações impediria pedidos de socorro, coordenação da Defesa Civil e avisos de risco real."
+        },
+        {
+          "letter": "B",
+          "text": "permanecer em silêncio até a conclusão definitiva do processo judicial para não amplificar o assunto na imprensa.",
+          "distractorAnalysis": "Incorreta. O vácuo informacional em crises alimenta o pânico e multiplica o dano do boato."
+        },
+        {
+          "letter": "C",
+          "text": "determinar evacuação preventiva total apenas com base no vídeo viralizado, sem checar o estado físico real da barragem.",
+          "distractorAnalysis": "Incorreta. Decisões operacionais críticas devem basear-se em monitoramento técnico real, nunca em conteúdo viral não verificado."
+        },
+        {
+          "letter": "D",
+          "text": "ignorar a identificação da autoria do vídeo falso sob o argumento de que alarmar falsamente a população em desastres é exercício protegido de opinião.",
+          "distractorAnalysis": "Incorreta. Provocar alarma anunciando desastre inexistente constitui inclusive ilícito penal (contravenção do art. 41 da LCP e potenciais crimes correlatos conforme o dano)."
+        },
+        {
+          "letter": "E",
+          "text": "emitir desmentido imediato e técnico nos canais oficiais e na Defesa Civil, articular contenção rápida do conteúdo fraudulento e apurar a autoria para responsabilização legal.",
+          "distractorAnalysis": "Correta. Expressa o protocolo adequado de comunicação de crise, mitigação de pânico e responsabilização jurídica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Diante de desinformação em emergência pública, exige-se resposta oficial ágil e técnica, contenção do risco de pânico e apuração de responsabilidade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-056",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 56,
+      "questionType": "economia_digital",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A agenda de inovação do Banco Central do Brasil — que inclui o sistema de pagamentos instantâneos Pix e o ecossistema Open Finance — transformou profundamente o sistema financeiro nacional. Do ponto de vista socioeconômico, um dos principais resultados consolidados dessa modernização é:",
+      "objectiveExplanation": "O Pix reduziu custos de transação, acelerou a circulação econômica e ampliou fortemente a inclusão financeira de milhões de brasileiros antes desbancarizados, embora demande reforço contínuo em educação financeira e prevenção a fraudes digitais.",
+      "deepExplanation": "Lançado em novembro de 2020 pelo Banco Central, o Pix tornou-se o principal meio de pagamento do Brasil, operando 24/7 com liquidação em segundos e gratuidade para pessoas físicas em transações não comerciais. Associado ao Open Finance (compartilhamento seguro e consentido de dados bancários pelo próprio cliente para estimular concorrência e crédito personalizado), promoveu maior competição bancária e inclusão digital de microempreendedores e trabalhadores informais. O contraponto desafiador envolve cibersegurança, prevenção a crimes patrimoniais (como sequestros relâmpago e engenharia social) e uso consciente de crédito.",
+      "conceptualFoundation": "Infraestrutura Pública Digital financeira — Pix, Open Finance e inclusão financeira (Banco Central do Brasil).",
+      "resolutionStrategy": "Identifique o saldo positivo amplamente documentado (inclusão financeira, concorrência e redução de custos) acompanhado do desafio real de segurança digital.",
+      "trapAnalysis": "A banca costuma afirmar que o Pix substituiu legalmente a moeda Real ou que o Open Finance obriga o cliente a entregar seus dados bancários a concorrentes sem autorização.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a ampliação da inclusão financeira, da concorrência bancária e da eficiência de pagamentos com menor custo, acompanhada do desafio permanente de segurança cibernética e prevenção a fraudes.",
+          "distractorAnalysis": "Correta. Retrata fielmente os impactos positivos e os desafios da modernização financeira digital brasileira."
+        },
+        {
+          "letter": "B",
+          "text": "a extinção do real como moeda nacional e a substituição integral do papel-moeda por ativos criptográficos privados.",
+          "distractorAnalysis": "Incorreta. O Pix é um meio/arranjo de pagamento em reais, não uma nova moeda substitutiva."
+        },
+        {
+          "letter": "C",
+          "text": "o compartilhamento compulsório e automático de dados bancários no Open Finance, mesmo sem o consentimento expresso do titular da conta.",
+          "distractorAnalysis": "Incorreta. No Open Finance, o compartilhamento depende estritamente de consentimento prévio, específico e revogável pelo cliente."
+        },
+        {
+          "letter": "D",
+          "text": "a restrição do uso do Pix exclusivamente a clientes corporativos de grandes bancos internacionais com faturamento anual superior a milhões de reais.",
+          "distractorAnalysis": "Incorreta. O Pix é universal e amplamente utilizado por pessoas físicas, pequenos comerciantes e trabalhadores autônomos."
+        },
+        {
+          "letter": "E",
+          "text": "a eliminação total da possibilidade de golpes virtuais ou extorsões patrimoniais envolvendo transferências instantâneas.",
+          "distractorAnalysis": "Incorreta. A rapidez da liquidação exige justamente evolução contínua de limites de segurança, rastreamento e combate a fraudes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Pix e Open Finance impulsionaram inclusão financeira e eficiência de pagamentos, demandando contínuo investimento em segurança e educação financeira."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-057",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 57,
+      "questionType": "geopolitica_regional",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No século XXI, o continente africano passou a ocupar posição estratégica crescente na geopolítica global — refletida inclusive na admissão da União Africana como membro permanente do G20. Os principais fatores estruturais que explicam essa relevância são:",
+      "objectiveExplanation": "A África reúne a população mais jovem e de crescimento mais rápido do mundo, amplas reservas de minerais críticos essenciais à transição energética, grande potencial agrícola e solar, além da consolidação da Área de Livre Comércio Continental Africana (AfCFTA).",
+      "deepExplanation": "Diferentemente de Europa, China e grande parte da América Latina (que enfrentam rápido envelhecimento), a África terá o maior contingente jovem de força de trabalho das próximas décadas. Concentra reservas estratégicas globais de cobalto (sobretudo na República Democrática do Congo), manganês, platina, lítio, cobre, gás natural e vastas áreas de potencial solar. No plano institucional, a AfCFTA busca integrar o comércio intracontinental, ampliando o peso coletivo do continente diante da disputa estratégica entre potências (China, EUA, UE, Rússia, Índia e Brasil).",
+      "conceptualFoundation": "Geopolítica africana contemporânea, bônus demográfico, minerais críticos, AfCFTA e inserção da União Africana no G20.",
+      "resolutionStrategy": "Evite visões estereotipadas ultrapassadas que reduzem a África apenas a estagnação; destaque dinamismo demográfico, recursos estratégicos da transição verde e protagonismo diplomático.",
+      "trapAnalysis": "Armadilha comum é afirmar que a União Africana não participa de foros globais ou que o continente sofre acelerado envelhecimento demográfico semelhante ao do Japão.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o envelhecimento acelerado de sua população e a ausência de minerais úteis à fabricação de baterias e eletrônicos.",
+          "distractorAnalysis": "Incorreta. A África tem a população mais jovem do mundo e detém algumas das maiores reservas globais de minerais críticos."
+        },
+        {
+          "letter": "B",
+          "text": "a expansão demográfica jovem, a riqueza em minerais críticos para a transição energética, o potencial renovável e esforços de integração regional como a Área de Livre Comércio Continental Africana (AfCFTA).",
+          "distractorAnalysis": "Correta. Resume com clareza os fundamentos estruturais do peso crescente da África no sistema internacional."
+        },
+        {
+          "letter": "C",
+          "text": "o encerramento das relações diplomáticas e comerciais entre países africanos e economias como China, Brasil e União Europeia.",
+          "distractorAnalysis": "Incorreta. O continente é alvo de intensa competição e cooperação econômica com todas essas potências."
+        },
+        {
+          "letter": "D",
+          "text": "a unificação política de todos os 54 países africanos em um único Estado federal com moeda única desde o ano 2000.",
+          "distractorAnalysis": "Incorreta. A União Africana é organização intergovernamental de integração regional; os países mantêm soberania e moedas diversas."
+        },
+        {
+          "letter": "E",
+          "text": "a exclusão total da União Africana de organismos multilaterais econômicos e das reuniões de cúpula do G20.",
+          "distractorAnalysis": "Incorreta. A União Africana ingressou como membro permanente do G20 em 2023."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Demografia jovem, minerais estratégicos, potencial energético e integração via AfCFTA elevam o protagonismo geopolítico africano."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-058",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01"],
+      "questionNumber": 58,
+      "questionType": "politicas_publicas",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Os sinistros de trânsito representam grave problema de saúde pública, segurança cidadã e impacto econômico no Brasil, atingindo sobretudo motociclistas, pedestres e ciclistas. O Plano Nacional de Redução de Mortes e Lesões no Trânsito — Pnatrans (Lei nº 13.614/2018) apoia-se em abordagem internacionalmente reconhecida segundo a qual:",
+      "objectiveExplanation": "Alinhado ao conceito de 'Sistemas Seguros' (Visão Zero), o Pnatrans reconhece que erros humanos acontecem e propõe integrar gestão viária, velocidade compatível, segurança veicular, fiscalização, educação e atendimento rápido pós-sinistro para evitar mortes e sequelas graves.",
+      "deepExplanation": "A Lei nº 13.614/2018 instituiu o Pnatrans com a meta de reduzir pela metade o índice nacional de mortes no trânsito em relação aos referenciais estabelecidos, adotando a filosofia de 'Sistemas Seguros' recomendada pela ONU/OMS. Essa abordagem rompe a culpabilização exclusiva do motorista: se pessoas inevitavelmente cometem erros, o sistema viário (infraestrutura, travessias, sinalização, redução de velocidade em áreas urbanas críticas), os veículos (freios ABS, airbags, controle de estabilidade), a fiscalização (como Lei Seca) e o resgate pré-hospitalar precisam atuar em conjunto para que o erro humano não resulte em morte.",
+      "conceptualFoundation": "Plano Nacional de Redução de Mortes e Lesões no Trânsito — Pnatrans (Lei nº 13.614/2018) e abordagem de Sistemas Seguros / Visão Zero.",
+      "resolutionStrategy": "Identifique a lógica sistêmica: combinação de engenharia viária segura, gestão de velocidade, fiscalização, educação e atendimento rápido pós-sinistro.",
+      "trapAnalysis": "Armadilha comum é reduzir segurança viária ao aumento indiscriminado de velocidade urbana ou atribuir mortes exclusivamente à falta de sorte/imprudência individual.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a elevação dos limites máximos de velocidade em vias escolares e comerciais reduz o risco de atropelamentos por diminuir o tempo de exposição do veículo.",
+          "distractorAnalysis": "Incorreta. A física dos sinistros comprova que maior velocidade aumenta tanto a distância de frenagem quanto a gravidade fatal dos impactos."
+        },
+        {
+          "letter": "B",
+          "text": "a segurança viária depende exclusivamente de campanhas educativas anuais, tornando desnecessária a fiscalização de alcoolemia e a adaptação de ruas.",
+          "distractorAnalysis": "Incorreta. Educação é essencial, mas deve ser combinada com fiscalização efetiva, desenho urbano seguro e segurança veicular."
+        },
+        {
+          "letter": "C",
+          "text": "nenhuma morte no trânsito é aceitável e, diante da falibilidade humana, infraestrutura viária, gestão de velocidade, segurança veicular, fiscalização e resgate devem atuar de forma integrada.",
+          "distractorAnalysis": "Correta. Expressa com precisão a abordagem de Sistemas Seguros (Visão Zero) consagrada pelo Pnatrans."
+        },
+        {
+          "letter": "D",
+          "text": "pedestres e ciclistas devem ceder prioridade absoluta a automóveis e caminhões em qualquer travessia urbana semáforo ou faixa.",
+          "distractorAnalysis": "Incorreta. O Código de Trânsito Brasileiro e o Pnatrans protegem prioritariamente os usuários mais vulneráveis (pedestres e ciclistas)."
+        },
+        {
+          "letter": "E",
+          "text": "a exigência de equipamentos de segurança em veículos novos foi abolida no Brasil para baratear a frota particular.",
+          "distractorAnalysis": "Incorreta. As exigências de segurança veicular (como ABS, airbags e controle de estabilidade) foram progressivamente ampliadas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O Pnatrans adota a abordagem integrada de Sistemas Seguros (engenharia, velocidade segura, veículos, fiscalização, educação e socorro)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-059",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-GLOB-01"],
+      "questionNumber": 59,
+      "questionType": "complete",
+      "commandType": "complete",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Complete corretamente a afirmação sobre cooperação regional amazônica: 'A __________, instituída por tratado assinado em 1995 sobre a base do Tratado de Cooperação Amazônica de 1978, reúne oito países sul-americanos que compartilham o bioma e voltou ao centro da diplomacia ambiental na Cúpula de Belém de 2023, reforçando o combate ao __________ e a articulação contra crimes ambientais transfronteiriços'.",
+      "objectiveExplanation": "A Organização do Tratado de Cooperação Amazônica (OTCA) reúne os oito países amazônicos (Bolívia, Brasil, Colômbia, Equador, Guiana, Peru, Suriname e Venezuela) e promove cooperação em biodiversidade, recursos hídricos, combate ao desmatamento e segurança regional.",
+      "deepExplanation": "A Amazônia não é exclusiva do Brasil (embora cerca de 60% do bioma esteja em território brasileiro). Os oito países integrantes da OTCA compartilham desafios comuns: desmatamento ilegal, tráfico de drogas e armas em áreas de fronteira, garimpo clandestino, contaminação de rios por mercúrio e proteção de povos indígenas. A Declaração de Belém (agosto de 2023) buscou revitalizar a organização, criando a Aliança Amazônica de Combate ao Desmatamento e reforçando a cooperação policial e científica entre os Estados-membros — sempre respeitando a soberania de cada país.",
+      "conceptualFoundation": "Organização do Tratado de Cooperação Amazônica — OTCA e Declaração de Belém (2023).",
+      "resolutionStrategy": "Associe 'oito países sul-americanos que compartilham o bioma amazônico' + 'Cúpula de Belém de 2023' imediatamente à sigla OTCA.",
+      "trapAnalysis": "A banca costuma trocar OTCA por OEA (Organização dos Estados Americanos, continental), OTAN (militar do Atlântico Norte) ou Unasul/Mercosul.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "OTAN — aumento do comércio de petróleo",
+          "distractorAnalysis": "Incorreta. A OTAN é uma aliança militar euro-atlântica sem relação com a cooperação amazônica."
+        },
+        {
+          "letter": "B",
+          "text": "OEA — avanço da agricultura extensiva",
+          "distractorAnalysis": "Incorreta. A OEA abrange as Américas como um todo (35 Estados independentes), não especificamente os 8 países amazônicos."
+        },
+        {
+          "letter": "C",
+          "text": "OMC — encerramento de acordos ambientais",
+          "distractorAnalysis": "Incorreta. A OMC é a Organização Mundial do Comércio, de alcance global e foco comercial."
+        },
+        {
+          "letter": "D",
+          "text": "OTCA — desmatamento ilegal",
+          "distractorAnalysis": "Correta. Identifica exatamente a Organização do Tratado de Cooperação Amazônica e o eixo prioritário da Cúpula de Belém (2023)."
+        },
+        {
+          "letter": "E",
+          "text": "OCDE — controle migratório europeu",
+          "distractorAnalysis": "Incorreta. A OCDE reúne majoritariamente economias desenvolvidas de vários continentes, não o pacto amazônico."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A OTCA reúne os oito países amazônicos e fortaleceu na Cúpula de Belém (2023) a cooperação contra o desmatamento ilegal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-ATUAL-060",
+      "subjectSlug": "atualidades",
+      "skillCodes": ["ATUAL-SOC-01", "ATUAL-GLOB-01"],
+      "questionNumber": 60,
+      "questionType": "trabalho_tecnologia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Diferentemente de ondas anteriores de automação industrial, que substituíram principalmente tarefas físicas repetitivas em fábricas, a inteligência artificial generativa e os sistemas algorítmicos atuais também impactam atividades cognitivas de escritório, análise de dados e criação de conteúdo. Segundo relatórios recentes da OIT e do FMI sobre o futuro do trabalho, a tendência mais provável é:",
+      "objectiveExplanation": "A maior parte das ocupações tende a ser transformada e complementada pela IA (exigindo requalificação contínua / reskilling e competências humanas críticas), e não totalmente extinta — mas com risco real de ampliar desigualdades entre trabalhadores qualificados digitalmente e aqueles sem acesso à capacitação.",
+      "deepExplanation": "Estudos do FMI (2024) e da Organização Internacional do Trabalho (OIT) indicam que cerca de 40% dos empregos globais estão expostos à IA (com percentual ainda maior em economias avançadas). Em metade desses casos, a IA tende a complementar a produtividade humana; em outra parcela, pode automatizar tarefas inteiras e deslocar postos de trabalho, especialmente em funções administrativas rotineiras. Por isso, o consenso aponta como políticas decisivas: educação básica sólida, aprendizagem ao longo da vida (lifelong learning), requalificação profissional (reskilling), redes de proteção social e regulação ética centrada no ser humano.",
+      "conceptualFoundation": "Impacto da inteligência artificial no mercado de trabalho global (relatórios OIT e FMI) — complementaridade, automação cognitiva e reskilling.",
+      "resolutionStrategy": "Evite cenários apocalípticos ('100% dos empregos acabarão em dois anos') e negações ingênuas ('IA não muda nenhuma profissão'). Escolha a análise realista baseada em transformação, complementaridade e risco de desigualdade.",
+      "trapAnalysis": "A banca costuma exagerar que a IA afeta apenas operários fabris braçais (ignorando o impacto em atividades cognitivas) ou que todas as profissões deixarão de existir imediatamente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a extinção imediata de todas as profissões humanas em até cinco anos, incluindo atividades de cuidado, enfermagem, policiamento comunitário e liderança social.",
+          "distractorAnalysis": "Incorreta. Funções que exigem julgamento moral complexo, empatia, presença física em ambientes imprevisíveis e responsabilidade legal permanecem fortemente humanas."
+        },
+        {
+          "letter": "B",
+          "text": "a limitação dos efeitos da inteligência artificial exclusivamente às linhas de montagem automotivas, preservando intactas funções administrativas, jurídicas e contábeis.",
+          "distractorAnalysis": "Incorreta. Ao contrário de ondas fabris anteriores, a IA generativa atinge diretamente tarefas cognitivas e burocráticas."
+        },
+        {
+          "letter": "C",
+          "text": "a redução automática da desigualdade salarial global sem necessidade de investimentos públicos em educação, qualificação técnica ou proteção social.",
+          "distractorAnalysis": "Incorreta. Sem políticas de inclusão e capacitação, a IA tende justamente a concentrar ganhos de produtividade e renda em grupos já qualificados e detentores de capital."
+        },
+        {
+          "letter": "D",
+          "text": "a proibição internacional recomendada pelo FMI de ensinar lógica, computação e uso crítico de IA em escolas públicas de países emergentes.",
+          "distractorAnalysis": "Incorreta. Os organismos internacionais recomendam justamente ampliar letramento digital e formação tecnológica."
+        },
+        {
+          "letter": "E",
+          "text": "a transformação e complementaridade da maioria das ocupações expostas à IA, aliada à automação de tarefas rotineiras, tornando essenciais a requalificação profissional contínua (reskilling) e a redução de assimetrias digitais.",
+          "distractorAnalysis": "Correta. Expressa com rigor técnico o diagnóstico convergente da OIT e do FMI sobre os impactos da IA no trabalho."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A IA deve complementar a maioria dos postos expostos e automatizar tarefas rotineiras, exigindo reskilling contínuo e mitigação de desigualdades."
+      }
+    }
+  ]
+}

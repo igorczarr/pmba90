@@ -1,0 +1,1763 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (História do Brasil)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-HIST-036",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-IMP-01"],
+      "questionNumber": 36,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Guerra do Paraguai (1864–1870) foi o maior conflito armado internacional da história da América do Sul e teve profundo impacto na política interna brasileira. Sobre a participação da Bahia e os efeitos do conflito na crise do Império, assinale a afirmativa correta.",
+      "objectiveExplanation": "A Bahia enviou expressivo contingente de combatentes — incluindo companhias de voluntários negros como os Zouavos da Bahia —, e o fim da guerra fortaleceu o Exército como ator político e impulsionou as campanhas abolicionista e republicana.",
+      "deepExplanation": "Em 1865, diante da insuficiência de tropas regulares, D. Pedro II criou os corpos de Voluntários da Pátria. A província da Bahia destacou-se no envio de soldados, inclusive a célebre Companhia de Zouavos da Bahia, composta por homens negros libertos e alforriados sob liderança de Quirino Antônio do Espírito Santo. Ao término da guerra em 1870, o Império emergiu fortemente endividado, o Exército adquiriu consciência corporativa própria (sentindo-se desvalorizado pela elite civil monárquica) e o contato dos militares brasileiros com países vizinhos republicanos e sem escravidão acelerou a crise da monarquia (Questão Militar).",
+      "conceptualFoundation": "Guerra do Paraguai (1864–1870), Voluntários da Pátria baianos (Zouavos) e fortalecimento político do Exército.",
+      "resolutionStrategy": "1. Associe o pós-1870 ao fortalecimento político do Exército, endividamento externo e avanço do abolicionismo/republicanismo. 2. Reconheça a mobilização baiana nos Voluntários da Pátria.",
+      "trapAnalysis": "A banca costuma afirmar que o Brasil saiu da Guerra do Paraguai financeiramente fortalecido ou que o conflito consolidou a estabilidade da monarquia por várias décadas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A guerra foi financiada exclusivamente com ouro encontrado na Chapada Diamantina, deixando o Brasil livre de dívidas externas em 1870.",
+          "distractorAnalysis": "Incorreta. O conflito elevou drasticamente a dívida externa imperial junto a bancos britânicos."
+        },
+        {
+          "letter": "B",
+          "text": "A Bahia recusou-se oficialmente a enviar combatentes ao front, declarando neutralidade em favor do governo paraguaio de Solano López.",
+          "distractorAnalysis": "Incorreta. A Bahia foi uma das províncias que mais enviaram soldados (Voluntários da Pátria), incluindo os Zouavos da Bahia."
+        },
+        {
+          "letter": "C",
+          "text": "O conflito contou com expressivo envio de tropas baianas — inclusive unidades de voluntários negros como os Zouavos da Bahia — e fortaleceu o protagonismo político do Exército, agravando a crise da monarquia.",
+          "distractorAnalysis": "Correta. Articula com precisão a participação baiana e as consequências político-institucionais da guerra para o Império."
+        },
+        {
+          "letter": "D",
+          "text": "Em decorrência da vitória da Tríplice Aliança, D. Pedro II proclamou a abolição total da escravidão ainda em março de 1870.",
+          "distractorAnalysis": "Incorreta. A escravidão só foi abolida em maio de 1888; em 1871 foi aprovada apenas a Lei do Ventre Livre."
+        },
+        {
+          "letter": "E",
+          "text": "A Guerra do Paraguai consolidou a aliança entre a Igreja Católica e o Exército em defesa da manutenção indefinida do Poder Moderador.",
+          "distractorAnalysis": "Incorreta. Na década de 1870 eclodiram tanto a Questão Religiosa quanto as tensões que desembocaram na Questão Militar, minando a base de apoio do trono."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Impacto militar, econômico e político da Guerra do Paraguai no Segundo Reinado e contribuição baiana."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-037",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 37,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O processo de abolição da escravidão no Brasil foi conduzido de forma gradual e conservadora pelas leis imperiais, pressionadas pela intensa mobilização popular, quilombola e intelectual. Assinale a alternativa que apresenta corretamente a sequência cronológica e o conteúdo dessas leis:",
+      "objectiveExplanation": "A sequência correta é Lei do Ventre Livre (1871), Lei dos Sexagenários / Saraiva-Cotegipe (1885) e Lei Áurea (1888), esta última extinguindo a escravidão sem prever indenização aos senhores nem políticas de inclusão aos libertos.",
+      "deepExplanation": "Em 28 de setembro de 1871, a Lei do Ventre Livre (Rio Branco) declarou livres os filhos de mulheres escravizadas nascidos a partir daquela data, mas os mantinha sob tutela senhorial até os 8 anos (com opção de indenização ao Estado) ou utilizando seus serviços até os 21 anos. Em 28 de setembro de 1885, a Lei dos Sexagenários (Saraiva-Cotegipe — cujo segundo nome remete ao político baiano Barão de Cotegipe) libertou os escravizados com mais de 60 anos, exigindo ainda três anos de prestação de serviços até os 65 como compensação. Finalmente, em 13 de maio de 1888, a Lei Áurea aboliu a escravidão sem indenização aos proprietários nem medidas de reforma agrária ou amparo social aos ex-escravizados.",
+      "conceptualFoundation": "Legislação abolicionista do Segundo Reinado: Ventre Livre (1871), Sexagenários (1885) e Áurea (1888).",
+      "resolutionStrategy": "1. Memorize a sequência: 1850 (Eusébio de Queirós) -> 1871 (Ventre Livre) -> 1885 (Sexagenários) -> 1888 (Áurea). 2. Lembre-se de que a Lei Áurea NÃO previa indenização nem reforma agrária.",
+      "trapAnalysis": "A banca costuma trocar as datas de 1871 e 1885 ou incluir a falsa informação de que a Lei Áurea previu indenização aos fazendeiros ou distribuição de terras aos libertos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lei do Ventre Livre (1871), Lei dos Sexagenários (1885) e Lei Áurea (1888), esta última aprovada sem prever indenização aos senhores nem políticas de inserção socioeconômica aos libertos.",
+          "distractorAnalysis": "Correta. Apresenta com exatidão a ordem cronológica e a característica social central da Lei Áurea."
+        },
+        {
+          "letter": "B",
+          "text": "Lei dos Sexagenários (1871), Lei Eusébio de Queirós (1885) e Lei do Ventre Livre (1888).",
+          "distractorAnalysis": "Incorreta. Embaralha completamente as datas das leis abolicionistas (Eusébio de Queirós é de 1850; Ventre Livre, de 1871; Sexagenários, de 1885)."
+        },
+        {
+          "letter": "C",
+          "text": "Lei do Ventre Livre (1871), Lei de Terras (1885) e Lei Áurea (1888), garantindo lotes rurais gratuitos a cada família liberta.",
+          "distractorAnalysis": "Incorreta. A Lei de Terras é de 1850 e dificultou o acesso à terra; a Lei Áurea não distribuiu terras."
+        },
+        {
+          "letter": "D",
+          "text": "Lei Eusébio de Queirós (1850), Lei do Ventre Livre (1875) e Lei dos Sexagenários (1888), prevendo indenização imediata aos barões baianos.",
+          "distractorAnalysis": "Incorreta. A Lei do Ventre Livre é de 1871 e em 1888 foi promulgada a Lei Áurea, não a dos Sexagenários."
+        },
+        {
+          "letter": "E",
+          "text": "Lei Áurea (1885), decretando o fim imediato da escravidão e da monarquia em um único texto legal aprovado por unanimidade no Senado.",
+          "distractorAnalysis": "Incorreta. A Lei Áurea é de 13 de maio de 1888 e extinguiu apenas a escravidão, mantendo a monarquia até 15 de novembro de 1889."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Cronologia exata e natureza jurídica das leis abolicionistas brasileiras."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-038",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-IMP-01"],
+      "questionNumber": 38,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Bahia teve protagonismo notável no movimento abolicionista do século XIX por meio de intelectuais, poetas, engenheiros e juristas que influenciaram o debate nacional. Entre essas personalidades nascidas na Bahia, destacou-se o advogado negro autodidata que, mesmo sem diploma formal, libertou judicialmente mais de 500 pessoas escravizadas nos tribunais de São Paulo. Trata-se de:",
+      "objectiveExplanation": "Luís Gama, nascido livre em Salvador em 1830 (filho da africana liberta Luísa Mahin segundo a tradição biográfica) e vendido ilegalmente como escravizado na infância, tornou-se um dos maiores líderes abolicionistas e poetas satíricos do país.",
+      "deepExplanation": "Luís Gonzaga Pinto da Gama nasceu em Salvador em 1830. Após conquistar sua própria liberdade em 1848 provando a ilegalidade de sua escravização, atuou como jornalista, poeta (*Primeiras Trovas Burlescas*) e rábula (advogado provisionado/autodidata) em São Paulo. Defendendo a tese jurídica radical com base na lei de 1831 (que proibia a entrada de africanos escravizados no país), conseguiu libertar centenas de cativos nos tribunais e afirmava que 'o escravo que mata o senhor age em legítima defesa'. Ao lado dele, outros baianos célebres no abolicionismo foram Castro Alves ('o poeta dos escravos'), André Rebouças e Rui Barbosa.",
+      "conceptualFoundation": "Abolicionismo baiano: Luís Gama, Castro Alves, André Rebouças e Rui Barbosa.",
+      "resolutionStrategy": "1. Identifique as pistas: nascido em Salvador, advogado negro autodidata (rábula), atuou em São Paulo, libertou centenas judicialmente -> Luís Gama. 2. Diferencie de Castro Alves (poeta) e Rui Barbosa (jurista/republicano).",
+      "trapAnalysis": "A banca costuma trocar Luís Gama por Castro Alves (autor de *O Navio Negreiro*, mas não advogado negro vendido na infância) ou por Joaquim Nabuco (pernambucano).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Joaquim Nabuco.",
+          "distractorAnalysis": "Incorreta. Importante líder abolicionista e deputado, porém nascido em Recife (Pernambuco) e oriundo da aristocracia açucareira."
+        },
+        {
+          "letter": "B",
+          "text": "José do Patrocínio.",
+          "distractorAnalysis": "Incorreta. Jornalista negro de enorme destaque no abolicionismo ('o Tigre da Abolição'), nascido em Campos dos Goytacazes (Rio de Janeiro)."
+        },
+        {
+          "letter": "C",
+          "text": "Antônio de Castro Alves.",
+          "distractorAnalysis": "Incorreta. Baiano de Muritiba/Cabaceiras do Paraguaçu e grande poeta abolicionista (*O Navio Negreiro*), mas não foi o rábula negro que atuou nos tribunais de São Paulo."
+        },
+        {
+          "letter": "D",
+          "text": "Luís Gama.",
+          "distractorAnalysis": "Correta. Nascido em Salvador em 1830, foi rábula, poeta e jornalista fundamental na luta judicial abolicionista e republicana em São Paulo."
+        },
+        {
+          "letter": "E",
+          "text": "Barão de Cotegipe.",
+          "distractorAnalysis": "Incorreta. Político conservador baiano (João Maurício Wanderley) que votou CONTRA a Lei Áurea em 1888."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Trajetória histórica e atuação jurídica de Luís Gama no abolicionismo brasileiro."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-039",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-IMP-01"],
+      "questionNumber": 39,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Proclamação da República, em 15 de novembro de 1889, resultou do desgaste acumulado da monarquia ao longo das décadas de 1870 e 1880. Costuma-se sintetizar a perda das principais bases de sustentação do Império em três grandes frentes de crise, denominadas:",
+      "objectiveExplanation": "A queda da monarquia apoiou-se na erosão de três pilares: a Igreja (Questão Religiosa), os militares (Questão Militar) e os grandes proprietários escravocratas (Questão Abolicionista/servil, agravada após 1888).",
+      "deepExplanation": "Após a Guerra do Paraguai, D. Pedro II perdeu apoio progressivo de setores vitais do Estado: (1) **Questão Religiosa** (década de 1870): conflito entre o Império (que exercia o padroado e o beneplácito) e bispos católicos (como D. Vital e D. Macedo Costa) alinhados às diretrizes antimassonicas do papa; (2) **Questão Militar**: insatisfação de oficiais do Exército influenciados pelo positivismo, que reclamavam de baixos soldos, punições disciplinares e falta de espaço político; (3) **Questão Abolicionista/Escravista**: descontentamento dos fazendeiros — sobretudo do Vale do Paraíba — que romperam com a Coroa ('republicanos de 14 de maio') por perderem seus cativos sem indenização.",
+      "conceptualFoundation": "Tripé da crise do Império: Questão Religiosa, Questão Militar e Questão Abolicionista.",
+      "resolutionStrategy": "1. Memorize os três pilares que abandonaram D. Pedro II: Igreja + Exército + Fazendeiros escravistas. 2. Rejeite referências a movimentos do século XX (Tenentismo, Reforma Agrária, Estado Novo).",
+      "trapAnalysis": "A banca costuma trocar uma das três questões clássicas por anacronismos como 'Questão Operária', 'Revolta da Vacina' ou 'Tenentismo'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Questão Bandeirante, Questão Operária e Questão do Contestado.",
+          "distractorAnalysis": "Incorreta. Mistura períodos coloniais e da República Velha (Contestado, 1912–1916) que não causaram a queda da monarquia."
+        },
+        {
+          "letter": "B",
+          "text": "Questão Platina, Questão de Canudos e Questão do Petróleo.",
+          "distractorAnalysis": "Incorreta. Canudos ocorreu já na República (1896–1897) e a questão do petróleo pertence ao século XX."
+        },
+        {
+          "letter": "C",
+          "text": "Questão Jesuítica, Questão Tenentista e Questão Constitucionalista.",
+          "distractorAnalysis": "Incorreta. Jesuítas foram expulsos em 1759; tenentismo é dos anos 1920; Revolução Constitucionalista é de 1932."
+        },
+        {
+          "letter": "D",
+          "text": "Questão da Cisplatina, Questão da Vacina e Questão Sindical.",
+          "distractorAnalysis": "Incorreta. Cisplatina ocorreu no Primeiro Reinado (1825–1828) e Revolta da Vacina em 1904."
+        },
+        {
+          "letter": "E",
+          "text": "Questão Religiosa, Questão Militar e Questão Abolicionista.",
+          "distractorAnalysis": "Correta. Representa exatamente o tripé clássico da crise final do Segundo Reinado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Identificação das três questões estruturais que levaram à queda da monarquia em 1889."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-040",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 40,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Promulgada em fevereiro de 1891 — com forte participação intelectual do jurista baiano Rui Barbosa —, a primeira Constituição da República do Brasil promoveu profundas rupturas em relação à Carta Imperial de 1824. Entre as inovações de 1891, destaca-se:",
+      "objectiveExplanation": "A Constituição de 1891 instituiu a República Federativa Presidencialista, o fim do Poder Moderador, a separação oficial entre Igreja e Estado (Estado laico) e a substituição do voto censitário pelo voto direto e aberto (excluindo ainda mulheres, analfabetos e praças de pré).",
+      "deepExplanation": "Inspirada fortemente no modelo constitucional norte-americano, a Carta de 1891 transformou as antigas províncias em Estados federados dotados de ampla autonomia (inclusive para contrair empréstimos externos, criar impostos de exportação e manter forças públicas próprias). Aboliu o catolicismo oficial (Estado laico, casamento civil e registro público), adotou três poderes independentes e manteve o voto **aberto** (não secreto) para homens alfabetizados maiores de 21 anos — característica que favorecia o controle eleitoral dos coronéis.",
+      "conceptualFoundation": "Constituição Republicana de 1891: federalismo, presidencialismo, laicidade e voto aberto.",
+      "resolutionStrategy": "1. Compare 1824 (unitária, 4 poderes, católica, censitária) com 1891 (federativa, 3 poderes, laica, sem renda mínima mas alfabetizados e voto ABERTO). 2. Lembre-se de que o voto feminino e secreto só veio em 1932/1934.",
+      "trapAnalysis": "Armadilha clássica: incluir 'voto secreto' ou 'voto feminino' na Constituição de 1891 (conquistas apenas do Código Eleitoral de 1932 e Constituição de 1934).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a instauração do voto secreto e universal, estendido às mulheres, aos analfabetos e às praças militares.",
+          "distractorAnalysis": "Incorreta. Em 1891 o voto era aberto (descoberto), proibido a mulheres, analfabetos, mendigos e praças de pré."
+        },
+        {
+          "letter": "B",
+          "text": "a adoção do federalismo presidencialista, a separação formal entre Igreja e Estado e o fim do Poder Moderador e do voto censitário.",
+          "distractorAnalysis": "Correta. Sintetiza com rigor as grandes mudanças institucionais da primeira Constituição republicana."
+        },
+        {
+          "letter": "C",
+          "text": "a criação da Justiça Eleitoral e do Tribunal Superior do Trabalho sob controle do Poder Executivo federal.",
+          "distractorAnalysis": "Incorreta. A Justiça Eleitoral foi criada em 1932 (Era Vargas), e a Justiça do Trabalho consolidou-se nos anos 1930–1940."
+        },
+        {
+          "letter": "D",
+          "text": "a manutenção da religião católica como oficial e a nomeação vitalícia de senadores pelo presidente da República.",
+          "distractorAnalysis": "Incorreta. A Carta de 1891 separou Igreja e Estado e tornou o mandato senatorial temporário (9 anos) e eletivo."
+        },
+        {
+          "letter": "E",
+          "text": "a proibição expressa de os Estados contraírem empréstimos no exterior ou manterem polícias estaduais.",
+          "distractorAnalysis": "Incorreta. O federalismo de 1891 conferia ampla autonomia aos Estados, inclusive para contrair empréstimos externos e manter forças públicas armadas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Principais inovações constitucionais da Carta republicana de 1891."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-041",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 41,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No início da República, durante o governo provisório do marechal Deodoro da Fonseca, o ministro da Fazenda Rui Barbosa promoveu uma reforma financeira conhecida como 'Encilhamento'. O resultado prático dessa política econômica foi:",
+      "objectiveExplanation": "A emissão descontrolada de papel-moeda e crédito fácil para estimular indústrias gerou forte especulação financeira na bolsa, criação de empresas fictícias, desvalorização cambial e disparada inflacionária.",
+      "deepExplanation": "Rui Barbosa pretendia modernizar e industrializar o país por meio de ampla expansão monetária e autorização para bancos privados emitirem moeda. Todavia, sem estrutura produtiva sólida e sob escassa fiscalização, a enxurrada de moeda alimentou uma bolha especulativa na Bolsa de Valores do Rio de Janeiro (criação de inúmeras 'empresas-fantasma' para vender ações). Quando a bolha estourou, provocou falências em cadeia, inflação acentuada e queda do salário real, contribuindo para a impopularidade de Deodoro e exigindo anos depois a renegociação da dívida externa (*Funding Loan*, 1898) no governo Campos Sales.",
+      "conceptualFoundation": "Política do Encilhamento (1890–1891) e crise econômica inicial da República.",
+      "resolutionStrategy": "1. Associe Encilhamento a Rui Barbosa + emissão de papel-moeda + especulação na Bolsa + inflação. 2. Contraste com o *Funding Loan* de Campos Sales/Joaquim Murtinho (1898, austeridade e renegociação).",
+      "trapAnalysis": "A banca costuma descrever o Encilhamento como um plano bem-sucedido de combate à inflação ou confundir sua autoria com o Plano Real ou o Funding Loan.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a explosão da especulação financeira na bolsa, a criação de empresas fictícias, forte inflação e desvalorização cambial.",
+          "distractorAnalysis": "Correta. Descreve os efeitos concretos da política emissionista e especulativa do Encilhamento."
+        },
+        {
+          "letter": "B",
+          "text": "o controle imediato da inflação por meio do confisco das cadernetas de poupança e indexação da moeda ao dólar.",
+          "distractorAnalysis": "Incorreta. Mistura medidas de 1990 (Plano Collor) e 1994 (Plano Real) com o início da República."
+        },
+        {
+          "letter": "C",
+          "text": "o pagamento integral e definitivo da dívida externa brasileira com os Estados Unidos graças ao superávit do cacau baiano.",
+          "distractorAnalysis": "Incorreta. Ao contrário, a crise levou à necessidade de renegociar a dívida externa via *Funding Loan* em 1898."
+        },
+        {
+          "letter": "D",
+          "text": "a nacionalização de todas as fazendas cafeeiras de São Paulo e a adoção de planejamento econômico estatal quinquenal.",
+          "distractorAnalysis": "Incorreta. A Primeira República não nacionalizou fazendas cafeeiras nem praticou planejamento quinquenal."
+        },
+        {
+          "letter": "E",
+          "text": "a estabilidade monetária imediata que garantiu o apoio irrestrito do Congresso Nacional a Deodoro da Fonseca até 1898.",
+          "distractorAnalysis": "Incorreta. O Encilhamento agravou a crise política, e Deodoro renunciou em novembro de 1891 após tentativa de fechar o Congresso."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Causas e efeitos inflacionários/especulativos da política do Encilhamento (1890–1891)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-042",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 42,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante a Primeira República (1889–1930), o pacto político conhecido como 'Política dos Governadores', articulado no governo de Campos Sales (1898–1902), consolidou o domínio das oligarquias estaduais. Seu funcionamento estruturava-se na seguinte troca de favores:",
+      "objectiveExplanation": "O governo federal apoiava as oligarquias situacionistas estaduais (e reconhecia apenas seus deputados via Comissão Verificadora de Poderes), em troca de apoio político no Congresso Nacional aos projetos do presidente da República.",
+      "deepExplanation": "O arranjo da República Oligárquica funcionava como uma engrenagem de três níveis: na base municipal, os **coronéis** garantiam votos manipulados ('voto de cabresto', favorecido pelo voto aberto); no âmbito estadual, as oligarquias apoiavam o governador em troca de nomeações, polícia e verbas; no topo federal, o presidente não interferia nas disputas locais e garantia o reconhecimento dos parlamentares aliados (mediante a 'degola' de opositores na Comissão Verificadora de Poderes), recebendo em retorno maioria obediente no Congresso Nacional. Esse pacto sustentou a hegemonia de São Paulo e Minas Gerais ('Café com Leite').",
+      "conceptualFoundation": "Política dos Governadores, Coronelismo e Comissão Verificadora de Poderes na República Velha.",
+      "resolutionStrategy": "1. Visualize a pirâmide: Coronel (município) <-> Governador (estado) <-> Presidente (União). 2. Lembre-se de que o pacto usava o voto ABERTO e a Comissão Verificadora ('degola').",
+      "trapAnalysis": "A banca costuma afirmar que a Política dos Governadores foi criada por Getúlio Vargas em 1937 ou que garantiu eleições livres com rodízio de partidos de esquerda.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "substituição dos governadores eleitos por interventores militares nomeados livremente pelo presidente da República.",
+          "distractorAnalysis": "Incorreta. A nomeação de interventores federais nos estados ocorreu após a Revolução de 1930 (Era Vargas), não na Política dos Governadores."
+        },
+        {
+          "letter": "B",
+          "text": "fiscalização independente das eleições municipais pela Justiça Eleitoral e adoção obrigatória do voto secreto.",
+          "distractorAnalysis": "Incorreta. A Justiça Eleitoral e o voto secreto só foram criados pelo Código Eleitoral de 1932."
+        },
+        {
+          "letter": "C",
+          "text": "distribuição igualitária de ministérios federais entre todos os estados do Nordeste e do Norte, excluindo São Paulo e Minas Gerais.",
+          "distractorAnalysis": "Incorreta. O sistema favorecia exatamente os estados mais populosos e ricos, sobretudo São Paulo e Minas Gerais."
+        },
+        {
+          "letter": "D",
+          "text": "apoio mútuo pelo qual o presidente garantia as oligarquias estaduais dominantes — inclusive mediante a 'degola' de opositores na Comissão Verificadora — em troca de bancadas fiéis no Congresso.",
+          "distractorAnalysis": "Correta. Descreve exatamente o núcleo institucional da Política dos Governadores inaugurada por Campos Sales."
+        },
+        {
+          "letter": "E",
+          "text": "extinção da autonomia estadual prevista em 1891 para impedir a formação de milícias ou forças policiais estaduais.",
+          "distractorAnalysis": "Incorreta. Os Estados mantiveram grande autonomia e fortes polícias estaduais durante toda a República Velha."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Mecânica política da Política dos Governadores articulada por Campos Sales."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-043",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-REP-01"],
+      "questionNumber": 43,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre 1896 e 1897, no sertão norte da Bahia, ocorreu a Guerra de Canudos, envolvendo o arraial comunitário de Belo Monte, liderado pelo pregador leigo Antônio Vicente Mendes Maciel (Antônio Conselheiro). Sobre as causas socioeconômicas e políticas que levaram à formação e posterior destruição de Canudos, assinale a afirmativa correta.",
+      "objectiveExplanation": "Canudos nasceu da extrema miséria sertaneja, concentração fundiária, secas periódicas e desamparo social agravados pela cobrança de novos impostos republicanos; foi destruído porque a República e os coronéis viram sua autonomia e discurso religioso como ameaça 'monarquista'.",
+      "deepExplanation": "Em 1893, Antônio Conselheiro e milhares de sertanejos pobres, vaqueiros sem terra, indígenas e ex-escravizados recém-libertos fixaram-se às margens do rio Vaza-Barris, fundando o arraial de Belo Monte (Canudos). Lá, a organização comunitária e solidária da produção oferecia abrigo e dignidade diante dos desmandos dos coronéis baianos, da fome e das secas. Conselheiro criticava a República recém-implantada (sobretudo a separação entre Igreja e Estado, o casamento civil e o aumento de impostos municipais). Explorando o pânico de uma suposta 'conspiração restauradora monarquista', latifundiários, parte do clero oficial e autoridades baianas/federais solicitaram o envio de expedições militares que exterminaram o arraial em outubro de 1897.",
+      "conceptualFoundation": "Guerra de Canudos (1896–1897): causas estruturais, Belo Monte e o mito da conspiração monarquista.",
+      "resolutionStrategy": "1. Afaste a visão preconceituosa de que Canudos era apenas 'fanatismo louco' ou 'exército monarquista financiado pela Europa'. 2. Identifique as raízes concretas: latifúndio, seca, abandono estatal, impostos e poder dos coronéis.",
+      "trapAnalysis": "Armadilha clássica: reproduzir o discurso oficial da imprensa de 1897 dizendo que Conselheiro recebia armas e dinheiro de príncipes europeus para restaurar D. Pedro II.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Canudos era uma base militar secreta financiada diretamente pela família real portuguesa e pela Inglaterra para invadir Salvador e restaurar o Império.",
+          "distractorAnalysis": "Incorreta. Essa foi a teoria conspiratória propagada pela imprensa e pelas elites republicanas da época para justificar o massacre."
+        },
+        {
+          "letter": "B",
+          "text": "A revolta ocorreu exclusivamente pela disputa de jazidas de petróleo recém-descobertas no rio Vaza-Barris por empresas norte-americanas.",
+          "distractorAnalysis": "Incorreta. Não havia exploração de petróleo no sertão baiano no século XIX (o petróleo em Lobato foi descoberto em 1939)."
+        },
+        {
+          "letter": "C",
+          "text": "O arraial expressava a reação de sertanejos pobres à seca, ao latifúndio e aos novos impostos republicanos, sendo estigmatizado como foco monarquista pelas elites locais e pelo governo federal.",
+          "distractorAnalysis": "Correta. Sintetiza com rigor historiográfico tanto as bases sociais do movimento quanto o pretexto político de sua destruição."
+        },
+        {
+          "letter": "D",
+          "text": "O movimento de Antônio Conselheiro exigia a manutenção da escravidão africana e expulsava ex-escravizados de Belo Monte.",
+          "distractorAnalysis": "Incorreta. Belo Monte acolheu grande número de ex-escravizados recém-libertos após a Lei Áurea e não defendia a volta do cativeiro."
+        },
+        {
+          "letter": "E",
+          "text": "A Guerra de Canudos foi um conflito pacífico resolvido pela diplomacia de Prudente de Morais sem destruição do arraial.",
+          "distractorAnalysis": "Incorreta. O arraial foi integralmente incendiado e arrasado em outubro de 1897, com milhares de mortos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Causas estruturais de Canudos e interpretação historiográfica do conflito (1896–1897)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-044",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-REP-01"],
+      "questionNumber": 44,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A destruição militar de Canudos exigiu quatro expedições armadas entre 1896 e 1897, causando enorme repercussão nacional no governo do presidente civil Prudente de Morais. Sobre a marcha militar desse conflito e seu registro histórico-literário, assinale a afirmativa correta.",
+      "objectiveExplanation": "A morte do coronel Moreira César na derrota da terceira expedição levou o governo federal a enviar a quarta expedição (sob o comando geral de Arthur Oscar e do ministro da Guerra Carlos Machado Bittencourt), episódio imortalizado por Euclides da Cunha em *Os Sertões*.",
+      "deepExplanation": "Após os fracassos da primeira expedição (tenente Pires Ferreira) e da segunda (major Febrônio de Brito), o governo federal enviou a terceira expedição sob o comando do temido coronel Antônio Moreira César ('o Corta-Cabeças'). Sua derrota e morte em março de 1897 causaram comoção nacional e alimentaram o mito da ameaça monarquista no Rio de Janeiro. Somente a gigantesca quarta expedição — comandada pelo general Arthur Oscar de Andrade Guimarães, com presença direta do ministro da Guerra, marechal Carlos Machado Bittencourt, e uso de artilharia pesada (canhão Krupp) — conseguiu sitiar e destruir Belo Monte em 5 de outubro de 1897. O jornalista e engenheiro Euclides da Cunha acompanhou o final da campanha e publicou *Os Sertões* (1902), denunciando a brutalidade como 'um crime'.",
+      "conceptualFoundation": "As quatro expedições de Canudos (1896–1897) e *Os Sertões* de Euclides da Cunha.",
+      "resolutionStrategy": "1. Memorize a sequência das expedições: 1ª Pires Ferreira -> 2ª Febrônio de Brito -> 3ª Moreira César (morte gerou comoção) -> 4ª Arthur Oscar (vitória final em out/1897). 2. Associe o relato a Euclides da Cunha (*Os Sertões*, 1902).",
+      "trapAnalysis": "A banca costuma trocar o comandante morto na 3ª expedição (Moreira César) pelo general da 4ª (Arthur Oscar) ou atribuir *Os Sertões* a Lima Barreto ou Graciliano Ramos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O arraial foi derrotado já na primeira expedição policial enviada de Juazeiro, não chegando a exigir tropas do Exército federal.",
+          "distractorAnalysis": "Incorreta. A primeira expedição foi derrotada em Uauá, exigindo mais três campanhas militares crescentes até a mobilização de grande efetivo do Exército."
+        },
+        {
+          "letter": "B",
+          "text": "A derrota e morte do coronel Moreira César na terceira expedição provocou grave abalo político no Rio de Janeiro e levou à organização da quarta expedição, comandada pelo general Arthur Oscar, registrada por Euclides da Cunha em Os Sertões.",
+          "distractorAnalysis": "Correta. Articula exatamente a virada militar de 1897 e seu célebre registro histórico-literário."
+        },
+        {
+          "letter": "C",
+          "text": "O presidente Marechal Floriano Peixoto comandou pessoalmente o assalto final a Canudos em 5 de outubro de 1897.",
+          "distractorAnalysis": "Incorreta. Floriano Peixoto morreu em 1895; o presidente durante Canudos era o civil Prudente de Morais."
+        },
+        {
+          "letter": "D",
+          "text": "Euclides da Cunha acompanhou Canudos a pedido de Antônio Conselheiro e escreveu o romance Vidas Secas para defender a intervenção militar.",
+          "distractorAnalysis": "Incorreta. Euclides foi enviado como correspondente do jornal *O Estado de S. Paulo* e escreveu *Os Sertões* (1902), criticando o massacre ao final da obra; *Vidas Secas* é de Graciliano Ramos (1938)."
+        },
+        {
+          "letter": "E",
+          "text": "A quarta expedição respeitou integralmente a vida dos prisioneiros rendidos, concedendo-lhes terras agricultáveis no Recôncavo Baiano.",
+          "distractorAnalysis": "Incorreta. A rendição final foi marcada por execuções sumárias ('gravata vermelha' / degola) e destruição total do arraial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Sequência das expedições contra Canudos e obra documental *Os Sertões*."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-045",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 45,
+      "questionType": "associacao",
+      "commandType": "association",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Primeira República não enfrentou apenas revoltas rurais como Canudos, mas também grandes levantes urbanos e militares motivados por exclusão social, autoritarismo e precárias condições de vida. Associe corretamente o movimento à sua característica:\n\n1. Revolta da Vacina (1904)\n2. Revolta da Chibata (1910)\n3. Guerra do Contestado (1912–1916)\n\n( ) Motim de marinheiros liderado por João Cândido no Rio de Janeiro contra castigos corporais e más condições nos navios da Armada.\n( ) Conflito messiânico e agrário na fronteira entre Paraná e Santa Catarina, agravado pela construção de ferrovia estrangeira e expulsão de posseiros.\n( ) Levante popular urbano no Rio de Janeiro provocado pela obrigatoriedade da vacinação contra a varíola somada às demolições do projeto sanitário-urbanístico ('bota-abaixo').",
+      "objectiveExplanation": "A sequência correta é 2 – 3 – 1: Chibata/João Cândido (2), Contestado/Paraná-SC (3) e Vacina/Rio de Janeiro 1904 (1).",
+      "deepExplanation": "Esses três conflitos mostram o alcance da crise social na República Oligárquica: na Revolta da Vacina (1904, governo Rodrigues Alves, reformas de Pereira Passos e Oswaldo Cruz), a população pobre reagiu não por simples ignorância científica, mas contra o autoritarismo das invasões domiciliares e as demolições que expulsavam moradores dos cortiços; na Revolta da Chibata (1910, governo Hermes da Fonseca), marinheiros majoritariamente negros rebelaram-se contra o uso colonial de açoites físicos ('chibata'); no Contestado (1912–1916), caboclos liderados por monges (como José Maria) enfrentaram a expulsão de terras pela *Brazil Railway Company* e a disputa fronteiriça entre PR e SC.",
+      "conceptualFoundation": "Revoltas urbanas, militares e messiânicas da Primeira República (Vacina, Chibata e Contestado).",
+      "resolutionStrategy": "1. João Cândido / marinheiros -> Chibata (2). 2. Paraná/SC / ferrovia -> Contestado (3). 3. Varíola / 'bota-abaixo' -> Vacina (1). 4. Sequência final: 2 – 3 – 1.",
+      "trapAnalysis": "A banca costuma trocar o local do Contestado (Sul: PR/SC) pelo de Canudos (Bahia) ou confundir a liderança de João Cândido com a Revolta da Vacina.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1 – 2 – 3",
+          "distractorAnalysis": "Incorreta. Associa João Cândido à Revolta da Vacina e a ferrovia do Sul à Chibata."
+        },
+        {
+          "letter": "B",
+          "text": "3 – 2 – 1",
+          "distractorAnalysis": "Incorreta. Atribui a revolta naval dos marinheiros ao Contestado."
+        },
+        {
+          "letter": "C",
+          "text": "2 – 1 – 3",
+          "distractorAnalysis": "Incorreta. Troca Contestado (3) pela Revolta da Vacina (1)."
+        },
+        {
+          "letter": "D",
+          "text": "1 – 3 – 2",
+          "distractorAnalysis": "Incorreta. Inverte Chibata (2) e Vacina (1)."
+        },
+        {
+          "letter": "E",
+          "text": "2 – 3 – 1",
+          "distractorAnalysis": "Correta. Corresponde exatamente à Revolta da Chibata (2), Guerra do Contestado (3) e Revolta da Vacina (1)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Identificação correta de três grandes conflitos da Primeira República."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-046",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 46,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na década de 1920, jovens oficiais de média patente do Exército protagonizaram o movimento conhecido como Tenentismo (Revolta do Forte de Copacabana em 1922, Revolta Paulista de 1924 e Coluna Prestes entre 1925 e 1927). Sobre os objetivos políticos do Tenentismo e a passagem da Coluna Prestes pela Bahia, assinale a afirmativa correta.",
+      "objectiveExplanation": "Os tenentes defendiam o voto secreto, a moralização da política, o fim do domínio oligárquico e o fortalecimento do poder central; na Bahia (1926), a Coluna Prestes percorreu amplo trecho do sertão enfrentando forças governamentais e bandos jagunços contratados por coronéis.",
+      "deepExplanation": "O Tenentismo expressou o descontentamento de camadas médias urbanas e jovens oficiais contra as fraudes eleitorais e a corrupção da República dos Coronéis. Embora não apresentasse inicialmente um projeto socialista ou de reforma agrária profunda (ao contrário do que faria depois Luís Carlos Prestes ao aderir ao PCB em 1930), o movimento defendia o voto secreto, o ensino público obrigatório e maior centralização estatal. Em 1926, a Coluna Prestes atravessou o sertão baiano enfrentando não apenas tropas federais, mas sobretudo 'batalhões patrióticos' organizados por coronéis do sertão (como Horácio de Matos, na Chapada Diamantina).",
+      "conceptualFoundation": "Tenentismo (1922–1927), Coluna Prestes na Bahia e pauta moralizadora/centralizadora.",
+      "resolutionStrategy": "1. Separe o Tenentismo dos anos 1920 (voto secreto, moralização, antoligárquico, elitismo salvacionista) do comunismo posterior de Prestes nos anos 1930. 2. Lembre-se da passagem da Coluna pelo sertão baiano e enfrentamento com coronéis como Horácio de Matos.",
+      "trapAnalysis": "Armadilha clássica: dizer que a Coluna Prestes já era um exército soviético comunista em 1925–1927 ou que venceu militarmente os coronéis e tomou o poder no Rio de Janeiro.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O movimento combatia as fraudes oligárquicas defendendo o voto secreto e a moralização política; ao atravessar o sertão baiano em 1926, a Coluna Prestes enfrentou tropas oficiais e jagunços mobilizados por coronéis locais.",
+          "distractorAnalysis": "Correta. Expressa com precisão o programa político dos tenentes nos anos 1920 e o contexto real da passagem da Coluna pela Bahia."
+        },
+        {
+          "letter": "B",
+          "text": "A Coluna Prestes foi fundada pelo Partido Comunista Brasileiro em 1925 com o objetivo imediato de coletivizar os cacauais de Ilhéus.",
+          "distractorAnalysis": "Incorreta. Prestes só aderiu ao marxismo/PCB posteriormente, após o exílio na Bolívia e a ruptura com a Aliança Liberal em 1930."
+        },
+        {
+          "letter": "C",
+          "text": "Os tenentes defendiam o retorno imediato da monarquia constitucional e o fim definitivo das eleições presidenciais no Brasil.",
+          "distractorAnalysis": "Incorreta. Eram republicanos reformistas/centralizadores que defendiam o voto secreto contra a manipulação coronelista."
+        },
+        {
+          "letter": "D",
+          "text": "Na Bahia, os coronéis da Chapada Diamantina, como Horácio de Matos, aderiram integralmente à Coluna Prestes e depuseram o presidente Artur Bernardes.",
+          "distractorAnalysis": "Incorreta. Os batalhões patrióticos comandados por coronéis como Horácio de Matos combateram A FAVOR do governo federal contra a Coluna Prestes."
+        },
+        {
+          "letter": "E",
+          "text": "O Tenentismo restringiu-se exclusivamente ao Rio Grande do Sul e nunca conseguiu mobilizar oficiais ou simpatizantes em outros estados.",
+          "distractorAnalysis": "Incorreta. Teve núcleos no Rio de Janeiro, São Paulo, Amazonas, Pernambuco, Ceará e percorreu cerca de 25 mil km por 13 estados com a Coluna Prestes."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Programa político do Tenentismo nos anos 1920 e episódio baiano da Coluna Prestes (1926)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-047",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 47,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A chamada Revolução de 1930 encerrou a Primeira República e levou Getúlio Vargas ao poder. A ruptura que desencadeou esse movimento armado decorreu diretamente da combinação entre a crise econômica internacional de 1929 e:",
+      "objectiveExplanation": "A indicação do paulista Júlio Prestes pelo presidente Washington Luís rompeu o pacto do 'Café com Leite' (que previa um candidato mineiro), levando Minas Gerais, Rio Grande do Sul e Paraíba a formarem a Aliança Liberal, cujo estopim armado foi o assassinato de João Pessoa.",
+      "deepExplanation": "Em 1929, enquanto a quebra da Bolsa de Nova York derrubava os preços internacionais do café, o presidente Washington Luís recusou-se a apoiar o governador mineiro Antônio Carlos e indicou outro paulista (Júlio Prestes) à sucessão presidencial. Sentindo-se traída, a oligarquia mineira aliou-se ao Rio Grande do Sul e à Paraíba na **Aliança Liberal**, lançando Getúlio Vargas (presidente) e João Pessoa (vice), com apoio de parte dos tenentes. Após a vitória eleitoral de Júlio Prestes em março de 1930 (acusada de fraude), o assassinato de João Pessoa em julho (em Recife, por questões mistas de política local e paixão pessoal) serviu de estopim para o levante armado de outubro de 1930.",
+      "conceptualFoundation": "Crise de 1929, ruptura do Café com Leite, Aliança Liberal e Revolução de 1930.",
+      "resolutionStrategy": "1. Combine o fator econômico externo (Crise de 1929) ao fator político interno (ruptura do pacto Café com Leite). 2. Lembre-se dos três estados da Aliança Liberal: MG + RS + PB (Vargas e João Pessoa).",
+      "trapAnalysis": "A banca costuma afirmar que a Revolução de 1930 foi um levante operário liderado pelo PCB ou atribuir o assassinato de João Pessoa diretamente a Getúlio Vargas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a greve geral revolucionária do Partido Comunista Brasileiro que tomou o Congresso Nacional após o golpe de Plínio Salgado.",
+          "distractorAnalysis": "Incorreta. O movimento foi liderado por oligarquias dissidentes (Aliança Liberal) e militares tenentistas, não pelo PCB nem por Plínio Salgado (integralismo só nasce em 1932)."
+        },
+        {
+          "letter": "B",
+          "text": "a declaração de guerra da Argentina ao Brasil após a assinatura do Tratado de Itaipu.",
+          "distractorAnalysis": "Incorreta. Itaipu é dos anos 1970 e não houve guerra com a Argentina em 1930."
+        },
+        {
+          "letter": "C",
+          "text": "a outorga imediata da Constituição do Estado Novo pelo presidente Washington Luís antes da eleição de 1930.",
+          "distractorAnalysis": "Incorreta. A Constituição do Estado Novo foi outorgada por Getúlio Vargas em 10 de novembro de 1937."
+        },
+        {
+          "letter": "D",
+          "text": "a ruptura da política do 'Café com Leite' — quando Washington Luís indicou o paulista Júlio Prestes em vez de um mineiro —, somada à derrota e ao assassinato de João Pessoa (Aliança Liberal).",
+          "distractorAnalysis": "Correta. Aponta com precisão as causas políticas imediatas somadas ao impacto econômico de 1929."
+        },
+        {
+          "letter": "E",
+          "text": "a recusa da Bahia em aceitar a abolição da escravidão e o fechamento do porto de Salvador pela Inglaterra.",
+          "distractorAnalysis": "Incorreta. Anacronismo grosseiro em relação a 1930."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Causas políticas internas e econômicas externas da Revolução de 1930."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-048",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-REP-01"],
+      "questionNumber": 48,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No campo econômico da Bahia durante a Primeira República, a região sul do estado (especialmente Ilhéus e Itabuna) viveu o chamado 'ciclo do cacau', tornando-se uma das áreas mais dinâmicas do país. Sobre o papel histórico e político do cacau na Bahia entre o final do século XIX e meados do século XX, é correto afirmar que:",
+      "objectiveExplanation": "A economia cacaueira exportadora projetou o sul da Bahia no mercado mundial e originou uma poderosa elite agrária ('coronéis do cacau'), com relações de trabalho precárias e fortes disputas políticas locais.",
+      "deepExplanation": "A partir do final do século XIX, o crescimento da demanda internacional por chocolate impulsionou a expansão das lavouras de cacau no sul da Bahia, tendo Ilhéus e Itabuna como centros comerciais e portuários. Assim como em outras áreas exportadoras da Primeira República, a prosperidade gerada pelas divisas do cacau conviveu com intensa concentração fundiária, violência nas disputas por terra ('lutas de conquista'), relações de trabalho marcadas pelo endividamento e pelo poder dos 'coronéis do cacau' — universo retratado magistralmente na literatura de Jorge Amado (*Terras do Sem-Fim*, *Gabriela, Cravo e Canela*). Esse ciclo entraria em grave colapso no final dos anos 1980 devido à praga da vassoura-de-bruxa.",
+      "conceptualFoundation": "Ciclo do cacau no sul da Bahia (Ilhéus/Itabuna): projeção exportadora e coronelismo.",
+      "resolutionStrategy": "1. Associe o sul da Bahia (Ilhéus/Itabuna) ao cacau exportador entre fim do séc. XIX e séc. XX. 2. Reconheça a coexistência de riqueza exportadora com concentração de terras e coronelismo. 3. Lembre-se de que a vassoura-de-bruxa ocorreu apenas no final do século XX (fim dos anos 1980).",
+      "trapAnalysis": "A banca costuma situar o ciclo do cacau no oeste baiano ou no Recôncavo, ou antecipar a praga da vassoura-de-bruxa para a República Velha.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Desenvolveu-se principalmente na região do semiárido de Feira de Santana e Juazeiro mediante pequenas cooperativas igualitárias.",
+          "distractorAnalysis": "Incorreta. O cacau concentrou-se na região úmida da Mata Atlântica do sul da Bahia (Ilhéus, Itabuna, Uruçuca e entorno)."
+        },
+        {
+          "letter": "B",
+          "text": "Foi encerrado definitivamente em 1897 devido à destruição de todas as fazendas pela praga da vassoura-de-bruxa.",
+          "distractorAnalysis": "Incorreta. A praga da vassoura-de-bruxa devastou os cacauais a partir de 1989 (final do século XX), e não em 1897."
+        },
+        {
+          "letter": "C",
+          "text": "Eliminou integralmente o coronelismo e as disputas violentas por terra na Bahia antes mesmo de 1910.",
+          "distractorAnalysis": "Incorreta. Ao contrário, a expansão cacaueira gerou os célebres 'coronéis do cacau' e sangrentas disputas fundiárias."
+        },
+        {
+          "letter": "D",
+          "text": "Dependia de mão de obra escravizada africana importada legalmente até 1930 pelo porto de Ilhéus.",
+          "distractorAnalysis": "Incorreta. O tráfico atlântico cessou em 1850 e a escravidão foi abolida em 1888; o cacau empregou trabalhadores livres pobres e migrantes sertanejos/sergipanos."
+        },
+        {
+          "letter": "E",
+          "text": "Consolidou uma economia exportadora dinâmica no sul da Bahia (Ilhéus e Itabuna), marcada pela concentração fundiária, pelo poder dos 'coronéis do cacau' e por intensas disputas de terra.",
+          "distractorAnalysis": "Correta. Captura com precisão a dinâmica econômica, geográfica e social do ciclo cacaueiro baiano."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Características econômicas, geográficas e políticas do ciclo do cacau na Bahia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-049",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 49,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Logo no início da Era Vargas, durante o Governo Provisório (1930–1934), a insatisfação da oligarquia paulista — afastada do poder central e subordinada a interventores federais — culminou na Revolução Constitucionalista de 1932. Apesar da derrota militar de São Paulo, um resultado político decisivo desse movimento foi:",
+      "objectiveExplanation": "Embora derrotados no campo de batalha, os paulistas aceleraram politicamente a convocação da Assembleia Nacional Constituinte de 1933 e a promulgação da Constituição democrática e social de 1934.",
+      "deepExplanation": "A Revolução de 1932 mobilizou elites cafeeiras, classes médias urbanas e estudantes em São Paulo contra o fechamento do Congresso e a nomeação de interventores tenentistas (como João Alberto). A morte de quatro estudantes (Martins, Miragaia, Dráusio e Camargo — MMDC) inflamou o movimento. Militarmente isolado, São Paulo rendeu-se após quase três meses de combates. Todavia, ciente da necessidade de recompor sua base política, Vargas atendeu à bandeira formal dos rebeldes: convocou eleições para a Assembleia Constituinte (1933), que elaborou a Constituição de 1934, e nomeou um interventor paulista civil.",
+      "conceptualFoundation": "Revolução Constitucionalista de 1932 e seus efeitos políticos na Era Vargas.",
+      "resolutionStrategy": "1. Memorize o paradoxo de 1932: São Paulo PERDEU militarmente, mas VENCEU politicamente (a Constituinte de 1933–1934 foi convocada). 2. Lembre-se de que em 1934 a Constituição foi promulgada (não outorgada).",
+      "trapAnalysis": "A banca costuma afirmar que a Revolução de 1932 derrubou Getúlio Vargas ou resultou na imediata outorga da Constituição autoritária do Estado Novo (1937).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a imediata deposição de Getúlio Vargas e o retorno de Júlio Prestes à Presidência da República.",
+          "distractorAnalysis": "Incorreta. Vargas permaneceu no poder até outubro de 1945 e derrotou militarmente os paulistas em 1932."
+        },
+        {
+          "letter": "B",
+          "text": "a aceleração da convocação da Assembleia Nacional Constituinte, resultando na promulgação da Constituição de 1934.",
+          "distractorAnalysis": "Correta. Embora derrotado pelas armas, o movimento forçou a reconstitucionalização do país em 1933–1934."
+        },
+        {
+          "letter": "C",
+          "text": "a outorga da Constituição autoritária do Estado Novo ('Polaca'), extinguindo os partidos políticos em 1932.",
+          "distractorAnalysis": "Incorreta. A Constituição conhecida como 'Polaca' foi outorgada somente em novembro de 1937."
+        },
+        {
+          "letter": "D",
+          "text": "a separação definitiva do estado de São Paulo do restante da federação brasileira.",
+          "distractorAnalysis": "Incorreta. A bandeira oficial de 1932 era constitucionalista (reconstitucionalização do Brasil), e não ocorreu separação de São Paulo."
+        },
+        {
+          "letter": "E",
+          "text": "a revogação imediata do Código Eleitoral de 1932 e a proibição permanente do voto feminino.",
+          "distractorAnalysis": "Incorreta. O Código Eleitoral de 1932 foi mantido e o voto feminino foi consolidado no texto constitucional de 1934."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Impacto político paradoxal da Revolução Constitucionalista de 1932."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-050",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 50,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Constituição promulgada em 16 de julho de 1934 — segunda carta republicana do Brasil — incorporou importantes avanços eleitorais e sociais inspirados parcialmente na Constituição alemã de Weimar. Entre suas disposições, encontram-se:",
+      "objectiveExplanation": "A Carta de 1934 constitucionalizou o voto feminino e secreto, criou a Justiça Eleitoral, consagrou amplos direitos trabalhistas (salário mínimo, jornada de 8 horas, férias remuneradas, proibição do trabalho infantil) e estabeleceu a representação classista.",
+      "deepExplanation": "A Constituição de 1934 teve vida curta (foi substituída pelo Estado Novo em 1937), mas marcou a entrada formal do Brasil no constitucionalismo social. Consolidou as conquistas do Código Eleitoral de 1932 (voto secreto, voto feminino — ainda restrito inicialmente a mulheres alfabetizadas — e Justiça Eleitoral independente), manteve o impedimento de voto aos analfabetos, previu deputados classistas (eleitos por sindicatos) e constitucionalizou garantias trabalhistas fundamentais, além do ensino primário gratuito e obrigatório.",
+      "conceptualFoundation": "Constituição de 1934: constitucionalismo social, voto feminino/secreto e Justiça Eleitoral.",
+      "resolutionStrategy": "1. Associe 1934 à fase constitucional da Era Vargas: voto secreto, voto feminino, Justiça Eleitoral e direitos trabalhistas. 2. Lembre-se de que analfabetos ainda não votavam (só em 1985/1988).",
+      "trapAnalysis": "Erro comum: incluir direito de voto para analfabetos na Carta de 1934 ou confundi-la com a Carta autoritária de 1937.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o direito irrestrito de voto aos analfabetos e a proibição de qualquer sindicato no território nacional.",
+          "distractorAnalysis": "Incorreta. Os analfabetos permaneceram impedidos de votar até a Emenda Constitucional nº 25/1985 (consolidada na CF/88), e os sindicatos existiam em regime de atrelamento ao Estado."
+        },
+        {
+          "letter": "B",
+          "text": "a extinção do Congresso Nacional e a instituição da pena de morte para crimes políticos em tempo de paz.",
+          "distractorAnalysis": "Incorreta. Trata-se de medidas características do Estado Novo (1937), e não da Constituição democrática de 1934."
+        },
+        {
+          "letter": "C",
+          "text": "o voto secreto e feminino, a consolidação da Justiça Eleitoral e a constitucionalização de direitos trabalhistas como jornada de oito horas e salário mínimo.",
+          "distractorAnalysis": "Correta. Elenca corretamente os marcos eleitorais e sociais da Constituição promulgada em 1934."
+        },
+        {
+          "letter": "D",
+          "text": "o retorno ao voto aberto e censitário exigindo comprovação de renda mínima em ouro.",
+          "distractorAnalysis": "Incorreta. O voto censitário foi extinto em 1891 e o voto aberto foi substituído pelo voto secreto em 1932/1934."
+        },
+        {
+          "letter": "E",
+          "text": "a instituição do bipartidarismo obrigatório entre ARENA e MDB em todo o país.",
+          "distractorAnalysis": "Incorreta. ARENA e MDB foram criados pelo AI-2 (1965), durante o Regime Militar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Avanços eleitorais e trabalhistas consolidados na Constituição de 1934."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-051",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 51,
+      "questionType": "comparacao_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre 1934 e 1937, o cenário político brasileiro radicalizou-se com a polarização entre dois movimentos de massa de matriz ideológica oposta: a Ação Integralista Brasileira (AIB) e a Aliança Nacional Libertadora (ANL). Sobre essas organizações e seu papel no caminho para o Estado Novo, assinale a afirmativa correta.",
+      "objectiveExplanation": "A AIB (liderada por Plínio Salgado) tinha inspiração fascista, anticomunista e lema 'Deus, Pátria e Família'; a ANL (ampla frente antifascista com liderança de Luís Carlos Prestes e influência do PCB) defendia reforma agrária e fim da dívida externa, sendo fechada em 1935 após o fracasso da Intentona Comunista.",
+      "deepExplanation": "Em um contexto mundial marcado pela ascensão do fascismo e da crise do liberalismo, a AIB ('camisas verdes', saudação *Anauê*) propunha um Estado autoritário corporativista, nacionalismo exacerbado e combate ao comunismo. Já a ANL ('Pão, Terra e Liberdade') reuniu comunistas, tenentes dissidentes e democratas antifascistas contra o imperialismo, o latifúndio e o pagamento da dívida externa. Fechada por Vargas com base na Lei de Segurança Nacional (julho de 1935), sua ala comunista tentou um levante militar fracassado em novembro de 1935 (Natal, Recife e Rio de Janeiro — a chamada 'Intentona Comunista'). O pânico anticomunista foi amplamente explorado por Vargas para endurecer o regime e preparar o golpe de 1937.",
+      "conceptualFoundation": "Polarização política nos anos 1930: AIB (integralismo/fascismo) vs. ANL (frente antifascista/PCB).",
+      "resolutionStrategy": "1. Separe AIB (Plínio Salgado, direita fascista, 'Deus, Pátria e Família', 'Anauê') de ANL (Luís Carlos Prestes, frente popular antifascista, 'Pão, Terra e Liberdade'). 2. Conecte a Intentona de 1935 ao endurecimento repressivo pré-1937.",
+      "trapAnalysis": "A banca costuma inverter as lideranças (colocando Prestes na AIB ou Plínio Salgado na ANL) ou dizer que a ANL era favorável ao fascismo italiano.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A ANL, liderada por Plínio Salgado, defendia o corporativismo fascista e adotou o lema 'Deus, Pátria e Família'.",
+          "distractorAnalysis": "Incorreta. Plínio Salgado, fascismo e 'Deus, Pátria e Família' pertencem à AIB (Ação Integralista Brasileira), não à ANL."
+        },
+        {
+          "letter": "B",
+          "text": "A AIB foi criada por Luís Carlos Prestes para defender a reforma agrária socialista e a suspensão do pagamento da dívida externa.",
+          "distractorAnalysis": "Incorreta. Inverte integralmente: Prestes, reforma agrária e combate à dívida externa pertenciam à ANL."
+        },
+        {
+          "letter": "C",
+          "text": "A Intentona Comunista de 1935 derrubou Getúlio Vargas em Recife e instalou uma república popular por dois anos.",
+          "distractorAnalysis": "Incorreta. Os levantes de novembro de 1935 (Natal, Recife e Rio de Janeiro) foram rapidamente sufocados e serviram para fortalecer a repressão varguista."
+        },
+        {
+          "letter": "D",
+          "text": "A AIB tinha inspiração fascista e anticomunista (liderada por Plínio Salgado), enquanto a ANL formou uma frente antifascista e anti-imperialista (presidência de honra de Luís Carlos Prestes), cujo levante de 1935 foi usado para justificar o endurecimento repressivo.",
+          "distractorAnalysis": "Correta. Diferencia corretamente ambos os movimentos e explica sua ligação com o golpe de 1937."
+        },
+        {
+          "letter": "E",
+          "text": "Após o golpe de 1937, Getúlio Vargas entregou o comando do Estado Novo à AIB, transformando-a no partido oficial único da ditadura.",
+          "distractorAnalysis": "Incorreta. Vargas dissolveu todos os partidos políticos — inclusive a AIB — em dezembro de 1937, o que provocou uma frustrada tentativa de golpe integralista em 1938."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Contraste ideológico entre AIB e ANL e instrumentalização do levante de 1935."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-052",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 52,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 10 de novembro de 1937, Getúlio Vargas cancelou as eleições presidenciais previstas para janeiro de 1938, fechou o Congresso Nacional e outorgou uma nova Constituição, inaugurando a ditadura do Estado Novo (1937–1945). O pretexto imediato divulgado pelo governo para justificar esse golpe foi:",
+      "objectiveExplanation": "O governo divulgou o 'Plano Cohen', um documento forjado (elaborado por oficiais integralistas e aproveitado pela cúpula militar/governo) que denunciava uma suposta conspiração comunista iminente para tomar o poder.",
+      "deepExplanation": "Em setembro de 1937, o governo tornou público o suposto **Plano Cohen**, alegando tratar-se de um plano detalhado do comunismo internacional para incendiar igrejas, assassinar autoridades e instaurar uma ditadura soviética no Brasil. Anos depois comprovou-se tratar-se de uma farsa fabricada pelo capitão integralista Olímpio Mourão Filho. O clima de medo permitiu que o Congresso aprovasse o estado de guerra e abriu caminho para o golpe de 10 de novembro de 1937, com a outorga da Constituição elaborada por Francisco Campos (apelidada de 'Polaca' pela semelhança autoritária com a Carta polonesa de 1935).",
+      "conceptualFoundation": "O Plano Cohen (1937) e a instauração do Estado Novo.",
+      "resolutionStrategy": "1. Associe 1937 a: Plano Cohen (farsa anticomunista) + fechamento do Congresso + Constituição 'Polaca' (Francisco Campos). 2. Não confunda com o AI-5 (1968).",
+      "trapAnalysis": "A banca costuma dizer que o Plano Cohen era um plano econômico de estabilização inflacionária ou um documento autêntico do governo soviético.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a divulgação do 'Plano Cohen', um documento forjado que anunciava uma suposta insurreição comunista iminente no país.",
+          "distractorAnalysis": "Correta. O Plano Cohen foi a farsa utilizada para criar pânico anticomunista e legitimar o golpe de novembro de 1937."
+        },
+        {
+          "letter": "B",
+          "text": "a declaração de guerra da Alemanha nazista ao Brasil após o bombardeio de navios mercantes na Bahia.",
+          "distractorAnalysis": "Incorreta. O afundamento de navios brasileiros por submarinos do Eixo na costa baiana/sergipana ocorreu em agosto de 1942, já durante a Segunda Guerra Mundial."
+        },
+        {
+          "letter": "C",
+          "text": "a promulgação do Ato Institucional nº 5 (AI-5) após o discurso de Márcio Moreira Alves na Câmara dos Deputados.",
+          "distractorAnalysis": "Incorreta. O AI-5 ocorreu em dezembro de 1968, no governo Costa e Silva (Regime Militar)."
+        },
+        {
+          "letter": "D",
+          "text": "a recusa da Aliança Liberal em aceitar a vitória de Washington Luís na eleição de 1937.",
+          "distractorAnalysis": "Incorreta. Washington Luís já havia sido deposto em 1930; em 1937 a disputa eleitoral seria entre Armando de Sales Oliveira, José Américo e Plínio Salgado."
+        },
+        {
+          "letter": "E",
+          "text": "a assinatura da Carta de Brasília pelos governadores estaduais exigindo o fim imediato da industrialização estatal.",
+          "distractorAnalysis": "Incorreta. Não existiu tal documento em 1937 (Brasília sequer existia na época)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O Plano Cohen como estopim fabricado do golpe do Estado Novo (10/11/1937)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-053",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 53,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante o Estado Novo (1937–1945), Getúlio Vargas combinou mecanismos de repressão e propaganda estatal com políticas trabalhistas e industrialização de base. Assinale a alternativa que identifica corretamente o papel do DIP (Departamento de Imprensa e Propaganda) e da CLT (Consolidação das Leis do Trabalho):",
+      "objectiveExplanation": "O DIP controlava a censura, o rádio ('Hora do Brasil') e a construção da imagem carismática de Vargas ('Pai dos Pobres'); a CLT (1943) reuniu e sistematizou direitos trabalhistas urbanos, porém mantendo os sindicatos subordinados ao Estado (corporativismo).",
+      "deepExplanation": "O Estado Novo operava em dupla face: **repressão/controle** (polícia política de Filinto Müller, censura do DIP criado em 1939, extinção de partidos e interventores nos estados) e **legitimação/desenvolvimento** (legislação trabalhista sistematizada na CLT em 1º de maio de 1943, criação da CSN em Volta Redonda e da Companhia Vale do Rio Doce). Importante notar que o trabalhismo varguista não era uma concessão puramente altruísta: atendia a reivindicações operárias reais, mas impunha unicidade sindical, imposto sindical obrigatório e tutela estatal sobre os sindicatos ('peleguismo'), além de excluir amplamente os trabalhadores rurais da CLT à época.",
+      "conceptualFoundation": "Estado Novo: propaganda/censura (DIP), trabalhismo corporativista (CLT, 1943) e industrialização de base.",
+      "resolutionStrategy": "1. Associe DIP = censura + propaganda ('Hora do Brasil'). 2. Associe CLT (1943) = sistematização de direitos urbanos + atrelamento sindical estatal. 3. Rejeite afirmações de que a CLT incluía plena liberdade sindical e trabalhadores rurais desde 1943.",
+      "trapAnalysis": "A banca costuma afirmar que a CLT garantiu autonomia sindical plena sem interferência do governo ou que o DIP foi um órgão de defesa da liberdade de imprensa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O DIP assegurava liberdade irrestrita de imprensa para criticar a ditadura, enquanto a CLT garantiu autonomia sindical plena e incluiu imediatamente todos os trabalhadores rurais.",
+          "distractorAnalysis": "Incorreta. O DIP fazia censura estatal rígida, e a CLT mantinha os sindicatos atrelados ao Ministério do Trabalho e voltava-se basicamente ao trabalhador urbano."
+        },
+        {
+          "letter": "B",
+          "text": "O DIP centralizava a censura e a propaganda oficial em favor da imagem de Vargas, enquanto a CLT (1943) sistematizou direitos trabalhistas urbanos sob um modelo corporativista de tutela sindical estatal.",
+          "distractorAnalysis": "Correta. Captura com rigor histórico tanto o aparelho de controle simbólico quanto a natureza ambivalente da legislação trabalhista varguista."
+        },
+        {
+          "letter": "C",
+          "text": "O DIP era responsável por negociar a dívida externa com os Estados Unidos, e a CLT foi decretada por Juscelino Kubitschek em 1956.",
+          "distractorAnalysis": "Incorreta. Atribui funções econômicas falsas ao DIP e data incorretamente a CLT (promulgada por Vargas em maio de 1943)."
+        },
+        {
+          "letter": "D",
+          "text": "Ambos os órgãos foram criados para privatizar as indústrias de base nacionais e abrir totalmente a economia ao capital estrangeiro.",
+          "distractorAnalysis": "Incorreta. O Estado Novo caracterizou-se por forte intervencionismo estatal e criação de estatais estratégicas (como CSN e Vale do Rio Doce)."
+        },
+        {
+          "letter": "E",
+          "text": "A CLT extinguiu o direito a férias remuneradas e instituiu a jornada de 14 horas diárias para ampliar a competitividade industrial.",
+          "distractorAnalysis": "Incorreta. A CLT consolidou a jornada de 8 horas, férias remuneradas, proteção ao trabalho feminino/menor e carteira assinada."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Papel histórico do DIP e natureza corporativista da CLT (1943) no Estado Novo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-054",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 54,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A participação do Brasil na Segunda Guerra Mundial ao lado dos Aliados (1942–1945), enviando a Força Expedicionária Brasileira (FEB) para combater o fascismo na Itália, gerou uma profunda contradição interna que acelerou o fim do Estado Novo. Essa contradição consistia no fato de que:",
+      "objectiveExplanation": "O regime autoritário e de traços fascistas de Vargas enviava jovens brasileiros para lutar na Europa contra regimes ditatoriais fascistas, fortalecendo a pressão interna da sociedade e dos próprios militares por redemocratização.",
+      "deepExplanation": "Após oscilar pragmaticamente entre o Eixo e os Aliados (obtendo financiamento norte-americano para a Usina de Volta Redonda/CSN), o Brasil rompeu relações com o Eixo em janeiro de 1942 e declarou guerra em agosto de 1942 após o torpedeamento de navios mercantes na costa nordestina — inclusive entre a Bahia e Sergipe. Combatendo na Itália contra o nazifascismo, a FEB retornou em 1945 em um ambiente de forte exigência democrática (Manifesto dos Mineiros, campanha pela anistia). A ironia era evidente: 'lutar pela democracia fora e manter uma ditadura dentro'. Diante da pressão popular e do temor de que Vargas se mantivesse no poder (movimento 'Queremismo'), oficiais militares depuseram-no em 29 de outubro de 1945.",
+      "conceptualFoundation": "Participação do Brasil na Segunda Guerra Mundial (FEB) e contradição estrutural do Estado Novo.",
+      "resolutionStrategy": "1. Lembre-se da equação: Brasil combateu o fascismo na Europa (FEB/Itália) sendo internamente uma ditadura. 2. Conecte esse paradoxo à queda de Vargas em outubro de 1945.",
+      "trapAnalysis": "A banca costuma afirmar que o Brasil lutou ao lado do Eixo ou que a guerra fortaleceu e prolongou o Estado Novo até 1954.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o Brasil lutou ao lado da Alemanha nazista na Europa e foi invadido por tropas norte-americanas após 1945.",
+          "distractorAnalysis": "Incorreta. O Brasil combateu ao lado dos Aliados (EUA, Reino Unido, URSS) contra o Eixo."
+        },
+        {
+          "letter": "B",
+          "text": "a vitória na Itália levou Vargas a dissolver o Exército e entregar o governo aos integralistas de Plínio Salgado.",
+          "distractorAnalysis": "Incorreta. Ao contrário, oficiais do próprio Exército (como Góes Monteiro e Eurico Gaspar Dutra) conduziram a deposição de Vargas em 1945."
+        },
+        {
+          "letter": "C",
+          "text": "os Estados Unidos proibiram a construção da Companhia Siderúrgica Nacional (CSN) como punição pela entrada brasileira na guerra.",
+          "distractorAnalysis": "Incorreta. Os acordos de Washington (1941–1942) com os EUA financiaram justamente a construção da CSN em Volta Redonda."
+        },
+        {
+          "letter": "D",
+          "text": "o movimento 'Queremismo' exigia a imediata prisão de Getúlio Vargas e a proibição de partidos trabalhistas.",
+          "distractorAnalysis": "Incorreta. O 'Queremismo' ('Queremos Getúlio!') era um movimento popular pró-Vargas que defendia uma Constituinte com Getúlio no poder."
+        },
+        {
+          "letter": "E",
+          "text": "o Brasil enviava tropas para combater ditaduras fascistas na Europa enquanto vivia sob uma ditadura interna, estimulando a pressão civil e militar pela redemocratização.",
+          "distractorAnalysis": "Correta. Expressa exatamente o paradoxo que minou a legitimidade do Estado Novo em 1945."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Impacto político paradoxal da participação da FEB na Itália para o fim do Estado Novo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-055",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-REP-01"],
+      "questionNumber": 55,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 1939, o poço de Lobato, no subúrbio de Salvador (Bahia), marcou o início da comprovação comercial de petróleo no Brasil. Esse fato pioneiro na Bahia desdobrou-se na década de 1950 com a consolidação da política petrolífera nacionalista no segundo governo de Getúlio Vargas (1951–1954), cujo marco institucional foi:",
+      "objectiveExplanation": "Em 1953, após intensa campanha popular ('O petróleo é nosso!'), Vargas sancionou a Lei nº 2.004/1953 criando a Petrobras com monopólio estatal de pesquisa, lavra e refino — integrando a pioneira Refinaria Landulpho Alves (RLAM/Mataripe) na Bahia.",
+      "deepExplanation": "A descoberta de petróleo em Lobato (Salvador) em janeiro de 1939 comprovou a viabilidade petrolífera brasileira e impulsionou a criação da Refinaria Nacional de Petróleo em Mataripe (depois Refinaria Landulpho Alves — RLAM, inaugurada em 1950 no Recôncavo Baiano). No segundo governo constitucional de Vargas (1951–1954), a campanha nacionalista 'O petróleo é nosso!' uniu militares, estudantes e setores civis contra o entreguismo, resultando na sanção da Lei nº 2.004/1953, que criou a Petrobras. Essa estratégia nacional-desenvolvimentista gerou forte oposição de setores liberais (UDN) e interesses externos, culminando na grave crise de agosto de 1954 e no suicídio de Vargas.",
+      "conceptualFoundation": "Petróleo em Lobato (1939), RLAM (1950) e criação da Petrobras (Lei nº 2.004/1953).",
+      "resolutionStrategy": "1. Associe Lobato (Salvador, 1939) ao pioneirismo petrolífero baiano. 2. Associe 1953 ('O petróleo é nosso!') ao segundo governo Vargas e à criação da Petrobras.",
+      "trapAnalysis": "A banca costuma datar a criação da Petrobras durante o governo JK (1956–1961) ou no Regime Militar (1964–1985), ou atribuir o poço de Lobato ao Rio de Janeiro.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a privatização imediata de todos os poços do Recôncavo Baiano em favor de consórcios europeus.",
+          "distractorAnalysis": "Incorreta. A política adotada em 1953 instituiu o monopólio estatal por meio da Petrobras."
+        },
+        {
+          "letter": "B",
+          "text": "a criação da Agência Nacional do Petróleo (ANP) e a quebra do monopólio estatal em 1953.",
+          "distractorAnalysis": "Incorreta. A quebra do monopólio e a criação da ANP ocorreram apenas no governo FHC (Emenda Constitucional nº 9/1995 e Lei do Petróleo de 1997)."
+        },
+        {
+          "letter": "C",
+          "text": "a sanção da Lei nº 2.004/1953, que criou a Petrobras sob monopólio estatal após a campanha 'O petróleo é nosso!', integrando a estrutura pioneira da Bahia (Mataripe/RLAM).",
+          "distractorAnalysis": "Correta. Registra com exatidão o elo entre o pioneirismo baiano e o marco institucional de 1953."
+        },
+        {
+          "letter": "D",
+          "text": "a descoberta do pré-sal na Bacia de Santos sob financiamento direto do Plano de Metas de Juscelino Kubitschek.",
+          "distractorAnalysis": "Incorreta. O pré-sal foi anunciado em 2006–2007, mais de meio século depois do segundo governo Vargas."
+        },
+        {
+          "letter": "E",
+          "text": "a construção da Refinaria Landulpho Alves durante o Estado Novo de 1937 para abastecer as tropas brasileiras na Guerra do Paraguai.",
+          "distractorAnalysis": "Incorreta. A RLAM foi inaugurada em 1950 (governo Dutra) e a Guerra do Paraguai ocorreu entre 1864 e 1870."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conexão histórica entre Lobato (BA), campanha 'O petróleo é nosso!' e criação da Petrobras (1953)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-056",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 56,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Promulgada após a queda do Estado Novo, a Constituição de 18 de setembro de 1946 restabeleceu a democracia representativa no Brasil (Período de 1946–1964). Entre as características dessa Carta, assinale a afirmativa correta:",
+      "objectiveExplanation": "A Constituição de 1946 restaurou a federação, o pluripartidarismo, a divisão e independência dos três poderes, as liberdades civis e o direito de greve (com restrições posteriores), embora mantivesse a exclusão eleitoral dos analfabetos.",
+      "deepExplanation": "Elaborada sob o governo do general Eurico Gaspar Dutra (PSD/PTB), a Carta de 1946 combinou princípios liberais-democráticos com a preservação de boa parte da estrutura trabalhista criada por Vargas (incluindo o atrelamento sindical). Devolveu autonomia aos estados e municípios, instituiu eleições diretas para presidente (mandato de 5 anos sem reeleição imediata), governadores e prefeitos, garantiu liberdade de expressão e imprensa e reconheceu o direito de greve. Apesar do avanço democrático, em 1947 o próprio governo Dutra alinhado à Guerra Fria cassou o registro do Partido Comunista Brasileiro (PCB).",
+      "conceptualFoundation": "Constituição democrática de 1946: pluripartidarismo, federalismo e limites da experiência populista.",
+      "resolutionStrategy": "1. Associe 1946 a: redemocratização pós-Vargas, pluripartidarismo (PSD, UDN, PTB), direitos civis e manutenção da exclusão de analfabetos. 2. Elimine medidas típicas de 1937 ou 1967.",
+      "trapAnalysis": "A banca costuma incluir a extensão do voto aos analfabetos em 1946 ou afirmar que ela criou o sistema bipartidário (ARENA/MDB, que é de 1965).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "restaurou a federação, o pluripartidarismo, a separação dos três poderes e as liberdades civis, mantendo porém os analfabetos excluídos do direito de voto.",
+          "distractorAnalysis": "Correta. Descreve fielmente a arquitetura democrática e os limites sociais da Constituição de 1946."
+        },
+        {
+          "letter": "B",
+          "text": "extinguiu o cargo de vice-presidente e instituiu eleições presidenciais indiretas por Colégio Eleitoral.",
+          "distractorAnalysis": "Incorreta. A eleição presidencial de 1946 era direta (com vice-presidente eleito separadamente, o que depois permitiria a chapa JK–Jango e Jânio–Jango)."
+        },
+        {
+          "letter": "C",
+          "text": "concedeu direito irrestrito de voto aos analfabetos e garantiu a legalidade permanente do PCB durante toda a Guerra Fria.",
+          "distractorAnalysis": "Incorreta. Analfabetos só obtiveram voto facultativo em 1985/1988, e o PCB teve seu registro cassado já em 1947."
+        },
+        {
+          "letter": "D",
+          "text": "manteve a censura prévia exercida pelo DIP e proibiu definitivamente a realização de greves operárias.",
+          "distractorAnalysis": "Incorreta. O DIP foi extinto em 1945 e a Carta de 1946 restabeleceu liberdades civis e reconheceu o direito de greve."
+        },
+        {
+          "letter": "E",
+          "text": "transferiu imediatamente a capital federal do Rio de Janeiro para Salvador até a inauguração de Brasília.",
+          "distractorAnalysis": "Incorreta. A capital permaneceu no Rio de Janeiro até a inauguração de Brasília em 21 de abril de 1960 (embora a Carta de 1946 previsse estudos para a mudança para o Planalto Central)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fundamentos democráticos e limites eleitorais da Constituição de 1946."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-057",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 57,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O governo de Juscelino Kubitschek (1956–1961) ficou marcado pelo lema '50 anos em 5' e pela execução do Plano de Metas, que acelerou a industrialização brasileira e resultou na inauguração de Brasília em 1960. Do ponto de vista econômico e social, um dos principais efeitos colaterais do modelo desenvolvimentista de JK foi:",
+      "objectiveExplanation": "A aposta no capital estrangeiro (indústria automobilística e rodoviarismo) e nos gastos monumentais (como Brasília) promoveu forte crescimento industrial, mas aumentou a inflação, a dívida externa e as desigualdades regionais e sociais.",
+      "deepExplanation": "Diferentemente do nacionalismo estatizante de Vargas, JK adotou o **nacional-desenvolvimentismo associado ao capital internacional**: manteve o Estado investindo em infraestrutura pesada (energia, transporte rodoviário, indústrias de base) e abriu o setor de bens de consumo duráveis (automóveis, eletrodomésticos) às multinacionais. O crescimento do PIB foi expressivo e o país se urbanizou rapidamente; todavia, o financiamento por emissão monetária e empréstimos externos acelerou a inflação e a dívida externa. Além disso, a industrialização concentrou-se no eixo Rio–São Paulo, acentuando disparidades regionais — o que levou JK a criar a **SUDENE** em 1959 (liderada por Celso Furtado) para tentar fomentar o desenvolvimento do Nordeste.",
+      "conceptualFoundation": "Plano de Metas de JK (1956–1961): industrialização associada, Brasília, inflação, dívida externa e Sudene.",
+      "resolutionStrategy": "1. Equilibre os dois lados de JK: (positivo) industrialização, PIB, Brasília, rodovias; (negativo) inflação, dívida externa, êxodo rural, concentração no Sudeste. 2. Lembre-se da criação da Sudene (1959).",
+      "trapAnalysis": "A banca costuma afirmar que JK priorizou a expansão ferroviária nacional em vez das rodovias ou que reduziu drasticamente a dívida externa e a inflação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a eliminação total da dívida externa brasileira e a substituição do sistema rodoviário por uma malha ferroviária nacional.",
+          "distractorAnalysis": "Incorreta. JK priorizou fortemente o rodoviarismo (favorecendo montadoras estrangeiras) e elevou a dívida externa."
+        },
+        {
+          "letter": "B",
+          "text": "o congelamento da inflação próximo a zero e a implantação imediata de ampla reforma agrária em todo o Nordeste.",
+          "distractorAnalysis": "Incorreta. A inflação subiu significativamente durante e após JK, e não houve reforma agrária ampla em seu governo."
+        },
+        {
+          "letter": "C",
+          "text": "a proibição da entrada de empresas multinacionais no Brasil, mantendo o monopólio estatal sobre a fabricação de automóveis.",
+          "distractorAnalysis": "Incorreta. A indústria automobilística de JK foi estruturada justamente com atração de grandes multinacionais (Volkswagen, Ford, GM, etc.)."
+        },
+        {
+          "letter": "D",
+          "text": "a aceleração da inflação, o aumento da dívida externa e a acentuação das desigualdades regionais e do êxodo rural, motivando medidas compensatórias como a criação da SUDENE (1959).",
+          "distractorAnalysis": "Correta. Expressa com equilíbrio historiográfico os custos estruturais do desenvolvimentismo de JK."
+        },
+        {
+          "letter": "E",
+          "text": "a estagnação da urbanização e o retorno da população industrial do Sudeste para o trabalho agrícola no sertão baiano.",
+          "distractorAnalysis": "Incorreta. O governo JK acelerou o êxodo rural e a urbanização do país (especialmente a migração nordestina rumo ao Sudeste e à construção de Brasília)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Impactos positivos e custos macroeconômicos/regionais do Plano de Metas (JK)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-058",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 58,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em agosto de 1961, apenas sete meses após tomar posse, o presidente Jânio Quadros renunciou inesperadamente. Diante da tentativa de ministros militares de vetar a posse do vice-presidente João Goulart (Jango) — em plena Guerra Fria —, a solução institucional adotada pelo Congresso Nacional para contornar a crise imediata foi:",
+      "objectiveExplanation": "Apoiado pela Campanha da Legalidade (liderada pelo governador gaúcho Leonel Brizola), o Congresso aprovou uma emenda constitucional adotando o sistema parlamentarista para permitir a posse de João Goulart com poderes reduzidos.",
+      "deepExplanation": "Como as eleições da Carta de 1946 permitiam votar separadamente para presidente e vice, Jânio Quadros (UDN/PTN) fora eleito junto com o trabalhista João Goulart (PTB). Após medidas moralistas excêntricas e uma Política Externa Independente (culminando na condecoração de Che Guevara), Jânio renunciou esperando voltar nos braços do povo com poderes excepcionais — o que não ocorreu. Quando os ministros militares vetaram a posse de Jango (acusado de ligação com o comunismo), o governador Leonel Brizola liderou a Campanha da Legalidade. O impasse foi contornado com a Emenda Constitucional nº 4/1961, que instituiu o **parlamentarismo** (reduzindo o poder presidencial) e foi depois revogada pelo plebiscito de janeiro de 1963.",
+      "conceptualFoundation": "Crise da renúncia de Jânio Quadros (1961), Campanha da Legalidade e solução parlamentarista.",
+      "resolutionStrategy": "1. Memorize a sequência de 1961–1963: renúncia de Jânio (ago/1961) -> Campanha da Legalidade -> Emenda parlamentarista (set/1961) -> Plebiscito (jan/1963) voltando ao presidencialismo.",
+      "trapAnalysis": "A banca costuma dizer que o AI-1 foi editado em 1961 ou que o plebiscito de 1963 aprovou a continuação do parlamentarismo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a instauração imediata do regime militar por meio da edição do Ato Institucional nº 1 em setembro de 1961.",
+          "distractorAnalysis": "Incorreta. O golpe militar e o AI-1 ocorreram somente em março/abril de 1964."
+        },
+        {
+          "letter": "B",
+          "text": "a adoção temporária do regime parlamentarista (Emenda nº 4/1961), permitindo a posse de João Goulart com poderes limitados até o plebiscito de 1963.",
+          "distractorAnalysis": "Correta. Descreve exatamente o compromisso político que evitou uma guerra civil em 1961."
+        },
+        {
+          "letter": "C",
+          "text": "a convocação de nova eleição presidencial direta em 30 dias, vencida por Juscelino Kubitschek.",
+          "distractorAnalysis": "Incorreta. Não houve nova eleição presidencial em 1961; Jango assumiu sob o regime parlamentarista."
+        },
+        {
+          "letter": "D",
+          "text": "a devolução definitiva do cargo a Jânio Quadros após apoio unânime da Câmara dos Deputados e dos sindicatos.",
+          "distractorAnalysis": "Incorreta. O Congresso aceitou imediatamente a renúncia de Jânio Quadros."
+        },
+        {
+          "letter": "E",
+          "text": "o fechamento do Congresso Nacional por Leonel Brizola para impedir a posse do primeiro-ministro Tancredo Neves.",
+          "distractorAnalysis": "Incorreta. Brizola liderou a Campanha da Legalidade exigindo o respeito à Constituição e à posse de Jango; Tancredo Neves tornou-se o primeiro-ministro no compromisso parlamentarista."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Solução parlamentarista (1961–1963) frente à crise da renúncia de Jânio Quadros."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-059",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 59,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em janeiro de 1963, um plebiscito nacional restaurou o presidencialismo, devolvendo plenos poderes a João Goulart. Nos meses seguintes, até o golpe civil-militar de março/abril de 1964, o governo Jango intensificou a polarização política no país principalmente ao defender:",
+      "objectiveExplanation": "As 'Reformas de Base' — especialmente a reforma agrária, bancária, fiscal, urbana e educacional, além de restrições à remessa de lucros ao exterior e voto para analfabetos — foram o eixo da mobilização popular e da forte reação conservadora que antecedeu o golpe de 1964.",
+      "deepExplanation": "Em meio a grave inflação e desaceleração econômica, Jango abandonou o ajuste ortodoxo inicial (Plano Trienal) e aproximou-se dos movimentos sociais e da esquerda trabalhista (CGT, UNE, Ligas Camponesas). O comício da Central do Brasil (13 de março de 1964) anunciou decretos nacionalizantes e de desapropriação de terras improdutivas às margens de rodovias, gerando imediata contraofensiva conservadora: a 'Marcha da Família com Deus pela Liberdade' em 19 de março, o temor de quebra da hierarquia militar (revolta dos marinheiros) e a conspiração civil-militar apoiada pelo empresariado, setores da imprensa, UDN e governo norte-americano (Operação Brother Sam) que depôs Jango em 31 de março / 1º de abril de 1964.",
+      "conceptualFoundation": "Governo João Goulart (1963–1964): Reformas de Base, polarização e golpe civil-militar de 1964.",
+      "resolutionStrategy": "1. Associe Jango às Reformas de Base (agrária, fiscal, bancária, voto aos analfabetos) e ao Comício da Central do Brasil (13/03/1964). 2. Lembre-se da reação conservadora ('Marcha da Família com Deus pela Liberdade').",
+      "trapAnalysis": "A banca costuma atribuir a Jango medidas do governo FHC (privatizações) ou de JK (construção de Brasília).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "um programa radical de privatização da Petrobras e redução da autonomia dos sindicatos rurais.",
+          "distractorAnalysis": "Incorreta. Jango adotou postura nacionalista (nacionalização de refinarias privadas) e sancionou o Estatuto do Trabalhador Rural (1963)."
+        },
+        {
+          "letter": "B",
+          "text": "a extinção imediata de todos os partidos de esquerda e o alinhamento militar automático aos Estados Unidos contra Cuba.",
+          "distractorAnalysis": "Incorreta. O alinhamento automático aos EUA e a perseguição aos partidos de esquerda caracterizaram o Regime Militar pós-1964."
+        },
+        {
+          "letter": "C",
+          "text": "a manutenção indefinida do parlamentarismo e a suspensão do direito de greve até 1970.",
+          "distractorAnalysis": "Incorreta. Jango liderou a campanha vitoriosa no plebiscito de 1963 justamente para encerrar o parlamentarismo e restabelecer o presidencialismo."
+        },
+        {
+          "letter": "D",
+          "text": "a transferência da capital de Brasília de volta ao Rio de Janeiro como solução para conter a inflação.",
+          "distractorAnalysis": "Incorreta. Não existiu proposta governamental de retornar a capital federal ao Rio de Janeiro."
+        },
+        {
+          "letter": "E",
+          "text": "as 'Reformas de Base' — incluindo reforma agrária, urbana, bancária, fiscal e ampliação do voto aos analfabetos —, que geraram forte reação de setores conservadores, empresariais e militares.",
+          "distractorAnalysis": "Correta. Captura o eixo programático de Jango e a polarização que precedeu o golpe de 1964."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "As Reformas de Base e o contexto de polarização pré-golpe de 1964."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-060",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 60,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos primeiros anos do Regime Militar (1964–1985), os governos recorreram a sucessivos Atos Institucionais para reconfigurar a ordem constitucional. Sobre o Ato Institucional nº 2 (AI-2), editado em outubro de 1965 no governo de Humberto Castelo Branco, é correto afirmar que ele:",
+      "objectiveExplanation": "O AI-2 extinguiu todos os partidos políticos existentes (como PSD, UDN e PTB), instituiu o bipartidarismo (ARENA, situacionista, e MDB, oposição consentida) e tornou indireta a eleição para presidente da República.",
+      "deepExplanation": "Após a vitória de candidatos oposicionistas (ligados ao PSD/PTB) em eleições diretas para governadores importantes como Minas Gerais e Guanabara em outubro de 1965, a 'linha dura' militar pressionou o presidente Castelo Branco. O AI-2 (27 de outubro de 1965) dissolveu os antigos partidos, abriu caminho para o bipartidarismo — **ARENA** (Aliança Renovadora Nacional, base do governo) e **MDB** (Movimento Democrático Brasileiro, oposição oficial) — e estabeleceu eleições indiretas pelo Congresso Nacional para presidente e vice-presidente. Além disso, ampliou poderes do Executivo para cassar mandatos e decretar estado de sítio.",
+      "conceptualFoundation": "Ato Institucional nº 2 (1965): extinção dos partidos antigos, bipartidarismo (ARENA/MDB) e eleição presidencial indireta.",
+      "resolutionStrategy": "1. Separe os principais AIs: AI-1 (1964: cassações iniciais e eleição indireta de Castelo Branco); AI-2 (1965: bipartidarismo ARENA/MDB); AI-3 (1966: indiretas para governadores); AI-5 (1968: fechamento do Congresso, fim do habeas corpus político).",
+      "trapAnalysis": "A banca frequentemente troca o AI-2 (bipartidarismo) pelo AI-5 (suspensão do *habeas corpus* político e fechamento indeterminado do Congresso).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "restabeleceu o pluripartidarismo amplo e legalizou o Partido Comunista Brasileiro.",
+          "distractorAnalysis": "Incorreta. A reforma partidária que restaurou o pluripartidarismo ocorreu somente em 1979 (governo Figueiredo), e a legalização do PCB em 1985."
+        },
+        {
+          "letter": "B",
+          "text": "revogou a censura prévia à imprensa e concedeu anistia ampla, geral e irrestrita aos perseguidos políticos.",
+          "distractorAnalysis": "Incorreta. A Lei da Anistia é de agosto de 1979 (governo Figueiredo), não de 1965."
+        },
+        {
+          "letter": "C",
+          "text": "extinguiu os partidos políticos anteriores, abriu caminho para o bipartidarismo (ARENA e MDB) e determinou eleições indiretas para a Presidência da República.",
+          "distractorAnalysis": "Correta. Define com exatidão os efeitos político-eleitorais do AI-2 de outubro de 1965."
+        },
+        {
+          "letter": "D",
+          "text": "instituiu eleições diretas em dois turnos para presidente e convocou Assembleia Nacional Constituinte exclusiva.",
+          "distractorAnalysis": "Incorreta. As eleições diretas para presidente só retornaram em 1989 (pela Constituição de 1988)."
+        },
+        {
+          "letter": "E",
+          "text": "foi editado pelo presidente João Figueiredo em 1984 para impedir a aprovação da Emenda Dante de Oliveira.",
+          "distractorAnalysis": "Incorreta. O AI-2 é de 1965 (governo Castelo Branco); a Emenda Dante de Oliveira (Diretas Já) foi votada em 1984."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Dispositivos centrais do AI-2 (1965) na institucionalização do Regime Militar."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-061",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 61,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Editado em 13 de dezembro de 1968 no governo do marechal Artur da Costa e Silva, o Ato Institucional nº 5 (AI-5) marcou o endurecimento mais agudo do Regime Militar ('anos de chumbo'). Assinale a alternativa que NÃO corresponde a uma medida ou característica do AI-5:",
+      "objectiveExplanation": "O AI-5 NÃO tinha prazo fixo de vigência (ao contrário dos anteriores, vigorou por dez anos até ser revogado na transição de Geisel em 1978/1979) — além disso, autorizava o fechamento do Congresso e suspendia o *habeas corpus* para crimes políticos.",
+      "deepExplanation": "Diferentemente do AI-1 e do AI-2, que possuíam vigência determinada, o AI-5 foi editado **sem prazo de validade**. Ele concedeu ao presidente da República poderes excepcionais para decretar o recesso do Congresso Nacional, das Assembleias Estaduais e Câmaras Municipais; intervir em estados e municípios; cassar mandatos eletivos e suspender direitos políticos por dez anos; demitir ou aposentar funcionários públicos e magistrados; e **suspender a garantia de *habeas corpus*** nos casos de crimes políticos, contra a segurança nacional e a ordem econômica. Sob sua égide intensificaram-se a censura prévia, a tortura em órgãos de repressão (DOI-CODI) e a luta armada de organizações de esquerda.",
+      "conceptualFoundation": "AI-5 (13/12/1968): caráter ilimitado no tempo, suspensão do *habeas corpus* político e fechamento do Legislativo.",
+      "resolutionStrategy": "1. Atente para o comando negativo: NÃO corresponde. 2. Identifique a alternativa que inventa um limite de prazo ou democracia inexistente no AI-5. 3. Confirme os poderes efetivos do ato (recesso do Congresso, cassação, suspensão do *habeas corpus*).",
+      "trapAnalysis": "A banca costuma testar se o candidato sabe que o AI-5 **não tinha prazo determinado** (muitos acham que valia apenas por 1 ou 2 anos).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Estabeleceu prazo máximo e improrrogável de 180 dias de vigência, após o qual restaurava automaticamente o estado de direito.",
+          "distractorAnalysis": "Correta (é a afirmação falsa/exceção pedida). O AI-5 foi o ato mais duro justamente por não ter prazo de validade, vigorando por uma década (dez/1968 a jan/1979)."
+        },
+        {
+          "letter": "B",
+          "text": "Suspendeu a garantia constitucional do habeas corpus nos casos de crimes políticos e contra a segurança nacional.",
+          "distractorAnalysis": "Incorreta para a exceção. Essa suspensão constava expressamente do art. 10 do AI-5."
+        },
+        {
+          "letter": "C",
+          "text": "Autorizou o presidente da República a decretar o recesso do Congresso Nacional, das Assembleias Legislativas e das Câmaras Municipais.",
+          "distractorAnalysis": "Incorreta para a exceção. O fechamento do Legislativo foi uma das prerrogativas imediatamente aplicadas (o Congresso ficou em recesso até outubro de 1969)."
+        },
+        {
+          "letter": "D",
+          "text": "Permitiu a cassação de mandatos eletivos e a suspensão dos direitos políticos de cidadãos por dez anos sem apreciação judicial.",
+          "distractorAnalysis": "Incorreta para a exceção. O art. 4º e art. 11 vedavam a apreciação judicial dos atos praticados com base no AI-5."
+        },
+        {
+          "letter": "E",
+          "text": "Aprofundou o aparato de censura prévia à imprensa, às artes e à vida acadêmica nos chamados 'anos de chumbo'.",
+          "distractorAnalysis": "Incorreta para a exceção. A censura e a repressão política atingiram seu ápice histórico sob a vigência do AI-5."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Características autoritárias do AI-5 (1968) — especialmente a ausência de prazo de vigência."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-062",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-REP-01"],
+      "questionNumber": 62,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre 1969 e 1973, o Brasil atravessou o chamado 'Milagre Econômico' (governo Emílio Garrastazu Médici). Na Bahia, esse ciclo desenvolvimentista e industrializador do Regime Militar manifestou-se concretamente na implantação de grandes polos industriais voltados ao mercado nacional e externo. O maior símbolo dessa transformação econômica baiana nos anos 1970 foi:",
+      "objectiveExplanation": "A criação do Polo Petroquímico de Camaçari (planejado no início dos anos 1970 e inaugurado em 1978, complementando o Centro Industrial de Aratu — CIA) reestruturou profundamente a economia baiana, deslocando-a da dependência puramente agrícola para a indústria de insumos intermediários.",
+      "deepExplanation": "A partir de fins dos anos 1960 e durante os anos 1970, a Bahia passou por intensa modernização econômica sob liderança política local articulada ao governo militar (sobretudo com Antônio Carlos Magalhães). Depois da inauguração do Centro Industrial de Aratu (CIA, 1966–1967), foi criado o **Polo Petroquímico de Camaçari** (inaugurado oficialmente em 1978, maior complexo industrial integrado do Hemisfério Sul à época), baseado no tripé capital estatal (Petrobras/Petroquisa), capital privado nacional e capital estrangeiro. Embora tenha expandido o PIB baiano, essa industrialização de capital intensivo gerou poucos empregos diretos relativos à população pobre e manteve elevados níveis de desigualdade social e urbana na Região Metropolitana de Salvador.",
+      "conceptualFoundation": "Industrialização da Bahia nos anos 1960–1970: Centro Industrial de Aratu (CIA) e Polo Petroquímico de Camaçari.",
+      "resolutionStrategy": "1. Associe a Bahia nos anos 1970 ao binômio CIA (Aratu) + Polo Petroquímico de Camaçari (1978). 2. Lembre-se de que o Polo baseava-se no tripé estatal + privado nacional + estrangeiro.",
+      "trapAnalysis": "A banca costuma situar o Polo Petroquímico de Camaçari no século XXI ou confundi-lo com a descoberta do poço de Lobato (1939) ou a construção da Usina de Volta Redonda (RJ).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a implantação do polo de borracha natural de Ilhéus e da primeira montadora de aviões supersônicos de Juazeiro.",
+          "distractorAnalysis": "Incorreta. Não existiram polo de borracha em Ilhéus nem fábrica de aviões supersônicos em Juazeiro nos anos 1970."
+        },
+        {
+          "letter": "B",
+          "text": "a construção da Companhia Siderúrgica Nacional (CSN) no Recôncavo Baiano com capitais exclusivamente privados europeus.",
+          "distractorAnalysis": "Incorreta. A CSN fica em Volta Redonda (Rio de Janeiro) e foi inaugurada na Era Vargas (anos 1940)."
+        },
+        {
+          "letter": "C",
+          "text": "o fechamento imediato da Refinaria Landulpho Alves para reverter a economia baiana exclusivamente ao açúcar e ao fumo.",
+          "distractorAnalysis": "Incorreta. A RLAM foi ampliada e serviu de suporte energético e de matérias-primas à industrialização petroquímica baiana."
+        },
+        {
+          "letter": "D",
+          "text": "a criação da Zona Franca de Salvador, com isenção total de impostos federais para montagem de eletrodomésticos.",
+          "distractorAnalysis": "Incorreta. A Zona Franca foi criada em Manaus (Amazonas) em 1967, não em Salvador."
+        },
+        {
+          "letter": "E",
+          "text": "a consolidação do Centro Industrial de Aratu (CIA) e a implantação do Polo Petroquímico de Camaçari, articulado ao tripé de capital estatal, privado nacional e estrangeiro.",
+          "distractorAnalysis": "Correta. Descreve com rigor a transformação industrial da Bahia durante o Regime Militar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Implantação do CIA e do Polo Petroquímico de Camaçari no contexto do desenvolvimentismo militar."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-063",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 63,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Apesar das altas taxas de crescimento do PIB (superando 10% ao ano em alguns períodos), o 'Milagre Econômico' (1969–1973) produziu graves distorções sociais e macroeconômicas que explodiram após o primeiro choque do petróleo (1973). Entre essas consequências, destaca-se:",
+      "objectiveExplanation": "O Milagre Econômico apoiou-se no arrocho salarial e em forte endividamento externo; com a alta abrupta do petróleo em 1973, a dívida externa disparou, a inflação acelerou e ficou evidente a forte concentração de renda resumida na frase 'fazer o bolo crescer para depois dividir'.",
+      "deepExplanation": "A política econômica conduzida pelo ministro Antônio Delfim Netto estimulou o consumo de bens duráveis pelas classes médias e altas, o crédito subsidiado e grandes obras de infraestrutura ('obras faraônicas' como a Transamazônica e a Ponte Rio–Niterói). Contudo, para conter custos industriais, o regime comprimiu o salário mínimo real (arrocho salarial) e reprimiu sindicatos. Como o Brasil importava cerca de 80% do petróleo consumido, o choque da OPEP em 1973 encareceu drasticamente as importações, derrubou o ritmo de crescimento e agravou a crise da dívida externa — corroendo a principal fonte de legitimidade econômica da ditadura.",
+      "conceptualFoundation": "Limites sociais e vulnerabilidade externa do 'Milagre Econômico' (1969–1973).",
+      "resolutionStrategy": "1. Separe crescimento do PIB de distribuição de renda (houve concentração, resumida pelo 'crescer o bolo'). 2. Associe o fim do Milagre ao Choque do Petróleo de 1973 e ao aumento da dívida externa.",
+      "trapAnalysis": "A banca costuma afirmar que o Milagre Econômico reduziu a desigualdade de renda ou tornou o Brasil totalmente autossuficiente em petróleo já em 1973.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a eliminação da pobreza extrema e a redução acentuada da concentração de renda graças aos reajustes anuais acima da inflação do salário mínimo.",
+          "distractorAnalysis": "Incorreta. Houve acentuado arrocho salarial e aumento da concentração de renda durante o Milagre Econômico."
+        },
+        {
+          "letter": "B",
+          "text": "a forte concentração de renda, o arrocho salarial e a crescente vulnerabilidade externa causada pelo endividamento e pela dependência de petróleo importado.",
+          "distractorAnalysis": "Correta. Sintetiza com precisão os efeitos sociais e macroeconômicos estruturais que levaram ao esgotamento do modelo."
+        },
+        {
+          "letter": "C",
+          "text": "a autossuficiência plena do Brasil em petróleo em 1972, tornando o país imune aos choques da OPEP de 1973 e 1979.",
+          "distractorAnalysis": "Incorreta. Em 1973 o Brasil importava a maior parte do petróleo consumido; a crise da OPEP atingiu severamente a balança comercial brasileira."
+        },
+        {
+          "letter": "D",
+          "text": "o fortalecimento da autonomia sindical com legalização plena das greves gerais e fim da interferência do Ministério do Trabalho.",
+          "distractorAnalysis": "Incorreta. Os sindicatos sofreram severa repressão e intervenções sob o governo Médici."
+        },
+        {
+          "letter": "E",
+          "text": "o pagamento integral da dívida externa acumulada desde o governo JK.",
+          "distractorAnalysis": "Incorreta. A dívida externa brasileira multiplicou-se várias vezes ao longo dos anos 1970."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Contradições sociais (concentração de renda/arrocho) e vulnerabilidade externa pós-1973 do Milagre Econômico."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-064",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 64,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A partir de 1974, o governo do general Ernesto Geisel iniciou o projeto de 'abertura política lenta, gradual e segura', continuado pelo general João Baptista Figueiredo (1979–1985). Essa transição controlada enfrentou resistências tanto da 'linha dura' militar quanto de setores oposicionistas. Entre os marcos legais desse processo, destaca-se:",
+      "objectiveExplanation": "A Lei da Anistia (agosto de 1979), sancionada no governo Figueiredo, extinguiu a punição de presos políticos e permitiu o retorno de exilados — porém, por seu caráter 'recíproco', também beneficiou agentes estatais acusados de tortura e repressão.",
+      "deepExplanation": "A distensão controlada de Geisel combinou avanços (fim da censura prévia a alguns jornais, revogação do AI-5 pela Emenda nº 11/1978) com casuísmos (como o Pacote de Abril de 1977, que fechou momentaneamente o Congresso e criou os 'senadores biônicos'). No governo Figueiredo, sob pressão do movimento operário do ABC paulista e da sociedade civil, foram aprovadas a **Lei da Anistia** (Lei nº 6.683/1979) e a reforma partidária que extinguiu o bipartidarismo (1979), fragmentando a oposição (surgiram PMDB, PT, PDT, PTB, PDS). A chamada 'anistia ampla, geral e irrestrita' pretendida pela sociedade sofreu restrições na prática: inicialmente excluiu condenados por 'crimes de sangue' e estendeu perdão aos agentes da repressão estatal.",
+      "conceptualFoundation": "Abertura política (Geisel e Figueiredo): revogação do AI-5 (1978), Lei da Anistia (1979) e fim do bipartidarismo (1979).",
+      "resolutionStrategy": "1. Cronologia da Abertura: Geisel (1974–1979: Pacote de Abril, fim do AI-5 em dez/1978) -> Figueiredo (1979–1985: Lei da Anistia em 1979, fim do bipartidarismo em 1979, Diretas Já em 1984).",
+      "trapAnalysis": "A banca costuma afirmar que a Lei da Anistia de 1979 julgou e condenou imediatamente os torturadores da ditadura ou que ela restabeleceu eleições diretas para presidente em 1980.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a imediata instalação de um tribunal penal especial em 1979 para condenar agentes da repressão acusados de tortura.",
+          "distractorAnalysis": "Incorreta. A interpretação prevalecente da Lei da Anistia (1979) contemplou também os agentes estatais acusados de crimes conexos, impedindo julgamentos penais na transição."
+        },
+        {
+          "letter": "B",
+          "text": "a edição do Ato Institucional nº 5 por Ernesto Geisel em 1978 para prorrogar o regime militar por mais vinte anos.",
+          "distractorAnalysis": "Incorreta. O AI-5 foi editado por Costa e Silva em 1968 e REVOGADO no final do governo Geisel (Emenda nº 11/1978, vigorando a partir de jan/1979)."
+        },
+        {
+          "letter": "C",
+          "text": "a Lei da Anistia (1979) e a reforma partidária do mesmo ano, que extinguiu o bipartidarismo ARENA/MDB — medidas que permitiram o retorno de exilados e reorganizaram a oposição, embora mantendo o perdão aos agentes da repressão.",
+          "distractorAnalysis": "Correta. Captura com precisão o alcance e as limitações negociadas da transição conduzida sob Figueiredo."
+        },
+        {
+          "letter": "D",
+          "text": "a aprovação do Pacote de Abril de 1977, que estabeleceu eleições diretas imediatas para presidente da República e extinguiu os 'senadores biônicos'.",
+          "distractorAnalysis": "Incorreta. O Pacote de Abril de 1977 foi um casuísmo autoritário que justamente CRIOU os senadores biônicos (eleitos indiretamente) e manteve as indiretas para presidente."
+        },
+        {
+          "letter": "E",
+          "text": "a proibição da fundação de novos partidos como PT, PDT e PMDB após a queda do bipartidarismo.",
+          "distractorAnalysis": "Incorreta. O fim do bipartidarismo em novembro de 1979 permitiu justamente o surgimento de PMDB, PT, PDT, PTB e PDS."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Marcos e limites da Abertura Política (Lei da Anistia e reforma partidária de 1979)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-065",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 65,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Entre 1983 e 1984, milhões de brasileiros ocuparam as ruas na campanha das 'Diretas Já', exigindo a aprovação da Emenda Constitucional Dante de Oliveira para restaurar a eleição direta para presidente da República. Sobre o desfecho imediato dessa campanha e a sucessão presidencial de 1985, é correto afirmar que:",
+      "objectiveExplanation": "A Emenda Dante de Oliveira foi derrotada na Câmara dos Deputados em abril de 1984 por falta de quórum de dois terços; contudo, a mobilização social e a divisão da base governista levaram à vitória indireta da chapa oposicionista Tancredo Neves–José Sarney no Colégio Eleitoral em janeiro de 1985.",
+      "deepExplanation": "A mobilização das Diretas Já reuniu partidos de oposição (PMDB, PT, PDT), artistas, líderes sindicais, OAB, ABI e setores da Igreja em grandes comícios pelo país. Apesar da imensa pressão popular, a emenda recebeu 298 votos favoráveis contra 65 contrários e 113 ausências — faltando 22 votos para atingir os 320 exigidos (2/3 da Câmara). Diante disso, a oposição moderada decidiu disputar a eleição **indireta** no Colégio Eleitoral, formando a Aliança Democrática (PMDB + Frente Liberal, dissidência do PDS). Em 15 de janeiro de 1985, Tancredo Neves e José Sarney derrotaram Paulo Maluf. Com a doença e morte de Tancredo antes da posse efetiva, Sarney assumiu a Presidência em março de 1985, encerrando o ciclo de governos militares.",
+      "conceptualFoundation": "Campanha das Diretas Já (1984), derrota da Emenda Dante de Oliveira e eleição indireta de Tancredo Neves/José Sarney (1985).",
+      "resolutionStrategy": "1. Não confunda a imensa força popular das Diretas Já com aprovação legal: a Emenda Dante de Oliveira foi DERROTADA em abril de 1984. 2. Lembre-se de que Tancredo Neves foi eleito INDIRETAMENTE pelo Colégio Eleitoral em 1985.",
+      "trapAnalysis": "Erro muito cobrado em provas: afirmar que Tancredo Neves foi eleito pelo voto direto em 1985 ou que a Emenda Dante de Oliveira foi aprovada pelo Congresso.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a Emenda Dante de Oliveira foi aprovada por unanimidade, permitindo que Tancredo Neves fosse eleito pelo voto direto em 1985.",
+          "distractorAnalysis": "Incorreta. A emenda foi derrotada por falta de 22 votos em abril de 1984, e Tancredo foi eleito indiretamente pelo Colégio Eleitoral."
+        },
+        {
+          "letter": "B",
+          "text": "o general João Figueiredo decretou novo AI-5 após os comícios, impedindo qualquer eleição até 1990.",
+          "distractorAnalysis": "Incorreta. O AI-5 já fora revogado e a eleição indireta ocorreu regularmente em janeiro de 1985."
+        },
+        {
+          "letter": "C",
+          "text": "a derrota da emenda provocou a reeleição imediata de Paulo Maluf no Colégio Eleitoral com apoio do PMDB.",
+          "distractorAnalysis": "Incorreta. Paulo Maluf (candidato do PDS) foi derrotado por Tancredo Neves (Aliança Democrática) por ampla margem no Colégio Eleitoral."
+        },
+        {
+          "letter": "D",
+          "text": "embora a Emenda Dante de Oliveira não tenha atingido o quórum exigido na Câmara (abril de 1984), a pressão popular e a cisão governista viabilizaram a vitória indireta da chapa Tancredo Neves–José Sarney no Colégio Eleitoral (janeiro de 1985).",
+          "distractorAnalysis": "Correta. Sintetiza exatamente o desfecho institucional das Diretas Já e o início da Nova República."
+        },
+        {
+          "letter": "E",
+          "text": "Tancredo Neves governou o Brasil por quatro anos completos e promulgou pessoalmente a Constituição de 1988.",
+          "distractorAnalysis": "Incorreta. Tancredo Neves adoeceu na véspera da posse e faleceu em abril de 1985; quem governou e viu ser promulgada a Constituição de 1988 foi José Sarney."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Desfecho da Emenda Dante de Oliveira (1984) e sucessão indireta no Colégio Eleitoral (1985)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-066",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-REP-01"],
+      "questionNumber": 66,
+      "questionType": "literalidade_historica",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante a luta armada contra o Regime Militar no final da década de 1960, destacou-se um dos principais nomes da guerrilha urbana brasileira: o baiano nascido em Salvador, ex-deputado federal pelo PCB e fundador da Ação Libertadora Nacional (ALN), morto em uma emboscada do DOPS em São Paulo em novembro de 1969. Trata-se de:",
+      "objectiveExplanation": "Carlos Marighella, nascido em Salvador em 1911, rompeu com a linha pacífica do PCB após 1964, fundou a ALN (1967/1968) e tornou-se o principal teórico e articulador da guerrilha urbana contra a ditadura, sendo morto em emboscada comandada pelo delegado Sérgio Paranhos Fleury.",
+      "deepExplanation": "Natural de Salvador, Carlos Marighella formou-se militante comunista desde a juventude, foi preso na Era Vargas e eleito deputado federal constituinte em 1946 pelo PCB. Em divergência com a direção do partido após o golpe de 1964, defendeu a resistência armada e fundou a Ação Libertadora Nacional (ALN), escrevendo o célebre *Minimanual do Guerrilheiro Urbano*. Em 4 de novembro de 1969, foi assassinado em uma emboscada policial em São Paulo (alameda Casa Branca). O episódio é emblemático da escalada violenta entre a repressão dos 'anos de chumbo' e as organizações clandestinas armadas.",
+      "conceptualFoundation": "Resistência armada durante os anos de chumbo: trajetória do baiano Carlos Marighella (ALN).",
+      "resolutionStrategy": "1. Combine as pistas: nascido em Salvador, ex-deputado constituinte de 1946, rompeu com o PCB, fundou a ALN, morto pelo DOPS em nov/1969 -> Carlos Marighella. 2. Diferencie de Carlos Lamarca (militar do Exército que comandou a VPR e foi morto no sertão da Bahia em 1971).",
+      "trapAnalysis": "Armadilha inteligente: confundir **Carlos Marighella** (civil baiano, ALN, morto em São Paulo em 1969) com **Carlos Lamarca** (capitão paulista, VPR/MR-8, morto no sertão baiano em Pintada/Ipuçaba em 1971).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Carlos Lamarca.",
+          "distractorAnalysis": "Incorreta. Capitão desertor do Exército nascido em São Paulo/Rio, líder da VPR e depois ligado ao MR-8; foi morto em combate no sertão da Bahia (1971), e não era baiano nem fundador da ALN."
+        },
+        {
+          "letter": "B",
+          "text": "Luís Carlos Prestes.",
+          "distractorAnalysis": "Incorreta. Secretário-geral do PCB que se opôs à tática de guerrilha urbana nos anos 1960 e morreu de causas naturais em 1990."
+        },
+        {
+          "letter": "C",
+          "text": "Leonel Brizola.",
+          "distractorAnalysis": "Incorreta. Líder trabalhista gaúcho exilado no Uruguai durante a ditadura, fundador do PDT em 1979."
+        },
+        {
+          "letter": "D",
+          "text": "Rui Barbosa.",
+          "distractorAnalysis": "Incorreta. Jurista baiano falecido em 1923, sem qualquer relação com o Regime Militar de 1964."
+        },
+        {
+          "letter": "E",
+          "text": "Carlos Marighella.",
+          "distractorAnalysis": "Correta. Nascido em Salvador (1911), ex-deputado pelo PCB e fundador da ALN, foi morto em emboscada policial em São Paulo (1969)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Identificação histórica precisa de Carlos Marighella, diferenciando-o de Carlos Lamarca."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-067",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 67,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Promulgada em 5 de outubro de 1988 sob a presidência da Assembleia Constituinte por Ulysses Guimarães, a Constituição Federal de 1988 recebeu o apelido de 'Constituição Cidadã'. Entre os avanços democráticos e sociais consagrados pelo seu texto original, destaca-se:",
+      "objectiveExplanation": "A CF/88 restabeleceu eleições diretas em dois turnos para presidente, garantiu o voto facultativo para analfabetos e jovens de 16 a 18 anos, instituiu o SUS de acesso universal e fortaleceu direitos sociais, trabalhistas, indígenas e quilombolas.",
+      "deepExplanation": "Elaborada entre 1987 e 1988 após duas décadas de regime autoritário, a Constituição Federal de 1988 ampliou significativamente a cidadania e a proteção de direitos fundamentais (art. 5º). Tornou o racismo crime inafiançável e imprescritível, previu o direito de greve, a licença-maternidade de 120 dias e o seguro-desemprego, criou a seguridade social (Saúde/SUS, Previdência e Assistência), reconheceu a posse permanente das terras tradicionais indígenas e o título de propriedade aos remanescentes de quilombos (ADCT, art. 68). Também consolidou o voto facultativo para analfabetos (introduzido pela EC 25/1985), maiores de 70 e jovens entre 16 e 18 anos.",
+      "conceptualFoundation": "Constituição Federal de 1988 ('Constituição Cidadã'): democracia, direitos sociais e minorias.",
+      "resolutionStrategy": "1. Associe 1988 à ampliação máxima de direitos (SUS, voto facultativo a analfabetos e jovens 16–18, racismo inafiançável/imprescritível, terras indígenas/quilombolas). 2. Lembre-se de que a reeleição presidencial só veio por emenda em 1997 (governo FHC).",
+      "trapAnalysis": "A banca costuma colocar a reeleição presidencial imediata ou o voto obrigatório aos 16 anos como normas originais de 1988.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a proibição do direito de voto aos analfabetos e a criação do voto obrigatório a partir dos 16 anos de idade.",
+          "distractorAnalysis": "Incorreta. Pela CF/88, o voto é facultativo para analfabetos, maiores de 70 anos e jovens de 16 e 17 anos."
+        },
+        {
+          "letter": "B",
+          "text": "a criação do Sistema Único de Saúde (SUS) universal, a tipificação do racismo como crime inafiançável e imprescritível e o reconhecimento de direitos territoriais indígenas e quilombolas.",
+          "distractorAnalysis": "Correta. Expressa com precisão pilares democráticos e sociais fundamentais da 'Constituição Cidadã'."
+        },
+        {
+          "letter": "C",
+          "text": "a instituição da reeleição imediata para presidente da República no texto original de 1988 e a manutenção do mandato de cinco anos sem dois turnos.",
+          "distractorAnalysis": "Incorreta. O texto original vedava a reeleição imediata (criada apenas pela EC nº 16/1997) e previu eleições em dois turnos."
+        },
+        {
+          "letter": "D",
+          "text": "a extinção do cargo de vice-presidente e a manutenção da censura prévia para obras artísticas e televisivas.",
+          "distractorAnalysis": "Incorreta. A CF/88 proibiu expressamente a censura prévia e manteve o cargo de vice-presidente."
+        },
+        {
+          "letter": "E",
+          "text": "o retorno ao modelo bipartidário controlado pelo Poder Executivo e a suspensão do habeas corpus em crimes políticos.",
+          "distractorAnalysis": "Incorreta. A Carta de 1988 garantiu ampla liberdade partidária e fortaleceu os remédios constitucionais (*habeas corpus*, *habeas data*, mandado de segurança)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Principais conquistas democráticas e sociais consagradas na Constituição Federal de 1988."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-068",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 68,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em 1989, realizou-se a primeira eleição presidencial direta no Brasil em quase três décadas, vencida por Fernando Collor de Mello. Seu governo (1990–1992) marcou a transição para políticas econômicas neoliberais no país, mas encerrou-se precocemente devido a:",
+      "objectiveExplanation": "Após o fracasso do Plano Collor (marcado pelo impopular confisco das poupanças e contas correntes em 1990) e graves denúncias de corrupção ligadas ao esquema de Paulo César Farias, Collor sofreu processo de *impeachment* no Congresso em 1992, renunciando minutos antes da votação final no Senado.",
+      "deepExplanation": "O governo Collor iniciou a abertura comercial (redução de tarifas de importação) e o Programa Nacional de Desestatização (privatizações). Contudo, para tentar derrubar a hiperinflação herdada da década de 1980 ('década perdida'), bloqueou por 18 meses os saldos em contas correntes e poupanças acima de 50 mil cruzados novos (Plano Collor, março de 1990) — medida que gerou recessão e revolta popular sem derrotar definitivamente a inflação. Em 1992, denúncias feitas pelo irmão do presidente (Pedro Collor) revelaram um amplo esquema de corrupção comandado pelo tesoureiro de campanha PC Farias. Pressionado pelo movimento dos 'caras-pintadas', o Congresso abriu o processo de *impeachment*; Collor renunciou em 29 de dezembro de 1992, mas o Senado ainda cassou seus direitos políticos por oito anos, assumindo o vice Itamar Franco.",
+      "conceptualFoundation": "Governo Fernando Collor (1990–1992): abertura neoliberal, confisco da poupança e *impeachment*.",
+      "resolutionStrategy": "1. Associe Collor a: 1ª eleição direta pós-ditadura (1989) -> Plano Collor (confisco de poupança, 1990) -> abertura comercial/privatizações -> denúncias PC Farias e *impeachment* (1992, 'caras-pintadas').",
+      "trapAnalysis": "A banca costuma atribuir a derrota definitiva da hiperinflação (Plano Real, 1994) ao governo Collor ou dizer que ele cumpriu o mandato até 1994.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ao desgaste gerado pelo confisco das poupanças (Plano Collor), pelo fracasso no controle duradouro da inflação e pelas denúncias de corrupção (esquema PC Farias), que motivaram o processo de impeachment em 1992.",
+          "distractorAnalysis": "Correta. Resume com exatidão os fatores econômicos, políticos e sociais da queda de Fernando Collor."
+        },
+        {
+          "letter": "B",
+          "text": "a um golpe militar que fechou o Congresso Nacional logo após a criação do Plano Real em 1991.",
+          "distractorAnalysis": "Incorreta. Não houve golpe militar em 1991 e o Plano Real foi implantado em 1994 (governo Itamar Franco)."
+        },
+        {
+          "letter": "C",
+          "text": "à recusa do Congresso em aprovar a nova moeda chamada Cruzado em substituição ao Real.",
+          "distractorAnalysis": "Incorreta. O Plano Cruzado é de 1986 (governo José Sarney), e o Real só surgiu em 1994."
+        },
+        {
+          "letter": "D",
+          "text": "à aprovação de uma emenda constitucional que restaurou a monarquia parlamentarista no plebiscito de 1992.",
+          "distractorAnalysis": "Incorreta. O plebiscito sobre forma e sistema de governo ocorreu em abril de 1993 (governo Itamar Franco) e manteve a república presidencialista."
+        },
+        {
+          "letter": "E",
+          "text": "à oposição da classe empresarial contrária ao fechamento completo do mercado brasileiro às importações promovido por Collor.",
+          "distractorAnalysis": "Incorreta. Collor promoveu justamente a abertura comercial às importações, e não o fechamento do mercado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Plano Collor (1990), denúncias de corrupção e processo de impeachment (1992)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-069",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-REP-01"],
+      "questionNumber": 69,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Após a longa crise inflacionária dos anos 1980 e início dos anos 1990 (Planos Cruzado, Bresser, Verão e Collor), o Plano Real — formulado pela equipe do ministro da Fazenda Fernando Henrique Cardoso no governo Itamar Franco e lançado em 1994 — alcançou sucesso inédito na estabilização monetária. Entre os instrumentos usados inicialmente pelo Plano Real, destaca-se:",
+      "objectiveExplanation": "Diferentemente dos planos anteriores, o Plano Real não recorreu a congelamento de preços nem a confisco de poupança: criou a URV (Unidade Real de Valor) como indexador transitório para alinhar preços relativos antes da emissão da nova moeda, além de ajuste fiscal e abertura comercial/âncora cambial.",
+      "deepExplanation": "Em 1993–1994, a hiperinflação brasileira atingia índices superiores a 40% ao mês. A inovação técnica do Plano Real foi a **URV** (Unidade Real de Valor), criada em março de 1994 como moeda virtual de conta que reajustava preços e salários diariamente até eliminar a 'inflação inercial' e a desconfiança generalizada. Em 1º de julho de 1994, a URV converteu-se na moeda física Real (R$), ancorada inicialmente por paridade próxima ao dólar e maior abertura às importações para conter preços internos. O sucesso da estabilização impulsionou a vitória eleitoral de Fernando Henrique Cardoso (PSDB) em 1994 e sua reeleição em 1998, em um governo marcado por privatizações (Vale, Telebrás), controle fiscal (Lei de Responsabilidade Fiscal, 2000) e consolidação da estabilidade monetária.",
+      "conceptualFoundation": "Plano Real (1994): URV, ausência de congelamento/confisco, âncora cambial e estabilização monetária.",
+      "resolutionStrategy": "1. Separe os planos fracassados (Cruzado: congelamento/'fiscais do Sarney'; Collor: confisco) do Plano Real (1994: URV + âncora cambial + abertura comercial + SEM congelamento/confisco). 2. Lembre-se de que foi lançado ainda no governo Itamar Franco.",
+      "trapAnalysis": "Armadilha clássica: atribuir congelamento geral de preços ou confisco de depósitos bancários ao Plano Real.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o congelamento obrigatório de todos os preços com fiscalização popular ('fiscais do presidente') e o fechamento das importações.",
+          "distractorAnalysis": "Incorreta. Congelamento e 'fiscais do Sarney' pertencem ao Plano Cruzado (1986), não ao Plano Real."
+        },
+        {
+          "letter": "B",
+          "text": "o bloqueio judicial de saldos bancários e cadernetas de poupança por 18 meses.",
+          "distractorAnalysis": "Incorreta. Esse confisco caracterizou o Plano Collor (1990)."
+        },
+        {
+          "letter": "C",
+          "text": "a criação transitória da Unidade Real de Valor (URV) para desindexar gradualmente a economia, sem congelamento de preços ou confisco, combinada à âncora cambial e abertura comercial.",
+          "distractorAnalysis": "Correta. Descreve com rigor técnico o mecanismo inovador que estabilizou a moeda em 1994."
+        },
+        {
+          "letter": "D",
+          "text": "a suspensão unilateral do pagamento da dívida externa combinada à estatização de bancos privados e companhias de telecomunicação.",
+          "distractorAnalysis": "Incorreta. A moratória da dívida externa ocorreu em 1987 (Sarney), e o governo FHC promoveu privatizações (como a Telebrás e a Vale do Rio Doce), não estatizações."
+        },
+        {
+          "letter": "E",
+          "text": "a substituição imediata do dólar norte-americano pelo peso argentino como moeda oficial do comércio interno brasileiro.",
+          "distractorAnalysis": "Incorreta. O Brasil adotou sua própria moeda (o Real, R$) em 1º de julho de 1994."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Mecanismos econômicos (URV, âncora cambial e abertura) que distinguiram o Plano Real de planos anteriores."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-HIST-070",
+      "subjectSlug": "historia-do-brasil",
+      "skillCodes": ["HIST-BA-01", "HIST-REP-01"],
+      "questionNumber": 70,
+      "questionType": "causa_e_consequencia",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No final do século XX e início do século XXI, a Bahia passou por profundas reestruturações econômicas e regionais dentro da Nova República brasileira. Entre as transformações estruturais que redefiniram o mapa socioeconômico baiano a partir da década de 1980–1990, assinale a afirmativa correta.",
+      "objectiveExplanation": "Enquanto o sul da Bahia sofreu grave crise do cacau devido à praga da vassoura-de-bruxa (introduzida em 1989) e à queda dos preços externos, o oeste baiano consolidou-se como moderna fronteira do agronegócio de grãos (soja, algodão, milho), acompanhada por expansão de serviços, turismo e energias renováveis.",
+      "deepExplanation": "A economia baiana contemporânea deixou de depender apenas do Recôncavo e do cacau sulista. A partir de 1989, o fungo *Moniliophthora perniciosa* (**vassoura-de-bruxa**) devastou as lavouras cacaueiras de Ilhéus e Itabuna, gerando desemprego em massa, êxodo rural e falência de antigos proprietários — forçando uma lenta diversificação regional (turismo, chocolate fino, cacau cabruca sustentável). Paralelamente, o **Oeste baiano** (Barreiras, Luís Eduardo Magalhães, São Desidério) inseriu-se na fronteira agrícola do Cerrado (MATOPIBA), liderando a produção mecanizada de grãos e fibras. Somaram-se a esse quadro a consolidação de polos de fruticultura irrigada no Vale do São Francisco (Juazeiro/Petrolina), expansão industrial, turismo cultural e, mais recentemente, liderança nacional na geração de energia eólica e solar.",
+      "conceptualFoundation": "Transformações socioeconômicas contemporâneas da Bahia: crise do cacau (vassoura-de-bruxa) e ascensão do Oeste baiano e São Francisco.",
+      "resolutionStrategy": "1. Atualize a geografia histórica baiana pós-1989: declínio do ciclo tradicional do cacau (vassoura-de-bruxa) + ascensão da fronteira agrícola do Oeste (soja/algodão) + fruticultura irrigada em Juazeiro.",
+      "trapAnalysis": "A banca costuma situar o agronegócio de grãos mecanizado no Recôncavo ou atribuir à vassoura-de-bruxa o fim da economia açucareira colonial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O sul da Bahia tornou-se o maior produtor mundial de soja transgênica após erradicar integralmente a Mata Atlântica para construir ferrovias estatais.",
+          "distractorAnalysis": "Incorreta. A grande produção mecanizada de soja concentra-se no Cerrado do oeste baiano (Barreiras, Luís Eduardo Magalhães), e não no sul cacaueiro."
+        },
+        {
+          "letter": "B",
+          "text": "O Polo Petroquímico de Camaçari foi desmantelado em 1990 para dar lugar à retomada exclusiva da monocultura açucareira escravista.",
+          "distractorAnalysis": "Incorreta. O Polo de Camaçari permaneceu em operação como um dos principais polos industriais do Nordeste, e a escravidão fora abolida em 1888."
+        },
+        {
+          "letter": "C",
+          "text": "O Vale do São Francisco tornou-se uma zona improdutiva após o abandono total da agricultura irrigada em Juazeiro.",
+          "distractorAnalysis": "Incorreta. Ao contrário, Juazeiro (ao lado de Petrolina-PE) consolidou-se como um dos mais modernos polos de fruticultura irrigada exportadora do Brasil."
+        },
+        {
+          "letter": "D",
+          "text": "A economia cacaueira do sul da Bahia sofreu grave crise com a praga da vassoura-de-bruxa (a partir de 1989), ao passo que o oeste baiano emergiu como moderna fronteira de grãos e o estado diversificou-se em fruticultura irrigada, turismo e energias renováveis.",
+          "distractorAnalysis": "Correta. Sintetiza fielmente as grandes transformações regionais da Bahia na Nova República."
+        },
+        {
+          "letter": "E",
+          "text": "A cidade de Salvador perdeu sua importância demográfica e turística após a transferência da capital estadual para Porto Seguro em 1994.",
+          "distractorAnalysis": "Incorreta. Salvador permanece como capital estadual e um dos maiores polos econômicos, culturais e turísticos do país."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Panorama das mudanças econômicas e regionais da Bahia contemporânea na Nova República."
+      }
+    }
+  ]
+}

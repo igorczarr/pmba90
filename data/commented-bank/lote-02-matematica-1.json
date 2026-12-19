@@ -1,0 +1,2613 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Matemática)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-MAT-001",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 1,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um batalhão da PMBA conta com 480 policiais militares distribuídos entre três frentes de serviço: 35% atuam no radiopatrulhamento, 25% na ronda escolar e os demais em serviços administrativos e de guarda. Sabendo que 25% do efetivo alocado no radiopatrulhamento é composto por mulheres, o número de policiais femininas nessa frente é igual a:",
+      "objectiveExplanation": "Primeiro calcula-se 35% de 480, obtendo 168 policiais no radiopatrulhamento. Em seguida, calcula-se 25% de 168, resultando em 42 policiais femininas.",
+      "deepExplanation": "Trata-se de porcentagem de porcentagem: aplicar 25% sobre 35% do total equivale a multiplicar 0,35 × 0,25 = 0,0875 (8,75%). Multiplicando 480 × 0,0875, chega-se igualmente a 42. O percentual da ronda escolar (25%) é informação distratora para o cálculo pedido.",
+      "conceptualFoundation": "Porcentagem sucessiva aplicada a subconjuntos: p₂% de (p₁% de N) = (p₁/100)·(p₂/100)·N.",
+      "resolutionStrategy": "1) Calcule o efetivo do radiopatrulhamento: 0,35 × 480 = 168. 2) Calcule 25% (um quarto) de 168: 168 ÷ 4 = 42. 3) Descarte o dado da ronda escolar, pois não interfere no radiopatrulhamento.",
+      "trapAnalysis": "A banca inclui o percentual de outra frente (25%) e oferece como distratores o efetivo total da ronda escolar (120) ou o percentual aplicado sobre todo o batalhão (120) e sobre o restante (48).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "30",
+          "distractorAnalysis": "Incorreta: corresponde a 25% da ronda escolar (25% de 120 = 30), e não do radiopatrulhamento."
+        },
+        {
+          "letter": "B",
+          "text": "36",
+          "distractorAnalysis": "Incorreta: resulta de calcular 25% de 144 (ou erro de multiplicação ao tomar 30% de 480 em vez de 35%)."
+        },
+        {
+          "letter": "C",
+          "text": "42",
+          "distractorAnalysis": "Correta: 35% de 480 = 168 policiais no radiopatrulhamento; 25% de 168 = 42 mulheres."
+        },
+        {
+          "letter": "D",
+          "text": "48",
+          "distractorAnalysis": "Incorreta: corresponde a 25% do efetivo restante (40% de 480 = 192; 25% de 192 = 48), não do radiopatrulhamento."
+        },
+        {
+          "letter": "E",
+          "text": "120",
+          "distractorAnalysis": "Incorreta: calcula 25% sobre o total do batalhão (480), ignorando a restrição ao radiopatrulhamento."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "0,35 × 0,25 × 480 = 42 policiais femininas no radiopatrulhamento."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-002",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 2,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma companhia independente, o gasto mensal com combustível sofreu um aumento de 20% em março em relação a fevereiro. Em abril, após medidas de otimização de rotas, o gasto foi reduzido em 15% em relação a março. Comparando abril com fevereiro, a variação acumulada no gasto com combustível foi de:",
+      "objectiveExplanation": "Multiplicam-se os fatores de variação: 1,20 × 0,85 = 1,02, o que indica um aumento líquido acumulado de 2% em abril em relação a fevereiro.",
+      "deepExplanation": "Variações percentuais sucessivas não se somam algebricamente (+20% − 15% ≠ +5%) porque a segunda incide sobre a base já alterada. Adotando base 100 em fevereiro: março passa para 120; reduzindo 15% de 120 (isto é, 18), abril fecha em 102, um acréscimo de 2%.",
+      "conceptualFoundation": "Fatores multiplicativos de variação percentual: F = (1 + i₁)·(1 − i₂).",
+      "resolutionStrategy": "1) Converta +20% em 1,20 e −15% em 0,85. 2) Multiplique: 1,20 × 0,85 = 1,02. 3) Subtraia 1 e converta em porcentagem: +0,02 = aumento de 2%.",
+      "trapAnalysis": "Somar e subtrair diretamente as taxas (+20% − 15% = +5%) é a armadilha clássica de FCC e IBFC em variações sucessivas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "aumento de 2%",
+          "distractorAnalysis": "Correta: 1,20 × 0,85 = 1,02, equivalente a acréscimo acumulado de 2%."
+        },
+        {
+          "letter": "B",
+          "text": "aumento de 5%",
+          "distractorAnalysis": "Incorreta: resulta de subtrair diretamente as taxas (20% − 15% = 5%), ignorando a mudança da base de cálculo."
+        },
+        {
+          "letter": "C",
+          "text": "redução de 2%",
+          "distractorAnalysis": "Incorreta: inverte o sinal da variação final; 102 é maior que 100, portanto houve aumento."
+        },
+        {
+          "letter": "D",
+          "text": "redução de 3%",
+          "distractorAnalysis": "Incorreta: resulta de multiplicar as taxas (0,20 × 0,15 = 0,03) sem compor com o valor principal."
+        },
+        {
+          "letter": "E",
+          "text": "estabilidade (0%)",
+          "distractorAnalysis": "Incorreta: um aumento de 20% só é anulado por uma redução de aproximadamente 16,67%, não por 15%."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Fator acumulado = 1,20 × 0,85 = 1,02, ou seja, aumento de 2%."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-003",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 3,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na aquisição de um equipamento tático individual, obteve-se um desconto de 18% sobre o preço de tabela, resultando no pagamento final de R$ 2.050,00. O preço original de tabela desse equipamento era:",
+      "objectiveExplanation": "Após desconto de 18%, paga-se 82% do valor original (0,82·P = 2.050). Dividindo 2.050 por 0,82, obtém-se P = R$ 2.500,00.",
+      "deepExplanation": "A relação entre preço final (Pf) e preço original (P) sob desconto d é Pf = P·(1 − d). Para recuperar P, deve-se dividir Pf por (1 − d), e não acrescentar d% ao valor com desconto, pois a base de 18% era o preço original.",
+      "conceptualFoundation": "Reversão de desconto percentual: P = Pf / (1 − d).",
+      "resolutionStrategy": "1) Identifique o percentual pago: 100% − 18% = 82% = 0,82. 2) Monte a equação: 0,82·P = 2.050. 3) Calcule P = 205.000 ÷ 82 = 2.500.",
+      "trapAnalysis": "Adicionar 18% sobre R$ 2.050,00 (R$ 2.419,00) é o erro mais comum em questões de reversão percentual.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 2.350,00",
+          "distractorAnalysis": "Incorreta: corresponde a erro de subtração/estimativa que não recupera 18% de desconto (0,82 × 2.350 = R$ 1.927,00)."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 2.400,00",
+          "distractorAnalysis": "Incorreta: com desconto de 18%, R$ 2.400,00 cairiam para R$ 1.968,00."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 2.419,00",
+          "distractorAnalysis": "Incorreta: calcula indevidamente 2.050 × 1,18, aplicando 18% sobre o valor já descontado."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 2.460,00",
+          "distractorAnalysis": "Incorreta: resulta de adicionar 20% sobre 2.050 (2.050 × 1,20 = 2.460) em vez de dividir por 0,82."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 2.500,00",
+          "distractorAnalysis": "Correta: 82% de R$ 2.500,00 é exatamente R$ 2.050,00."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "2.050 ÷ 0,82 = R$ 2.500,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-004",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 4,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma licitação para compra de rádios comunicadores, um fornecedor concedeu um desconto de 10% para compra em lote e, sobre o valor resultante, mais 20% de desconto para pagamento à vista. Esses dois descontos sucessivos equivalem a um único desconto de:",
+      "objectiveExplanation": "Os fatores restantes são 0,90 e 0,80. O produto 0,90 × 0,80 = 0,72 indica que se paga 72% do valor inicial, correspondendo a um desconto único de 28%.",
+      "deepExplanation": "A fórmula rápida para dois descontos sucessivos d₁ e d₂ é D = d₁ + d₂ − (d₁·d₂)/100 = 10 + 20 − (10×20)/100 = 30 − 2 = 28%. A ordem dos descontos não altera o resultado final.",
+      "conceptualFoundation": "Desconto único equivalente: D = 1 − (1 − d₁)·(1 − d₂).",
+      "resolutionStrategy": "1) Multiplique os fatores residuais: 0,90 × 0,80 = 0,72. 2) Subtraia de 1: 1 − 0,72 = 0,28. 3) Converta para porcentagem: 28%.",
+      "trapAnalysis": "Somar diretamente 10% + 20% = 30% ignora que o segundo desconto incide sobre apenas 90% do preço inicial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "26%",
+          "distractorAnalysis": "Incorreta: corresponde a erro ao subtrair 4% em vez de 2% da soma 10% + 20%."
+        },
+        {
+          "letter": "B",
+          "text": "28%",
+          "distractorAnalysis": "Correta: 1 − (0,90 × 0,80) = 1 − 0,72 = 0,28 = 28%."
+        },
+        {
+          "letter": "C",
+          "text": "30%",
+          "distractorAnalysis": "Incorreta: soma simples das taxas (10% + 20%), sem considerar a incidência sobre a nova base."
+        },
+        {
+          "letter": "D",
+          "text": "32%",
+          "distractorAnalysis": "Incorreta: soma 2% em vez de subtrair 2% (erro de sinal na fórmula d₁ + d₂ − d₁·d₂)."
+        },
+        {
+          "letter": "E",
+          "text": "72%",
+          "distractorAnalysis": "Incorreta: 72% é a fração paga após os descontos, não o desconto concedido."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "0,90 × 0,80 = 0,72 pago, logo o desconto único é 28%."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-005",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 5,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No primeiro semestre, o número de viaturas disponíveis em uma região subiu de 80 para 92 unidades. No segundo semestre, por manutenção programada, caiu de 92 para 69 unidades. A variação percentual registrada exclusivamente no segundo semestre foi de:",
+      "objectiveExplanation": "No segundo semestre a variação absoluta foi 69 − 92 = −23 viaturas sobre a base inicial do período (92). Assim, −23 ÷ 92 = −0,25, isto é, redução de 25%.",
+      "deepExplanation": "A variação percentual é sempre (Valor final − Valor inicial) ÷ Valor inicial. Note que a razão 23/92 simplifica exatamente para 1/4 = 0,25 = 25%.",
+      "conceptualFoundation": "Taxa de variação percentual relativa à base do período analisado.",
+      "resolutionStrategy": "1) Isole os valores do 2º semestre: inicial = 92, final = 69. 2) Calcule a diferença: 69 − 92 = −23. 3) Divida pela base 92: −23/92 = −1/4 = −25%.",
+      "trapAnalysis": "Usar a base do 1º semestre (80) ou confundir com a variação líquida do ano (69 − 80 = −11, ou −13,75%) são os distratores clássicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "redução de 13,75%",
+          "distractorAnalysis": "Incorreta: calcula a variação total do ano de 80 para 69 (−11/80 = −13,75%), e não apenas do 2º semestre."
+        },
+        {
+          "letter": "B",
+          "text": "redução de 20%",
+          "distractorAnalysis": "Incorreta: uma queda de 20% sobre 92 resultaria em 73,6 viaturas, não 69."
+        },
+        {
+          "letter": "C",
+          "text": "redução de 23%",
+          "distractorAnalysis": "Incorreta: confunde a quantidade absoluta de viaturas retiradas (23) com taxa percentual."
+        },
+        {
+          "letter": "D",
+          "text": "redução de 25%",
+          "distractorAnalysis": "Correta: (69 − 92)/92 = −23/92 = −1/4 = −25%."
+        },
+        {
+          "letter": "E",
+          "text": "redução de 28,75%",
+          "distractorAnalysis": "Incorreta: divide a queda de 23 viaturas pela base errada do 1º semestre (23/80 = 28,75%)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "(69 − 92) ÷ 92 = −0,25 (−25%)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-006",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 6,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um soldado aplicou R$ 4.000,00 em um fundo de renda fixa que remunera a juros simples à taxa de 1,5% ao mês. Após 8 meses, o montante total acumulado nessa aplicação será de:",
+      "objectiveExplanation": "Os juros são J = 4.000 × 0,015 × 8 = R$ 480,00. Somados ao capital inicial, o montante final é M = 4.000 + 480 = R$ 4.480,00.",
+      "deepExplanation": "Em juros simples, a taxa incide sempre sobre o capital inicial (C). Como taxa e tempo estão ambos em meses, não há conversão necessária: i·t = 0,015 × 8 = 0,12 (12% acumulados).",
+      "conceptualFoundation": "Juros simples: J = C·i·t e Montante M = C + J = C·(1 + i·t).",
+      "resolutionStrategy": "1) Calcule a taxa acumulada: 1,5% × 8 = 12%. 2) Calcule os juros: 12% de 4.000 = 480. 3) Some ao capital: 4.000 + 480 = R$ 4.480,00.",
+      "trapAnalysis": "A banca oferece apenas o valor dos juros (R$ 480,00) ou confunde com cálculo de juros compostos ou erro de casa decimal.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 4.048,00",
+          "distractorAnalysis": "Incorreta: erro de casa decimal ao usar taxa de 0,15% a.m. em vez de 1,5% a.m."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 4.480,00",
+          "distractorAnalysis": "Correta: J = 4.000 × 0,015 × 8 = 480; M = 4.000 + 480 = R$ 4.480,00."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 4.506,00",
+          "distractorAnalysis": "Incorreta: aproxima juros compostos para 8 meses (4.000 × 1,015⁸ ≈ R$ 4.505,97), mas o regime é simples."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 4.600,00",
+          "distractorAnalysis": "Incorreta: corresponde a uma taxa acumulada de 15% (10 meses a 1,5% a.m.), não 12%."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 4.800,00",
+          "distractorAnalysis": "Incorreta: usa taxa de 2,5% a.m. ou acumula 20% indevidamente."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "M = 4.000 × (1 + 0,015 × 8) = 4.000 × 1,12 = R$ 4.480,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-007",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 7,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um capital de R$ 2.400,00, aplicado sob o regime de juros simples durante 1 ano e 2 meses, produziu R$ 504,00 de juros. A taxa mensal de juros dessa aplicação foi de:",
+      "objectiveExplanation": "Convertendo 1 ano e 2 meses para 14 meses: i = J ÷ (C·t) = 504 ÷ (2.400 × 14) = 504 ÷ 33.600 = 0,015, isto é, 1,5% ao mês.",
+      "deepExplanation": "A atenção crucial está na unidade de tempo: 1 ano e 2 meses equivale a 14 meses (e não 1,2 ano). Dividindo 504 por 14 meses, descobrem-se juros mensais de R$ 36,00. Comparando 36 com 2.400, obtém-se 36/2.400 = 1,5% ao mês.",
+      "conceptualFoundation": "Isolamento da taxa nos juros simples: i = J / (C·t), com taxa e tempo na mesma unidade.",
+      "resolutionStrategy": "1) Converta o tempo: 1 ano + 2 meses = 14 meses. 2) Calcule o juro mensal: 504 ÷ 14 = R$ 36,00/mês. 3) Calcule a razão sobre o capital: 36 ÷ 2.400 = 0,015 = 1,5% a.m.",
+      "trapAnalysis": "Usar t = 12 meses (1,75% a.m.) ou t = 1,2 (17,5% a.a.) são as armadilhas clássicas de conversão de tempo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1,0% ao mês",
+          "distractorAnalysis": "Incorreta: a 1% a.m., em 14 meses os juros seriam 14 × R$ 24,00 = R$ 336,00."
+        },
+        {
+          "letter": "B",
+          "text": "1,2% ao mês",
+          "distractorAnalysis": "Incorreta: a 1,2% a.m., em 14 meses os juros seriam R$ 403,20."
+        },
+        {
+          "letter": "C",
+          "text": "1,4% ao mês",
+          "distractorAnalysis": "Incorreta: confunde o número de meses (14) com a própria taxa percentual."
+        },
+        {
+          "letter": "D",
+          "text": "1,5% ao mês",
+          "distractorAnalysis": "Correta: 504 ÷ (2.400 × 14) = 0,015 = 1,5% ao mês."
+        },
+        {
+          "letter": "E",
+          "text": "1,75% ao mês",
+          "distractorAnalysis": "Incorreta: divide os juros por 12 meses em vez de 14 meses (504 ÷ (2.400 × 12) = 1,75%)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "t = 14 meses; i = 504 / (2.400 × 14) = 1,5% ao mês."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-008",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 8,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Qual capital deve ser aplicado a juros simples, à taxa de 2% ao mês, durante 10 meses, para que o montante ao final do período seja exatamente R$ 3.600,00?",
+      "objectiveExplanation": "Como M = C·(1 + i·t), temos 3.600 = C·(1 + 0,02 × 10) = 1,20·C. Logo, C = 3.600 ÷ 1,20 = R$ 3.000,00.",
+      "deepExplanation": "Em 10 meses a 2% ao mês, o capital rende 20% em juros simples, tornando-se 120% do valor inicial. Portanto, R$ 3.600,00 corresponde a 1,2 vez o capital aplicado.",
+      "conceptualFoundation": "Valor presente em juros simples: C = M / (1 + i·t).",
+      "resolutionStrategy": "1) Calcule o fator de montante: 1 + (0,02 × 10) = 1,2. 2) Divida o montante pelo fator: 3.600 ÷ 1,2 = 3.000. 3) Confira: juros de 20% sobre 3.000 = 600; 3.000 + 600 = 3.600.",
+      "trapAnalysis": "Descontar 20% diretamente de R$ 3.600,00 leva ao distrator R$ 2.880,00 (erro clássico de inversão de base).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 3.000,00",
+          "distractorAnalysis": "Correta: 3.000 × 1,20 = R$ 3.600,00."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 2.880,00",
+          "distractorAnalysis": "Incorreta: calcula 80% de 3.600 (desconto de 20% sobre o montante) em vez de dividir por 1,20."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 2.950,00",
+          "distractorAnalysis": "Incorreta: geraria montante de 2.950 × 1,20 = R$ 3.540,00."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 3.200,00",
+          "distractorAnalysis": "Incorreta: geraria montante de 3.200 × 1,20 = R$ 3.840,00."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 3.400,00",
+          "distractorAnalysis": "Incorreta: subtrai R$ 200,00 (10 × 20) diretamente do montante, tratando taxa como valor absoluto."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "C = 3.600 ÷ (1 + 0,02 × 10) = 3.600 ÷ 1,2 = R$ 3.000,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-009",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 9,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um capital de R$ 5.000,00 foi aplicado em regime de juros compostos à taxa de 10% ao mês durante 2 meses. Ao final desse prazo, o valor exclusivamente dos juros obtidos foi de:",
+      "objectiveExplanation": "No 1º mês, rende 10% de 5.000 = 500 (saldo: 5.500). No 2º mês, rende 10% de 5.500 = 550 (saldo: 6.050). Os juros totais são 500 + 550 = R$ 1.050,00.",
+      "deepExplanation": "A fórmula de juros compostos dá M = 5.000 × (1,10)² = 5.000 × 1,21 = R$ 6.050,00. Como a questão pede exclusivamente os juros, subtrai-se o capital inicial: J = 6.050 − 5.000 = R$ 1.050,00.",
+      "conceptualFoundation": "Juros compostos: M = C·(1 + i)ᵗ e J = M − C.",
+      "resolutionStrategy": "1) Calcule (1,10)² = 1,21. 2) Multiplique por 5.000 para achar o montante: 6.050. 3) Subtraia o capital inicial (5.000) para obter os juros: R$ 1.050,00.",
+      "trapAnalysis": "A banca oferece R$ 1.000,00 (juros simples) e R$ 6.050,00 (montante em vez dos juros) para pegar quem lê rápido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 1.000,00",
+          "distractorAnalysis": "Incorreta: valor dos juros no regime simples (5.000 × 0,10 × 2), não no composto."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 1.025,00",
+          "distractorAnalysis": "Incorreta: erro ao calcular 5% em vez de 10% sobre os juros do primeiro mês."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 1.050,00",
+          "distractorAnalysis": "Correta: M = 5.000 × 1,21 = 6.050; J = 6.050 − 5.000 = R$ 1.050,00."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 5.500,00",
+          "distractorAnalysis": "Incorreta: representa o montante ao final do primeiro mês."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 6.050,00",
+          "distractorAnalysis": "Incorreta: é o montante final, mas o enunciado solicita apenas o valor dos juros."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "J = 5.000 × (1,1² − 1) = 5.000 × 0,21 = R$ 1.050,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-010",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 10,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O preço do litro de gasolina no posto credenciado para abastecimento das viaturas passou de R$ 5,60 para R$ 6,44. Esse reajuste corresponde a um aumento percentual de:",
+      "objectiveExplanation": "O aumento absoluto foi 6,44 − 5,60 = R$ 0,84. Dividindo pelo preço inicial (R$ 5,60): 0,84 ÷ 5,60 = 0,15, isto é, 15%.",
+      "deepExplanation": "Trabalhar com centavos elimina vírgulas: 84 ÷ 560. Simplificando por 28, temos 3/20 = 0,15 = 15%.",
+      "conceptualFoundation": "Aumento percentual = (Valor final − Valor inicial) / Valor inicial × 100%.",
+      "resolutionStrategy": "1) Subtraia: 6,44 − 5,60 = 0,84. 2) Note que 10% de 5,60 = 0,56 e 5% de 5,60 = 0,28. 3) Soma: 0,56 + 0,28 = 0,84, logo 15%.",
+      "trapAnalysis": "Dividir a diferença pelo valor final (0,84/6,44 ≈ 13%) ou confundir centavos com percentual são armadilhas típicas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "12%",
+          "distractorAnalysis": "Incorreta: um aumento de 12% sobre R$ 5,60 somaria R$ 0,672, levando a R$ 6,272."
+        },
+        {
+          "letter": "B",
+          "text": "13%",
+          "distractorAnalysis": "Incorreta: aproxima o erro de dividir o aumento pelo preço final (0,84/6,44 ≈ 13,04%)."
+        },
+        {
+          "letter": "C",
+          "text": "14%",
+          "distractorAnalysis": "Incorreta: um aumento de 14% somaria R$ 0,784, resultando em R$ 6,384."
+        },
+        {
+          "letter": "D",
+          "text": "14,5%",
+          "distractorAnalysis": "Incorreta: um aumento de 14,5% resultaria em R$ 6,412, abaixo de R$ 6,44."
+        },
+        {
+          "letter": "E",
+          "text": "15%",
+          "distractorAnalysis": "Correta: 0,84 ÷ 5,60 = 0,15 = 15%."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "(6,44 − 5,60) ÷ 5,60 = 0,15 = 15%."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-011",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 11,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma companhia da PMBA, 60% do efetivo trabalha na escala 24×72 e os 40% restantes cumprem expediente administrativo. Sabendo que 20% dos policiais da escala 24×72 e 25% dos policiais do expediente administrativo obtiveram dispensa programada para um curso, o percentual total do efetivo da companhia em dispensa é:",
+      "objectiveExplanation": "A média ponderada das taxas resulta em 0,60 × 0,20 + 0,40 × 0,25 = 0,12 + 0,10 = 0,22, ou seja, 22% do efetivo total.",
+      "deepExplanation": "Assumindo um efetivo hipotético de 100 policiais: 60 estão na escala 24×72 (20% de 60 = 12 dispensados) e 40 no administrativo (25% de 40 = 10 dispensados). Total dispensado = 12 + 10 = 22 policiais em 100, logo 22%.",
+      "conceptualFoundation": "Partição do espaço amostral e soma de porcentagens ponderadas pelo tamanho de cada grupo.",
+      "resolutionStrategy": "1) Atribua total = 100. 2) Grupo A: 60 × 20% = 12. 3) Grupo B: 40 × 25% = 10. 4) Some: 12 + 10 = 22%.",
+      "trapAnalysis": "Somar 20% + 25% = 45% ou tirar a média simples (22,5%) desconsidera o peso diferente de cada grupo (60% vs 40%).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "22%",
+          "distractorAnalysis": "Correta: (0,60 × 0,20) + (0,40 × 0,25) = 0,12 + 0,10 = 0,22 = 22%."
+        },
+        {
+          "letter": "B",
+          "text": "22,5%",
+          "distractorAnalysis": "Incorreta: calcula a média aritmética simples entre 20% e 25%, ignorando que os grupos têm pesos diferentes."
+        },
+        {
+          "letter": "C",
+          "text": "23%",
+          "distractorAnalysis": "Incorreta: inverte os pesos (0,40 × 0,20 + 0,60 × 0,25 = 0,08 + 0,15 = 23%)."
+        },
+        {
+          "letter": "D",
+          "text": "25%",
+          "distractorAnalysis": "Incorreta: considera apenas a taxa do setor administrativo."
+        },
+        {
+          "letter": "E",
+          "text": "45%",
+          "distractorAnalysis": "Incorreta: soma diretamente os percentuais de grupos disjuntos (20% + 25%)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "0,60×0,20 + 0,40×0,25 = 0,12 + 0,10 = 0,22 (22%)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-012",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 12,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No almoxarifado de munições para instrução de tiro, foram consumidos 20% do estoque no primeiro trimestre e 25% do restante no segundo trimestre. Se ao final do segundo trimestre ainda restavam 3.600 cartuchos, a quantidade inicial em estoque era de:",
+      "objectiveExplanation": "Após consumir 20%, restaram 80% (0,80). Consumindo 25% desse resto, sobraram 75% dele (0,75). Assim, 0,80 × 0,75 = 0,60 do inicial = 3.600, logo o inicial era 3.600 ÷ 0,60 = 6.000.",
+      "deepExplanation": "Em problemas de 'do restante', multiplicam-se os percentuais que sobram: 0,80 × 0,75 = 0,60 (60% do estoque original). Confira: 20% de 6.000 = 1.200 (sobram 4.800); 25% de 4.800 = 1.200 (sobram 3.600).",
+      "conceptualFoundation": "Fração complementar sucessiva sobre o saldo remanescente.",
+      "resolutionStrategy": "1) Primeiro resto: 80% = 0,80. 2) Segundo resto: 75% do primeiro = 0,80 × 0,75 = 0,60. 3) Iguale: 0,60·E = 3.600 ⇒ E = 6.000.",
+      "trapAnalysis": "Somar 20% + 25% = 45% como se ambos incidissem sobre o inicial leva ao distrator aproximado (6.545) ou a usar 0,55 como base.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "5.200 cartuchos",
+          "distractorAnalysis": "Incorreta: gera resto final de 5.200 × 0,60 = 3.120 cartuchos."
+        },
+        {
+          "letter": "B",
+          "text": "5.600 cartuchos",
+          "distractorAnalysis": "Incorreta: gera resto final de 5.600 × 0,60 = 3.360 cartuchos."
+        },
+        {
+          "letter": "C",
+          "text": "6.000 cartuchos",
+          "distractorAnalysis": "Correta: 0,80 × 0,75 = 0,60; 3.600 ÷ 0,60 = 6.000 cartuchos."
+        },
+        {
+          "letter": "D",
+          "text": "6.400 cartuchos",
+          "distractorAnalysis": "Incorreta: gera resto final de 6.400 × 0,60 = 3.840 cartuchos."
+        },
+        {
+          "letter": "E",
+          "text": "6.545 cartuchos",
+          "distractorAnalysis": "Incorreta: soma as perdas (20% + 25% = 45%) e divide 3.600 por 0,55, ignorando a expressão 'do restante'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "0,80 × 0,75 × E = 3.600 ⇒ E = 6.000 cartuchos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-013",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 13,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um policial militar aplicou R$ 2.000,00 em um investimento de juros compostos à taxa de 5% ao mês, durante exatamente 3 meses. O montante resgatado ao término dessa aplicação será igual a:",
+      "objectiveExplanation": "M = 2.000 × (1,05)³. Como (1,05)² = 1,1025 e 1,1025 × 1,05 = 1,157625, temos M = 2.000 × 1,157625 = R$ 2.315,25.",
+      "deepExplanation": "Mês a mês: 1º mês: 2.000 + 100 = 2.100,00. 2º mês: 2.100 + 105 = 2.205,00. 3º mês: 2.205 + 110,25 = R$ 2.315,25. Calcular passo a passo costuma ser mais rápido e seguro na prova do que elevar 1,05 ao cubo diretamente.",
+      "conceptualFoundation": "Evolução composta mês a mês: M = C·(1 + i)ⁿ.",
+      "resolutionStrategy": "1) Mês 1: 2.000 × 1,05 = 2.100. 2) Mês 2: 2.100 × 1,05 = 2.205. 3) Mês 3: 2.205 + 110,25 = R$ 2.315,25.",
+      "trapAnalysis": "A banca inclui R$ 2.300,00 (juros simples) e R$ 2.315,00 (desprezando os R$ 0,25 dos juros sobre os juros do 2º mês).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 2.205,00",
+          "distractorAnalysis": "Incorreta: corresponde ao montante ao final do 2º mês, esquecendo o 3º mês."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 2.300,00",
+          "distractorAnalysis": "Incorreta: é o montante em juros simples (2.000 × 1,15), ignorando a capitalização composta."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 2.310,00",
+          "distractorAnalysis": "Incorreta: soma apenas juros sobre juros parciais de R$ 10,00."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 2.315,00",
+          "distractorAnalysis": "Incorreta: arredonda incorretamente ao omitir 5% de R$ 5,00 (R$ 0,25) no terceiro mês."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 2.315,25",
+          "distractorAnalysis": "Correta: 2.000 → 2.100 → 2.205 → R$ 2.315,25."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "M = 2.000 × (1,05)³ = R$ 2.315,25."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-014",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 14,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma loja de fardamento vendeu um par de coturnos por R$ 460,00, obtendo lucro de 15% sobre o preço de custo. O preço de custo desse par de coturnos para a loja foi de:",
+      "objectiveExplanation": "Venda = Custo × 1,15. Assim, 1,15·C = 460 ⇒ C = 460 ÷ 1,15 = R$ 400,00.",
+      "deepExplanation": "A frase 'lucro de 15% sobre o preço de custo' determina que a base (100%) é o custo C. Logo, o preço de venda equivale a 115% do custo. Confira: 15% de R$ 400,00 é R$ 60,00; R$ 400,00 + R$ 60,00 = R$ 460,00.",
+      "conceptualFoundation": "Relação entre preço de venda, custo e lucro sobre o custo: V = C·(1 + l).",
+      "resolutionStrategy": "1) Reconheça a base: custo = 100%. 2) Venda = 115% = 1,15. 3) Calcule C = 460 ÷ 1,15 = 46.000 ÷ 115 = 400.",
+      "trapAnalysis": "Calcular 15% de R$ 460,00 (R$ 69,00) e subtrair leva a R$ 391,00 — clássico distrator que troca custo por venda como base.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 385,00",
+          "distractorAnalysis": "Incorreta: corresponde a erro aritmético grosseiro na divisão de 460 por 1,15."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 391,00",
+          "distractorAnalysis": "Incorreta: subtrai 15% do preço de venda (460 × 0,85 = 391), confundindo lucro sobre a venda com lucro sobre o custo."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 395,00",
+          "distractorAnalysis": "Incorreta: com 15% de lucro sobre 395, o preço de venda seria R$ 454,25."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 400,00",
+          "distractorAnalysis": "Correta: 400 × 1,15 = R$ 460,00."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 410,00",
+          "distractorAnalysis": "Incorreta: com 15% de lucro sobre 410, o preço de venda seria R$ 471,50."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "C = 460 ÷ 1,15 = R$ 400,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-015",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PORC-01"
+      ],
+      "questionNumber": 15,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma unidade policial possuía 320 militares, dos quais 75% eram do sexo masculino. Em uma nova movimentação, foram incorporados apenas 80 militares do sexo feminino, sem nenhuma saída. Após essa incorporação, o percentual de militares do sexo masculino na unidade passou a ser:",
+      "objectiveExplanation": "Inicialmente havia 75% de 320 = 240 homens. Com a entrada de 80 mulheres, o efetivo total sobe para 400, mantendo os 240 homens. A nova fração é 240/400 = 0,60 = 60%.",
+      "deepExplanation": "A quantidade absoluta do grupo masculino permanece inalterada (240), mas o denominador (efetivo total) aumenta de 320 para 400. A simplificação 240/400 = 24/40 = 6/10 = 60% é imediata.",
+      "conceptualFoundation": "Recálculo de participação percentual após alteração exclusiva do grupo complementar.",
+      "resolutionStrategy": "1) Calcule o número fixo de homens: 0,75 × 320 = 240. 2) Calcule o novo total: 320 + 80 = 400. 3) Divida: 240 ÷ 400 = 0,60 = 60%.",
+      "trapAnalysis": "Subtrair 20% (80/400) diretamente de 75% leva a 55%, enquanto dividir 80 por 320 (25%) e subtrair de 75% leva a 50%.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "50%",
+          "distractorAnalysis": "Incorreta: calcula 80/320 = 25% e subtrai de 75%, misturando bases diferentes."
+        },
+        {
+          "letter": "B",
+          "text": "60%",
+          "distractorAnalysis": "Correta: 240 homens em um total de 400 militares correspondem a 240/400 = 60%."
+        },
+        {
+          "letter": "C",
+          "text": "55%",
+          "distractorAnalysis": "Incorreta: subtrai 20% (80/400) de 75% sem notar que a entrada também altera a participação relativa inicial."
+        },
+        {
+          "letter": "D",
+          "text": "65%",
+          "distractorAnalysis": "Incorreta: 65% de 400 equivaleria a 260 homens, não 240."
+        },
+        {
+          "letter": "E",
+          "text": "75%",
+          "distractorAnalysis": "Incorreta: desconsidera que o aumento no efetivo total reduz a proporção masculina."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "240 / (320 + 80) = 240 / 400 = 60%."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-016",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 16,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma frota regional da PMBA, a razão entre o número de viaturas operacionais e o número de viaturas em manutenção é de 7 para 3. Se há 40 viaturas operacionais a mais do que viaturas em manutenção, o total de viaturas dessa frota é:",
+      "objectiveExplanation": "Representando as operacionais por 7k e as em manutenção por 3k, temos 7k − 3k = 40 ⇒ 4k = 40 ⇒ k = 10. O total é 7k + 3k = 10k = 100 viaturas.",
+      "deepExplanation": "O método da constante de proporcionalidade (k) resolve problemas de razão rapidamente: cada parte vale 10 viaturas, logo 7 partes (70 operacionais) e 3 partes (30 em manutenção), somando 100.",
+      "conceptualFoundation": "Propriedade das proporções e constante de proporcionalidade (k).",
+      "resolutionStrategy": "1) Escreva operacionais = 7k e manutenção = 3k. 2) Use a diferença: 7k − 3k = 40 ⇒ k = 10. 3) Calcule o total: 10k = 100.",
+      "trapAnalysis": "Confundir o total (100) com apenas o número de viaturas operacionais (70) ou dividir 40 pela soma 10 (4) são erros recorrentes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "30",
+          "distractorAnalysis": "Incorreta: corresponde apenas às viaturas em manutenção (3k = 30)."
+        },
+        {
+          "letter": "B",
+          "text": "40",
+          "distractorAnalysis": "Incorreta: repete o valor da diferença entre os grupos."
+        },
+        {
+          "letter": "C",
+          "text": "70",
+          "distractorAnalysis": "Incorreta: corresponde apenas às viaturas operacionais (7k = 70), não ao total da frota."
+        },
+        {
+          "letter": "D",
+          "text": "100",
+          "distractorAnalysis": "Correta: 70 operacionais + 30 em manutenção = 100 viaturas."
+        },
+        {
+          "letter": "E",
+          "text": "120",
+          "distractorAnalysis": "Incorreta: resultaria em k = 12, gerando diferença de 48 viaturas e não 40."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "7k − 3k = 40 ⇒ k = 10 ⇒ total = 10k = 100."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-017",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 17,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma verba de R$ 18.000,00 será dividida entre três pelotões de forma diretamente proporcional ao número de equipes de cada um, que correspondem aos índices 2, 3 e 4. O pelotão com índice 4 receberá:",
+      "objectiveExplanation": "A soma dos índices é 2 + 3 + 4 = 9 partes. Cada parte vale 18.000 ÷ 9 = R$ 2.000,00. Assim, o pelotão de índice 4 recebe 4 × 2.000 = R$ 8.000,00.",
+      "deepExplanation": "Na divisão diretamente proporcional, quanto maior o índice, maior a quota: o 1º recebe R$ 4.000,00, o 2º recebe R$ 6.000,00 e o 3º recebe R$ 8.000,00 (soma = R$ 18.000,00).",
+      "conceptualFoundation": "Divisão em partes diretamente proporcionais: xᵢ = [V / Σp]·pᵢ.",
+      "resolutionStrategy": "1) Some os pesos: 2 + 3 + 4 = 9. 2) Encontre o valor unitário: 18.000 ÷ 9 = 2.000. 3) Multiplique pelo maior peso: 4 × 2.000 = R$ 8.000,00.",
+      "trapAnalysis": "Dividir igualmente (R$ 6.000,00) ou calcular o quinhão de outro pelotão são distratores clássicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 4.000,00",
+          "distractorAnalysis": "Incorreta: corresponde ao pelotão de índice 2 (2 × 2.000)."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 8.000,00",
+          "distractorAnalysis": "Correta: 18.000 ÷ 9 = 2.000; 4 × 2.000 = R$ 8.000,00."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 6.000,00",
+          "distractorAnalysis": "Incorreta: corresponde ao pelotão de índice 3 ou a uma divisão igualitária."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 4.500,00",
+          "distractorAnalysis": "Incorreta: divide R$ 18.000,00 por 4 diretamente, ignorando os demais índices."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 9.000,00",
+          "distractorAnalysis": "Incorreta: atribui metade da verba ao maior pelotão (4/8 em vez de 4/9)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "4/9 × R$ 18.000,00 = R$ 8.000,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-018",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 18,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Foram distribuídos 260 kits de primeiros socorros entre três bases em partes inversamente proporcionais aos tempos médios de resposta registrados por cada uma: 2, 3 e 4 minutos. A base que recebeu a menor quantidade de kits obteve:",
+      "objectiveExplanation": "Na divisão inversamente proporcional a 2, 3 e 4, os pesos são 1/2, 1/3 e 1/4, cuja soma é 13/12. Logo k = 260 ÷ (13/12) = 240. A menor parte corresponde ao maior divisor (4): 240/4 = 60 kits.",
+      "deepExplanation": "Reduzindo ao MMC(2, 3, 4) = 12, os pesos tornam-se proporcionais a 6, 4 e 3 (soma = 13). Cada parte vale 260 ÷ 13 = 20 kits. As bases recebem 120, 80 e 60 kits, respectivamente (soma = 260).",
+      "conceptualFoundation": "Divisão em partes inversamente proporcionais: xᵢ = k / aᵢ, com Σ(k/aᵢ) = Total.",
+      "resolutionStrategy": "1) Converta para inversos: 1/2, 1/3, 1/4. 2) Use MMC = 12 para obter pesos 6, 4 e 3. 3) Soma = 13; 260 ÷ 13 = 20. 4) Menor parte: 3 × 20 = 60 kits.",
+      "trapAnalysis": "Fazer divisão diretamente proporcional (2, 3 e 4) leva à resposta errada e quebra a coerência de premiar quem tem menor tempo de resposta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "60 kits",
+          "distractorAnalysis": "Correta: 240/4 = 60 kits (ou 3 partes × 20 = 60 kits)."
+        },
+        {
+          "letter": "B",
+          "text": "65 kits",
+          "distractorAnalysis": "Incorreta: resulta de dividir 260 por 4 diretamente."
+        },
+        {
+          "letter": "C",
+          "text": "80 kits",
+          "distractorAnalysis": "Incorreta: corresponde à base intermediária (240/3 = 80 kits)."
+        },
+        {
+          "letter": "D",
+          "text": "120 kits",
+          "distractorAnalysis": "Incorreta: corresponde à maior quantidade recebida (240/2 = 120 kits)."
+        },
+        {
+          "letter": "E",
+          "text": "58 kits",
+          "distractorAnalysis": "Incorreta: arredonda erroneamente a divisão diretamente proporcional (2/9 de 260 ≈ 57,78)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "k/2 + k/3 + k/4 = 260 ⇒ (13/12)k = 260 ⇒ k = 240; menor parte = 240/4 = 60."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-019",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 19,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma carta topográfica elaborada na escala 1 : 250.000, a distância em linha reta entre dois batalhões mede 6,4 cm. A distância real correspondente entre esses dois batalhões, em quilômetros, é:",
+      "objectiveExplanation": "1 cm no mapa equivale a 250.000 cm reais = 2,5 km. Multiplicando 6,4 × 2,5 km, obtém-se exatamente 16 km.",
+      "deepExplanation": "Para converter centímetros em quilômetros, divide-se por 100.000 (pois 1 km = 1.000 m = 100.000 cm). Assim, 250.000 cm = 2,5 km. Portanto, D = 6,4 × 2,5 = 16 km.",
+      "conceptualFoundation": "Escala cartográfica: E = d / D (com unidades equivalentes); 1 km = 10⁵ cm.",
+      "resolutionStrategy": "1) Converta a escala: 250.000 cm ÷ 100.000 = 2,5 km por cm. 2) Multiplique pela medida no mapa: 6,4 × 2,5 = 16 km.",
+      "trapAnalysis": "Errar uma potência de dez na conversão cm → km produz os distratores clássicos 1,6 km e 160 km.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1,6 km",
+          "distractorAnalysis": "Incorreta: erro de casa decimal (divide por 1.000.000 em vez de 100.000)."
+        },
+        {
+          "letter": "B",
+          "text": "12,8 km",
+          "distractorAnalysis": "Incorreta: multiplica 6,4 por 2,0 km/cm em vez de 2,5 km/cm."
+        },
+        {
+          "letter": "C",
+          "text": "15 km",
+          "distractorAnalysis": "Incorreta: arredonda 6,4 para 6,0 (6 × 2,5 = 15 km)."
+        },
+        {
+          "letter": "D",
+          "text": "160 km",
+          "distractorAnalysis": "Incorreta: converte cm para km dividindo por 10.000 em vez de 100.000."
+        },
+        {
+          "letter": "E",
+          "text": "16 km",
+          "distractorAnalysis": "Correta: 6,4 × 250.000 cm = 1.600.000 cm = 16 km."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "6,4 × 2,5 km = 16 km."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-020",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 20,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em patrulhamento regular, 6 viaturas idênticas consomem juntas 180 litros de combustível em 5 dias. Mantendo exatamente o mesmo ritmo diário de rodagem por viatura, 8 dessas viaturas consumirão em 7 dias:",
+      "objectiveExplanation": "O consumo por viatura-dia é 180 ÷ (6 × 5) = 6 litros/viatura/dia. Para 8 viaturas durante 7 dias: 6 × 8 × 7 = 336 litros.",
+      "deepExplanation": "Trata-se de regra de três composta com duas grandezas diretamente proporcionais ao consumo (número de viaturas e número de dias). Pela proporção: C = 180 × (8/6) × (7/5) = 180 × 56/30 = 6 × 56 = 336 litros.",
+      "conceptualFoundation": "Regra de três composta com grandezas diretamente proporcionais.",
+      "resolutionStrategy": "1) Ache o consumo unitário: 180 ÷ 6 = 30 L/viatura em 5 dias ⇒ 6 L/viatura/dia. 2) Multiplique: 8 × 7 × 6 = 336 L.",
+      "trapAnalysis": "Somar +2 viaturas e +2 dias ou aplicar apenas uma das proporções gera distratores como 240 L e 252 L.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "240 litros",
+          "distractorAnalysis": "Incorreta: ajusta apenas o número de viaturas (180 × 8/6 = 240), mantendo 5 dias."
+        },
+        {
+          "letter": "B",
+          "text": "252 litros",
+          "distractorAnalysis": "Incorreta: ajusta apenas o número de dias (180 × 7/5 = 252), mantendo 6 viaturas."
+        },
+        {
+          "letter": "C",
+          "text": "336 litros",
+          "distractorAnalysis": "Correta: 180 × (8/6) × (7/5) = 336 litros."
+        },
+        {
+          "letter": "D",
+          "text": "360 litros",
+          "distractorAnalysis": "Incorreta: dobra o consumo de 180 L sem calcular a proporção exata."
+        },
+        {
+          "letter": "E",
+          "text": "320 litros",
+          "distractorAnalysis": "Incorreta: usa consumo aproximado de 5,7 L/dia em vez do valor exato de 6 L/viatura/dia."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "6 L/viatura/dia × 8 viaturas × 7 dias = 336 litros."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-021",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 21,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma equipe de 12 policiais administrativos digitaliza todo o arquivo de um batalhão em 15 dias, trabalhando 6 horas por dia. Mantendo a mesma produtividade individual, em quantos dias 9 policiais executariam o mesmo serviço trabalhando 8 horas por dia?",
+      "objectiveExplanation": "O trabalho total corresponde a 12 × 15 × 6 = 1.080 horas-homem. Com 9 policiais trabalhando 8 h/dia (72 horas-homem por dia), o prazo será 1.080 ÷ 72 = 15 dias.",
+      "deepExplanation": "Ambas as grandezas (policiais e horas/dia) são inversamente proporcionais ao número de dias: D = 15 × (12/9) × (6/8) = 15 × (72/72) = 15 dias. A redução do efetivo em 25% foi exatamente compensada pelo aumento da jornada em 33,3%.",
+      "conceptualFoundation": "Regra de três composta com grandezas inversamente proporcionais (invariante homens × dias × horas/dia).",
+      "resolutionStrategy": "1) Calcule o esforço total: 12 × 15 × 6 = 1.080 h-homem. 2) Calcule a capacidade diária nova: 9 × 8 = 72 h-homem/dia. 3) Divida: 1.080 ÷ 72 = 15 dias.",
+      "trapAnalysis": "A resposta coincidir com o número original (15 dias) surpreende candidatos inseguros, levando-os a inverter uma das frações (obtendo 20 ou 10 dias).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10 dias",
+          "distractorAnalysis": "Incorreta: trata o número de policiais como grandeza diretamente proporcional."
+        },
+        {
+          "letter": "B",
+          "text": "12 dias",
+          "distractorAnalysis": "Incorreta: erro ao simplificar (12/9) × (6/8)."
+        },
+        {
+          "letter": "C",
+          "text": "16 dias",
+          "distractorAnalysis": "Incorreta: compensação incorreta entre redução de efetivo e aumento de jornada."
+        },
+        {
+          "letter": "D",
+          "text": "20 dias",
+          "distractorAnalysis": "Incorreta: ajusta apenas o efetivo (15 × 12/9 = 20), esquecendo o aumento da jornada para 8 h/dia."
+        },
+        {
+          "letter": "E",
+          "text": "15 dias",
+          "distractorAnalysis": "Correta: 12 × 15 × 6 = 1.080 = 9 × D × 8 ⇒ D = 15 dias."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "D = (12 × 15 × 6) ÷ (9 × 8) = 1.080 ÷ 72 = 15 dias."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-022",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 22,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma viatura deslocou-se entre duas cidades distantes 240 km entre si, gastando 3 horas no trajeto de ida. No retorno, pelo mesmo percurso, manteve velocidade média constante de 120 km/h. A velocidade média da viatura considerando todo o percurso de ida e volta foi de:",
+      "objectiveExplanation": "Na ida foram 240 km em 3 h (80 km/h). Na volta foram 240 km a 120 km/h, gastando 2 h. Totalizando 480 km em 5 h, a velocidade média é 480 ÷ 5 = 96 km/h.",
+      "deepExplanation": "A velocidade média nunca é a média aritmética simples das velocidades quando os tempos são diferentes; é sempre a distância total dividida pelo tempo total (média harmônica para distâncias iguais): Vm = (2·v₁·v₂)/(v₁ + v₂) = (2 × 80 × 120)/(80 + 120) = 19.200/200 = 96 km/h.",
+      "conceptualFoundation": "Velocidade média = distância total / tempo total; média harmônica para trechos de igual comprimento.",
+      "resolutionStrategy": "1) Distância total = 240 + 240 = 480 km. 2) Tempo da ida = 3 h; tempo da volta = 240 ÷ 120 = 2 h; tempo total = 5 h. 3) Vm = 480 ÷ 5 = 96 km/h.",
+      "trapAnalysis": "Fazer a média simples (80 + 120)/2 = 100 km/h é o distrator clássico preferido de FCC e IBFC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "80 km/h",
+          "distractorAnalysis": "Incorreta: corresponde apenas à velocidade média da ida (240/3)."
+        },
+        {
+          "letter": "B",
+          "text": "90 km/h",
+          "distractorAnalysis": "Incorreta: erro de cálculo na divisão da distância total pelo tempo total."
+        },
+        {
+          "letter": "C",
+          "text": "96 km/h",
+          "distractorAnalysis": "Correta: 480 km ÷ (3 h + 2 h) = 96 km/h."
+        },
+        {
+          "letter": "D",
+          "text": "100 km/h",
+          "distractorAnalysis": "Incorreta: média aritmética simples entre 80 e 120 km/h, válida apenas se os tempos fossem iguais."
+        },
+        {
+          "letter": "E",
+          "text": "104 km/h",
+          "distractorAnalysis": "Incorreta: pondera inversamente os tempos de viagem (dando maior peso à velocidade de 120 km/h)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Vm = 480 km ÷ 5 h = 96 km/h."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-023",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 23,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma central de atendimento, 5 atendentes registram 150 ocorrências em 6 dias, trabalhando 4 horas por dia. Mantida a mesma eficiência, quantas ocorrências serão registradas por 8 atendentes em 9 dias, trabalhando 5 horas por dia?",
+      "objectiveExplanation": "A produtividade unitária é 150 ÷ (5 × 6 × 4) = 150 ÷ 120 = 1,25 ocorrência por hora-atendente. Na nova situação há 8 × 9 × 5 = 360 horas-atendente, totalizando 360 × 1,25 = 450 ocorrências.",
+      "deepExplanation": "Observe que o total de horas trabalhadas triplicou: passou de 120 horas-atendente (5×6×4) para 360 horas-atendente (8×9×5). Logo, a produção também triplica: 150 × 3 = 450 ocorrências.",
+      "conceptualFoundation": "Regra de três composta diretamente proporcional ao volume de trabalho produzido.",
+      "resolutionStrategy": "1) Horas iniciais: 5 × 6 × 4 = 120 h. 2) Horas finais: 8 × 9 × 5 = 360 h. 3) Razão: 360/120 = 3. 4) Produção: 150 × 3 = 450.",
+      "trapAnalysis": "Errar a simplificação de uma das frações ou tratar uma das grandezas como inversamente proporcional conduz aos demais distratores.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "360",
+          "distractorAnalysis": "Incorreta: confunde o total de horas-atendente (360) com o número de ocorrências registradas."
+        },
+        {
+          "letter": "B",
+          "text": "450",
+          "distractorAnalysis": "Correta: 150 × (360/120) = 150 × 3 = 450 ocorrências."
+        },
+        {
+          "letter": "C",
+          "text": "400",
+          "distractorAnalysis": "Incorreta: erro ao aplicar as três proporções simultaneamente."
+        },
+        {
+          "letter": "D",
+          "text": "300",
+          "distractorAnalysis": "Incorreta: considera que a capacidade apenas dobrou em vez de triplicar."
+        },
+        {
+          "letter": "E",
+          "text": "540",
+          "distractorAnalysis": "Incorreta: utiliza taxa de 1,5 ocorrência por hora em vez de 1,25."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "150 × (8/5) × (9/6) × (5/4) = 450 ocorrências."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-024",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 24,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O reservatório de água de um quartel é enchido completamente em 6 horas se apenas a bomba A estiver ligada, e em 12 horas se apenas a bomba B estiver ligada. Se ambas as bombas forem ligadas simultaneamente, com o reservatório inicialmente vazio, ele ficará cheio em:",
+      "objectiveExplanation": "A bomba A enche 1/6 do reservatório por hora e a bomba B enche 1/12 por hora. Juntas, enchem 1/6 + 1/12 = 3/12 = 1/4 por hora, levando exatamente 4 horas para encher o reservatório.",
+      "deepExplanation": "Um atalho excelente é atribuir capacidade múltipla dos tempos (12.000 L). A bomba A tem vazão de 2.000 L/h; a B, de 1.000 L/h. Juntas, 3.000 L/h enchem 12.000 L em 4 horas.",
+      "conceptualFoundation": "Soma de taxas de trabalho (vazões): 1/T = 1/t₁ + 1/t₂.",
+      "resolutionStrategy": "1) Some as frações horárias: 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4. 2) Inverta para achar o tempo: T = 4 horas.",
+      "trapAnalysis": "Somar os tempos (18 h) ou tirar a média aritmética (9 h) são erros clássicos em problemas de torneiras/bombas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4 horas",
+          "distractorAnalysis": "Correta: (1/6 + 1/12)⁻¹ = (1/4)⁻¹ = 4 horas."
+        },
+        {
+          "letter": "B",
+          "text": "3 horas",
+          "distractorAnalysis": "Incorreta: corresponde à metade do menor tempo (6/2), o que ocorreria se ambas tivessem vazão igual à da bomba A."
+        },
+        {
+          "letter": "C",
+          "text": "5 horas",
+          "distractorAnalysis": "Incorreta: subestima a vazão somada das duas bombas."
+        },
+        {
+          "letter": "D",
+          "text": "8 horas",
+          "distractorAnalysis": "Incorreta: maior que o tempo da bomba A sozinha (6 h), o que é fisicamente impossível."
+        },
+        {
+          "letter": "E",
+          "text": "9 horas",
+          "distractorAnalysis": "Incorreta: calcula a média aritmética (6 + 12)/2 = 9 h, sem sentido físico para vazões em paralelo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "1/T = 1/6 + 1/12 = 1/4 ⇒ T = 4 horas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-025",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 25,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A razão entre os efetivos das companhias Alfa e Beta era de 5 para 4, nessa ordem. Após a transferência de 12 policiais de Alfa para Beta, as duas companhias passaram a ter exatamente o mesmo número de policiais. O efetivo total das duas companhias juntas é:",
+      "objectiveExplanation": "Seja Alfa = 5k e Beta = 4k. Após a transferência: 5k − 12 = 4k + 12 ⇒ k = 24. O total permanece invariante e vale 5k + 4k = 9k = 9 × 24 = 216 policiais.",
+      "deepExplanation": "Quando 12 policiais passam de Alfa para Beta, a diferença entre elas diminui em 24 unidades (12 saem de um lado e 12 entram no outro). Como a diferença inicial era 1k (5k − 4k), conclui-se imediatamente que k = 24. Assim, Alfa tinha 120 e Beta 96 (ambas ficam com 108).",
+      "conceptualFoundation": "Razão e invariância da soma em transferências internas.",
+      "resolutionStrategy": "1) Represente os efetivos por 5k e 4k. 2) Monte a igualdade: 5k − 12 = 4k + 12 ⇒ k = 24. 3) Calcule o total: 9k = 216.",
+      "trapAnalysis": "Esquecer que a transferência altera ambos os lados (fazendo 5k − 12 = 4k ⇒ k = 12 ⇒ total 108) é a armadilha número um.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "96",
+          "distractorAnalysis": "Incorreta: corresponde ao efetivo inicial apenas da companhia Beta (4 × 24)."
+        },
+        {
+          "letter": "B",
+          "text": "108",
+          "distractorAnalysis": "Incorreta: é o efetivo de cada companhia após a igualdade (ou resultado do erro k = 12)."
+        },
+        {
+          "letter": "C",
+          "text": "120",
+          "distractorAnalysis": "Incorreta: corresponde ao efetivo inicial apenas da companhia Alfa (5 × 24)."
+        },
+        {
+          "letter": "D",
+          "text": "216",
+          "distractorAnalysis": "Correta: 120 + 96 = 216 policiais no total."
+        },
+        {
+          "letter": "E",
+          "text": "240",
+          "distractorAnalysis": "Incorreta: soma o dobro do maior efetivo inicial (2 × 120)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "5k − 12 = 4k + 12 ⇒ k = 24 ⇒ 9k = 216."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-026",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 26,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um reservatório auxiliar de combustível contém 60 litros de uma mistura na qual a razão entre os volumes de gasolina e etanol é de 7 para 3. Quantos litros de gasolina pura devem ser adicionados a essa mistura para que a razão entre gasolina e etanol passe a ser de 3 para 1?",
+      "objectiveExplanation": "Na mistura inicial (10 partes = 60 L), há 42 L de gasolina e 18 L de etanol. Como o etanol não muda, para que a razão seja 3:1 a gasolina precisa totalizar 3 × 18 = 54 L. Assim, deve-se adicionar 54 − 42 = 12 litros.",
+      "deepExplanation": "Montando a equação: (42 + x)/18 = 3/1 ⇒ 42 + x = 54 ⇒ x = 12 L. O volume final da mistura sobe para 72 L (54 L de gasolina e 18 L de etanol).",
+      "conceptualFoundation": "Razão e proporção em misturas com alteração exclusiva de um dos componentes.",
+      "resolutionStrategy": "1) Separe os volumes iniciais: 60 ÷ 10 = 6 L/parte ⇒ gasolina = 42 L, etanol = 18 L. 2) Fixe o etanol (18 L). 3) Nova gasolina = 3 × 18 = 54 L. 4) Adicione: 54 − 42 = 12 L.",
+      "trapAnalysis": "Somar x no denominador ou alterar o volume de etanol conduz a valores errados como 18 L ou 20 L.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "12 litros",
+          "distractorAnalysis": "Correta: (42 + 12)/18 = 54/18 = 3/1."
+        },
+        {
+          "letter": "B",
+          "text": "10 litros",
+          "distractorAnalysis": "Incorreta: resultaria em 52 L de gasolina e razão 52:18 (aprox. 2,89:1)."
+        },
+        {
+          "letter": "C",
+          "text": "15 litros",
+          "distractorAnalysis": "Incorreta: resultaria em 57 L de gasolina e razão 57:18 (aprox. 3,17:1)."
+        },
+        {
+          "letter": "D",
+          "text": "18 litros",
+          "distractorAnalysis": "Incorreta: iguala o acréscimo ao volume de etanol, resultando em 60:18 = 10:3."
+        },
+        {
+          "letter": "E",
+          "text": "6 litros",
+          "distractorAnalysis": "Incorreta: corresponde apenas a uma parte inicial (60 ÷ 10), gerando razão 48:18 = 8:3."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "(42 + x)/18 = 3 ⇒ x = 12 litros."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-027",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 27,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma viatura bicombustível percorre 12 km por litro quando abastecida com gasolina (R$ 6,00/L) e 8 km por litro quando abastecida com etanol (R$ 4,40/L). Para realizar uma ronda de 240 km, a economia financeira obtida ao optar pelo combustível mais vantajoso em relação ao outro será de:",
+      "objectiveExplanation": "Com gasolina: 240 ÷ 12 = 20 L × R$ 6,00 = R$ 120,00. Com etanol: 240 ÷ 8 = 30 L × R$ 4,40 = R$ 132,00. A economia ao escolher a gasolina é 132 − 120 = R$ 12,00.",
+      "deepExplanation": "O custo por quilômetro rodado é R$ 0,50/km com gasolina (6,00 ÷ 12) e R$ 0,55/km com etanol (4,40 ÷ 8). A diferença de R$ 0,05/km multiplicada por 240 km confirma R$ 12,00 de economia.",
+      "conceptualFoundation": "Razão entre grandezas (consumo km/L e custo unitário R$/km).",
+      "resolutionStrategy": "1) Custo com gasolina: (240/12) × 6,00 = 20 × 6 = R$ 120,00. 2) Custo com etanol: (240/8) × 4,40 = 30 × 4,40 = R$ 132,00. 3) Diferença: 132 − 120 = R$ 12,00.",
+      "trapAnalysis": "Comparar apenas o preço por litro (R$ 6,00 vs R$ 4,40) sem ponderar o rendimento km/L leva o candidato a achar que o etanol é mais barato.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 10,00",
+          "distractorAnalysis": "Incorreta: erro aritmético ao calcular 30 × R$ 4,40 ou a diferença de custo por km."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 16,00",
+          "distractorAnalysis": "Incorreta: resulta de multiplicar a diferença de R$ 1,60/L por 10 L (diferença de volume consumido)."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 24,00",
+          "distractorAnalysis": "Incorreta: dobra a economia real ao aplicar R$ 0,10/km em vez de R$ 0,05/km."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 32,00",
+          "distractorAnalysis": "Incorreta: multiplica R$ 1,60 (diferença de preço por litro) pelos 20 L de gasolina."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 12,00",
+          "distractorAnalysis": "Correta: etanol custa R$ 132,00 e gasolina custa R$ 120,00; economia de R$ 12,00."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "30 × 4,40 − 20 × 6,00 = 132 − 120 = R$ 12,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-028",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 28,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A reforma do estande de tiro de um batalhão seria concluída por 10 operários em 18 dias de trabalho contínuo. Após 6 dias trabalhados normalmente pelos 10 operários, 4 deles foram deslocados para outra frente emergencial. Mantida a mesma produtividade individual dos que permaneceram, o atraso total na entrega da obra (dias além do previsto inicialmente) será de:",
+      "objectiveExplanation": "Após 6 dias, restam 12 dias de trabalho para 10 operários (120 operários-dia). Com apenas 6 operários remanescentes, o trecho final levará 120 ÷ 6 = 20 dias. Como faltavam apenas 12 dias, o atraso será de 20 − 12 = 8 dias.",
+      "deepExplanation": "A obra inteira soma 10 × 18 = 180 operários-dia. Em 6 dias, foram feitos 60 operários-dia, restando 120. Dividindo 120 pelos 6 operários que ficaram, têm-se 20 dias adicionais. Prazo total = 6 + 20 = 26 dias; atraso = 26 − 18 = 8 dias.",
+      "conceptualFoundation": "Conservação do esforço total (operários-dia) em regra de três inversa com interrupção parcial.",
+      "resolutionStrategy": "1) Obra restante: 10 × (18 − 6) = 120 op-dia. 2) Operários restantes: 10 − 4 = 6. 3) Tempo restante: 120 ÷ 6 = 20 dias. 4) Atraso: 20 − 12 = 8 dias.",
+      "trapAnalysis": "A banca oferece 20 dias (tempo restante) e 26 dias (tempo total), pegando quem esquece de calcular o atraso em relação aos 18 dias originais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4 dias",
+          "distractorAnalysis": "Incorreta: confunde o número de operários retirados (4) com os dias de atraso."
+        },
+        {
+          "letter": "B",
+          "text": "6 dias",
+          "distractorAnalysis": "Incorreta: confunde o tempo já decorrido (6 dias) com o atraso."
+        },
+        {
+          "letter": "C",
+          "text": "12 dias",
+          "distractorAnalysis": "Incorreta: equivale ao prazo restante originalmente previsto com todos os 10 operários."
+        },
+        {
+          "letter": "D",
+          "text": "8 dias",
+          "distractorAnalysis": "Correta: prazo total passa para 6 + 20 = 26 dias; atraso de 26 − 18 = 8 dias."
+        },
+        {
+          "letter": "E",
+          "text": "20 dias",
+          "distractorAnalysis": "Incorreta: representa o tempo necessário para concluir a parte restante, não o atraso."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "120 ÷ 6 = 20 dias restantes; 20 − 12 = 8 dias de atraso."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-029",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 29,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma planta cartográfica na escala 1 : 50.000, uma área retangular reservada para operação policial mede 4 cm de largura por 6 cm de comprimento. A área real dessa região, em quilômetros quadrados (km²), é igual a:",
+      "objectiveExplanation": "Cada 1 cm representa 50.000 cm = 0,5 km. Logo, 4 cm = 2 km e 6 cm = 3 km. A área real é 2 km × 3 km = 6 km².",
+      "deepExplanation": "Atenção à escala de área: quando a razão linear é k (1 : 50.000), a razão de área é k². Converter cada lado primeiro para quilômetros evita erros de potência de dez: 4 × 0,5 = 2 km; 6 × 0,5 = 3 km; área = 6 km².",
+      "conceptualFoundation": "Conversão de dimensões lineares por escala cartográfica e cálculo de área retangular.",
+      "resolutionStrategy": "1) Converta a escala: 50.000 cm = 500 m = 0,5 km. 2) Calcule lados reais: 4 × 0,5 = 2 km e 6 × 0,5 = 3 km. 3) Multiplique: 2 × 3 = 6 km².",
+      "trapAnalysis": "Multiplicar a área no mapa (24 cm²) diretamente pelo fator linear (0,5) leva ao distrator 12 km².",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1,2 km²",
+          "distractorAnalysis": "Incorreta: erro de casa decimal na conversão de unidades."
+        },
+        {
+          "letter": "B",
+          "text": "3 km²",
+          "distractorAnalysis": "Incorreta: divide a área correta por 2 ou considera apenas uma das dimensões."
+        },
+        {
+          "letter": "C",
+          "text": "6 km²",
+          "distractorAnalysis": "Correta: lados reais de 2 km e 3 km geram área de 2 × 3 = 6 km²."
+        },
+        {
+          "letter": "D",
+          "text": "12 km²",
+          "distractorAnalysis": "Incorreta: aplica o fator linear 0,5 uma única vez sobre 24 cm² (24 × 0,5 = 12), esquecendo que área escala ao quadrado."
+        },
+        {
+          "letter": "E",
+          "text": "24 km²",
+          "distractorAnalysis": "Incorreta: confunde diretamente a área em cm² no mapa com km² reais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "(4×0,5 km) × (6×0,5 km) = 2 × 3 = 6 km²."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-030",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROP-01"
+      ],
+      "questionNumber": 30,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Três viaturas realizam patrulhamento circular passando por um mesmo ponto-base em intervalos regulares: a viatura A a cada 18 minutos, a viatura B a cada 24 minutos e a viatura C a cada 30 minutos. Se todas passaram juntas pelo ponto-base às 8h00min, a próxima vez em que as três voltarão a passar simultaneamente por esse ponto será às:",
+      "objectiveExplanation": "O próximo encontro simultâneo ocorre após MMC(18, 24, 30) minutos. Fatorando: 18 = 2·3², 24 = 2³·3 e 30 = 2·3·5. Logo, MMC = 2³·3²·5 = 360 minutos = 6 horas. Somando a 8h00min, obtém-se 14h00min.",
+      "deepExplanation": "Problemas de ciclos periódicos simultâneos são clássicos de MMC. Como 360 minutos ÷ 60 = 6 horas exatas, a viatura A terá completado 20 voltas, a B 15 voltas e a C 12 voltas.",
+      "conceptualFoundation": "Mínimo Múltiplo Comum (MMC) aplicado a eventos periódicos simultâneos.",
+      "resolutionStrategy": "1) Fatore 18 = 2·3², 24 = 2³·3, 30 = 2·3·5. 2) Tome os maiores expoentes: 2³ × 3² × 5 = 360 min. 3) Converta: 360 ÷ 60 = 6 h. 4) 08h00 + 6 h = 14h00.",
+      "trapAnalysis": "Calcular apenas MMC(18, 24) = 72 min ou errar a fatoração de 30 produz horários incorretos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "11h00min",
+          "distractorAnalysis": "Incorreta: 180 minutos (3 h) não é múltiplo de 24 minutos."
+        },
+        {
+          "letter": "B",
+          "text": "14h00min",
+          "distractorAnalysis": "Correta: MMC(18, 24, 30) = 360 min = 6 h; 08h00 + 6 h = 14h00."
+        },
+        {
+          "letter": "C",
+          "text": "12h00min",
+          "distractorAnalysis": "Incorreta: 240 minutos (4 h) não é múltiplo de 18 minutos."
+        },
+        {
+          "letter": "D",
+          "text": "13h00min",
+          "distractorAnalysis": "Incorreta: 300 minutos (5 h) não é múltiplo de 18 nem de 24 minutos."
+        },
+        {
+          "letter": "E",
+          "text": "16h00min",
+          "distractorAnalysis": "Incorreta: 480 minutos (8 h) não é múltiplo de 18 minutos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "MMC(18, 24, 30) = 360 min = 6 h ⇒ 8h + 6h = 14h00min."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-031",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 31,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No pátio de um batalhão há apenas carros (4 rodas cada) e motocicletas (2 rodas cada), totalizando 38 veículos e 116 rodas. Desconsiderando estepes, a quantidade de motocicletas estacionadas nesse pátio é:",
+      "objectiveExplanation": "Montando o sistema c + m = 38 e 4c + 2m = 116, simplificamos a segunda para 2c + m = 58. Subtraindo a primeira da segunda: c = 20 carros. Logo, m = 38 − 20 = 18 motocicletas.",
+      "deepExplanation": "Método da falsa suposição: se todos os 38 veículos fossem carros, haveria 38 × 4 = 152 rodas. O excesso é 152 − 116 = 36 rodas. Como cada moto substitui um carro tirando 2 rodas, há 36 ÷ 2 = 18 motos.",
+      "conceptualFoundation": "Sistema linear 2×2 resolvido por eliminação ou substituição.",
+      "resolutionStrategy": "1) Escreva c + m = 38 e 4c + 2m = 116. 2) Divida a 2ª por 2: 2c + m = 58. 3) Subtraia a 1ª: c = 20. 4) Encontre m = 38 − 20 = 18.",
+      "trapAnalysis": "Marcar o valor de carros (20) em vez de motocicletas (18) é o erro clássico de falta de atenção ao comando.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "16",
+          "distractorAnalysis": "Incorreta: com 16 motos e 22 carros, haveria 32 + 88 = 120 rodas."
+        },
+        {
+          "letter": "B",
+          "text": "18",
+          "distractorAnalysis": "Correta: 18 motos (36 rodas) + 20 carros (80 rodas) = 38 veículos e 116 rodas."
+        },
+        {
+          "letter": "C",
+          "text": "20",
+          "distractorAnalysis": "Incorreta: corresponde ao número de carros, não de motocicletas."
+        },
+        {
+          "letter": "D",
+          "text": "22",
+          "distractorAnalysis": "Incorreta: com 22 motos e 16 carros, haveria 44 + 64 = 108 rodas."
+        },
+        {
+          "letter": "E",
+          "text": "24",
+          "distractorAnalysis": "Incorreta: com 24 motos e 14 carros, haveria 48 + 56 = 104 rodas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "c + m = 38 e 2c + m = 58 ⇒ c = 20, m = 18."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-032",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 32,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Atualmente, a soma das idades de um sargento e de um soldado é igual a 68 anos. Há exatos 6 anos, a idade do sargento era o triplo da idade do soldado. A idade atual do sargento é:",
+      "objectiveExplanation": "S + D = 68 e S − 6 = 3(D − 6) ⇒ S − 3D = −12. Substituindo S = 68 − D na segunda equação: 68 − 4D = −12 ⇒ 4D = 80 ⇒ D = 20. Portanto, S = 68 − 20 = 48 anos.",
+      "deepExplanation": "Há 6 anos, a soma das idades era 68 − 12 = 56 anos (ambos tinham 6 anos a menos). Dividindo 56 na razão 3:1 (4 partes), o soldado tinha 14 e o sargento tinha 42. Hoje, somam-se 6 anos: 20 e 48.",
+      "conceptualFoundation": "Sistema linear de 1º grau envolvendo deslocamento temporal de idades.",
+      "resolutionStrategy": "1) Subtraia 12 da soma atual: 68 − 12 = 56 (há 6 anos). 2) Divida em 4 partes (3 + 1): 56 ÷ 4 = 14. 3) Sargento há 6 anos: 3 × 14 = 42. 4) Hoje: 42 + 6 = 48.",
+      "trapAnalysis": "Subtrair apenas 6 (e não 12) da soma das idades ou marcar a idade de 6 anos atrás (42) são os distratores clássicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "20 anos",
+          "distractorAnalysis": "Incorreta: corresponde à idade atual do soldado, não do sargento."
+        },
+        {
+          "letter": "B",
+          "text": "42 anos",
+          "distractorAnalysis": "Incorreta: era a idade do sargento há 6 anos, esquecendo de retornar ao presente."
+        },
+        {
+          "letter": "C",
+          "text": "45 anos",
+          "distractorAnalysis": "Incorreta: não satisfaz a condição do triplo (39 não é o triplo de 17)."
+        },
+        {
+          "letter": "D",
+          "text": "48 anos",
+          "distractorAnalysis": "Correta: 48 + 20 = 68 e, há 6 anos, 42 = 3 × 14."
+        },
+        {
+          "letter": "E",
+          "text": "51 anos",
+          "distractorAnalysis": "Incorreta: corresponde a não descontar os 6 anos do soldado na equação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Há 6 anos: 3x + x = 56 ⇒ x = 14 ⇒ sargento tinha 42; hoje tem 48."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-033",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 33,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um candidato ao concurso PMBA leu 1/3 de um manual de legislação na segunda-feira e 2/5 do que restava na terça-feira. Se ainda faltam exatamente 120 páginas para concluir a leitura, o número total de páginas desse manual é:",
+      "objectiveExplanation": "Após ler 1/3, restam 2/3. Lendo 2/5 desse restante, sobram 3/5 dele: (2/3) × (3/5) = 2/5 do manual total. Como 2/5 correspondem a 120 páginas, o total é 120 × 5 ÷ 2 = 300 páginas.",
+      "deepExplanation": "A simplificação cruzada (2/3) × (3/5) = 2/5 agiliza muito o cálculo. Conferindo: 1/3 de 300 = 100 páginas (restam 200); 2/5 de 200 = 80 páginas (restam 120).",
+      "conceptualFoundation": "Equação de 1º grau com frações sucessivas do restante.",
+      "resolutionStrategy": "1) Resto após segunda: 1 − 1/3 = 2/3. 2) Resto após terça: (1 − 2/5) × (2/3) = (3/5) × (2/3) = 2/5. 3) Iguale: (2/5)·T = 120 ⇒ T = 300.",
+      "trapAnalysis": "Somar 1/3 + 2/5 = 11/15 (obtendo resto 4/15 e total 450) ignora a expressão 'do que restava'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "240 páginas",
+          "distractorAnalysis": "Incorreta: geraria resto final de 2/5 × 240 = 96 páginas."
+        },
+        {
+          "letter": "B",
+          "text": "280 páginas",
+          "distractorAnalysis": "Incorreta: geraria resto final de 112 páginas."
+        },
+        {
+          "letter": "C",
+          "text": "300 páginas",
+          "distractorAnalysis": "Correta: 2/5 × 300 = 120 páginas restantes."
+        },
+        {
+          "letter": "D",
+          "text": "360 páginas",
+          "distractorAnalysis": "Incorreta: considera que 1/3 equivale a 120 páginas, ignorando a leitura da terça-feira."
+        },
+        {
+          "letter": "E",
+          "text": "450 páginas",
+          "distractorAnalysis": "Incorreta: soma 1/3 + 2/5 = 11/15 e usa resto 4/15 = 120, ignorando 'do que restava'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "(2/3)×(3/5)×T = 120 ⇒ (2/5)×T = 120 ⇒ T = 300."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-034",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 34,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma quadra retangular de treinamento tático possui perímetro igual a 52 metros e área igual a 160 m². A medida do maior lado dessa quadra é:",
+      "objectiveExplanation": "Sendo os lados x e y, o semiperímetro é x + y = 26 e o produto é x·y = 160. Pela equação t² − 26t + 160 = 0, as raízes são 10 e 16. Logo, o maior lado mede 16 metros.",
+      "deepExplanation": "Relações de Girard facilitam muito: dois números que somam 26 e têm produto 160 são rapidamente encontrados como 16 e 10 (16 + 10 = 26; 16 × 10 = 160).",
+      "conceptualFoundation": "Equação do 2º grau formada por soma e produto (t² − St + P = 0).",
+      "resolutionStrategy": "1) Divida o perímetro por 2: x + y = 26. 2) Use a área: x·y = 160. 3) Procure dois números de soma 26 e produto 160: 16 e 10. 4) Escolha o maior: 16 m.",
+      "trapAnalysis": "Usar x + y = 52 (perímetro inteiro em vez do semiperímetro) ou marcar o menor lado (10 m) são armadilhas típicas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10 metros",
+          "distractorAnalysis": "Incorreta: corresponde à medida do menor lado da quadra, não do maior."
+        },
+        {
+          "letter": "B",
+          "text": "12 metros",
+          "distractorAnalysis": "Incorreta: com lado 12 e soma 26, o outro seria 14 e a área seria 168 m²."
+        },
+        {
+          "letter": "C",
+          "text": "13 metros",
+          "distractorAnalysis": "Incorreta: seria o lado de um quadrado (13 × 13 = 169 m²)."
+        },
+        {
+          "letter": "D",
+          "text": "20 metros",
+          "distractorAnalysis": "Incorreta: com lado 20 e soma 26, o outro seria 6 e a área seria 120 m²."
+        },
+        {
+          "letter": "E",
+          "text": "16 metros",
+          "distractorAnalysis": "Correta: lados de 16 m e 10 m dão perímetro 52 m e área 160 m²."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "t² − 26t + 160 = 0 ⇒ raízes 10 e 16; maior lado = 16 m."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-035",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 35,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma papelaria, a compra de 3 cadernos e 2 canetas custou R$ 58,00. Outra compra, de 2 cadernos e 5 canetas idênticos aos anteriores, custou R$ 57,00. O valor total de 1 caderno e 1 caneta juntos é:",
+      "objectiveExplanation": "Do sistema 3x + 2y = 58 e 2x + 5y = 57, multiplicamos a 1ª por 2 (6x + 4y = 116) e a 2ª por 3 (6x + 15y = 171). Subtraindo: 11y = 55 ⇒ y = 5. Substituindo: 3x + 10 = 58 ⇒ x = 16. Logo, x + y = 16 + 5 = R$ 21,00.",
+      "deepExplanation": "Conferência rápida: 3(16) + 2(5) = 48 + 10 = 58; 2(16) + 5(5) = 32 + 25 = 57. Ambos os dados batem exatamente.",
+      "conceptualFoundation": "Sistema linear de duas equações e duas incógnitas (método da adição).",
+      "resolutionStrategy": "1) Iguale os coeficientes de x multiplicando por 2 e por 3. 2) Subtraia: 11y = 55 ⇒ y = 5. 3) Calcule x: 3x = 48 ⇒ x = 16. 4) Some x + y = 21.",
+      "trapAnalysis": "Errar o sinal ao subtrair as equações ou marcar o valor unitário do caderno (R$ 16,00) leva aos distratores.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "R$ 21,00",
+          "distractorAnalysis": "Correta: caderno = R$ 16,00 e caneta = R$ 5,00; soma = R$ 21,00."
+        },
+        {
+          "letter": "B",
+          "text": "R$ 16,00",
+          "distractorAnalysis": "Incorreta: corresponde apenas ao preço do caderno."
+        },
+        {
+          "letter": "C",
+          "text": "R$ 19,00",
+          "distractorAnalysis": "Incorreta: valor obtido caso se arredonde a soma das duas equações dividindo por 6 (115/6 ≈ 19,17)."
+        },
+        {
+          "letter": "D",
+          "text": "R$ 22,00",
+          "distractorAnalysis": "Incorreta: erro aritmético ao encontrar y = 6 em vez de y = 5."
+        },
+        {
+          "letter": "E",
+          "text": "R$ 23,00",
+          "distractorAnalysis": "Incorreta: divide erroneamente 115 por 5 (confundindo 5x + 7y com 5x + 5y)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "x = 16, y = 5 ⇒ x + y = R$ 21,00."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-036",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 36,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O índice de desempenho de uma campanha preventiva em função do número x de equipes em campo é modelado pela função quadrática D(x) = −2x² + 40x + 100. O valor máximo que esse índice pode atingir é:",
+      "objectiveExplanation": "Como a = −2 < 0, a parábola tem concavidade para baixo e atinge máximo no vértice. O x do vértice é xᵥ = −b/(2a) = −40/(−4) = 10. Substituindo: D(10) = −2(100) + 40(10) + 100 = 300.",
+      "deepExplanation": "Também pode-se usar yᵥ = −Δ/(4a): Δ = 40² − 4(−2)(100) = 1.600 + 800 = 2.400. Logo yᵥ = −2.400 / (−8) = 300. Encontrar xᵥ e substituir em D(x) costuma ser menos propenso a erros de sinal.",
+      "conceptualFoundation": "Vértice da parábola (ponto de máximo de função quadrática): xᵥ = −b/(2a) e yᵥ = f(xᵥ).",
+      "resolutionStrategy": "1) Identifique a = −2, b = 40, c = 100. 2) Calcule xᵥ = −40 ÷ (−4) = 10. 3) Calcule D(10) = −200 + 400 + 100 = 300.",
+      "trapAnalysis": "A banca oferece xᵥ = 10 (quantidade que gera o máximo) e o valor de Δ parcial ou D(10) com sinal trocado no termo −2x² (700).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10",
+          "distractorAnalysis": "Incorreta: corresponde ao valor de xᵥ (número de equipes), não ao índice máximo D(xᵥ)."
+        },
+        {
+          "letter": "B",
+          "text": "200",
+          "distractorAnalysis": "Incorreta: omite o termo constante +100 da função."
+        },
+        {
+          "letter": "C",
+          "text": "300",
+          "distractorAnalysis": "Correta: xᵥ = 10 e D(10) = −200 + 400 + 100 = 300."
+        },
+        {
+          "letter": "D",
+          "text": "400",
+          "distractorAnalysis": "Incorreta: calcula apenas o termo linear 40×10, ignorando −2x² e +100."
+        },
+        {
+          "letter": "E",
+          "text": "700",
+          "distractorAnalysis": "Incorreta: soma +200 em vez de subtrair −200 (erro de sinal em −2·10²)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "xᵥ = 10; D(10) = −200 + 400 + 100 = 300."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-037",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 37,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Preparando-se para o Teste de Aptidão Física (TAF), um candidato correu 1.200 metros no primeiro dia e decidiu aumentar a distância percorrida em 250 metros a cada dia subsequente. Mantendo essa progressão, a distância que ele correrá exatamente no 15º dia de treino será:",
+      "objectiveExplanation": "Trata-se de uma PA com a₁ = 1.200 e razão r = 250. O 15º termo é a₁₅ = a₁ + 14·r = 1.200 + 14 × 250 = 1.200 + 3.500 = 4.700 metros.",
+      "deepExplanation": "Observe que entre o 1º e o 15º dia existem 14 incrementos (e não 15). Multiplicando 14 × 250 = 3.500 m e somando ao valor inicial (1.200 m), chega-se a 4.700 m.",
+      "conceptualFoundation": "Termo geral da Progressão Aritmética (PA): aₙ = a₁ + (n − 1)·r.",
+      "resolutionStrategy": "1) Identifique a₁ = 1.200, r = 250, n = 15. 2) Calcule (n − 1)·r = 14 × 250 = 3.500. 3) Some a₁: 1.200 + 3.500 = 4.700 m.",
+      "trapAnalysis": "Usar n = 15 em vez de (n − 1) = 14 leva diretamente ao distrator 4.950 metros.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4.700 metros",
+          "distractorAnalysis": "Correta: 1.200 + 14 × 250 = 4.700 metros."
+        },
+        {
+          "letter": "B",
+          "text": "4.450 metros",
+          "distractorAnalysis": "Incorreta: corresponde ao 14º dia (1.200 + 13 × 250)."
+        },
+        {
+          "letter": "C",
+          "text": "4.950 metros",
+          "distractorAnalysis": "Incorreta: usa n = 15 no lugar de n − 1 = 14 (1.200 + 15 × 250)."
+        },
+        {
+          "letter": "D",
+          "text": "3.750 metros",
+          "distractorAnalysis": "Incorreta: soma apenas 15 × 250, esquecendo a base inicial de 1.200 metros."
+        },
+        {
+          "letter": "E",
+          "text": "3.500 metros",
+          "distractorAnalysis": "Incorreta: representa apenas o acréscimo acumulado (14 × 250), sem somar o 1º dia."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "a₁₅ = 1.200 + (15 − 1)×250 = 4.700 m."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-038",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 38,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma operação de fiscalização de trânsito, foram registradas 15 notificações na 1ª semana, 19 na 2ª semana, 23 na 3ª semana e assim sucessivamente, em progressão aritmética, durante 12 semanas. O número total acumulado de notificações ao final das 12 semanas foi:",
+      "objectiveExplanation": "A razão é r = 4 e a₁ = 15. Na 12ª semana: a₁₂ = 15 + 11 × 4 = 59. Pela soma dos termos da PA: S₁₂ = (15 + 59) × 12 ÷ 2 = 74 × 6 = 444 notificações.",
+      "deepExplanation": "A fórmula de Gauss Sₙ = (a₁ + aₙ)·n / 2 soma pares simétricos (15+59 = 74, 19+55 = 74, ...). Como há 6 pares ao todo, 74 × 6 = 444.",
+      "conceptualFoundation": "Soma dos n primeiros termos de uma PA: Sₙ = (a₁ + aₙ)·n / 2.",
+      "resolutionStrategy": "1) Ache a₁₂ = 15 + 11 × 4 = 59. 2) Aplique a soma: S₁₂ = (15 + 59) × 12 ÷ 2. 3) Calcule: 74 × 6 = 444.",
+      "trapAnalysis": "Esquecer de dividir por 2 na fórmula da soma leva ao distrator 888; usar a₁₃ = 63 leva a 468.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "396",
+          "distractorAnalysis": "Incorreta: corresponde à soma de apenas 11 semanas (15 + 55)×11/2 = 385 ou erro de termo final."
+        },
+        {
+          "letter": "B",
+          "text": "444",
+          "distractorAnalysis": "Correta: (15 + 59) × 12 ÷ 2 = 74 × 6 = 444 notificações."
+        },
+        {
+          "letter": "C",
+          "text": "468",
+          "distractorAnalysis": "Incorreta: usa a₁₃ = 63 em vez de a₁₂ = 59 na fórmula da soma."
+        },
+        {
+          "letter": "D",
+          "text": "492",
+          "distractorAnalysis": "Incorreta: acrescenta 48 unidades (12 × 4) indevidamente à soma."
+        },
+        {
+          "letter": "E",
+          "text": "888",
+          "distractorAnalysis": "Incorreta: esquece de dividir por 2 na fórmula da soma da PA."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "a₁₂ = 59; S₁₂ = (15 + 59)×12/2 = 444."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-039",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 39,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um alerta preventivo disparado pela comunicação social alcançou 50 pessoas na primeira hora. A partir daí, o número de novas pessoas alcançadas triplicou a cada hora seguinte. Considerando apenas a 5ª hora, quantas novas pessoas receberam o alerta?",
+      "objectiveExplanation": "Trata-se de uma progressão geométrica com a₁ = 50 e razão q = 3. O 5º termo é a₅ = a₁·q⁴ = 50 × 3⁴ = 50 × 81 = 4.050 pessoas.",
+      "deepExplanation": "Listando hora a hora: 1ª = 50; 2ª = 150; 3ª = 450; 4ª = 1.350; 5ª = 4.050. Note que o enunciado pede apenas a 5ª hora (termo geral), e não o acumulado.",
+      "conceptualFoundation": "Termo geral da Progressão Geométrica (PG): aₙ = a₁·qⁿ⁻¹.",
+      "resolutionStrategy": "1) Identifique a₁ = 50, q = 3, n = 5. 2) Calcule q⁴ = 3⁴ = 81. 3) Multiplique: 50 × 81 = 4.050.",
+      "trapAnalysis": "Usar q⁵ em vez de q⁴ leva a 12.150; calcular 50 × 3 × 4 (confundindo PG com PA) leva a 600.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "600",
+          "distractorAnalysis": "Incorreta: confunde PG com PA (soma 4 vezes 150 em vez de multiplicar por 3)."
+        },
+        {
+          "letter": "B",
+          "text": "1.350",
+          "distractorAnalysis": "Incorreta: corresponde ao alcance da 4ª hora (50 × 3³)."
+        },
+        {
+          "letter": "C",
+          "text": "6.050",
+          "distractorAnalysis": "Incorreta: corresponde à soma acumulada das 5 horas (50+150+450+1350+4050)."
+        },
+        {
+          "letter": "D",
+          "text": "4.050",
+          "distractorAnalysis": "Correta: 50 × 3⁴ = 50 × 81 = 4.050 pessoas na 5ª hora."
+        },
+        {
+          "letter": "E",
+          "text": "12.150",
+          "distractorAnalysis": "Incorreta: usa expoente n = 5 em vez de n − 1 = 4 (50 × 3⁵)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "a₅ = 50 × 3⁴ = 4.050."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-040",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 40,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em um projeto de expansão de videomonitoramento, foram instaladas 3 câmeras no 1º mês, 6 câmeras no 2º mês, 12 no 3º mês, dobrando a quantidade instalada a cada mês até o 6º mês. O total acumulado de câmeras instaladas ao final dos 6 meses foi de:",
+      "objectiveExplanation": "Os termos são 3, 6, 12, 24, 48 e 96. A soma é S₆ = 3·(2⁶ − 1)/(2 − 1) = 3 × 63 = 189 câmeras.",
+      "deepExplanation": "Em potências de 2, somar diretamente também é veloz e seguro: 3 + 6 + 12 + 24 + 48 + 96 = 189.",
+      "conceptualFoundation": "Soma dos n primeiros termos de uma PG finita: Sₙ = a₁·(qⁿ − 1)/(q − 1).",
+      "resolutionStrategy": "1) Identifique a₁ = 3, q = 2, n = 6. 2) Calcule 2⁶ − 1 = 64 − 1 = 63. 3) Multiplique por a₁: 3 × 63 = 189.",
+      "trapAnalysis": "Marcar apenas o 6º mês (96) ou esquecer o −1 na fórmula (3 × 64 = 192) são os distratores clássicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "93 câmeras",
+          "distractorAnalysis": "Incorreta: corresponde à soma apenas dos 5 primeiros meses (3+6+12+24+48)."
+        },
+        {
+          "letter": "B",
+          "text": "96 câmeras",
+          "distractorAnalysis": "Incorreta: representa somente a quantidade instalada no 6º mês, não o total acumulado."
+        },
+        {
+          "letter": "C",
+          "text": "186 câmeras",
+          "distractorAnalysis": "Incorreta: subtrai a₁ (3) indevidamente da soma total."
+        },
+        {
+          "letter": "D",
+          "text": "192 câmeras",
+          "distractorAnalysis": "Incorreta: calcula 3 × 2⁶ = 192, esquecendo de subtrair 1 na fórmula da soma da PG."
+        },
+        {
+          "letter": "E",
+          "text": "189 câmeras",
+          "distractorAnalysis": "Correta: 3 × (2⁶ − 1)/(2 − 1) = 3 × 63 = 189 câmeras."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "3 + 6 + 12 + 24 + 48 + 96 = 189 câmeras."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-041",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 41,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um setor de logística dispõe de R$ 1.200,00 para adquirir caixas idênticas de suprimentos. Se cada caixa custasse R$ 20,00 a menos, seria possível comprar exatamente 5 caixas a mais com a mesma quantia. O número de caixas que podem ser adquiridas ao preço atual é:",
+      "objectiveExplanation": "Seja n a quantidade e p o preço atual: n·p = 1.200 e (n + 5)(p − 20) = 1.200. Expandindo a segunda: np − 20n + 5p − 100 = np ⇒ p = 4n + 20. Substituindo na primeira: n(4n + 20) = 1.200 ⇒ n² + 5n − 300 = 0. A raiz positiva é n = 15 caixas (a R$ 80,00 cada).",
+      "deepExplanation": "Em concursos, testar alternativas pode ser ainda mais rápido: com n = 15, p = 1.200 ÷ 15 = R$ 80,00; reduzindo R$ 20,00, p' = R$ 60,00 e compra-se 1.200 ÷ 60 = 20 caixas (exatamente 5 a mais!).",
+      "conceptualFoundation": "Sistema não linear redutível a equação do 2º grau (ou verificação reversa das alternativas).",
+      "resolutionStrategy": "1) Monte n·p = 1.200 e (n+5)(p−20) = 1.200. 2) Obtenha n² + 5n − 300 = 0. 3) Fatore: (n + 20)(n − 15) = 0 ⇒ n = 15.",
+      "trapAnalysis": "Marcar n + 5 = 20 (quantidade após o desconto) em vez da quantidade ao preço atual (15) é a armadilha clássica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10 caixas",
+          "distractorAnalysis": "Incorreta: a R$ 120,00 cada, com −R$ 20,00 comprariam 12 caixas (apenas 2 a mais)."
+        },
+        {
+          "letter": "B",
+          "text": "12 caixas",
+          "distractorAnalysis": "Incorreta: a R$ 100,00 cada, com −R$ 20,00 comprariam 15 caixas (3 a mais)."
+        },
+        {
+          "letter": "C",
+          "text": "20 caixas",
+          "distractorAnalysis": "Incorreta: corresponde à quantidade obtida após a redução de R$ 20,00, não ao preço atual."
+        },
+        {
+          "letter": "D",
+          "text": "24 caixas",
+          "distractorAnalysis": "Incorreta: a R$ 50,00 cada, com −R$ 20,00 comprariam 40 caixas (16 a mais)."
+        },
+        {
+          "letter": "E",
+          "text": "15 caixas",
+          "distractorAnalysis": "Correta: 15 × R$ 80,00 = R$ 1.200,00 e 20 × R$ 60,00 = R$ 1.200,00."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "n² + 5n − 300 = 0 ⇒ n = 15 caixas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-042",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-ALG-01"
+      ],
+      "questionNumber": 42,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma progressão aritmética, o 4º termo é igual a 17 e o 10º termo é igual a 41. O 1º termo dessa progressão é igual a:",
+      "objectiveExplanation": "A diferença entre a₁₀ e a₄ equivale a 6 razões: 6r = 41 − 17 = 24 ⇒ r = 4. Como a₄ = a₁ + 3r, temos 17 = a₁ + 12 ⇒ a₁ = 5.",
+      "deepExplanation": "A relação geral aₘ − aₖ = (m − k)·r evita montar sistema completo com duas incógnitas, economizando tempo precioso em prova.",
+      "conceptualFoundation": "Propriedade da diferença entre termos de uma PA: aₘ − aₖ = (m − k)·r.",
+      "resolutionStrategy": "1) Calcule a razão: r = (41 − 17) ÷ (10 − 4) = 24 ÷ 6 = 4. 2) Volte 3 termos de a₄: a₁ = 17 − 3 × 4 = 5.",
+      "trapAnalysis": "Subtrair 4r em vez de 3r para achar a₁ conduz ao distrator 1; esquecer de dividir 24 por 6 conduz a resultados absurdos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1",
+          "distractorAnalysis": "Incorreta: subtrai 4 razões de a₄ (17 − 16 = 1), quando de a₄ até a₁ são apenas 3 passos."
+        },
+        {
+          "letter": "B",
+          "text": "5",
+          "distractorAnalysis": "Correta: r = 4 e a₁ = 17 − 3×4 = 5."
+        },
+        {
+          "letter": "C",
+          "text": "4",
+          "distractorAnalysis": "Incorreta: corresponde ao valor da razão r, não ao primeiro termo a₁."
+        },
+        {
+          "letter": "D",
+          "text": "9",
+          "distractorAnalysis": "Incorreta: subtrai apenas 2 razões de a₄ (chegando ao 2º termo a₂)."
+        },
+        {
+          "letter": "E",
+          "text": "13",
+          "distractorAnalysis": "Incorreta: corresponde ao 3º termo (a₃ = 17 − 4)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "r = (41 − 17)/6 = 4; a₁ = 17 − 3×4 = 5."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-043",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 43,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O sistema interno de protocolo cria códigos formados por 2 vogais distintas escolhidas do conjunto {A, E, I, O, U}, seguidas de 3 algarismos distintos escolhidos do conjunto {1, 2, 3, 4, 5}. O número total de códigos diferentes que podem ser formados é:",
+      "objectiveExplanation": "Pelo Princípio Fundamental da Contagem: 5 × 4 = 20 opções para as 2 vogais distintas e 5 × 4 × 3 = 60 opções para os 3 algarismos distintos. Multiplicando: 20 × 60 = 1.200 códigos.",
+      "deepExplanation": "Como a ordem importa (AE123 ≠ EA123), trata-se do produto de dois arranjos simples: A(5,2) × A(5,3) = 20 × 60 = 1.200.",
+      "conceptualFoundation": "Princípio Fundamental da Contagem (PFC) em posições sequenciais sem repetição.",
+      "resolutionStrategy": "1) Vogais: 5 opções na 1ª, 4 na 2ª (produto = 20). 2) Algarismos: 5, 4 e 3 opções (produto = 60). 3) Multiplique: 20 × 60 = 1.200.",
+      "trapAnalysis": "Somar 20 + 60 = 80 (erro entre PFC aditivo e multiplicativo) ou permitir repetição (25 × 125 = 3.125) são erros frequentes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "80",
+          "distractorAnalysis": "Incorreta: soma 20 + 60 em vez de multiplicar as possibilidades independentes."
+        },
+        {
+          "letter": "B",
+          "text": "100",
+          "distractorAnalysis": "Incorreta: usa combinação em vez de arranjo (C(5,2) × C(5,3) = 10 × 10 = 100), ignorando que a ordem importa."
+        },
+        {
+          "letter": "C",
+          "text": "600",
+          "distractorAnalysis": "Incorreta: divide o total por 2, tratando as letras como se não tivessem ordem."
+        },
+        {
+          "letter": "D",
+          "text": "1.200",
+          "distractorAnalysis": "Correta: (5 × 4) × (5 × 4 × 3) = 20 × 60 = 1.200 códigos."
+        },
+        {
+          "letter": "E",
+          "text": "3.125",
+          "distractorAnalysis": "Incorreta: calcula 5² × 5³, permitindo repetição de vogais e algarismos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A(5,2) × A(5,3) = 20 × 60 = 1.200."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-044",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 44,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma seção há 8 policiais militares disponíveis, sendo 5 homens e 3 mulheres. Deseja-se formar uma comissão de 3 policiais que contenha pelo menos 1 mulher. O número de comissões distintas que podem ser formadas é:",
+      "objectiveExplanation": "Pelo método complementar: total de comissões possíveis C(8,3) = 56, menos as comissões compostas apenas por homens C(5,3) = 10. Assim, 56 − 10 = 46 comissões.",
+      "deepExplanation": "Conferência pelo método direto: (1M e 2H) + (2M e 1H) + (3M e 0H) = C(3,1)·C(5,2) + C(3,2)·C(5,1) + C(3,3) = 3×10 + 3×5 + 1 = 30 + 15 + 1 = 46.",
+      "conceptualFoundation": "Combinação simples e contagem pelo complementar ('pelo menos um' = Total − Nenhum).",
+      "resolutionStrategy": "1) Total sem restrição: C(8,3) = (8×7×6)/6 = 56. 2) Apenas homens: C(5,3) = 10. 3) Subtraia: 56 − 10 = 46.",
+      "trapAnalysis": "Fazer C(3,1) × C(7,2) = 63 conta repetidamente comissões com 2 ou 3 mulheres — armadilha clássica da análise combinatória!",
+      "options": [
+        {
+          "letter": "A",
+          "text": "46",
+          "distractorAnalysis": "Correta: C(8,3) − C(5,3) = 56 − 10 = 46."
+        },
+        {
+          "letter": "B",
+          "text": "30",
+          "distractorAnalysis": "Incorreta: conta apenas comissões com exatamente 1 mulher e 2 homens."
+        },
+        {
+          "letter": "C",
+          "text": "45",
+          "distractorAnalysis": "Incorreta: esquece a comissão formada pelas 3 mulheres (C(3,3) = 1)."
+        },
+        {
+          "letter": "D",
+          "text": "56",
+          "distractorAnalysis": "Incorreta: inclui as 10 comissões formadas apenas por homens."
+        },
+        {
+          "letter": "E",
+          "text": "63",
+          "distractorAnalysis": "Incorreta: calcula C(3,1)×C(7,2), gerando contagem duplicada das comissões com 2 ou 3 mulheres."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "C(8,3) − C(5,3) = 56 − 10 = 46 comissões."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-045",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 45,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O número total de anagramas distintos (com ou sem sentido) que podem ser formados utilizando todas as letras da palavra BAHIA é igual a:",
+      "objectiveExplanation": "A palavra BAHIA possui 5 letras, sendo a letra A repetida 2 vezes. Logo, o total de anagramas distintos é P₅² = 5! ÷ 2! = 120 ÷ 2 = 60.",
+      "deepExplanation": "Permutação com repetição divide o fatorial do total de letras pelo produto dos fatoriais das repetições para eliminar trocas idênticas entre as duas letras A.",
+      "conceptualFoundation": "Permutação com elementos repetidos: Pₙᵃ = n! / a!.",
+      "resolutionStrategy": "1) Conte as letras: n = 5. 2) Identifique repetições: letra A aparece 2 vezes. 3) Calcule 5! / 2! = 120 / 2 = 60.",
+      "trapAnalysis": "Esquecer de dividir por 2! leva a 120 (permutação simples sem repetição).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "24",
+          "distractorAnalysis": "Incorreta: calcula apenas 4! = 24, como se houvesse apenas 4 letras."
+        },
+        {
+          "letter": "B",
+          "text": "30",
+          "distractorAnalysis": "Incorreta: divide 120 por 4 (2! × 2!), supondo duas letras repetidas em vez de apenas uma."
+        },
+        {
+          "letter": "C",
+          "text": "60",
+          "distractorAnalysis": "Correta: 5! ÷ 2! = 120 ÷ 2 = 60 anagramas distintos."
+        },
+        {
+          "letter": "D",
+          "text": "100",
+          "distractorAnalysis": "Incorreta: subtrai 20 arbitrariamente de 5!."
+        },
+        {
+          "letter": "E",
+          "text": "120",
+          "distractorAnalysis": "Incorreta: calcula 5! sem descontar a repetição da letra A."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "5! / 2! = 120 / 2 = 60."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-046",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 46,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Dez oficiais igualmente qualificados concorrem a três funções distintas: Comandante da Operação, Subcomandante e Chefe de Inteligência. Não podendo haver acúmulo de funções, o número de maneiras distintas de preencher esses três cargos é:",
+      "objectiveExplanation": "Como as funções são distintas, a ordem de escolha importa (arranjo simples): 10 × 9 × 8 = 720 maneiras distintas.",
+      "deepExplanation": "Diferentemente de uma comissão de cargos iguais (combinação C(10,3) = 120), aqui trocar duas pessoas de função gera uma configuração diferente, exigindo arranjo A(10,3) = 720.",
+      "conceptualFoundation": "Arranjo simples: A(n,p) = n! / (n − p)!.",
+      "resolutionStrategy": "1) Verifique se a ordem importa: sim, funções são distintas. 2) Multiplique as opções disponíveis: 10 × 9 × 8 = 720.",
+      "trapAnalysis": "Confundir arranjo com combinação (dividindo por 3! = 6) conduz diretamente ao distrator 120.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "120",
+          "distractorAnalysis": "Incorreta: calcula combinação C(10,3), ignorando que as três funções são distintas."
+        },
+        {
+          "letter": "B",
+          "text": "30",
+          "distractorAnalysis": "Incorreta: multiplica 10 × 3 em vez de aplicar o PFC (10 × 9 × 8)."
+        },
+        {
+          "letter": "C",
+          "text": "360",
+          "distractorAnalysis": "Incorreta: divide o arranjo por 2 indevidamente."
+        },
+        {
+          "letter": "D",
+          "text": "720",
+          "distractorAnalysis": "Correta: 10 × 9 × 8 = 720 configurações possíveis."
+        },
+        {
+          "letter": "E",
+          "text": "1.000",
+          "distractorAnalysis": "Incorreta: calcula 10³, permitindo que um mesmo oficial acumule funções."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A(10,3) = 10 × 9 × 8 = 720."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-047",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 47,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 90,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma caixa de treinamento contém 6 cartuchos reais, 4 cartuchos de festim e 2 cartuchos de manejo (inertes), todos visualmente indistinguíveis ao tato. Retirando-se 1 cartucho ao acaso, a probabilidade de ele NÃO ser de festim é:",
+      "objectiveExplanation": "Total de cartuchos: 6 + 4 + 2 = 12. Casos favoráveis (reais ou de manejo): 6 + 2 = 8. A probabilidade é 8/12 = 2/3.",
+      "deepExplanation": "Pelo complementar: P(não festim) = 1 − P(festim) = 1 − 4/12 = 1 − 1/3 = 2/3 (aproximadamente 66,67%).",
+      "conceptualFoundation": "Probabilidade clássica de Laplace e evento complementar: P(Ā) = 1 − P(A).",
+      "resolutionStrategy": "1) Some o espaço amostral: 6 + 4 + 2 = 12. 2) Conte os casos que não são de festim: 6 + 2 = 8. 3) Simplifique: 8/12 = 2/3.",
+      "trapAnalysis": "Marcar 1/3 (probabilidade de SER de festim) ou 1/2 (apenas reais) ocorre por leitura apressada da palavra 'NÃO'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1/3",
+          "distractorAnalysis": "Incorreta: corresponde à probabilidade de retirar um cartucho de festim (4/12), oposto ao pedido."
+        },
+        {
+          "letter": "B",
+          "text": "1/2",
+          "distractorAnalysis": "Incorreta: corresponde apenas à probabilidade de ser real (6/12), excluindo os de manejo."
+        },
+        {
+          "letter": "C",
+          "text": "1/6",
+          "distractorAnalysis": "Incorreta: corresponde apenas à probabilidade de ser de manejo (2/12)."
+        },
+        {
+          "letter": "D",
+          "text": "5/6",
+          "distractorAnalysis": "Incorreta: corresponde à probabilidade de não ser de manejo (10/12)."
+        },
+        {
+          "letter": "E",
+          "text": "2/3",
+          "distractorAnalysis": "Correta: (6 + 2)/12 = 8/12 = 2/3."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "P = 8/12 = 2/3."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-048",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 48,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No lançamento simultâneo de dois dados honestos de seis faces (numeradas de 1 a 6), a probabilidade de que a soma dos números obtidos nas faces voltadas para cima seja exatamente igual a 8 é:",
+      "objectiveExplanation": "O espaço amostral tem 6 × 6 = 36 pares ordenados. Os pares cuja soma é 8 são: (2,6), (3,5), (4,4), (5,3) e (6,2), totalizando 5 casos. Logo, P = 5/36.",
+      "deepExplanation": "Atenção para não contar (4,4) duas vezes (só existe uma maneira de ambos os dados mostrarem 4) e para contar (2,6) e (6,2) como resultados distintos.",
+      "conceptualFoundation": "Probabilidade em espaço amostral equiprovável bidimensional (n = 36).",
+      "resolutionStrategy": "1) Total de resultados possíveis: 6 × 6 = 36. 2) Liste os pares de soma 8: (2,6), (3,5), (4,4), (5,3), (6,2) ⇒ 5 pares. 3) Razão: 5/36.",
+      "trapAnalysis": "Contar (4,4) duas vezes leva a 6/36 = 1/6; ignorar a ordem leva a 3/36 = 1/12.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "5/36",
+          "distractorAnalysis": "Correta: 5 pares favoráveis em 36 possíveis."
+        },
+        {
+          "letter": "B",
+          "text": "1/6",
+          "distractorAnalysis": "Incorreta: 6/36 ocorre ao somar erroneamente (4,4) duas vezes ou ao confundir com a soma 7."
+        },
+        {
+          "letter": "C",
+          "text": "1/9",
+          "distractorAnalysis": "Incorreta: 4/36 equivale à soma 9 ou soma 5, não à soma 8."
+        },
+        {
+          "letter": "D",
+          "text": "1/12",
+          "distractorAnalysis": "Incorreta: 3/36 ignora que (2,6)≠(6,2) e (3,5)≠(5,3) são eventos distintos."
+        },
+        {
+          "letter": "E",
+          "text": "7/36",
+          "distractorAnalysis": "Incorreta: superestima o número de pares favoráveis."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "5 pares favoráveis dentre 36 resultados equiprováveis: 5/36."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-049",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 49,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma guarnição é formada por 6 soldados e 4 cabos. Serão sorteados, sucessivamente e sem reposição, 2 militares para uma missão de reconhecimento. A probabilidade de que ambos os militares sorteados sejam cabos é:",
+      "objectiveExplanation": "Na 1ª retirada há 4 cabos em 10 militares (4/10). Sem reposição, na 2ª retirada restam 3 cabos em 9 militares (3/9). Multiplicando: (4/10) × (3/9) = 12/90 = 2/15.",
+      "deepExplanation": "Pelo método combinatório: C(4,2) / C(10,2) = 6 / 45 = 2/15. Ambos os métodos confirmam o resultado exato.",
+      "conceptualFoundation": "Probabilidade condicional e regra do produto sem reposição: P(A∩B) = P(A)·P(B|A).",
+      "resolutionStrategy": "1) P(1º cabo) = 4/10 = 2/5. 2) P(2º cabo | 1º cabo) = 3/9 = 1/3. 3) Multiplique: (2/5) × (1/3) = 2/15.",
+      "trapAnalysis": "Calcular com reposição ((4/10)² = 4/25) é o distrator mais frequente neste tipo de questão.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4/25",
+          "distractorAnalysis": "Incorreta: calcula com reposição (4/10 × 4/10 = 16/100 = 4/25)."
+        },
+        {
+          "letter": "B",
+          "text": "2/15",
+          "distractorAnalysis": "Correta: (4/10) × (3/9) = 12/90 = 2/15."
+        },
+        {
+          "letter": "C",
+          "text": "1/3",
+          "distractorAnalysis": "Incorreta: representa apenas a probabilidade do segundo sorteio isoladamente (3/9)."
+        },
+        {
+          "letter": "D",
+          "text": "4/15",
+          "distractorAnalysis": "Incorreta: dobra o valor real ao não dividir o numerador corretamente."
+        },
+        {
+          "letter": "E",
+          "text": "1/5",
+          "distractorAnalysis": "Incorreta: equivale a 2/10 (ou erro ao simplificar 12/90)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "(4/10) × (3/9) = 12/90 = 2/15."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-MAT-050",
+      "subjectSlug": "matematica",
+      "skillCodes": [
+        "MAT-PROB-01"
+      ],
+      "questionNumber": 50,
+      "questionType": "calculo_contextualizado",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em uma instrução de tiro, dois policiais atiram independentemente contra um mesmo alvo fixo. A probabilidade de o primeiro policial acertar é de 80% e a do segundo é de 70%. A probabilidade de que pelo menos um dos dois acerte o alvo é de:",
+      "objectiveExplanation": "O complementar de 'pelo menos um acertar' é 'ambos errarem'. As chances de erro são 20% e 30%. Logo, P(ambos erram) = 0,20 × 0,30 = 0,06 (6%). Assim, P(pelo menos um acerta) = 1 − 0,06 = 0,94 = 94%.",
+      "deepExplanation": "Pela regra da união de eventos independentes: P(A∪B) = P(A) + P(B) − P(A)·P(B) = 0,80 + 0,70 − (0,80 × 0,70) = 1,50 − 0,56 = 0,94 (94%).",
+      "conceptualFoundation": "Probabilidade da união de eventos independentes e regra do complementar.",
+      "resolutionStrategy": "1) Calcule os erros: 100% − 80% = 20% e 100% − 70% = 30%. 2) Multiplique: 0,20 × 0,30 = 0,06 (6%). 3) Subtraia de 100%: 100% − 6% = 94%.",
+      "trapAnalysis": "Calcular 0,80 × 0,70 = 56% responde à pergunta de 'AMBOS acertarem', não de 'pelo menos um'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "56%",
+          "distractorAnalysis": "Incorreta: calcula a probabilidade de ambos acertarem simultaneamente (0,80 × 0,70)."
+        },
+        {
+          "letter": "B",
+          "text": "75%",
+          "distractorAnalysis": "Incorreta: calcula a média aritmética simples entre 80% e 70%."
+        },
+        {
+          "letter": "C",
+          "text": "94%",
+          "distractorAnalysis": "Correta: 1 − (0,20 × 0,30) = 1 − 0,06 = 0,94 = 94%."
+        },
+        {
+          "letter": "D",
+          "text": "86%",
+          "distractorAnalysis": "Incorreta: erro ao subtrair 0,14 em vez de 0,06 de 100%."
+        },
+        {
+          "letter": "E",
+          "text": "38%",
+          "distractorAnalysis": "Incorreta: soma apenas as chances de exatamente um acertar (0,8×0,3 + 0,2×0,7 = 38%), excluindo o caso em que ambos acertam."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "1 − (0,20 × 0,30) = 0,94 = 94%."
+      }
+    }
+  ]
+}

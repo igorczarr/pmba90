@@ -1,0 +1,306 @@
+import { config } from 'dotenv';
+import { eq } from 'drizzle-orm';
+import { getDb } from '@/db';
+import { users } from '@/db/schema';
+
+config({ path: '.env.local' });
+
+const BASE_URL = (process.env.SMOKE_BASE_URL ?? 'http://127.0.0.1:3000').replace(
+  /\/+$/,
+  ''
+);
+const WITH_REPORTS = process.argv.includes('--with-reports');
+
+class CookieJar {
+  private readonly cookies = new Map<string, string>();
+
+  update(res: Response): void {
+    const setCookies =
+      typeof res.headers.getSetCookie === 'function'
+        ? res.headers.getSetCookie()
+        : [];
+    for (const raw of setCookies) {
+      const firstPart = raw.split(';', 1)[0];
+      if (!firstPart) continue;
+      const eqIdx = firstPart.indexOf('=');
+      if (eqIdx <= 0) continue;
+      const name = firstPart.slice(0, eqIdx).trim();
+      const val = firstPart.slice(eqIdx + 1).trim();
+      if (val) {
+        this.cookies.set(name, val);
+      } else {
+        this.cookies.delete(name);
+      }
+    }
+  }
+
+  header(): string {
+    return Array.from(this.cookies.entries())
+      .map(([k, v]) => `${k}=${v}`)
+      .join('; ');
+  }
+
+  get size(): number {
+    return this.cookies.size;
+  }
+}
+
+function assert(cond: unknown, msg: string): asserts cond {
+  if (!cond) {
+    throw new Error(`ASSERTION FAILED: ${msg}`);
+  }
+}
+
+async function main() {
+  const jar = new CookieJar();
+  const testEmail = `smoke-pmba90-${Date.now()}@local.test`;
+  const testPassword = `SmokeTest#${Date.now()}!`;
+  const db = getDb();
+
+  async function req(path: string, init: RequestInit = {}): Promise<Response> {
+    const headers = new Headers(init.headers);
+    if (init.body && !headers.has('Content-Type')) {
+      headers.set('Content-Type', 'application/json');
+    }
+    const cookieHeader = jar.header();
+    if (cookieHeader) {
+      headers.set('Cookie', cookieHeader);
+    }
+    if (!headers.has('Origin')) {
+      headers.set('Origin', BASE_URL);
+    }
+    const res = await fetch(`${BASE_URL}${path}`, {
+      ...init,
+      headers,
+      redirect: 'manual',
+    });
+    jar.update(res);
+    return res;
+  }
+
+  console.log(`[smoke] BASE_URL=${BASE_URL} withReports=${WITH_REPORTS}`);
+
+  try {
+    // 1. Better Auth sign-up
+    const signUpRes = await req('/api/auth/sign-up/email', {
+      method: 'POST',
+      body: JSON.stringify({
+        name: 'Smoke Test PMBA',
+        email: testEmail,
+        password: testPassword,
+      }),
+    });
+    const signUpBody = (await signUpRes.json().catch(() => ({}))) as {
+      user?: { id?: string; email?: string };
+      message?: string;
+      error?: unknown;
+    };
+    assert(
+      signUpRes.status === 200 || signUpRes.status === 201,
+      `sign-up status=${signUpRes.status} body=${JSON.stringify(signUpBody)}`
+    );
+    assert(jar.size > 0, 'sign-up não retornou cookie de sessão.');
+    console.log(`[smoke] 1/7 sign-up OK (cookies=${jar.size})`);
+
+    // 2. Catalog
+    const catRes = await req('/api/v1/exams/catalog');
+    const catBody = (await catRes.json()) as {
+      officialExams?: unknown[];
+      simulados?: unknown[];
+    };
+    assert(catRes.status === 200, `catalog status=${catRes.status}`);
+    assert(
+      Array.isArray(catBody.officialExams) && catBody.officialExams.length >= 4,
+      `officialExams inesperado: ${catBody.officialExams?.length}`
+    );
+    assert(
+      Array.isArray(catBody.simulados) && catBody.simulados.length === 30,
+      `simulados inesperado: ${catBody.simulados?.length}`
+    );
+    console.log(
+      `[smoke] 2/7 catalog OK (official=${catBody.officialExams.length}, simulados=${catBody.simulados.length})`
+    );
+
+    // 3. Create practice session
+    const sessRes = await req('/api/v1/practice/sessions', {
+      method: 'POST',
+      body: JSON.stringify({
+        mode: 'practice',
+        filters: {
+          bankMode: 'commented_daily',
+          onlyUnseen: true,
+          limit: 2,
+        },
+      }),
+    });
+    const sessBody = (await sessRes.json()) as {
+      attemptId?: string;
+      items?: Array<{ questionId: string; questionVersionId: string }>;
+      error?: unknown;
+    };
+    assert(
+      sessRes.status === 200 || sessRes.status === 201,
+      `sessions status=${sessRes.status} body=${JSON.stringify(sessBody)}`
+    );
+    assert(sessBody.attemptId, 'attemptId ausente na sessão.');
+    assert(
+      Array.isArray(sessBody.items) && sessBody.items.length >= 1,
+      'nenhuma questão retornada na sessão.'
+    );
+    const firstItem = sessBody.items[0]!;
+    console.log(
+      `[smoke] 3/7 practice/sessions OK (items=${sessBody.items.length})`
+    );
+
+    // 4. Submit response (exercises getTransactionalDb() via Neon Pool + FSRS-6)
+    const respRes = await req('/api/v1/practice/responses', {
+      method: 'POST',
+      body: JSON.stringify({
+        attemptId: sessBody.attemptId,
+        questionVersionId: firstItem.questionVersionId,
+        selectedLetter: 'A',
+        confidenceLevel: 3,
+        durationSeconds: 45,
+      }),
+    });
+    const respBody = (await respRes.json()) as {
+      responseId?: string;
+      isFirstSeen?: boolean;
+      explanation?: { objectiveExplanation?: string };
+      fsrs?: { skillCode?: string; scheduledDays?: number } | null;
+      error?: unknown;
+    };
+    assert(
+      respRes.status === 201,
+      `responses status=${respRes.status} body=${JSON.stringify(respBody)}`
+    );
+    assert(respBody.responseId, 'responseId ausente.');
+    assert(respBody.isFirstSeen === true, 'isFirstSeen deveria ser true.');
+    assert(
+      typeof respBody.explanation?.objectiveExplanation === 'string' &&
+        respBody.explanation.objectiveExplanation.length > 0,
+      'objectiveExplanation ausente.'
+    );
+    assert(respBody.fsrs?.skillCode, 'fsrs summary ausente.');
+    console.log(
+      `[smoke] 4/7 practice/responses Pool+FSRS OK (skill=${respBody.fsrs.skillCode}, days=${respBody.fsrs.scheduledDays})`
+    );
+
+    // 5. Save diagnosis E1-E9
+    const diagRes = await req(
+      `/api/v1/practice/responses/${respBody.responseId}/diagnosis`,
+      {
+        method: 'PATCH',
+        body: JSON.stringify({
+          diagnoses: [
+            { errorCode: 'E2', isPrimary: true, notes: 'Smoke test diagnosis' },
+          ],
+        }),
+      }
+    );
+    const diagBody = await diagRes.json().catch(() => ({}));
+    assert(
+      diagRes.status === 200,
+      `diagnosis status=${diagRes.status} body=${JSON.stringify(diagBody)}`
+    );
+    console.log('[smoke] 5/7 diagnosis PATCH OK');
+
+    // 6. Reviews today
+    const revRes = await req('/api/v1/reviews/today');
+    assert(revRes.status === 200, `reviews/today status=${revRes.status}`);
+    console.log('[smoke] 6/7 reviews/today OK');
+
+    // 7. Analytics overview
+    const anaRes = await req('/api/v1/analytics/overview');
+    const anaBody = (await anaRes.json()) as { totalResponses?: number };
+    assert(anaRes.status === 200, `analytics/overview status=${anaRes.status}`);
+    assert(
+      typeof anaBody.totalResponses === 'number' && anaBody.totalResponses >= 1,
+      `totalResponses esperado >= 1, recebido ${anaBody.totalResponses}`
+    );
+    console.log(
+      `[smoke] 7/7 analytics/overview OK (totalResponses=${anaBody.totalResponses})`
+    );
+
+    // 8. Optional question reports flow
+    if (WITH_REPORTS) {
+      const createRepRes = await req(
+        `/api/v1/questions/${firstItem.questionId}/reports`,
+        {
+          method: 'POST',
+          body: JSON.stringify({
+            questionVersionId: firstItem.questionVersionId,
+            category: 'enunciado',
+            description: 'Smoke test report creation.',
+          }),
+        }
+      );
+      const createRepBody = (await createRepRes.json()) as {
+        reportId?: string;
+        status?: string;
+      };
+      assert(
+        createRepRes.status === 201,
+        `create report status=${createRepRes.status} body=${JSON.stringify(createRepBody)}`
+      );
+      assert(createRepBody.reportId, 'reportId ausente.');
+      assert(createRepBody.status === 'open', 'status inicial deveria ser open.');
+
+      // Promote ONLY the synthetic smoke test user to admin for triage test
+      await db
+        .update(users)
+        .set({ role: 'admin' })
+        .where(eq(users.email, testEmail));
+
+      const listRepRes = await req('/api/v1/reports?status=open');
+      const listRepBody = (await listRepRes.json()) as {
+        reports?: Array<{ id: string }>;
+        openCount?: number;
+      };
+      assert(
+        listRepRes.status === 200,
+        `list reports status=${listRepRes.status}`
+      );
+      assert(
+        Array.isArray(listRepBody.reports) &&
+          listRepBody.reports.some((r) => r.id === createRepBody.reportId),
+        'report criado não apareceu na fila open.'
+      );
+
+      const patchRepRes = await req(`/api/v1/reports/${createRepBody.reportId}`, {
+        method: 'PATCH',
+        body: JSON.stringify({
+          status: 'resolved',
+          resolutionNotes: 'Verificado no smoke test.',
+        }),
+      });
+      const patchRepBody = (await patchRepRes.json()) as { status?: string };
+      assert(
+        patchRepRes.status === 200,
+        `patch report status=${patchRepRes.status}`
+      );
+      assert(
+        patchRepBody.status === 'resolved',
+        `status esperado resolved, recebido ${patchRepBody.status}`
+      );
+      console.log('[smoke] 8/8 question_reports POST+GET+PATCH OK');
+    }
+
+    console.log('[smoke] SUCESSO TOTAL');
+  } finally {
+    const deleted = await db
+      .delete(users)
+      .where(eq(users.email, testEmail))
+      .returning({ id: users.id });
+    console.log(
+      `[smoke] cleanup: removido(s) ${deleted.length} usuário(s) sintético(s) (${testEmail})`
+    );
+  }
+}
+
+main()
+  .then(() => process.exit(0))
+  .catch((err) => {
+    console.error('[smoke] FALHOU:', err instanceof Error ? err.message : err);
+    process.exit(1);
+  });

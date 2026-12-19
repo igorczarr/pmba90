@@ -1,0 +1,1731 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Igualdade Racial e de Gênero)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-IRG-001",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 1,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 105,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Constituição Federal de 1988 estabelece diretrizes estruturantes para o enfrentamento do racismo no ordenamento jurídico brasileiro. Acerca do tratamento constitucional conferido ao crime de racismo e às relações internacionais, assinale a alternativa correta.",
+      "objectiveExplanation": "Nos termos do art. 5º, XLII, da CF/88, a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei, além de o repúdio ao terrorismo e ao racismo integrar os princípios das relações internacionais (art. 4º, VIII).",
+      "deepExplanation": "A Constituição Federal de 1988 trata a temática racial em diferentes planos: (1) como objetivo fundamental da República, ao promover o bem de todos sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação (art. 3º, IV); (2) como princípio regente das relações internacionais, prevendo o repúdio ao terrorismo e ao racismo (art. 4º, VIII); e (3) no rol dos direitos e garantias individuais, definindo a prática do racismo como crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei (art. 5º, XLII). Ao contrário da tortura e dos crimes hediondos (art. 5º, XLIII), o racismo não é classificado constitucionalmente como insuscetível de graça ou anistia — sua nota distintiva, compartilhada apenas com a ação de grupos armados (art. 5º, XLIV), é a imprescritibilidade.",
+      "legalFoundation": "Arts. 3º, IV; 4º, VIII; e 5º, XLII, XLIII e XLIV, da Constituição Federal de 1988.",
+      "resolutionStrategy": "1) Identifique o núcleo do comando: tratamento constitucional do racismo e relações internacionais. 2) Separe as regras do inciso XLII (racismo: inafiançável, imprescritível, reclusão) das do inciso XLIII (3TH: inafiançável e insuscetível de graça/anistia). 3) Confirme o art. 4º, VIII (repúdio ao terrorismo e ao racismo).",
+      "trapAnalysis": "A banca costuma misturar os incisos XLII e XLIII do art. 5º da CF/88, atribuindo ao racismo a pena de detenção ou a condição de crime prescritível e insuscetível de anistia.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de detenção, admitindo-se substituição automática por multa.",
+          "distractorAnalysis": "Errada. O art. 5º, XLII, da CF/88 comina expressamente pena de reclusão, e não de detenção, além de não prever substituição automática por multa."
+        },
+        {
+          "letter": "B",
+          "text": "A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei, figurando o repúdio ao racismo como princípio das relações internacionais do Brasil.",
+          "distractorAnalysis": "Correta. Reproduz fielmente o art. 5º, XLII, e o art. 4º, VIII, ambos da Constituição Federal de 1988."
+        },
+        {
+          "letter": "C",
+          "text": "A prática do racismo é crime inafiançável e prescritível, cuja pretensão punitiva extingue-se no prazo máximo de vinte anos contados do fato.",
+          "distractorAnalysis": "Errada. O racismo é expressamente imprescritível segundo o art. 5º, XLII, da CF/88, não se extinguindo a punibilidade pelo decurso do tempo."
+        },
+        {
+          "letter": "D",
+          "text": "O repúdio ao racismo integra exclusivamente os fundamentos da República Federativa do Brasil previstos no art. 1º da Constituição Federal.",
+          "distractorAnalysis": "Errada. O repúdio ao terrorismo e ao racismo está no art. 4º, VIII, que trata dos princípios das relações internacionais; o art. 1º elenca soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político."
+        },
+        {
+          "letter": "E",
+          "text": "O racismo é expressamente equiparado aos crimes hediondos no art. 5º, XLIII, sendo afiançável na fase policial mediante autorização judicial.",
+          "distractorAnalysis": "Errada. O racismo não está no art. 5º, XLIII (destinado a tortura, tráfico, terrorismo e hediondos) e é inafiançável em qualquer fase."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Conforme os arts. 4º, VIII, e 5º, XLII, da CF/88, o Brasil rege-se nas relações internacionais pelo repúdio ao racismo, cuja prática constitui crime inafiançável e imprescritível, sujeito à pena de reclusão."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-002",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 2,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a proteção constitucional das comunidades remanescentes de quilombos e do patrimônio cultural afro-brasileiro, à luz da Constituição Federal de 1988 e do Ato das Disposições Constitucionais Transitórias (ADCT), assinale a alternativa correta.",
+      "objectiveExplanation": "O art. 216, § 5º, da CF/88 determina o tombamento de todos os documentos e sítios detentores de reminiscências históricas dos antigos quilombos, enquanto o art. 68 do ADCT assegura aos remanescentes ocupantes a propriedade definitiva de suas terras.",
+      "deepExplanation": "A Constituição de 1988 reconheceu o papel histórico e cultural das populações negras e quilombolas em dispositivos complementares: o art. 215, § 1º, obriga o Estado a proteger as manifestações das culturas populares, indígenas e afro-brasileiras; o art. 216, § 5º, determina o tombamento constitucional direto de todos os documentos e sítios detentores de reminiscências históricas dos antigos quilombos; e o art. 68 do ADCT reconhece aos remanescentes das comunidades dos quilombos que estejam ocupando suas terras a propriedade definitiva, impondo ao Estado o dever de emitir-lhes os títulos respectivos. Observe que o tombamento previsto no § 5º independe de lei complementar posterior e decorre do próprio texto constitucional.",
+      "legalFoundation": "Arts. 215, § 1º, e 216, § 5º, da Constituição Federal de 1988; art. 68 do ADCT.",
+      "resolutionStrategy": "1) Diferencie proteção de manifestações culturais (art. 215, § 1º), tombamento de documentos e sítios de quilombos (art. 216, § 5º) e titularidade definitiva das terras ocupadas (art. 68 do ADCT). 2) Descarte alternativas que falem em concessão precária, prazo de 10 anos ou mera posse sem título.",
+      "trapAnalysis": "A armadilha recorrente é trocar 'propriedade definitiva' (art. 68 do ADCT) por 'posse temporária', 'usufruto precário' ou 'concessão real de uso condicionada ao pagamento de foro'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O art. 68 do ADCT assegura aos remanescentes das comunidades dos quilombos apenas o direito real de uso precário das terras, vedada a emissão de título definitivo de propriedade.",
+          "distractorAnalysis": "Errada. O art. 68 do ADCT reconhece expressamente a propriedade definitiva aos remanescentes ocupantes, cabendo ao Estado emitir os títulos respectivos."
+        },
+        {
+          "letter": "B",
+          "text": "O tombamento dos documentos e sítios detentores de reminiscências históricas dos antigos quilombos depende de prévia aprovação por plebiscito estadual.",
+          "distractorAnalysis": "Errada. O art. 216, § 5º, da CF/88 determina diretamente o tombamento, sem exigir plebiscito estadual."
+        },
+        {
+          "letter": "C",
+          "text": "A proteção constitucional das manifestações culturais afro-brasileiras restringe-se àquelas declaradas patrimônio material pela UNESCO.",
+          "distractorAnalysis": "Errada. O art. 215, § 1º, impõe ao Estado proteger as manifestações das culturas populares, indígenas e afro-brasileiras independentemente de chancela internacional."
+        },
+        {
+          "letter": "D",
+          "text": "Os títulos de propriedade quilombola previstos no ADCT só podem ser emitidos após comprovação de ocupação individual por cada morador pelo prazo mínimo de 50 anos.",
+          "distractorAnalysis": "Errada. O art. 68 do ADCT não impõe prazo de 50 anos nem titulação individual como condição para o reconhecimento da propriedade definitiva."
+        },
+        {
+          "letter": "E",
+          "text": "Ficam tombados todos os documentos e os sítios detentores de reminiscências históricas dos antigos quilombos, sendo reconhecida a propriedade definitiva das terras ocupadas pelos seus remanescentes, com emissão dos títulos respectivos pelo Estado.",
+          "distractorAnalysis": "Correta. Combina com exatidão o teor do art. 216, § 5º, da CF/88 e do art. 68 do ADCT."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 216, § 5º, da CF/88 impõe o tombamento dos documentos e sítios históricos dos antigos quilombos, e o art. 68 do ADCT assegura a propriedade definitiva e a titulação estatal das terras ocupadas por seus remanescentes."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-003",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 3,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 95,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que indica corretamente um dos objetivos fundamentais da República Federativa do Brasil diretamente relacionado ao enfrentamento das discriminações raciais e de gênero na Constituição Federal de 1988.",
+      "objectiveExplanation": "O art. 3º, IV, da CF/88 estabelece como objetivo fundamental da República promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.",
+      "deepExplanation": "Os objetivos fundamentais da República estão listados no art. 3º da CF/88 e funcionam como normas programáticas orientadoras de toda política pública antidiscriminatória: I – construir uma sociedade livre, justa e solidária; II – garantir o desenvolvimento nacional; III – erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; e IV – promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação. As bancas costumam confundir os fundamentos (art. 1º), os objetivos fundamentais (art. 3º) e os princípios das relações internacionais (art. 4º).",
+      "legalFoundation": "Art. 3º, IV, da Constituição Federal de 1988.",
+      "resolutionStrategy": "1) Reconheça o mnemônico dos objetivos (verbos no infinitivo: construir, garantir, erradicar, promover). 2) Verifique a redação exata do inciso IV (origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação). 3) Elimine itens de outros artigos.",
+      "trapAnalysis": "Distratores trocam o verbo para 'erradicar' ou misturam com o art. 1º (fundamentos) ou art. 4º (relações internacionais), além de restringir o alcance a apenas algumas formas de discriminação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o art. 3º, IV, da Constituição Federal de 1988."
+        },
+        {
+          "letter": "B",
+          "text": "Garantir o repúdio ao terrorismo e ao racismo como único objetivo interno de segurança pública da União.",
+          "distractorAnalysis": "Errada. O repúdio ao terrorismo e ao racismo é princípio das relações internacionais (art. 4º, VIII), não objetivo do art. 3º nem restrito à segurança pública."
+        },
+        {
+          "letter": "C",
+          "text": "Assegurar a igualdade apenas formal entre os cidadãos, vedando expressamente ações afirmativas de promoção étnico-racial.",
+          "distractorAnalysis": "Errada. A Constituição consagra a igualdade material e autoriza políticas e ações afirmativas voltadas à superação de desigualdades históricas."
+        },
+        {
+          "letter": "D",
+          "text": "Construir uma sociedade livre de conflitos ideológicos, garantindo privilégios de nascimento em razão de mérito histórico.",
+          "distractorAnalysis": "Errada. A redação do art. 3º, I, é 'construir uma sociedade livre, justa e solidária', sendo vedados privilégios de nascimento."
+        },
+        {
+          "letter": "E",
+          "text": "Erradicar o racismo exclusivamente por meio de sanções civis e administrativas, afastando a tutela penal.",
+          "distractorAnalysis": "Errada. O próprio texto constitucional determina a criminalização do racismo no art. 5º, XLII, com pena de reclusão."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 3º, IV, da CF/88 consagra expressamente como objetivo fundamental promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-004",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01",
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 4,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na atuação policial e na formulação de políticas públicas sob a ótica da Constituição Federal de 1988, distingue-se a igualdade formal da igualdade material (substantiva). Sob o prisma da igualdade material e da interseccionalidade, assinale a alternativa correta.",
+      "objectiveExplanation": "A igualdade material autoriza o tratamento diferenciado na medida das desigualdades históricas e estruturais para alcançar equidade real, e a interseccionalidade analisa como marcadores sociais (raça, gênero, classe) se sobrepõem agravando vulnerabilidades.",
+      "deepExplanation": "A igualdade formal (perante a lei) impede arbitrariedades diretas da norma; já a igualdade material (na lei) impõe ao Estado adotar medidas positivas — como ações afirmativas, cotas e atendimento especializado — para corrigir desigualdades históricas acumuladas. No campo dos direitos humanos e da segurança pública, a interseccionalidade (termo cunhado por Kimberlé Crenshaw) evidencia que opressões como racismo e machismo não atuam apenas de modo paralelo, mas se entrecruzam de forma específica, gerando impactos particulares sobre mulheres negras, quilombolas ou em situação de vulnerabilidade socioeconômica.",
+      "legalFoundation": "Arts. 3º, III e IV; e 5º, caput e I, da Constituição Federal de 1988; jurisprudência do STF (ADPF 186 e ADC 41).",
+      "resolutionStrategy": "1) Reconheça que igualdade material = tratar desigualmente os desiguais na medida de suas desigualdades. 2) Identifique o conceito de interseccionalidade como interação simultânea de múltiplos eixos de discriminação. 3) Elimine alternativas que tratem cotas como inconstitucionais.",
+      "trapAnalysis": "A banca costuma sugerir que a igualdade constitucional proíbe qualquer distinção legal ou que a interseccionalidade significa apenas somar dois tipos de crime penal na dosimetria.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A igualdade formal veda integralmente a adoção de cotas raciais ou de gênero, motivo pelo qual o STF julgou inconstitucionais todas as ações afirmativas no serviço público.",
+          "distractorAnalysis": "Errada. O STF declarou constitucionais tanto as cotas raciais em universidades (ADPF 186) quanto nos concursos públicos federais (ADC 41)."
+        },
+        {
+          "letter": "B",
+          "text": "O conceito de interseccionalidade corresponde à aplicação cumulativa obrigatória da pena do art. 2º-A da Lei nº 7.716/1989 com o art. 121-A do Código Penal em toda abordagem policial.",
+          "distractorAnalysis": "Errada. Interseccionalidade é categoria analítica sociológica e jurídica que identifica a sobreposição de discriminações (como raça e gênero), não uma regra de concurso material obrigatório de crimes."
+        },
+        {
+          "letter": "C",
+          "text": "A igualdade material admite e exige ações positivas para superar desigualdades históricas, enquanto a interseccionalidade permite compreender os efeitos específicos da sobreposição de discriminações como raça, gênero e classe.",
+          "distractorAnalysis": "Correta. Sintetiza adequadamente a igualdade substantiva adotada pela CF/88 e o conceito contemporâneo de interseccionalidade aplicado às políticas públicas."
+        },
+        {
+          "letter": "D",
+          "text": "No atendimento policial, a igualdade material determina que vítimas de violência doméstica e racial recebam tratamento estritamente idêntico ao de vítimas de delitos patrimoniais comuns, sem protocolos especializados.",
+          "distractorAnalysis": "Errada. Justamente pela igualdade material justificam-se protocolos especializados, acolhimento humanizado e proteção diferenciada a grupos vulnerabilizados."
+        },
+        {
+          "letter": "E",
+          "text": "As desigualdades de gênero e raça atuam sempre de maneira isolada e independente, sendo cientificamente inadequado considerar sua interação na formulação de políticas estaduais.",
+          "distractorAnalysis": "Errada. A perspectiva interseccional demonstra precisamente o oposto: os marcadores sociais interagem produzindo vulnerabilidades agravadas e específicas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A igualdade material (arts. 3º e 5º da CF/88) legitima medidas positivas de reparação e promoção da equidade, e a interseccionalidade analisa a interação simultânea de marcadores como raça, gênero e classe."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-005",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 5,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma discussão em via pública na cidade de Salvador, Marcos e Tiago ofenderam diretamente a dignidade de Paulo, chamando-o reiteradamente de expressões pejorativas alusivas à cor de sua pele. A vítima compareceu à delegacia apenas oito meses após o fato para relatar o ocorrido. À luz da Lei nº 7.716/1989, com a redação conferida pela Lei nº 14.532/2023, assinale a alternativa correta.",
+      "objectiveExplanation": "A conduta configura injúria racial tipificada no art. 2º-A da Lei nº 7.716/1989 (reclusão de 2 a 5 anos e multa), com aumento de metade pelo concurso de duas pessoas (parágrafo único), sendo crime imprescritível, inafiançável e de ação penal pública incondicionada.",
+      "deepExplanation": "Com a Lei nº 14.532/2023, a injúria racial deixou o art. 140, § 3º, do Código Penal e passou a integrar expressamente a Lei de Crimes Raciais (art. 2º-A da Lei nº 7.716/1989). Por se tratar de crime de racismo em sentido amplo, submete-se ao regime constitucional do art. 5º, XLII, da CF/88: inafiançabilidade, imprescritibilidade e pena de reclusão (de 2 a 5 anos, e multa). Além disso, o parágrafo único do art. 2º-A prevê aumento de pena de metade se o crime for cometido mediante concurso de 2 ou mais pessoas. Quanto à ação penal, é pública incondicionada, de modo que o decurso de oito meses não acarreta decadência.",
+      "legalFoundation": "Art. 2º-A, caput e parágrafo único, da Lei nº 7.716/1989 (incluído pela Lei nº 14.532/2023); art. 5º, XLII, da CF/88.",
+      "resolutionStrategy": "1) Reconheça a ofensa direcionada à dignidade de pessoa determinada em razão da cor = injúria racial. 2) Aplique a legislação vigente: art. 2º-A da Lei nº 7.716/1989 (não mais art. 140, § 3º, CP). 3) Some os efeitos: ação pública incondicionada (sem decadência em 6 meses), imprescritível, inafiançável e aumento de metade pelo concurso de 2 pessoas.",
+      "trapAnalysis": "A clássica armadilha de banca desatualizada é cobrar a decadência em 6 meses (regra antiga de ação pública condicionada) ou enquadrar a conduta no art. 140, § 3º, do CP com pena de 1 a 3 anos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Operou-se a decadência do direito de representação, pois se trata de ação penal pública condicionada com prazo de seis meses contados da autoria.",
+          "distractorAnalysis": "Errada. A injúria racial do art. 2º-A da Lei nº 7.716/1989 é crime de ação penal pública incondicionada, não se sujeitando a representação nem ao prazo decadencial de seis meses."
+        },
+        {
+          "letter": "B",
+          "text": "A conduta permanece tipificada exclusivamente no art. 140, § 3º, do Código Penal, sendo afiançável pelo delegado e sujeita à pena de reclusão de 1 a 3 anos.",
+          "distractorAnalysis": "Errada. A Lei nº 14.532/2023 retirou a injúria por raça, cor, etnia ou procedência nacional do art. 140, § 3º, do CP (que ficou restrito a religião, idoso ou deficiência) e a transferiu para o art. 2º-A da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "C",
+          "text": "Trata-se de injúria racial simples, cuja pena de detenção de 2 a 5 anos é aumentada de um terço quando praticada por duas pessoas.",
+          "distractorAnalysis": "Errada. A pena do art. 2º-A é de reclusão (não detenção) de 2 a 5 anos e multa, e o aumento pelo concurso de 2 ou mais pessoas é de metade (não de um terço)."
+        },
+        {
+          "letter": "D",
+          "text": "O fato configura o crime de injúria racial do art. 2º-A da Lei nº 7.716/1989, de ação penal pública incondicionada, imprescritível e inafiançável, com pena de reclusão de 2 a 5 anos e multa, aumentada de metade pelo concurso de duas pessoas.",
+          "distractorAnalysis": "Correta. Aplica integralmente o art. 2º-A, caput e parágrafo único, da Lei nº 7.716/1989, combinando tipo penal, pena, causa de aumento e natureza da ação penal."
+        },
+        {
+          "letter": "E",
+          "text": "Não há crime de injúria racial porque a ofensa não foi proferida por meio de rede social ou plataforma digital de ampla divulgação.",
+          "distractorAnalysis": "Errada. O art. 2º-A não exige meio digital para sua consumação; a ofensa presencial já perfaz integralmente o tipo penal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Com a Lei nº 14.532/2023, a injúria racial integra o art. 2º-A da Lei nº 7.716/1989 (reclusão de 2 a 5 anos e multa, ação pública incondicionada, inafiançável e imprescritível), incidindo aumento de metade no concurso de duas ou mais pessoas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-006",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 6,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Após a alteração promovida pela Lei nº 14.532/2023 no art. 140, § 3º, do Código Penal e na Lei nº 7.716/1989, assinale a alternativa que apresenta corretamente a distinção vigente entre a injúria racial (art. 2º-A da Lei nº 7.716/1989) e a injúria qualificada que permaneceu no Código Penal.",
+      "objectiveExplanation": "Após a Lei nº 14.532/2023, permaneceram no art. 140, § 3º, do Código Penal apenas as ofensas referentes a religião ou à condição de pessoa idosa ou com deficiência; já as ofensas em razão de raça, cor, etnia ou procedência nacional migraram para o art. 2º-A da Lei nº 7.716/1989.",
+      "deepExplanation": "A comparação exata entre os dois tipos penais é um dos pontos mais cobrados em concursos policiais desde 2023. No art. 2º-A da Lei nº 7.716/1989 (reclusão, de 2 a 5 anos, e multa), figuram os elementos: raça, cor, etnia ou procedência nacional — sem inclusão do termo 'religião' no caput do art. 2º-A. No art. 140, § 3º, do Código Penal (reclusão, de 1 a 3 anos, e multa), permaneceram os elementos: religião ou condição de pessoa idosa ou com deficiência. Note ainda que o art. 20 da Lei nº 7.716/1989 continua abrangendo 'religião' quando a conduta é praticar, induzir ou incitar discriminação ou preconceito.",
+      "legalFoundation": "Art. 2º-A da Lei nº 7.716/1989 e art. 140, § 3º, do Código Penal (com redação dada pela Lei nº 14.532/2023).",
+      "resolutionStrategy": "1) Liste os 4 elementos do art. 2º-A (raça, cor, etnia, procedência nacional). 2) Liste os 3 elementos remanescentes no art. 140, § 3º, CP (religião, pessoa idosa, pessoa com deficiência). 3) Compare as penas: 2 a 5 anos (Lei 7.716) x 1 a 3 anos (CP).",
+      "trapAnalysis": "A pegadinha mais sutil da FCC/IBFC é incluir 'religião' no art. 2º-A da Lei nº 7.716/1989 ou incluir 'procedência nacional' no art. 140, § 3º, do CP.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O art. 2º-A da Lei nº 7.716/1989 abrange raça, cor, etnia, religião, pessoa idosa e pessoa com deficiência, tendo sido revogado integralmente o art. 140, § 3º, do Código Penal.",
+          "distractorAnalysis": "Errada. O art. 140, § 3º, do CP não foi revogado; continua vigente para religião, pessoa idosa e pessoa com deficiência."
+        },
+        {
+          "letter": "B",
+          "text": "O art. 2º-A da Lei nº 7.716/1989 refere-se a raça, cor, etnia ou procedência nacional, enquanto o art. 140, § 3º, do Código Penal permaneceu aplicável a religião ou à condição de pessoa idosa ou com deficiência.",
+          "distractorAnalysis": "Correta. Espelha com exatidão a divisão legislativa promovida pela Lei nº 14.532/2023."
+        },
+        {
+          "letter": "C",
+          "text": "A procedência nacional permaneceu exclusivamente no art. 140, § 3º, do Código Penal, enquanto religião migrou para o art. 2º-A da Lei nº 7.716/1989.",
+          "distractorAnalysis": "Errada. Os núcleos foram invertidos: procedência nacional foi para o art. 2º-A da Lei nº 7.716/1989 e religião permaneceu no art. 140, § 3º, do CP."
+        },
+        {
+          "letter": "D",
+          "text": "Ambos os dispositivos preveem pena idêntica de reclusão de 2 a 5 anos e multa, diferenciando-se apenas pela espécie de ação penal.",
+          "distractorAnalysis": "Errada. As penas são distintas: o art. 2º-A prevê reclusão de 2 a 5 anos e multa, ao passo que o art. 140, § 3º, do CP prevê reclusão de 1 a 3 anos e multa."
+        },
+        {
+          "letter": "E",
+          "text": "A injúria contra pessoa idosa ou com deficiência passou a ser considerada crime imprescritível e inafiançável por força do art. 2º-A da Lei nº 7.716/1989.",
+          "distractorAnalysis": "Errada. Essas hipóteses continuam no art. 140, § 3º, do Código Penal, não sendo alcançadas pelo regime da imprescritibilidade do racismo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A Lei nº 14.532/2023 inseriu no art. 2º-A da Lei nº 7.716/1989 a injúria em razão de raça, cor, etnia ou procedência nacional (2 a 5 anos), mantendo no art. 140, § 3º, do CP religião, pessoa idosa e pessoa com deficiência (1 a 3 anos)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-007",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 7,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Durante uma partida oficial de futebol em estádio aberto ao público em Feira de Santana, um torcedor proferiu ofensas e gestos discriminatórios de cunho racial direcionados a um atleta visitante. Conforme a Lei nº 7.716/1989, com redação dada pela Lei nº 14.532/2023, acerca da punição penal aplicável aos crimes do art. 20 cometidos nesse contexto esportivo, assinale a alternativa correta.",
+      "objectiveExplanation": "Nos termos do art. 20, § 2º-A, da Lei nº 7.716/1989, se o crime do art. 20 for cometido em contexto de atividades esportivas, religiosas, artísticas ou culturais destinadas ao público, a pena é de reclusão de 2 a 5 anos e proibição de frequência, por 3 anos, a locais destinados a essas práticas.",
+      "deepExplanation": "A Lei nº 14.532/2023 inseriu o § 2º-A ao art. 20 da Lei nº 7.716/1989 para punir com maior rigor a discriminação ou o preconceito praticados no contexto de atividades esportivas, religiosas, artísticas ou culturais destinadas ao público. Além de elevar a pena privativa de liberdade para reclusão de 2 a 5 anos (no caput é de 1 a 3 anos e multa), o legislador previu sanção acessória específica: a proibição de frequência, por 3 anos, a locais destinados a práticas esportivas, artísticas ou culturais destinadas ao público, conforme o caso. Atenção ao prazo exato (3 anos) e ao fato de a proibição abarcar locais esportivos, artísticos ou culturais.",
+      "legalFoundation": "Art. 20, § 2º-A, da Lei nº 7.716/1989 (incluído pela Lei nº 14.532/2023).",
+      "resolutionStrategy": "1) Identifique o contexto: atividade esportiva destinada ao público. 2) Aplique o art. 20, § 2º-A: pena de reclusão de 2 a 5 anos + proibição de frequência. 3) Confirme o prazo da proibição de frequência: 3 anos.",
+      "trapAnalysis": "A banca costuma alterar o prazo de proibição de frequência (de 3 anos para 1, 2 ou 5 anos) ou trocar a pena de reclusão de 2 a 5 anos por detenção ou simples multa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reclusão de 2 a 5 anos e proibição de frequência, por 3 anos, a locais destinados a práticas esportivas, artísticas ou culturais destinadas ao público, conforme o caso.",
+          "distractorAnalysis": "Correta. Corresponde literalmente ao preceito secundário do art. 20, § 2º-A, da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "B",
+          "text": "Reclusão de 1 a 3 anos e proibição vitalícia de ingressar em qualquer estádio de futebol ou ginásio esportivo do território nacional.",
+          "distractorAnalysis": "Errada. A pena privativa de liberdade no § 2º-A é elevada para 2 a 5 anos, e a proibição de frequência tem prazo certo de 3 anos, não vitalício."
+        },
+        {
+          "letter": "C",
+          "text": "Detenção de 2 a 5 anos e prestação pecuniária em favor da entidade desportiva anfitriã, vedada a restrição de acesso aos estádios.",
+          "distractorAnalysis": "Errada. A pena é de reclusão (não detenção) e a lei impõe expressamente a proibição de frequência por 3 anos."
+        },
+        {
+          "letter": "D",
+          "text": "Reclusão de 3 a 6 anos e suspensão dos direitos políticos por 5 anos, sem previsão de proibição de frequência a eventos culturais.",
+          "distractorAnalysis": "Errada. Não há pena de 3 a 6 anos nem suspensão de direitos políticos prevista no § 2º-A; a sanção específica é a proibição de frequência por 3 anos."
+        },
+        {
+          "letter": "E",
+          "text": "Advertência judicial na primeira ocorrência e proibição de frequência por 1 ano apenas nos casos de reincidência específica.",
+          "distractorAnalysis": "Errada. Trata-se de crime grave punido com reclusão de 2 a 5 anos e proibição de frequência por 3 anos já na primeira condenação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 20, § 2º-A, da Lei nº 7.716/1989 comina reclusão de 2 a 5 anos e proibição de frequência por 3 anos aos locais esportivos, artísticos ou culturais destinados ao público."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-008",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 8,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 14.532/2023 incluiu na Lei nº 7.716/1989 os arts. 20-A e 20-B, que criam causas de aumento de pena específicas para o chamado 'racismo recreativo' e para crimes praticados por funcionário público. A respeito dessas duas causas de aumento, assinale a alternativa correta.",
+      "objectiveExplanation": "Tanto no art. 20-A (contexto de descontração, diversão ou recreação) quanto no art. 20-B (funcionário público no exercício ou a pretexto de exercer suas funções), a pena é aumentada de 1/3 até a metade.",
+      "deepExplanation": "A legislação penal antidiscriminatória foi substancialmente atualizada pela Lei nº 14.532/2023. O art. 20-A prevê que os crimes previstos na Lei nº 7.716/1989 terão as penas aumentadas de 1/3 até a metade quando ocorrerem em contexto ou com intuito de descontração, diversão ou recreação (combatendo a banalização de ofensas sob a justificativa de 'brincadeira' ou 'piada'). Já o art. 20-B determina aumento de 1/3 até a metade para os crimes dos arts. 2º-A e 20 quando praticados por funcionário público (no conceito amplo do Código Penal, art. 327) no exercício de suas funções ou a pretexto de exercê-las — dispositivo de altíssima relevância para provas da Polícia Militar.",
+      "legalFoundation": "Arts. 20-A e 20-B da Lei nº 7.716/1989 (incluídos pela Lei nº 14.532/2023).",
+      "resolutionStrategy": "1) Verifique o quantum de aumento em ambos os artigos: 1/3 até a metade. 2) Note o escopo: art. 20-A vale para todos os crimes da Lei; art. 20-B menciona expressamente os arts. 2º-A e 20. 3) Elimine alternativas que tratem humor como excludente de ilicitude.",
+      "trapAnalysis": "A banca costuma trocar a fração (de '1/3 até a metade' para 'dobro' ou '1/6 a 1/3') ou afirmar que a intenção de humor/recreação afasta o dolo do crime racial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quando a ofensa racial ocorre com intuito de descontração ou diversão, afasta-se a tipicidade penal por ausência de dolo específico de discriminar.",
+          "distractorAnalysis": "Errada. O intuito de descontração, diversão ou recreação não afasta o crime; pelo contrário, agrava a punição por força do art. 20-A."
+        },
+        {
+          "letter": "B",
+          "text": "O aumento de pena do art. 20-B aplica-se apenas a servidores civis efetivos, excluindo militares e ocupantes de função pública temporária.",
+          "distractorAnalysis": "Errada. O art. 20-B remete expressamente à definição de funcionário público do Código Penal (art. 327), que abrange quem exerce cargo, emprego ou função pública, mesmo transitoriamente."
+        },
+        {
+          "letter": "C",
+          "text": "No racismo recreativo (art. 20-A), a pena é aumentada em dobro; já na prática por funcionário público (art. 20-B), o aumento é de apenas um sexto.",
+          "distractorAnalysis": "Errada. Em ambos os dispositivos (arts. 20-A e 20-B), a fração de aumento de pena é idêntica: de 1/3 até a metade."
+        },
+        {
+          "letter": "D",
+          "text": "O aumento previsto para o funcionário público só incide se o agente praticar o crime exclusivamente dentro da repartição e durante o horário de expediente.",
+          "distractorAnalysis": "Errada. O art. 20-B alcança o agente tanto no exercício de suas funções quanto 'a pretexto de exercê-las'."
+        },
+        {
+          "letter": "E",
+          "text": "As penas aumentam-se de 1/3 até a metade quando os crimes previstos na Lei ocorrem em contexto ou com intuito de descontração, diversão ou recreação (art. 20-A), e também nos crimes dos arts. 2º-A e 20 quando praticados por funcionário público no exercício das funções ou a pretexto de exercê-las (art. 20-B).",
+          "distractorAnalysis": "Correta. Reproduz com rigor literal o conteúdo, o alcance e a fração de aumento dos arts. 20-A e 20-B da Lei nº 7.716/1989."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Conforme os arts. 20-A e 20-B da Lei nº 7.716/1989 (Lei nº 14.532/2023), tanto o racismo recreativo quanto o praticado por funcionário público (arts. 2º-A e 20) no exercício ou a pretexto das funções sofrem aumento de 1/3 até a metade."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-009",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 9,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a interpretação judicial da Lei nº 7.716/1989 e a assistência à vítima durante o processo, previstas respectivamente nos arts. 20-C e 20-D (incluídos pela Lei nº 14.532/2023), assinale a alternativa correta.",
+      "objectiveExplanation": "O art. 20-C determina que o juiz considere discriminatória qualquer atitude ou tratamento que cause constrangimento, humilhação, vergonha, medo ou exposição indevida a pessoa ou grupo minoritário em razão de cor, etnia, religião ou procedência, que usualmente não se dispensaria a outros grupos.",
+      "deepExplanation": "A diretriz hermenêutica do art. 20-C da Lei nº 7.716/1989 consolida o parâmetro objetivo-subjetivo contra o tratamento desigual velado ou indireto: o magistrado deve avaliar se a conduta impôs constrangimento, humilhação, vergonha, medo ou exposição indevida que usualmente não seria dispensada a outros grupos em razão de cor, etnia, religião ou procedência. Por sua vez, o art. 20-D assegura que, em todos os atos processuais, cíveis e criminais, a vítima dos crimes de racismo deverá estar acompanhada de advogado ou defensor público, reforçando a paridade de armas e o acolhimento jurídico.",
+      "legalFoundation": "Arts. 20-C e 20-D da Lei nº 7.716/1989 (incluídos pela Lei nº 14.532/2023).",
+      "resolutionStrategy": "1) Relembre o critério do art. 20-C: tratamento que cause constrangimento/humilhação/vergonha/medo/exposição indevida e não seja usualmente dispensado a outros grupos. 2) Relembre o art. 20-D: acompanhamento por advogado ou defensor público em atos processuais cíveis e criminais.",
+      "trapAnalysis": "A banca costuma restringir a configuração discriminatória a agressão física ou xingamento explícito, negando o alcance do critério de tratamento desigual do art. 20-C.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Somente serão consideradas discriminatórias as atitudes que envolvam violência física grave ou ofensa verbal explícita mediante uso de palavras de baixo calão.",
+          "distractorAnalysis": "Errada. O art. 20-C alcança qualquer atitude ou tratamento que cause constrangimento, humilhação, vergonha, medo ou exposição indevida não dispensado usualmente a outros grupos."
+        },
+        {
+          "letter": "B",
+          "text": "O acompanhamento da vítima por advogado ou defensor público é facultado apenas nas ações cíveis de indenização, sendo proibido na persecução penal.",
+          "distractorAnalysis": "Errada. O art. 20-D estabelece o acompanhamento obrigatório em todos os atos processuais, tanto cíveis quanto criminais."
+        },
+        {
+          "letter": "C",
+          "text": "Na interpretação da lei, o juiz deve considerar discriminatória qualquer atitude ou tratamento dado à pessoa ou a grupos minoritários que cause constrangimento, humilhação, vergonha, medo ou exposição indevida, e que usualmente não se dispensaria a outros grupos em razão da cor, etnia, religião ou procedência.",
+          "distractorAnalysis": "Correta. Transcreve com fidelidade o critério hermenêutico fixado pelo art. 20-C da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "D",
+          "text": "A diretriz do art. 20-C aplica-se exclusivamente à atuação administrativa da polícia, não vinculando a interpretação do Poder Judiciário.",
+          "distractorAnalysis": "Errada. O texto legal dirige-se expressamente ao juiz na interpretação da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "E",
+          "text": "Para aplicar o art. 20-C, exige-se que o ofensor pertença a grupo majoritário distinto e confesse formalmente o ódio racial em juízo.",
+          "distractorAnalysis": "Errada. A lei não exige confissão de ódio nem impõe tal requisito subjetivo de pertencimento do autor."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 20-C da Lei nº 7.716/1989 estabelece expressamente o padrão comparativo de interpretação para reconhecer como discriminatória a conduta que imponha constrangimento, humilhação, vergonha, medo ou exposição indevida não usual a outros grupos."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-010",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 10,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Um servidor público estadual e um proprietário de estabelecimento comercial privado foram condenados definitivamente por crimes previstos na Lei nº 7.716/1989. Com base nos arts. 16 e 18 da referida norma, acerca dos efeitos extrapenais da condenação, assinale a alternativa correta.",
+      "objectiveExplanation": "Constitui efeito da condenação a perda do cargo ou função pública, para o servidor público, e a suspensão do funcionamento do estabelecimento particular por prazo não superior a três meses (art. 16), mas tais efeitos não são automáticos, devendo ser motivadamente declarados na sentença (art. 18).",
+      "deepExplanation": "A Lei nº 7.716/1989 estabelece dois efeitos específicos da condenação no art. 16: (1) a perda do cargo ou função pública, para o servidor público; e (2) a suspensão do funcionamento do estabelecimento particular por prazo não superior a 3 (três) meses. Entretanto, nos termos do art. 18, esses efeitos NÃO são automáticos: devem ser motivadamente declarados na sentença pelo magistrado. Essa é uma das questões clássicas da FCC e da IBFC porque testa simultaneamente o prazo máximo da suspensão (3 meses) e a não automaticidade da perda do cargo.",
+      "legalFoundation": "Arts. 16 e 18 da Lei nº 7.716/1989.",
+      "resolutionStrategy": "1) Recorde os dois efeitos do art. 16: servidor perde o cargo/função; estabelecimento particular é suspenso por até 3 meses. 2) Recorde a trava do art. 18: efeitos NÃO automáticos, exigindo motivação expressa na sentença.",
+      "trapAnalysis": "A banca costuma afirmar que a perda do cargo e a suspensão ocorrem automaticamente após o trânsito em julgado ou alterar o prazo de suspensão para 6 meses, 1 ano ou fechamento definitivo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A perda do cargo público ocorre de forma automática com o trânsito em julgado, dispensando fundamentação específica na sentença condenatória.",
+          "distractorAnalysis": "Errada. O art. 18 da Lei nº 7.716/1989 determina expressamente que os efeitos dos arts. 16 e 17 não são automáticos, devendo ser motivadamente declarados na sentença."
+        },
+        {
+          "letter": "B",
+          "text": "Para o estabelecimento particular, a condenação impõe a cassação definitiva do alvará de funcionamento, proibida a reabertura.",
+          "distractorAnalysis": "Errada. O art. 16 prevê suspensão temporária do funcionamento por prazo não superior a três meses, e não fechamento definitivo."
+        },
+        {
+          "letter": "C",
+          "text": "A suspensão do funcionamento do estabelecimento particular pode ser decretada pelo prazo de até doze meses, automaticamente após a denúncia.",
+          "distractorAnalysis": "Errada. O limite máximo é de três meses (não doze) e exige sentença condenatória motivada (não simples denúncia)."
+        },
+        {
+          "letter": "D",
+          "text": "Constitui efeito da condenação a perda do cargo ou função pública para o servidor público e a suspensão do funcionamento do estabelecimento particular por prazo não superior a três meses, não sendo tais efeitos automáticos e devendo ser motivadamente declarados na sentença.",
+          "distractorAnalysis": "Correta. Consolida exatamente o disposto nos arts. 16 e 18 da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "E",
+          "text": "Os efeitos do art. 16 alcançam somente os crimes cometidos com violência física, não incidindo na hipótese de recusa de atendimento ao consumidor.",
+          "distractorAnalysis": "Errada. O art. 16 aplica-se genericamente às condenações por crimes previstos na Lei nº 7.716/1989, incluindo recusas de atendimento discriminatórias."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Os arts. 16 e 18 da Lei nº 7.716/1989 preveem a perda do cargo/função e a suspensão do estabelecimento por até 3 meses como efeitos não automáticos, exigindo declaração motivada na sentença."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-011",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 11,
+      "questionType": "literalidade_normativa",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei nº 7.716/1989 tipifica crimes resultantes de preconceito de raça ou de cor nas esferas do trabalho, da educação, dos serviços e da convivência social. Todas as condutas a seguir configuram crime previsto expressamente na referida lei, EXCETO:",
+      "objectiveExplanation": "A Lei nº 7.716/1989 tipifica impedimentos ou recusas motivados por preconceito de raça ou cor (arts. 3º a 14). A mera desclassificação técnica objetiva em processo seletivo com critério profissional idôneo, sem discriminação racial, não configura crime.",
+      "deepExplanation": "Entre as figuras típicas da Lei nº 7.716/1989 destacam-se: impedir o acesso ou recusar habilitação à administração pública ou às Forças Armadas (art. 3º); negar ou obstar emprego em empresa privada (art. 4º); recusar ou impedir acesso a estabelecimento comercial (art. 5º); recusar, negar ou impedir inscrição ou ingresso em estabelecimento de ensino público ou privado (art. 6º); impedir o acesso ou recusar hospedagem em hotel ou pensão (art. 7º); e impedir ou obstar o acesso às entradas sociais em edifícios públicos ou residenciais e elevadores (art. 11). Já a seleção pautada em critério técnico e objetivo, alheio à raça ou cor, é exercício regular de direito.",
+      "legalFoundation": "Arts. 3º, 4º, 5º, 6º, 7º e 11 da Lei nº 7.716/1989.",
+      "resolutionStrategy": "1) Atenção ao comando negativo 'EXCETO'. 2) Valide cada alternativa frente aos arts. 3º a 14 da Lei nº 7.716/1989. 3) Identifique a única conduta desprovida de motivação discriminatória.",
+      "trapAnalysis": "Em questões do tipo EXCETO, o candidato apressado lê 'desclassificar candidato' e assinala erro ou ignora que a alternativa A descreve um critério estritamente técnico sem motivação preconceituosa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Desclassificar candidato em processo seletivo de empresa privada exclusivamente por não possuir o registro profissional legalmente exigido para o exercício da profissão regulamentada.",
+          "distractorAnalysis": "Correta (exceção pedida). Trata-se de exigência legal objetiva de qualificação profissional, sem discriminação ou preconceito de raça ou cor."
+        },
+        {
+          "letter": "B",
+          "text": "Impedir ou obstar, por preconceito de raça ou cor, o acesso de alguém às entradas sociais em edifícios públicos ou residenciais e elevadores ou escada de acesso aos mesmos.",
+          "distractorAnalysis": "Errada para o comando EXCETO, pois essa conduta é crime expressamente previsto no art. 11 da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "C",
+          "text": "Recusar, negar ou impedir a inscrição ou ingresso de aluno em estabelecimento de ensino público ou privado de qualquer grau, por preconceito de raça ou cor.",
+          "distractorAnalysis": "Errada para o comando EXCETO, pois configura o crime do art. 6º da Lei nº 7.716/1989 (pena de reclusão de 3 a 5 anos)."
+        },
+        {
+          "letter": "D",
+          "text": "Impedir ou obstar o acesso de alguém, devidamente habilitado, a qualquer cargo da Administração Direta ou Indireta, bem como das concessionárias de serviços públicos, por preconceito de raça ou cor.",
+          "distractorAnalysis": "Errada para o comando EXCETO, pois é crime tipificado no art. 3º da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "E",
+          "text": "Impedir o acesso ou recusar hospedagem em hotel, pensão, estalagem ou qualquer estabelecimento similar, em razão de preconceito de raça ou cor.",
+          "distractorAnalysis": "Errada para o comando EXCETO, pois configura expressamente o crime previsto no art. 7º da Lei nº 7.716/1989."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "A recusa fundada exclusivamente na ausência de habilitação legal obrigatória não constitui crime racial, diferentemente das condutas discriminatórias tipificadas nos arts. 3º, 6º, 7º e 11 da Lei nº 7.716/1989."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-012",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 12,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Em um bairro de Camaçari, um indivíduo derrubou objetos litúrgicos e empregou empurrões contra frequentadores para impedir a realização de uma cerimônia de Candomblé regularmente instalada no local. De acordo com o art. 20, § 2º-B, da Lei nº 7.716/1989 (incluído pela Lei nº 14.532/2023), assinale a alternativa correta.",
+      "objectiveExplanation": "O art. 20, § 2º-B, da Lei nº 7.716/1989 pune quem obstar, impedir ou empregar violência contra quaisquer manifestações ou práticas religiosas com as penas do caput (reclusão de 1 a 3 anos e multa), sem prejuízo da pena correspondente à violência.",
+      "deepExplanation": "Com o acréscimo do § 2º-B ao art. 20 da Lei nº 7.716/1989 pela Lei nº 14.532/2023, o legislador reforçou a tutela penal contra a intolerância e o racismo religioso. Quem obstar, impedir ou empregar violência contra quaisquer manifestações ou práticas religiosas incorre nas penas do caput do art. 20 (reclusão de 1 a 3 anos e multa), 'sem prejuízo da pena correspondente à violência' — ou seja, aplica-se o concurso material de crimes caso haja lesão corporal ou outro delito violento. Além disso, lembre-se de que o crime de praticar ou incitar discriminação em razão de religião é igualmente abrangido pelo art. 20, caput, da Lei nº 7.716/1989.",
+      "legalFoundation": "Art. 20, caput e § 2º-B, da Lei nº 7.716/1989 (incluído pela Lei nº 14.532/2023).",
+      "resolutionStrategy": "1) Reconheça o núcleo do fato: impedir/empregar violência contra manifestação ou prática religiosa. 2) Enquadre no art. 20, § 2º-B, da Lei nº 7.716/1989. 3) Observe a regra de cumulação: sem prejuízo da pena correspondente à violência.",
+      "trapAnalysis": "A armadilha consiste em afirmar que a violência física absorve o crime de discriminação religiosa (consunção obrigatória) ou enquadrar o fato apenas na contravenção de perturbação do sossego.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O fato configura unicamente contravenção penal de perturbação da tranquilidade, pois a Lei nº 7.716/1989 não tutela manifestações religiosas.",
+          "distractorAnalysis": "Errada. Tanto o caput quanto o § 2º-B do art. 20 da Lei nº 7.716/1989 tutelam expressamente as manifestações e práticas religiosas."
+        },
+        {
+          "letter": "B",
+          "text": "A pena correspondente à eventual violência física fica automaticamente absorvida pelo crime do art. 20, § 2º-B, vedada a cumulação punitiva.",
+          "distractorAnalysis": "Errada. O § 2º-B determina expressamente a punição 'sem prejuízo da pena correspondente à violência', admitindo aplicação cumulativa das sanções."
+        },
+        {
+          "letter": "C",
+          "text": "Sem prejuízo da pena correspondente à violência, o agente incorre nas mesmas penas previstas no caput do art. 20 (reclusão de 1 a 3 anos e multa) por obstar, impedir ou empregar violência contra manifestações ou práticas religiosas.",
+          "distractorAnalysis": "Correta. Reflete com exatidão o texto literal do art. 20, § 2º-B, combinado com o caput da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "D",
+          "text": "A tipificação do § 2º-B aplica-se exclusivamente se o ataque ocorrer contra templos formalmente tombados pelo patrimônio histórico nacional.",
+          "distractorAnalysis": "Errada. A norma protege quaisquer manifestações ou práticas religiosas, independentemente de tombamento."
+        },
+        {
+          "letter": "E",
+          "text": "O crime somente se aperfeiçoa mediante representação da autoridade eclesiástica máxima da religião atingida, no prazo de seis meses.",
+          "distractorAnalysis": "Errada. Os crimes previstos na Lei nº 7.716/1989 são de ação penal pública incondicionada, independendo de representação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 20, § 2º-B, da Lei nº 7.716/1989 pune quem obstar, impedir ou empregar violência contra manifestações ou práticas religiosas com as penas do caput (reclusão de 1 a 3 anos e multa), sem prejuízo da pena correspondente à violência."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-013",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 13,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No âmbito da Lei nº 7.716/1989, a fabricação, comercialização, distribuição ou veiculação de símbolos, emblemas, ornamentos, distintivos ou propaganda que utilizem a cruz suástica ou gamada, para fins de divulgação do nazismo, sujeita o agente à pena de:",
+      "objectiveExplanation": "Conforme o art. 20, § 1º, da Lei nº 7.716/1989, a conduta é punida com pena de reclusão de 2 a 5 anos e multa, tratando-se de crime formal que prescinde de prejuízo concreto a vítima determinada.",
+      "deepExplanation": "O art. 20, § 1º, da Lei nº 7.716/1989 tipifica especificamente a apologia ao nazismo mediante a cruz suástica ou gamada: 'Fabricar, comercializar, distribuir ou veicular símbolos, emblemas, ornamentos, distintivos ou propaganda que utilizem a cruz suástica ou gamada, para fins de divulgação do nazismo'. A pena é de reclusão de 2 (dois) a 5 (cinco) anos e multa — superior à do caput (1 a 3 anos e multa). Trata-se de elemento subjetivo especial ('para fins de divulgação do nazismo'), de modo que o uso estritamente histórico, didático ou cinematográfico de denúncia não configura o crime.",
+      "legalFoundation": "Art. 20, § 1º, da Lei nº 7.716/1989.",
+      "resolutionStrategy": "1) Reconheça o tipo específico do § 1º (suástica/gamada para fins de divulgação do nazismo). 2) Confirme a pena: reclusão de 2 a 5 anos e multa. 3) Atenção ao elemento subjetivo: finalidade de divulgação do nazismo.",
+      "trapAnalysis": "A banca costuma trocar a pena de '2 a 5 anos' pela do caput ('1 a 3 anos') ou afirmar que a exibição em aula de história para criticar o regime nazista também é crime.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reclusão de 1 a 3 anos e multa, configurando-se o delito mesmo quando utilizada exclusivamente para fins didáticos e de condenação histórica em sala de aula.",
+          "distractorAnalysis": "Errada. A pena é de 2 a 5 anos (não 1 a 3 anos) e o tipo exige o fim específico de divulgação do nazismo."
+        },
+        {
+          "letter": "B",
+          "text": "Reclusão de 2 a 5 anos e multa, exigindo-se o especial fim de agir consistente na divulgação do nazismo.",
+          "distractorAnalysis": "Correta. Expressa com precisão a sanção e o elemento subjetivo especial do art. 20, § 1º, da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "C",
+          "text": "Detenção de 2 a 5 anos e multa, tratando-se de infração de menor potencial ofensivo sujeita à transação penal.",
+          "distractorAnalysis": "Errada. A pena é de reclusão (não detenção) e supera 2 anos, afastando o conceito de infração de menor potencial ofensivo."
+        },
+        {
+          "letter": "D",
+          "text": "Reclusão de 3 a 6 anos e perda automática dos direitos políticos, aplicável apenas à fabricação industrial em larga escala.",
+          "distractorAnalysis": "Errada. A pena é de 2 a 5 anos e multa, abrangendo também comercializar, distribuir ou veicular, mesmo fora de escala industrial."
+        },
+        {
+          "letter": "E",
+          "text": "Multa isolada na primeira ocorrência e reclusão de 1 a 3 anos apenas em caso de reincidência.",
+          "distractorAnalysis": "Errada. Não há previsão de multa isolada nem de condicionamento à reincidência no art. 20, § 1º."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 20, § 1º, da Lei nº 7.716/1989 pune com reclusão de 2 a 5 anos e multa a fabricação, comercialização, distribuição ou veiculação da cruz suástica ou gamada para fins de divulgação do nazismo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-014",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 14,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quando os crimes de discriminação ou preconceito previstos no caput do art. 20 da Lei nº 7.716/1989 são cometidos por intermédio dos meios de comunicação social, de publicação em redes sociais, da rede mundial de computadores ou de publicação de qualquer natureza, a legislação vigente estabelece que:",
+      "objectiveExplanation": "O art. 20, § 2º, da Lei nº 7.716/1989 prevê pena de reclusão de 2 a 5 anos e multa, e o § 3º autoriza o juiz a determinar, mesmo antes do inquérito policial, o recolhimento imediato ou a busca e apreensão dos exemplares e a cessação das transmissões ou do acesso ao conteúdo.",
+      "deepExplanation": "A Lei nº 14.532/2023 atualizou a redação do art. 20, § 2º, da Lei nº 7.716/1989 para deixar explícita a inclusão de 'publicação em redes sociais, da rede mundial de computadores' ao lado dos meios de comunicação social e publicações de qualquer natureza, mantendo a pena qualificada de reclusão de 2 a 5 anos e multa. Já o § 3º confere ao juiz poder cautelar expresso para determinar, ouvidos o Ministério Público ou a pedido deste, ainda antes do inquérito policial e sob pena de desobediência, o recolhimento imediato ou busca e apreensão dos exemplares, a cessação das transmissões radiofônicas, televisivas, eletrônicas ou da publicação por qualquer meio, e a interdição das mensagens ou páginas de informação na internet.",
+      "legalFoundation": "Art. 20, §§ 2º e 3º, da Lei nº 7.716/1989 (com redação da Lei nº 14.532/2023).",
+      "resolutionStrategy": "1) Verifique a qualificadora do meio virtual/comunicação social: art. 20, § 2º (reclusão de 2 a 5 anos e multa). 2) Confirme o poder cautelar do juiz no § 3º: cabível ainda ANTES do inquérito policial, ouvido ou a pedido do MP.",
+      "trapAnalysis": "A banca costuma afirmar que o recolhimento/retirada do ar só pode ocorrer após o trânsito em julgado ou negar a incidência expressa das redes sociais no art. 20, § 2º.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A retirada de páginas ou publicações discriminatórias na internet somente pode ser ordenada após o trânsito em julgado da sentença penal condenatória.",
+          "distractorAnalysis": "Errada. O art. 20, § 3º, permite ao juiz determinar cautelarmente a cessação e interdição das páginas ainda antes do inquérito policial."
+        },
+        {
+          "letter": "B",
+          "text": "Publicações em redes sociais privadas não se enquadram no § 2º do art. 20, porque a lei alcança apenas emissoras de rádio e televisão aberta.",
+          "distractorAnalysis": "Errada. A Lei nº 14.532/2023 inseriu expressamente 'publicação em redes sociais, da rede mundial de computadores' no art. 20, § 2º."
+        },
+        {
+          "letter": "C",
+          "text": "A pena aplicável é reduzida de um terço quando o agente apaga a postagem antes do recebimento da denúncia.",
+          "distractorAnalysis": "Errada. Não há previsão legal de redução de pena de um terço pela simples exclusão posterior da postagem."
+        },
+        {
+          "letter": "D",
+          "text": "O recolhimento cautelar de exemplares depende de autorização prévia do Congresso Nacional por se tratar de liberdade de imprensa.",
+          "distractorAnalysis": "Errada. Trata-se de ordem judicial (art. 20, § 3º), ouvido ou a pedido do Ministério Público, sem qualquer intervenção do Congresso Nacional."
+        },
+        {
+          "letter": "E",
+          "text": "A pena é de reclusão de 2 a 5 anos e multa, podendo o juiz determinar, ouvido o Ministério Público ou a pedido deste, ainda antes do inquérito policial, o recolhimento imediato, a cessação das transmissões e a interdição das respectivas mensagens ou páginas na internet.",
+          "distractorAnalysis": "Correta. Sintetiza fielmente as disposições dos §§ 2º e 3º do art. 20 da Lei nº 7.716/1989."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "O art. 20, §§ 2º e 3º, da Lei nº 7.716/1989 prevê pena de reclusão de 2 a 5 anos e multa para crimes por meios de comunicação ou redes sociais, além de medidas cautelares judiciais cabíveis antes mesmo do inquérito policial."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-015",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 15,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa correta acerca dos crimes previstos nos arts. 12, 13 e 14 da Lei nº 7.716/1989 (acesso a transportes públicos, serviço nas Forças Armadas e convivência familiar/casamento).",
+      "objectiveExplanation": "A Lei nº 7.716/1989 tipifica expressamente impedir acesso ou uso de transportes públicos (art. 12), impedir ou obstar o acesso às Forças Armadas (art. 13) e impedir ou obstar, por qualquer meio ou forma, o casamento ou convivência familiar e social (art. 14).",
+      "deepExplanation": "Conhecer a abrangência dos tipos penais da Lei nº 7.716/1989 evita erros em questões de literalidade da FCC/IBFC. O art. 12 pune impedir o acesso ou uso de transportes públicos (aviões, navios, barcas, barcos, ônibus, trens, metrô ou qualquer outro meio concedido). O art. 13 pune impedir ou obstar o acesso de alguém ao serviço em qualquer ramo das Forças Armadas (pena de reclusão de 2 a 4 anos). O art. 14 pune impedir ou obstar, por qualquer meio ou forma, o casamento ou convivência familiar e social (reclusão de 2 a 4 anos). Todos pressupõem motivação resultante de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional (art. 1º).",
+      "legalFoundation": "Arts. 1º, 12, 13 e 14 da Lei nº 7.716/1989.",
+      "resolutionStrategy": "1) Confira cada núcleo típico: transporte (art. 12), Forças Armadas (art. 13) e casamento/convivência familiar e social (art. 14). 2) Elimine alternativas que excluam o âmbito privado/familiar ou transportes privados sob concessão.",
+      "trapAnalysis": "A banca costuma afirmar que o casamento e a convivência familiar pertencem exclusivamente ao âmbito privado, estando fora da proteção penal da Lei nº 7.716/1989.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O impedimento ao casamento motivado por preconceito de raça gera apenas indenização civil por danos morais, por não haver tipo penal específico na Lei nº 7.716/1989.",
+          "distractorAnalysis": "Errada. O art. 14 da Lei nº 7.716/1989 tipifica expressamente como crime impedir ou obstar, por qualquer meio ou forma, o casamento ou convivência familiar e social."
+        },
+        {
+          "letter": "B",
+          "text": "O art. 12 aplica-se exclusivamente a ônibus municipais, excluindo embarcações, metrôs e aeronaves.",
+          "distractorAnalysis": "Errada. O art. 12 cita expressamente aviões, navios, barcas, barcos, ônibus, trens, metrô ou qualquer outro meio de transporte concedido."
+        },
+        {
+          "letter": "C",
+          "text": "O impedimento de acesso às Forças Armadas é punido apenas pelo Código Penal Militar, não constando na Lei nº 7.716/1989.",
+          "distractorAnalysis": "Errada. Consta expressamente no art. 13 da Lei nº 7.716/1989 (pena de reclusão de 2 a 4 anos)."
+        },
+        {
+          "letter": "D",
+          "text": "Constitui crime impedir ou obstar, por qualquer meio ou forma, o casamento ou convivência familiar e social, bem como o acesso aos transportes públicos e ao serviço em qualquer ramo das Forças Armadas, quando resultantes de preconceito abrangido pela lei.",
+          "distractorAnalysis": "Correta. Reúne com precisão os comandos típicos dos arts. 12, 13 e 14 da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "E",
+          "text": "A discriminação em relação ao casamento só se configura como crime se o obstáculo for praticado por oficial de cartório, não alcançando particulares.",
+          "distractorAnalysis": "Errada. O art. 14 é crime comum, podendo ser praticado por qualquer pessoa que impeça ou obste, por qualquer meio ou forma, o casamento ou convivência familiar e social."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Os arts. 12, 13 e 14 da Lei nº 7.716/1989 criminalizam o impedimento discriminatório ao uso de transportes públicos, ao acesso às Forças Armadas e ao casamento ou convivência familiar e social."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-016",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 16,
+      "questionType": "caso_hipotetico",
+      "commandType": "hypothetical_case",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Uma rede hoteleira publicou anúncio de recrutamento para recepcionistas exigindo 'candidatos de pele clara e traços europeus', sem qualquer justificativa lícita para a restrição. Além disso, verificou-se que a empresa pagava salários inferiores a empregados negros que exerciam a mesma função de colegas brancos. À luz do art. 4º da Lei nº 7.716/1989, assinale a alternativa correta.",
+      "objectiveExplanation": "Tanto a publicação de anúncio de emprego exigindo aspectos próprios de raça ou etnia (§ 2º do art. 4º) quanto a imposição de tratamento diferenciado ou salário inferior no ambiente de trabalho (§ 1º, I e II, do art. 4º) configuram crimes tipificados na Lei nº 7.716/1989.",
+      "deepExplanation": "O art. 4º da Lei nº 7.716/1989 protege amplamente a igualdade racial nas relações de trabalho privadas: o caput pune negar ou obstar emprego em empresa privada (reclusão de 2 a 5 anos). O § 1º equipara às mesmas penas quem, por motivo de discriminação de raça ou de cor ou práticas resultantes do preconceito de descendência ou origem nacional ou étnica: I – deixar de conceder os equipamentos necessários ao empregado em igualdade de condições; II – impedir a ascensão funcional ou obstar outra forma de benefício profissional; III – proporcionar ao empregado tratamento diferenciado no ambiente de trabalho, especialmente quanto ao salário. Já o § 2º pune com detenção de 3 meses a 1 ano e multa quem, em anúncios ou qualquer outra forma de recrutamento de trabalhadores, exigir aspectos de aparência próprios de raça ou etnia para emprego cujas atividades não justifiquem essas exigências.",
+      "legalFoundation": "Art. 4º, caput, § 1º, I a III, e § 2º, da Lei nº 7.716/1989.",
+      "resolutionStrategy": "1) Diferencie as duas condutas descritas: anúncio discriminatório (§ 2º) e tratamento salarial diferenciado (§ 1º, III). 2) Confirme que ambas são crimes na Lei nº 7.716/1989. 3) Verifique se alguma alternativa restringe o ilícito à esfera trabalhista (erro clássico).",
+      "trapAnalysis": "A banca costuma afirmar que a diferença salarial e o anúncio de vaga geram apenas sanções na Justiça do Trabalho (CLT), omitindo a tipificação criminal expressa dos §§ 1º e 2º do art. 4º.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ambas as condutas configuram crimes previstos no art. 4º da Lei nº 7.716/1989: o tratamento diferenciado quanto ao salário enquadra-se no § 1º, III (reclusão de 2 a 5 anos), e o anúncio discriminatório no recrutamento enquadra-se no § 2º (detenção de 3 meses a 1 ano e multa).",
+          "distractorAnalysis": "Correta. Identifica exatamente os dois subtipos legais e suas respectivas sanções no art. 4º da Lei nº 7.716/1989."
+        },
+        {
+          "letter": "B",
+          "text": "Apenas a negativa direta de contratação configura crime, pois diferença salarial e anúncio discriminatório são ilícitos exclusivamente trabalhistas.",
+          "distractorAnalysis": "Errada. Os §§ 1º e 2º do art. 4º da Lei nº 7.716/1989 tipificam criminalmente tanto o tratamento salarial diferenciado quanto o anúncio de recrutamento discriminatório."
+        },
+        {
+          "letter": "C",
+          "text": "O anúncio de recrutamento exigindo traços europeus é lícito por decorrer da liberdade de iniciativa e do poder diretivo do empregador.",
+          "distractorAnalysis": "Errada. A livre iniciativa não autoriza discriminação racial; o § 2º criminaliza expressamente exigir aparência própria de raça ou etnia quando as atividades não justificarem."
+        },
+        {
+          "letter": "D",
+          "text": "O § 1º do art. 4º aplica-se unicamente à Administração Pública direta, não alcançando empresas privadas do setor hoteleiro.",
+          "distractorAnalysis": "Errada. O art. 4º trata expressamente das relações de trabalho em empresa privada."
+        },
+        {
+          "letter": "E",
+          "text": "Tanto o tratamento salarial diferenciado quanto o anúncio discriminatório são punidos com pena idêntica de reclusão de 1 a 3 anos.",
+          "distractorAnalysis": "Errada. As penas são distintas: § 1º (reclusão de 2 a 5 anos) e § 2º (detenção de 3 meses a 1 ano e multa)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 4º, § 1º, III, criminaliza o tratamento diferenciado no ambiente de trabalho, especialmente quanto ao salário (reclusão de 2 a 5 anos), e o § 2º criminaliza exigir aspectos próprios de raça ou etnia em recrutamento injustificado (detenção de 3 meses a 1 ano e multa)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-017",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 17,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do Estatuto da Igualdade Racial (Lei nº 12.288/2010), art. 1º, parágrafo único, considera-se 'população negra':",
+      "objectiveExplanation": "O art. 1º, parágrafo único, IV, da Lei nº 12.288/2010 define população negra como o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça usado pelo IBGE, ou que adotam autodefinição análoga.",
+      "deepExplanation": "O art. 1º, parágrafo único, da Lei nº 12.288/2010 fixa seis definições legais centrais para a interpretação de toda política de igualdade racial no Brasil. O inciso IV define população negra como 'o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça usado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou que adotam autodefinição análoga'. Observe a combinação de critérios: autodeclaração (e não exame genético ou laudo médico) abrangendo pretos e pardos (e não apenas pretos).",
+      "legalFoundation": "Art. 1º, parágrafo único, IV, da Lei nº 12.288/2010 (Estatuto da Igualdade Racial).",
+      "resolutionStrategy": "1) Relembre o conceito legal: pretas + pardas. 2) Confirme o critério: autodeclaração segundo o IBGE ou autodefinição análoga. 3) Rejeite exames genéticos, indicação de terceiros ou exclusão de pessoas pardas.",
+      "trapAnalysis": "As bancas costumam restringir o conceito apenas às pessoas pretas (excluindo pardas) ou exigir comprovação por laudo médico/genético ou heterodeclaração obrigatória para a definição legal.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Exclusivamente o conjunto de pessoas que se autodeclaram pretas, excluídas as pessoas pardas para fins de políticas públicas federais.",
+          "distractorAnalysis": "Errada. O Estatuto inclui expressamente tanto as pessoas que se autodeclaram pretas quanto as que se autodeclaram pardas."
+        },
+        {
+          "letter": "B",
+          "text": "O conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça usado pelo IBGE, ou que adotam autodefinição análoga.",
+          "distractorAnalysis": "Correta. Reproduz literalmente o art. 1º, parágrafo único, IV, da Lei nº 12.288/2010."
+        },
+        {
+          "letter": "C",
+          "text": "O conjunto de pessoas cuja ancestralidade africana direta seja comprovada por exame genético de DNA validado pelo Ministério da Saúde.",
+          "distractorAnalysis": "Errada. O critério legal é a autodeclaração (ou autodefinição análoga), e não exame genético."
+        },
+        {
+          "letter": "D",
+          "text": "O conjunto de cidadãos classificados como pretos, pardos ou indígenas exclusivamente pela declaração de terceiros em cartório.",
+          "distractorAnalysis": "Errada. Indígenas não integram a definição legal de população negra no Estatuto, e o critério é a autodeclaração, não declaração de terceiros."
+        },
+        {
+          "letter": "E",
+          "text": "Apenas os moradores de comunidades remanescentes de quilombos devidamente tituladas pelo Poder Público.",
+          "distractorAnalysis": "Errada. População negra é conceito muito mais amplo que engloba todas as pessoas autodeclaradas pretas ou pardas, independentemente de residirem em quilombos."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 1º, parágrafo único, IV, da Lei nº 12.288/2010 conceitua população negra como o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça do IBGE, ou que adotam autodefinição análoga."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-018",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01",
+        "IRG-GEN-01"
+      ],
+      "questionNumber": 18,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 1º, parágrafo único, da Lei nº 12.288/2010 estabelece distinções conceituais precisas entre desigualdade racial, desigualdade de gênero e raça, políticas públicas e ações afirmativas. Assinale a alternativa que apresenta corretamente o conceito legal de 'ações afirmativas'.",
+      "objectiveExplanation": "Ações afirmativas são os programas e medidas especiais adotados pelo Estado e pela iniciativa privada para a correção das desigualdades raciais e para a promoção da igualdade de oportunidades (art. 1º, parágrafo único, VI, da Lei nº 12.288/2010).",
+      "deepExplanation": "Observe o detalhe sutil e muito cobrado pela FCC/IBFC no art. 1º, parágrafo único, da Lei nº 12.288/2010:\n- Políticas públicas (inciso V): ações, iniciativas e programas adotados pelo **Estado** no cumprimento de suas atribuições institucionais.\n- Ações afirmativas (inciso VI): programas e medidas especiais adotados pelo **Estado e pela iniciativa privada** para a correção das desigualdades raciais e para a promoção da igualdade de oportunidades.\nNote a diferença crucial: políticas públicas são adotadas apenas pelo Estado; ações afirmativas podem ser adotadas tanto pelo Estado quanto pela iniciativa privada!",
+      "legalFoundation": "Art. 1º, parágrafo único, V e VI, da Lei nº 12.288/2010 (Estatuto da Igualdade Racial).",
+      "resolutionStrategy": "1) Diferencie 'políticas públicas' (Estado) de 'ações afirmativas' (Estado + iniciativa privada). 2) Confirme a finalidade das ações afirmativas: correção das desigualdades raciais e promoção da igualdade de oportunidades.",
+      "trapAnalysis": "A armadilha clássica é restringir ações afirmativas exclusivamente ao Estado (confundindo com políticas públicas) ou afirmar que têm caráter perpétuo e visam apenas a punição criminal.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As sanções criminais aplicadas pelo Poder Judiciário aos autores de delitos resultantes de preconceito de raça ou de cor.",
+          "distractorAnalysis": "Errada. Ações afirmativas não são sanções penais, mas medidas especiais promocionais e corretivas de desigualdades históricas."
+        },
+        {
+          "letter": "B",
+          "text": "As ações, iniciativas e programas adotados exclusivamente pelo Estado no cumprimento de suas atribuições institucionais ordinárias.",
+          "distractorAnalysis": "Errada. Essa definição corresponde ao conceito legal de 'políticas públicas' (inciso V), não ao de 'ações afirmativas' (inciso VI)."
+        },
+        {
+          "letter": "C",
+          "text": "Os programas e medidas especiais adotados pelo Estado e pela iniciativa privada para a correção das desigualdades raciais e para a promoção da igualdade de oportunidades.",
+          "distractorAnalysis": "Correta. Reproduz literalmente a definição de ações afirmativas do art. 1º, parágrafo único, VI, da Lei nº 12.288/2010."
+        },
+        {
+          "letter": "D",
+          "text": "As medidas adotadas exclusivamente por empresas privadas multinacionais, vedada a participação de órgãos estatais.",
+          "distractorAnalysis": "Errada. As ações afirmativas envolvem tanto o Estado quanto a iniciativa privada."
+        },
+        {
+          "letter": "E",
+          "text": "A assimetria existente no âmbito da sociedade que acentua a distância social entre mulheres negras e os demais segmentos sociais.",
+          "distractorAnalysis": "Errada. Esse conceito refere-se à 'desigualdade de gênero e raça' (art. 1º, parágrafo único, III), e não às ações afirmativas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 1º, parágrafo único, VI, da Lei nº 12.288/2010 conceitua ações afirmativas como programas e medidas especiais adotados pelo Estado e pela iniciativa privada para a correção das desigualdades raciais e a promoção da igualdade de oportunidades."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-019",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 19,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No capítulo dedicado ao Direito à Saúde, o Estatuto da Igualdade Racial (Lei nº 12.288/2010) estabelece diretrizes para a Política Nacional de Saúde Integral da População Negra. De acordo com o art. 6º ao art. 8º da referida lei, assinale a alternativa correta.",
+      "objectiveExplanation": "A saúde da população negra será garantida por políticas universais, sociais e econômicas que reduzam desigualdades raciais, prevendo o art. 8º ações voltadas à saúde da mulher negra, prevenção de doenças geneticamente determinadas como a anemia falciforme e combate à morbimortalidade materna.",
+      "deepExplanation": "O Estatuto da Igualdade Racial dedica os arts. 6º a 8º ao direito à saúde. O art. 6º dispõe que o direito à saúde da população negra será garantido pelo poder público mediante políticas universais, sociais e econômicas destinadas à redução do risco de doenças e de outros agravos. O art. 7º prevê a instituição da Política Nacional de Saúde Integral da População Negra, integrada ao SUS, voltada à promoção da saúde, à vigilância epidemiológica e ao atendimento de especificidades. O art. 8º estabelece objetivos claros como a promoção da saúde integral da população negra, a garantia de acesso igualitário e a atenção a doenças prevalentes, como anemia falciforme e hipertensão, além da prevenção da mortalidade materna infantil.",
+      "legalFoundation": "Arts. 6º, 7º e 8º da Lei nº 12.288/2010.",
+      "resolutionStrategy": "1) Vincule a Política Nacional de Saúde Integral da População Negra ao SUS (não é sistema paralelo separado). 2) Confirme o objetivo de redução de desigualdades raciais e atendimento às especificidades epidemiológicas. 3) Rejeite alternativas que criem subsistema exclusivo segregado.",
+      "trapAnalysis": "A banca costuma afirmar que o Estatuto cria um sistema de saúde paralelo e separado do SUS ou proíbe a coleta do quesito raça/cor nos prontuários médicos públicos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Estatuto cria um sistema público de saúde segregado e paralelo ao SUS, destinado exclusivamente ao atendimento da população negra.",
+          "distractorAnalysis": "Errada. As ações de saúde da população negra integram o Sistema Único de Saúde (SUS), preservando os princípios da universalidade e equidade."
+        },
+        {
+          "letter": "B",
+          "text": "É vedada a inclusão do quesito raça/cor nos sistemas de informação epidemiológica do SUS, sob pena de configurar crime de discriminação.",
+          "distractorAnalysis": "Errada. O registro desagregado por raça/cor é ferramenta essencial de vigilância epidemiológica e gestão de políticas de equidade em saúde."
+        },
+        {
+          "letter": "C",
+          "text": "A Política Nacional de Saúde Integral da População Negra exclui expressamente a atenção à saúde da mulher negra e o enfrentamento à mortalidade materna.",
+          "distractorAnalysis": "Errada. A proteção à saúde da mulher negra e a redução da morbimortalidade materna constam expressamente entre os objetivos da política."
+        },
+        {
+          "letter": "D",
+          "text": "O custeio das ações voltadas à anemia falciforme incumbe exclusivamente a entidades filantrópicas privadas, sem obrigação estatal.",
+          "distractorAnalysis": "Errada. Trata-se de dever do poder público no âmbito do SUS mediante políticas universais, sociais e econômicas."
+        },
+        {
+          "letter": "E",
+          "text": "O direito à saúde da população negra é garantido pelo poder público mediante políticas universais, sociais e econômicas destinadas à redução do risco de doenças e agravos, priorizando a redução das desigualdades étnicas no acesso ao SUS e atenção a especificidades como a anemia falciforme.",
+          "distractorAnalysis": "Correta. Consolida adequadamente os princípios e objetivos dos arts. 6º a 8º da Lei nº 12.288/2010."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Os arts. 6º a 8º da Lei nº 12.288/2010 determinam que o direito à saúde da população negra seja garantido pelo poder público via SUS, com foco na redução das desigualdades raciais e atenção às especificidades de saúde."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-020",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 20,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Nos termos do art. 11 da Lei nº 12.288/2010 (Estatuto da Igualdade Racial), nos estabelecimentos de ensino fundamental e de ensino médio, públicos e privados, torna-se obrigatório o estudo da história geral da África e da história da população negra no Brasil. A respeito desse mandamento legal, assinale a alternativa correta.",
+      "objectiveExplanation": "Os conteúdos devem ser ministrados no âmbito de todo o currículo escolar, em especial nas áreas de educação artística, literatura e história brasileiras, resgatando as contribuições nas áreas social, econômica e política pertinentes à história do Brasil (art. 11, caput e §§ 1º e 2º).",
+      "deepExplanation": "O art. 11 do Estatuto da Igualdade Racial reforça a diretriz já trazida pela Lei nº 10.639/2003 na LDB (art. 26-A). A obrigatoriedade aplica-se tanto a escolas **públicas** quanto **privadas**, no ensino **fundamental e médio**. Os conteúdos não ficam restritos a uma disciplina isolada: devem ser ministrados no âmbito de todo o currículo escolar, com destaque especial para educação artística, literatura e história brasileiras, enfatizando a luta e a contribuição do povo negro na formação social, econômica e política do Brasil.",
+      "legalFoundation": "Art. 11, caput e §§ 1º e 2º, da Lei nº 12.288/2010; art. 26-A da LDB (Lei nº 9.394/1996).",
+      "resolutionStrategy": "1) Verifique abrangência: fundamental + médio; públicos + privados. 2) Confirme a transversalidade: todo o currículo, em especial educação artística, literatura e história brasileiras. 3) Descarte alternativas que tornem o ensino facultativo.",
+      "trapAnalysis": "A banca costuma restringir a obrigatoriedade apenas às escolas públicas (excluindo as privadas) ou limitar o ensino exclusivamente a uma única disciplina optativa de história.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os conteúdos referentes à história geral da África e da população negra devem ser ministrados no âmbito de todo o currículo escolar dos ensinos fundamental e médio, públicos e privados, em especial nas áreas de educação artística, literatura e história brasileiras.",
+          "distractorAnalysis": "Correta. Reflete fielmente o disposto no art. 11 da Lei nº 12.288/2010."
+        },
+        {
+          "letter": "B",
+          "text": "A obrigatoriedade alcança apenas os estabelecimentos públicos de ensino fundamental, sendo facultativa para escolas privadas e para o ensino médio.",
+          "distractorAnalysis": "Errada. O art. 11 impõe a obrigatoriedade a estabelecimentos públicos e privados, tanto de ensino fundamental quanto de ensino médio."
+        },
+        {
+          "letter": "C",
+          "text": "O estudo da história geral da África deve ocorrer unicamente em disciplina optativa ofertada no contraturno escolar.",
+          "distractorAnalysis": "Errada. A lei determina que o conteúdo integre todo o currículo escolar obrigatório."
+        },
+        {
+          "letter": "D",
+          "text": "Os conteúdos devem limitar-se à abordagem do período escravocrata, sendo dispensável o estudo das contribuições culturais, econômicas e políticas da população negra.",
+          "distractorAnalysis": "Errada. O § 1º exige o resgate das contribuições nas áreas social, econômica e política pertinentes à história do Brasil."
+        },
+        {
+          "letter": "E",
+          "text": "A aplicação da norma depende de prévia aprovação dos pais em assembleia anual de cada unidade escolar privada.",
+          "distractorAnalysis": "Errada. Trata-se de diretriz legal obrigatória de caráter nacional, não sujeita a veto em assembleia escolar."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Conforme o art. 11 da Lei nº 12.288/2010, o estudo da história geral da África e da população negra é obrigatório no ensino fundamental e médio, público e privado, em todo o currículo, especialmente em educação artística, literatura e história brasileiras."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-021",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 21,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca do Direito à Liberdade de Consciência e de Crença e ao Livre Exercício dos Cultos Religiosos previsto nos arts. 23 a 26 da Lei nº 12.288/2010 (Estatuto da Igualdade Racial), assinale a alternativa correta.",
+      "objectiveExplanation": "O Estatuto assegura a assistência religiosa em hospitais e estabelecimentos prisionais, a celebração de festividades de religiões de matriz africana e impõe ao poder público adotar medidas para combater a intolerância contra essas religiões e coibir a difusão de ódio em meios de comunicação (art. 26).",
+      "deepExplanation": "Nos arts. 23 a 26 da Lei nº 12.288/2010, o legislador reforçou a laicidade estatal colaborativa e a proteção específica às religiões de matrizes africanas. O art. 23 assegura a inviolabilidade da liberdade de consciência e crença, garantindo a proteção aos locais de culto e suas liturgias. O art. 24 assegura o direito de prestar assistência religiosa nas entidades civis e militares de internação coletiva (como hospitais e prisões) por representantes das religiões de matrizes africanas, em igualdade de condições com as demais. O art. 25 assegura a celebração de festividades e cerimônias. E o art. 26 obriga o poder público a combater a intolerância contra essas religiões e a discriminação de seus seguidores, inclusive coibindo o uso dos meios de comunicação social para difusão de proposições, imagens ou abordagens que exponham pessoa ou grupo ao ódio ou desprezo.",
+      "legalFoundation": "Arts. 23, 24, 25 e 26 da Lei nº 12.288/2010.",
+      "resolutionStrategy": "1) Reconheça a garantia de paridade das religiões de matriz africana com as demais denominações. 2) Confirme a assistência religiosa em estabelecimentos civis e militares de internação coletiva. 3) Rejeite restrições ou vedação estatal à celebração de cerimônias.",
+      "trapAnalysis": "A banca costuma afirmar que a assistência religiosa em presídios e hospitais é reservada apenas a religiões majoritárias ou que o Estado não pode agir para combater discursos de ódio religioso na mídia.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A assistência religiosa em estabelecimentos prisionais e hospitais públicos é prerrogativa exclusiva das religiões cristãs majoritárias, por força da tradição histórica.",
+          "distractorAnalysis": "Errada. O art. 24 garante a assistência religiosa em igualdade de condições a representantes das religiões de matrizes africanas nas entidades civis e militares de internação coletiva."
+        },
+        {
+          "letter": "B",
+          "text": "É vedado ao poder público coibir programas de rádio ou televisão que exponham seguidores de religiões de matriz africana ao desprezo público, sob pena de censura prévia absoluta.",
+          "distractorAnalysis": "Errada. O art. 26, I, impõe expressamente ao poder público coibir a utilização dos meios de comunicação social para a difusão de proposições, imagens ou abordagens que exponham pessoa ou grupo ao ódio ou desprezo por motivos fundados na religiosidade de matrizes africanas."
+        },
+        {
+          "letter": "C",
+          "text": "O Estatuto da Igualdade Racial determina que festividades religiosas de matriz africana só podem ocorrer mediante autorização especial da Polícia Militar com seis meses de antecedência.",
+          "distractorAnalysis": "Errada. Não há tal exigência restritiva no Estatuto; o art. 25 assegura a celebração de festividades e cerimônias conforme a liberdade constitucional de culto."
+        },
+        {
+          "letter": "D",
+          "text": "O poder público deve adotar as medidas necessárias para o combate à intolerância com as religiões de matrizes africanas e à discriminação de seus seguidores, garantindo-se o livre exercício dos cultos, a proteção dos locais de culto e o direito à assistência religiosa em entidades civis e militares de internação coletiva.",
+          "distractorAnalysis": "Correta. Consolida com rigor o conteúdo normativo dos arts. 23, 24 e 26 da Lei nº 12.288/2010."
+        },
+        {
+          "letter": "E",
+          "text": "As religiões de matriz africana são excluídas da proteção conferida pelo art. 23 por serem consideradas apenas manifestações folclóricas.",
+          "distractorAnalysis": "Errada. A lei reconhece e tutela expressamente o caráter religioso das matrizes africanas, assegurando proteção constitucional plena aos cultos e liturgias."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Os arts. 23 a 26 da Lei nº 12.288/2010 asseguram o livre exercício dos cultos, a proteção aos locais de culto, a assistência religiosa em internação coletiva e o dever estatal de combater a intolerância contra religiões de matrizes africanas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-022",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 22,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Sobre a capoeira no âmbito do Estatuto da Igualdade Racial (Lei nº 12.288/2010), nos termos do art. 20, assinale a alternativa correta.",
+      "objectiveExplanation": "O art. 20 da Lei nº 12.288/2010 reconhece a capoeira em todas as suas modalidades como bem de natureza imaterial e de formação da identidade cultural brasileira, sendo facultado o seu ensino nas instituições públicas e privadas pelos capoeiristas e mestres tradicionais.",
+      "deepExplanation": "A capoeira recebe tutela especial no Estatuto da Igualdade Racial (arts. 20 a 22), tema de altíssima afinidade com o concurso da PMBA. O art. 20 a reconhece como bem de natureza **imaterial** e de formação da identidade cultural brasileira. Seu parágrafo único faculta o ensino da capoeira nas instituições públicas e privadas pelos capoeiristas e mestres tradicionais — inclusive pública e formalmente reconhecidos pelos órgãos oficiais. Atenção à pegadinha clássica: o ensino é **facultado** (não obrigatório) e o bem tem natureza **imaterial** (não material), sendo dispensada a exigência obrigatória de diploma universitário de Educação Física para mestres tradicionais (conforme consolidado inclusive no art. 22).",
+      "legalFoundation": "Arts. 20, 21 e 22 da Lei nº 12.288/2010.",
+      "resolutionStrategy": "1) Verifique a natureza do bem: IMATERIAL (nunca material). 2) Verifique a obrigatoriedade do ensino: FACULTADO (não obrigatório). 3) Verifique quem pode ensinar: capoeiristas e mestres tradicionais.",
+      "trapAnalysis": "As bancas FCC e IBFC adoram trocar 'imaterial' por 'material', 'facultado' por 'obrigatório' e exigir diploma de Educação Física dos mestres tradicionais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A capoeira é reconhecida como bem de natureza estritamente material, cujo ensino é obrigatório em todas as escolas privadas.",
+          "distractorAnalysis": "Errada. A capoeira é bem de natureza imaterial (não material) e seu ensino é facultado (não obrigatório)."
+        },
+        {
+          "letter": "B",
+          "text": "A capoeira em todas as suas modalidades é reconhecida como bem de natureza imaterial e de formação da identidade cultural brasileira, sendo facultado o seu ensino nas instituições públicas e privadas pelos capoeiristas e mestres tradicionais.",
+          "distractorAnalysis": "Correta. Reproduz fielmente o art. 20, caput e parágrafo único, da Lei nº 12.288/2010."
+        },
+        {
+          "letter": "C",
+          "text": "O ensino da capoeira por mestres tradicionais depende obrigatoriamente de registro prévio no Conselho Regional de Educação Física e diploma de bacharelado.",
+          "distractorAnalysis": "Errada. O Estatuto valoriza os saberes tradicionais e faculta o ensino pelos capoeiristas e mestres tradicionais, afastando reserva profissional excludente."
+        },
+        {
+          "letter": "D",
+          "text": "Apenas a modalidade esportiva competitiva da capoeira goza de proteção legal, excluindo-se as manifestações de roda de rua e de matriz tradicional.",
+          "distractorAnalysis": "Errada. O art. 20 protege expressamente a capoeira 'em todas as suas modalidades'."
+        },
+        {
+          "letter": "E",
+          "text": "A proteção prevista no Estatuto restringe-se ao Estado da Bahia, não se estendendo às demais unidades da Federação.",
+          "distractorAnalysis": "Errada. A Lei nº 12.288/2010 é norma federal de abrangência nacional, reconhecendo a capoeira como parte da identidade cultural brasileira."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "O art. 20 da Lei nº 12.288/2010 reconhece a capoeira em todas as suas modalidades como bem de natureza imaterial da identidade cultural brasileira e faculta seu ensino por capoeiristas e mestres tradicionais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-023",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 23,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Título III da Lei nº 12.288/2010 (Estatuto da Igualdade Racial) institui o Sistema Nacional de Promoção da Igualdade Racial (Sinapir). Acerca da natureza, adesão e objetivos do Sinapir previstos nos arts. 47 e 48, assinale a alternativa correta.",
+      "objectiveExplanation": "O Sinapir constitui forma de organização e articulação voltada à implementação de políticas e serviços destinados a superar as desigualdades étnicas existentes no País (art. 47), admitindo adesão de Estados, Distrito Federal e Municípios para descentralizar ações afirmativas (art. 48).",
+      "deepExplanation": "Instituído pelo art. 47 da Lei nº 12.288/2010, o Sinapir é a estrutura federativa cooperativa destinada a organizar e articular a implementação do conjunto de políticas e serviços voltados à superação das desigualdades étnicas. Conforme o art. 47, § 1º, os Estados, o Distrito Federal e os Municípios **poderão** participar do Sinapir mediante adesão (portanto, não é imposição obrigatória que viole a autonomia federativa). Já o art. 48 elenca como objetivos do Sinapir: promover a igualdade étnica e o combate às desigualdades sociais resultantes do racismo, inclusive mediante ações afirmativas; formular políticas destinadas a combater fatores de marginalização; descentralizar a implementação de ações afirmativas pelos governos estaduais, distrital e municipais; e articular planos, ações e mecanismos voltados à promoção da igualdade étnica.",
+      "legalFoundation": "Arts. 47 e 48 da Lei nº 12.288/2010 (Estatuto da Igualdade Racial).",
+      "resolutionStrategy": "1) Reconheça a forma federativa do Sinapir: articulação e cooperação com adesão voluntária dos entes subnacionais. 2) Confirme os objetivos do art. 48: descentralização, ações afirmativas, combate à marginalização.",
+      "trapAnalysis": "A banca costuma afirmar que a adesão dos Estados e Municípios é compulsória ou que o Sinapir centraliza exclusivamente na União a execução de todas as políticas raciais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Sinapir impõe adesão compulsória a todos os Estados e Municípios sob pena de bloqueio imediato do Fundo de Participação dos Estados e Municípios.",
+          "distractorAnalysis": "Errada. A adesão dos entes federativos ao Sinapir é voluntária ('poderão participar', conforme o art. 47, § 1º), preservando a autonomia federativa."
+        },
+        {
+          "letter": "B",
+          "text": "Compete ao Sinapir centralizar exclusivamente na União a execução de políticas raciais, vedando a atuação descentralizada de governos estaduais e municipais.",
+          "distractorAnalysis": "Errada. Um dos objetivos expressos do art. 48 é justamente descentralizar a implementação de ações afirmativas pelos governos estaduais, distrital e municipais."
+        },
+        {
+          "letter": "C",
+          "text": "O Sinapir é uma forma de organização e de articulação voltada à implementação de políticas e serviços para superar desigualdades étnicas, facultando-se a participação de Estados, DF e Municípios e objetivando descentralizar ações afirmativas.",
+          "distractorAnalysis": "Correta. Sintetiza com exatidão o desenho institucional estabelecido pelos arts. 47 e 48 da Lei nº 12.288/2010."
+        },
+        {
+          "letter": "D",
+          "text": "O Sinapir é um tribunal administrativo federal dotado de competência para julgar e aplicar pena de reclusão nos crimes previstos na Lei nº 7.716/1989.",
+          "distractorAnalysis": "Errada. O Sinapir é um sistema de articulação de políticas públicas, não possuindo competência jurisdicional penal."
+        },
+        {
+          "letter": "E",
+          "text": "É vedada a participação de organizações da sociedade civil nas instâncias de controle e acompanhamento ligadas ao Sinapir.",
+          "distractorAnalysis": "Errada. O Estatuto incentiva a participação da sociedade civil e a articulação democrática nos fóruns e conselhos de promoção da igualdade racial."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "Conforme os arts. 47 e 48 da Lei nº 12.288/2010, o Sinapir articula políticas e serviços para superar desigualdades étnicas, admitindo adesão de Estados, DF e Municípios com objetivo de descentralizar ações afirmativas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-024",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 24,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No tocante às Ouvidorias Permanentes em Defesa da Igualdade Racial previstas no art. 51 da Lei nº 12.288/2010 (Estatuto da Igualdade Racial), assinale a alternativa correta.",
+      "objectiveExplanation": "O art. 51 determina que o poder público federal instituirá, na forma da lei e no âmbito dos Poderes Executivo e Legislativo, Ouvidorias Permanentes em Defesa da Igualdade Racial para receber e encaminhar denúncias de preconceito e discriminação e acompanhar a implementação de medidas de promoção da igualdade.",
+      "deepExplanation": "O art. 51 da Lei nº 12.288/2010 integra o capítulo dos instrumentos institucionais de garantia e controle social. Note bem os Poderes expressamente mencionados no dispositivo: **Executivo e Legislativo** federais — detalhe técnico frequentemente cobrado em provas da FCC/IBFC para confundir candidatos desatentos que incluem automaticamente o Poder Judiciário ou o Ministério Público na literalidade do artigo. Suas atribuições são receber e encaminhar denúncias de preconceito e discriminação com base em etnia ou cor e acompanhar a implementação de medidas para a promoção da igualdade.",
+      "legalFoundation": "Art. 51 da Lei nº 12.288/2010 (Estatuto da Igualdade Racial).",
+      "resolutionStrategy": "1) Confira o âmbito expresso no art. 51: poder público federal, Poderes Executivo e Legislativo. 2) Confirme a natureza: Ouvidorias Permanentes (não temporárias). 3) Identifique a dupla função: receber/encaminhar denúncias e acompanhar medidas de promoção da igualdade.",
+      "trapAnalysis": "A armadilha literal mais frequente é trocar 'Executivo e Legislativo' por 'Judiciário exclusivamente' ou dizer que as ouvidorias são comissões temporárias com poder de aplicar multas criminais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O poder público federal instituirá, no âmbito dos Poderes Executivo e Legislativo, Ouvidorias Permanentes em Defesa da Igualdade Racial para receber e encaminhar denúncias de preconceito e discriminação e acompanhar medidas de promoção da igualdade.",
+          "distractorAnalysis": "Correta. Reproduz fielmente o comando normativo do art. 51 da Lei nº 12.288/2010."
+        },
+        {
+          "letter": "B",
+          "text": "As Ouvidorias Permanentes devem ser instituídas exclusivamente no âmbito do Poder Judiciário estadual, ficando vedada sua criação no Executivo federal.",
+          "distractorAnalysis": "Errada. O art. 51 dirige-se expressamente ao poder público federal no âmbito dos Poderes Executivo e Legislativo."
+        },
+        {
+          "letter": "C",
+          "text": "As Ouvidorias possuem caráter transitório de dois anos e detêm competência para decretar prisão preventiva de acusados de racismo.",
+          "distractorAnalysis": "Errada. Elas têm caráter permanente e atuam no recebimento/encaminhamento de denúncias e acompanhamento de políticas, jamais decretando prisão."
+        },
+        {
+          "letter": "D",
+          "text": "Somente pessoas jurídicas de direito público podem protocolar denúncias perante as Ouvidorias em Defesa da Igualdade Racial.",
+          "distractorAnalysis": "Errada. As ouvidorias destinam-se justamente a receber denúncias de cidadãos e vítimas de preconceito e discriminação."
+        },
+        {
+          "letter": "E",
+          "text": "A atuação das Ouvidorias substitui e impede a instauração de inquérito policial em casos de crimes previstos na Lei nº 7.716/1989.",
+          "distractorAnalysis": "Errada. As ouvidorias são instâncias complementares de acolhimento e encaminhamento, não substituindo nem bloqueando a persecução penal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 51 da Lei nº 12.288/2010 estabelece a instituição, pelo poder público federal, de Ouvidorias Permanentes em Defesa da Igualdade Racial no âmbito dos Poderes Executivo e Legislativo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-025",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 25,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "A Lei Estadual nº 13.182/2014 instituiu o Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia. No art. 2º da norma estadual, são apresentadas definições legais fundamentais, entre elas a de 'racismo institucional'. Assinale a alternativa que corretamente caracteriza esse conceito no Estatuto baiano.",
+      "objectiveExplanation": "Racismo institucional consiste na falha coletiva de uma organização em prover um serviço apropriado e profissional às pessoas por causa de sua cor, cultura ou origem étnica, podendo manifestar-se em normas, práticas e comportamentos discriminatórios cotidianos no ambiente de trabalho ou no atendimento público.",
+      "deepExplanation": "A Lei Estadual nº 13.182/2014 é peça-chave exclusiva do edital da PMBA e aprofunda definições além do Estatuto Federal. Em seu art. 2º, ela diferencia racismo, discriminação racial e **racismo institucional**. Este último não depende necessariamente da intenção explícita e individual de odiar: manifesta-se na falha coletiva de uma instituição ou organização em ofertar serviço adequado e profissional em razão da cor, cultura ou origem étnica, reproduzindo-se em normas, práticas, rotinas e comportamentos cotidianos — inclusive por preconceito não intencional, ignorância ou estereótipos racistas.",
+      "legalFoundation": "Arts. 1º e 2º da Lei Estadual nº 13.182/2014 (Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia).",
+      "resolutionStrategy": "1) Reconheça a palavra-chave do racismo institucional: falha coletiva de uma organização/instituição em prover serviço apropriado e profissional. 2) Elimine definições que limitem o fenômeno a agressões verbais individuais isoladas.",
+      "trapAnalysis": "A banca costuma reduzir o racismo institucional à conduta isolada de um único indivíduo com dolo explícito de ofender, negando o caráter organizacional e até mesmo não intencional da falha institucional.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Configura-se exclusivamente quando há declaração oficial publicada em Diário Oficial determinando a segregação racial de servidores.",
+          "distractorAnalysis": "Errada. O racismo institucional atua frequentemente de modo velado, em práticas, rotinas e comportamentos cotidianos, sem necessidade de decreto segregacionista expresso."
+        },
+        {
+          "letter": "B",
+          "text": "Diz respeito apenas a ofensas raciais praticadas no interior de empresas privadas multinacionais, não se aplicando a órgãos da Administração Pública.",
+          "distractorAnalysis": "Errada. O conceito abrange qualquer organização ou instituição, especialmente os órgãos e serviços públicos."
+        },
+        {
+          "letter": "C",
+          "text": "Exige comprovação judicial de intenção deliberada e explícita de ódio racial por parte do dirigente máximo da instituição.",
+          "distractorAnalysis": "Errada. O racismo institucional pode decorrer de práticas padronizadas, preconceito não intencional, ignorância ou estereótipos arraigados na cultura organizacional."
+        },
+        {
+          "letter": "D",
+          "text": "Corresponde à prática de ações afirmativas e cotas raciais em concursos públicos da Administração Pública baiana.",
+          "distractorAnalysis": "Errada. Cotas e ações afirmativas são justamente instrumentos de combate ao racismo institucional, e não exemplos dele."
+        },
+        {
+          "letter": "E",
+          "text": "Consiste na falha coletiva de uma organização em prover um serviço apropriado e profissional às pessoas por causa de sua cor, cultura ou origem étnica, podendo manifestar-se em normas, práticas e comportamentos discriminatórios cotidianos.",
+          "distractorAnalysis": "Correta. Expressa fielmente a definição clássica incorporada ao Estatuto da Igualdade Racial da Bahia (Lei nº 13.182/2014)."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "No Estatuto da Igualdade Racial da Bahia (Lei nº 13.182/2014, art. 2º), o racismo institucional caracteriza-se como falha coletiva organizacional na prestação de serviço adequado por razão de cor, cultura ou origem étnica."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-026",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 26,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No âmbito da Lei Estadual nº 13.182/2014 (Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia), o art. 7º institui o SISEPIR. A sigla SISEPIR corresponde ao:",
+      "objectiveExplanation": "O art. 7º da Lei Estadual nº 13.182/2014 institui o Sistema Estadual de Promoção da Igualdade Racial (SISEPIR), voltado a articular e efetivar políticas e serviços públicos para superar as desigualdades étnico-raciais e combater a intolerância religiosa na Bahia.",
+      "deepExplanation": "A simetria federativa é muito cobrada em provas da PMBA: na esfera federal (Lei nº 12.288/2010, art. 47) existe o **SINAPIR** (Sistema Nacional de Promoção da Igualdade Racial); na esfera do Estado da Bahia (Lei nº 13.182/2014, art. 7º) existe o **SISEPIR** (Sistema Estadual de Promoção da Igualdade Racial). Seu papel é organizar e articular órgãos estaduais e municipais, conselhos e sociedade civil para efetivar políticas públicas, ações afirmativas e o combate sistemático ao racismo e à intolerância religiosa no território baiano.",
+      "legalFoundation": "Arts. 7º e 8º da Lei Estadual nº 13.182/2014 (Estado da Bahia).",
+      "resolutionStrategy": "1) Diferencie as siglas: SINAPIR (Nacional — Lei 12.288/2010) x SISEPIR (Estadual — Lei BA 13.182/2014). 2) Confirme a finalidade articuladora de políticas e serviços públicos.",
+      "trapAnalysis": "A banca costuma trocar 'Sistema Estadual de Promoção da Igualdade Racial' por 'Serviço Integrado de Segurança Pública', 'Superintendência Independente' ou 'Secretaria Intermunicipal Penal'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Serviço Integrado de Segurança Especializada para Prevenção de Incidentes Raciais, subordinado diretamente à Polícia Federal.",
+          "distractorAnalysis": "Errada. Trata-se de sigla inventada; o SISEPIR não é órgão policial nem subordinado à Polícia Federal."
+        },
+        {
+          "letter": "B",
+          "text": "Sistema Intermunicipal de Sanção Penal contra Infrações Religiosas, competente para aplicar penas de reclusão.",
+          "distractorAnalysis": "Errada. O SISEPIR articula políticas públicas de promoção da igualdade racial, sem competência penal sancionatória."
+        },
+        {
+          "letter": "C",
+          "text": "Subcomitê Institucional de Seleção e Execução de Projetos de Inclusão Regional, extinto após cinco anos de vigência da lei.",
+          "distractorAnalysis": "Errada. O SISEPIR é um sistema estadual permanente de articulação de políticas públicas instituído pelo art. 7º."
+        },
+        {
+          "letter": "D",
+          "text": "Sistema Estadual de Promoção da Igualdade Racial, concebido como forma de organização e articulação voltada à implementação de políticas e serviços destinados à superação das desigualdades étnicas na Bahia.",
+          "distractorAnalysis": "Correta. Define corretamente a sigla e a finalidade previstas no art. 7º da Lei Estadual nº 13.182/2014."
+        },
+        {
+          "letter": "E",
+          "text": "Secretaria Independente de Estatística e Pesquisa sobre Intolerância Religiosa, vinculada ao IBGE.",
+          "distractorAnalysis": "Errada. O SISEPIR é sistema estadual baiano, não órgão estatístico vinculado ao IBGE."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 7º da Lei Estadual nº 13.182/2014 institui o Sistema Estadual de Promoção da Igualdade Racial (SISEPIR) para articular políticas e serviços voltados à superação das desigualdades étnicas e à igualdade racial na Bahia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-027",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 27,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia (Lei Estadual nº 13.182/2014) atribui especial relevo à liberdade religiosa e à tutela das tradições de matriz africana. A respeito dessa temática, assinale a alternativa correta.",
+      "objectiveExplanation": "A Lei Estadual nº 13.182/2014 protege o livre exercício dos cultos e liturgias, define e combate a intolerância religiosa (qualquer distinção, exclusão ou restrição baseada em crença ou prática religiosa) e impõe ao Estado da Bahia medidas de proteção aos templos, lideranças e patrimônios religiosos de matriz africana.",
+      "deepExplanation": "Diferentemente do Estatuto Federal — que não traz a expressão 'combate à intolerância religiosa' no próprio título —, o Estatuto baiano (Lei nº 13.182/2014) foi estruturado em torno desse duplo eixo: igualdade racial e combate à intolerância religiosa. A lei assegura a inviolabilidade da liberdade de crença, tutela os templos, terreiros e locais de culto, protege sacerdotes e manifestações litúrgicas contra violência física, simbólica ou restrição discriminatória, e exige políticas públicas de respeito à diversidade religiosa em compatibilidade com o Estado laico.",
+      "legalFoundation": "Lei Estadual nº 13.182/2014 (Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia); art. 5º, VI, da CF/88.",
+      "resolutionStrategy": "1) Reconheça a compatibilidade entre Estado laico e proteção ativa contra a intolerância religiosa. 2) Identifique o foco protetivo especial nas religiões de matriz africana historicamente perseguidas. 3) Descarte alternativas que limitem a proteção a cultos monoteístas.",
+      "trapAnalysis": "A banca costuma sugerir que a laicidade do Estado proíbe o poder público de proteger templos de matriz africana ou de celebrar parcerias para combater a intolerância religiosa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Por força do princípio do Estado laico, a Lei Estadual nº 13.182/2014 proíbe o governo baiano de adotar políticas de proteção aos terreiros e templos de matriz africana.",
+          "distractorAnalysis": "Errada. A laicidade estatal significa neutralidade frente às crenças e proibição de religião oficial, mas obriga o Estado a garantir e proteger o livre exercício de todos os cultos e combater a intolerância."
+        },
+        {
+          "letter": "B",
+          "text": "A lei estadual assegura a proteção aos locais de culto, às liturgias e aos praticantes contra qualquer distinção, exclusão ou restrição baseada em crença, conferindo especial atenção ao enfrentamento da intolerância contra religiões de matriz africana.",
+          "distractorAnalysis": "Correta. Reflete adequadamente os princípios e objetivos centrais de combate à intolerância religiosa na Lei Estadual nº 13.182/2014."
+        },
+        {
+          "letter": "C",
+          "text": "A intolerância religiosa definida no Estatuto baiano abrange apenas atos de depredação física com destruição total do templo, não alcançando ofensas ou restrições discriminatórias.",
+          "distractorAnalysis": "Errada. O conceito abrange toda distinção, exclusão, restrição ou violência motivada por religião ou prática litúrgica que cause dano moral, material ou imaterial."
+        },
+        {
+          "letter": "D",
+          "text": "A proteção às manifestações religiosas prevista na lei estadual aplica-se exclusivamente aos cultos realizados em dias úteis e em locais fechados.",
+          "distractorAnalysis": "Errada. Não há restrição de dias nem exigência de espaço fechado para o exercício legítimo da liberdade religiosa e de culto."
+        },
+        {
+          "letter": "E",
+          "text": "O Estatuto baiano concede às autoridades policiais discricionariedade para interditar cultos de matriz africana sempre que houver reclamação isolada de vizinho, sem averiguação técnica.",
+          "distractorAnalysis": "Errada. Tal conduta violaria a garantia constitucional da liberdade de culto e configuraria abuso/discriminação religiosa vedada pela própria lei."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A Lei Estadual nº 13.182/2014 institui políticas estaduais de proteção às crenças, templos e liturgias, combatendo toda forma de intolerância religiosa com foco especial nas religiões de matriz africana."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-028",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 28,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca da capoeira no Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia (Lei Estadual nº 13.182/2014, art. 41), assinale a alternativa correta.",
+      "objectiveExplanation": "A legislação baiana reconhece a capoeira como manifestação cultural afro-brasileira que conjuga luta, dança e expressão musical, assegurando a liberdade de seu exercício e facultando o seu ensino nas instituições de ensino por mestres tradicionais.",
+      "deepExplanation": "Em sintonia com o art. 20 do Estatuto Federal (Lei nº 12.288/2010), o Estatuto da Igualdade Racial da Bahia (Lei nº 13.182/2014, art. 41) valoriza expressamente a capoeira — patrimônio vivo profundamente enraizado na história baiana — como luta, dança e expressão musical de matriz afro-brasileira, garantindo a liberdade de sua prática e facultando o ensino pelos mestres tradicionais. O respeito à livre manifestação cultural também orienta a atuação preventiva da PMBA, vedando a estigmatização ou repressão indevida de rodas de capoeira em espaços públicos.",
+      "legalFoundation": "Art. 41 da Lei Estadual nº 13.182/2014 (Estado da Bahia); art. 20 da Lei nº 12.288/2010.",
+      "resolutionStrategy": "1) Reconheça a tríade do art. 41: luta, dança e expressão musical. 2) Confirme a liberdade de exercício e o ensino facultado aos mestres tradicionais. 3) Rejeite proibição em espaços públicos ou exigência obrigatória de graduação acadêmica.",
+      "trapAnalysis": "A banca costuma enquadrar a capoeira apenas como 'esporte olímpico' ou 'dança folclórica' e impor exigência de licenciamento policial prévio para cada roda tradicional.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Estatuto baiano veda a prática de capoeira em logradouros públicos, admitindo-a somente em academias privadas registradas.",
+          "distractorAnalysis": "Errada. A lei garante a liberdade de exercício da capoeira como expressão cultural afro-brasileira, sem confiná-la a academias privadas."
+        },
+        {
+          "letter": "B",
+          "text": "A capoeira é tratada exclusivamente como disciplina esportiva competitiva, não sendo reconhecida como expressão musical ou cultural.",
+          "distractorAnalysis": "Errada. A legislação estadual reconhece expressamente sua dimensão integral como luta, dança e expressão musical."
+        },
+        {
+          "letter": "C",
+          "text": "O Estatuto valoriza a capoeira como luta, dança e expressão musical, assegurando a liberdade de seu exercício e facultando o seu ensino nas instituições de ensino por mestres tradicionais.",
+          "distractorAnalysis": "Correta. Reflete com fidelidade o conteúdo protetivo do art. 41 da Lei Estadual nº 13.182/2014."
+        },
+        {
+          "letter": "D",
+          "text": "O ensino da capoeira passa a ser disciplina curricular obrigatória em todas as universidades estaduais baianas, ministrada exclusivamente por doutores em Educação Física.",
+          "distractorAnalysis": "Errada. O ensino é facultado (não obrigatório) e valoriza os mestres tradicionais, sem restrição a doutores em Educação Física."
+        },
+        {
+          "letter": "E",
+          "text": "Os mestres tradicionais de capoeira são proibidos de atuar em escolas públicas estaduais por ausência de vínculo estatutário efetivo.",
+          "distractorAnalysis": "Errada. A norma busca exatamente incluir e valorizar os mestres tradicionais como transmissores do saber cultural."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O art. 41 da Lei Estadual nº 13.182/2014 prestigia a capoeira como luta, dança e expressão musical, assegurando o livre exercício e facultando seu ensino por mestres tradicionais."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-029",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 29,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "O art. 49 da Lei Estadual nº 13.182/2014 (Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa do Estado da Bahia), regulamentado pelo Decreto Estadual nº 15.353/2014, estabelece importante ação afirmativa nos concursos públicos e processos seletivos da Administração Pública Estadual. Qual é o percentual mínimo de reserva de vagas destinado à população negra na Bahia?",
+      "objectiveExplanation": "O art. 49 da Lei Estadual nº 13.182/2014 reserva à população negra o percentual mínimo de 30% (trinta por cento) das vagas oferecidas nos concursos públicos e processos seletivos da Administração Pública direta e indireta do Estado da Bahia.",
+      "deepExplanation": "Este é um dos artigos mais cobrados em concursos estaduais da Bahia (inclusive PMBA, PCBA e SAEB): enquanto a lei federal de cotas no serviço público (Lei nº 12.990/2014, e suas atualizações) trabalhou tradicionalmente com 20%, o **art. 49 da Lei Estadual da Bahia nº 13.182/2014** fixou o patamar mínimo de **30%** das vagas para a população negra em concursos públicos e processos seletivos (incluindo contratações temporárias pelo REDA, nos termos do Decreto Estadual nº 15.353/2014) no âmbito da Administração Pública direta e indireta estadual.",
+      "legalFoundation": "Art. 49 da Lei Estadual nº 13.182/2014 e Decreto Estadual nº 15.353/2014 (Estado da Bahia).",
+      "resolutionStrategy": "1) Não confunda a cota estadual da Bahia (30%) com a histórica cota federal (20%). 2) Observe a expressão 'mínimo de 30%'. 3) Confirme a abrangência: Administração direta e indireta, inclusive processos seletivos (REDA).",
+      "trapAnalysis": "A banca explora diretamente a confusão com os percentuais de 20% (lei federal histórica) ou 50% (cotas universitárias de escola pública), além de afirmar que a reserva não se aplica ao REDA ou à Administração indireta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mínimo de 30% das vagas oferecidas nos concursos públicos e processos seletivos da Administração Pública direta e indireta do Estado da Bahia, abrangendo também seleções pelo REDA.",
+          "distractorAnalysis": "Correta. Expressa exatamente o comando do art. 49 da Lei Estadual nº 13.182/2014 e sua regulamentação pelo Decreto Estadual nº 15.353/2014."
+        },
+        {
+          "letter": "B",
+          "text": "Máximo de 20% das vagas, aplicável apenas aos órgãos da Administração Pública direta e vedado às autarquias e fundações.",
+          "distractorAnalysis": "Errada. O percentual é mínimo de 30% (não máximo de 20%) e abrange também a Administração indireta."
+        },
+        {
+          "letter": "C",
+          "text": "Exatamente 10% das vagas, aplicável unicamente a cargos de nível superior, excluindo os concursos policiais de nível médio.",
+          "distractorAnalysis": "Errada. A reserva de 30% aplica-se amplamente aos concursos públicos estaduais, inclusive à PMBA."
+        },
+        {
+          "letter": "D",
+          "text": "Mínimo de 50% das vagas, exclusivamente para candidatos que se autodeclarem pretos, excluídas as pessoas pardas.",
+          "distractorAnalysis": "Errada. O percentual estadual é 30% (não 50%) e destina-se à população negra, que compreende pretos e pardos."
+        },
+        {
+          "letter": "E",
+          "text": "Percentual de 25% restrito a cargos efetivos, não alcançando processos seletivos simplificados pelo Regime Especial de Direito Administrativo (REDA).",
+          "distractorAnalysis": "Errada. O percentual é 30% e alcança expressamente os processos seletivos sob o regime REDA."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O art. 49 da Lei Estadual nº 13.182/2014, regulamentado pelo Decreto nº 15.353/2014, fixa o patamar mínimo de 30% das vagas para a população negra nos concursos públicos e processos seletivos (inclusive REDA) da Administração estadual direta e indireta."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-030",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 30,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 125,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Por que a disciplina Igualdade Racial e de Gênero figura obrigatoriamente no conteúdo programático do concurso de Soldado da PMBA e de outros certames estaduais? Assinale a alternativa correta com base no art. 55 da Lei Estadual nº 13.182/2014.",
+      "objectiveExplanation": "O art. 55 da Lei Estadual nº 13.182/2014 determina que os editais e programas de avaliação de concursos públicos e processos seletivos da Administração Pública Estadual devem conter conteúdo relativo às relações étnico-raciais e à história e cultura da população negra.",
+      "deepExplanation": "O art. 55 da Lei Estadual nº 13.182/2014 é a razão normativa direta pela qual esta matéria é cobrada no concurso da PMBA. Ele determina que nos concursos públicos e processos seletivos estaduais da Bahia o conteúdo programático contemple temas afetos às relações étnico-raciais e à promoção da igualdade racial, assegurando que futuros servidores públicos — especialmente agentes de segurança pública que atuam diretamente com a população — possuam formação jurídica e cidadã antidiscriminatória desde o ingresso.",
+      "legalFoundation": "Art. 55 da Lei Estadual nº 13.182/2014 (Estado da Bahia).",
+      "resolutionStrategy": "1) Conecte a exigência de conteúdo programático ao art. 55 do Estatuto baiano. 2) Elimine alternativas que tratem a inclusão como mera liberalidade da banca organizadora ou restrita a cargos de magistério.",
+      "trapAnalysis": "A banca costuma sugerir que a inclusão de temas étnico-raciais nos editais decorre exclusivamente de discricionariedade da organizadora ou aplica-se apenas a professores da rede estadual.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Porque se trata de faculdade discricionária exclusiva da banca organizadora contratada, sem qualquer previsão em lei estadual.",
+          "distractorAnalysis": "Errada. Há comando legal expresso na Lei Estadual nº 13.182/2014 (art. 55) exigindo a abordagem desses temas nos concursos estaduais."
+        },
+        {
+          "letter": "B",
+          "text": "Porque o Estatuto Federal da Igualdade Racial determina que todos os concursos municipais do país tenham prova prática de língua africana.",
+          "distractorAnalysis": "Errada. Não há exigência de prova prática de língua africana em concursos públicos na Lei nº 12.288/2010 nem na Lei baiana."
+        },
+        {
+          "letter": "C",
+          "text": "Porque a exigência vale apenas para os cursos de formação posteriores à posse, sendo vedada sua cobrança na prova objetiva de ingresso.",
+          "distractorAnalysis": "Errada. O art. 55 impõe a previsão nos próprios editais e programas de avaliação dos concursos públicos e processos seletivos."
+        },
+        {
+          "letter": "D",
+          "text": "Porque a Lei Estadual nº 13.182/2014 (art. 55) determina que os editais e programas de avaliação dos concursos públicos e processos seletivos estaduais contemplem temas relativos às relações étnico-raciais e à história da população negra.",
+          "distractorAnalysis": "Correta. Explica com precisão o fundamento legal estadual da cobrança programática em certames da Bahia."
+        },
+        {
+          "letter": "E",
+          "text": "Porque a matéria é exigida somente para os candidatos inscritos nas vagas reservadas às cotas raciais, não sendo cobrada na ampla concorrência.",
+          "distractorAnalysis": "Errada. O conteúdo programático integra a prova objetiva de forma igualitária para todos os candidatos, tanto da ampla concorrência quanto das cotas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O art. 55 da Lei Estadual nº 13.182/2014 determina a inclusão de conteúdos sobre relações étnico-raciais nos editais e avaliações de concursos públicos e processos seletivos do Estado da Bahia."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-031",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 31,
+      "questionType": "literalidade_normativa",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 110,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Acerca dos direitos à saúde e à educação da população negra no Estado da Bahia, disciplinados na Lei Estadual nº 13.182/2014, assinale a alternativa correta.",
+      "objectiveExplanation": "A Lei Estadual nº 13.182/2014 assegura políticas públicas estaduais de equidade no acesso à saúde (com combate ao racismo institucional nos serviços e atenção às doenças prevalentes) e reafirma a obrigatoriedade do ensino de história geral da África e da população negra nas escolas baianas.",
+      "deepExplanation": "No Título II, a Lei Estadual nº 13.182/2014 estabelece deveres concretos do Estado da Bahia nas áreas de saúde e educação: na saúde, determina medidas para superar o racismo institucional no atendimento público, melhorar condições ambientais/alimentares e ofertar atenção integral às doenças com maior incidência na população negra (como anemia falciforme e hipertensão arterial). Na educação, alinha-se às diretrizes federais exigindo o estudo da história geral da África e da história da população negra, bem como a valorização de saberes tradicionais e afro-brasileiros.",
+      "legalFoundation": "Lei Estadual nº 13.182/2014 (Título II — Direitos à Saúde e à Educação); Lei nº 12.288/2010.",
+      "resolutionStrategy": "1) Confira a coerência entre as políticas de saúde (equidade + combate ao racismo institucional) e educação (história da África e da população negra). 2) Rejeite restrições inconstitucionais de atendimento ou discriminação de acesso.",
+      "trapAnalysis": "A banca costuma afirmar que a saúde da população negra deve ser financiada apenas por planos privados ou que o Estatuto baiano permite que escolas confessem objeção para deixar de ensinar história da África.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Estatuto baiano dispensa as escolas públicas estaduais de ensinar a história da África, pois essa temática é considerada exclusivamente federal.",
+          "distractorAnalysis": "Errada. O Estatuto Estadual reafirma e fortalece a obrigatoriedade do ensino da história geral da África e da população negra nas escolas."
+        },
+        {
+          "letter": "B",
+          "text": "O Estado da Bahia deve garantir políticas de atenção integral à saúde da população negra, enfrentando o racismo institucional e atendendo a doenças prevalentes, além de assegurar o estudo da história geral da África e da população negra na educação.",
+          "distractorAnalysis": "Correta. Sintetiza adequadamente as diretrizes de saúde e educação da Lei Estadual nº 13.182/2014."
+        },
+        {
+          "letter": "C",
+          "text": "A lei estadual condiciona o atendimento especializado para doença falciforme à comprovação de renda familiar inferior a um quarto de salário mínimo.",
+          "distractorAnalysis": "Errada. O acesso ao SUS e às políticas públicas de saúde orienta-se pelos princípios da universalidade e equidade, sem essa trava discriminatória."
+        },
+        {
+          "letter": "D",
+          "text": "As escolas privadas situadas no território baiano estão dispensadas de valorizar as manifestações culturais afro-brasileiras.",
+          "distractorAnalysis": "Errada. A diretriz curricular nacional e estadual abrange estabelecimentos públicos e privados."
+        },
+        {
+          "letter": "E",
+          "text": "A atuação estadual na saúde da população negra restringe-se à cidade de Salvador, excluindo municípios do interior do Estado.",
+          "distractorAnalysis": "Errada. A Lei Estadual nº 13.182/2014 vigora em todo o território do Estado da Bahia."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A Lei Estadual nº 13.182/2014 estabelece diretrizes de atenção integral à saúde da população negra, combate ao racismo institucional e estudo obrigatório da história geral da África e da população negra."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-032",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 32,
+      "questionType": "distincao_conceitual",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Na literatura jurídica e sociológica contemporânea aplicada à segurança pública, distinguem-se as dimensões do racismo individual, institucional, estrutural e recreativo. Assinale a alternativa que apresenta corretamente a distinção entre essas dimensões.",
+      "objectiveExplanation": "Enquanto o racismo estrutural refere-se à organização histórica, política e econômica da sociedade que naturaliza desigualdades raciais, o institucional expressa-se na dinâmica de organizações/serviços e o recreativo utiliza o humor/piada para disfarçar e reproduzir ofensas raciais.",
+      "deepExplanation": "Em concursos policiais de nível exigente (FCC/IBFC), a diferenciação teórica entre as quatro dimensões do racismo é cobrada com frequência:\n- **Racismo individual**: atitudes, preconceitos ou ofensas atribuídas a condutas interpessoais isoladas.\n- **Racismo institucional**: falhas e vieses embutidos no funcionamento de instituições públicas ou privadas (ex.: filtragem racial em abordagens).\n- **Racismo estrutural**: decorre da própria estrutura política, econômica, jurídica e ideológica da sociedade (como mostra Silvio Almeida), sendo as manifestações individuais e institucionais expressões dessa estrutura.\n- **Racismo recreativo**: uso de humor, piadas ou 'brincadeiras' para inferiorizar pessoas negras (hoje causa de aumento de pena no art. 20-A da Lei nº 7.716/1989).",
+      "legalFoundation": "Arts. 20-A e 20-C da Lei nº 7.716/1989; art. 2º da Lei Estadual nº 13.182/2014 (BA); doutrina sobre igualdade racial.",
+      "resolutionStrategy": "1) Relacione cada termo à sua escala de operação: individual (pessoa) → institucional (organização/serviço) → estrutural (sistema político-econômico-social) → recreativo (humor/descontração). 2) Confirme a criminalização agravada do racismo recreativo.",
+      "trapAnalysis": "A banca costuma inverter as definições de racismo estrutural e recreativo ou afirmar que o racismo estrutural afasta a responsabilidade penal de indivíduos que cometem crimes raciais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O reconhecimento do racismo estrutural impede a responsabilização penal individual de quem pratica injúria racial ou discriminação.",
+          "distractorAnalysis": "Errada. O racismo estrutural explica o contexto histórico-social, mas não exclui a culpabilidade nem a responsabilização penal de cada agente por seus atos ilícitos."
+        },
+        {
+          "letter": "B",
+          "text": "Racismo recreativo é uma forma lícita e constitucionalmente protegida de liberdade de expressão artística que não sofre qualquer reprimenda legal.",
+          "distractorAnalysis": "Errada. Ao contrário: o art. 20-A da Lei nº 7.716/1989 aumenta a pena de 1/3 até a metade quando o crime ocorre em contexto de descontração, diversão ou recreação."
+        },
+        {
+          "letter": "C",
+          "text": "Racismo institucional ocorre apenas em casos de violência policial armada, não se verificando em hospitais, escolas ou bancos.",
+          "distractorAnalysis": "Errada. O racismo institucional pode ocorrer em qualquer instituição pública ou privada (saúde, educação, mercado de trabalho, segurança, sistema financeiro)."
+        },
+        {
+          "letter": "D",
+          "text": "O racismo estrutural limita-se à soma de episódios de ofensas verbais ocorridos no âmbito familiar.",
+          "distractorAnalysis": "Errada. O conceito refere-se à dimensão política, econômica, jurídica e histórica da própria organização social."
+        },
+        {
+          "letter": "E",
+          "text": "O racismo estrutural decorre da organização histórica, política, econômica e jurídica da sociedade; o institucional manifesta-se no funcionamento desigual de organizações e serviços; e o recreativo utiliza o humor ou a brincadeira para reproduzir depreciação racial, sendo inclusive causa de aumento de pena na Lei nº 7.716/1989.",
+          "distractorAnalysis": "Correta. Diferencia com rigor teórico e jurídico as três dimensões e ainda conecta com o art. 20-A da Lei nº 7.716/1989."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "As dimensões estrutural (organização social), institucional (funcionamento de instituições) e recreativa (humor depreciativo, agravado pelo art. 20-A da Lei nº 7.716/1989) coexistem e não excluem a responsabilização individual."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-IRG-033",
+      "subjectSlug": "igualdade-racial-e-de-genero",
+      "skillCodes": [
+        "IRG-RAC-01"
+      ],
+      "questionNumber": 33,
+      "questionType": "jurisprudencia_aplicada",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "No julgamento da Ação Declaratória de Constitucionalidade nº 41 (ADC 41), o Supremo Tribunal Federal (STF) fixou importante entendimento sobre a constitucionalidade da reserva de vagas para pessoas negras em concursos públicos e sobre os mecanismos de controle de fraudes (bancas de heteroidentificação). Segundo a orientação do STF, assinale a alternativa correta.",
+      "objectiveExplanation": "O STF declarou constitucionais as cotas raciais em concursos públicos e reconheceu a legitimidade da utilização subsidiária de critérios de heteroidentificação, desde que respeitada a dignidade da pessoa humana e garantidos o contraditório e a ampla defesa.",
+      "deepExplanation": "Na ADC 41 (Rel. Min. Roberto Barroso), o STF consolidou dois pontos essenciais para concursos públicos no Brasil: (1) a reserva de vagas para pessoas negras no serviço público é plenamente constitucional, pois concretiza a igualdade material e a reparação histórica sem ofender o princípio da eficiência ou do concurso público; e (2) para prevenir fraudes e desvios de finalidade, é legítimo adotar, além da autodeclaração, critérios **subsidiários** de **heteroidentificação** (avaliação fenotípica por comissão), desde que respeitada a dignidade da pessoa humana e assegurados o **contraditório e a ampla defesa** ao candidato eventualmente eliminado das vagas reservadas.",
+      "legalFoundation": "Jurisprudência vinculante do STF (ADC 41 e ADPF 186); art. 5º, caput e LV, da CF/88.",
+      "resolutionStrategy": "1) Reconheça o aval do STF às cotas em concursos públicos. 2) Identifique o limite procedimental da heteroidentificação: subsidiária à autodeclaração + dignidade humana + contraditório e ampla defesa. 3) Rejeite critérios baseados em ancestralidade genética/DNA.",
+      "trapAnalysis": "A banca costuma afirmar que a heteroidentificação é inconstitucional por violar a autodeclaração absoluta OU que a banca pode excluir candidato definitivamente sem direito a recurso/contraditório.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É inconstitucional qualquer comissão de heteroidentificação em concursos públicos, devendo a autodeclaração prevalecer de modo absoluto e irrestrito.",
+          "distractorAnalysis": "Errada. O STF declarou legítima a utilização subsidiária da heteroidentificação justamente para evitar fraudes e assegurar a efetividade da política afirmativa."
+        },
+        {
+          "letter": "B",
+          "text": "O controle de fraudes nas cotas raciais deve ser realizado prioritariamente mediante exame genético de DNA custeado pelo próprio candidato.",
+          "distractorAnalysis": "Errada. O STF rechaça critérios genotípicos; a heteroidentificação baseia-se no fenótipo, pois a discriminação racial no Brasil opera socialmente pela aparência."
+        },
+        {
+          "letter": "C",
+          "text": "É constitucional a reserva de vagas para pessoas negras em concursos públicos, sendo legítima a utilização subsidiária de critérios de heteroidentificação para evitar fraudes, desde que respeitada a dignidade da pessoa humana e garantidos o contraditório e a ampla defesa.",
+          "distractorAnalysis": "Correta. Reproduz fielmente a tese fixada pelo STF no julgamento da ADC 41."
+        },
+        {
+          "letter": "D",
+          "text": "A comissão de heteroidentificação pode desclassificar sumariamente o candidato por decisão irrecorrível, dispensados contraditório e motivação.",
+          "distractorAnalysis": "Errada. A tese do STF exige expressamente a garantia do contraditório e da ampla defesa na atuação das bancas de heteroidentificação."
+        },
+        {
+          "letter": "E",
+          "text": "O STF considerou que as cotas raciais violam o princípio da isonomia no serviço público e só podem existir em universidades privadas.",
+          "distractorAnalysis": "Errada. Tanto as cotas universitárias (ADPF 186) quanto as cotas em concursos públicos (ADC 41) foram declaradas plenamente constitucionais."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "No julgamento da ADC 41, o STF validou a constitucionalidade das cotas raciais em concursos públicos e admitiu critérios subsidiários de heteroidentificação, observados a dignidade humana, o contraditório e a ampla defesa."
+      }
+    }
+  ]
+}

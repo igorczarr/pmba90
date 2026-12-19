@@ -1,0 +1,2358 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "source": {
+    "originType": "ai_generated",
+    "title": "Banco Comentado Dia a Dia — PMBA 90 (Língua Portuguesa)",
+    "boardName": "PMBA90-AUTOR",
+    "examYear": 2026,
+    "licenseNotes": "Questões inéditas originais baseadas no edital SAEB 02/2022 e retrospecto FCC/IBFC. Não são questões oficiais.",
+    "validationLevel": "B"
+  },
+  "questions": [
+    {
+      "externalCode": "PMBA90-DAY-PORT-046",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 46,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere o período original:\n\n\"A direção revisou o protocolo de atendimento **para que** os novos servidores evitassem erros durante o plantão.\"\n\nAssinale a alternativa que reescreve o trecho destacado mantendo integralmente o sentido final e a correção gramatical.",
+      "objectiveExplanation": "A locução 'para que' (finalidade) com oração desenvolvida equivale à construção reduzida de infinitivo 'a fim de evitarem' (infinitivo flexionado concordando com 'os novos servidores').",
+      "deepExplanation": "A conversão de oração adverbial final desenvolvida ('para que + subjuntivo') para reduzida de infinitivo ('para/a fim de + infinitivo') é recorrente na FCC. Atenção à flexão do infinitivo: como o sujeito da oração reduzida ('os novos servidores') é diferente do sujeito da oração principal ('A direção'), recomenda-se a flexão plural 'evitarem'.",
+      "conceptualFoundation": "Reescrita entre oração subordinada adverbial final desenvolvida e oração reduzida de infinitivo flexionado.",
+      "resolutionStrategy": "1) Confirme a ideia de finalidade. 2) Elimine conectivos temporais ('depois que'), causais ('visto que') ou concessivos ('ainda que'). 3) Cheque a flexão verbal e a ausência de preposição incorreta ('afim' junto).",
+      "trapAnalysis": "A grafia 'afim de' (junto) é uma das pegadinhas ortográficas mais clássicas em questões de reescrita; 'afim' significa semelhante/parente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "afim de que os novos servidores evitassem erros durante o plantão.",
+          "distractorAnalysis": "Incorreta: erro ortográfico; a locução final escreve-se separada ('a fim de que'), não junta ('afim')."
+        },
+        {
+          "letter": "B",
+          "text": "a fim de os novos servidores evitarem erros durante o plantão.",
+          "distractorAnalysis": "Correta: grafia exata ('a fim de'), não contrai preposição 'de' com sujeito do infinitivo ('de os novos') na norma culta rigorosa e flexiona adequadamente 'evitarem'."
+        },
+        {
+          "letter": "C",
+          "text": "de modo que os novos servidores evitaram erros durante o plantão.",
+          "distractorAnalysis": "Incorreta: o verbo no indicativo ('evitaram') transforma finalidade pretendida em consequência já efetivamente ocorrida."
+        },
+        {
+          "letter": "D",
+          "text": "visto que os novos servidores evitavam erros durante o plantão.",
+          "distractorAnalysis": "Incorreta: 'visto que' altera o sentido para causal, afirmando que a revisão ocorreu porque os servidores já evitavam erros."
+        },
+        {
+          "letter": "E",
+          "text": "embora os novos servidores evitassem erros durante o plantão.",
+          "distractorAnalysis": "Incorreta: 'embora' modifica o sentido para concessivo, sugerindo oposição inexistente no original."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "'A fim de os novos servidores evitarem...' preserva finalidade, correção ortográfica e não contração da preposição antes do sujeito do infinitivo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-047",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 47,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 145,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere a frase em voz ativa:\n\n\"A comissão de ética analisará os recursos administrativos na próxima semana.\"\n\nAo transpor o período para a **voz passiva analítica**, preservando o tempo verbal e a norma culta, obtém-se:",
+      "objectiveExplanation": "Na voz passiva analítica, o objeto direto ('os recursos administrativos') vira sujeito paciente; o verbo 'analisará' (futuro do presente) passa a ser 'serão analisados' (concordando com o sujeito plural); o sujeito ('A comissão de ética') vira agente da passiva ('pela comissão de ética').",
+      "deepExplanation": "A regra de ouro da transposição ativa → passiva analítica é manter EXATAMENTE o mesmo tempo e modo verbal no verbo auxiliar 'ser'. Se a ativa está no futuro do presente ('analisará'), o auxiliar 'ser' deve ir para o futuro do presente ('serão'), seguido do particípio concordando em gênero e número com o novo sujeito paciente ('analisados').",
+      "conceptualFoundation": "Transposição sintática entre voz ativa e voz passiva analítica com preservação de tempo verbal e concordância.",
+      "resolutionStrategy": "1) Identifique OD → novo sujeito ('os recursos administrativos'). 2) Identifique tempo de 'analisará' → futuro do presente. 3) Conjugue 'ser' nesse tempo no plural → 'serão analisados'. 4) Converta sujeito em agente da passiva ('pela comissão de ética').",
+      "trapAnalysis": "Candidatos desatentos escolhem 'foram analisados' (pretérito perfeito), 'seriam analisados' (futuro do pretérito) ou 'será analisado' (erro de concordância).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os recursos administrativos foram analisados pela comissão de ética na próxima semana.",
+          "distractorAnalysis": "Incorreta: 'foram' está no pretérito perfeito, incompatível com 'analisará' e com o adjunto 'na próxima semana'."
+        },
+        {
+          "letter": "B",
+          "text": "Os recursos administrativos serão analisado pela comissão de ética na próxima semana.",
+          "distractorAnalysis": "Incorreta: erro de concordância nominal no particípio ('analisado' no singular em vez de 'analisados')."
+        },
+        {
+          "letter": "C",
+          "text": "Os recursos administrativos seriam analisados pela comissão de ética na próxima semana.",
+          "distractorAnalysis": "Incorreta: 'seriam' está no futuro do pretérito (ideia hipotética), alterando a certeza do futuro do presente ('analisará')."
+        },
+        {
+          "letter": "D",
+          "text": "Os recursos administrativos serão analisados pela comissão de ética na próxima semana.",
+          "distractorAnalysis": "Correta: preserva o futuro do presente ('serão'), flexiona o particípio no masculino plural ('analisados') e transforma corretamente o sujeito em agente da passiva."
+        },
+        {
+          "letter": "E",
+          "text": "Pela comissão de ética, analisaram-se os recursos administrativos na próxima semana.",
+          "distractorAnalysis": "Incorreta: usa voz passiva sintética com pretérito perfeito ('analisaram-se') e ainda mantém agente da passiva explícito, algo condenado pela gramática tradicional."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "A passiva analítica fiel ao futuro do presente 'analisará' com sujeito plural 'os recursos administrativos' é 'serão analisados'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-048",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02",
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 48,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período original:\n\n\"**Embora** o depoimento tenha sido breve, esclareceu todos os pontos controversos da ocorrência.\"\n\nSubstituindo-se o termo destacado por **\"contudo\"** (com os devidos ajustes de ordem, verbo e pontuação), a única reescrita que preserva integralmente o sentido original e a correção gramatical é:",
+      "objectiveExplanation": "Na conversão de subordinada concessiva ('Embora tenha sido breve, esclareceu...') para coordenada adversativa ('foi breve; contudo, esclareceu...'), a oração adversativa passa a ser a segunda oração (o fato que se sobrepõe), com verbo no indicativo ('foi') e pontuação adequada.",
+      "deepExplanation": "Essa é uma das questões mais clássicas e difíceis da banca FCC! Ao trocar uma conjunção concessiva ('embora', que introduz o obstáculo e rege subjuntivo) por uma adversativa ('mas/porém/contudo', que introduz a conclusão dominante e rege indicativo), é OBRIGATÓRIO trocar de oração o conectivo: o obstáculo fica na 1ª oração e o conectivo adversativo abre a 2ª oração.",
+      "conceptualFoundation": "Conversão sintático-semântica entre oração subordinada concessiva (subjuntivo) e oração coordenada adversativa (indicativo).",
+      "resolutionStrategy": "1) Identifique o fato que prevaleceu ('esclareceu todos os pontos'). 2) Na adversativa, 'contudo' deve introduzir o fato que prevaleceu. 3) Ajuste 'tenha sido' para o indicativo ('foi') e verifique ponto e vírgula/vírgula.",
+      "trapAnalysis": "A banca costuma colocar 'Contudo' na frente da primeira oração ('Contudo o depoimento foi breve...'), erro sintático grave, ou inverter qual oração é introduzida pelo conectivo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O depoimento foi breve; contudo, esclareceu todos os pontos controversos da ocorrência.",
+          "distractorAnalysis": "Correta: desloca a adversativa para a segunda oração (a que prevalece), ajusta o modo verbal para o indicativo ('foi') e pontua com rigor."
+        },
+        {
+          "letter": "B",
+          "text": "Contudo o depoimento tenha sido breve, esclareceu todos os pontos controversos da ocorrência.",
+          "distractorAnalysis": "Incorreta: 'contudo' não inicia oração subordinada concessiva nem rege modo subjuntivo ('tenha sido')."
+        },
+        {
+          "letter": "C",
+          "text": "O depoimento esclareceu todos os pontos controversos da ocorrência; contudo, foi breve.",
+          "distractorAnalysis": "Incorreta: muda o foco argumentativo; ao colocar 'foi breve' depois de 'contudo', passa a destacar a brevidade como ressalva negativa ao esclarecimento."
+        },
+        {
+          "letter": "D",
+          "text": "O depoimento foi breve, portanto esclareceu todos os pontos controversos da ocorrência.",
+          "distractorAnalysis": "Incorreta: além de usar 'portanto' em vez de 'contudo', transforma oposição em conclusão absurda (ser breve não implica esclarecer tudo)."
+        },
+        {
+          "letter": "E",
+          "text": "O depoimento tenha sido breve; contudo esclareceu todos os pontos controversos da ocorrência.",
+          "distractorAnalysis": "Incorreta: mantém erroneamente o subjuntivo 'tenha sido' em oração coordenada independente e omite a vírgula após 'contudo'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Ao migrar de concessiva para adversativa, 'contudo' introduz a segunda oração com ajuste verbal para o indicativo ('foi')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-049",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 49,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere a frase:\n\n\"O perito **insistiu em que** o local fosse preservado antes da chegada da equipe.\"\n\nNa reescrita abaixo, assinale a única alternativa que preserva o sentido e respeita a norma culta da língua portuguesa.",
+      "objectiveExplanation": "A locução verbal 'insistir em que' pede a preposição 'em' seguida de oração subordinada substantiva objetiva indireta. Na reescrita por nominalização ('na preservação do local'), 'em + a = na' mantém perfeitamente a regência e o sentido.",
+      "deepExplanation": "Em reescritas por nominalização (transformar um verbo ou oração em substantivo abstrato), deve-se preservar a regência do verbo principal ('insistir em') e a lógica temporal/agente. Note que 'o perito insistiu em preservar o local' mudaria o sujeito implícito da preservação (parecendo que o próprio perito preservaria), ao passo que 'na preservação do local' mantém adequadamente o sentido passivo/impessoal.",
+      "conceptualFoundation": "Reescrita por nominalização e manutenção de regência verbal ('insistir em').",
+      "resolutionStrategy": "1) Verifique a regência de 'insistir' (insistir EM algo). 2) Confirme se o sentido passivo ('fosse preservado') é mantido. 3) Rejeite alternativas com troca de sujeito, erro de crase ou mudança lexical.",
+      "trapAnalysis": "A alternativa A troca 'insistiu em' por 'insistiu de' (erro de regência); a D altera 'insistiu' para 'desistiu' (antonímia sutil).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O perito insistiu de que o local fosse preservado antes da chegada da equipe.",
+          "distractorAnalysis": "Incorreta: 'insistir' exige preposição 'em', nunca 'de'."
+        },
+        {
+          "letter": "B",
+          "text": "O perito insistiu para o local ser preservado antes que a equipe chegaria.",
+          "distractorAnalysis": "Incorreta: erro de correlação verbal ('antes que chegaria' em vez de 'antes que chegasse') e regência coloquial."
+        },
+        {
+          "letter": "C",
+          "text": "O perito insistiu na preservação do local antes da chegada da equipe.",
+          "distractorAnalysis": "Correta: preserva a regência de 'insistir em' ('em + a = na'), o sentido de exigência e a anterioridade em relação à chegada da equipe."
+        },
+        {
+          "letter": "D",
+          "text": "O perito desistiu da preservação do local antes da chegada da equipe.",
+          "distractorAnalysis": "Incorreta: 'desistiu' expressa exatamente o oposto de 'insistiu'."
+        },
+        {
+          "letter": "E",
+          "text": "O perito insistiu à preservação do local antes da chegada da equipe.",
+          "distractorAnalysis": "Incorreta: erro de regência e uso indevido de crase; quem insiste, insiste EM algo, não A algo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A nominalização 'na preservação do local' mantém a regência ('insistir em') e o sentido passivo original."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-050",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 50,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a reescrita da frase **\"Faz dois anos que a unidade recebeu novas viaturas\"** está inteiramente CORRETA quanto à concordância verbal e à manutenção de sentido.",
+      "objectiveExplanation": "Na alternativa E, 'Há dois anos' emprega o verbo impessoal 'haver' indicando tempo decorrido (sempre no singular), mantendo o mesmo sentido temporal de 'Faz dois anos que'.",
+      "deepExplanation": "Tanto 'fazer' quanto 'haver' indicando tempo transcorrido são IMPESSOAIS e permanecem invariavelmente na 3ª pessoa do singular ('Faz dois anos', 'Faz cinco meses', 'Há dois anos', 'Havia três dias'). Além disso, atenção ao pleonasmo vicioso: 'Há dois anos atrás' é redundante e condenado pela norma culta.",
+      "conceptualFoundation": "Verbos impessoais indicadores de tempo decorrido ('fazer' e 'haver') e prevenção de pleonasmo temporal ('há... atrás').",
+      "resolutionStrategy": "1) Elimine qualquer opção com 'Fazem' ou 'Haviam' no sentido de tempo transcorrido. 2) Elimine 'Há... atrás' (redundância). 3) Confira coerência do tempo verbal ('recebeu' no passado vs. 'receberá' no futuro).",
+      "trapAnalysis": "A maioria dos candidatos sente tentação de pluralizar 'Fazem dois anos' ou escrever 'Há dois anos atrás' por influência da oralidade.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fazem dois anos que a unidade recebeu novas viaturas.",
+          "distractorAnalysis": "Incorreta: 'fazer' indicando tempo decorrido é impessoal e não admite plural ('Faz dois anos')."
+        },
+        {
+          "letter": "B",
+          "text": "Há dois anos atrás, a unidade recebeu novas viaturas.",
+          "distractorAnalysis": "Incorreta: pleonasmo vicioso ('há' já expressa tempo passado, tornando 'atrás' redundante)."
+        },
+        {
+          "letter": "C",
+          "text": "A unidade recebeu novas viaturas a dois anos.",
+          "distractorAnalysis": "Incorreta: confunde 'há' (tempo passado) com a preposição 'a' (tempo futuro ou distância)."
+        },
+        {
+          "letter": "D",
+          "text": "Hão dois anos que a unidade recebeu novas viaturas.",
+          "distractorAnalysis": "Incorreta: 'haver' no sentido de tempo transcorrido é impessoal e fica obrigatoriamente no singular ('Há')."
+        },
+        {
+          "letter": "E",
+          "text": "Há dois anos, a unidade recebeu novas viaturas.",
+          "distractorAnalysis": "Correta: emprego culto e impessoal de 'Há', sem redundância e preservando integralmente o sentido temporal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "'Há dois anos' substitui corretamente 'Faz dois anos que' sem pluralização indevida nem pleonasmo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-051",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 51,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho:\n\n\"O comandante não apenas elogiou a equipe, mas também determinou a publicação de nota de reconhecimento no boletim interno.\"\n\nAssinale a alternativa que reescreve o período **alterando** o sentido original.",
+      "objectiveExplanation": "Na alternativa D, a substituição pela locução 'em vez de' elimina o elogio (substitui uma ação pela outra), alterando radicalmente a ideia de soma/adição expressa no original.",
+      "deepExplanation": "Atenção ao comando! Diferente das questões anteriores, esta pede a reescrita que ALTERA o sentido original. As quatro outras alternativas usam estruturas aditivas equivalentes ('tanto... quanto', 'além de', 'e também', 'não só... senão ainda'). Apenas 'em vez de' transforma adição em substituição excludente.",
+      "conceptualFoundation": "Detecção de alteração semântica na reescrita de períodos aditivos (adição vs. substituição excludente).",
+      "resolutionStrategy": "1) Destaque a palavra 'alterando' no comando. 2) Identifique as duas ações originais (elogiou + determinou publicação). 3) Ache a opção que nega ou substitui uma das ações.",
+      "trapAnalysis": "Muitos candidatos leem rapidamente e marcam uma alternativa correta/equivalente (como A ou B) por esquecerem que o comando pede a alteração de sentido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Além de elogiar a equipe, o comandante determinou a publicação de nota de reconhecimento no boletim interno.",
+          "distractorAnalysis": "Incorreta para o comando (mantém o sentido): 'além de' preserva perfeitamente o valor aditivo entre as duas ações."
+        },
+        {
+          "letter": "B",
+          "text": "O comandante tanto elogiou a equipe quanto determinou a publicação de nota de reconhecimento no boletim interno.",
+          "distractorAnalysis": "Incorreta para o comando (mantém o sentido): 'tanto... quanto' equivale a 'não apenas... mas também'."
+        },
+        {
+          "letter": "C",
+          "text": "O comandante elogiou a equipe e, adicionalmente, determinou a publicação de nota de reconhecimento no boletim interno.",
+          "distractorAnalysis": "Incorreta para o comando (mantém o sentido): 'e, adicionalmente,' preserva a soma das duas atitudes."
+        },
+        {
+          "letter": "D",
+          "text": "Em vez de elogiar a equipe, o comandante determinou a publicação de nota de reconhecimento no boletim interno.",
+          "distractorAnalysis": "Correta (altera o sentido): 'em vez de' substitui e exclui o elogio, contrariando a adição original."
+        },
+        {
+          "letter": "E",
+          "text": "O comandante não só elogiou a equipe, senão ainda determinou a publicação de nota de reconhecimento no boletim interno.",
+          "distractorAnalysis": "Incorreta para o comando (mantém o sentido): 'não só... senão ainda' é correlação aditiva erudita equivalente ao original."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "'Em vez de' indica substituição/exclusão, alterando o sentido aditivo original."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-052",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 52,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere o período original:\n\n\"**Ao chegar** ao local do acidente, a guarnição sinalizou imediatamente a rodovia.\"\n\nA oração reduzida de infinitivo destacada pode ser desenvolvida, preservando o sentido temporal e a correção gramatical, em:",
+      "objectiveExplanation": "'Ao chegar' equivale a uma oração subordinada adverbial temporal indicando simultaneidade/imediatidade ('Assim que chegou' ou 'Logo que chegou' ou 'Quando chegou').",
+      "deepExplanation": "A construção 'Ao + infinitivo' possui valor tipicamente temporal (equivalente a 'quando/logo que/assim que'). Ao desenvolvê-la, deve-se manter o sujeito coerente ('a guarnição') e o tempo verbal compatível com 'sinalizou' (pretérito perfeito do indicativo → 'chegou').",
+      "conceptualFoundation": "Desenvolvimento de oração reduzida de infinitivo com valor temporal ('Ao + infinitivo').",
+      "resolutionStrategy": "1) Reconheça o sentido de 'Ao chegar' = imediato ao momento da chegada. 2) Elimine conectivos condicionais ('caso chegasse'), concessivos ('embora chegasse') e finais ('para que chegasse'). 3) Cheque a correlação 'chegou / sinalizou'.",
+      "trapAnalysis": "Alguns candidatos confundem a construção temporal 'Ao chegar' com condição hipotética ('Se chegasse') ou causa obrigatória.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Assim que chegou ao local do acidente, a guarnição sinalizou imediatamente a rodovia.",
+          "distractorAnalysis": "Correta: 'Assim que chegou' desenvolve a oração reduzida mantendo o valor temporal de imediatidade e a correlação com 'sinalizou'."
+        },
+        {
+          "letter": "B",
+          "text": "Embora tivesse chegado ao local do acidente, a guarnição sinalizou imediatamente a rodovia.",
+          "distractorAnalysis": "Incorreta: transforma relação temporal em concessiva absurda."
+        },
+        {
+          "letter": "C",
+          "text": "Caso chegasse ao local do acidente, a guarnição sinalizou imediatamente a rodovia.",
+          "distractorAnalysis": "Incorreta: além de mudar para condicional, há erro grave de correlação verbal ('chegasse' + 'sinalizou')."
+        },
+        {
+          "letter": "D",
+          "text": "Para que chegasse ao local do acidente, a guarnição sinalizou imediatamente a rodovia.",
+          "distractorAnalysis": "Incorreta: altera para finalidade e inverte a ordem cronológica (sinalizar antes para poder chegar)."
+        },
+        {
+          "letter": "E",
+          "text": "Enquanto chegaria ao local do acidente, a guarnição sinalizou imediatamente a rodovia.",
+          "distractorAnalysis": "Incorreta: 'enquanto' não combina com o futuro do pretérito 'chegaria' em relato factual no pretérito perfeito."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "'Assim que chegou' preserva o sentido temporal de ação imediata expresso por 'Ao chegar'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-053",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 53,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"**Não só** os moradores do bairro **se queixavam** da falta de iluminação, **como também** os comerciantes temiam novos arrombamentos à noite.\"\n\nMantendo-se o sentido aditivo e a correção gramatical (inclusive colocação pronominal e paralelismo), assinale a reescrita plenamente adequada.",
+      "objectiveExplanation": "Na alternativa E, a colocação proclítica após 'nem' e após a conjunção/locução mantém-se correta, o paralelismo entre os dois sujeitos e predicados é preservado e o valor aditivo ('não apenas... mas também') permanece intacto.",
+      "deepExplanation": "Em questões nível FCC mais difíceis, a banca testa simultaneamente reescrita + sentido + colocação pronominal + paralelismo sintático. Na opção A há erro de concordância ('temia'); na B há inversão semântica ('porque'); na C há ênclise indevida com palavra negativa ('não queixavam-se'); na D há erro de alternância ('ou... ou').",
+      "conceptualFoundation": "Reescrita integrada: preservação de sentido aditivo, paralelismo sintático, concordância verbal e colocação pronominal.",
+      "resolutionStrategy": "1) Cheque se o sentido aditivo permanece (moradores E comerciantes). 2) Cheque concordância de 'os comerciantes' com 'temiam'. 3) Cheque próclise obrigatória diante de palavras atrativas negativas ('não', 'nem').",
+      "trapAnalysis": "A alternativa C parece elegante, mas traz erro sutil de colocação pronominal ('não queixavam-se' em vez de 'não se queixavam').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tanto os moradores do bairro se queixavam da falta de iluminação quanto os comerciantes temia novos arrombamentos à noite.",
+          "distractorAnalysis": "Incorreta: erro de concordância verbal ('os comerciantes temia' em vez de 'temiam')."
+        },
+        {
+          "letter": "B",
+          "text": "Os moradores do bairro se queixavam da falta de iluminação porque os comerciantes temiam novos arrombamentos à noite.",
+          "distractorAnalysis": "Incorreta: substitui adição por relação causal inexistente no original."
+        },
+        {
+          "letter": "C",
+          "text": "Os moradores não queixavam-se apenas da falta de iluminação, mas também os comerciantes temiam novos arrombamentos à noite.",
+          "distractorAnalysis": "Incorreta: o advérbio negativo 'não' atrai obrigatoriamente o pronome 'se' para antes do verbo ('não se queixavam')."
+        },
+        {
+          "letter": "D",
+          "text": "Ou os moradores do bairro se queixavam da falta de iluminação ou os comerciantes temiam novos arrombamentos à noite.",
+          "distractorAnalysis": "Incorreta: 'ou... ou' expressa alternância exclusiva, perdendo o sentido aditivo."
+        },
+        {
+          "letter": "E",
+          "text": "Além de os moradores do bairro se queixarem da falta de iluminação, os comerciantes também temiam novos arrombamentos à noite.",
+          "distractorAnalysis": "Correta: não contrai 'de + os' antes de sujeito do infinitivo flexionado ('de os moradores... se queixarem'), preserva próclise/concordância e mantém intacto o valor aditivo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A alternativa E combina precisão gramatical ('de os moradores... se queixarem', 'temiam') com preservação exata do sentido aditivo."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-054",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 54,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere a frase:\n\n\"O cidadão dirigiu-se à ouvidoria para solicitar o andamento do protocolo.\"\n\nSubstituindo-se o trecho destacado em \"solicitar o andamento\" ou reescrevendo a finalidade com foco em clareza e norma culta, assinale a alternativa que mantém o sentido **com correção gramatical**.",
+      "objectiveExplanation": "Apenas a alternativa B preserva o sentido de propósito/finalidade ('com o intuito de obter informações sobre') e emprega corretamente a regência nominal e verbal (incluindo o uso adequado de 'à ouvidoria').",
+      "deepExplanation": "Em reescritas de finalidade, são equivalentes 'para + infinitivo', 'a fim de + infinitivo', 'com o objetivo de + infinitivo' e 'visando a + infinitivo/substantivo'. Atenção às regências armadilha: 'solicitar à', 'visando o' (na norma culta rígida, 'visar' no sentido de almejar rege 'a'), e 'a ouvidoria' sem crase.",
+      "conceptualFoundation": "Reescrita de finalidade com precisão de regência verbal/nominal e emprego do acento grave indicativo de crase.",
+      "resolutionStrategy": "1) Cheque o acento grave em 'à ouvidoria' (ir A + A ouvidoria). 2) Cheque a regência de cada locução/verbo substituto ('requerer', 'visar a', 'com vistas a'). 3) Descarte trocas de finalidade por causa ou concessão.",
+      "trapAnalysis": "A alternativa A omite a crase em 'dirigiu-se a ouvidoria'; a C esquece a preposição de 'com o intuito de'; a D usa 'por ter solicitado' (causa passada).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O cidadão dirigiu-se a ouvidoria com vistas a consultar o andamento do protocolo.",
+          "distractorAnalysis": "Incorreta: falta o acento grave indicativo de crase em 'à ouvidoria' ('dirigir-se a' + artigo feminino 'a')."
+        },
+        {
+          "letter": "B",
+          "text": "O cidadão dirigiu-se à ouvidoria com o intuito de requerer informações sobre o andamento do protocolo.",
+          "distractorAnalysis": "Correta: preserva a crase em 'à ouvidoria', a finalidade ('com o intuito de'), a regência de 'requerer' (VTD) e o sentido original."
+        },
+        {
+          "letter": "C",
+          "text": "O cidadão dirigiu-se à ouvidoria com o intuito em consultar o andamento do protocolo.",
+          "distractorAnalysis": "Incorreta: erro de regência nominal; a locução correta é 'com o intuito DE', não 'em'."
+        },
+        {
+          "letter": "D",
+          "text": "O cidadão dirigiu-se à ouvidoria por ter solicitado o andamento do protocolo.",
+          "distractorAnalysis": "Incorreta: 'por ter solicitado' transforma finalidade futura pretendida em causa já realizada antes da ida à ouvidoria."
+        },
+        {
+          "letter": "E",
+          "text": "O cidadão dirigiu-se à ouvidoria, embora quisesse saber o andamento do protocolo.",
+          "distractorAnalysis": "Incorreta: 'embora' altera a finalidade para concessão ilógica."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "A alternativa B mantém crase, regência culta e valor final equivalente ao período original."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-055",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 55,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta equivalência de sentido com a frase:\n\n\"**Não há** justificativa técnica que autorize a interrupção do serviço sem aviso prévio.\"",
+      "objectiveExplanation": "O verbo 'haver' impessoal (sentido de existir) equivale a 'existe' (singular, concordando com 'justificativa técnica'), portanto 'Não existe justificativa técnica...' preserva rigorosamente o sentido e a correção.",
+      "deepExplanation": "Em substituições de 'haver' (impessoal, sem plural) por 'existir' (pessoal, concorda com o sujeito), o sentido se mantém idêntico, mas é preciso atenção à concordância quando o referente está no plural e ao cuidado para não usar locuções como 'Não deve existir' vs. 'Não podem existir' — e aqui, atenção também à negação e à modalidade deôntica ('autorize').",
+      "conceptualFoundation": "Equivalência entre 'haver' (impessoal) e 'existir' (pessoal) na reescrita com manutenção de sentido.",
+      "resolutionStrategy": "1) Substitua 'Não há' por 'Não existe' (singular) ou 'Inexiste'. 2) Cheque se o verbo seguinte mantém 'autorize' (subjuntivo em adjetiva restritiva negativa). 3) Descarte opções que flexibilizam a proibição ('talvez exista', 'raramente há').",
+      "trapAnalysis": "A alternativa E suaviza a negação absoluta para 'raramente existe', alterando o sentido categórico do período.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Existem justificativas técnicas que proíbem a interrupção do serviço com aviso prévio.",
+          "distractorAnalysis": "Incorreta: além de inverter 'sem' para 'com', afirma a existência de justificativas onde o texto as nega."
+        },
+        {
+          "letter": "B",
+          "text": "Hão justificativas técnicas que autorizam a interrupção do serviço sem aviso prévio.",
+          "distractorAnalysis": "Incorreta: erro de concordância ('haver' impessoal não vai ao plural) e inversão do sentido negativo para afirmativo."
+        },
+        {
+          "letter": "C",
+          "text": "Inexiste justificativa técnica capaz de autorizar a interrupção do serviço sem aviso prévio.",
+          "distractorAnalysis": "Correta: 'Inexiste' equivale com precisão a 'Não há' e 'capaz de autorizar' preserva o sentido da adjetiva restritiva original."
+        },
+        {
+          "letter": "D",
+          "text": "Não deve haver justificativa técnica que impeça a interrupção do serviço sem aviso prévio.",
+          "distractorAnalysis": "Incorreta: troca 'autorize' por 'impeça', invertendo totalmente o sentido jurídico do enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "Raramente existe justificativa técnica que autorize a interrupção do serviço sem aviso prévio.",
+          "distractorAnalysis": "Incorreta: 'raramente' admite exceções, enquanto o original ('Não há') nega categoricamente a existência."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "'Inexiste justificativa técnica capaz de autorizar...' reproduz fielmente a negação absoluta de 'Não há justificativa técnica que autorize...'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-056",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 56,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período em discurso direto:\n\n\"O tenente determinou aos soldados: — Amanhã vocês farão a inspeção das viaturas aqui no pátio central.\"\n\nPassando-se o período para o **discurso indireto**, com rigor gramatical e ajuste dos dêiticos de tempo, pessoa e lugar, obtém-se:",
+      "objectiveExplanation": "Na passagem do discurso direto ao indireto (verbo declarativo no pretérito 'determinou'): futuro do presente ('farão') → futuro do pretérito ('fariam'); 'Amanhã' → 'no dia seguinte'; 'vocês' → 'eles' (implícito); 'aqui' → 'ali/lá'.",
+      "deepExplanation": "A transposição para o discurso indireto é clássica na IBFC e na FCC. Quando o verbo introdutor está no passado ('disse', 'determinou'), ocorrem quatro ajustes obrigatórios: (1) tempo verbal (presente → imperfeito; perfeito → mais-que-perfeito; futuro do presente → futuro do pretérito); (2) pronomes/pessoas (1ª/2ª → 3ª); (3) advérbios de tempo ('hoje' → 'naquele dia'; 'ontem' → 'na véspera'; 'amanhã' → 'no dia seguinte'); (4) advérbios de lugar ('aqui' → 'ali/lá').",
+      "conceptualFoundation": "Transposição do discurso direto para o discurso indireto (correlação verbal e ajuste de dêiticos).",
+      "resolutionStrategy": "1) Converta 'farão' para 'fariam'. 2) Converta 'Amanhã' para 'no dia seguinte'. 3) Converta 'aqui' para 'ali' ou 'lá'. 4) Introduza com conjunção integrante 'que' e retire o travessão.",
+      "trapAnalysis": "A banca mantém 'amanhã', 'aqui' ou 'farão' em distratores muito verossímeis para testar a atenção aos dêiticos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O tenente determinou aos soldados que, no dia seguinte, fariam a inspeção das viaturas ali no pátio central.",
+          "distractorAnalysis": "Correta: realiza perfeitamente todos os ajustes exigidos — 'que', 'no dia seguinte', 'fariam' (futuro do pretérito) e 'ali'."
+        },
+        {
+          "letter": "B",
+          "text": "O tenente determinou aos soldados que, amanhã, farão a inspeção das viaturas aqui no pátio central.",
+          "distractorAnalysis": "Incorreta: mantém todos os dêiticos e o tempo verbal do discurso direto ('amanhã', 'farão', 'aqui')."
+        },
+        {
+          "letter": "C",
+          "text": "O tenente determinou aos soldados que, na véspera, fizeram a inspeção das viaturas ali no pátio central.",
+          "distractorAnalysis": "Incorreta: 'na véspera' equivale a 'ontem' (não a 'amanhã') e 'fizeram' altera o futuro para passado."
+        },
+        {
+          "letter": "D",
+          "text": "O tenente determinou aos soldados que, no dia seguinte, fariam a inspeção das viaturas aqui no pátio central.",
+          "distractorAnalysis": "Incorreta: falha no ajuste do dêitico espacial ao manter 'aqui' em vez de 'ali/lá'."
+        },
+        {
+          "letter": "E",
+          "text": "O tenente determinou aos soldados que, no dia seguinte, farão a inspeção das viaturas lá no pátio central.",
+          "distractorAnalysis": "Incorreta: falha na correlação verbal ao manter o futuro do presente ('farão') subordinado ao passado 'determinou'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "No discurso indireto dependente de verbo no passado, ajustam-se tempo ('fariam'), tempo dêitico ('no dia seguinte') e lugar ('ali')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-057",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 57,
+      "questionType": "reescrita_frases",
+      "commandType": "except",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere a frase original:\n\n\"A audiência foi suspensa **em razão da** ausência injustificada da testemunha principal.\"\n\nTodas as expressões abaixo podem substituir o trecho destacado, mantendo o sentido causal e a correção gramatical (realizadas eventuais adaptações de artigo), **EXCETO**:",
+      "objectiveExplanation": "'A despeito da' tem valor concessivo (= 'apesar da'), contradizendo o sentido causal do período original ('por causa da'). As demais locuções prepositivas são causais equivalentes.",
+      "deepExplanation": "Conhecer blocos de locuções prepositivas equivalentes agiliza muito a resolução de provas: CAUSA = em razão de, por causa de, em virtude de, em decorrência de, devido a, mercê de, graças a (carga positiva). CONCESSÃO = apesar de, a despeito de, não obstante, malgrado.",
+      "conceptualFoundation": "Equivalência de locuções prepositivas causais versus concessivas.",
+      "resolutionStrategy": "1) Leia o comando 'EXCETO'. 2) Classifique cada locução como causal ou não causal. 3) Isolar 'A despeito da' (concessiva).",
+      "trapAnalysis": "A forma erudita 'em decorrência da' ou 'por força da' pode assustar quem não revisou locuções prepositivas causais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "devido à",
+          "distractorAnalysis": "Incorreta para o comando (válida): locução prepositiva causal com crase correta diante de 'ausência'."
+        },
+        {
+          "letter": "B",
+          "text": "em decorrência da",
+          "distractorAnalysis": "Incorreta para o comando (válida): preserva exatamente o valor de causa/motivo da suspensão."
+        },
+        {
+          "letter": "C",
+          "text": "a despeito da",
+          "distractorAnalysis": "Correta (é a exceção): 'a despeito da' significa 'apesar da' (concessão), gerando sentido absurdo com a suspensão da audiência."
+        },
+        {
+          "letter": "D",
+          "text": "em virtude da",
+          "distractorAnalysis": "Incorreta para o comando (válida): locução causal padrão amplamente aceita em textos formais."
+        },
+        {
+          "letter": "E",
+          "text": "por causa da",
+          "distractorAnalysis": "Incorreta para o comando (válida): locução causal direta, plenamente sinônima de 'em razão da'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "'A despeito da' é concessiva ('apesar da'), única opção que não preserva o sentido causal."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-058",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 58,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a reescrita da frase **\"Proíbe-se a entrada de veículos não autorizados\"** emprega voz passiva analítica **correta** e mantém o sentido original.",
+      "objectiveExplanation": "Na frase original, 'se' é partícula apassivadora de verbo transitivo direto ('Proíbe-se a entrada' = 'A entrada é proibida'). Portanto, a passiva analítica correspondente é 'A entrada de veículos não autorizados é proibida' (com artigo 'a' e adjetivo/particípio 'proibida').",
+      "deepExplanation": "A famosa regra 'É proibido entrada' vs. 'É proibida A entrada' também aparece na transposição de voz passiva sintética para analítica! Quando o sujeito paciente vem determinado por artigo ('a entrada'), o particípio/predicativo concorda obrigatoriamente no feminino ('é proibida'). Quando não há determinante ('entrada'), fica no masculino invariável ('é proibido entrada').",
+      "conceptualFoundation": "Conversão de voz passiva sintética ('se' apassivador) para analítica e concordância nominal de expressões como 'é proibido(a)'.",
+      "resolutionStrategy": "1) Reconheça 'a entrada de veículos não autorizados' como sujeito paciente. 2) Mantenha o presente do indicativo ('é'). 3) Como há artigo feminino 'a', concorde no feminino ('é proibida').",
+      "trapAnalysis": "A alternativa A esquece a concordância com 'a entrada' ('é proibido'); a D troca o tempo verbal para futuro; a E altera o sentido para permissão.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A entrada de veículos não autorizados é proibido.",
+          "distractorAnalysis": "Incorreta: havendo determinante feminino ('A entrada'), a concordância exige 'é proibida'."
+        },
+        {
+          "letter": "B",
+          "text": "A entrada de veículos não autorizados é proibida.",
+          "distractorAnalysis": "Correta: preserva o tempo presente, a função de sujeito paciente e a concordância nominal feminina ('A entrada... é proibida')."
+        },
+        {
+          "letter": "C",
+          "text": "Veículos não autorizados são proibidos a entrar.",
+          "distractorAnalysis": "Incorreta: erro de regência e construção artificial ('proibidos a entrar' em vez de 'de entrar' ou 'impedidos de entrar')."
+        },
+        {
+          "letter": "D",
+          "text": "A entrada de veículos não autorizados será proibida.",
+          "distractorAnalysis": "Incorreta: altera o presente do indicativo ('proíbe-se') para futuro do presente ('será proibida')."
+        },
+        {
+          "letter": "E",
+          "text": "Permite-se apenas a entrada de veículos não autorizados.",
+          "distractorAnalysis": "Incorreta: contradiz frontalmente o sentido proibitivo original."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Transposta de 'Proíbe-se a entrada' (presente, sujeito paciente feminino determinado), a passiva analítica é 'A entrada... é proibida'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-059",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 59,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere o período:\n\n\"Caso os relatórios **não cheguem** até o meio-dia, a reunião de avaliação **será adiada**.\"\n\nMantendo-se o sentido condicional e a correlação verbal exigida pela norma culta (alterando apenas o plano hipotético para um grau mais remoto/irreal), obtém-se:",
+      "objectiveExplanation": "A correlação condicional padrão de 1º grau (presente do subjuntivo + futuro do presente: 'Caso não cheguem... será adiada') corresponde, no plano hipotético mais remoto (2º grau), ao pretérito imperfeito do subjuntivo + futuro do pretérito ('Se não chegassem... seria adiada').",
+      "deepExplanation": "A correlação de tempos e modos nas condicionais é um dos temas prediletos da FCC: (1) presente do subjuntivo ('caso cheguem / se chegarem' — futuro do subjuntivo) → futuro do presente ('será'); (2) imperfeito do subjuntivo ('se chegassem') → futuro do pretérito ('seria'); (3) mais-que-perfeito do subjuntivo ('se tivessem chegado') → futuro do pretérito composto ('teria sido'). Misturar 'se chegarem' com 'seria' ou 'se chegassem' com 'será' é erro clássico!",
+      "conceptualFoundation": "Correlação verbal em períodos condicionais (futuro do subjuntivo/presente vs. imperfeito do subjuntivo/futuro do pretérito).",
+      "resolutionStrategy": "1) Verifique o par de tempos em cada alternativa. 2) Apenas 'não chegassem + seria adiada' respeita a harmonia do 2º grau condicional. 3) Confirme a preservação da negação ('não').",
+      "trapAnalysis": "A alternativa A mistura 'não chegassem' com 'será'; a B usa 'chegaram' (indicativo passado) com 'seria'; a C perde a negação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se os relatórios não chegassem até o meio-dia, a reunião de avaliação será adiada.",
+          "distractorAnalysis": "Incorreta: quebra a correlação verbal ao combinar imperfeito do subjuntivo ('chegassem') com futuro do presente ('será')."
+        },
+        {
+          "letter": "B",
+          "text": "Se os relatórios não chegaram até o meio-dia, a reunião de avaliação seria adiada.",
+          "distractorAnalysis": "Incorreta: mistura pretérito perfeito do indicativo ('chegaram') com futuro do pretérito ('seria')."
+        },
+        {
+          "letter": "C",
+          "text": "Se os relatórios chegassem até o meio-dia, a reunião de avaliação seria adiada.",
+          "distractorAnalysis": "Incorreta: suprime a negação 'não', invertendo a condição original."
+        },
+        {
+          "letter": "D",
+          "text": "Quando os relatórios não chegassem até o meio-dia, a reunião de avaliação era adiada.",
+          "distractorAnalysis": "Incorreta: transforma condição hipotética futura em hábito passado com erro de correlação ('quando... chegassem')."
+        },
+        {
+          "letter": "E",
+          "text": "Se os relatórios não chegassem até o meio-dia, a reunião de avaliação seria adiada.",
+          "distractorAnalysis": "Correta: preserva a negação, o sentido condicional e aplica exatamente o par culto 'imperfeito do subjuntivo + futuro do pretérito'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "No plano condicional hipotético remoto, a correlação culta exige imperfeito do subjuntivo ('chegassem') com futuro do pretérito ('seria adiada')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-060",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-INT-02"
+      ],
+      "questionNumber": 60,
+      "questionType": "reescrita_frases",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a reescrita da frase **\"Sem planejamento prévio, nenhuma operação complexa logra êxito\"** preserva integralmente o sentido original e apresenta correção gramatical.",
+      "objectiveExplanation": "A locução 'Sem planejamento prévio' funciona como condicional implícita negativa ('Se não houver planejamento prévio / A menos que haja planejamento prévio'). A alternativa D preserva essa condição necessária e o significado de 'logra êxito' (= 'alcança sucesso').",
+      "deepExplanation": "A preposição 'sem' introduzindo sintagma nominal no início do período frequentemente equivale a uma oração condicional negativa ('Sem estudo, ninguém passa' = 'Se não houver estudo, ninguém passa'). Além disso, 'lograr êxito' significa 'alcançar/obter sucesso' (atenção: 'lograr' sozinho pode significar 'enganar', mas 'lograr êxito' significa sempre 'ter sucesso').",
+      "conceptualFoundation": "Reescrita de sintagma preposicionado condicional negativo ('Sem + substantivo') e vocabulário formal ('lograr êxito').",
+      "resolutionStrategy": "1) Reconheça 'Sem X, nenhuma Y logra êxito' = 'Nenhuma Y obtém sucesso se não houver X'. 2) Teste cada alternativa mantendo a negação e o sentido de 'sucesso'.",
+      "trapAnalysis": "A alternativa A confunde 'lograr' com 'enganar' (falso sentido de 'evitar fracasso enganando'); a B troca 'sem' por 'com' sem inverter a negação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sem planejamento prévio, toda operação complexa obtém sucesso.",
+          "distractorAnalysis": "Incorreta: elimina a negação 'nenhuma', afirmando exatamente o oposto do original."
+        },
+        {
+          "letter": "B",
+          "text": "Caso haja planejamento prévio, nenhuma operação complexa alcançará sucesso.",
+          "distractorAnalysis": "Incorreta: mantém 'nenhuma' ao inverter para condição positiva, dizendo que planejar leva ao fracasso."
+        },
+        {
+          "letter": "C",
+          "text": "Ainda que não haja planejamento prévio, qualquer operação complexa alcança sucesso.",
+          "distractorAnalysis": "Incorreta: transforma condição indispensável em concessão e nega a tese original."
+        },
+        {
+          "letter": "D",
+          "text": "Caso não haja planejamento prévio, nenhuma operação complexa alcançará sucesso.",
+          "distractorAnalysis": "Correta: preserva a condicional negativa ('Caso não haja'), a negação universal ('nenhuma') e traduz corretamente 'logra êxito' como 'alcançará sucesso'."
+        },
+        {
+          "letter": "E",
+          "text": "O planejamento prévio é suficiente para garantir o fracasso de operações complexas.",
+          "distractorAnalysis": "Incorreta: contradição frontal com o período original."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "'Sem planejamento prévio' equivale à condicional negativa 'Caso não haja planejamento prévio', e 'logra êxito' equivale a 'alcança sucesso'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-061",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 61,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 2,
+      "expectedSeconds": 100,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego da vírgula está inteiramente de acordo com a norma culta da língua portuguesa.",
+      "objectiveExplanation": "Na alternativa E, o período está em ordem direta sem vírgula separando sujeito e verbo ou verbo e complemento; apenas o adjunto adverbial longo deslocado para o início ('Durante a madrugada de domingo,') é separado por vírgula.",
+      "deepExplanation": "A regra de ouro da vírgula é: NÃO se separa sujeito de verbo, nem verbo de seu objeto direto/indireto, por vírgula simples (mesmo quando o sujeito é longo!). As alternativas A, B, C e D cometem exatamente esses erros clássicos explorados por FCC e IBFC.",
+      "conceptualFoundation": "Proibição de vírgula entre termos sintaticamente inseparáveis (sujeito/verbo e verbo/complemento) e uso obrigatório/adequado em adjunto adverbial longo anteposto.",
+      "resolutionStrategy": "1) Identifique o sujeito e o verbo em cada alternativa. 2) Elimine toda opção que ponha uma vírgula simples entre sujeito e verbo ou entre verbo e objeto. 3) Valide o isolamento de termos deslocados.",
+      "trapAnalysis": "Sujeitos extensos (como em A) criam pausa natural na fala, levando o candidato a aceitar uma vírgula proibida na escrita.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os policiais responsáveis pelo patrulhamento ostensivo da zona norte, receberam novos coletes.",
+          "distractorAnalysis": "Incorreta: separa com vírgula o sujeito longo ('Os policiais responsáveis... zona norte') do verbo ('receberam')."
+        },
+        {
+          "letter": "B",
+          "text": "O delegado solicitou, os registros das câmeras de segurança do estabelecimento.",
+          "distractorAnalysis": "Incorreta: separa indevidamente o verbo transitivo direto ('solicitou') de seu objeto direto ('os registros...')."
+        },
+        {
+          "letter": "C",
+          "text": "Entregaram à comissão avaliadora, todos os documentos exigidos no edital.",
+          "distractorAnalysis": "Incorreta: coloca vírgula entre o objeto indireto ('à comissão avaliadora') e o objeto direto ('todos os documentos...'), quebrando a coesão do predicado."
+        },
+        {
+          "letter": "D",
+          "text": "O relatório técnico elaborado pela equipe pericial, apontou duas falhas graves.",
+          "distractorAnalysis": "Incorreta: separa o sujeito ('O relatório técnico elaborado pela equipe pericial') do seu verbo ('apontou')."
+        },
+        {
+          "letter": "E",
+          "text": "Durante a madrugada de domingo, a guarnição recuperou o veículo furtado no bairro vizinho.",
+          "distractorAnalysis": "Correta: isola o adjunto adverbial de tempo deslocado para o início ('Durante a madrugada de domingo,') e preserva intacta a ordem entre sujeito, verbo e complemento."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Apenas em E a vírgula cumpre função válida (adjunto adverbial longo anteposto), sem romper sujeito/verbo ou verbo/objeto."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-062",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01",
+        "PORT-INT-02"
+      ],
+      "questionNumber": 62,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Compare as duas frases a seguir:\n\n1. \"Os candidatos **que entregaram o recurso no prazo** serão reavaliados.\"\n2. \"Os candidatos, **que entregaram o recurso no prazo**, serão reavaliados.\"\n\nCom relação à alteração de sentido provocada pela inserção das vírgulas na frase 2, assinale a afirmação **CORRETA**.",
+      "objectiveExplanation": "Na frase 1 (sem vírgulas), a oração adjetiva é restritiva: apenas a parte dos candidatos que entregou o recurso no prazo será reavaliada. Na frase 2 (com vírgulas), torna-se explicativa: TODOS os candidatos entregaram o recurso no prazo e todos serão reavaliados.",
+      "deepExplanation": "O contraste entre oração subordinada adjetiva restritiva (sem vírgulas) e explicativa (entre vírgulas) é um dos tópicos mais cobrados em concursos policiais pela FCC e pela IBFC! Retirar ou colocar as vírgulas mantém a correção gramatical, mas altera radicalmente o escopo referencial do sujeito (subconjunto vs. totalidade).",
+      "conceptualFoundation": "Pontuação de orações subordinadas adjetivas: restritiva (sem vírgula, delimita subconjunto) vs. explicativa (entre vírgulas, generaliza sobre o todo).",
+      "resolutionStrategy": "1) Sem vírgulas = restringe ('somente aqueles que...'). 2) Com vírgulas = explica/generaliza ('todos eles, os quais...'). 3) Compare diretamente com as alternativas.",
+      "trapAnalysis": "Candidatos acham que a frase 2 contém erro gramatical ou que as vírgulas são meramente estilísticas sem efeito de sentido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A frase 2 está gramaticalmente incorreta porque separa o sujeito de seu verbo com duas vírgulas.",
+          "distractorAnalysis": "Incorreta: intercalar uma oração adjetiva explicativa entre sujeito e verbo com DUAS vírgulas é plenamente correto na norma culta."
+        },
+        {
+          "letter": "B",
+          "text": "Na frase 1, apenas parte dos candidatos será reavaliada; na frase 2, entende-se que todos entregaram o recurso no prazo e todos serão reavaliados.",
+          "distractorAnalysis": "Correta: define exatamente o efeito semântico da passagem de restritiva (subconjunto) para explicativa (totalidade)."
+        },
+        {
+          "letter": "C",
+          "text": "As duas frases mantêm exatamente o mesmo sentido, pois as vírgulas são facultativas e meramente enfáticas.",
+          "distractorAnalysis": "Incorreta: as vírgulas não são facultativas sem mudança de sentido; elas alteram a extensão lógica do sujeito."
+        },
+        {
+          "letter": "D",
+          "text": "Na frase 2, passa-se a entender que nenhum candidato entregou o recurso dentro do prazo.",
+          "distractorAnalysis": "Incorreta: a frase 2 afirma que todos os candidatos entregaram o recurso no prazo, não o oposto."
+        },
+        {
+          "letter": "E",
+          "text": "Na frase 1, todos os candidatos serão reavaliados; na frase 2, apenas aqueles que entregaram no prazo serão reavaliados.",
+          "distractorAnalysis": "Incorreta: inverte exatamente os valores de restritiva e explicativa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "As vírgulas transformam a adjetiva restritiva (subconjunto) em explicativa (totalidade dos candidatos)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-063",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 63,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia a frase:\n\n\"Atenção, recrutas, formem fila em frente ao auditório principal.\"\n\nAs vírgulas empregadas na frase têm a função sintática de isolar um:",
+      "objectiveExplanation": "'Recrutas' é um vocativo — termo independente usado para chamar ou interpelar diretamente o interlocutor —, devendo sempre ser isolado por vírgula(s), qualquer que seja sua posição na frase.",
+      "deepExplanation": "Não confunda vocativo com aposto nem com sujeito! O vocativo não possui função sintática ligada ao verbo (é um chamamento ao ouvinte/leitor) e exige isolamento obrigatório por vírgula (uma, se no início/fim; duas, se intercalado). O aposto, por sua vez, explica ou especifica um substantivo já citado.",
+      "conceptualFoundation": "Uso obrigatório da vírgula para isolamento de vocativo (termo de chamamento/interpelação).",
+      "resolutionStrategy": "1) Teste se o termo serve para chamar/dirigir-se diretamente a alguém ('recrutas'). 2) Como está no meio do enunciado, aparece entre duas vírgulas.",
+      "trapAnalysis": "Muitos candidatos confundem 'recrutas' com sujeito do verbo 'formem' ou com aposto explicativo de 'Atenção'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "sujeito composto.",
+          "distractorAnalysis": "Incorreta: o sujeito de 'formem' é oculto/desinencial ('vocês'), e sujeito nunca é isolado do verbo por vírgula."
+        },
+        {
+          "letter": "B",
+          "text": "aposto explicativo.",
+          "distractorAnalysis": "Incorreta: 'recrutas' não explica o substantivo 'Atenção', mas interpela diretamente os ouvintes."
+        },
+        {
+          "letter": "C",
+          "text": "adjunto adverbial de modo.",
+          "distractorAnalysis": "Incorreta: 'recrutas' é substantivo indicador de destinatário da fala, não circunstância modal."
+        },
+        {
+          "letter": "D",
+          "text": "vocativo.",
+          "distractorAnalysis": "Correta: termo de chamamento/interpelação direta, isolado obrigatoriamente por vírgulas no interior do período."
+        },
+        {
+          "letter": "E",
+          "text": "predicativo do objeto.",
+          "distractorAnalysis": "Incorreta: não há objeto nem qualidade atribuída a objeto nesse enunciado imperativo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "'Recrutas' é termo usado para interpelar diretamente os interlocutores, configurando vocativo isolado por vírgulas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-064",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 64,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"O cabo Mendes, responsável pela logística do batalhão, entregou o inventário atualizado nesta manhã.\"\n\nAs vírgulas foram empregadas para isolar:",
+      "objectiveExplanation": "'Responsável pela logística do batalhão' é um aposto explicativo, pois acrescenta uma informação esclarecedora/identificadora sobre o termo anterior ('O cabo Mendes'), vindo obrigatoriamente entre vírgulas.",
+      "deepExplanation": "O aposto explicativo (em geral posposto a um substantivo próprio ou já definido) traz dado adicional e pode ser substituído por parênteses ou travessões duplos. Diferencia-se do vocativo (chamamento) e do aposto especificativo (sem vírgula, como em 'o cabo Mendes').",
+      "conceptualFoundation": "Pontuação do aposto explicativo intercalado (isolamento obrigatório por duas vírgulas).",
+      "resolutionStrategy": "1) Verifique se o trecho entre vírgulas equivale a 'que é...' explicando um termo anterior ('O cabo Mendes'). 2) Como não é chamamento nem oração verbal com pronome relativo, trata-se de aposto explicativo.",
+      "trapAnalysis": "Alguns candidatos chamam o trecho de 'oração adjetiva explicativa' mesmo sem haver verbo; a ausência de verbo caracteriza aposto explicativo, não oração.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "um aposto explicativo.",
+          "distractorAnalysis": "Correta: trecho nominal intercalado que esclarece quem é 'O cabo Mendes', sem conter verbo, isolado obrigatoriamente por duas vírgulas."
+        },
+        {
+          "letter": "B",
+          "text": "uma oração subordinada adjetiva explicativa.",
+          "distractorAnalysis": "Incorreta: não há verbo no trecho destacado; para ser oração, deveria haver forma verbal (ex.: 'que é responsável...')."
+        },
+        {
+          "letter": "C",
+          "text": "um vocativo.",
+          "distractorAnalysis": "Incorreta: o enunciado fala DE cabo Mendes (3ª pessoa), e não COM ele em tom de chamamento."
+        },
+        {
+          "letter": "D",
+          "text": "um adjunto adverbial de lugar deslocado.",
+          "distractorAnalysis": "Incorreta: não indica circunstância espacial; o adjunto adverbial da frase é 'nesta manhã' (tempo)."
+        },
+        {
+          "letter": "E",
+          "text": "um sujeito composto enumerado.",
+          "distractorAnalysis": "Incorreta: o sujeito é simples ('O cabo Mendes'); o trecho intercalado apenas o caracteriza."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O termo nominal sem verbo que explica 'O cabo Mendes' é um aposto explicativo, isolado por vírgulas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-065",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 65,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a vírgula está **corretamente** empregada antes da conjunção **\"e\"** segundo a norma culta da língua portuguesa.",
+      "objectiveExplanation": "Na alternativa C, a vírgula antes de 'e' é adequada porque separa duas orações coordenadas com sujeitos distintos ('a defesa apresentou novas provas' e 'o juiz suspendeu o julgamento'), aumentando a clareza sintática.",
+      "deepExplanation": "Em regra, não se usa vírgula antes de 'e' aditivo quando o sujeito é o mesmo nas duas orações. Contudo, a norma culta ADMITE (e frequentemente recomenda para clareza) a vírgula antes de 'e' em três situações principais: (1) orações com sujeitos diferentes; (2) quando 'e' assume valor adversativo (= 'mas'); (3) em polissíndeto (repetição enfática de 'e').",
+      "conceptualFoundation": "Emprego culto da vírgula antes da conjunção 'e' (sujeitos distintos, valor adversativo ou polissíndeto).",
+      "resolutionStrategy": "1) Localize os sujeitos antes e depois de 'e' em cada alternativa. 2) Descarte opções com mesmo sujeito e valor meramente aditivo (A, B, D, E) — ou sem valor adversativo/polissíndeto. 3) Confirme os sujeitos distintos em C.",
+      "trapAnalysis": "Muitos candidatos aprendem a regra simplista 'nunca se coloca vírgula antes de e' e acabam errando questões intermediárias e avançadas da FCC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O perito fotografou a cena, e recolheu os fragmentos encontrados no piso.",
+          "distractorAnalysis": "Incorreta: mesmo sujeito ('O perito') e simples adição sequencial; não cabe vírgula antes do 'e'."
+        },
+        {
+          "letter": "B",
+          "text": "A comissão analisou o edital, e publicou o resultado preliminar na mesma tarde.",
+          "distractorAnalysis": "Incorreta: sujeito idêntico ('A comissão') em ambas as orações com valor apenas aditivo."
+        },
+        {
+          "letter": "C",
+          "text": "A defesa apresentou novas provas documentais, e o juiz determinou a suspensão temporária do julgamento.",
+          "distractorAnalysis": "Correta: orações coordenadas ligadas por 'e' com sujeitos diferentes ('A defesa' e 'o juiz'), caso clássico que legitima a vírgula."
+        },
+        {
+          "letter": "D",
+          "text": "Comprei cadernos, canetas, e lápis para a turma de formação.",
+          "distractorAnalysis": "Incorreta: enumeração simples de três itens sem polissíndeto; o último item ligado por 'e' não recebe vírgula."
+        },
+        {
+          "letter": "E",
+          "text": "O sargento verificou os equipamentos, e autorizou o início da patrulha.",
+          "distractorAnalysis": "Incorreta: mesmo sujeito ('O sargento') e valor aditivo simples, dispensando e desaconselhando a vírgula."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A vírgula antes de 'e' é legítima quando as orações coordenadas possuem sujeitos distintos ('A defesa' e 'o juiz')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-066",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 66,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"Na seção de patrimônio, foram catalogados os computadores; na de almoxarifado, os uniformes e coturnos.\"\n\nA vírgula imediatamente após \"na de almoxarifado\" tem a função de:",
+      "objectiveExplanation": "A vírgula marca a elipse (zeugma) da locução verbal 'foram catalogados', já expressa na primeira oração, evitando repetição.",
+      "deepExplanation": "Em períodos paralelos separados por ponto e vírgula, é muito comum omitir o verbo repetido na segunda oração e assinalar essa omissão (zeugma/elipse verbal) por meio de uma vírgula. Esse uso é obrigatório/recomendado pela tradição gramatical em construções como 'Ele gosta de café; ela, de chá'.",
+      "conceptualFoundation": "Emprego da vírgula para indicar zeugma/elipse de termo verbal já enunciado.",
+      "resolutionStrategy": "1) Preencha mentalmente a segunda oração: 'na [seção] de almoxarifado [foram catalogados] os uniformes e coturnos'. 2) Identifique o papel da vírgula exatamente no ponto onde o verbo sumiu.",
+      "trapAnalysis": "Candidatos podem confundir essa vírgula com separação de adjunto adverbial simples, ignorando o ponto e vírgula anterior e a ausência do verbo na segunda oração.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "isolar um vocativo dirigido aos servidores do almoxarifado.",
+          "distractorAnalysis": "Incorreta: 'na de almoxarifado' indica setor/lugar, não chamamento a pessoas."
+        },
+        {
+          "letter": "B",
+          "text": "separar um sujeito composto do verbo principal.",
+          "distractorAnalysis": "Incorreta: separar sujeito de verbo é sempre proibido, e aqui nem há sujeito antes da vírgula."
+        },
+        {
+          "letter": "C",
+          "text": "assinalar a elipse (zeugma) da locução verbal 'foram catalogados'.",
+          "distractorAnalysis": "Correta: a vírgula substitui e sinaliza a omissão intencional do verbo já presente na primeira oração."
+        },
+        {
+          "letter": "D",
+          "text": "introduzir uma oração subordinada adverbial concessiva.",
+          "distractorAnalysis": "Incorreta: não existe conjunção nem ideia concessiva na segunda parte do período."
+        },
+        {
+          "letter": "E",
+          "text": "substituir obrigatoriamente uma conjunção adversativa como 'porém'.",
+          "distractorAnalysis": "Incorreta: a relação entre as duas seções é paralela/aditiva, não de oposição."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A vírgula após 'na de almoxarifado' indica a omissão por zeugma da locução verbal 'foram catalogados'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-067",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 67,
+      "questionType": "pontuacao",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Quanto ao emprego das vírgulas para isolar expressões explicativas, retificativas ou conectivos intercalados, assinale a alternativa **INCORRETA**.",
+      "objectiveExplanation": "Na alternativa E, falta a segunda vírgula que fecha o isolamento da expressão explicativa 'isto é' (o correto seria 'os equipamentos de proteção individual, isto é, capacetes e coletes...').",
+      "deepExplanation": "Um dos erros mais traiçoeiros em pontuação é o 'isolamento manco' (colocar apenas uma vírgula em um termo intercalado que exige duas!). Conectivos intercalados ('porém', 'portanto', 'contudo', 'pois' conclusivo) e expressões explicativas/retificativas ('isto é', 'ou seja', 'aliás', 'por exemplo', 'a saber') devem sempre ficar entre vírgulas quando no meio do período.",
+      "conceptualFoundation": "Obrigatoriedade do par de vírgulas em conectivos e expressões explicativas/retificativas intercalados.",
+      "resolutionStrategy": "1) Localize a expressão intercalada em cada alternativa ('aliás', 'por exemplo', 'porém', 'ou seja', 'isto é'). 2) Cheque se há uma vírgula abrindo E outra fechando o elemento intercalado.",
+      "trapAnalysis": "Na leitura silenciosa rápida, a ausência da vírgula de fechamento passa facilmente despercebida, sobretudo após 'isto é'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O relatório foi entregue no prazo; faltava, porém, o anexo com as fotografias periciais.",
+          "distractorAnalysis": "Incorreta para o comando (correta): a conjunção adversativa intercalada 'porém' está devidamente isolada por duas vírgulas."
+        },
+        {
+          "letter": "B",
+          "text": "Diversas medidas preventivas, por exemplo, a melhoria da iluminação urbana, já foram adotadas.",
+          "distractorAnalysis": "Incorreta para o comando (correta): tanto a expressão 'por exemplo' quanto o aposto exemplificativo estão adequadamente pontuados."
+        },
+        {
+          "letter": "C",
+          "text": "A escala sofreu ajuste emergencial, ou seja, alguns plantões foram redistribuídos.",
+          "distractorAnalysis": "Incorreta para o comando (correta): a expressão explicativa 'ou seja' vem corretamente isolada entre vírgulas."
+        },
+        {
+          "letter": "D",
+          "text": "A reunião foi produtiva; o resultado final, aliás, superou as expectativas do comando.",
+          "distractorAnalysis": "Incorreta para o comando (correta): o termo retificativo/aditivo 'aliás' está corretamente intercalado por duas vírgulas."
+        },
+        {
+          "letter": "E",
+          "text": "Os equipamentos de proteção individual, isto é capacetes e coletes, passaram por vistoria técnica.",
+          "distractorAnalysis": "Correta (é a alternativa incorreta pedida): falta a vírgula obrigatória imediatamente após 'isto é' para fechar a expressão explicativa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "Falta a vírgula após a expressão explicativa 'isto é' ('..., isto é, capacetes e coletes,...')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-068",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 68,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a pontuação da oração subordinada adverbial respeita integralmente as normas gramaticais vigentes.",
+      "objectiveExplanation": "Na alternativa A, a oração subordinada adverbial condicional anteposta à principal ('Caso ocorra nova queda de energia,') vem corretamente separada por vírgula obrigatória/recomendada.",
+      "deepExplanation": "A posição da oração subordinada adverbial em relação à principal rege a vírgula: (1) ANTEPOSTA → vírgula obrigatória na prática de concurso ('Quando chegou, todos saíram'); (2) INTERCALADA → duas vírgulas obrigatórias ('Todos, quando chegou, saíram'); (3) POSPOSTA → em regra sem vírgula (facultativa quando longa ou explicativa, exceto em restritas/específicas como consecutivas, em que se mantém sem vírgula ou conforme pausa). E atenção: nunca se põe vírgula entre a conjunção e o resto da própria oração adverbial!",
+      "conceptualFoundation": "Pontuação das orações subordinadas adverbiais conforme sua posição (anteposta, intercalada ou posposta).",
+      "resolutionStrategy": "1) Localize a conjunção subordinativa em cada alternativa. 2) Elimine opções com vírgula colada logo após a conjunção ('Embora, o tempo...') ou com apenas uma vírgula em oração intercalada. 3) Valide o isolamento completo da adverbial anteposta.",
+      "trapAnalysis": "A alternativa D coloca vírgula entre 'Se' e 'a equipe'; a E omite a segunda vírgula da oração temporal intercalada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Caso ocorra nova queda de energia, o gerador de emergência será acionado automaticamente.",
+          "distractorAnalysis": "Correta: separa por vírgula a oração subordinada adverbial condicional anteposta à oração principal."
+        },
+        {
+          "letter": "B",
+          "text": "O perito afirmou que, embora o local tivesse sido isolado, rapidamente iniciou o exame.",
+          "distractorAnalysis": "Incorreta: além de quebrar a coerência, separa a conjunção 'que' e trunca a estrutura sintática entre 'que' e a principal subordinada."
+        },
+        {
+          "letter": "C",
+          "text": "Embora, o efetivo fosse reduzido, o policiamento manteve a ronda em todos os setores.",
+          "distractorAnalysis": "Incorreta: é erro grave colocar vírgula logo após a conjunção subordinativa 'Embora'."
+        },
+        {
+          "letter": "D",
+          "text": "Se, a equipe concluir o levantamento antes do prazo, encaminharemos o laudo hoje mesmo.",
+          "distractorAnalysis": "Incorreta: vírgula proibida entre a conjunção condicional 'Se' e o sujeito 'a equipe'."
+        },
+        {
+          "letter": "E",
+          "text": "Os servidores, quando a chuva começou forte recolheram os equipamentos eletrônicos do pátio.",
+          "distractorAnalysis": "Incorreta: oração adverbial temporal intercalada ('quando a chuva começou forte') exige duas vírgulas — falta a vírgula após 'forte'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Em A, a oração condicional anteposta está corretamente separada da principal por uma vírgula."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-069",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 69,
+      "questionType": "pontuacao",
+      "commandType": "judge",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Analise o período a seguir e a pontuação dos adjuntos adverbiais:\n\nI. \"Ontem, a equipe realizou duas diligências no centro.\"\nII. \"Durante toda a semana passada e sob forte chuva a equipe realizou duas diligências no centro.\"\nIII. \"A equipe, durante toda a semana passada, realizou duas diligências no centro.\"\n\nConsiderando as prescrições normativas cobradas em provas da FCC e da IBFC sobre adjunto adverbial deslocado, está adequado o emprego da vírgula em:",
+      "objectiveExplanation": "No item I, o adjunto curto anteposto ('Ontem,') admite vírgula facultativa — portanto está correto. No item II, o adjunto adverbial muito longo anteposto ('Durante toda a semana passada e sob forte chuva') exige vírgula após 'chuva' (ausente). No item III, o adjunto intercalado entre sujeito e verbo está corretamente isolado por duas vírgulas.",
+      "deepExplanation": "A regra dos adjuntos adverbiais deslocados é: (1) deslocado para o início: se LONGO (3+ palavras), vírgula OBRIGATÓRIA; se CURTO (1 ou 2 palavras), vírgula facultativa (a menos que evite ambiguidade); (2) intercalado no meio da frase: duas vírgulas obrigatórias quando longo (ou facultativas quando curto, mas sempre em par — nunca só uma!).",
+      "conceptualFoundation": "Vírgula em adjuntos adverbiais deslocados: extensão (curto vs. longo) e posição (inicial vs. intercalada).",
+      "resolutionStrategy": "1) Verifique o tamanho e a posição do adjunto em I ('Ontem' = curto, inicial → facultativa = correto). 2) Em II ('Durante toda a semana passada e sob forte chuva' = 9 palavras, inicial, sem vírgula → incorreto). 3) Em III (intercalado com par de vírgulas → correto).",
+      "trapAnalysis": "Muitos candidatos acham que a vírgula após 'Ontem' (I) é proibida, quando na verdade é facultativa e perfeitamente correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, apenas.",
+          "distractorAnalysis": "Incorreta: desconsidera o item III, cujo adjunto adverbial intercalado está perfeitamente isolado por duas vírgulas."
+        },
+        {
+          "letter": "B",
+          "text": "II, apenas.",
+          "distractorAnalysis": "Incorreta: o item II é justamente o único errado, pois omite a vírgula obrigatória após adjunto adverbial longo deslocado."
+        },
+        {
+          "letter": "C",
+          "text": "I e II, apenas.",
+          "distractorAnalysis": "Incorreta: inclui o item II (errado) e exclui o item III (correto)."
+        },
+        {
+          "letter": "D",
+          "text": "I e III, apenas.",
+          "distractorAnalysis": "Correta: reconhece a facultatividade legítima no item I e o isolamento adequado em par no item III, identificando a omissão grave no item II."
+        },
+        {
+          "letter": "E",
+          "text": "I, II e III.",
+          "distractorAnalysis": "Incorreta: não detecta a falta de vírgula obrigatória em adjunto adverbial longo anteposto no item II."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "I (vírgula facultativa após adjunto curto) e III (duas vírgulas em adjunto intercalado) estão corretos; II omite vírgula obrigatória após adjunto longo anteposto."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-070",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 70,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a **supressão** das vírgulas do trecho destacado mantém a correção gramatical, porém **altera** substancialmente o sentido da frase.",
+      "objectiveExplanation": "Na alternativa B, retirar as vírgulas transforma o aposto/oração explicativa ('que atuam na área litorânea') em oração restritiva: deixa de se referir a todos os batalhões da região para se referir apenas ao subconjunto que atua na área litorânea.",
+      "deepExplanation": "A distinção entre suprimir vírgulas com erro gramatical (ex.: em adjunto adverbial longo ou vocativo) versus suprimir vírgulas mantendo a correção mas alterando o sentido (oração adjetiva explicativa → restritiva) é um clássico refinado da banca FCC.",
+      "conceptualFoundation": "Efeito semântico da supressão de vírgulas em oração subordinada adjetiva explicativa vs. erro em vocativo/conectivo.",
+      "resolutionStrategy": "1) Teste cada frase sem as vírgulas. 2) Elimine aquelas que ficam agramaticais sem vírgula (ex.: vocativo, 'porém' intercalado, zeugma). 3) Identifique a oração adjetiva explicativa que, sem vírgulas, vira restritiva correta.",
+      "trapAnalysis": "Na alternativa A, retirar a vírgula do vocativo muda o sentido mas gera erro gramatical ou sintaxe bizarra; na B, a mudança de sentido ocorre mantendo plena correção normativa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O comandante, **porém**, decidiu manter a escala original.",
+          "distractorAnalysis": "Incorreta: retirar as vírgulas de 'porém' intercalado constitui erro gramatical de pontuação."
+        },
+        {
+          "letter": "B",
+          "text": "Os batalhões regionais, **que atuam na área litorânea**, receberão reforço no verão.",
+          "distractorAnalysis": "Correta: sem as vírgulas, a frase continua gramaticalmente perfeita, mas passa a restringir o reforço apenas aos batalhões regionais litorâneos (não mais a todos)."
+        },
+        {
+          "letter": "C",
+          "text": "Soldados, **atenção**, o briefing começará em cinco minutos.",
+          "distractorAnalysis": "Incorreta: retirar as vírgulas de vocativo/interjeição intercalada prejudica gravemente a correção normativa."
+        },
+        {
+          "letter": "D",
+          "text": "O laudo foi conclusivo, **isto é**, confirmou a hipótese inicial da perícia.",
+          "distractorAnalysis": "Incorreta: a expressão explicativa 'isto é' exige vírgulas obrigatórias; suprimi-las gera erro."
+        },
+        {
+          "letter": "E",
+          "text": "Na reunião de segunda-feira, **a equipe técnica**, o engenheiro e a perita expuseram os dados.",
+          "distractorAnalysis": "Incorreta: trata-se de enumeração/aposto que, sem as vírgulas, gera confusão e erro estrutural."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Suprimir as vírgulas em B mantém a correção gramatical e transforma a oração adjetiva explicativa em restritiva."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-071",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 71,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta **correta** pontuação em período com oração coordenada assindética e oração coordenada sindética adversativa.",
+      "objectiveExplanation": "Na alternativa D, o ponto e vírgula separa adequadamente a oração coordenada assindética ('O trânsito ficou intenso na rodovia') da oração coordenada sindética adversativa iniciada por 'todavia', que é seguida de vírgula ('todavia, a equipe chegou...').",
+      "deepExplanation": "Em conjunções coordenativas adversativas ('mas', 'porém', 'contudo', 'todavia', 'entretanto', 'no entanto'), é obrigatória a vírgula (ou ponto e vírgula) ANTES do conectivo. Quando o conectivo não é 'mas' e inicia a oração após ponto e vírgula, usa-se vírgula depois dele ('...; todavia, ...'); quando vem após vírgula, pode vir também isolado ('..., porém, ...') ou apenas precedido de vírgula ('..., todavia a equipe...'). Nunca se põe vírgula antes de 'mas' seguida de outra vírgula sem intercalação!",
+      "conceptualFoundation": "Pontuação de orações coordenadas sindéticas adversativas ('mas', 'porém', 'todavia', 'contudo').",
+      "resolutionStrategy": "1) Elimine vírgula imediatamente após 'mas' quando não houver termo intercalado ('mas, não conseguiu'). 2) Elimine ausência de vírgula antes da adversativa. 3) Valide o par exato ponto e vírgula + vírgula ou vírgula antes do conectivo.",
+      "trapAnalysis": "A alternativa A põe vírgula logo depois de 'mas' (erro muito comum!); a B omite a vírgula antes de 'porém'; a C coloca vírgula depois de 'contudo' sem abrir pontuação antes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O suspeito tentou fugir pela viela, mas, foi rapidamente contido pela patrulha.",
+          "distractorAnalysis": "Incorreta: não se coloca vírgula logo após 'mas' quando não há expressão ou oração intercalada em seguida."
+        },
+        {
+          "letter": "B",
+          "text": "A chuva alagou duas avenidas porém os ônibus continuaram circulando normalmente.",
+          "distractorAnalysis": "Incorreta: falta a vírgula (ou ponto e vírgula) obrigatória antes da conjunção adversativa 'porém'."
+        },
+        {
+          "letter": "C",
+          "text": "O edital previu poucas vagas contudo, o número de inscritos superou as expectativas.",
+          "distractorAnalysis": "Incorreta: falta a pontuação obrigatória (vírgula ou ponto e vírgula) antes de 'contudo'."
+        },
+        {
+          "letter": "D",
+          "text": "O trânsito ficou intenso na rodovia; todavia, a equipe chegou antes do horário previsto.",
+          "distractorAnalysis": "Correta: ponto e vírgula separando as orações coordenadas seguido da conjunção adversativa 'todavia' isolada por vírgula."
+        },
+        {
+          "letter": "E",
+          "text": "A prova exigiu atenção, no entanto nenhum candidato pediu anulação da questão.",
+          "distractorAnalysis": "Incorreta: embora haja vírgula antes de 'no entanto', a norma culta rigorosa exige a vírgula também após a locução adversativa intercalada/em início de período após pausa ('...; no entanto, ...')."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Em D, o ponto e vírgula separa as orações coordenadas e a vírgula isola adequadamente a conjunção adversativa 'todavia'."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-072",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 72,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"A testemunha não compareceu à audiência, nem enviou justificativa formal ao cartório.\"\n\nCom relação à pontuação da palavra **\"nem\"** no trecho, assinale a análise **CORRETA**.",
+      "objectiveExplanation": "A vírgula antes de 'nem' (quando equivale a 'e não') é facultativa — muitas vezes empregada para realçar a segunda negação ou dar pausa enfática —, não gerando erro gramatical.",
+      "deepExplanation": "Diferentemente de 'e' com mesmo sujeito (em que a vírgula normalmente é evitada), antes de 'nem' (= 'e não') a vírgula é considerada facultativa pela maioria dos gramáticos (Celso Cunha, Evanildo Bechara) quando serve para enfatizar a segunda oração negativa, sendo também correta a omissão. Já na repetição 'nem... nem...' com mais de dois itens, a vírgula costuma aparecer.",
+      "conceptualFoundation": "Pontuação de conjunção coordenativa aditiva negativa ('nem').",
+      "resolutionStrategy": "1) Reconheça o valor de 'nem' (= 'e não', aditiva negativa). 2) Relembre que a vírgula antes de 'nem' isolado é facultativa para ênfase, não proibida nem sempre obrigatória.",
+      "trapAnalysis": "Candidatos confundem a regra de 'e' simples com 'nem' e afirmam que a frase está incorreta ou que 'nem' é adversativa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É incorreta, pois 'nem' proíbe absolutamente qualquer sinal de pontuação antes de si.",
+          "distractorAnalysis": "Incorreta: a norma culta admite vírgula antes de 'nem' para efeito enfático ou clareza."
+        },
+        {
+          "letter": "B",
+          "text": "É obrigatória porque 'nem' introduz uma oração subordinada adverbial concessiva.",
+          "distractorAnalysis": "Incorreta: 'nem' é conjunção coordenativa aditiva negativa, não subordinativa concessiva."
+        },
+        {
+          "letter": "C",
+          "text": "É aceita como facultativa pela norma culta, podendo enfatizar a segunda ação negativa sem prejuízo gramatical.",
+          "distractorAnalysis": "Correta: resume com rigor a orientação gramatical majoritária sobre a vírgula antes da conjunção 'nem'."
+        },
+        {
+          "letter": "D",
+          "text": "Deveria ser substituída por dois-pontos para introduzir um aposto enumerativo.",
+          "distractorAnalysis": "Incorreta: 'enviou justificativa formal' é uma segunda oração coordenada, não aposto enumerativo."
+        },
+        {
+          "letter": "E",
+          "text": "Separa indevidamente o sujeito 'A testemunha' do predicado verbal composto.",
+          "distractorAnalysis": "Incorreta: não separa sujeito e verbo; a vírgula está entre o término da primeira oração ('à audiência') e a conjunção 'nem'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "A vírgula antes de 'nem' (= 'e não') é admitida como recurso facultativo de ênfase na norma culta."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-073",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 73,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o uso da vírgula **NÃO** altera a correção gramatical e é justificado por isolar uma **oração subordinada adverbial reduzida de gerúndio**.",
+      "objectiveExplanation": "Na alternativa E, 'Identificando o risco de desabamento,' contém verbo no gerúndio ('Identificando'), configurando oração subordinada adverbial reduzida de gerúndio anteposta à principal e corretamente separada por vírgula.",
+      "deepExplanation": "Orações reduzidas de gerúndio antepostas ou intercaladas ('Percebendo o erro, o agente corrigiu o registro') exigem isolamento por vírgula. Diferenciam-se das reduzidas de particípio ('Concluído o exame, ...') e das de infinitivo ('Ao sair, ...').",
+      "conceptualFoundation": "Reconhecimento e pontuação de oração subordinada adverbial reduzida de gerúndio.",
+      "resolutionStrategy": "1) Procure a forma nominal terminada em -ndo (gerúndio). 2) Confirme que a oração está corretamente separada por vírgula da oração principal.",
+      "trapAnalysis": "A alternativa A usa particípio ('Encerrada'), a B usa infinitivo ('Ao notar'), a C não pontua o gerúndio anteposto e a D usa adjetivo/aposto sem gerúndio.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Encerrada a audiência, as partes retiraram-se imediatamente da sala.",
+          "distractorAnalysis": "Incorreta: 'Encerrada' é particípio (oração reduzida de particípio), não gerúndio."
+        },
+        {
+          "letter": "B",
+          "text": "Ao notar a movimentação suspeita, os soldados aproximaram-se com cautela.",
+          "distractorAnalysis": "Incorreta: 'Ao notar' é oração reduzida de infinitivo, não de gerúndio."
+        },
+        {
+          "letter": "C",
+          "text": "Analisando os documentos com calma a comissão identificou a divergência.",
+          "distractorAnalysis": "Incorreta: embora haja gerúndio ('Analisando'), falta a vírgula obrigatória após 'calma'."
+        },
+        {
+          "letter": "D",
+          "text": "O perito, atento aos detalhes, coletou duas impressões digitais.",
+          "distractorAnalysis": "Incorreta: 'atento aos detalhes' é predicativo/aposto adjetivo sem verbo no gerúndio."
+        },
+        {
+          "letter": "E",
+          "text": "Identificando o risco de desabamento, a Defesa Civil interditou o imóvel imediatamente.",
+          "distractorAnalysis": "Correta: apresenta oração adverbial causal/temporal reduzida de gerúndio ('Identificando o risco de desabamento') devidamente isolada por vírgula."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "'Identificando o risco de desabamento,' é oração reduzida de gerúndio corretamente separada por vírgula."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-074",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 74,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considere as duas frases:\n\nI. \"O sargento, disse o capitão, agiu com prudência.\"\nII. \"O sargento disse: o capitão agiu com prudência.\"\n\nComparando os efeitos sintáticos e semânticos da pontuação entre I e II, conclui-se corretamente que:",
+      "objectiveExplanation": "Na frase I, 'disse o capitão' é uma oração intercalada de atribuição de fala: o falante é o capitão e quem agiu com prudência foi o sargento. Na frase II, os dois-pontos atribuem a fala ao sargento, que elogia a prudência do capitão.",
+      "deepExplanation": "Uma vírgula ou dois-pontos podem inverter completamente quem fala e de quem se fala! Questões clássicas de concurso adoram explorar a intercalação ('disse o capitão') vs. discurso direto anunciado por dois-pontos ('O sargento disse: ...').",
+      "conceptualFoundation": "Pontuação determinante de autoria discursiva e sentido (oração intercalada entre vírgulas vs. dois-pontos).",
+      "resolutionStrategy": "1) Na frase I, isole mentalmente 'disse o capitão' → resta 'O sargento agiu com prudência' (falado pelo capitão). 2) Na frase II, leia 'O sargento disse:' → quem fala é o sargento sobre o capitão.",
+      "trapAnalysis": "Leitura descuidada ignora a mudança de sujeito do verbo 'dizer' e trata ambas as frases como equivalentes.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "em ambas as frases, é o sargento quem elogia a prudência do capitão.",
+          "distractorAnalysis": "Incorreta: na frase I, quem faz a declaração é o capitão, elogiando o sargento."
+        },
+        {
+          "letter": "B",
+          "text": "na frase I, o capitão elogia a prudência do sargento; na frase II, o sargento elogia a prudência do capitão.",
+          "distractorAnalysis": "Correta: a mudança de pontuação inverte tanto o enunciador da fala quanto o alvo do elogio."
+        },
+        {
+          "letter": "C",
+          "text": "a frase I é agramatical porque a oração intercalada não pode ficar entre o sujeito e o verbo.",
+          "distractorAnalysis": "Incorreta: oração intercalada entre duas vírgulas pode perfeitamente vir entre sujeito e verbo."
+        },
+        {
+          "letter": "D",
+          "text": "na frase I, o sargento elogia a si mesmo; na frase II, o capitão interrompe o discurso do sargento.",
+          "distractorAnalysis": "Incorreta: interpretação sem qualquer suporte sintático ou semântico."
+        },
+        {
+          "letter": "E",
+          "text": "a substituição das vírgulas por dois-pontos em II preserva integralmente o sentido original de I.",
+          "distractorAnalysis": "Incorreta: inverte exatamente os papéis de falante e elogiado."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "As vírgulas isolam a fala do capitão sobre o sargento (I), enquanto os dois-pontos introduzem a fala do sargento sobre o capitão (II)."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-075",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 75,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a pontuação da expressão de **data e lugar** em cabeçalho de documento oficial segue rigorosamente a norma culta.",
+      "objectiveExplanation": "A norma culta exige vírgula separando o nome da localidade (cidade) da data ('Salvador, 18 de dezembro de 2026.'), sem vírgula entre o dia e 'de', nem entre mês e ano.",
+      "deepExplanation": "Pequenos detalhes de pontuação de redação oficial (Manual de Redação da Presidência da República / FCC / IBFC) costumam aparecer em prova: nome da cidade + vírgula + dia + de + mês (minúsculo) + de + ano + ponto final. Nada de vírgula após '18' ou após 'dezembro'.",
+      "conceptualFoundation": "Pontuação e grafia de localidade e data em documentos oficiais.",
+      "resolutionStrategy": "1) Busque a única vírgula após o nome do município. 2) Confirme ausência de vírgula entre os elementos da data. 3) Confirme ponto final.",
+      "trapAnalysis": "A alternativa B adiciona vírgula depois do mês (calque do inglês); a C omite a vírgula após 'Salvador'; a D usa ponto e vírgula.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Salvador, 18 de dezembro de 2026.",
+          "distractorAnalysis": "Correta: vírgula apenas após a localidade, mês em minúscula e ponto final encerrando a linha de datação."
+        },
+        {
+          "letter": "B",
+          "text": "Salvador, 18 de dezembro, de 2026.",
+          "distractorAnalysis": "Incorreta: vírgula indevida separando o mês do ano."
+        },
+        {
+          "letter": "C",
+          "text": "Salvador 18 de dezembro de 2026.",
+          "distractorAnalysis": "Incorreta: falta a vírgula obrigatória separando o local da data."
+        },
+        {
+          "letter": "D",
+          "text": "Salvador; 18 de dezembro de 2026.",
+          "distractorAnalysis": "Incorreta: não se utiliza ponto e vírgula entre o topônimo e a data."
+        },
+        {
+          "letter": "E",
+          "text": "Salvador, 18, de dezembro de 2026.",
+          "distractorAnalysis": "Incorreta: vírgula proibida separando o numeral do dia da preposição 'de'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Separa-se apenas a localidade da data por vírgula ('Salvador, 18 de dezembro de 2026.')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-076",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 76,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 120,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o período:\n\n\"Na vistoria do prédio público, foram constatados três problemas prioritários: infiltração no teto do arquivo, fiação exposta nos corredores e falhas no sistema de alarme.\"\n\nNo período acima, os dois-pontos foram empregados com a finalidade de introduzir:",
+      "objectiveExplanation": "Os dois-pontos introduzem uma enumeração discriminada dos três problemas prioritários anunciados pela expressão 'três problemas prioritários'.",
+      "deepExplanation": "Os dois-pontos têm três funções principais em concursos: (1) anunciar discurso direto/citação; (2) introduzir explicação, esclarecimento ou consequência do termo anterior; (3) abrir enumeração anunciada antes (como aqui). Não se deve usar dois-pontos entre verbo e objeto direto sem palavra catafórica/anunciadora ('Foram constatados: infiltração...' seria evitável/incorreto sem 'três problemas').",
+      "conceptualFoundation": "Emprego dos dois-pontos para introduzir aposto enumerativo previamente anunciado.",
+      "resolutionStrategy": "1) Leia o trecho antes dos dois-pontos ('três problemas prioritários'). 2) Leia o trecho depois (lista com três itens). 3) Classifique como enumeração esclarecedora.",
+      "trapAnalysis": "Distratores confundem enumeração com fala de personagem (discurso direto) ou com oração adversativa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "uma citação literal extraída de laudo de engenharia anterior.",
+          "distractorAnalysis": "Incorreta: não há aspas nem atribuição de fala a autor externo."
+        },
+        {
+          "letter": "B",
+          "text": "uma enumeração que especifica os problemas mencionados antes.",
+          "distractorAnalysis": "Correta: lista os três itens anunciados pelo termo catafórico 'três problemas prioritários'."
+        },
+        {
+          "letter": "C",
+          "text": "uma oposição adversativa entre os setores do prédio público.",
+          "distractorAnalysis": "Incorreta: os itens não se opõem entre si; eles somam-se na listagem dos defeitos."
+        },
+        {
+          "letter": "D",
+          "text": "uma pergunta retórica dirigida aos responsáveis pela manutenção.",
+          "distractorAnalysis": "Incorreta: o período é declarativo e encerra com ponto final, sem questionamento."
+        },
+        {
+          "letter": "E",
+          "text": "um vocativo voltado à equipe de vistoria.",
+          "distractorAnalysis": "Incorreta: não há chamamento a interlocutor."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Os dois-pontos anunciam a enumeração especificadora dos três problemas citados imediatamente antes."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-077",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 77,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 130,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o **travessão** está empregado de acordo com a norma culta, substituindo corretamente um par de vírgulas em uma intercalação.",
+      "objectiveExplanation": "Na alternativa A, o travessão duplo isola corretamente o aposto explicativo ('— órgão responsável pela fiscalização interna —'), podendo substituir perfeitamente um par de vírgulas ou de parênteses.",
+      "deepExplanation": "O travessão duplo funciona de modo equivalente a duas vírgulas ou parênteses para intercalar apostos explicativos, orações explicativas ou comentários enfáticos. Atenção: não se deve combinar travessão com vírgula antes/depois sem motivo sintático externo (ex.: se a estrutura original não pedia vírgula fora da intercalação, usa-se apenas o travessão duplo). O travessão simples antes do ponto final também é válido quando o aposto/comentário fecha o período.",
+      "conceptualFoundation": "Emprego culto do travessão duplo em intercalações (equivalência funcional com par de vírgulas e parênteses).",
+      "resolutionStrategy": "1) Localize a intercalação em cada frase. 2) Elimine opções com apenas um travessão solto no meio do período sem fechamento, ou travessão separando sujeito e verbo simples.",
+      "trapAnalysis": "A banca costuma colocar um travessão de abertura e uma vírgula (ou nada) no fechamento — erro de simetria gráfica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A corregedoria — órgão responsável pela fiscalização interna — publicou a nova portaria.",
+          "distractorAnalysis": "Correta: o travessão duplo abre e fecha simetricamente o aposto explicativo intercalado, com plena correção normativa."
+        },
+        {
+          "letter": "B",
+          "text": "A corregedoria — órgão responsável pela fiscalização interna, publicou a nova portaria.",
+          "distractorAnalysis": "Incorreta: mistura travessão na abertura e vírgula no fechamento do mesmo aposto explicativo, quebrando a simetria."
+        },
+        {
+          "letter": "C",
+          "text": "Os policiais militares — receberam treinamento específico para atendimento de ocorrências escolares.",
+          "distractorAnalysis": "Incorreta: o travessão simples separa indevidamente o sujeito ('Os policiais militares') de seu verbo ('receberam')."
+        },
+        {
+          "letter": "D",
+          "text": "O comandante solicitou — a revisão completa da escala de feriado.",
+          "distractorAnalysis": "Incorreta: separa indevidamente o verbo transitivo direto ('solicitou') do seu objeto direto ('a revisão...')."
+        },
+        {
+          "letter": "E",
+          "text": "Se — houver atraso no transporte, a instrução começará quinze minutos depois.",
+          "distractorAnalysis": "Incorreta: separa a conjunção condicional 'Se' do verbo da própria oração subordinada."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "O par de travessões isola corretamente o aposto explicativo intercalado, preservando simetria gráfica e correção sintática."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-078",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 78,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o uso do **ponto e vírgula** é plenamente adequado para evitar confusão hierárquica em um período que já contém vírgulas internas.",
+      "objectiveExplanation": "Na alternativa C, o ponto e vírgula separa adequadamente os três blocos de uma enumeração cujos itens internos já trazem vírgulas indicando elipse verbal (zeugma), garantindo hierarquia e clareza imediata.",
+      "deepExplanation": "O ponto e vírgula marca uma pausa intermediária entre a vírgula e o ponto final. Sua função mais nobre — e a mais cobrada pela FCC — é organizar enumerações complexas e orações coordenadas extensas que já possuem vírgulas internas (como datas, cargos, cidades ou zeugmas), impedindo que o leitor misture os níveis sintáticos.",
+      "conceptualFoundation": "Emprego do ponto e vírgula em coordenações paralelas com vírgulas internas (hierarquia da pontuação).",
+      "resolutionStrategy": "1) Procure a frase com pares paralelos (X, Y; W, Z; K, M). 2) Confirme que o ponto e vírgula separa cada grupo completo e a vírgula atua dentro de cada grupo.",
+      "trapAnalysis": "A alternativa A separa sujeito e verbo com ponto e vírgula; a B usa ponto e vírgula entre conjunção e oração subordinada; a D separa verbo de objeto.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os candidatos aprovados na etapa objetiva; deverão enviar os documentos até sexta-feira.",
+          "distractorAnalysis": "Incorreta: erro grave ao separar o sujeito do verbo com ponto e vírgula."
+        },
+        {
+          "letter": "B",
+          "text": "Embora o prazo fosse curto; todos os departamentos concluíram o balanço anual.",
+          "distractorAnalysis": "Incorreta: oração subordinada adverbial anteposta separa-se da principal por vírgula, não por ponto e vírgula."
+        },
+        {
+          "letter": "C",
+          "text": "Na primeira sala, serão entrevistados os peritos; na segunda, os escrivães; na terceira, os investigadores.",
+          "distractorAnalysis": "Correta: o ponto e vírgula separa os três segmentos coordenados paralelos, que já contêm vírgulas internas indicando adjunto deslocado e elipse verbal."
+        },
+        {
+          "letter": "D",
+          "text": "O setor jurídico analisou; a minuta do contrato, o parecer técnico e as certidões.",
+          "distractorAnalysis": "Incorreta: separa o verbo transitivo direto ('analisou') de seus objetos diretos."
+        },
+        {
+          "letter": "E",
+          "text": "A reunião começará; às 9h, no auditório central do prédio anexo.",
+          "distractorAnalysis": "Incorreta: não se emprega ponto e vírgula antes de adjunto adverbial simples posposto ao verbo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O ponto e vírgula organiza corretamente segmentos paralelos que já possuem vírgulas internas."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-079",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01",
+        "PORT-INT-01"
+      ],
+      "questionNumber": 79,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia o trecho extraído de uma coluna de opinião:\n\n\"Depois de ignorar três ofícios técnicos sobre o risco de alagamento, a secretaria divulgou uma nota celebrando a 'eficiência preventiva' da gestão durante a última tempestade.\"\n\nO emprego das aspas simples na expressão \"'eficiência preventiva'\" cumpre, no contexto, a função discursiva de:",
+      "objectiveExplanation": "A contraposição entre 'ignorar três ofícios técnicos sobre o risco' e 'celebrando a eficiência preventiva' evidencia o uso das aspas para sinalizar ironia e distanciamento crítico do autor em relação à expressão.",
+      "deepExplanation": "Além de indicar citações literais, títulos de obras, estrangeirismos/gírias e metalinguagem, as aspas são amplamente empregadas no texto opinativo para assinalar ironia, sarcasmo ou uso impróprio/questionável de uma expressão atribuída a terceiro.",
+      "conceptualFoundation": "Funções semântico-discursivas das aspas (ironia e distanciamento enunciativo).",
+      "resolutionStrategy": "1) Compare a expressão entre aspas com os fatos narrados na primeira metade da frase ('ignorar três ofícios'). 2) A contradição confirma tom irônico.",
+      "trapAnalysis": "Candidatos podem supor automaticamente que aspas indicam erro ortográfico, estrangeirismo ou simples citação neutra de documento oficial.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "indicar que a expressão pertence a uma língua estrangeira sem tradução.",
+          "distractorAnalysis": "Incorreta: 'eficiência' e 'preventiva' são vocábulos comuns da língua portuguesa."
+        },
+        {
+          "letter": "B",
+          "text": "reforçar a concordância integral do autor com o desempenho da secretaria.",
+          "distractorAnalysis": "Incorreta: a primeira oração ('ignorar três ofícios técnicos') evidencia crítica explícita, não elogio."
+        },
+        {
+          "letter": "C",
+          "text": "assinalar um neologismo técnico criado na área de engenharia civil.",
+          "distractorAnalysis": "Incorreta: trata-se de combinação vocabular corrente, não de termo técnico recém-inventado."
+        },
+        {
+          "letter": "D",
+          "text": "expressar ironia e distanciamento crítico diante da afirmação celebrada na nota.",
+          "distractorAnalysis": "Correta: as aspas ironizam a autoproclamada 'eficiência preventiva' após três alertas técnicos ignorados."
+        },
+        {
+          "letter": "E",
+          "text": "substituir obrigatoriamente os dois-pontos que introduzem um vocativo.",
+          "distractorAnalysis": "Incorreta: aspas não exercem função de dois-pontos nem há vocativo na frase."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "O contraste contextual revela que as aspas marcam ironia e distanciamento crítico do colunista."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-080",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 80,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a pontuação combinada com **parênteses** está inteiramente CORRETA segundo a norma culta.",
+      "objectiveExplanation": "Na alternativa E, os parênteses isolam uma informação acessória no meio do período e a vírgula exigida pela estrutura externa ('Na operação de ontem,') aparece DEPOIS do parêntese de fechamento, conforme determina a regra normativa.",
+      "deepExplanation": "Duas regras essenciais sobre parênteses + outros sinais: (1) se a informação entre parênteses estiver no meio de uma frase cuja sintaxe exige vírgula após o termo explicado, a vírgula vem SEMPRE DEPOIS do fechamento dos parênteses — nunca antes! (2) se a frase entre parênteses for uma oração independente iniciada após ponto final, seu ponto final fica DENTRO dos parênteses; se for um complemento dentro de um período maior, o ponto final fica FORA.",
+      "conceptualFoundation": "Coocorrência normativa de parênteses com vírgula e ponto final.",
+      "resolutionStrategy": "1) Verifique se a vírgula da oração principal apareceu antes do parêntese de abertura (erro em A). 2) Verifique se o ponto final de um período incompleto foi jogado indevidamente dentro dos parênteses (erro em B). 3) Valide o alinhamento sintático retirando mentalmente o conteúdo entre parênteses.",
+      "trapAnalysis": "A retirada mental do texto entre parênteses revela imediatamente se sobrou vírgula deslocada, ponto indevido ou ausência de sinal.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Na operação de ontem, (que mobilizou três viaturas) foram apreendidos dois rádios clandestinos.",
+          "distractorAnalysis": "Incorreta: a vírgula pertencente ao adjunto deslocado ('Na operação de ontem') deve vir DEPOIS do fechamento dos parênteses."
+        },
+        {
+          "letter": "B",
+          "text": "O edital exige experiência prévia (mínima de dois anos.)",
+          "distractorAnalysis": "Incorreta: o conteúdo entre parênteses não é um período autônomo; o ponto final deve ficar FORA dos parênteses."
+        },
+        {
+          "letter": "C",
+          "text": "A testemunha (visivelmente nervosa, relatou o ocorrido com detalhes).",
+          "distractorAnalysis": "Incorreta: fecha o parêntese após o fim do período, engolindo a oração principal ('relatou o ocorrido com detalhes') como se fosse explicação acessória."
+        },
+        {
+          "letter": "D",
+          "text": "O comandante aprovou a escala, (publicada ontem no boletim interno), sem restrições.",
+          "distractorAnalysis": "Incorreta: não se colocam vírgulas duplas desnecessárias cercando os parênteses quando a frase base não exige pausa ('O comandante aprovou a escala sem restrições')."
+        },
+        {
+          "letter": "E",
+          "text": "Na operação de ontem (que mobilizou três viaturas), foram apreendidos dois rádios clandestinos.",
+          "distractorAnalysis": "Correta: retirando-se o trecho entre parênteses, lê-se perfeitamente 'Na operação de ontem, foram apreendidos dois rádios clandestinos.'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A vírgula que separa o adjunto adverbial anteposto vem corretamente após o fechamento dos parênteses."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-081",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 81,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a **substituição dos travessões por vírgulas** está correta e preserva integralmente o sentido e a estrutura do período:\n\n\"A nova diretriz operacional — elaborada após meses de escuta com as tropas regionais — entra em vigor na próxima segunda-feira.\"",
+      "objectiveExplanation": "Na alternativa C, ambas as vírgulas substituem simetricamente o par de travessões, isolando o termo explicativo intercalado entre o sujeito ('A nova diretriz operacional') e o verbo ('entra em vigor').",
+      "deepExplanation": "Trechos intercalados explicativos (aposto, oração adjetiva explicativa, comentário adverbial longo) aceitam intercâmbio entre par de vírgulas, par de travessões e parênteses. O erro mais comum é substituir apenas um dos sinais, deixar a vírgula de fechamento cair ou mover o sinal para depois do verbo.",
+      "conceptualFoundation": "Equivalência entre par de travessões e par de vírgulas na intercalação explicativa.",
+      "resolutionStrategy": "1) Substitua '— ... —' exatamente por ', ... ,'. 2) Verifique se o sujeito não ficou isolado por uma só vírgula. 3) Descarte opções com perda de sentido ou troca por dois-pontos.",
+      "trapAnalysis": "As alternativas A e B criam o famoso 'isolamento manco' (uma só vírgula entre sujeito e verbo), erro gravíssimo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A nova diretriz operacional elaborada após meses de escuta com as tropas regionais, entra em vigor na próxima segunda-feira.",
+          "distractorAnalysis": "Incorreta: omite a vírgula de abertura e deixa uma única vírgula separando o sujeito inteiro do verbo."
+        },
+        {
+          "letter": "B",
+          "text": "A nova diretriz operacional, elaborada após meses de escuta com as tropas regionais entra em vigor na próxima segunda-feira.",
+          "distractorAnalysis": "Incorreta: omite a vírgula de fechamento após 'regionais', deixando a intercalação aberta."
+        },
+        {
+          "letter": "C",
+          "text": "A nova diretriz operacional, elaborada após meses de escuta com as tropas regionais, entra em vigor na próxima segunda-feira.",
+          "distractorAnalysis": "Correta: mantém o isolamento simétrico em par de vírgulas, preservando perfeitamente sintaxe e sentido explicativo."
+        },
+        {
+          "letter": "D",
+          "text": "A nova diretriz operacional: elaborada após meses de escuta com as tropas regionais, entra em vigor na próxima segunda-feira.",
+          "distractorAnalysis": "Incorreta: dois-pontos não abrem intercalação entre sujeito e verbo em período contínuo."
+        },
+        {
+          "letter": "E",
+          "text": "A nova diretriz operacional; elaborada após meses de escuta com as tropas regionais; entra em vigor na próxima segunda-feira.",
+          "distractorAnalysis": "Incorreta: ponto e vírgula não substitui vírgulas nem travessões para isolar termo intercalado no meio de uma oração simples."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "O par de vírgulas substitui de modo exato e simétrico o par de travessões na intercalação explicativa."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-082",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 82,
+      "questionType": "pontuacao",
+      "commandType": "except",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego da pontuação está **CORRETO**, **EXCETO** em:",
+      "objectiveExplanation": "Na alternativa D, falta a vírgula de fechamento após 'regulamento' para isolar corretamente a oração subordinada adverbial conformativa intercalada ('como prevê o regulamento') entre o sujeito e o verbo.",
+      "deepExplanation": "Atenção redobrada ao comando 'EXCETO': quatro frases estão rigorosamente pontuadas e apenas uma comete falha de pontuação. Na alternativa D, a oração subordinada adverbial conformativa intercalada ('como prevê o regulamento') está com vírgula apenas na abertura, faltando a vírgula obrigatória após 'regulamento'.",
+      "conceptualFoundation": "Identificação de isolamento incompleto em oração subordinada adverbial conformativa intercalada.",
+      "resolutionStrategy": "1) Leia frase por frase isolando mentalmente cada termo intercalado. 2) Em D, 'como prevê o regulamento' abre com vírgula mas não fecha antes de 'foram entregues'.",
+      "trapAnalysis": "O verbo 'foram' após 'regulamento' parece encadear naturalmente na leitura em voz alta, mascarando a falta da segunda vírgula.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Todos os protocolos foram cumpridos; não houve, portanto, motivo para anulação do ato.",
+          "distractorAnalysis": "Incorreta para o comando (correta): ponto e vírgula entre coordenadas + par de vírgulas isolando 'portanto' intercalado."
+        },
+        {
+          "letter": "B",
+          "text": "Quando o alarme disparou, os seguranças evacuaram o piso térreo em menos de dois minutos.",
+          "distractorAnalysis": "Incorreta para o comando (correta): vírgula separando adequadamente a oração temporal anteposta."
+        },
+        {
+          "letter": "C",
+          "text": "A perita trouxe todo o material necessário: luvas, reagentes, câmera e lacres numerados.",
+          "distractorAnalysis": "Incorreta para o comando (correta): dois-pontos anunciando enumeração e vírgulas separando os itens."
+        },
+        {
+          "letter": "D",
+          "text": "Os documentos exigidos, como prevê o regulamento foram entregues no protocolo central.",
+          "distractorAnalysis": "Correta (é a exceção/erro): falta a vírgula de fechamento após 'regulamento' para isolar a oração conformativa intercalada."
+        },
+        {
+          "letter": "E",
+          "text": "Salvador, antiga capital do Brasil, preserva um dos maiores conjuntos arquitetônicos coloniais das Américas.",
+          "distractorAnalysis": "Incorreta para o comando (correta): par de vírgulas isolando corretamente o aposto explicativo."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Falta a vírgula de fechamento da oração conformativa intercalada ('..., como prevê o regulamento, foram entregues...')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-083",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 83,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a pontuação do período está **inteiramente correta**, considerando o uso de vírgula em orações coordenadas e subordinadas.",
+      "objectiveExplanation": "Na alternativa B, 'Ainda que o resultado pareça surpreendente,' é oração concessiva anteposta corretamente separada por vírgula; o restante do período está em ordem direta sem quebras proibidas.",
+      "deepExplanation": "Em questões panorâmicas de pontuação (estilo clássico da IBFC), o examinador mistura diversos erros sutis: vírgula após conjunção integrante ('disse que, ...'), vírgula entre verbo e objeto direto oracional, vírgula separando sujeito de predicado, e vírgula em adjunto restritivo. Somente a revisão sintática de cada termo elimina os distratores.",
+      "conceptualFoundation": "Pontuação geral do período composto (oração subordinada adverbial vs. oração substantiva).",
+      "resolutionStrategy": "1) Procure sujeito/verbo e verbo/complemento oracional ('afirmou que...', 'explicou que...'). 2) Nunca ponha vírgula separando verbo de sua oração objetiva direta ('que...'). 3) Valide o isolamento de subordinada adverbial anteposta.",
+      "trapAnalysis": "A alternativa A separa verbo e objeto direto oracional ('informou, que'); a C separa sujeito oracional do verbo ('Quem chegar..., perderá').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O comandante informou, que o treinamento prático será transferido para sexta-feira.",
+          "distractorAnalysis": "Incorreta: vírgula proibida entre o verbo 'informou' e a oração subordinada substantiva objetiva direta ('que o treinamento...')."
+        },
+        {
+          "letter": "B",
+          "text": "Ainda que o resultado pareça surpreendente, ele confirma a tendência registrada nos últimos três relatórios.",
+          "distractorAnalysis": "Correta: a oração subordinada adverbial concessiva anteposta vem separada por vírgula e o restante do período segue ordem direta sem erros."
+        },
+        {
+          "letter": "C",
+          "text": "Quem chegar atrasado ao portão principal, perderá o direito de realizar a etapa física.",
+          "distractorAnalysis": "Incorreta: separa a oração subordinada substantiva subjetiva ('Quem chegar atrasado ao portão principal') de seu verbo ('perderá')."
+        },
+        {
+          "letter": "D",
+          "text": "É imprescindível, que todos os candidatos confiram o local de prova com antecedência.",
+          "distractorAnalysis": "Incorreta: vírgula proibida entre a expressão predicativa ('É imprescindível') e a oração subjetiva ('que todos...')."
+        },
+        {
+          "letter": "E",
+          "text": "Os policiais precisavam, de equipamentos novos para concluir a fiscalização noturna.",
+          "distractorAnalysis": "Incorreta: separa indevidamente o verbo transitivo indireto ('precisavam') de seu objeto indireto ('de equipamentos novos')."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Apenas B pontua corretamente a oração concessiva anteposta, sem separar sujeito/verbo ou verbo/complemento."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-084",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 84,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a **supressão da vírgula** altera a análise sintática e o sentido do enunciado, transformando um **vocativo** em **sujeito**.",
+      "objectiveExplanation": "Na alternativa E, a vírgula após 'Rafael' marca o vocativo em frase imperativa/exortativa dirigida a ele; se a vírgula for suprimida ('Rafael revisa o relatório...'), 'Rafael' passa a exercer função de sujeito de uma frase declarativa na 3ª pessoa.",
+      "deepExplanation": "A famosa frase didática 'Não, espere!' vs. 'Não espere!' e 'Pedro, estuda direito!' vs. 'Pedro estuda direito!' mostra como uma única vírgula distingue VOCATIVO (chamamento, 2ª pessoa) de SUJEITO (3ª pessoa, sobre quem se fala). Essa diferença altera drasticamente quem pratica a ação e até o sentido da ordem.",
+      "conceptualFoundation": "Oposição sintático-semântica provocada pela vírgula entre vocativo e sujeito.",
+      "resolutionStrategy": "1) Leia cada alternativa COM e SEM a vírgula. 2) Procure o nome próprio que, com vírgula, é o interlocutor chamado (vocativo) e, sem vírgula, vira sujeito da 3ª pessoa.",
+      "trapAnalysis": "Em frases com verbo no subjuntivo ou particípio não ocorre conversão limpa entre vocativo e sujeito; procure verbo no indicativo compatível com 3ª pessoa e imperativo/vocativo ('trabalha', 'estuda', 'revisa', 'dirige').",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Durante a tarde, a equipe vistoriou o almoxarifado.",
+          "distractorAnalysis": "Incorreta: 'Durante a tarde' é adjunto adverbial curto; não vira sujeito sem a vírgula."
+        },
+        {
+          "letter": "B",
+          "text": "Entretanto, o parecer técnico ainda não foi publicado.",
+          "distractorAnalysis": "Incorreta: 'Entretanto' é conjunção adversativa, jamais podendo exercer função de sujeito."
+        },
+        {
+          "letter": "C",
+          "text": "A comissão, segundo o edital, avaliará os títulos.",
+          "distractorAnalysis": "Incorreta: remover as vírgulas da intercalada gera erro gramatical, mas não transforma vocativo em sujeito."
+        },
+        {
+          "letter": "D",
+          "text": "Salvador, 10 de maio de 2026.",
+          "distractorAnalysis": "Incorreta: trata-se de cabeçalho nominal de local e data, sem verbo nem sujeito."
+        },
+        {
+          "letter": "E",
+          "text": "Rafael, revisa o relatório antes do encerramento do turno.",
+          "distractorAnalysis": "Correta: com vírgula, 'Rafael' é vocativo (pedido/ordem direta a ele); sem a vírgula ('Rafael revisa o relatório...'), converte-se em afirmação descritiva cujo sujeito é 'Rafael'."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A vírgula após 'Rafael' marca vocativo (ordem direta); sem ela, 'Rafael' torna-se sujeito de uma frase declarativa."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-085",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 85,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que o emprego das vírgulas está **CORRETO** em frase contendo **repetição enfática (polissíndeto)** ou **enumeração com expressões explicativas**.",
+      "objectiveExplanation": "Na alternativa A, o polissíndeto ('E lutou, e persistiu, e resistiu, e venceu') legitima o uso das vírgulas antes da repetição enfática da conjunção 'e', criando ritmo estilístico expressivo.",
+      "deepExplanation": "Em regra não se usa vírgula antes de 'e' aditivo com mesmo sujeito. Uma das exceções expressamente consagradas pela gramática normativa é o POLISSÍNDETO (repetição deliberada da conjunção 'e' ou 'nem' para fins estilísticos e rítmicos de ênfase). Esse é um ponto refinado cobrado especialmente pela FCC.",
+      "conceptualFoundation": "Vírgula legítima antes de 'e' em construção de polissíndeto.",
+      "resolutionStrategy": "1) Procure a repetição enfática de 'e' em sequência ('e X, e Y, e Z'). 2) Elimine alternativas com vírgula antes de 'e' único com mesmo sujeito ou vírgula quebrando termo sintático inseparável.",
+      "trapAnalysis": "Candidatos decoram apenas 'sem vírgula antes de e' e marcam errado por não reconhecerem a exceção estilística do polissíndeto.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Durante a longa operação de resgate, a equipe avançou, e recuou, e tentou nova rota, e finalmente alcançou o abrigo.",
+          "distractorAnalysis": "Correta: configura polissíndeto (repetição enfática da conjunção 'e'), caso clássico em que a vírgula antes do 'e' é plenamente admitida."
+        },
+        {
+          "letter": "B",
+          "text": "O perito analisou o local, e redigiu o laudo.",
+          "distractorAnalysis": "Incorreta: apenas duas ações simples com o mesmo sujeito, sem polissíndeto nem valor adversativo."
+        },
+        {
+          "letter": "C",
+          "text": "Foram apreendidos celulares, notebooks, e documentos.",
+          "distractorAnalysis": "Incorreta: enumeração comum com único 'e' no último item; não cabe vírgula antes de 'e'."
+        },
+        {
+          "letter": "D",
+          "text": "Os soldados, correram e saltaram, e concluíram o percurso.",
+          "distractorAnalysis": "Incorreta: além de não configurar sequência uniforme, separa indevidamente o sujeito ('Os soldados') do verbo ('correram')."
+        },
+        {
+          "letter": "E",
+          "text": "A comissão divulgou o edital, e, o gabarito provisório.",
+          "distractorAnalysis": "Incorreta: isola absurdamente a conjunção 'e' entre duas vírgulas sem qualquer intercalação."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "No polissíndeto, a vírgula antes das ocorrências repetidas de 'e' é estilística e gramaticalmente correta."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-086",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 86,
+      "questionType": "pontuacao",
+      "commandType": "complete",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 140,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa que apresenta a sequência correta de sinais de pontuação para preencher as lacunas do trecho:\n\n\"O coordenador apresentou três prioridades para o semestre ( ) modernização do rádio ( ) revisão das escalas ( ) que não mudavam desde 2020 ( ) e reforço no patrulhamento escolar.\"",
+      "objectiveExplanation": "Na 1ª lacuna vão dois-pontos (introduzem enumeração anunciada por 'três prioridades'); na 2ª, vírgula (separa o 1º item do 2º); na 3ª e na 4ª, par de vírgulas (isolam a oração adjetiva explicativa 'que não mudavam desde 2020').",
+      "deepExplanation": "Questões de preenchimento em cadeia exigem enxergar a arquitetura inteira da frase: anúncio de lista ('três prioridades') → dois-pontos; separação de itens da lista → vírgula; oração explicativa intercalada no meio de um item ('que não mudavam desde 2020') → duas vírgulas! Note que antes do 'e' final da enumeração não há vírgula adicional necessária, pois a 4ª lacuna apenas fecha a oração intercalada ('revisão das escalas, que não mudavam desde 2020, e reforço...').",
+      "conceptualFoundation": "Pontuação articulada em período com enumeração (dois-pontos) e oração adjetiva explicativa intercalada (par de vírgulas).",
+      "resolutionStrategy": "1) Reconheça a 1ª lacuna como anúncio de lista → ':'. 2) Separe o 1º e o 2º itens → ','. 3) Reconheça 'que não mudavam desde 2020' como explicativa intercalada → ',' na abertura e ',' no fechamento.",
+      "trapAnalysis": "A alternativa A esquece a vírgula que fecha a explicativa antes de 'e reforço'; a B usa ponto e vírgula indevidamente antes do primeiro item.",
+      "options": [
+        {
+          "letter": "A",
+          "text": ": / , / , / (sem pontuação)",
+          "distractorAnalysis": "Incorreta: deixa aberta a oração adjetiva explicativa iniciada antes de 'que não mudavam desde 2020'."
+        },
+        {
+          "letter": "B",
+          "text": "; / , / : / ,",
+          "distractorAnalysis": "Incorreta: não se usam ponto e vírgula para abrir enumeração nem dois-pontos antes de oração adjetiva intercalada."
+        },
+        {
+          "letter": "C",
+          "text": ", / ; / , / ;",
+          "distractorAnalysis": "Incorreta: a enumeração anunciada pede dois-pontos na 1ª lacuna, e o par de fechamento da explicativa deve ser simétrico (vírgula e vírgula)."
+        },
+        {
+          "letter": "D",
+          "text": ": / ; / (sem pontuação) / ,",
+          "distractorAnalysis": "Incorreta: falta a vírgula de abertura da oração explicativa e mistura ponto e vírgula sem vírgula interna no 1º item."
+        },
+        {
+          "letter": "E",
+          "text": ": / , / , / ,",
+          "distractorAnalysis": "Correta: dois-pontos introduzem a enumeração, a 2ª vírgula separa os dois primeiros itens e a 3ª e 4ª vírgulas isolam a oração adjetiva explicativa."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "E",
+        "officialReason": "A sequência ': / , / , / ,' respeita a enumeração anunciada e isola simetricamente a oração explicativa intercalada."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-087",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 87,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 3,
+      "expectedSeconds": 115,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa em que a **pontuação expressiva** (exclamação ou interrogação) está corretamente empregada em contexto formal ou literário, **sem** redundância ou uso inadequado.",
+      "objectiveExplanation": "Na alternativa B, a pergunta direta é encerrada por um único ponto de interrogação com plena correção normativa. As demais empregam pontuação expressiva equivocada (pergunta indireta com interrogação, excesso de pontos ou ponto final após interrogação).",
+      "deepExplanation": "Em português formal, perguntas INDIRETAS ('Gostaria de saber quando sairá o edital.') NÃO levam ponto de interrogação, pois são frases declarativas que contêm oração subordinada interrogativa indireta. Além disso, não se usa ponto final após '?' ou '!' (já encerram o período), nem combinações exageradas ('!!!', '???') em registro formal.",
+      "conceptualFoundation": "Diferenciação entre interrogativa direta (exige '?') e indireta (exige '.') e proibição de sinais duplicados em registro culto.",
+      "resolutionStrategy": "1) Descarte perguntas indiretas terminadas em '?'. 2) Descarte ponto final após '?' ou '!' e repetições enfáticas. 3) Valide a pergunta direta limpa.",
+      "trapAnalysis": "Candidatos tendem a colocar interrogação no fim de 'O fiscal perguntou se o sistema já havia retornado?'.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O fiscal perguntou se o sistema já havia retornado?",
+          "distractorAnalysis": "Incorreta: trata-se de interrogativa indireta ('perguntou se...'), devendo encerrar-se com ponto final, não interrogação."
+        },
+        {
+          "letter": "B",
+          "text": "Quando serão divulgados os locais de aplicação da prova objetiva?",
+          "distractorAnalysis": "Correta: interrogativa direta encerrada adequadamente por único ponto de interrogação."
+        },
+        {
+          "letter": "C",
+          "text": "Gostaria de confirmar qual será o horário de abertura dos portões?",
+          "distractorAnalysis": "Incorreta: estrutura de pergunta indireta ('Gostaria de confirmar qual será...'), exigindo ponto final."
+        },
+        {
+          "letter": "D",
+          "text": "Atenção ao prazo final de inscrição!.",
+          "distractorAnalysis": "Incorreta: erro gráfico; não se coloca ponto final logo após ponto de exclamação."
+        },
+        {
+          "letter": "E",
+          "text": "Qual é o motivo de tantos atrasos na entrega do relatório???",
+          "distractorAnalysis": "Incorreta: o uso repetido de pontos de interrogação é impróprio em registro formal."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "B",
+        "officialReason": "Apenas B traz interrogativa direta corretamente encerrada por ponto de interrogação único."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-088",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01",
+        "PORT-INT-02"
+      ],
+      "questionNumber": 88,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Leia atentamente o período:\n\n\"A transparência administrativa é fundamental para a confiança pública: sem ela, as decisões mais técnicas parecem arbitrárias.\"\n\nOs dois-pontos no período acima poderiam ser substituídos, mantendo o sentido explicativo/causal e a correção gramatical (com letra minúscula após a substituição), por:",
+      "objectiveExplanation": "A segunda oração ('sem ela, as decisões mais técnicas parecem arbitrárias') explica/justifica por que a transparência é fundamental. Portanto, os dois-pontos equivalem perfeitamente a ', pois' ou ', porque' ou ', já que'.",
+      "deepExplanation": "A substituição de dois-pontos por conjunção explicativa/causal (ou vice-versa) é questão de elite da banca FCC! É preciso testar dois aspectos: (1) relação lógico-semântica (a segunda parte explica/justifica a primeira, não se opõe a ela nem é mera conclusão); (2) pontuação exata junto ao conectivo (vírgula antes de 'pois'/'porque'/'visto que').",
+      "conceptualFoundation": "Equivalência entre dois-pontos explicativos e conjunções causais/explicativas ('pois', 'porque', 'já que').",
+      "resolutionStrategy": "1) Leia o sentido dos dois-pontos: é explicação/justificativa (A é importante; motivo: sem A acontece B). 2) Descarte adversativos ('todavia', 'contudo'), conclusivos ('portanto') e condicionais ('caso'). 3) Confirme a vírgula antes de 'pois'.",
+      "trapAnalysis": "A alternativa A usa 'portanto' (conclusão, invertendo a lógica); a B usa 'contudo' (oposição inexistente); a C usa 'embora' (concessão absurda).",
+      "options": [
+        {
+          "letter": "A",
+          "text": "; portanto, sem ela, as decisões mais técnicas parecem arbitrárias.",
+          "distractorAnalysis": "Incorreta: 'portanto' expressa conclusão, invertendo a relação entre justificativa e afirmação principal."
+        },
+        {
+          "letter": "B",
+          "text": ", contudo, sem ela, as decisões mais técnicas parecem arbitrárias.",
+          "distractorAnalysis": "Incorreta: 'contudo' estabelece oposição adversativa incompatível com a relação explicativa entre as frases."
+        },
+        {
+          "letter": "C",
+          "text": ", embora sem ela as decisões mais técnicas pareçam arbitrárias.",
+          "distractorAnalysis": "Incorreta: 'embora' cria relação concessiva absurda ('é fundamental mesmo que sem ela pareçam arbitrárias')."
+        },
+        {
+          "letter": "D",
+          "text": ", pois, sem ela, as decisões mais técnicas parecem arbitrárias.",
+          "distractorAnalysis": "Correta: 'pois' anteposto ao verbo ('parecem') introduz explicação/justificativa fiel aos dois-pontos originais, e 'sem ela' permanece adequadamente isolado entre vírgulas."
+        },
+        {
+          "letter": "E",
+          "text": ", logo sem ela as decisões mais técnicas parecem arbitrárias.",
+          "distractorAnalysis": "Incorreta: 'logo' é conclusiva e também falta pontuação coerente na estrutura."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "D",
+        "officialReason": "Os dois-pontos introduzem explicação/justificativa, sendo equivalentes a ', pois' com o adjunto 'sem ela' intercalado."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-089",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01"
+      ],
+      "questionNumber": 89,
+      "questionType": "pontuacao",
+      "commandType": "incorrect",
+      "editorialDifficulty": 4,
+      "expectedSeconds": 135,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Considerando as normas de pontuação vigentes, assinale a alternativa **INCORRETA** quanto ao emprego de vírgula, ponto e vírgula ou dois-pontos.",
+      "objectiveExplanation": "Na alternativa C, há vírgula proibida separando o verbo de ligação ('permaneceu') de seu predicativo do sujeito ('silenciosa e atenta'). Em ordem direta, sujeito, verbo e predicativo não admitem vírgula simples.",
+      "deepExplanation": "Assim como não se separa sujeito de verbo nem verbo de objeto, também não se separa o verbo de ligação (ser, estar, parecer, ficar, permanecer) de seu predicativo do sujeito ('A plateia permaneceu atenta'). A pausa oral eventual não autoriza a vírgula na norma culta.",
+      "conceptualFoundation": "Proibição de vírgula entre verbo de ligação e predicativo do sujeito em ordem direta.",
+      "resolutionStrategy": "1) Leia todas as opções procurando quebras entre termos nucleares (sujeito–verbo, verbo–objeto, verbo de ligação–predicativo). 2) Confirme a correção das demais quatro alternativas.",
+      "trapAnalysis": "A alternativa A pode parecer estranha pelo 'ponto e vírgula' antes de 'todavia', mas é construção impecável; já o erro em C passa rápido por ser frase curta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As inscrições foram prorrogadas até sexta-feira; todavia, a data da prova permanece mantida.",
+          "distractorAnalysis": "Incorreta para o comando (correta): ponto e vírgula separando coordenadas seguido da adversativa 'todavia' isolada por vírgula."
+        },
+        {
+          "letter": "B",
+          "text": "No início da manhã, a neblina reduziu drasticamente a visibilidade na estrada.",
+          "distractorAnalysis": "Incorreta para o comando (correta): adjunto adverbial de tempo longo anteposto corretamente separado por vírgula."
+        },
+        {
+          "letter": "C",
+          "text": "Durante a palestra sobre direitos humanos, a plateia permaneceu, silenciosa e atenta.",
+          "distractorAnalysis": "Correta (é a alternativa incorreta pedida): separa indevidamente o verbo de ligação ('permaneceu') do predicativo do sujeito ('silenciosa e atenta')."
+        },
+        {
+          "letter": "D",
+          "text": "Só havia uma solução viável para o impasse: ampliar o diálogo entre as equipes.",
+          "distractorAnalysis": "Incorreta para o comando (correta): dois-pontos introduzindo o esclarecimento anunciado por 'uma solução viável'."
+        },
+        {
+          "letter": "E",
+          "text": "Os relatórios antigos, embora incompletos, ajudaram a reconstruir o histórico do prédio.",
+          "distractorAnalysis": "Incorreta para o comando (correta): oração concessiva reduzida intercalada ('embora incompletos') isolada por duas vírgulas."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "C",
+        "officialReason": "É incorreto separar com vírgula o verbo de ligação ('permaneceu') do predicativo do sujeito ('silenciosa e atenta')."
+      }
+    },
+    {
+      "externalCode": "PMBA90-DAY-PORT-090",
+      "subjectSlug": "lingua-portuguesa",
+      "skillCodes": [
+        "PORT-PONT-01",
+        "PORT-INT-02"
+      ],
+      "questionNumber": 90,
+      "questionType": "pontuacao",
+      "commandType": "correct",
+      "editorialDifficulty": 5,
+      "expectedSeconds": 150,
+      "validationLevel": "B",
+      "status": "published",
+      "stem": "Assinale a alternativa cuja pontuação está **plenamente correta** e preserva com máxima clareza as relações sintáticas e semânticas do período (padrão FCC).",
+      "objectiveExplanation": "Na alternativa A, o adjunto adverbial longo anteposto é isolado por vírgula; o aposto explicativo ('— órgão responsável pela coordenação logística —') é simetricamente isolado por travessões; a conjunção adversativa 'porém' vem corretamente após ponto e vírgula e seguida de vírgula.",
+      "deepExplanation": "Em questões de nível 5 (padrão FCC), a banca reúne três ou quatro regras simultâneas no mesmo período: adjunto deslocado, aposto explicativo intercalado, ponto e vírgula com adversativa, oração adjetiva explicativa ou elipse. Vence quem checa cada sinal separadamente: abertura, fechamento, ordem sintática e ausência de quebras proibidas.",
+      "conceptualFoundation": "Revisão integrada de pontuação no período composto complexo (adjunto anteposto, travessão duplo, ponto e vírgula e conectivo adversativo).",
+      "resolutionStrategy": "1) Cheque cada sinal em sequência (início, intercalação, ligação entre orações). 2) Elimine imediatamente isolamento manco (B), vírgula entre sujeito e verbo (C), mistura travessão+vírgula (D) e falta de vírgula após 'porém' ou erro no sujeito (E).",
+      "trapAnalysis": "Todos os distratores reproduzem frases longas com aparência sofisticada, mas escondem um erro pontual cirúrgico em uma das emendas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apesar das dificuldades impostas pela enchente, a secretaria — órgão responsável pela coordenação logística — manteve a entrega de suprimentos; porém, o cronograma das obras precisou ser revisto.",
+          "distractorAnalysis": "Correta: combina impecavelmente adjunto concessivo anteposto com vírgula, aposto explicativo entre travessões duplos e ponto e vírgula + vírgula isolando 'porém'."
+        },
+        {
+          "letter": "B",
+          "text": "Apesar das dificuldades impostas pela enchente a secretaria — órgão responsável pela coordenação logística — manteve a entrega de suprimentos; porém, o cronograma das obras precisou ser revisto.",
+          "distractorAnalysis": "Incorreta: omite a vírgula obrigatória após o longo adjunto adverbial concessivo anteposto ('enchente')."
+        },
+        {
+          "letter": "C",
+          "text": "Apesar das dificuldades impostas pela enchente, a secretaria — órgão responsável pela coordenação logística — manteve, a entrega de suprimentos; porém, o cronograma das obras precisou ser revisto.",
+          "distractorAnalysis": "Incorreta: insere vírgula proibida entre o verbo transitivo direto ('manteve') e o objeto direto ('a entrega de suprimentos')."
+        },
+        {
+          "letter": "D",
+          "text": "Apesar das dificuldades impostas pela enchente, a secretaria — órgão responsável pela coordenação logística, manteve a entrega de suprimentos; porém, o cronograma das obras precisou ser revisto.",
+          "distractorAnalysis": "Incorreta: erro de simetria gráfica ao abrir o aposto com travessão e fechá-lo com vírgula."
+        },
+        {
+          "letter": "E",
+          "text": "Apesar das dificuldades impostas pela enchente, a secretaria — órgão responsável pela coordenação logística — manteve a entrega de suprimentos; porém o cronograma das obras, precisou ser revisto.",
+          "distractorAnalysis": "Incorreta: omite a vírgula após 'porém' e insere vírgula proibida entre o sujeito ('o cronograma das obras') e a locução verbal ('precisou ser revisto')."
+        }
+      ],
+      "answerKey": {
+        "status": "definitive",
+        "correctLetter": "A",
+        "officialReason": "Somente a alternativa A respeita simultaneamente todas as regras de pontuação do período complexo."
+      }
+    }
+  ]
+}

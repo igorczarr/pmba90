@@ -32,6 +32,14 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# PMBA 90 local PDF inbox & python extractor artifacts
+/data/inbox-pdfs/
+/storage/
+/scripts/pdf_extractor/.venv/
+**/__pycache__/
+*.pyc
 
 # vercel
 .vercel
