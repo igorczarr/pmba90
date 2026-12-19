@@ -1,6 +1,6 @@
 import { asc, eq, sql } from 'drizzle-orm';
 import { getDb } from '@/db';
-import { questions, subjects } from '@/db/schema';
+import { questions, skills, subjects } from '@/db/schema';
 import { QuestionRunner } from '@/components/practice/question-runner';
 import { SectionSubnav } from '@/components/shell/section-subnav';
 
@@ -12,6 +12,8 @@ export default async function ResolverPage({
   searchParams: Promise<{
     mode?: string;
     subjectId?: string;
+    skillId?: string;
+    limit?: string;
     autostart?: string;
     recommendationId?: string;
   }>;
@@ -35,6 +37,26 @@ export default async function ResolverPage({
     .from(questions)
     .where(eq(questions.status, 'published'))
     .groupBy(questions.subjectId);
+
+  let initialSkillLabel: string | undefined;
+  let initialSkillId: string | undefined;
+  if (params.skillId) {
+    const [sk] = await db
+      .select({ id: skills.id, code: skills.code, name: skills.name })
+      .from(skills)
+      .where(eq(skills.id, params.skillId))
+      .limit(1);
+    if (sk) {
+      initialSkillId = sk.id;
+      initialSkillLabel = `${sk.code} — ${sk.name}`;
+    }
+  }
+
+  const parsedLimit = params.limit ? Number.parseInt(params.limit, 10) : NaN;
+  const initialLimit =
+    Number.isFinite(parsedLimit) && parsedLimit >= 1 && parsedLimit <= 40
+      ? parsedLimit
+      : 10;
 
   const countMap = new Map(counts.map((c) => [c.subjectId, c.count]));
   const initialMode =
@@ -62,6 +84,9 @@ export default async function ResolverPage({
         initialMode={initialMode}
         autoStart={params.autostart === '1' || initialMode === 'mission'}
         initialSubjectId={params.subjectId ?? ''}
+        initialSkillId={initialSkillId}
+        initialSkillLabel={initialSkillLabel}
+        initialLimit={initialLimit}
         recommendationId={params.recommendationId}
       />
     </>

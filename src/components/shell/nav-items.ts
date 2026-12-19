@@ -1,9 +1,9 @@
 import {
   BarChart3,
+  BookOpen,
   BookOpenCheck,
   FileSpreadsheet,
   Home,
-  Settings,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -24,6 +24,12 @@ export interface ShellNotification {
 export const NAV_ITEMS: NavItem[] = [
   { href: '/', label: 'Início', icon: Home, matches: ['/'] },
   {
+    href: '/estudar',
+    label: 'Estudar',
+    icon: BookOpen,
+    matches: ['/estudar'],
+  },
+  {
     href: '/resolver',
     label: 'Prática',
     icon: BookOpenCheck,
@@ -39,13 +45,7 @@ export const NAV_ITEMS: NavItem[] = [
     href: '/desempenho',
     label: 'Carreira',
     icon: BarChart3,
-    matches: ['/desempenho', '/missoes'],
-  },
-  {
-    href: '/configuracoes',
-    label: 'Configurações',
-    icon: Settings,
-    matches: ['/configuracoes', '/banco'],
+    matches: ['/desempenho', '/missoes', '/configuracoes', '/banco'],
   },
 ];
 

@@ -12,7 +12,9 @@ import {
   DailyQuoteBanner,
   StudySuggestionsPanel,
 } from '@/components/behavior/daily-briefing-panel';
+import { DailyStudyStudio } from '@/components/library/daily-study-studio';
 import type { DailyBriefingDTO } from '@/modules/behavior/daily-briefing';
+import type { TodayStudyPlanDTO } from '@/modules/library/library-queries';
 import type { MissionBlockSpec } from '@/db/schema';
 import { cn } from '@/lib/utils';
 
@@ -94,7 +96,11 @@ export interface CommandCenterProps {
 
 const WINDOWS = [5, 10, 20, 40] as const;
 
-export function CommandCenter({ userName, initialData }: CommandCenterProps) {
+export function CommandCenter({
+  userName,
+  initialData,
+  todayStudyPlan,
+}: CommandCenterProps & { todayStudyPlan?: TodayStudyPlanDTO }) {
   const router = useRouter();
   const [data, setData] = useState(initialData);
   const [selectedMinutes, setSelectedMinutes] = useState<number>(
@@ -181,6 +187,8 @@ export function CommandCenter({ userName, initialData }: CommandCenterProps) {
       </header>
 
       <DailyQuoteBanner quote={data.dailyBriefing.quote} />
+
+      {todayStudyPlan && <DailyStudyStudio initialPlan={todayStudyPlan} />}
 
       {/* 4 KPI strip */}
       <section

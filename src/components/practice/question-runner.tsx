@@ -108,19 +108,26 @@ export function QuestionRunner({
   initialMode = 'practice',
   autoStart = false,
   initialSubjectId = '',
+  initialSkillId = '',
+  initialSkillLabel,
+  initialLimit = 10,
   recommendationId,
 }: {
   subjects: SubjectFilterOption[];
   initialMode?: 'practice' | 'review' | 'mission';
   autoStart?: boolean;
   initialSubjectId?: string;
+  initialSkillId?: string;
+  initialSkillLabel?: string;
+  initialLimit?: number;
   recommendationId?: string;
 }) {
   const [subjectId, setSubjectId] = useState(initialSubjectId);
+  const [skillId, setSkillId] = useState(initialSkillId);
   const [onlyUnseen, setOnlyUnseen] = useState(true);
   const [originType, setOriginType] = useState('');
   const [bankMode, setBankMode] = useState<'commented_daily' | 'official_only' | 'all'>('commented_daily');
-  const [limit, setLimit] = useState(10);
+  const [limit, setLimit] = useState(initialLimit);
   const [missionBanner, setMissionBanner] = useState<{
     rationale: string;
     durationMinutes: number;
@@ -164,6 +171,7 @@ export function QuestionRunner({
                 mode: effMode === 'mission' ? 'practice' : effMode,
                 filters: {
                   subjectId: subjectId || undefined,
+                  skillId: skillId || undefined,
                   onlyUnseen,
                   originType: originType || undefined,
                   bankMode,
@@ -194,7 +202,7 @@ export function QuestionRunner({
         setLoading(false);
       }
     },
-    [bankMode, initialMode, limit, onlyUnseen, originType, recommendationId, subjectId]
+    [bankMode, initialMode, limit, onlyUnseen, originType, recommendationId, skillId, subjectId]
   );
 
   useEffect(() => {
@@ -208,8 +216,9 @@ export function QuestionRunner({
               mode: initialMode === 'mission' ? 'practice' : initialMode,
               filters: {
                 subjectId: initialSubjectId || undefined,
+                skillId: initialSkillId || undefined,
                 onlyUnseen: true,
-                limit: 10,
+                limit: initialLimit,
               },
             };
       const res = await fetch('/api/v1/practice/sessions', {
@@ -234,7 +243,7 @@ export function QuestionRunner({
     return () => {
       cancelled = true;
     };
-  }, [autoStart, initialMode, initialSubjectId, recommendationId]);
+  }, [autoStart, initialLimit, initialMode, initialSkillId, initialSubjectId, recommendationId]);
 
   // Timer per question
   useEffect(() => {
@@ -383,6 +392,21 @@ export function QuestionRunner({
             <p className="text-xs text-[var(--fg-muted)]">
               Atalhos: A–E alternativa · 1–4 confiança · Enter confirma/avança
             </p>
+            {skillId && initialSkillLabel && (
+              <div className="inline-flex items-center gap-2 rounded-[4px] border border-[var(--accent)]/40 bg-[var(--accent)]/10 px-2.5 py-1 text-xs mt-1">
+                <span className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--accent)]">
+                  Validando habilidade
+                </span>
+                <span className="font-medium text-[var(--fg)]">{initialSkillLabel}</span>
+                <button
+                  type="button"
+                  onClick={() => setSkillId('')}
+                  className="text-[var(--fg-muted)] hover:text-[var(--fg)] cursor-pointer ml-1"
+                >
+                  ×
+                </button>
+              </div>
+            )}
           </div>
           {items.length > 0 && (
             <div className="flex items-center gap-2 text-xs font-mono text-[var(--fg-muted)]">
