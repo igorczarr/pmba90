@@ -490,25 +490,29 @@ export function SettingsPanel({
               <button
                 type="button"
                 onClick={() => setTheme('light')}
-                className="rounded-[2px] border border-[var(--accent)] dark:border-[var(--border)] bg-[#f2efe6] text-[#1c1a15] p-3.5 text-left space-y-1 cursor-pointer transition-colors hover:border-[var(--accent)]"
+                className="rounded-[2px] border border-[var(--accent)] dark:border-[var(--border)] bg-[#F1EFE7] text-[#182D3B] p-3.5 text-left space-y-1 cursor-pointer transition-colors hover:border-[var(--accent)]"
               >
                 <div className="flex items-center gap-2 text-xs font-semibold">
-                  <Sun className="h-3.5 w-3.5 text-[#7a5a1e]" />
+                  <Sun className="h-3.5 w-3.5 text-[#A88A52]" />
                   <span>Manual de Campo</span>
                 </div>
-                <p className="text-[11px] text-[#595345]">Tema claro · Cáqui</p>
+                <p className="text-[11px] text-[#4B5B66]">
+                  Tema claro · Marfim & Azul-noite
+                </p>
               </button>
 
               <button
                 type="button"
                 onClick={() => setTheme('dark')}
-                className="rounded-[2px] border border-[var(--border)] dark:border-[var(--accent)] bg-[#141511] text-[#efece2] p-3.5 text-left space-y-1 cursor-pointer transition-colors hover:border-[#d4a843]"
+                className="rounded-[2px] border border-[var(--border)] dark:border-[var(--accent)] bg-[#0E1B24] text-[#F1EFE7] p-3.5 text-left space-y-1 cursor-pointer transition-colors hover:border-[#C5A462]"
               >
                 <div className="flex items-center gap-2 text-xs font-semibold">
-                  <Moon className="h-3.5 w-3.5 text-[#d4a843]" />
+                  <Moon className="h-3.5 w-3.5 text-[#C5A462]" />
                   <span>Comando Tático</span>
                 </div>
-                <p className="text-[11px] text-[#a4a090]">Tema escuro · Oliva</p>
+                <p className="text-[11px] text-[#A4B4BF]">
+                  Tema escuro · Azul-noite & Latão
+                </p>
               </button>
             </div>
           </section>

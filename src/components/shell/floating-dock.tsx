@@ -35,14 +35,14 @@ export function FloatingDock() {
               className={cn(
                 'inline-flex items-center justify-center rounded-full text-xs font-medium whitespace-nowrap transition-colors duration-150',
                 active
-                  ? 'gap-2 px-3.5 py-2 bg-[#23211b] text-[#efece2] dark:bg-[#d4a843] dark:text-[#141511] font-semibold'
+                  ? 'gap-2 px-3.5 py-2 bg-[#182D3B] text-[#F1EFE7] dark:bg-[#C5A462] dark:text-[#0E1B24] font-semibold'
                   : 'h-9 w-9 p-0 text-[var(--fg-muted)] hover:text-[var(--fg)] hover:bg-[var(--surface-elevated)]'
               )}
             >
               <Icon
                 className={cn(
                   'h-4 w-4 shrink-0',
-                  active && 'text-[#d4a843] dark:text-[#141511]'
+                  active && 'text-[#C5A462] dark:text-[#0E1B24]'
                 )}
                 aria-hidden="true"
               />
@@ -68,14 +68,14 @@ export function FloatingDock() {
           className={cn(
             'inline-flex items-center justify-center rounded-full text-xs font-medium whitespace-nowrap transition-colors duration-150',
             dailyActive
-              ? 'gap-2 px-3.5 py-2 bg-[#23211b] text-[#efece2] dark:bg-[#d4a843] dark:text-[#141511] font-semibold'
+              ? 'gap-2 px-3.5 py-2 bg-[#182D3B] text-[#F1EFE7] dark:bg-[#C5A462] dark:text-[#0E1B24] font-semibold'
               : 'h-9 w-9 p-0 text-[var(--accent)] hover:bg-[var(--surface-elevated)]'
           )}
         >
           <DailyIcon
             className={cn(
               'h-4 w-4 shrink-0',
-              dailyActive && 'text-[#d4a843] dark:text-[#141511]'
+              dailyActive && 'text-[#C5A462] dark:text-[#0E1B24]'
             )}
             aria-hidden="true"
           />

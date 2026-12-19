@@ -1,4 +1,6 @@
 import { SignIn } from '@clerk/nextjs';
+import { auth } from '@clerk/nextjs/server';
+import { redirect } from 'next/navigation';
 import { AuthShell } from '@/components/auth/auth-shell';
 import {
   Card,
@@ -7,11 +9,15 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
+import { CLERK_AUTH_APPEARANCE } from '@/lib/clerk-appearance';
 
 export const dynamic = 'force-dynamic';
 
-export default function LoginPage() {
-  if (!process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY) {
+export default async function LoginPage() {
+  const publishableKey = process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY;
+  const secretKey = process.env.CLERK_SECRET_KEY;
+
+  if (!publishableKey || !secretKey) {
     return (
       <AuthShell>
         <Card>
@@ -31,6 +37,11 @@ export default function LoginPage() {
     );
   }
 
+  const { userId } = await auth();
+  if (userId) {
+    redirect('/');
+  }
+
   return (
     <AuthShell>
       <SignIn
@@ -38,6 +49,7 @@ export default function LoginPage() {
         routing="path"
         signUpUrl="/cadastro"
         fallbackRedirectUrl="/"
+        appearance={CLERK_AUTH_APPEARANCE}
       />
     </AuthShell>
   );

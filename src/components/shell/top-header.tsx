@@ -163,14 +163,27 @@ export function TopHeader({
 
             <Link
               href="/"
-              className="flex items-center gap-2 text-[var(--fg)] hover:opacity-85 transition-opacity"
+              aria-label="PMBA90 — Início"
+              className="flex items-center hover:opacity-90 transition-opacity"
             >
-              <span className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-[var(--border-strong)] bg-[var(--surface)] font-mono text-[11px] font-semibold text-[var(--accent)]">
-                90
-              </span>
-              <span className="hidden sm:inline text-sm font-semibold tracking-tight text-[var(--fg)]">
-                PMBA 90
-              </span>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/brand/symbol-90.png"
+                alt="PMBA90"
+                className="h-7 w-auto sm:hidden object-contain"
+              />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/brand/logo-primary.png"
+                alt="PMBA90 — 90 dias de preparação para a PMBA"
+                className="hidden sm:block dark:hidden h-8 w-auto object-contain"
+              />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/brand/logo-white.png"
+                alt="PMBA90 — 90 dias de preparação para a PMBA"
+                className="hidden dark:sm:block h-8 w-auto object-contain"
+              />
             </Link>
           </div>
 

@@ -3,56 +3,63 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --bg: #f2efe6;
-  --surface: #faf8f2;
-  --surface-elevated: #e7e2d3;
-  --sidebar-bg: #23211b;
-  --sidebar-fg: #efece2;
-  --sidebar-muted: #a69f8c;
-  --sidebar-border: #3a362b;
-  --border: #cfc8b4;
-  --border-strong: #a79e86;
-  --fg: #1c1a15;
-  --fg-muted: #595345;
-  --accent: #7a5a1e;
-  --accent-fg: #faf8f2;
-  --tactical: #3f4d34;
-  --tactical-fg: #faf8f2;
-  --success: #2e5e3a;
-  --warning: #9a6312;
-  --danger: #9e2a2b;
-  --shadow-surface: 0 1px 2px rgba(28, 26, 21, 0.05);
-  --shadow-elevated: 0 6px 18px -6px rgba(28, 26, 21, 0.12), 0 1px 2px rgba(28, 26, 21, 0.06);
-  --shadow-dock: 0 12px 30px -10px rgba(28, 26, 21, 0.18), 0 2px 6px rgba(28, 26, 21, 0.08);
+  --bg: #F1EFE7;
+  --surface: #FAF9F5;
+  --surface-elevated: #E6E1D3;
+  --brand: #182D3B;
+  --brand-fg: #F1EFE7;
+  --sand: #D8C9AB;
+  --sidebar-bg: #182D3B;
+  --sidebar-fg: #F1EFE7;
+  --sidebar-muted: #B6C2CA;
+  --sidebar-border: #2A4354;
+  --border: #D8C9AB;
+  --border-strong: #B5A482;
+  --fg: #182D3B;
+  --fg-muted: #4B5B66;
+  --accent: #A88A52;
+  --accent-fg: #FAF9F5;
+  --tactical: #59634D;
+  --tactical-fg: #F1EFE7;
+  --success: #3E6B48;
+  --warning: #A87624;
+  --danger: #9E2A2B;
+  --shadow-surface: 0 1px 2px rgba(24, 45, 59, 0.06);
+  --shadow-elevated: 0 6px 18px -6px rgba(24, 45, 59, 0.14), 0 1px 2px rgba(24, 45, 59, 0.06);
+  --shadow-dock: 0 12px 30px -10px rgba(24, 45, 59, 0.22), 0 2px 6px rgba(24, 45, 59, 0.1);
 }
 
 .dark {
-  --bg: #141511;
-  --surface: #1b1c17;
-  --surface-elevated: #24261f;
-  --sidebar-bg: #10110e;
-  --sidebar-fg: #efece2;
-  --sidebar-muted: #9b9786;
-  --sidebar-border: #2a2d24;
-  --border: #32352b;
-  --border-strong: #4a4e3f;
-  --fg: #efece2;
-  --fg-muted: #a4a090;
-  --accent: #d4a843;
-  --accent-fg: #141511;
-  --tactical: #6f8759;
-  --tactical-fg: #141511;
-  --success: #5ba06e;
-  --warning: #e0a646;
-  --danger: #d65a5a;
-  --shadow-surface: 0 1px 2px rgba(0, 0, 0, 0.32);
-  --shadow-elevated: 0 8px 22px -6px rgba(0, 0, 0, 0.5), 0 1px 0 rgba(212, 168, 67, 0.08) inset;
-  --shadow-dock: 0 14px 34px -10px rgba(0, 0, 0, 0.65), 0 2px 8px rgba(0, 0, 0, 0.4);
+  --bg: #0E1B24;
+  --surface: #142531;
+  --surface-elevated: #182D3B;
+  --brand: #182D3B;
+  --brand-fg: #F1EFE7;
+  --sand: #D8C9AB;
+  --sidebar-bg: #0B161E;
+  --sidebar-fg: #F1EFE7;
+  --sidebar-muted: #98AAB6;
+  --sidebar-border: #253D4D;
+  --border: #263E4E;
+  --border-strong: #3B596C;
+  --fg: #F1EFE7;
+  --fg-muted: #A4B4BF;
+  --accent: #C5A462;
+  --accent-fg: #0E1B24;
+  --tactical: #8C9B7A;
+  --tactical-fg: #0E1B24;
+  --success: #64A876;
+  --warning: #E0B25A;
+  --danger: #D96565;
+  --shadow-surface: 0 1px 2px rgba(0, 0, 0, 0.34);
+  --shadow-elevated: 0 8px 22px -6px rgba(0, 0, 0, 0.52), 0 1px 0 rgba(197, 164, 98, 0.1) inset;
+  --shadow-dock: 0 14px 34px -10px rgba(0, 0, 0, 0.65), 0 2px 8px rgba(0, 0, 0, 0.42);
 }
 
 @theme inline {
   --color-background: var(--bg);
   --color-foreground: var(--fg);
+  --font-display: "Saira SemiCondensed", "IBM Plex Sans", sans-serif;
   --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
@@ -64,8 +71,24 @@ body {
   font-family: var(--font-sans);
 }
 
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-display,
 .font-mono {
   font-variant-numeric: tabular-nums;
+}
+
+.pmba-chevron {
+  clip-path: polygon(0% 0%, calc(100% - 10px) 0%, 100% 50%, calc(100% - 10px) 100%, 0% 100%, 10px 50%);
+}
+
+.pmba-chevron-first {
+  clip-path: polygon(0% 0%, calc(100% - 10px) 0%, 100% 50%, calc(100% - 10px) 100%, 0% 100%);
 }
 
 ::selection {

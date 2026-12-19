@@ -622,9 +622,9 @@ export function QuestionRunner({
                         !feedback && isSelected
                           ? 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-fg)]'
                           : isCorrectOpt
-                            ? 'border-[var(--success)] bg-[var(--success)] text-[#faf8f2]'
+                            ? 'border-[var(--success)] bg-[var(--success)] text-[#F1EFE7]'
                             : isWrongSelected
-                              ? 'border-[var(--danger)] bg-[var(--danger)] text-[#faf8f2]'
+                              ? 'border-[var(--danger)] bg-[var(--danger)] text-[#F1EFE7]'
                               : 'border-[var(--border-strong)] text-[var(--fg-muted)]'
                       )}
                     >

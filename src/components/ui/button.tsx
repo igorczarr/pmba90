@@ -17,7 +17,7 @@ const buttonVariants = cva(
         ghost:
           'bg-transparent text-[var(--fg-muted)] hover:text-[var(--fg)] hover:bg-[var(--surface-elevated)]',
         danger:
-          'bg-[var(--danger)] text-[#faf8f2] hover:opacity-90',
+          'bg-[var(--danger)] text-[#F1EFE7] hover:opacity-90',
       },
       size: {
         default: 'h-9 px-4 py-2',

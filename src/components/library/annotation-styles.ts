@@ -15,33 +15,33 @@ export const ANNOTATION_COLORS: Array<{
   label: string;
   swatchClass: string;
 }> = [
-  { id: 'amber', label: 'Ouro', swatchClass: 'bg-[#d4a843]' },
-  { id: 'olive', label: 'Oliva', swatchClass: 'bg-[#6b8053]' },
-  { id: 'crimson', label: 'Carmim', swatchClass: 'bg-[#b33a3c]' },
+  { id: 'amber', label: 'Latão', swatchClass: 'bg-[#A88A52]' },
+  { id: 'olive', label: 'Verde-oliva', swatchClass: 'bg-[#59634D]' },
+  { id: 'crimson', label: 'Carmim', swatchClass: 'bg-[#9E2A2B]' },
 ];
 
 export const HIGHLIGHT_BG_CLASS: Record<AnnotationColor, string> = {
-  amber: 'bg-[#d4a843]/30 dark:bg-[#d4a843]/28 rounded-[2px] px-0.5',
-  olive: 'bg-[#6b8053]/28 dark:bg-[#6b8053]/35 rounded-[2px] px-0.5',
-  crimson: 'bg-[#9e2a2b]/22 dark:bg-[#b33a3c]/32 rounded-[2px] px-0.5',
+  amber: 'bg-[#A88A52]/28 dark:bg-[#C5A462]/28 rounded-[2px] px-0.5',
+  olive: 'bg-[#59634D]/24 dark:bg-[#8C9B7A]/32 rounded-[2px] px-0.5',
+  crimson: 'bg-[#9E2A2B]/20 dark:bg-[#D96565]/30 rounded-[2px] px-0.5',
 };
 
 export const UNDERLINE_CLASS: Record<AnnotationColor, string> = {
-  amber: 'underline decoration-[#9a721e] dark:decoration-[#d4a843] decoration-2 underline-offset-4',
-  olive: 'underline decoration-[#3f4d34] dark:decoration-[#8ca86b] decoration-2 underline-offset-4',
-  crimson: 'underline decoration-[#9e2a2b] dark:decoration-[#d96c6e] decoration-2 underline-offset-4',
+  amber: 'underline decoration-[#A88A52] dark:decoration-[#C5A462] decoration-2 underline-offset-4',
+  olive: 'underline decoration-[#59634D] dark:decoration-[#8C9B7A] decoration-2 underline-offset-4',
+  crimson: 'underline decoration-[#9E2A2B] dark:decoration-[#D96565] decoration-2 underline-offset-4',
 };
 
 export const COMMENT_MARK_CLASS: Record<AnnotationColor, string> = {
-  amber: 'border-b border-dotted border-[#9a721e] dark:border-[#d4a843]',
-  olive: 'border-b border-dotted border-[#3f4d34] dark:border-[#8ca86b]',
-  crimson: 'border-b border-dotted border-[#9e2a2b] dark:border-[#d96c6e]',
+  amber: 'border-b border-dotted border-[#A88A52] dark:border-[#C5A462]',
+  olive: 'border-b border-dotted border-[#59634D] dark:border-[#8C9B7A]',
+  crimson: 'border-b border-dotted border-[#9E2A2B] dark:border-[#D96565]',
 };
 
 export const PIN_LEFT_BORDER_CLASS: Record<AnnotationColor, string> = {
-  amber: 'border-l-2 border-l-[#9a721e] dark:border-l-[#d4a843] pl-2.5',
-  olive: 'border-l-2 border-l-[#3f4d34] dark:border-l-[#8ca86b] pl-2.5',
-  crimson: 'border-l-2 border-l-[#9e2a2b] dark:border-l-[#d96c6e] pl-2.5',
+  amber: 'border-l-2 border-l-[#A88A52] dark:border-l-[#C5A462] pl-2.5',
+  olive: 'border-l-2 border-l-[#59634D] dark:border-l-[#8C9B7A] pl-2.5',
+  crimson: 'border-l-2 border-l-[#9E2A2B] dark:border-l-[#D96565] pl-2.5',
 };
 
 export const COLOR_BADGE_VARIANT: Record<

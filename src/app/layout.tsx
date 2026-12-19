@@ -1,4 +1,9 @@
+import { ptBR } from '@clerk/localizations';
+import { ClerkProvider } from '@clerk/nextjs';
 import type { Metadata } from 'next';
+import '@fontsource/saira-semi-condensed/500.css';
+import '@fontsource/saira-semi-condensed/600.css';
+import '@fontsource/saira-semi-condensed/700.css';
 import '@fontsource/ibm-plex-sans/400.css';
 import '@fontsource/ibm-plex-sans/500.css';
 import '@fontsource/ibm-plex-sans/600.css';
@@ -6,14 +11,17 @@ import '@fontsource/ibm-plex-sans/700.css';
 import '@fontsource/ibm-plex-mono/400.css';
 import '@fontsource/ibm-plex-mono/500.css';
 import '@fontsource/ibm-plex-mono/600.css';
-import { ClerkAppProvider } from '@/components/auth/clerk-app-provider';
 import { ThemeProvider } from '@/components/theme-provider';
+import { CLERK_PROVIDER_APPEARANCE } from '@/lib/clerk-appearance';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'PMBA 90 — Sistema de Treinamento de Alto Desempenho',
+  title: 'PMBA90 — 90 Dias de Preparação para a PMBA',
   description:
     'Plataforma adaptativa para Soldado PMBA com diagnóstico E1–E9, repetição espaçada FSRS por habilidade e métricas sem vaidade.',
+  icons: {
+    icon: '/brand/symbol-90.png',
+  },
 };
 
 export default function RootLayout({
@@ -21,14 +29,26 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const publishableKey = process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY;
+  const app = <ThemeProvider>{children}</ThemeProvider>;
+
   return (
     <html lang="pt-BR" suppressHydrationWarning className="h-full antialiased">
       <body className="min-h-full bg-[var(--bg)] text-[var(--fg)]">
-        <ClerkAppProvider
-          publishableKey={process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY}
-        >
-          <ThemeProvider>{children}</ThemeProvider>
-        </ClerkAppProvider>
+        {publishableKey ? (
+          <ClerkProvider
+            publishableKey={publishableKey}
+            localization={ptBR}
+            signInUrl="/login"
+            signUpUrl="/cadastro"
+            afterSignOutUrl="/login"
+            appearance={CLERK_PROVIDER_APPEARANCE}
+          >
+            {app}
+          </ClerkProvider>
+        ) : (
+          app
+        )}
       </body>
     </html>
   );
