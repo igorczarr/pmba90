@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ArrowRight, Play, Repeat2, RotateCcw } from 'lucide-react';
+import { ArrowRight, CalendarCheck2, Play, Repeat2, RotateCcw } from 'lucide-react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Badge } from '@/components/ui/badge';
@@ -12,9 +12,7 @@ import {
   DailyQuoteBanner,
   StudySuggestionsPanel,
 } from '@/components/behavior/daily-briefing-panel';
-import { DailyStudyStudio } from '@/components/library/daily-study-studio';
 import type { DailyBriefingDTO } from '@/modules/behavior/daily-briefing';
-import type { TodayStudyPlanDTO } from '@/modules/library/library-queries';
 import type { MissionBlockSpec } from '@/db/schema';
 import { cn } from '@/lib/utils';
 
@@ -99,8 +97,7 @@ const WINDOWS = [5, 10, 20, 40] as const;
 export function CommandCenter({
   userName,
   initialData,
-  todayStudyPlan,
-}: CommandCenterProps & { todayStudyPlan?: TodayStudyPlanDTO }) {
+}: CommandCenterProps) {
   const router = useRouter();
   const [data, setData] = useState(initialData);
   const [selectedMinutes, setSelectedMinutes] = useState<number>(
@@ -170,7 +167,13 @@ export function CommandCenter({
             Seu ritmo atual, a próxima missão e onde ganhar mais pontos.
           </p>
         </div>
-        <div className="flex gap-2">
+        <div className="flex flex-wrap gap-2">
+          <Button asChild size="sm">
+            <Link href="/hoje">
+              <CalendarCheck2 className="h-3.5 w-3.5" />
+              Estudo do Dia
+            </Link>
+          </Button>
           <Button asChild variant="secondary" size="sm">
             <Link href="/revisoes">
               <RotateCcw className="h-3.5 w-3.5" />
@@ -187,8 +190,6 @@ export function CommandCenter({
       </header>
 
       <DailyQuoteBanner quote={data.dailyBriefing.quote} />
-
-      {todayStudyPlan && <DailyStudyStudio initialPlan={todayStudyPlan} />}
 
       {/* 4 KPI strip */}
       <section

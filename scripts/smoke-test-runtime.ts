@@ -378,6 +378,9 @@ async function main() {
     }
 
     if (WITH_LIBRARY) {
+      const hojeRes = await req('/hoje');
+      assert(hojeRes.status === 200, `/hoje status=${hojeRes.status}`);
+
       const todayRes = await req('/api/v1/library/today');
       const todayBody = (await todayRes.json()) as {
         primaryUnit?: {

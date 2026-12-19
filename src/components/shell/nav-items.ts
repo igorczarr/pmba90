@@ -2,6 +2,7 @@ import {
   BarChart3,
   BookOpen,
   BookOpenCheck,
+  CalendarCheck2,
   FileSpreadsheet,
   Home,
 } from 'lucide-react';
@@ -9,6 +10,7 @@ import {
 export interface NavItem {
   href: string;
   label: string;
+  ariaLabel?: string;
   icon: typeof Home;
   matches: string[];
 }
@@ -48,6 +50,14 @@ export const NAV_ITEMS: NavItem[] = [
     matches: ['/desempenho', '/missoes', '/configuracoes', '/banco'],
   },
 ];
+
+export const DAILY_STUDY_NAV_ITEM: NavItem = {
+  href: '/hoje',
+  label: 'Hoje',
+  ariaLabel: 'Estudo do Dia',
+  icon: CalendarCheck2,
+  matches: ['/hoje'],
+};
 
 export function isNavItemActive(item: NavItem, pathname: string): boolean {
   if (item.href === '/') {
