@@ -11,6 +11,7 @@ const BASE_URL = (process.env.SMOKE_BASE_URL ?? 'http://127.0.0.1:3000').replace
 );
 const WITH_REPORTS = process.argv.includes('--with-reports');
 const WITH_BEHAVIOR = process.argv.includes('--with-behavior');
+const WITH_LIBRARY = process.argv.includes('--with-library');
 
 class CookieJar {
   private readonly cookies = new Map<string, string>();
@@ -374,6 +375,87 @@ async function main() {
       console.log(
         `[smoke] 9/9 BIPL behavior flow OK (xp=${missHubBody.totalXp}, missions=${missHubBody.missions.length}, readiness=${ccBody.readiness.score})`
       );
+    }
+
+    if (WITH_LIBRARY) {
+      const todayRes = await req('/api/v1/library/today');
+      const todayBody = (await todayRes.json()) as {
+        primaryUnit?: {
+          id: string;
+          slug: string;
+          skillId?: string | null;
+          videos?: Array<{ id: string }>;
+          progress?: { status: string };
+        } | null;
+      };
+      assert(todayRes.status === 200, `library/today status=${todayRes.status}`);
+      assert(
+        Boolean(todayBody.primaryUnit?.id),
+        'primaryUnit ausente em /api/v1/library/today.'
+      );
+      const unitId = todayBody.primaryUnit!.id;
+      const firstVideoId = todayBody.primaryUnit!.videos?.[0]?.id;
+
+      // Video progress MUST NOT award XP or validate unit mastery
+      if (firstVideoId) {
+        const vidRes = await req(`/api/v1/library/videos/${firstVideoId}/progress`, {
+          method: 'POST',
+          body: JSON.stringify({ watchedSecondsDelta: 120, completed: true }),
+        });
+        const vidBody = (await vidRes.json()) as {
+          xpAwarded?: number;
+          unitStatus?: string;
+        };
+        assert(vidRes.status === 200, `video progress status=${vidRes.status}`);
+        assert(vidBody.xpAwarded === 0, `video awarded XP=${vidBody.xpAwarded}`);
+        assert(
+          vidBody.unitStatus !== 'validated',
+          'video watching alone must NEVER validate a unit'
+        );
+      }
+
+      // Save study note and confirm validation threshold works
+      const noteRes = await req(`/api/v1/library/notes/${unitId}`, {
+        method: 'PUT',
+        body: JSON.stringify({
+          title: 'Resumo E2E',
+          summaryMarkdown:
+            'Este é um resumo sintético de validação do fluxo diário com mais de trinta palavras para assegurar que a persistência no banco Neon funcione corretamente sem perder dados nem alterar métricas de domínio sem questões inéditas confiáveis.',
+          activeRecallAnswers: {
+            r1: 'Explicação salva durante o smoke test automatizado.',
+          },
+        }),
+      });
+      const noteBody = (await noteRes.json()) as {
+        noteValid?: boolean;
+        wordCount?: number;
+      };
+      assert(noteRes.status === 200, `note PUT status=${noteRes.status}`);
+      assert(
+        noteBody.noteValid === true && (noteBody.wordCount ?? 0) >= 30,
+        'resumo salvo não atingiu noteValid=true.'
+      );
+
+      // Practice session filtered by skillId
+      if (todayBody.primaryUnit!.skillId) {
+        const skSessRes = await req('/api/v1/practice/sessions', {
+          method: 'POST',
+          body: JSON.stringify({
+            mode: 'practice',
+            filters: {
+              skillId: todayBody.primaryUnit!.skillId,
+              onlyUnseen: true,
+              limit: 5,
+            },
+          }),
+        });
+        assert(
+          skSessRes.status === 201,
+          `skill practice session status=${skSessRes.status}`
+        );
+      }
+
+      console.log('[smoke] 10/10 Library + Adaptive Study flow OK');
     }
 
     console.log('[smoke] SUCESSO TOTAL');

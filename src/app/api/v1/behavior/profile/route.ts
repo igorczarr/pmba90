@@ -4,6 +4,7 @@ import { userStudyProfiles } from '@/db/schema';
 import { apiErrorResponse, requireSession } from '@/lib/auth-guards';
 import { getOrCreateStudyProfile } from '@/modules/behavior/behavior-service';
 import { updateStudyProfileSchema } from '@/modules/behavior/profile-schema';
+import { getTodayStudyPlan } from '@/modules/library/library-queries';
 
 export async function GET() {
   try {
@@ -63,6 +64,12 @@ export async function PUT(req: NextRequest) {
           updatedAt: now,
         },
       });
+
+    try {
+      await getTodayStudyPlan(db, user.id, { forceRecalculate: true });
+    } catch {
+      // Non-blocking: study profile already updated
+    }
 
     return NextResponse.json({
       profile: {

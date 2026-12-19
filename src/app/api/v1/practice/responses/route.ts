@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { and, asc, eq, sql } from 'drizzle-orm';
 import { z } from 'zod';
-import { getTransactionalDb } from '@/db';
+import { getDb, getTransactionalDb } from '@/db';
 import {
   attemptResponses,
   attempts,
@@ -17,6 +17,7 @@ import {
 } from '@/db/schema';
 import { apiErrorResponse, requireSession } from '@/lib/auth-guards';
 import { recordLearningEvent } from '@/modules/behavior/events';
+import { syncUnitValidationForSkill } from '@/modules/library/library-service';
 import { XP_VALUES, awardXpIfNew } from '@/modules/behavior/gamification';
 import { suggestErrorDiagnoses } from '@/modules/learning-engine/error-classifier';
 import { optionLetterSchema } from '@/modules/questions/import-schema';
@@ -439,6 +440,7 @@ export async function POST(req: NextRequest) {
         },
         suggestedDiagnoses: suggestions,
         fsrs: fsrsSummary,
+        primarySkillId: primarySkill?.skillId ?? null,
       };
     });
 
@@ -453,6 +455,14 @@ export async function POST(req: NextRequest) {
         { error: { code: 'CONFLICT', message: payload.message } },
         { status: 409 }
       );
+    }
+
+    if (payload.primarySkillId) {
+      try {
+        await syncUnitValidationForSkill(getDb(), user.id, payload.primarySkillId);
+      } catch {
+        // Non-blocking: response already committed safely
+      }
     }
 
     return NextResponse.json(payload, { status: 201 });

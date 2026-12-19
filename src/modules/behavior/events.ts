@@ -10,7 +10,9 @@ export type LearningEventType =
   | 'exam_submitted'
   | 'mission_completed'
   | 'streak_extended'
-  | 'recommendation_responded';
+  | 'recommendation_responded'
+  | 'study_lesson_read'
+  | 'study_note_saved';
 
 export interface RecordLearningEventInput {
   eventType: LearningEventType;
