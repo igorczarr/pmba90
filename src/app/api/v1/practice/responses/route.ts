@@ -16,6 +16,8 @@ import {
   skills,
 } from '@/db/schema';
 import { apiErrorResponse, requireSession } from '@/lib/auth-guards';
+import { recordLearningEvent } from '@/modules/behavior/events';
+import { XP_VALUES, awardXpIfNew } from '@/modules/behavior/gamification';
 import { suggestErrorDiagnoses } from '@/modules/learning-engine/error-classifier';
 import { optionLetterSchema } from '@/modules/questions/import-schema';
 import {
@@ -362,6 +364,55 @@ export async function POST(req: NextRequest) {
         .from(questionOptions)
         .where(eq(questionOptions.questionVersionId, versionRow.version.id))
         .orderBy(asc(questionOptions.displayOrder));
+
+      // BIPL: registro idempotente de evento + XP antifarming (fora do caminho crítico de erro)
+      await recordLearningEvent(tx, {
+        eventType:
+          attemptRow.mode === 'review' ? 'review_completed' : 'question_graded',
+        userId: user.id,
+        sessionId: attemptRow.id,
+        entity: {
+          questionId: versionRow.question.id,
+          questionVersionId: versionRow.version.id,
+          skillId: primarySkill?.skillId ?? null,
+          subjectId: versionRow.question.subjectId,
+        },
+        result: {
+          correct: grade.isCorrect,
+          confidence: input.confidenceLevel,
+          elapsedSeconds: input.durationSeconds,
+          isFirstSeen,
+          fsrsRating,
+        },
+        context: {
+          activityMode: attemptRow.mode,
+        },
+        idempotencyKey: `resp:${savedResponseId}`,
+        occurredAt: now,
+      });
+
+      const isReliable = input.confidenceLevel >= 2;
+      if (grade.isCorrect && isReliable) {
+        if (attemptRow.mode === 'review') {
+          await awardXpIfNew(tx, {
+            userId: user.id,
+            sourceType: 'review_completed',
+            sourceRefId: savedResponseId,
+            xpAmount: XP_VALUES.review_completed,
+            idempotencyKey: `xp:review:${savedResponseId}`,
+            metadata: { skillCode: primarySkill?.skillCode ?? null },
+          });
+        } else if (isFirstSeen) {
+          await awardXpIfNew(tx, {
+            userId: user.id,
+            sourceType: 'novel_correct_reliable',
+            sourceRefId: versionRow.question.id,
+            xpAmount: XP_VALUES.novel_correct_reliable,
+            idempotencyKey: `xp:novel:${user.id}:${versionRow.question.id}`,
+            metadata: { skillCode: primarySkill?.skillCode ?? null },
+          });
+        }
+      }
 
       return {
         kind: 'pedagogical' as const,

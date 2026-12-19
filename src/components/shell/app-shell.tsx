@@ -10,6 +10,7 @@ import {
   Moon,
   RotateCcw,
   Sun,
+  Target,
 } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import Link from 'next/link';
@@ -27,6 +28,7 @@ interface NavItem {
 
 const NAV_ITEMS: NavItem[] = [
   { href: '/', label: 'Início', icon: Home },
+  { href: '/missoes', label: 'Missões', icon: Target },
   { href: '/resolver', label: 'Resolver', icon: BookOpenCheck },
   { href: '/revisoes', label: 'Revisões', icon: RotateCcw },
   { href: '/simulados', label: 'Simulados', icon: FileSpreadsheet },
@@ -163,7 +165,7 @@ export function AppShell({
 
       {/* Mobile Bottom Nav */}
       <nav
-        className="md:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-6 border-t border-[var(--border-strong)] bg-[var(--surface)]"
+        className="md:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-7 border-t border-[var(--border-strong)] bg-[var(--surface)]"
         aria-label="Navegação móvel"
       >
         {NAV_ITEMS.map((item) => {

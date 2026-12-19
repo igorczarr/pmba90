@@ -10,6 +10,7 @@ const BASE_URL = (process.env.SMOKE_BASE_URL ?? 'http://127.0.0.1:3000').replace
   ''
 );
 const WITH_REPORTS = process.argv.includes('--with-reports');
+const WITH_BEHAVIOR = process.argv.includes('--with-behavior');
 
 class CookieJar {
   private readonly cookies = new Map<string, string>();
@@ -78,7 +79,7 @@ async function main() {
     return res;
   }
 
-  console.log(`[smoke] BASE_URL=${BASE_URL} withReports=${WITH_REPORTS}`);
+  console.log(`[smoke] BASE_URL=${BASE_URL} withReports=${WITH_REPORTS} withBehavior=${WITH_BEHAVIOR}`);
 
   try {
     // 1. Better Auth sign-up
@@ -284,6 +285,95 @@ async function main() {
         `status esperado resolved, recebido ${patchRepBody.status}`
       );
       console.log('[smoke] 8/8 question_reports POST+GET+PATCH OK');
+    }
+
+    // 9. Optional BIPL behavior flow
+    if (WITH_BEHAVIOR) {
+      const profRes = await req('/api/v1/behavior/profile', {
+        method: 'PUT',
+        body: JSON.stringify({
+          profileTier: 'intensivo',
+          dailyMinutesTarget: 60,
+          dailyQuestionsTarget: 30,
+          weeklyDaysTarget: 6,
+          scheduledRestWeekday: 0,
+          implementationIntentions: [
+            {
+              id: 'smoke-int-1',
+              trigger: 'chegar do trabalho',
+              action: 'iniciar missão de 20 min',
+              durationMinutes: 20,
+            },
+          ],
+        }),
+      });
+      assert(profRes.status === 200, `profile PUT status=${profRes.status}`);
+
+      const ccRes = await req('/api/v1/behavior/command-center?minutes=10');
+      const ccBody = (await ccRes.json()) as {
+        recommendation?: { id?: string; blocks?: unknown[]; rationale?: string };
+        readiness?: { score?: number };
+        streak?: { currentStreak?: number };
+        dailyIndicators?: { study?: unknown };
+      };
+      assert(ccRes.status === 200, `command-center status=${ccRes.status}`);
+      assert(
+        typeof ccBody.recommendation?.id === 'string' &&
+          ccBody.recommendation.id.length > 0,
+        'recommendation.id ausente em command-center.'
+      );
+      assert(
+        Array.isArray(ccBody.recommendation.blocks) &&
+          ccBody.recommendation.blocks.length >= 1,
+        'blocks ausentes na recomendação.'
+      );
+      assert(
+        typeof ccBody.readiness?.score === 'number',
+        'readiness.score ausente.'
+      );
+
+      const missSessRes = await req('/api/v1/practice/sessions', {
+        method: 'POST',
+        body: JSON.stringify({
+          mode: 'mission',
+          recommendationId: ccBody.recommendation.id,
+        }),
+      });
+      const missSessBody = (await missSessRes.json()) as {
+        attemptId?: string;
+        items?: Array<{ questionVersionId: string }>;
+        missionContext?: { recommendationId?: string };
+      };
+      assert(
+        missSessRes.status === 201,
+        `mission session status=${missSessRes.status}`
+      );
+      assert(
+        Boolean(missSessBody.attemptId) &&
+          (missSessBody.items?.length ?? 0) >= 1 &&
+          missSessBody.missionContext?.recommendationId ===
+            ccBody.recommendation.id,
+        'sessão mission não retornou items/missionContext esperados.'
+      );
+
+      const missHubRes = await req('/api/v1/behavior/missions');
+      const missHubBody = (await missHubRes.json()) as {
+        totalXp?: number;
+        missions?: unknown[];
+        achievements?: unknown[];
+      };
+      assert(missHubRes.status === 200, `missions hub status=${missHubRes.status}`);
+      assert(
+        typeof missHubBody.totalXp === 'number' &&
+          Array.isArray(missHubBody.missions) &&
+          missHubBody.missions.length >= 1 &&
+          Array.isArray(missHubBody.achievements) &&
+          missHubBody.achievements.length === 10,
+        'dados incompletos em /api/v1/behavior/missions.'
+      );
+      console.log(
+        `[smoke] 9/9 BIPL behavior flow OK (xp=${missHubBody.totalXp}, missions=${missHubBody.missions.length}, readiness=${ccBody.readiness.score})`
+      );
     }
 
     console.log('[smoke] SUCESSO TOTAL');

@@ -1,0 +1,262 @@
+export interface StreakResponseInput {
+  answeredAt: Date;
+  isFirstSeen: boolean;
+  confidenceLevel: number;
+  isCorrect: boolean;
+  attemptMode: 'practice' | 'diagnostic' | 'exam' | 'review';
+}
+
+export interface StreakExamInput {
+  submittedAt: Date;
+}
+
+export type HeatmapDayStatus = 'empty' | 'partial' | 'valid' | 'rest';
+
+export interface HeatmapDay {
+  date: string; // YYYY-MM-DD in America/Bahia
+  count: number;
+  qualifiedCount: number;
+  reliableAccuracy: number | null;
+  status: HeatmapDayStatus;
+}
+
+export interface StreakSummary {
+  currentStreak: number;
+  longestStreak: number;
+  todayValid: boolean;
+  todayQualifiedCount: number;
+  todayTargetForStreak: number;
+  todayIsScheduledRest: boolean;
+  nextMilestone: number | null;
+  achievedMilestones: number[];
+  activeLearningDays30d: number;
+  dailyHeatmap90d: HeatmapDay[];
+}
+
+export const STREAK_MIN_QUALIFIED_PER_DAY = 5;
+export const STREAK_MILESTONES = [3, 7, 14, 30, 60, 100, 180] as const;
+
+const BAHIA_OFFSET_MS = -3 * 60 * 60 * 1000; // UTC-3 (sem horário de verão)
+
+export function toBahiaDateKey(date: Date): string {
+  const shifted = new Date(date.getTime() + BAHIA_OFFSET_MS);
+  const y = shifted.getUTCFullYear();
+  const m = String(shifted.getUTCMonth() + 1).padStart(2, '0');
+  const d = String(shifted.getUTCDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+function addDaysToKey(dateKey: string, deltaDays: number): string {
+  const [y, m, d] = dateKey.split('-').map(Number);
+  const dt = new Date(Date.UTC(y ?? 2026, (m ?? 1) - 1, d ?? 1));
+  dt.setUTCDate(dt.getUTCDate() + deltaDays);
+  const yy = dt.getUTCFullYear();
+  const mm = String(dt.getUTCMonth() + 1).padStart(2, '0');
+  const dd = String(dt.getUTCDate()).padStart(2, '0');
+  return `${yy}-${mm}-${dd}`;
+}
+
+function weekdayFromKey(dateKey: string): number {
+  const [y, m, d] = dateKey.split('-').map(Number);
+  return new Date(Date.UTC(y ?? 2026, (m ?? 1) - 1, d ?? 1)).getUTCDay();
+}
+
+function isoWeekKey(dateKey: string): string {
+  const [y, m, d] = dateKey.split('-').map(Number);
+  const dt = new Date(Date.UTC(y ?? 2026, (m ?? 1) - 1, d ?? 1));
+  const day = dt.getUTCDay() || 7;
+  dt.setUTCDate(dt.getUTCDate() + 4 - day);
+  const yearStart = new Date(Date.UTC(dt.getUTCFullYear(), 0, 1));
+  const weekNo = Math.ceil(((dt.getTime() - yearStart.getTime()) / 86400000 + 1) / 7);
+  return `${dt.getUTCFullYear()}-W${String(weekNo).padStart(2, '0')}`;
+}
+
+interface DayAgg {
+  count: number;
+  qualifiedCount: number;
+  reliableTotal: number;
+  reliableCorrect: number;
+  hasSubmittedExam: boolean;
+}
+
+export function computeStreakAndHeatmap(input: {
+  responses: StreakResponseInput[];
+  submittedExams: StreakExamInput[];
+  scheduledRestWeekday: number | null;
+  now?: Date;
+}): StreakSummary {
+  const now = input.now ?? new Date();
+  const todayKey = toBahiaDateKey(now);
+
+  const byDay = new Map<string, DayAgg>();
+
+  const ensureDay = (key: string): DayAgg => {
+    const existing = byDay.get(key);
+    if (existing) return existing;
+    const created: DayAgg = {
+      count: 0,
+      qualifiedCount: 0,
+      reliableTotal: 0,
+      reliableCorrect: 0,
+      hasSubmittedExam: false,
+    };
+    byDay.set(key, created);
+    return created;
+  };
+
+  for (const r of input.responses) {
+    const key = toBahiaDateKey(r.answeredAt);
+    const agg = ensureDay(key);
+    agg.count += 1;
+
+    const isChute = r.confidenceLevel <= 1;
+    const isQualified =
+      (r.isFirstSeen && !isChute) || r.attemptMode === 'review';
+
+    if (isQualified) {
+      agg.qualifiedCount += 1;
+    }
+
+    if (r.isFirstSeen && !(r.isCorrect && isChute)) {
+      agg.reliableTotal += 1;
+      if (r.isCorrect) agg.reliableCorrect += 1;
+    }
+  }
+
+  for (const ex of input.submittedExams) {
+    const key = toBahiaDateKey(ex.submittedAt);
+    const agg = ensureDay(key);
+    agg.hasSubmittedExam = true;
+  }
+
+  const isDayValid = (agg: DayAgg | undefined): boolean => {
+    if (!agg) return false;
+    return (
+      agg.qualifiedCount >= STREAK_MIN_QUALIFIED_PER_DAY || agg.hasSubmittedExam
+    );
+  };
+
+  const todayAgg = byDay.get(todayKey);
+  const todayValid = isDayValid(todayAgg);
+  const todayQualifiedCount = todayAgg?.qualifiedCount ?? 0;
+  const todayIsScheduledRest =
+    input.scheduledRestWeekday !== null &&
+    weekdayFromKey(todayKey) === input.scheduledRestWeekday;
+
+  // Build 90-day heatmap oldest -> newest
+  const dailyHeatmap90d: HeatmapDay[] = [];
+  for (let offset = -89; offset <= 0; offset += 1) {
+    const dateKey = addDaysToKey(todayKey, offset);
+    const agg = byDay.get(dateKey);
+    const valid = isDayValid(agg);
+    const isRest =
+      !valid &&
+      input.scheduledRestWeekday !== null &&
+      weekdayFromKey(dateKey) === input.scheduledRestWeekday;
+
+    let status: HeatmapDayStatus = 'empty';
+    if (valid) status = 'valid';
+    else if (isRest) status = 'rest';
+    else if ((agg?.count ?? 0) > 0) status = 'partial';
+
+    dailyHeatmap90d.push({
+      date: dateKey,
+      count: agg?.count ?? 0,
+      qualifiedCount: agg?.qualifiedCount ?? 0,
+      reliableAccuracy:
+        agg && agg.reliableTotal > 0
+          ? Number((agg.reliableCorrect / agg.reliableTotal).toFixed(4))
+          : null,
+      status,
+    });
+  }
+
+  // Compute current streak walking backwards from today (or yesterday if today not yet valid)
+  let currentStreak = 0;
+  const restWeeksUsed = new Set<string>();
+  let cursor = todayValid ? todayKey : addDaysToKey(todayKey, -1);
+
+  for (let i = 0; i < 365; i += 1) {
+    const agg = byDay.get(cursor);
+    if (isDayValid(agg)) {
+      currentStreak += 1;
+      cursor = addDaysToKey(cursor, -1);
+      continue;
+    }
+
+    const wk = isoWeekKey(cursor);
+    const canRest =
+      input.scheduledRestWeekday !== null &&
+      weekdayFromKey(cursor) === input.scheduledRestWeekday &&
+      !restWeeksUsed.has(wk);
+
+    if (canRest && currentStreak > 0) {
+      restWeeksUsed.add(wk);
+      cursor = addDaysToKey(cursor, -1);
+      continue;
+    }
+
+    // Also allow today itself being scheduled rest when checking yesterday's streak
+    if (i === 0 && !todayValid && todayIsScheduledRest) {
+      cursor = addDaysToKey(cursor, -1);
+      continue;
+    }
+
+    break;
+  }
+
+  // Compute longest streak over available history + 90d window
+  let allKeys = Array.from(byDay.keys()).sort();
+  let longestStreak = currentStreak;
+  if (allKeys.length > 0) {
+    const earliest = allKeys[0]!;
+    let walk = earliest;
+    let running = 0;
+    const longestRestWeeks = new Set<string>();
+
+    while (walk <= todayKey) {
+      const agg = byDay.get(walk);
+      if (isDayValid(agg)) {
+        running += 1;
+        if (running > longestStreak) longestStreak = running;
+      } else {
+        const wk = isoWeekKey(walk);
+        const canRest =
+          running > 0 &&
+          input.scheduledRestWeekday !== null &&
+          weekdayFromKey(walk) === input.scheduledRestWeekday &&
+          !longestRestWeeks.has(wk);
+        if (canRest) {
+          longestRestWeeks.add(wk);
+        } else {
+          running = 0;
+        }
+      }
+      walk = addDaysToKey(walk, 1);
+    }
+  }
+  allKeys = [];
+
+  const activeLearningDays30d = dailyHeatmap90d
+    .slice(-30)
+    .filter((d) => d.status === 'valid').length;
+
+  const achievedMilestones = STREAK_MILESTONES.filter(
+    (m) => longestStreak >= m
+  );
+  const nextMilestone =
+    STREAK_MILESTONES.find((m) => currentStreak < m) ?? null;
+
+  return {
+    currentStreak,
+    longestStreak,
+    todayValid,
+    todayQualifiedCount,
+    todayTargetForStreak: STREAK_MIN_QUALIFIED_PER_DAY,
+    todayIsScheduledRest,
+    nextMilestone,
+    achievedMilestones: [...achievedMilestones],
+    activeLearningDays30d,
+    dailyHeatmap90d,
+  };
+}

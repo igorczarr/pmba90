@@ -12,15 +12,18 @@ import {
   questionSources,
   questionVersions,
   questions,
+  recommendationLogs,
   skills,
   subjects,
 } from '@/db/schema';
+import type { MissionBlockSpec } from '@/db/schema';
 import { apiErrorResponse, requireSession } from '@/lib/auth-guards';
 import { getTodayReviewQueue } from '@/modules/revision-engine/review-service';
 
 const createSessionSchema = z.object({
-  mode: z.enum(['practice', 'diagnostic', 'exam', 'review']),
+  mode: z.enum(['practice', 'diagnostic', 'exam', 'review', 'mission']),
   examinationId: z.string().uuid().optional(),
+  recommendationId: z.string().uuid().optional(),
   filters: z
     .object({
       subjectId: z.string().uuid().optional(),
@@ -55,11 +58,17 @@ export async function POST(req: NextRequest) {
     }
 
     const db = getDb();
-    const { mode, examinationId, filters } = parsed.data;
+    const { mode, examinationId, recommendationId, filters } = parsed.data;
 
     let selectedVersionIds: string[] = [];
     const fallbackNotices = new Map<string, string>();
     let examDurationMinutes: number | null = null;
+    let missionContext: {
+      recommendationId: string;
+      rationale: string;
+      durationMinutes: number;
+      blocks: MissionBlockSpec[];
+    } | null = null;
 
     if (examinationId) {
       const [examRow] = await db
@@ -82,6 +91,100 @@ export async function POST(req: NextRequest) {
         .where(eq(examinationItems.examinationId, examinationId))
         .orderBy(asc(examinationItems.position));
       selectedVersionIds = items.map((i) => i.questionVersionId);
+    } else if (mode === 'mission' && recommendationId) {
+      const [recRow] = await db
+        .select()
+        .from(recommendationLogs)
+        .where(
+          and(
+            eq(recommendationLogs.id, recommendationId),
+            eq(recommendationLogs.userId, user.id)
+          )
+        )
+        .limit(1);
+
+      if (!recRow) {
+        return NextResponse.json(
+          { error: { code: 'NOT_FOUND', message: 'Missão recomendada não encontrada.' } },
+          { status: 404 }
+        );
+      }
+
+      const seenRows = await db
+        .select({ questionId: attemptResponses.questionId })
+        .from(attemptResponses)
+        .where(eq(attemptResponses.userId, user.id));
+      const seenSet = new Set(seenRows.map((r) => r.questionId));
+      const chosenVersions = new Set<string>();
+
+      for (const block of recRow.blocks) {
+        let skillQIds: string[] | null = null;
+        if (block.skillId) {
+          const mapped = await db
+            .select({ questionId: questionSkillMap.questionId })
+            .from(questionSkillMap)
+            .where(eq(questionSkillMap.skillId, block.skillId));
+          skillQIds = mapped.map((m) => m.questionId);
+        }
+
+        const cands = await db
+          .select({
+            questionId: questions.id,
+            versionId: questionVersions.id,
+          })
+          .from(questions)
+          .innerJoin(
+            questionVersions,
+            and(
+              eq(questionVersions.questionId, questions.id),
+              eq(questionVersions.isCurrent, true)
+            )
+          )
+          .where(
+            and(
+              eq(questions.status, 'published'),
+              block.subjectId ? eq(questions.subjectId, block.subjectId) : undefined,
+              skillQIds && skillQIds.length > 0
+                ? inArray(questions.id, skillQIds)
+                : undefined
+            )
+          )
+          .limit(40);
+
+        const sorted = cands
+          .filter((c) => !chosenVersions.has(c.versionId))
+          .sort((a, b) => (seenSet.has(a.questionId) ? 1 : 0) - (seenSet.has(b.questionId) ? 1 : 0));
+
+        for (const pick of sorted.slice(0, block.questionCount)) {
+          chosenVersions.add(pick.versionId);
+          selectedVersionIds.push(pick.versionId);
+        }
+      }
+
+      // Fallback if mission blocks yielded zero questions
+      if (selectedVersionIds.length === 0) {
+        const fallback = await db
+          .select({ versionId: questionVersions.id })
+          .from(questions)
+          .innerJoin(
+            questionVersions,
+            and(
+              eq(questionVersions.questionId, questions.id),
+              eq(questionVersions.isCurrent, true)
+            )
+          )
+          .where(eq(questions.status, 'published'))
+          .limit(6);
+        selectedVersionIds = fallback.map((f) => f.versionId);
+      }
+
+      examDurationMinutes = recRow.durationMinutes;
+      missionContext = {
+        recommendationId: recRow.id,
+        rationale: recRow.rationale,
+        durationMinutes: recRow.durationMinutes,
+        blocks: recRow.blocks,
+      };
     } else if (mode === 'review') {
       const reviewQueue = await getTodayReviewQueue(db, user.id, {
         limit: filters?.limit ?? 15,
@@ -180,18 +283,30 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    const dbAttemptMode = mode === 'mission' ? 'practice' : mode;
     const [createdAttempt] = await db
       .insert(attempts)
       .values({
         userId: user.id,
         examinationId: examinationId ?? null,
-        mode,
+        mode: dbAttemptMode,
         status: 'in_progress',
       })
       .returning();
 
     if (!createdAttempt) {
       throw new Error('Falha ao criar tentativa de sessão.');
+    }
+
+    if (missionContext) {
+      await db
+        .update(recommendationLogs)
+        .set({
+          outcome: 'accepted',
+          attemptId: createdAttempt.id,
+          respondedAt: new Date(),
+        })
+        .where(eq(recommendationLogs.id, missionContext.recommendationId));
     }
 
     const versionRows = await db
@@ -270,6 +385,7 @@ export async function POST(req: NextRequest) {
         attemptId: createdAttempt.id,
         mode: createdAttempt.mode,
         durationMinutes: examDurationMinutes,
+        missionContext,
         items,
       },
       { status: 201 }

@@ -4,6 +4,8 @@ import { z } from 'zod';
 import { getDb } from '@/db';
 import { attemptResponses, errorDiagnoses } from '@/db/schema';
 import { apiErrorResponse, requireSession } from '@/lib/auth-guards';
+import { recordLearningEvent } from '@/modules/behavior/events';
+import { XP_VALUES, awardXpIfNew } from '@/modules/behavior/gamification';
 
 const patchDiagnosisSchema = z.object({
   diagnoses: z
@@ -80,6 +82,24 @@ export async function PATCH(
           notes: d.notes ?? null,
         }))
       );
+
+      await recordLearningEvent(db, {
+        eventType: 'error_diagnosed',
+        userId: user.id,
+        entity: { responseId },
+        result: {
+          errorCodes: parsed.data.diagnoses.map((d) => d.errorCode),
+        },
+        idempotencyKey: `diag:${responseId}:${parsed.data.diagnoses.map((d) => d.errorCode).sort().join(',')}`,
+      });
+
+      await awardXpIfNew(db, {
+        userId: user.id,
+        sourceType: 'error_diagnosed',
+        sourceRefId: responseId,
+        xpAmount: XP_VALUES.error_diagnosed,
+        idempotencyKey: `xp:diag:${user.id}:${responseId}`,
+      });
     }
 
     return NextResponse.json({

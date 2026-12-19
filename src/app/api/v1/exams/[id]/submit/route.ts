@@ -14,6 +14,8 @@ import {
   subjects,
 } from '@/db/schema';
 import { apiErrorResponse, requireSession } from '@/lib/auth-guards';
+import { recordLearningEvent } from '@/modules/behavior/events';
+import { XP_VALUES, awardXpIfNew } from '@/modules/behavior/gamification';
 import { scoreExamination } from '@/modules/scoring/scoring-engine';
 
 const submitExamSchema = z.object({
@@ -175,6 +177,29 @@ export async function POST(
         resultSnapshot: snapshot,
       })
       .where(eq(attempts.id, attemptRow.id));
+
+    await recordLearningEvent(db, {
+      eventType: 'exam_submitted',
+      userId: user.id,
+      sessionId: attemptRow.id,
+      entity: { examinationId: attemptRow.examinationId },
+      result: {
+        simulatedScore: snapshot.simulatedScore,
+        maxPossibleScore: snapshot.maxPossibleScore,
+        unseenReliableCorrect: snapshot.unseenReliableCorrect,
+        unseenReliableTotal: snapshot.unseenReliableTotal,
+      },
+      idempotencyKey: `exam:${attemptRow.id}`,
+      occurredAt: now,
+    });
+
+    await awardXpIfNew(db, {
+      userId: user.id,
+      sourceType: 'exam_completed',
+      sourceRefId: attemptRow.id,
+      xpAmount: XP_VALUES.exam_completed,
+      idempotencyKey: `xp:exam:${attemptRow.id}`,
+    });
 
     return NextResponse.json({
       attemptId: attemptRow.id,

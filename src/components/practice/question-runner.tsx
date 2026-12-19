@@ -108,17 +108,23 @@ export function QuestionRunner({
   initialMode = 'practice',
   autoStart = false,
   initialSubjectId = '',
+  recommendationId,
 }: {
   subjects: SubjectFilterOption[];
-  initialMode?: 'practice' | 'review';
+  initialMode?: 'practice' | 'review' | 'mission';
   autoStart?: boolean;
   initialSubjectId?: string;
+  recommendationId?: string;
 }) {
   const [subjectId, setSubjectId] = useState(initialSubjectId);
   const [onlyUnseen, setOnlyUnseen] = useState(true);
   const [originType, setOriginType] = useState('');
   const [bankMode, setBankMode] = useState<'commented_daily' | 'official_only' | 'all'>('commented_daily');
   const [limit, setLimit] = useState(10);
+  const [missionBanner, setMissionBanner] = useState<{
+    rationale: string;
+    durationMinutes: number;
+  } | null>(null);
 
   const [attemptId, setAttemptId] = useState<string | null>(null);
   const [items, setItems] = useState<SessionQuestionItem[]>([]);
@@ -140,7 +146,7 @@ export function QuestionRunner({
   const currentItem = items[currentIdx];
 
   const startSession = useCallback(
-    async (modeOverride?: 'practice' | 'review') => {
+    async (modeOverride?: 'practice' | 'review' | 'mission') => {
       setLoading(true);
       setSessionError(null);
       setFeedback(null);
@@ -150,19 +156,24 @@ export function QuestionRunner({
       setSessionStats({ answered: 0, correct: 0 });
 
       try {
+        const effMode = modeOverride ?? initialMode;
+        const bodyPayload =
+          effMode === 'mission' && recommendationId
+            ? { mode: 'mission', recommendationId }
+            : {
+                mode: effMode === 'mission' ? 'practice' : effMode,
+                filters: {
+                  subjectId: subjectId || undefined,
+                  onlyUnseen,
+                  originType: originType || undefined,
+                  bankMode,
+                  limit,
+                },
+              };
         const res = await fetch('/api/v1/practice/sessions', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            mode: modeOverride ?? initialMode,
-            filters: {
-              subjectId: subjectId || undefined,
-              onlyUnseen,
-              originType: originType || undefined,
-              bankMode,
-              limit,
-            },
-          }),
+          body: JSON.stringify(bodyPayload),
         });
 
         const data = await res.json();
@@ -176,30 +187,35 @@ export function QuestionRunner({
         setAttemptId(data.attemptId);
         setItems(data.items);
         setCurrentIdx(0);
+        setMissionBanner(data.missionContext ?? null);
       } catch {
         setSessionError('Erro de rede ao carregar sessão.');
       } finally {
         setLoading(false);
       }
     },
-    [bankMode, initialMode, limit, onlyUnseen, originType, subjectId]
+    [bankMode, initialMode, limit, onlyUnseen, originType, recommendationId, subjectId]
   );
 
   useEffect(() => {
     if (!autoStart) return;
     let cancelled = false;
     async function initAutoSession() {
+      const payload =
+        initialMode === 'mission' && recommendationId
+          ? { mode: 'mission', recommendationId }
+          : {
+              mode: initialMode === 'mission' ? 'practice' : initialMode,
+              filters: {
+                subjectId: initialSubjectId || undefined,
+                onlyUnseen: true,
+                limit: 10,
+              },
+            };
       const res = await fetch('/api/v1/practice/sessions', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          mode: initialMode,
-          filters: {
-            subjectId: initialSubjectId || undefined,
-            onlyUnseen: true,
-            limit: 10,
-          },
-        }),
+        body: JSON.stringify(payload),
       });
       const data = await res.json();
       if (cancelled) return;
@@ -212,12 +228,13 @@ export function QuestionRunner({
       setAttemptId(data.attemptId);
       setItems(data.items);
       setCurrentIdx(0);
+      setMissionBanner(data.missionContext ?? null);
     }
     void initAutoSession();
     return () => {
       cancelled = true;
     };
-  }, [autoStart, initialMode, initialSubjectId]);
+  }, [autoStart, initialMode, initialSubjectId, recommendationId]);
 
   // Timer per question
   useEffect(() => {
@@ -359,7 +376,9 @@ export function QuestionRunner({
             <h1 className="text-xl font-semibold tracking-tight">
               {initialMode === 'review'
                 ? 'Sessão de Revisão Inteligente'
-                : 'Resolução Pedagógica'}
+                : initialMode === 'mission'
+                  ? 'Execução de Missão Recomendada'
+                  : 'Resolução Pedagógica'}
             </h1>
             <p className="text-xs text-[var(--fg-muted)]">
               Atalhos: A–E alternativa · 1–4 confiança · Enter confirma/avança
@@ -454,6 +473,15 @@ export function QuestionRunner({
           </Button>
         </div>
       </header>
+
+      {missionBanner && (
+        <div className="border-l-2 border-[var(--accent)] bg-[var(--surface)] px-4 py-2.5 text-xs text-[var(--fg)]">
+          <span className="font-mono font-semibold text-[var(--accent)] mr-2">
+            Missão {missionBanner.durationMinutes} min
+          </span>
+          <span className="text-[var(--fg-muted)]">{missionBanner.rationale}</span>
+        </div>
+      )}
 
       {sessionError && (
         <div className="border-l-2 border-[var(--warning)] bg-[var(--warning)]/10 px-4 py-3 text-sm text-[var(--warning)]">

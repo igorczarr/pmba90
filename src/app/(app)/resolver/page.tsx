@@ -8,7 +8,12 @@ export const dynamic = 'force-dynamic';
 export default async function ResolverPage({
   searchParams,
 }: {
-  searchParams: Promise<{ mode?: string; subjectId?: string; autostart?: string }>;
+  searchParams: Promise<{
+    mode?: string;
+    subjectId?: string;
+    autostart?: string;
+    recommendationId?: string;
+  }>;
 }) {
   const params = await searchParams;
   const db = getDb();
@@ -31,6 +36,12 @@ export default async function ResolverPage({
     .groupBy(questions.subjectId);
 
   const countMap = new Map(counts.map((c) => [c.subjectId, c.count]));
+  const initialMode =
+    params.mode === 'review'
+      ? 'review'
+      : params.mode === 'mission'
+        ? 'mission'
+        : 'practice';
 
   return (
     <QuestionRunner
@@ -39,9 +50,10 @@ export default async function ResolverPage({
         name: s.name,
         publishedQuestionsCount: countMap.get(s.id) ?? 0,
       }))}
-      initialMode={params.mode === 'review' ? 'review' : 'practice'}
-      autoStart={params.autostart === '1'}
+      initialMode={initialMode}
+      autoStart={params.autostart === '1' || initialMode === 'mission'}
       initialSubjectId={params.subjectId ?? ''}
+      recommendationId={params.recommendationId}
     />
   );
 }
