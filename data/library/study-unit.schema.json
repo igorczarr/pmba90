@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pmba90.local/schemas/study-unit.schema.json",
+  "title": "PMBA 90 Study Unit",
+  "description": "Schema estruturado compatível com o Prompt Mestre §8 e a tabela study_units no PostgreSQL.",
+  "type": "object",
+  "required": [
+    "code",
+    "slug",
+    "subjectSlug",
+    "title",
+    "contentArea",
+    "subcontent",
+    "curriculumScope",
+    "priority",
+    "sourceRefs",
+    "lessonMarkdown",
+    "concepts",
+    "rulesAndExceptions",
+    "examples",
+    "commonTraps",
+    "summarySchema",
+    "activeRecallPrompts",
+    "progressiveExercises",
+    "masteryCriteria",
+    "licenseNote"
+  ],
+  "properties": {
+    "code": { "type": "string", "pattern": "^UNIT-[A-Z0-9-]+$" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "subjectSlug": { "type": "string", "minLength": 2 },
+    "skillCode": { "type": ["string", "null"] },
+    "title": { "type": "string", "minLength": 5, "maxLength": 200 },
+    "contentArea": { "type": "string", "minLength": 2 },
+    "subcontent": { "type": "string", "minLength": 2 },
+    "curriculumScope": {
+      "type": "string",
+      "enum": [
+        "especifico_pmba",
+        "nucleo_comum_regional",
+        "complementar",
+        "atualidades",
+        "repertorio_redacao",
+        "formacao_profissional"
+      ]
+    },
+    "priority": { "type": "string", "enum": ["high", "medium", "low"] },
+    "estimatedMinutes": { "type": "integer", "minimum": 10, "maximum": 180 },
+    "prerequisites": { "type": "array", "items": { "type": "string" } },
+    "sourceRefs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["sourceSlug", "title"],
+        "properties": {
+          "sourceSlug": { "type": "string" },
+          "title": { "type": "string" },
+          "chapter": { "type": "string" },
+          "pages": { "type": "string" },
+          "url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "lessonMarkdown": { "type": "string", "minLength": 600 },
+    "concepts": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["term", "definition"],
+        "properties": {
+          "term": { "type": "string" },
+          "definition": { "type": "string" }
+        }
+      }
+    },
+    "rulesAndExceptions": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["rule"],
+        "properties": {
+          "rule": { "type": "string" },
+          "exception": { "type": "string" },
+          "legalRef": { "type": "string" }
+        }
+      }
+    },
+    "examples": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["title", "scenario", "analysis"],
+        "properties": {
+          "title": { "type": "string" },
+          "scenario": { "type": "string" },
+          "analysis": { "type": "string" }
+        }
+      }
+    },
+    "commonTraps": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["trap", "howToAvoid"],
+        "properties": {
+          "trap": { "type": "string" },
+          "howToAvoid": { "type": "string" }
+        }
+      }
+    },
+    "summarySchema": { "type": "string", "minLength": 40 },
+    "activeRecallPrompts": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["id", "question", "expectedKeyPoints"],
+        "properties": {
+          "id": { "type": "string" },
+          "question": { "type": "string" },
+          "expectedKeyPoints": { "type": "string" }
+        }
+      }
+    },
+    "progressiveExercises": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["level", "prompt", "expectedAnswer"],
+        "properties": {
+          "level": { "type": "string", "enum": ["basico", "intermediario", "prova"] },
+          "prompt": { "type": "string" },
+          "expectedAnswer": { "type": "string" },
+          "boardStyle": { "type": "string" }
+        }
+      }
+    },
+    "masteryCriteria": {
+      "type": "object",
+      "required": ["minUnseenQuestions", "minReliableAccuracy", "requiresNote", "targetDescription"],
+      "properties": {
+        "minUnseenQuestions": { "type": "integer", "minimum": 3, "maximum": 40 },
+        "minReliableAccuracy": { "type": "number", "minimum": 0.5, "maximum": 1 },
+        "requiresNote": { "type": "boolean" },
+        "targetDescription": { "type": "string" }
+      }
+    },
+    "examDivergences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["exam", "difference", "prevalentRule"],
+        "properties": {
+          "exam": { "type": "string" },
+          "difference": { "type": "string" },
+          "prevalentRule": { "type": "string" }
+        }
+      }
+    },
+    "licenseNote": { "type": "string", "minLength": 5 },
+    "batchTag": { "type": "string" },
+    "status": { "type": "string", "enum": ["draft", "published"] },
+    "displayOrder": { "type": "integer", "minimum": 0 }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "referenceDate": "2026-12-19",
+  "note": "Matriz curricular comparativa regional. Conteúdos exclusivos de AL, SE ou PE nunca são misturados à trilha obrigatória da PMBA.",
+  "exams": [
+    {
+      "slug": "pmba-2022-fcc",
+      "agency": "PMBA (Bahia)",
+      "edital": "SAEB/05/2022",
+      "board": "FCC",
+      "role": "Soldado PMBA",
+      "status": "Histórico de referência principal",
+      "sourceSlug": "edital-pmba-2022-saeb-05-pdf"
+    },
+    {
+      "slug": "pmal-2026-cebraspe",
+      "agency": "PMAL (Alagoas)",
+      "edital": "01/2026 (consolidado até ret. 18)",
+      "board": "Cebraspe",
+      "role": "Soldado do Quadro de Praças",
+      "status": "Comparativo regional",
+      "sourceSlug": "edital-pmal-2026-cebraspe-consolidado"
+    },
+    {
+      "slug": "pmse-2024-selecon",
+      "agency": "PMSE (Sergipe)",
+      "edital": "03/2024 (ret. 1 a 7)",
+      "board": "SELECON",
+      "role": "Soldado PM 3ª Classe Combatente",
+      "status": "Comparativo regional + prova catalogada em /storage/library/",
+      "sourceSlug": "edital-pmse-2024-consolidado-pdf"
+    },
+    {
+      "slug": "pmpe-2026-aocp",
+      "agency": "PMPE (Pernambuco)",
+      "edital": "001/2026",
+      "board": "Instituto AOCP",
+      "role": "Soldado PMPE",
+      "status": "Comparativo regional",
+      "sourceSlug": "edital-pmpe-2026-aocp-pdf"
+    }
+  ],
+  "matrix": [
+    {
+      "discipline": "Língua Portuguesa",
+      "scope": "nucleo_comum_regional",
+      "pmba": "Obrigatória (Conhecimentos Gerais)",
+      "pmal": "Obrigatória (núcleo base)",
+      "pmse": "Obrigatória (núcleo base)",
+      "pmpe": "Obrigatória (núcleo base)",
+      "guidance": "Estudo unificado pela matriz FCC/PMBA, usando questões das demais bancas apenas para treino complementar de leitura e gramática."
+    },
+    {
+      "discipline": "Matemática / Raciocínio Lógico",
+      "scope": "nucleo_comum_regional",
+      "pmba": "Obrigatória (Matemática)",
+      "pmal": "Obrigatória (RLM/Matemática)",
+      "pmse": "Obrigatória (Matemática/RLM)",
+      "pmpe": "Obrigatória (RLM)",
+      "guidance": "Priorizar porcentagem, razão, proporção, regra de três, equações e probabilidade; lógica proposicional entra como reforço regional."
+    },
+    {
+      "discipline": "História e Geografia da Bahia",
+      "scope": "especifico_pmba",
+      "pmba": "Obrigatória (Bahia + Brasil)",
+      "pmal": "Substituída por História/Geografia de AL",
+      "pmse": "Substituída por História/Geografia de SE",
+      "pmpe": "Substituída por História de PE",
+      "guidance": "NUNCA misturar fatos regionais de AL/SE/PE na trilha PMBA. Manter foco estrito em Brasil + Bahia (2 de Julho, Malês, Sabinada, Canudos, 27 Territórios de Identidade)."
+    },
+    {
+      "discipline": "Informática",
+      "scope": "nucleo_comum_regional",
+      "pmba": "Obrigatória",
+      "pmal": "Obrigatória",
+      "pmse": "Obrigatória",
+      "pmpe": "Obrigatória",
+      "guidance": "Foco comum em sistemas operacionais, planilhas, editores, redes e segurança da informação (CERT.br)."
+    },
+    {
+      "discipline": "Direito Constitucional e Art. 144 CF/88",
+      "scope": "nucleo_comum_regional",
+      "pmba": "Obrigatória + Constituição Estadual da Bahia",
+      "pmal": "Obrigatória (CF/88)",
+      "pmse": "Obrigatória (CF/88)",
+      "pmpe": "Obrigatória (CF/88)",
+      "guidance": "CF/88 (arts. 1º–17, 37 e 144) é comum; Constituição da Bahia (EC 37/2026) é exclusiva da trilha PMBA."
+    },
+    {
+      "discipline": "Direito Administrativo e Estatuto PMBA",
+      "scope": "especifico_pmba",
+      "pmba": "Obrigatória (Adm + Lei 7.990/2001 + Lei 13.201/2014)",
+      "pmal": "Adm + Legislação PMAL",
+      "pmse": "Adm + Legislação PMSE",
+      "pmpe": "Adm + Legislação PMPE",
+      "guidance": "Teoria geral de princípios, poderes e atos é comum; estatutos estaduais de AL/SE/PE ficam fora da trilha PMBA."
+    },
+    {
+      "discipline": "Direitos Humanos",
+      "scope": "nucleo_comum_regional",
+      "pmba": "Obrigatória",
+      "pmal": "Obrigatória",
+      "pmse": "Obrigatória",
+      "pmpe": "Obrigatória",
+      "guidance": "Núcleo forte: teoria geral, DUDH (1948), Pacto de San José (Dec. 678/1992), hierarquia de tratados e uso diferenciado da força."
+    },
+    {
+      "discipline": "Direito Penal e Processo Penal",
+      "scope": "nucleo_comum_regional",
+      "pmba": "Obrigatória (Penal; CPP em foco complementar)",
+      "pmal": "Obrigatória (Penal e Processo Penal)",
+      "pmse": "Obrigatória (Penal e Processo Penal)",
+      "pmpe": "Obrigatória (conforme edital)",
+      "guidance": "Teoria do crime, excludentes e crimes contra a Administração Pública formam a base prioritária PMBA."
+    },
+    {
+      "discipline": "Igualdade Racial e de Gênero",
+      "scope": "especifico_pmba",
+      "pmba": "Obrigatória (disciplina própria)",
+      "pmal": "Integrada à legislação especial/DH",
+      "pmse": "Integrada à legislação especial/DH",
+      "pmpe": "Integrada à legislação especial/DH",
+      "guidance": "Diferencial histórico da PMBA: estudar com peso máximo Lei 7.716/1989, Lei 12.288/2010 e Lei 11.340/2006."
+    },
+    {
+      "discipline": "Direito Penal Militar (CPM)",
+      "scope": "especifico_pmba",
+      "pmba": "Obrigatória (disciplina própria)",
+      "pmal": "Cobrança conforme edital",
+      "pmse": "Cobrança conforme edital",
+      "pmpe": "Cobrança conforme edital",
+      "guidance": "Foco rigoroso no art. 9º do CPM (alterado pela Lei 13.491/2017), deserção, insubordinação, motim e revolta."
+    },
+    {
+      "discipline": "Redação Dissertativo-Argumentativa",
+      "scope": "nucleo_comum_regional",
+      "pmba": "Obrigatória (eliminatória/classificatória)",
+      "pmal": "Verificar etapa discursiva do edital",
+      "pmse": "Verificar etapa discursiva do edital",
+      "pmpe": "Obrigatória (conforme edital)",
+      "guidance": "Treinar tese, argumentação fundamentada, coesão e repertório verificável (clássicos em domínio público + dados oficiais)."
+    }
+  ]
+}

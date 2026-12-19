@@ -1,0 +1,780 @@
+[
+  {
+    "code": "UNIT-PORT-01",
+    "slug": "portugues-compreensao-interpretacao-coesao",
+    "subjectSlug": "lingua-portuguesa",
+    "skillCode": "PORT-INT-01",
+    "title": "Compreensão, Interpretação, Inferência e Coesão Textual",
+    "contentArea": "Compreensão e Interpretação de Textos",
+    "subcontent": "Leitura literal, inferência, tipologia textual e conectivos",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Leitura atenta de parágrafos e pontuação básica"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Gerais — Língua Portuguesa"
+      },
+      {
+        "sourceSlug": "educapes-lingua-portuguesa-717809",
+        "title": "Língua Portuguesa — eduCAPES",
+        "chapter": "Leitura, coesão e gêneros textuais"
+      },
+      {
+        "sourceSlug": "manual-redacao-presidencia-republica",
+        "title": "Manual de Redação da Presidência da República (3ª ed.)",
+        "chapter": "Clareza, precisão e coesão textual",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2019/11/manual-de-redacao-da-presidencia-da-republica-e-atualizado"
+      }
+    ],
+    "lessonMarkdown": "## 1. Por que esta unidade decide a prova de Português\n\nNa prova de Soldado PMBA (banca FCC), Língua Portuguesa concentra o maior peso individual dos Conhecimentos Gerais. Quase metade das questões depende diretamente da capacidade de distinguir o que está **literalmente escrito** no texto daquilo que é **dedução legítima** ou **extrapolação indevida**.\n\n## 2. Compreensão × Interpretação\n\n**Compreensão** refere-se ao plano explícito: informações, dados, relações de causa/consequência e argumentos que o autor efetivamente declarou. Os comandos costumam usar expressões como *'segundo o texto'*, *'o autor afirma'*, *'de acordo com o 2º parágrafo'*.\n\n**Interpretação** exige ir além da superfície sem violar o texto: captar a tese implícita, pressupostos, ironias e conclusões logicamente autorizadas. Os comandos usam *'infere-se'*, *'depreende-se'*, *'conclui-se'*, *'pode-se afirmar que'*.\n\nRegra de ouro: **toda inferência válida tem âncora textual**. Se a alternativa introduzir uma opinião externa plausível no mundo real, mas ausente dos indícios do texto, trata-se de extrapolação — erro clássico em prova.\n\n## 3. Coesão Referencial e Sequencial\n\nA **coesão referencial** amarra o texto por meio de retomadas (anáfora — retoma o que já foi dito) e antecipações (catáfora — anuncia o que virá). Pronomes demonstrativos (*este/esse/aquele*), pronomes relativos (*o qual, cujo, onde*) e advérbios pronominais exigem mapeamento exato do referente.\n\nA **coesão sequencial** estabelece o vínculo lógico entre orações e parágrafos via conectivos:\n- **Oposição / Concessão:** *mas, porém, contudo, entretanto, todavia* (coordenativas adversativas — preservam o peso da segunda ideia) × *embora, ainda que, conquanto, apesar de* (subordinativas concessivas — exigem atenção ao modo subjuntivo).\n- **Causa × Consequência:** *porque, já que, visto que, uma vez que* (causa) × *portanto, logo, de modo que, assim, por conseguinte* (consequência/conclusão).\n- **Finalidade × Condição:** *para que, a fim de que* × *se, caso, desde que, contanto que*.\n\n## 4. Tipologia × Gênero Textual\n\n**Tipos textuais** são limitados e definem a estrutura predominante: narrativo, descritivo, dissertativo (expositivo ou argumentativo) e injuntivo/instrucional. **Gêneros textuais** são concretizações sociais históricas (crônica, editorial, notícia, edital, ofício, charge).\n\nUm texto pode misturar tipos: uma crônica (gênero) costuma ser predominantemente narrativa, mas pode conter passagens descritivas e reflexões argumentativas. Na prova, identifique sempre o **propósito comunicativo dominante**.\n\n## 5. Método prático de leitura para a prova FCC\n\n1. Leia primeiro o enunciado (sem as alternativas) para saber se a banca pede compreensão, inferência, referente pronominal ou sentido de conectivo.\n2. Retorne ao parágrafo indicado e sublinhe verbos de opinião, adjetivos avaliativos e conectivos adversativos/concessivos (*mas*, *embora*).\n3. Elimine alternativas por quatro critérios: **contradição**, **extrapolação**, **redução** (generaliza parte como todo) e **inversão de causa/efeito**.",
+    "concepts": [
+      {
+        "term": "Compreensão literal",
+        "definition": "Decodificação das informações explicitamente registradas no texto, ancorada em frases ou dados literais."
+      },
+      {
+        "term": "Inferência (pressuposto × subentendido)",
+        "definition": "Dedução logicamente sustentada por pistas do texto; pressupostos decorrem de marcas linguísticas (ex.: 'voltou a estudar'), enquanto subentendidos dependem do contexto pragmático."
+      },
+      {
+        "term": "Coesão referencial (anáfora e catáfora)",
+        "definition": "Mecanismo de retomada ou antecipação de termos já mencionados ou que serão apresentados no texto por meio de pronomes, elipses e sinônimos."
+      },
+      {
+        "term": "Conectivo concessivo",
+        "definition": "Expressão que introduz uma ressalva ou obstáculo incapaz de impedir o fato principal (ex.: 'embora', 'conquanto', 'apesar de')."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "A troca entre conectivos só preserva o sentido quando ambos pertencem ao mesmo campo semântico e ajustam-se ao modo verbal.",
+        "exception": "Trocar 'mas' (adversativa + indicativo) por 'embora' (concessiva + subjuntivo) exige reescrita sintática do verbo e pode alterar o foco argumentativo."
+      },
+      {
+        "rule": "O pronome relativo 'onde' retoma exclusivamente lugar físico ou espaço concreto.",
+        "exception": "Para ideias abstratas, situações ou momentos, a norma culta exige 'em que' ou 'no qual'."
+      },
+      {
+        "rule": "Na FCC, palavras absolutas nas alternativas ('sempre', 'exclusivamente', 'nunca', 'apenas') exigem conferência literal.",
+        "exception": "Só estão corretas quando o próprio autor restringiu explicitamente a afirmação."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Diferenciando extrapolação de inferência válida",
+        "scenario": "Texto: 'Embora o efetivo tenha crescido na última década, o aumento não acompanhou a expansão demográfica das regiões metropolitanas.'",
+        "analysis": "Inferência válida: em termos proporcionais à população, a ampliação do efetivo ficou aquém da demanda. Extrapolação inválida: 'o governo ignorou a segurança pública' (juízo de valor ausente no período)."
+      },
+      {
+        "title": "Valor de conectivo e inversão lógica",
+        "scenario": "Frase original: 'A medida foi adiada, visto que faltavam recursos técnicos.'",
+        "analysis": "O conectivo 'visto que' introduz CAUSA. Reescrita correta: 'Faltavam recursos técnicos, portanto a medida foi adiada.' Inverter para 'A medida foi adiada, portanto faltavam recursos' inverte causa e efeito."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Alternativa 'bonita' ou verdadeira na realidade, porém sem apoio no texto.",
+        "howToAvoid": "Pergunte sempre: qual trecho exato do texto autoriza essa frase? Se não puder apontar a linha, descarte."
+      },
+      {
+        "trap": "Trocar o sentido de 'a fim de' (finalidade) por 'já que' (causa) ou confundir 'este' e 'aquele' em retomadas.",
+        "howToAvoid": "Memorize: 'este' retoma o termo mais próximo; 'aquele', o mais distante. Teste a substituição pelo referente dentro da frase."
+      }
+    ],
+    "summarySchema": "COMANDO → (Literal: 'no texto' | Inferência: 'depreende-se') → MARCAS (conectivos + verbos modais) → TESTE DE ELIMINAÇÃO: [1] Contradição [2] Extrapolação [3] Redução [4] Inversão causa/efeito.",
+    "activeRecallPrompts": [
+      {
+        "id": "port-ar-1",
+        "question": "Explique com suas palavras a diferença entre compreensão literal, inferência válida e extrapolação.",
+        "expectedKeyPoints": "Compreensão = explícito; inferência = implícito sustentado por pistas linguísticas; extrapolação = ideia externa sem âncora textual."
+      },
+      {
+        "id": "port-ar-2",
+        "question": "Qual a diferença sintática e semântica entre 'mas' e 'embora' na reescrita de períodos?",
+        "expectedKeyPoints": "'Mas' é coordenativa adversativa (indicativo, enfatiza a 2ª oração); 'embora' é subordinativa concessiva (subjuntivo, ressalva que não impede a principal)."
+      },
+      {
+        "id": "port-ar-3",
+        "question": "Em que situação o uso do pronome relativo 'onde' é inadequado segundo a norma padrão?",
+        "expectedKeyPoints": "Quando não retoma lugar físico; deve ser substituído por 'em que' ou 'no qual'."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Em 'O candidato já não comete mais erros de crase', qual informação está pressuposta?",
+        "expectedAnswer": "Pressupõe-se que, anteriormente, o candidato cometia erros de crase (marca linguística: 'já não ... mais')."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Reescreva 'Conquanto tivesse pouco tempo, revisou todo o texto' usando conectivo adversativo sem alterar o sentido.",
+        "expectedAnswer": "'Tinha pouco tempo, mas (porém/contudo) revisou todo o texto.' — ajustando o verbo do subjuntivo para o indicativo.",
+        "boardStyle": "FCC"
+      },
+      {
+        "level": "prova",
+        "prompt": "Em um texto argumentativo que cita 'a medida visa conter a evasão, e não apenas punir infratores', que erro comete a alternativa que afirma 'o autor propõe abolir toda punição'?",
+        "expectedAnswer": "Erro de contradição/distorção: o vocábulo 'apenas' indica soma de ações (conter + punir), nunca exclusão da punição.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo próprio e acertar ao menos 75% em 5+ questões inéditas de compreensão/interpretação sem chute."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC)",
+        "difference": "Textos mais longos, forte cobrança de equivalência semântica na reescrita e valor de conectivos.",
+        "prevalentRule": "Seguir o padrão interpretativo e de reescrita da FCC."
+      },
+      {
+        "exam": "PMAL (Cebraspe)",
+        "difference": "Itens Certo/Errado focados em paráfrase literal e substituição pontual de termos.",
+        "prevalentRule": "Usar apenas para treino complementar de leitura de precisão."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 elaborada a partir do edital público e diretrizes abertas (eduCAPES / Manual de Redação da Presidência).",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 1
+  },
+  {
+    "code": "UNIT-MAT-01",
+    "slug": "matematica-razao-proporcao-regra-de-tres-porcentagem",
+    "subjectSlug": "matematica",
+    "skillCode": "MAT-PROP-01",
+    "title": "Razão, Proporção, Regra de Três e Porcentagem Aplicada",
+    "contentArea": "Aritmética, Razão, Proporção e Porcentagem",
+    "subcontent": "Grandezas direta e inversamente proporcionais e regra de três composta",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 40,
+    "prerequisites": ["Operações com frações, decimais e equação de 1º grau"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "educapes-matematica-basica-ufersa",
+        "title": "Matemática Básica — UFERSA (eduCAPES)",
+        "chapter": "Razão, proporção e porcentagem"
+      },
+      {
+        "sourceSlug": "obmep-apostilas-indice",
+        "title": "Apostilas OBMEP / IMPA",
+        "chapter": "Aritmética e proporcionalidade"
+      }
+    ],
+    "lessonMarkdown": "## 1. Razão e Proporção na base de tudo\n\n**Razão** é o quociente entre duas grandezas na ordem em que o enunciado pede: $a / b$ (com $b \\neq 0$). Se a razão entre policiais e viaturas é 3 para 1, significa que para cada 3 policiais há 1 viatura — ou seja, escrevemos com uma constante de proporcionalidade $k$: $P = 3k$ e $V = 1k$.\n\nUsar a constante $k$ resolve quase todos os problemas de **divisão diretamente proporcional** sem precisar decorar fórmulas soltas.\n\n**Proporção** é a igualdade entre duas razões ($a/b = c/d$), valendo a propriedade fundamental: o produto dos meios é igual ao produto dos extremos ($a \\cdot d = b \\cdot c$).\n\n## 2. Grandezas Diretas × Inversas\n\nAntes de multiplicar cruzado, faça **sempre** o teste qualitativo:\n- **Diretamente proporcionais (DP):** aumentando uma grandeza, a outra aumenta na mesma razão (ex.: mais dias trabalhados → mais patrulhamentos realizados, mantendo o mesmo efetivo).\n- **Inversamente proporcionais (IP):** aumentando uma grandeza, a outra diminui na mesma razão (ex.: mais policiais trabalhando na mesma tarefa → menos horas para concluir).\n\n## 3. Regra de Três Composta (Método da Razão com a Incógnita)\n\nMonte uma tabela com cada grandeza em uma coluna. Isole a razão que contém $x$ à esquerda do sinal de igual e compare **cada** outra coluna **isoladamente** com a coluna de $x$ (supondo as demais constantes):\n- Se for **direta (DP)**, mantém a fração.\n- Se for **inversa (IP)**, inverte a fração.\n\nDepois multiplique as frações à direita e resolva para $x$. **Jamais** compare duas colunas conhecidas entre si — compare sempre com a coluna da incógnita!\n\n## 4. Porcentagem por Fator Multiplicativo\n\nTrabalhe com fatores decimais para evitar contas longas:\n- Aumento de 15%: multiplique por $1,15$.\n- Desconto de 20%: multiplique por $0,80$.\n- **Variações sucessivas:** um aumento de 20% seguido de desconto de 20% **não** volta ao valor inicial: $1,20 \\times 0,80 = 0,96$ (queda líquida de 4%).\n\n## 5. Conversão de unidades (o erro silencioso)\n\nAntes de aplicar regra de três ou razão, converta tudo para a mesma unidade (horas ↔ minutos, km ↔ metros, meses ↔ anos). Um erro de unidade anula todo o raciocínio correto.",
+    "concepts": [
+      {
+        "term": "Constante de proporcionalidade (k)",
+        "definition": "Fator comum que multiplica cada parte de uma divisão proporcional, garantindo que a soma das partes iguale o total informado."
+      },
+      {
+        "term": "Grandezas inversamente proporcionais",
+        "definition": "Grandezas cujo produto é constante: quando uma é multiplicada por n, a outra é dividida por n."
+      },
+      {
+        "term": "Fator de atualização percentual",
+        "definition": "Número multiplicador equivalente a (1 + i) para aumento ou (1 - i) para desconto, onde i está na forma decimal."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Na regra de três composta, compare cada coluna diretamente com a coluna da incógnita x.",
+        "exception": "Grandezas com produtividade variável ou horas extras por faixa exigem separar o cálculo por etapas."
+      },
+      {
+        "rule": "Percentuais sucessivos se multiplicam (fator₁ × fator₂), nunca se somam diretamente.",
+        "exception": "Só se somam percentuais quando ambos incidem exatamente sobre a mesma base inicial fixa (como ocorre em juros simples)."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Regra de três composta — patrulhamento",
+        "scenario": "6 equipes em 8 horas/dia concluem uma operação em 10 dias. Em quantos dias 8 equipes trabalhando 6 horas/dia concluem a mesma operação?",
+        "analysis": "Comparando com Dias (x): mais equipes → menos dias (IP, inverte 6/8); menos horas/dia → mais dias (IP, inverte 8/6). Assim, 10/x = (8/6) × (6/8) = 1 → x = 10 dias. O produto diário (6×8 = 8×6 = 48 equipes·hora/dia) não mudou."
+      },
+      {
+        "title": "Aumento seguido de desconto igual",
+        "scenario": "Um equipamento de R$ 500 sofre aumento de 10% e depois desconto de 10%.",
+        "analysis": "Novo preço = 500 × 1,10 × 0,90 = 500 × 0,99 = R$ 495,00 (redução líquida de 1%, jamais R$ 500,00)."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Multiplicar cruzado automaticamente em grandezas inversas (mais trabalhadores resultando em mais dias).",
+        "howToAvoid": "Verifique sempre o sentido físico da resposta: se aumentar pessoas deu mais dias, a coluna está invertida."
+      },
+      {
+        "trap": "Somar aumentos sucessivos de 20% + 20% como 40%.",
+        "howToAvoid": "Multiplique os fatores: 1,20 × 1,20 = 1,44 (+44%)."
+      }
+    ],
+    "summarySchema": "1. UNIDADES iguais → 2. CONSTANTE k (razão/divisão) → 3. SETAS (DP mantém, IP inverte vs coluna de x) → 4. FATORES percentuais (1+i)(1-j).",
+    "activeRecallPrompts": [
+      {
+        "id": "mat-ar-1",
+        "question": "Por que um aumento de 25% seguido de desconto de 25% não retorna ao valor inicial?",
+        "expectedKeyPoints": "Porque o desconto incide sobre uma base maior (1,25 × 0,75 = 0,9375, queda líquida de 6,25%)."
+      },
+      {
+        "id": "mat-ar-2",
+        "question": "Na regra de três composta, com qual coluna cada grandeza deve ser comparada?",
+        "expectedKeyPoints": "Sempre isoladamente com a coluna que contém a incógnita x, mantendo as demais fixas."
+      },
+      {
+        "id": "mat-ar-3",
+        "question": "Qual o erro mais comum ao montar divisões proporcionais entre dois ou mais valores?",
+        "expectedKeyPoints": "Esquecer de igualar as unidades ou confundir divisão diretamente proporcional com inversamente proporcional (onde se soma k/a + k/b)."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Divida 240 munições em partes diretamente proporcionais a 2, 3 e 5.",
+        "expectedAnswer": "2k + 3k + 5k = 240 → 10k = 240 → k = 24. Partes: 48, 72 e 120."
+      },
+      {
+        "level": "intermediario",
+        "prompt": "Um efetivo gasta 4h30min em uma ronda a 40 km/h. Quanto tempo gastaria a 60 km/h no mesmo percurso?",
+        "expectedAnswer": "Velocidade e tempo são IP. 4,5 × 40 = t × 60 → t = 180/60 = 3 horas.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo próprio e acertar ao menos 75% em 5+ questões inéditas de proporção/regra de três."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC)",
+        "difference": "Problemas contextualizados de aritmética, porcentagem, razão, proporção e probabilidade.",
+        "prevalentRule": "Consolidar aritmética aplicada antes de avançar para tópicos exclusivos de RLM."
+      },
+      {
+        "exam": "PMPE (AOCP) / PMAL (Cebraspe)",
+        "difference": "Maior presença de lógica proposicional (tabelas-verdade e equivalências).",
+        "prevalentRule": "Estudar lógica proposicional como módulo complementar regional após dominar Matemática básica PMBA."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em recursos educacionais abertos (UFERSA/eduCAPES e OBMEP/IMPA).",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 2
+  },
+  {
+    "code": "UNIT-HIST-01",
+    "slug": "historia-bahia-conjuracao-independencia-males-sabinada-canudos",
+    "subjectSlug": "historia-do-brasil",
+    "skillCode": "HIST-BA-01",
+    "title": "Revoltas e Independência na Bahia: Conjuração, 2 de Julho, Malês, Sabinada e Canudos",
+    "contentArea": "Brasil Colônia, Independência e Império",
+    "subcontent": "História da Bahia e movimentos emancipacionistas e sociais",
+    "curriculumScope": "especifico_pmba",
+    "priority": "high",
+    "estimatedMinutes": 40,
+    "prerequisites": ["Noções de Brasil Colônia, Primeiro/Segundo Reinado e República Velha"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "edital-pmba-2022-saeb-05-pdf",
+        "title": "Edital PMBA 2022 — SAEB/05/2022 (FCC)",
+        "chapter": "Conhecimentos Gerais — História do Brasil e da Bahia"
+      },
+      {
+        "sourceSlug": "wikisource-os-sertoes-1902",
+        "title": "Os Sertões — Euclides da Cunha (1902)",
+        "chapter": "A Terra, O Homem e A Luta (Canudos)"
+      },
+      {
+        "sourceSlug": "alba-legislacao-constituicao-acervo",
+        "title": "Acervo ALBA — Bahia",
+        "chapter": "História institucional e independência da Bahia"
+      }
+    ],
+    "lessonMarkdown": "## 1. Por que História da Bahia é diferencial exclusivo da PMBA\n\nNos editais de PMAL, PMSE e PMPE cobra-se a história do respectivo estado. Para o concurso de Soldado PMBA, o domínio das revoltas baianas e do **2 de Julho** garante pontos decisivos que não se confundem com outros editais regionais.\n\n## 2. Conjuração Baiana (1798) — Revolta dos Alfaiates\n\nDiferentemente da Inconfidência Mineira (de elite, 1789), a Conjuração Baiana teve forte base **popular** (alfaiates, soldados, artesãos, negros libertos e escravizados). Inspirada na Revolução Francesa e na Revolução do Haiti, defendia:\n- República baiana e separação de Portugal;\n- **Abolição da escravidão** (pauta central, ausente como consenso em Minas);\n- Igualdade racial, aumento de soldos militares e livre comércio.\n\nFoi duramente reprimida pela Coroa em 1799, com enforcamento de quatro líderes populares: João de Deus do Nascimento, Manuel Faustino, Luís Gonzaga das Virgens e Lucas Dantas.\n\n## 3. Independência da Bahia — 2 de Julho de 1823\n\nO 7 de setembro de 1822 **não** encerrou a presença militar portuguesa na Bahia. Tropas portuguesas comandadas pelo general Inácio Luís Madeira de Melo permaneceram ocupando Salvador. A guerra pela independência baiana mobilizou sertanejos, populações do Recôncavo, mulheres (Maria Quitéria, Joana Angélica, Maria Felipa) e o Exército Libertador (com participação decisiva de batalhões populares e comando posterior de Labatut e Lima e Silva). A expulsão definitiva ocorreu em **2 de julho de 1823** — consolidação efetiva da independência brasileira.\n\n## 4. Revolta dos Malês (1835)\n\nMaior levante urbano de escravizados das Américas, ocorrido em Salvador no mês do Ramadã (janeiro de 1835). Protagonizado por africanos islamizados (sobretudo nagôs/iorubás e haussás), muitos alfabetizados em árabe. Luta contra a escravidão, a imposição religiosa e a opressão colonial/senhorial.\n\n## 5. Sabinada (1837–1838)\n\nMovimento ocorrido no **Período Regencial**, liderado por setores médios urbanos e militares (médico Francisco Sabino). Proclamou uma república baiana **provisória** — declarava que vigoraria até a maioridade de D. Pedro II —, criticando o centralismo regencial e o recrutamento forçado.\n\n## 6. Guerra de Canudos (1896–1897)\n\nJá na **Primeira República**, o arraial de Belo Monte (Canudos), liderado por Antônio Conselheiro no sertão baiano, reuniu milhares de sertanejos empobrecidos fugindo da seca, dos impostos republicanos e da estrutura fundiária concentrada. A propaganda estatal retratou o movimento como monarquista para justificar quatro expedições militares, encerradas com a destruição do arraial — episódio imortalizado por Euclides da Cunha em *Os Sertões* (1902).",
+    "concepts": [
+      {
+        "term": "Conjuração Baiana (1798)",
+        "definition": "Movimento emancipacionista popular em Salvador que defendia república, abolição da escravidão e fim dos privilégios raciais e comerciais."
+      },
+      {
+        "term": "Dois de Julho (1823)",
+        "definition": "Data da expulsão final das tropas portuguesas de Salvador, consolidando militarmente a independência do Brasil na Bahia."
+      },
+      {
+        "term": "Revolta dos Malês (1835)",
+        "definition": "Levante urbano em Salvador liderado por africanos escravizados e libertos muçulmanos contra a escravidão e a intolerância."
+      },
+      {
+        "term": "Sabinada (1837–1838)",
+        "definition": "Revolta regencial de caráter republicano provisório (até a maioridade de D. Pedro II) contra o centralismo do Rio de Janeiro."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "A Conjuração Baiana (1798) possui composição popular e pauta abolicionista explícita, diferenciando-se da Inconfidência Mineira (1789).",
+        "exception": "Houve simpatia de letrados (como Cipriano Barata), mas a repressão recaiu principalmente sobre os líderes populares."
+      },
+      {
+        "rule": "A Sabinada não defendia separação definitiva do Brasil, mas sim autonomia republicana transitória.",
+        "exception": "Diferencia-se da Revolução Farroupilha e da própria Conjuração Baiana, que visavam independência plena."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Comparando datas da Independência",
+        "scenario": "Uma questão afirma que 'em 7 de setembro de 1822 cessaram os combates com Portugal em todo o território brasileiro'.",
+        "analysis": "FALSA. Na Bahia, tropas portuguesas sob Madeira de Melo resistiram em Salvador até 2 de julho de 1823."
+      },
+      {
+        "title": "Natureza social de Canudos",
+        "scenario": "Afirmativa: 'Canudos foi uma conspiração militar financiada por monarquias europeias para restaurar o Império'.",
+        "analysis": "FALSA. Foi um movimento sociorreligioso de sertanejos excluídos da terra e de direitos na jovem República."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Confundir a Revolta dos Malês (1835 — liderança africana islâmica) com a Sabinada (1837 — setores médios urbanos e militares).",
+        "howToAvoid": "Associe cronologia e perfil social: 1798 Alfaiates (popular/abolicionista) → 1823 2 de Julho (Independência) → 1835 Malês (escravizados muçulmanos) → 1837 Sabinada (república provisória) → 1896–97 Canudos (sertão republicano)."
+      },
+      {
+        "trap": "Estudar história de AL, SE ou PE achando que vale para a PMBA.",
+        "howToAvoid": "Separe estritamente: apenas Brasil + Bahia entram na matriz obrigatória PMBA."
+      }
+    ],
+    "summarySchema": "1798 Conjuração Baiana (Popular + Abolição) → 1823 2 de Julho (Expulsão lusa em Salvador) → 1835 Malês (Africanos islamizados) → 1837 Sabinada (República até maioridade) → 1896 Canudos (Sertão × República).",
+    "activeRecallPrompts": [
+      {
+        "id": "hist-ar-1",
+        "question": "Quais duas diferenças centrais separam a Conjuração Baiana (1798) da Inconfidência Mineira (1789)?",
+        "expectedKeyPoints": "Composição social popular (alfaiates, soldados, negros libertos/escravizados) e pauta abolicionista e igualitária explícita."
+      },
+      {
+        "id": "hist-ar-2",
+        "question": "Por que o 2 de Julho de 1823 é considerado a consolidação efetiva da Independência do Brasil?",
+        "expectedKeyPoints": "Porque as tropas portuguesas comandadas por Madeira de Melo permaneceram ocupando Salvador após o 7 de setembro de 1822 até serem expulsas em 1823."
+      },
+      {
+        "id": "hist-ar-3",
+        "question": "O que diferenciava o projeto político da Sabinada (1837) de outros movimentos separatistas?",
+        "expectedKeyPoints": "Propunha uma república baiana provisória apenas até a maioridade de D. Pedro II."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Qual movimento baiano do Período Regencial foi liderado por africanos islamizados alfabetizados em árabe?",
+        "expectedAnswer": "Revolta dos Malês (Salvador, janeiro de 1835)."
+      },
+      {
+        "level": "prova",
+        "prompt": "Relacione o desfecho da Guerra de Canudos ao conceito central de 'Os Sertões', de Euclides da Cunha.",
+        "expectedAnswer": "Demonstra o abismo social entre o Estado republicano litorâneo e a população sertaneja desassistida, reprimida militarmente sob o rótulo de ameaça monarquista.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar linha do tempo própria das revoltas baianas e atingir ≥75% em 5+ inéditas."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMAL / PMSE / PMPE",
+        "difference": "Cobram história regional de seus respectivos estados.",
+        "prevalentRule": "Exclusivo PMBA: priorizar exclusivamente História do Brasil e da Bahia."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em fontes históricas públicas (ALBA e Os Sertões em domínio público).",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 3
+  },
+  {
+    "code": "UNIT-GEO-01",
+    "slug": "geografia-bahia-biomas-semiarido-territorios-identidade",
+    "subjectSlug": "geografia-do-brasil",
+    "skillCode": "GEO-FIS-01",
+    "title": "Biomas, Hidrografia, Semiárido e os 27 Territórios de Identidade da Bahia",
+    "contentArea": "Relevo, Clima, Biomas e Recursos Hídricos",
+    "subcontent": "Domínios morfoclimáticos brasileiros e regionalização baiana",
+    "curriculumScope": "especifico_pmba",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Noções básicas de relevo, clima e regiões brasileiras"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "ibge-atlas-geografico-escolar-9ed",
+        "title": "Atlas Geográfico Escolar — IBGE (9ª ed.)",
+        "chapter": "Biomas, climas e hidrografia"
+      },
+      {
+        "sourceSlug": "sei-territorios-identidade-bahia",
+        "title": "SEI — Territórios de Identidade da Bahia",
+        "chapter": "Regionalização estadual em 27 territórios"
+      },
+      {
+        "sourceSlug": "sei-bahia-em-numeros",
+        "title": "Bahia em Números — SEI",
+        "chapter": "Indicadores territoriais e econômicos"
+      }
+    ],
+    "lessonMarkdown": "## 1. Três grandes biomas na Bahia\n\nA Bahia possui extraordinária diversidade ambiental porque reúne três biomas principais:\n- **Caatinga:** exclusivo do Brasil, predomina no **semiárido baiano**. Vegetação xerófila (adaptada à escassez hídrica: raízes profundas, perda de folhas na seca, espinhos). Sujeita ao processo de desertificação quando há manejo inadequado.\n- **Cerrado:** presente principalmente no **Oeste Baiano** (região do MATOPIBA — fronteira agrícola de grãos como soja, milho e algodão). Solos ácidos corrigidos com calagem, relevo de chapadões e papel estratégico como 'caixa d'água' do Brasil (nascentes de bacias).\n- **Mata Atlântica:** faixa litorânea úmida e encostas (incluindo o sul cacaueiro e a Região Metropolitana de Salvador), historicamente mais devastada pelo povoamento e ciclos econômicos.\n\n## 2. Bacia do Rio São Francisco\n\nConhecido como rio de integração nacional, o São Francisco nasce em Minas Gerais (Serra da Canastra), cruza o interior baiano (municípios como Juazeiro, Petrolina-PE, Bom Jesus da Lapa) e deságua entre Alagoas e Sergipe. É **perene** apesar de atravessar o semiárido, pois suas nascentes estão em áreas mais úmidas.\n\nFunções estratégicas: geração de energia hidrelétrica (Sobradinho, Paulo Afonso), irrigação de fruticultura no polo Juazeiro/Petrolina e abastecimento humano.\n\n## 3. Os 27 Territórios de Identidade da Bahia\n\nAdotados oficialmente pelo Estado da Bahia (SEI/SEPLAN) como recorte de planejamento de políticas públicas, os **27 Territórios de Identidade** agrupam os 417 municípios baianos considerando identidade cultural, ambiental, econômica e social — superando visões puramente geométricas ou apenas fiscais.\n\nExemplos recorrentes em prova: Território Metropolitano de Salvador, Recôncavo, Bacia do Oeste Baiano (agronegócio), Sertão do São Francisco (fruticultura irrigada), Chapada Diamantina (turismo ecológico e nascentes), Litoral Sul (cacau e turismo) e Região de Irecê (poligono das secas / agricultura).\n\n## 4. Transição econômica e contrastes regionais\n\nA economia baiana combina indústria e serviços concentrados na RMS e Polo Petroquímico de Camaçari, agropecuária moderna no Oeste (grãos) e Vale do São Francisco (frutas irrigadas), além de forte expansão de **energia renovável** (eólica e solar) no semiárido.",
+    "concepts": [
+      {
+        "term": "Vegetação xerófila (Caatinga)",
+        "definition": "Espécies adaptadas ao déficit hídrico prolongado, com estratégias como perda foliar no período seco e caules armazenadores de água."
+      },
+      {
+        "term": "Rio perene em área semiárida",
+        "definition": "Curso d'água que mantém fluxo durante todo o ano mesmo atravessando região seca, por ter nascentes em áreas úmidas (ex.: Rio São Francisco)."
+      },
+      {
+        "term": "Territórios de Identidade",
+        "definition": "Divisão regional oficial da Bahia em 27 territórios (417 municípios) usada para planejamento público a partir de vínculos culturais, sociais e econômicos."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "A Caatinga é um bioma exclusivamente brasileiro, não constituindo deserto.",
+        "exception": "O uso predatório do solo pode induzir áreas de desertificação localizada, mas sua biodiversidade natural é elevada."
+      },
+      {
+        "rule": "O Rio São Francisco é perene; a maioria dos rios do sertão é intermitente (temporária).",
+        "exception": "A transposição e múltiplos usos exigem gestão integrada para evitar conflitos hídricos em estiagens."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Associando economia a sub-região baiana",
+        "scenario": "Questão pergunta onde se concentra a expansão recente de grãos (soja/algodão) no território baiano.",
+        "analysis": "Oeste Baiano (bioma Cerrado, relevo de chapadões, polo Barreiras/Luís Eduardo Magalhães), integrante do MATOPIBA."
+      },
+      {
+        "title": "Polo energético do semiárido",
+        "scenario": "Por que o semiárido baiano atrai parques eólicos e solares?",
+        "analysis": "Alta incidência de radiação solar durante o ano e ventos constantes e unidirecionais de boa velocidade."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Confundir MATOPIBA (Cerrado / Oeste Baiano) com o Sertão do São Francisco (fruticultura irrigada).",
+        "howToAvoid": "Oeste = grãos (Cerrado). Vale do São Francisco (Juazeiro) = frutas irrigadas (Caatinga + rio perene)."
+      },
+      {
+        "trap": "Classificar a Caatinga como 'deserto sem vida'.",
+        "howToAvoid": "Trata-se de floresta tropical seca/bioma exclusivo brasileiro com adaptação xerófila e rica fauna/flora."
+      }
+    ],
+    "summarySchema": "BAHIA = 3 biomas [Mata Atlântica: litoral/RMS/indústria | Caatinga: semiárido/eólica/solar + São Francisco irrigado | Cerrado: Oeste/MATOPIBA/grãos] • 27 Territórios de Identidade (417 municípios).",
+    "activeRecallPrompts": [
+      {
+        "id": "geo-ar-1",
+        "question": "Quais os três principais biomas presentes no território baiano e uma atividade econômica forte em cada?",
+        "expectedKeyPoints": "Mata Atlântica (serviços/indústria na RMS, cacau no sul); Caatinga (fruticultura irrigada no São Francisco e energia eólica/solar); Cerrado (grãos no Oeste/MATOPIBA)."
+      },
+      {
+        "id": "geo-ar-2",
+        "question": "Por que o Rio São Francisco não seca completamente ao cruzar o semiárido baiano?",
+        "expectedKeyPoints": "Porque é um rio perene cujas nascentes e principais afluentes de recarga situam-se em regiões mais úmidas (MG)."
+      },
+      {
+        "id": "geo-ar-3",
+        "question": "Qual o critério central dos 27 Territórios de Identidade da Bahia?",
+        "expectedKeyPoints": "Pertencimento cultural, ambiental, econômico e social dos 417 municípios para planejamento de políticas públicas."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Quantos Territórios de Identidade compõem a regionalização oficial do Estado da Bahia?",
+        "expectedAnswer": "27 Territórios de Identidade, abrangendo os 417 municípios baianos."
+      },
+      {
+        "level": "prova",
+        "prompt": "Diferencie a vegetação típica da Caatinga quanto à sua adaptação climática e indique o nome técnico dessa característica.",
+        "expectedAnswer": "Vegetação xerófila (caducifólia/espinhosa), adaptada a longas estiagens e elevadas temperaturas no semiárido.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo próprio e acertar ≥75% em 5+ inéditas de Geografia física/humana."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMAL / PMSE / PMPE",
+        "difference": "Cobram territórios e economia de seus respectivos estados.",
+        "prevalentRule": "Estudar exclusivamente Geografia do Brasil e da Bahia."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em dados públicos do IBGE e SEI-BA.",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 4
+  },
+  {
+    "code": "UNIT-ATUAL-01",
+    "slug": "atualidades-seguranca-publica-uso-forca-politicas-cidada",
+    "subjectSlug": "atualidades",
+    "skillCode": "ATUAL-SOC-01",
+    "title": "Segurança Pública Contemporânea, Uso Diferenciado da Força e Prevenção Criminal",
+    "contentArea": "Cenário Nacional, Globalização e Sustentabilidade",
+    "subcontent": "Políticas públicas de segurança cidadã, tecnologia e direitos humanos",
+    "curriculumScope": "atualidades",
+    "priority": "high",
+    "estimatedMinutes": 30,
+    "prerequisites": ["Leitura de notícias e noções de cidadania constitucional"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "mjsp-cicv-uso-diferenciado-forca-2026",
+        "title": "Caderno Temático sobre Uso Diferenciado da Força — MJSP/CICV (2026)",
+        "chapter": "Princípios de uso da força e proteção de direitos"
+      },
+      {
+        "sourceSlug": "mjsp-modelo-2pda",
+        "title": "Modelo 2PDA — MJSP",
+        "chapter": "Tomada de decisão em situações de uso da força"
+      },
+      {
+        "sourceSlug": "ipea-atlas-violencia-2026",
+        "title": "Atlas da Violência 2026 — IPEA/FBSP",
+        "chapter": "Referência empírica (verificar dados brutos no arquivo baixado)"
+      },
+      {
+        "sourceSlug": "fbsp-anuario-2026-pdf",
+        "title": "20º Anuário Brasileiro de Segurança Pública (2026)",
+        "chapter": "Referência estatística (não inventar valores ausentes do arquivo)"
+      }
+    ],
+    "lessonMarkdown": "## 1. Paradigma da Segurança Cidadã\n\nA segurança pública contemporânea supera a visão puramente reativa (baseada apenas em prisões e repressão pós-crime) para combinar **prevenção situacional e social**, **inteligência policial**, **preservação da ordem pública** e **respeito aos Direitos Humanos**. O objetivo é reduzir crimes violentos, fortalecer a confiança institucional e proteger a vida.\n\n## 2. Princípios do Uso Diferenciado da Força\n\nDe acordo com diretrizes internacionais e do MJSP/CICV (incluindo o Caderno Temático e o modelo de tomada de decisão **2PDA**), o emprego da força pelo policial obedece a critérios rigorosos:\n- **Legalidade:** amparo na lei e finalidade legítima.\n- **Necessidade:** recurso inevitável após esgotar alternativas menos gravosas quando viável.\n- **Proporcionalidade:** intensidade compatível com a gravidade da ameaça e do objetivo.\n- **Moderação / Conveniência:** evitar danos desproporcionais a terceiros ou à própria segurança operacional.\n- **Responsabilização (accountability):** dever de justificar e registrar tecnicamente a ação.\n\n## 3. Policiamento Comunitário e Inteligência\n\nO **policiamento comunitário** aproxima a PM dos moradores, associações e escolas para identificar causas recorrentes de conflito antes que escalem. Já a **inteligência policial** orienta o patrulhamento por evidências (manchas criminais, horários críticos e vínculos de organizações criminosas), evitando atuação aleatória.\n\n## 4. Tecnologia, Desinformação e Crimes Digitais\n\nQuestões de atualidades frequentemente conectam segurança pública à transformação digital: golpes financeiros via engenharia social, crimes cibernéticos, inteligência artificial aplicada tanto à investigação/videomonitoramento quanto a fraudes (deepfakes) e proteção de dados pessoais (LGPD).\n\n## 5. Aviso de Integridade Documental\n\nRelatórios anuais (Atlas da Violência 2026 / Anuário FBSP 2026) devem ser consultados **exclusivamente na fonte original catalogada em /estudar/fontes** antes de citar taxas numéricas exatas em redações. Esta unidade consolida conceitos e diretrizes estruturais sem fabricar estatísticas.",
+    "concepts": [
+      {
+        "term": "Segurança cidadã",
+        "definition": "Abordagem integrada que une policiamento ostensivo qualificado, inteligência e políticas públicas preventivas para reduzir violência e ampliar direitos."
+      },
+      {
+        "term": "Uso diferenciado da força",
+        "definition": "Seleção proporcional e legal dos meios de intervenção (da presença policial e verbalização até força letal em último caso), orientada à preservação da vida."
+      },
+      {
+        "term": "Policiamento orientado a problemas / comunitário",
+        "definition": "Estratégia preventiva baseada em escuta local, parceria interinstitucional e análise de causas estruturais da criminalidade."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Força letal é medida extrema, legítima apenas para proteger vida própria ou de terceiros contra ameaça iminente.",
+        "exception": "Não há uso preventivo ou punitivo legítimo da força letal fora da estrita necessidade e proporcionalidade."
+      },
+      {
+        "rule": "A Nova Matriz Curricular Nacional (2026) atua como referência complementar de formação profissional.",
+        "exception": "Ela não substitui nem revoga os tópicos exigidos no edital oficial do concurso."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Diferença entre modelo reativo e preventivo",
+        "scenario": "Uma cidade registra aumento recorrente de furtos em determinado corredor comercial noturno.",
+        "analysis": "Resposta reativa: apenas aumentar boletins/prisões após os fatos. Resposta integrada: inteligência (horários críticos) + iluminação/urbanismo + policiamento ostensivo visível + diálogo com comerciantes."
+      },
+      {
+        "title": "Critério de citação responsável na redação",
+        "scenario": "Candidato quer citar taxa exata de homicídios do Anuário 2026.",
+        "analysis": "Só cite números exatos se tiver conferido na fonte original (FBSP/IPEA). Se não lembrar o valor exato, use argumentação conceitual baseada no art. 144 da CF/88 e nas diretrizes do MJSP."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Afirmar que Direitos Humanos impedem o policial de usar força em legítima defesa.",
+        "howToAvoid": "Direitos Humanos regulam e legitimam o uso proporcional e legal da força para proteger vidas — inclusive a do próprio agente."
+      },
+      {
+        "trap": "Inventar estatísticas de memória em provas discursivas.",
+        "howToAvoid": "Bancas penalizam dados imprecisos ou contraditórios; prefira dados verificados ou conceitos normativos sólidos."
+      }
+    ],
+    "summarySchema": "SEGURANÇA CIDADÃ = Prevenção + Inteligência + Ordem Pública • USO DA FORÇA = Legalidade + Necessidade + Proporcionalidade + Moderação + Prestação de contas.",
+    "activeRecallPrompts": [
+      {
+        "id": "atual-ar-1",
+        "question": "Cite os princípios fundamentais que regem o uso diferenciado da força pela polícia.",
+        "expectedKeyPoints": "Legalidade, necessidade, proporcionalidade, moderação/conveniência e responsabilização."
+      },
+      {
+        "id": "atual-ar-2",
+        "question": "Qual a diferença entre policiamento comunitário e policiamento puramente reativo?",
+        "expectedKeyPoints": "O comunitário busca prevenção, diagnóstico local e confiança institucional antes do delito; o reativo atua somente após a ocorrência."
+      },
+      {
+        "id": "atual-ar-3",
+        "question": "Por que nunca se deve citar números estatísticos de memória na redação sem conferência prévia?",
+        "expectedKeyPoints": "Porque dados incorretos comprometem a credibilidade argumentativa e violam a exigência de repertório produtivo confiável."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Em uma abordagem a um suspeito desarmado que resiste verbalmente, qual princípio proíbe o emprego imediato de força letal?",
+        "expectedAnswer": "Princípios da necessidade e da proporcionalidade (uso diferenciado e graduado da força)."
+      },
+      {
+        "level": "prova",
+        "prompt": "Explique como inteligência artificial e crimes cibernéticos impactam a agenda atual de segurança pública.",
+        "expectedAnswer": "Ampliam golpes digitais e desinformação (exigindo prevenção e investigação digital), ao mesmo tempo em que oferecem ferramentas de análise criminal que demandam controle legal e proteção de dados.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar síntese sobre segurança cidadã e uso da força e acertar ≥75% em 5+ inéditas de Atualidades."
+    },
+    "examDivergences": [
+      {
+        "exam": "Matriz Curricular Nacional PM (2026)",
+        "difference": "Material de formação técnico-profissional após ingresso.",
+        "prevalentRule": "Complementar ao edital; priorizar temas sociais e de atualidades exigidos na prova objetiva e na redação."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 fundamentada em documentos públicos federais (MJSP/CF88) sem fabricação de dados.",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 5
+  },
+  {
+    "code": "UNIT-INFO-01",
+    "slug": "informatica-seguranca-malware-engenharia-social-criptografia",
+    "subjectSlug": "informatica",
+    "skillCode": "INFO-SEG-01",
+    "title": "Segurança da Informação: Malware, Golpes Digitais, Criptografia, Firewall e Backup",
+    "contentArea": "Redes, Internet e Segurança da Informação",
+    "subcontent": "Malwares, engenharia social, controles defensivos e cópias de segurança",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Noções básicas de internet, navegadores e e-mail"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "cert-br-cartilha-seguranca",
+        "title": "Cartilha de Segurança para Internet — CERT.br",
+        "chapter": "Códigos maliciosos, golpes e mecanismos de segurança"
+      },
+      {
+        "sourceSlug": "cert-br-fasciculos",
+        "title": "Fascículos de Segurança Digital — CERT.br",
+        "chapter": "Phishing, ransomware, autenticação e backup"
+      }
+    ],
+    "lessonMarkdown": "## 1. Os 3 pilares clássicos da Segurança da Informação (CID)\n\nToda questão de segurança pode ser avaliada pelo tripé **CID** (mais dois atributos frequentes):\n- **Confidencialidade:** somente pessoas autorizadas acessam a informação (garantida por *criptografia* e controle de acesso).\n- **Integridade:** a informação não foi alterada indevidamente (verificada por *hash* e assinatura digital).\n- **Disponibilidade:** o sistema e os dados permanecem acessíveis quando necessários (protegida por *backup*, redundância e proteção contra DoS/DDoS).\n- Extras: **Autenticidade** (quem enviou) e **Irretratabilidade / Não repúdio** (o autor não pode negar a autoria).\n\n## 2. Principais Códigos Maliciosos (Malware)\n\n- **Vírus:** depende da execução de um programa ou arquivo hospedeiro para se replicar.\n- **Worm:** propaga-se **automaticamente** pela rede, explorando falhas, sem precisar de arquivo hospedeiro nem ação humana direta.\n- **Trojan (Cavalo de Troia):** parece legítimo/útil, mas executa funções maliciosas ocultas (geralmente não se autorreplica).\n- **Ransomware:** sequestra dados por criptografia e exige resgate. Principal defesa: **backup offline e atualizado**.\n- **Spyware / Keylogger / Screenlogger:** monitora atividades, captura teclas digitadas ou telas.\n- **Rootkit:** oculta a presença de invasor ou outros malwares no sistema.\n- **Bot / Botnet:** máquinas infectadas controladas remotamente (ataques DDoS).\n\n## 3. Engenharia Social e Golpes\n\n- **Phishing:** isca por e-mail/SMS/mensagem tentando induzir a vítima a revelar senhas ou clicar em link falso.\n- **Pharming:** redirecionamento silencioso de navegação (ex.: envenenamento de DNS ou arquivo *hosts*) para site falso mesmo digitando o endereço correto.\n- **Spear phishing:** phishing direcionado a uma pessoa ou instituição específica.\n\n## 4. Controles de Defesa Essenciais\n\n- **Firewall:** filtra tráfego de rede com base em regras (IP, porta, protocolo). **Não** remove vírus já instalados!\n- **Antivírus / Antimalware:** detecta e bloqueia arquivos/comportamentos maliciosos.\n- **VPN:** cria túnel criptografado em redes públicas/não confiáveis (protege confidencialidade e integridade em trânsito).\n- **Autenticação Multifator (MFA/2FA):** combina pelo menos 2 fatores distintos — *algo que você sabe* (senha), *algo que você tem* (token/celular) ou *algo que você é* (biometria).\n- **Backup 3-2-1:** 3 cópias dos dados, em 2 mídias distintas, com 1 cópia fora do local / offline.",
+    "concepts": [
+      {
+        "term": "Worm",
+        "definition": "Código malicioso capaz de se propagar automaticamente pela rede explorando vulnerabilidades, sem exigir arquivo hospedeiro."
+      },
+      {
+        "term": "Ransomware",
+        "definition": "Malware que torna os dados inacessíveis (geralmente via criptografia) exigindo pagamento de resgate para liberação."
+      },
+      {
+        "term": "Phishing × Pharming",
+        "definition": "Phishing engana o usuário por mensagem/isca; pharming redireciona o tráfego (DNS/hosts) para um site falso mesmo com URL correta."
+      },
+      {
+        "term": "Assinatura digital",
+        "definition": "Mecanismo criptográfico (chave privada do remetente + hash) que assegura autenticidade, integridade e não repúdio."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Firewall bloqueia/filtra conexões de rede conforme regras; antivírus verifica e neutraliza malwares.",
+        "exception": "Um firewall sozinho não impede um usuário de abrir anexo infectado ou cair em phishing."
+      },
+      {
+        "rule": "Na criptografia assimétrica, cifra-se com a chave PÚBLICA do destinatário (confidencialidade) e assina-se com a chave PRIVADA do remetente.",
+        "exception": "Jamais divulgue a chave privada; se comprometida, autenticidade e sigilo caem."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Identificando ataque de phishing × pharming",
+        "scenario": "O usuário digita corretamente o endereço do banco, mas cai em página clonada devido à alteração no DNS do roteador.",
+        "analysis": "Trata-se de PHARMING (manipulação da resolução de nomes), e não de phishing simples por mensagem."
+      },
+      {
+        "title": "Defesa prioritária contra ransomware",
+        "scenario": "Empresa teve todos os arquivos criptografados por ransomware em uma segunda-feira.",
+        "analysis": "O recurso mais eficaz para recuperação sem pagar resgate é possuir backup atualizado e mantido OFFLINE (isolado da rede)."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Trocar 'vírus' (precisa hospedeiro) por 'worm' (independente, se propaga pela rede).",
+        "howToAvoid": "Lembre: Worm = 'verme' que rasteja sozinho pela rede; Vírus = precisa de célula hospedeira."
+      },
+      {
+        "trap": "Inverter chave pública e privada na assinatura digital.",
+        "howToAvoid": "Confidencialidade usa chave PÚBLICA de quem recebe; Assinatura usa chave PRIVADA de quem envia."
+      }
+    ],
+    "summarySchema": "CID (Confidencialidade=criptografia | Integridade=hash | Disponibilidade=backup) • MALWARES (Vírus=hospedeiro | Worm=rede sozinho | Trojan=disfarce | Ransomware=resgate) • DEFESAS (Firewall≠antivírus, MFA, VPN, Backup 3-2-1).",
+    "activeRecallPrompts": [
+      {
+        "id": "info-ar-1",
+        "question": "Diferencie vírus, worm e cavalo de troia quanto à propagação e execução.",
+        "expectedKeyPoints": "Vírus depende de hospedeiro e execução; worm propaga-se automaticamente pela rede; trojan disfarça-se de software útil sem se autorreplicar."
+      },
+      {
+        "id": "info-ar-2",
+        "question": "Qual chave é usada para assinar digitalmente um documento e quais propriedades são garantidas?",
+        "expectedKeyPoints": "Chave privada do remetente; garante autenticidade, integridade e não repúdio (irretratabilidade)."
+      },
+      {
+        "id": "info-ar-3",
+        "question": "Por que um backup conectado o tempo todo na rede pode falhar diante de um ransomware?",
+        "expectedKeyPoints": "Porque o ransomware pode criptografar também as unidades de rede acessíveis; exige-se cópia offline/imutável."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "O uso de senha + código de aplicativo autenticador caracteriza qual mecanismo de segurança?",
+        "expectedAnswer": "Autenticação multifator (MFA/2FA): algo que você sabe (senha) + algo que você tem (dispositivo/token)."
+      },
+      {
+        "level": "prova",
+        "prompt": "Qual pilar da segurança da informação é diretamente violado por um ataque DDoS (negação de serviço distribuída)?",
+        "expectedAnswer": "Disponibilidade — o serviço deixa de estar acessível para usuários legítimos.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo dos malwares/pilares CID e acertar ≥75% em 5+ inéditas de Segurança da Informação."
+    },
+    "examDivergences": [
+      {
+        "exam": "Editais PMBA / PMAL / PMSE / PMPE",
+        "difference": "Alguns editais alternam entre Microsoft Office e LibreOffice.",
+        "prevalentRule": "Segurança da informação (CERT.br) é núcleo comum de alta incidência em todos."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em conceitos públicos da Cartilha CERT.br (CC BY-NC-ND 4.0 — sem cópia literal integral).",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 6
+  }
+]

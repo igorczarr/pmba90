@@ -1,0 +1,751 @@
+[
+  {
+    "code": "UNIT-DCON-01",
+    "slug": "constitucional-art-144-seguranca-publica-pmba",
+    "subjectSlug": "direito-constitucional",
+    "skillCode": "DCON-SEG-01",
+    "title": "Segurança Pública (Art. 144 da CF/88) e Competências das Polícias Militares",
+    "contentArea": "Defesa do Estado e Segurança Pública (Art. 144 da CF/88)",
+    "subcontent": "Repartição constitucional de competências policiais e ordem pública",
+    "curriculumScope": "especifico_pmba",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Noções de organização federativa e direitos fundamentais (art. 5º)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "cf-1988-planalto",
+        "title": "Constituição Federal de 1988",
+        "chapter": "Título V, Capítulo III — Da Segurança Pública (Art. 144)",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "sourceSlug": "constituicao-estado-bahia-ec37-2026",
+        "title": "Constituição do Estado da Bahia (até EC 37/2026)",
+        "chapter": "Da Segurança Pública e da Polícia Militar da Bahia"
+      },
+      {
+        "sourceSlug": "lei-organica-nacional-pms-14751-2023",
+        "title": "Lei Orgânica Nacional das PMs e CBMs (Lei nº 14.751/2023)",
+        "chapter": "Competências e diretrizes gerais das PMs"
+      }
+    ],
+    "lessonMarkdown": "## 1. Caput do Art. 144 da CF/88\n\nA segurança pública é **dever do Estado**, **direito e responsabilidade de todos**, exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, por meio dos seguintes órgãos (rol **taxativo** segundo o STF):\n1. Polícia Federal (PF)\n2. Polícia Rodoviária Federal (PRF)\n3. Polícia Ferroviária Federal (PFF)\n4. Polícias Civis (PC)\n5. Polícias Militares e Corpos de Bombeiros Militares (PM e CBM)\n6. Polícias Penais federal, estaduais e distrital (incluídas pela EC 104/2019)\n\n## 2. Competências das Polícias Militares (§ 5º e § 6º)\n\nÀs **Polícias Militares** cabem a **polícia ostensiva** e a **preservação da ordem pública**. Aos Corpos de Bombeiros Militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.\n\n**Subordinação (§ 6º):** As PMs e CBMs são forças **auxiliares e reserva do Exército** e subordinam-se, juntamente com as Polícias Civis e Polícias Penais estaduais/distrital, aos **Governadores** dos Estados, do Distrito Federal e dos Territórios.\n\n## 3. Distinção essencial: Polícia Ostensiva × Polícia Judiciária\n\n- **Polícia Militar (PM):** atuação predominantemente preventiva/ostensiva e preservação da ordem pública. **Não** conduz inquérito policial comum (respeitadas as hipóteses legais de polícia judiciária militar sobre crimes militares).\n- **Polícia Civil (PC):** dirigida por delegados de polícia de carreira, exerce funções de **polícia judiciária** e apuração de infrações penais comuns (exceto as militares e as de competência da União).\n- **Polícia Federal (PF):** apura infrações penais contra a ordem política/social ou em detrimento de bens, serviços e interesses da União, previne e reprime tráfico ilícito de entorpecentes, contrabando e descaminho, e exerce funções de polícia marítima, aeroportuária, de fronteiras e **exclusivamente** a polícia judiciária da União.\n\n## 4. Guardas Municipais (§ 8º)\n\nOs Municípios **poderão** constituir guardas municipais destinadas à proteção de seus **bens, serviços e instalações**, conforme dispuser a lei. **Não** integram o rol dos incisos do art. 144, embora componham o Sistema Único de Segurança Pública (SUSP) e devam atuar nos limites constitucionais definidos pela jurisprudência.\n\n## 5. Integração com a Constituição da Bahia\n\nNa prova da PMBA, sempre combine o art. 144 da CF/88 com o capítulo estadual de Segurança Pública da **Constituição do Estado da Bahia** (atualizada até EC 37/2026), lembrando que normas estaduais não podem contrariar a repartição federal de competências.",
+    "concepts": [
+      {
+        "term": "Polícia ostensiva",
+        "definition": "Atividade policial visível e preventiva voltada à preservação da ordem pública e dissuasão de ilícitos, atribuída constitucionalmente às Polícias Militares."
+      },
+      {
+        "term": "Polícia judiciária",
+        "definition": "Atividade investigativa e de apuração de infrações penais após sua ocorrência (ex.: inquérito policial), exercida pela PC (Estados) e exclusivamente pela PF (União)."
+      },
+      {
+        "term": "Forças auxiliares e reserva do Exército",
+        "definition": "Condição constitucional atribuída às PMs e CBMs (art. 144, § 6º), sem retirar sua subordinação administrativa direta aos Governadores."
+      },
+      {
+        "term": "Polícias Penais (EC 104/2019)",
+        "definition": "Órgãos responsáveis pela segurança dos estabelecimentos penais, inseridos expressamente no rol do art. 144 da CF/88."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "As Polícias Militares subordinam-se aos Governadores dos Estados, do DF e dos Territórios.",
+        "exception": "Em caso de mobilização nacional ou estado de sítio/defesa, podem atuar como reserva do Exército nos termos constitucionais.",
+        "legalRef": "CF/88, art. 144, § 6º"
+      },
+      {
+        "rule": "Às Polícias Civis compete a apuração de infrações penais nos Estados.",
+        "exception": "Excetuam-se as infrações penais de competência da União (PF) e os crimes militares.",
+        "legalRef": "CF/88, art. 144, § 4º"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Troca de competência entre PM e PC",
+        "scenario": "Alternativa afirma que 'compete às Polícias Militares exercer as funções de polícia judiciária estadual e apurar crimes comuns'.",
+        "analysis": "ERRADA. Polícia judiciária e apuração de crimes comuns incumbem às Polícias Civis (art. 144, § 4º). À PM cabe polícia ostensiva e preservação da ordem pública (§ 5º)."
+      },
+      {
+        "title": "Exclusividade da Polícia Federal",
+        "scenario": "Questão pergunta qual órgão exerce 'com exclusividade' a função de polícia judiciária da União.",
+        "analysis": "Polícia Federal (art. 144, § 1º, IV). Atenção ao termo literal 'com exclusividade'."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Dizer que PMs subordinam-se ao Comandante do Exército em tempo de paz.",
+        "howToAvoid": "Elas são reserva/auxiliar do Exército, mas subordinam-se diretamente ao Governador."
+      },
+      {
+        "trap": "Incluir Guardas Municipais como inciso do art. 144 ou esquecer as Polícias Penais (EC 104/2019).",
+        "howToAvoid": "Incisos I a VI: PF, PRF, PFF, PC, PM/CBM, Polícias Penais. Guardas Municipais aparecem no § 8º."
+      }
+    ],
+    "summarySchema": "ART. 144 → Dever do Estado, direito/responsabilidade de todos • PM = ostensiva + ordem pública + reserva do Exército + subordinada ao GOVERNADOR • PC = judiciária estadual (exceto militares/União) • PF = judiciária exclusiva da União • Polícias Penais = EC 104/2019.",
+    "activeRecallPrompts": [
+      {
+        "id": "dcon-ar-1",
+        "question": "Qual a diferença constitucional exata entre as competências da PM (§ 5º) e da PC (§ 4º) no art. 144?",
+        "expectedKeyPoints": "PM = polícia ostensiva e preservação da ordem pública. PC = polícia judiciária e apuração de infrações penais (exceto militares e da União)."
+      },
+      {
+        "id": "dcon-ar-2",
+        "question": "A quem se subordinam as Polícias Militares e qual órgão foi incluído no art. 144 pela EC 104/2019?",
+        "expectedKeyPoints": "Subordinam-se aos Governadores dos Estados/DF/Territórios. A EC 104/2019 incluiu as Polícias Penais."
+      },
+      {
+        "id": "dcon-ar-3",
+        "question": "O que diz o art. 144, § 8º sobre as Guardas Municipais?",
+        "expectedKeyPoints": "Podem ser constituídas pelos Municípios para proteção de seus bens, serviços e instalações, conforme a lei."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Qual órgão tem atribuição constitucional para o patrulhamento ostensivo das rodovias federais?",
+        "expectedAnswer": "Polícia Rodoviária Federal (art. 144, § 2º da CF/88)."
+      },
+      {
+        "level": "prova",
+        "prompt": "Explique por que é incorreto afirmar que a Polícia Militar integra a estrutura subordinada ao Ministério da Defesa.",
+        "expectedAnswer": "Porque o art. 144, § 6º determina que as PMs, apesar de forças auxiliares e reserva do Exército, subordinam-se aos Governadores dos Estados, do DF e dos Territórios.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo do art. 144 e acertar ≥75% em 5+ inéditas de Direito Constitucional."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMSE / PMPE",
+        "difference": "O art. 144 da CF/88 é núcleo comum obrigatório; a Constituição Estadual da Bahia é exclusiva da PMBA.",
+        "prevalentRule": "Consolidar CF/88 + Constituição do Estado da Bahia (EC 37/2026)."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em texto legal em domínio público (art. 8º, IV, Lei 9.610/1998).",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 7
+  },
+  {
+    "code": "UNIT-DHUM-01",
+    "slug": "direitos-humanos-teoria-geral-dudh-pacto-san-jose",
+    "subjectSlug": "direitos-humanos",
+    "skillCode": "DHUM-TEO-01",
+    "title": "Teoria Geral dos Direitos Humanos, DUDH (1948) e Hierarquia de Tratados",
+    "contentArea": "Teoria Geral, DUDH e Pacto de San José",
+    "subcontent": "Características dos Direitos Humanos e status normativo no Brasil",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Noções de direitos fundamentais na CF/88"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "dudh-1948-ohchr-pt",
+        "title": "Declaração Universal dos Direitos Humanos (1948)",
+        "chapter": "Artigos 1º a 30"
+      },
+      {
+        "sourceSlug": "cadh-pacto-san-jose-dec-678-1992",
+        "title": "Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992)",
+        "chapter": "Garantias judiciais e liberdade pessoal"
+      },
+      {
+        "sourceSlug": "educapes-direitos-humanos-i-ufba-2023",
+        "title": "Direitos Humanos I — UFBA (2023)",
+        "chapter": "Teoria geral e sistemas de proteção"
+      }
+    ],
+    "lessonMarkdown": "## 1. Direitos Humanos × Direitos Fundamentais\n\n- **Direitos Humanos:** positivados na esfera **internacional** (tratados, convenções, declarações como a DUDH de 1948).\n- **Direitos Fundamentais:** positivados na **Constituição** de cada Estado (ex.: arts. 5º a 17 da CF/88).\n\n## 2. Características Clássicas (cobradas com frequência)\n\n- **Historicidade:** nascem e se transformam em contextos históricos concretos (não surgem prontos de uma só vez).\n- **Universalidade:** alcançam todas as pessoas pela simples condição humana.\n- **Indivisibilidade e Interdependência:** direitos civis, políticos, econômicos, sociais e culturais formam conjunto integrado.\n- **Inalienabilidade e Indisponibilidade:** não podem ser vendidos, transferidos ou renunciados definitivamente.\n- **Imprescritibilidade:** não se perdem pelo decurso do tempo.\n- **Relatividade / Limitabilidade:** não são absolutos; admitem ponderação quando colidem (exceções absolutas discutidas: vedação à tortura e à escravidão).\n- **Vedação ao retrocesso (efeito cliquet):** impede o Estado de suprimir sem justificativa válida níveis já alcançados de proteção.\n\n## 3. Hierarquia dos Tratados Internacionais no Brasil (Art. 5º, §§ 2º e 3º + STF)\n\nRegra de ouro para provas policiais:\n1. **Tratado de Direitos Humanos aprovado no rito do § 3º** (em cada Casa do Congresso, em **2 turnos**, por **3/5** dos votos): tem status de **Emenda Constitucional**.\n2. **Tratado de Direitos Humanos aprovado pelo rito ordinário** (ex.: Pacto de San José da Costa Rica — Dec. 678/1992): tem status **supralegal** (acima das leis ordinárias, abaixo da Constituição — entendimento pacificado no STF, RE 466.343).\n3. **Tratado comum (não versa sobre Direitos Humanos):** tem status de **lei ordinária**.\n\n## 4. Declaração Universal dos Direitos Humanos (1948)\n\nAdotada pela Assembleia Geral da ONU em 10/12/1948 como **resolução** (não é tratado com força vinculante formal por si só, embora possua enorme peso moral, jurídico e costumeiro). Veda expressamente a tortura, a escravidão, a prisão arbitrária e garante igualdade, vida, liberdade, devido processo e presunção de inocência.",
+    "concepts": [
+      {
+        "term": "Status supralegal",
+        "definition": "Posição intermediária abaixo da Constituição Federal e acima das leis infraconstitucionais, atribuída pelo STF aos tratados de Direitos Humanos não aprovados pelo rito qualificado do art. 5º, § 3º."
+      },
+      {
+        "term": "Inalienabilidade e Imprescritibilidade",
+        "definition": "Características que impedem a transferência/venda dos direitos humanos e evitam sua extinção pelo não uso ao longo do tempo."
+      },
+      {
+        "term": "Efeito cliquet (vedação ao retrocesso)",
+        "definition": "Princípio segundo o qual conquistas de direitos humanos não podem ser reduzidas arbitrariamente pelo poder público."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Tratado internacional de Direitos Humanos aprovado em 2 turnos em cada Casa por 3/5 equivale a emenda constitucional.",
+        "exception": "Se aprovado antes da EC 45/2004 ou sem o quórum qualificado, ocupa posição supralegal (abaixo da CF e acima das leis).",
+        "legalRef": "CF/88, art. 5º, § 3º"
+      },
+      {
+        "rule": "A Convenção Americana (Pacto de San José) veda a prisão civil por dívida.",
+        "exception": "Admite-se unicamente por inadimplemento voluntário e inescusável de pensão alimentícia (no Brasil, a prisão do depositário infiel é ilícita em razão do status supralegal do tratado)."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Hierarquia do Pacto de San José da Costa Rica",
+        "scenario": "Uma questão afirma que o Pacto de San José possui status de emenda constitucional no Brasil.",
+        "analysis": "FALSA. Foi internalizado antes da EC 45/2004 (Decreto 678/1992), portanto possui status SUPRALEGAL (acima das leis, abaixo da CF/88)."
+      },
+      {
+        "title": "Natureza jurídica da DUDH (1948)",
+        "scenario": "Afirmativa: 'A DUDH é uma convenção multilateral ratificada pelo Brasil sob o rito do art. 5º, § 3º'.",
+        "analysis": "FALSA. É uma resolução da Assembleia Geral da ONU de 1948 (sem assinatura/ratificação como tratado formal)."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Trocar 'supralegal' por 'infraconstitucional comum' ou 'equivalente a emenda'.",
+        "howToAvoid": "Rito 2 turnos + 3/5 = Emenda. DH sem esse rito (Pacto de San José) = Supralegal. Não DH = Lei ordinária."
+      },
+      {
+        "trap": "Afirmar que todos os direitos humanos são absolutos e ilimitados.",
+        "howToAvoid": "A regra é a relatividade/limitabilidade diante de colisão de direitos, destacando-se proibições absolutas como tortura e escravidão."
+      }
+    ],
+    "summarySchema": "HIERARQUIA → [1] DH + 2 turnos + 3/5 = Emenda Constitucional | [2] DH sem rito qualificado (Pacto de San José) = SUPRALEGAL | [3] Outros tratados = Lei Ordinária • DUDH = Resolução ONU (1948).",
+    "activeRecallPrompts": [
+      {
+        "id": "dhum-ar-1",
+        "question": "Qual o quórum e o procedimento exigidos pelo art. 5º, § 3º para um tratado de Direitos Humanos ter força de emenda constitucional?",
+        "expectedKeyPoints": "Aprovação em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros."
+      },
+      {
+        "id": "dhum-ar-2",
+        "question": "Qual é a hierarquia normativa do Pacto de San José da Costa Rica (Decreto 678/1992) no Brasil e qual seu impacto sobre a prisão do depositário infiel?",
+        "expectedKeyPoints": "Status supralegal; tornou ilícita a prisão civil do depositário infiel, restando válida apenas a de devedor de alimentos."
+      },
+      {
+        "id": "dhum-ar-3",
+        "question": "Diferencie historicidade, imprescritibilidade e inalienabilidade dos Direitos Humanos.",
+        "expectedKeyPoints": "Historicidade: evolução no tempo; imprescritibilidade: não se perdem pelo não uso; inalienabilidade: não podem ser vendidos ou transferidos."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "A Declaração Universal dos Direitos Humanos (1948) é formalmente um tratado ou uma resolução?",
+        "expectedAnswer": "Resolução da Assembleia Geral da ONU."
+      },
+      {
+        "level": "prova",
+        "prompt": "Diferencie Direitos Humanos e Direitos Fundamentais quanto ao plano de positivação.",
+        "expectedAnswer": "Direitos Humanos situam-se no plano internacional (tratados e declarações); Direitos Fundamentais são os direitos humanos reconhecidos e positivados na Constituição de um Estado.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar esquema da hierarquia de tratados e acertar ≥75% em 5+ inéditas de Direitos Humanos."
+    },
+    "examDivergences": [
+      {
+        "exam": "Editais PMBA / PMAL / PMSE / PMPE",
+        "difference": "Todos cobram o núcleo DUDH + Pacto de San José; PMBA conecta fortemente com igualdade racial e de gênero.",
+        "prevalentRule": "Estudar teoria geral + tratados + integração com atuação policial."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada em normas públicas (CF/88, Dec. 678/1992, DUDH) e material aberto UFBA/eduCAPES.",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 8
+  },
+  {
+    "code": "UNIT-DADM-01",
+    "slug": "administrativo-poderes-estatuto-pmba-lei-7990",
+    "subjectSlug": "direito-administrativo",
+    "skillCode": "DADM-POD-01",
+    "title": "Poderes Administrativos, Poder de Polícia e Bases do Estatuto PMBA (Lei 7.990/2001)",
+    "contentArea": "Princípios, Organização e Poderes Administrativos",
+    "subcontent": "Poderes vinculado, discricionário, hierárquico, disciplinar, regulamentar e de polícia",
+    "curriculumScope": "especifico_pmba",
+    "priority": "high",
+    "estimatedMinutes": 40,
+    "prerequisites": ["Noções de princípios administrativos (LIMPE) e Administração Direta/Indireta"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "educapes-adm-publica-brasileira-uab",
+        "title": "Administração Pública Brasileira — UAB",
+        "chapter": "Poderes e princípios administrativos"
+      },
+      {
+        "sourceSlug": "estatuto-pmba-lei-7990-2001",
+        "title": "Estatuto dos Policiais Militares da Bahia (Lei nº 7.990/2001)",
+        "chapter": "Hierarquia, disciplina, deveres e prerrogativas"
+      },
+      {
+        "sourceSlug": "lei-organizacao-pmba-13201-2014",
+        "title": "Lei nº 13.201/2014 — Organização Básica da PMBA",
+        "chapter": "Estrutura organizacional e competências"
+      }
+    ],
+    "lessonMarkdown": "## 1. Poderes como Poder-Dever\n\nNa Administração Pública, poderes administrativos são **instrumentos irrenunciáveis** conferidos para realizar o interesse público — seu exercício é obrigatório (poder-dever). O uso indevido gera **abuso de poder** em duas modalidades:\n- **Excesso de poder:** vício de **competência** (o agente atua além dos limites legais da sua atribuição).\n- **Desvio de poder (desvio de finalidade):** vício de **finalidade** (o agente é competente, mas usa o ato para fim diverso do interesse público).\n\n## 2. Os 6 Poderes Administrativos\n\n- **Vinculado:** a lei determina todos os elementos do ato; não há margem de conveniência e oportunidade (ex.: concessão de licença que preenche requisitos legais objetivos).\n- **Discricionário:** a lei autoriza margem de escolha quanto ao **mérito** (conveniência e oportunidade), sempre dentro da legalidade e da proporcionalidade.\n- **Hierárquico:** organiza internamente a Administração (ordenar, fiscalizar, rever atos, delegar e avocar competências). **Não** cria subordinação entre Administração Direta e Indireta (há apenas vinculação/tutela).\n- **Disciplinar:** apura infrações e aplica penalidades aos servidores e a particulares com **vínculo jurídico específico** com a Administração.\n- **Regulamentar (Normativo):** permite ao Chefe do Executivo expedir decretos e regulamentos para fiel execução da lei (**não** inova na ordem jurídica como regra).\n- **Poder de Polícia:** restringe ou condiciona direitos, liberdades e atividades **particulares** em benefício da coletividade.\n\n## 3. Atributos do Poder de Polícia (DAC)\n\n- **Discricionariedade:** regra geral (existem atos vinculados, como licença para construir cumprindo requisitos).\n- **Autoexecutoriedade:** executar diretamente a medida sem prévia ordem judicial (regra para medidas urgentes ou autorizadas em lei — ex.: interdição de estabelecimento em risco). **Exceção clássica:** cobrança forçada de multa exige ação judicial!\n- **Coercibilidade:** imposição obrigatória ao particular, admitindo força proporcional para cumprimento.\n\n## 4. Articulação com o Estatuto PMBA (Lei 7.990/2001) e Lei 13.201/2014\n\nNa PMBA, o poder hierárquico e o poder disciplinar ganham densidade especial: **hierarquia** (ordenação da autoridade em postos e graduações) e **disciplina** (rigorosa observância e acatamento integral das leis, regulamentos e ordens legais) são os pilares institucionais da corporação. Sempre confira eventuais alterações legislativas no texto vigente do LegislaBahia.",
+    "concepts": [
+      {
+        "term": "Excesso × Desvio de poder",
+        "definition": "Excesso = extrapolação de competência legal. Desvio = finalidade diversa do interesse público (ambos são espécies de abuso de poder)."
+      },
+      {
+        "term": "Poder disciplinar × Poder de polícia",
+        "definition": "Disciplinar pune agentes e particulares com vínculo específico; poder de polícia limita particulares em geral (vínculo geral) em prol da coletividade."
+      },
+      {
+        "term": "Autoexecutoriedade",
+        "definition": "Capacidade da Administração de executar materialmente suas decisões sem autorização prévia do Judiciário, nos casos previstos em lei ou urgência."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "O poder hierárquico permite delegar e avocar competências dentro da mesma estrutura orgânica.",
+        "exception": "Não se podem delegar atos normativos, decisão de recursos administrativos nem matérias de competência exclusiva (Lei 9.784/1999, art. 13)."
+      },
+      {
+        "rule": "A cobrança coercitiva de multa decorrente do poder de polícia NÃO é autoexecutória.",
+        "exception": "A aplicação (constituição) da multa é ato administrativo, mas sua execução forçada depende do Judiciário (execução fiscal)."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Diferenciando poder disciplinar de poder de polícia",
+        "scenario": "1) Corregedoria pune servidor por falta grave; 2) Fiscalização interdita bar por risco de incêndio.",
+        "analysis": "Caso 1 = Poder DISCIPLINAR (vínculo funcional específico). Caso 2 = Poder de POLÍCIA (vínculo geral sobre particular)."
+      },
+      {
+        "title": "Abuso por desvio de finalidade",
+        "scenario": "Autoridade remove subordinado legalmente competente apenas para persegui-lo politicamente.",
+        "analysis": "Configura DESVIO de poder (finalidade viciada), passível de anulação pelo controle de legalidade."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Dizer que o poder de polícia aplica sanções apenas a servidores públicos.",
+        "howToAvoid": "Servidores = poder disciplinar. Particulares sem vínculo funcional específico = poder de polícia."
+      },
+      {
+        "trap": "Confundir polícia administrativa (preventiva/bens e direitos) com polícia judiciária (repressiva/ilícitos penais).",
+        "howToAvoid": "Polícia administrativa é regida pelo Direito Administrativo; judiciária, pelo Processo Penal."
+      }
+    ],
+    "summarySchema": "ABUSO = Excesso (competência) + Desvio (finalidade) • POLÍCIA (DAC): Discricionariedade + Autoexecutoriedade (exceto cobrar multa!) + Coercibilidade • PMBA: Hierarquia + Disciplina (Lei 7.990/2001).",
+    "activeRecallPrompts": [
+      {
+        "id": "dadm-ar-1",
+        "question": "Qual a diferença exata entre excesso de poder e desvio de poder?",
+        "expectedKeyPoints": "Excesso = vício de competência (vai além dos limites da lei); desvio = vício de finalidade (fim diverso do interesse público)."
+      },
+      {
+        "id": "dadm-ar-2",
+        "question": "Explique os três atributos do poder de polícia (DAC) e cite uma exceção à autoexecutoriedade.",
+        "expectedKeyPoints": "Discricionariedade, Autoexecutoriedade e Coercibilidade. A cobrança forçada de multas exige via judicial (execução fiscal)."
+      },
+      {
+        "id": "dadm-ar-3",
+        "question": "Quando uma penalidade decorre do poder disciplinar e não do poder de polícia?",
+        "expectedKeyPoints": "Quando há vínculo jurídico específico entre a Administração e o punido (ex.: servidor público, aluno de escola pública, contratado)."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "O ato de uma autarquia sofre controle hierárquico do ministério/secretaria a que se vincula?",
+        "expectedAnswer": "Não. Entre Administração Direta e Indireta existe apenas vinculação/tutela (controle finalístico), jamais hierarquia."
+      },
+      {
+        "level": "prova",
+        "prompt": "Um prefeito baixa decreto criando novo tipo de infração e multa sem previsão em lei. Qual poder foi extrapolado?",
+        "expectedAnswer": "Poder regulamentar — o decreto executivo não pode inovar na ordem jurídica criando obrigações ou penalidades sem lei anterior.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo dos poderes administrativos e atingir ≥75% em 5+ inéditas."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (Lei 7.990/2001 e Lei 13.201/2014)",
+        "difference": "Estatutos militares variam de estado para estado.",
+        "prevalentRule": "Teoria dos poderes é comum; legislação estadual é exclusiva da Bahia."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 fundamentada em legislação pública estadual/federal e REA UAB.",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 9
+  },
+  {
+    "code": "UNIT-DPEN-01",
+    "slug": "penal-teoria-do-crime-dolo-culpa-excludentes-ilicitude",
+    "subjectSlug": "direito-penal",
+    "skillCode": "DPEN-CRIM-01",
+    "title": "Teoria do Crime: Fato Típico, Dolo × Culpa e Excludentes de Ilicitude",
+    "contentArea": "Aplicação da Lei Penal e Teoria do Crime",
+    "subcontent": "Conceito analítico tripartido, dolo eventual × culpa consciente e art. 23 do CP",
+    "curriculumScope": "nucleo_comum_regional",
+    "priority": "high",
+    "estimatedMinutes": 40,
+    "prerequisites": ["Noções de princípio da legalidade (art. 5º, XXXIX, CF/88 e art. 1º, CP)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "codigo-penal-dl-2848-1940",
+        "title": "Código Penal (Decreto-Lei nº 2.848/1940)",
+        "chapter": "Parte Geral — Arts. 13 a 28",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+      }
+    ],
+    "lessonMarkdown": "## 1. Conceito Analítico Tripartido de Crime\n\nPela corrente majoritária no Brasil, **crime** compõe-se de três substratos cumulativos:\n1. **Fato Típico:** conduta (dolosa ou culposa) + resultado (nos crimes materiais) + nexo causal + tipicidade (formal e material).\n2. **Ilicitude (Antijuridicidade):** contrariedade da conduta ao ordenamento jurídico como um todo (salvo causa excludente do art. 23).\n3. **Culpabilidade:** juízo de reprovabilidade — imputabilidade + potencial consciência da ilicitude + exigibilidade de conduta diversa.\n\n## 2. Dolo Eventual × Culpa Consciente (campeão de prova!)\n\nEm **ambos**, o agente **prevê** o resultado lesivo!\n- **Dolo eventual (art. 18, I, parte final):** o agente prevê o resultado e **assume o risco** de produzi-lo (indiferença: *'se acontecer, paciência'*).\n- **Culpa consciente:** o agente prevê o resultado, mas **acredita sinceramente** que conseguirá evitá-lo (excesso de confiança; não aceita o risco).\n\nJá na **culpa inconsciente**, o agente sequer prevê o resultado, embora ele fosse objetivamente previsível.\n\n## 3. As 4 Excludentes de Ilicitude (Art. 23 do CP)\n\nNão há crime quando o agente pratica o fato em:\n1. **Estado de necessidade (art. 24):** sacrifício de bem jurídico alheio para salvar direito próprio ou alheio de **perigo atual** (não cabe perigo iminente na letra fria do CP), não provocado por sua vontade nem evitável de outro modo.\n2. **Legítima defesa (art. 25):** uso **moderado** dos meios necessários para repelir **injusta agressão**, atual ou iminente, a direito seu ou de outrem.\n3. **Estrito cumprimento de dever legal:** atuação vinculada e dentro dos limites impostos pela lei ao agente público (ex.: policial cumprindo mandado de prisão regular).\n4. **Exercício regular de direito:** prática de conduta autorizada pela ordem jurídica (ex.: prisão em flagrante facultativa por qualquer do povo).\n\n**Parágrafo único do art. 23:** em qualquer das hipóteses, o agente responde pelo **excesso doloso ou culposo**.",
+    "concepts": [
+      {
+        "term": "Dolo eventual",
+        "definition": "Modalidade de dolo em que o agente prevê o resultado danoso possível e assume o risco de produzi-lo (art. 18, I, do CP)."
+      },
+      {
+        "term": "Culpa consciente",
+        "definition": "Modalidade culposa em que o agente prevê o resultado, mas confia sinceramente em sua habilidade ou sorte para evitá-lo."
+      },
+      {
+        "term": "Legítima defesa (art. 25, CP)",
+        "definition": "Repulsa moderada, com os meios necessários, a injusta agressão atual ou iminente a direito próprio ou de terceiro."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "No estado de necessidade, o perigo deve ser ATUAL (não iminente na redação legal do art. 24).",
+        "exception": "Na legítima defesa, a agressão injusta pode ser ATUAL ou IMINENTE.",
+        "legalRef": "CP, arts. 24 e 25"
+      },
+      {
+        "rule": "O reconhecimento de excludente de ilicitude afasta o crime.",
+        "exception": "O agente continua respondendo penalmente pelo excesso doloso ou culposo.",
+        "legalRef": "CP, art. 23, parágrafo único"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Dolo eventual × Culpa consciente no trânsito",
+        "scenario": "Motorista faz 'racha' em avenida movimentada assumindo o risco de matar alguém × atirador esportivo confia que acertará a maçã sobre a cabeça do amigo sem feri-lo.",
+        "analysis": "Racha assumindo o risco = DOLO EVENTUAL. Atirador que confia sinceramente que evitará o dano = CULPA CONSCIENTE."
+      },
+      {
+        "title": "Ação policial legítima",
+        "scenario": "Policial reage com disparo proporcional contra agressor que aponta arma de fogo durante abordagem.",
+        "analysis": "Configura LEGÍTIMA DEFESA (e não apenas estrito cumprimento do dever legal, pois reagir à agressão armada injusta é repelir risco imediato)."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Dizer que na culpa consciente o agente NÃO prevê o resultado.",
+        "howToAvoid": "Na culpa consciente ele PREVÊ, mas acredita evitar. Quem não prevê está em culpa inconsciente."
+      },
+      {
+        "trap": "Trocar 'perigo atual' (estado de necessidade) por 'perigo iminente' ou confundir perigo com agressão humana injusta.",
+        "howToAvoid": "Estado de Necessidade = perigo ATUAL. Legítima Defesa = agressão INJUSTA, atual ou iminente."
+      }
+    ],
+    "summarySchema": "CRIME = Fato Típico + Ilicitude + Culpabilidade • PREVISÃO DO RESULTADO: assumiu o risco = Dolo Eventual | confiou que evitaria = Culpa Consciente • ART. 23: EN (perigo atual) | LD (agressão injusta atual/iminente) | ECDL | ERD (sempre punível o excesso).",
+    "activeRecallPrompts": [
+      {
+        "id": "dpen-ar-1",
+        "question": "Qual elemento separa dolo eventual de culpa consciente se em ambos há previsão do resultado?",
+        "expectedKeyPoints": "No dolo eventual o agente assume/aceita o risco de produzir o resultado; na culpa consciente ele confia sinceramente que o evitará."
+      },
+      {
+        "id": "dpen-ar-2",
+        "question": "Diferencie estado de necessidade e legítima defesa quanto ao requisito temporal e à origem da ameaça.",
+        "expectedKeyPoints": "EN: perigo ATUAL (pode ser natural/animal/humano sem agressão injusta). LD: agressão INJUSTA (sempre humana), atual ou iminente."
+      },
+      {
+        "id": "dpen-ar-3",
+        "question": "O policial amparado por excludente do art. 23 fica imune se agir com excesso?",
+        "expectedKeyPoints": "Não. Pelo parágrafo único do art. 23, responde pelo excesso doloso ou culposo."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Cite os três substratos do conceito analítico tripartido de crime.",
+        "expectedAnswer": "Fato típico, ilicitude (antijuridicidade) e culpabilidade."
+      },
+      {
+        "level": "prova",
+        "prompt": "Um cidadão que prende em flagrante autor de furto de veículo age sob qual excludente de ilicitude?",
+        "expectedAnswer": "Exercício regular de direito (art. 301 do CPP — flagrante facultativo para qualquer do povo).",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar quadro comparativo dolo/culpa e art. 23 e acertar ≥75% em 5+ inéditas."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs PMAL / PMSE",
+        "difference": "PMAL e PMSE incluem CPP mais extenso; PMBA prioriza Parte Geral e crimes contra Pessoa/Patrimônio/Administração.",
+        "prevalentRule": "Consolidar Código Penal Parte Geral e Especial antes de expandir CPP."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada no Decreto-Lei nº 2.848/1940 (domínio público).",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 10
+  },
+  {
+    "code": "UNIT-IRG-01",
+    "slug": "igualdade-racial-genero-leis-7716-12288-11340",
+    "subjectSlug": "igualdade-racial-e-de-genero",
+    "skillCode": "IRG-RAC-01",
+    "title": "Lei do Racismo (7.716/1989), Estatuto da Igualdade Racial (12.288/2010) e Lei Maria da Penha",
+    "contentArea": "Estatuto da Igualdade Racial, Lei do Racismo e Lei Maria da Penha",
+    "subcontent": "Imprescritibilidade, inafiançabilidade, injúria racial e medidas protetivas",
+    "curriculumScope": "especifico_pmba",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Art. 5º, XLII da CF/88 (crime de racismo)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "lei-racismo-7716-1989",
+        "title": "Lei nº 7.716/1989 — Crimes de Racismo",
+        "chapter": "Tipificações penais e injúria racial (redação Lei 14.532/2023)"
+      },
+      {
+        "sourceSlug": "estatuto-igualdade-racial-12288-2010",
+        "title": "Estatuto da Igualdade Racial (Lei nº 12.288/2010)",
+        "chapter": "Direitos fundamentais e ações afirmativas"
+      },
+      {
+        "sourceSlug": "lei-maria-da-penha-11340-2006",
+        "title": "Lei Maria da Penha (Lei nº 11.340/2006)",
+        "chapter": "Formas de violência e atuação policial urgente"
+      }
+    ],
+    "lessonMarkdown": "## 1. Disciplina de ouro exclusiva na PMBA\n\nDiferente de outros concursos policiais que diluem o tema em legislação extravagante, a PMBA historicamente cobra **Igualdade Racial e de Gênero** como disciplina autônoma nos Conhecimentos Específicos.\n\n## 2. Lei do Racismo (7.716/1989) e Atualização da Lei 14.532/2023\n\nPelo art. 5º, XLII da CF/88, a prática do **racismo** constitui crime **inafiançável** e **imprescritível**, sujeito à pena de **reclusão**, nos termos da lei.\n\n**Ponto de atenção obrigatório (Lei 14.532/2023):** a **injúria racial** passou a estar tipificada dentro da **Lei nº 7.716/1989 (art. 2º-A)** (com pena de reclusão de 2 a 5 anos e multa), equiparada ao racismo — sendo, portanto, **inafiançável e imprescritível** e de ação penal pública incondicionada (conforme consolidação jurisprudencial e legislativa).\n\nA Lei 7.716/1989 pune crimes resultantes de discriminação ou preconceito de **raça, cor, etnia, religião ou procedência nacional** (ex.: impedir acesso a estabelecimento, emprego, escola ou atendimento público).\n\n## 3. Estatuto da Igualdade Racial (Lei nº 12.288/2010)\n\nInstitui políticas públicas e ações afirmativas voltadas a garantir à população negra a efetivação da igualdade de oportunidades, defesa de direitos étnicos individuais/coletivos e combate à discriminação. Abrange saúde, educação, cultura, liberdade de consciência/crença (proteção às religiões de matriz africana), acesso à terra (comunidades quilombolas) e mercado de trabalho.\n\n## 4. Lei Maria da Penha (Lei nº 11.340/2006)\n\nCria mecanismos para coibir a violência doméstica e familiar contra a mulher. Memorize as **5 formas de violência (art. 7º)**:\n1. **Física** (ofensa à integridade ou saúde corporal);\n2. **Psicológica** (dano emocional, humilhação, controle, perseguição);\n3. **Sexual** (constrangimento em relação sexual ou impedimento de uso de contraceptivo);\n4. **Patrimonial** (retenção, subtração ou destruição de bens, documentos, instrumentos de trabalho);\n5. **Moral** (calúnia, difamação ou injúria).\n\n**Vedação expressa:** NÃO se aplica a Lei 9.099/1995 (Juizados Especiais Criminais) aos crimes praticados com violência doméstica e familiar contra a mulher (art. 41).",
+    "concepts": [
+      {
+        "term": "Inafiançável e imprescritível (art. 5º, XLII, CF)",
+        "definition": "O crime de racismo não admite fiança nem perde a pretensão punitiva pelo decurso do tempo, sendo punido com reclusão."
+      },
+      {
+        "term": "Injúria racial (art. 2º-A, Lei 7.716/1989)",
+        "definition": "Ofensa à dignidade ou decoro utilizando elementos referentes a raça, cor, etnia ou procedência nacional, inserida pela Lei 14.532/2023."
+      },
+      {
+        "term": "As 5 violências da Lei Maria da Penha",
+        "definition": "Física, psicológica, sexual, patrimonial e moral (art. 7º da Lei 11.340/2006)."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "A Lei 9.099/1995 (transação penal, cesta básica, suspensão condicional) é vedada nos crimes sob a Lei Maria da Penha.",
+        "exception": "Aplicam-se as medidas protetivas de urgência e os ritos próprios da vara/juizado especializado.",
+        "legalRef": "Lei 11.340/2006, art. 41"
+      },
+      {
+        "rule": "O racismo na CF/88 sujeita-se à pena de RECLUSÃO (nunca detenção).",
+        "exception": "Não confundir com outros crimes hediondos que são inafiançáveis e insuscetíveis de graça/anistia, porém prescritíveis."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Violência patrimonial sem agressão física",
+        "scenario": "Companheiro rasga o cartão bancário, a carteira de trabalho e retém o celular da mulher para impedir que saia de casa.",
+        "analysis": "Configura violência PATRIMONIAL (art. 7º, IV, Lei 11.340/2006), plenamente abrangida pela Lei Maria da Penha mesmo sem lesão física."
+      },
+      {
+        "title": "Atualização da injúria racial",
+        "scenario": "Questão antiga afirma que 'a injúria racial prescreve e não se confunde com a Lei 7.716/1989'.",
+        "analysis": "DESATUALIZADA. Após a Lei 14.532/2023 (e STF HC 154.248), a injúria racial integra a Lei 7.716/1989 (art. 2º-A), sendo imprescritível e inafiançável."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Trocar 'reclusão' por 'detenção' ou confundir crimes imprescritíveis da CF (apenas racismo e ação de grupos armados contra a ordem constitucional).",
+        "howToAvoid": "Memorize: RAÇÃO (Racismo + Ação de grupos armados) = Imprescritíveis."
+      },
+      {
+        "trap": "Achar que a Lei Maria da Penha exige agressão física visível.",
+        "howToAvoid": "Violência psicológica, moral, sexual e patrimonial também acionam toda a proteção legal."
+      }
+    ],
+    "summarySchema": "RACISMO + INJÚRIA RACIAL (Lei 7.716/89 + Lei 14.532/23) = Inafiançável + Imprescritível + RECLUSÃO • ESTATUTO 12.288/10 = Ações afirmativas • MARIA DA PENHA 11.340/06 = 5 violências (FPSPM) + Veda Lei 9.099/95.",
+    "activeRecallPrompts": [
+      {
+        "id": "irg-ar-1",
+        "question": "Quais são os dois grupos de crimes imprescritíveis previstos na Constituição Federal de 1988?",
+        "expectedKeyPoints": "Prática do racismo (art. 5º, XLII) e ação de grupos armados contra a ordem constitucional e o Estado Democrático (art. 5º, XLIV)."
+      },
+      {
+        "id": "irg-ar-2",
+        "question": "O que mudou com a Lei 14.532/2023 em relação à injúria racial?",
+        "expectedKeyPoints": "Foi inserida na Lei 7.716/1989 (art. 2º-A), reclusão de 2 a 5 anos e multa, tratada como imprescritível e inafiançável."
+      },
+      {
+        "id": "irg-ar-3",
+        "question": "Cite as cinco formas de violência previstas no art. 7º da Lei Maria da Penha e diga se cabe Lei 9.099/95.",
+        "expectedKeyPoints": "Física, psicológica, sexual, patrimonial e moral. NÃO se aplica a Lei 9.099/95 (art. 41)."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "Destruir documentos pessoais e reter o salário da companheira configura qual espécie de violência na Lei Maria da Penha?",
+        "expectedAnswer": "Violência patrimonial (art. 7º, IV, da Lei 11.340/2006)."
+      },
+      {
+        "level": "prova",
+        "prompt": "Um estabelecimento impede a entrada de um cliente em razão de sua religião. Incide a Lei 7.716/1989?",
+        "expectedAnswer": "Sim. A Lei 7.716/1989 abrange preconceito de raça, cor, etnia, religião ou procedência nacional.",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar resumo das Leis 7.716, 12.288 e 11.340 e acertar ≥75% em 5+ inéditas."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA vs regionais",
+        "difference": "Na PMBA é disciplina autônoma com peso próprio nos específicos.",
+        "prevalentRule": "Dar prioridade elevada dentro do estudo específico PMBA."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada exclusivamente em leis federais vigentes em domínio público.",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 11
+  },
+  {
+    "code": "UNIT-DPM-01",
+    "slug": "direito-penal-militar-crime-militar-art-9-cpm",
+    "subjectSlug": "direito-penal-militar",
+    "skillCode": "DPM-CRMIL-01",
+    "title": "Crime Militar em Tempo de Paz (Art. 9º do CPM) e Lei 13.491/2017",
+    "contentArea": "Crime Militar (Art. 9º do CPM) e Crimes contra a Autoridade",
+    "subcontent": "Conceito de crime militar, extensão da Lei 13.491/2017 e competência do Júri",
+    "curriculumScope": "especifico_pmba",
+    "priority": "high",
+    "estimatedMinutes": 35,
+    "prerequisites": ["Noções básicas de teoria do crime comum (DPEN-CRIM-01)"],
+    "sourceRefs": [
+      {
+        "sourceSlug": "codigo-penal-militar-dl-1001-1969",
+        "title": "Código Penal Militar (Decreto-Lei nº 1.001/1969)",
+        "chapter": "Art. 9º — Crimes militares em tempo de paz",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1001.htm"
+      },
+      {
+        "sourceSlug": "codigo-processo-penal-militar-dl-1002-1969",
+        "title": "Código de Processo Penal Militar (DL nº 1.002/1969)",
+        "chapter": "Polícia judiciária militar e IPM"
+      }
+    ],
+    "lessonMarkdown": "## 1. Por que o Art. 9º do CPM é a questão mais certa da PMBA\n\nO Código Penal Militar adota o critério **ratione legis**: crime militar é aquele que a **lei define como tal** (art. 9º em tempo de paz; art. 10 em tempo de guerra). Não basta a farda ou o quartel — é preciso enquadrar-se exatamente em uma das alíneas do art. 9º.\n\n## 2. Crimes propriamente × impropriamente militares\n\n- **Propriamente militares:** só existem no CPM e só podem ser praticados por militares (ex.: *deserção*, *insubordinação*, *abandono de posto*, *dormir em serviço*).\n- **Impropriamente militares:** possuem equivalente na legislação penal comum, mas tornam-se militares por atender aos requisitos do art. 9º (ex.: *homicídio*, *furto*, *lesão corporal*, *peculato*).\n\n## 3. A Revolução da Lei 13.491/2017 no Art. 9º, II\n\nAntes de 2017, apenas crimes previstos no **próprio CPM** eram crimes militares em tempo de paz. Com a **Lei 13.491/2017**, o inciso II passou a abranger os crimes previstos **neste Código e os previstos na legislação penal** (Código Penal comum e leis penais especiais, como Abuso de Autoridade, Drogas, Tortura e Estatuto do Desarmamento) quando praticados nas hipóteses das alíneas *'a'* a *'e'*:\n- *a)* por militar em situação de atividade contra militar na mesma situação;\n- *b)* por militar em atividade em lugar sujeito à administração militar contra militar da reserva/reformado ou civil;\n- *c)* por militar em serviço ou atuando em razão da função, em comissão de natureza militar, ou em formatura;\n- *d)* por militar durante o período de manobras ou exercício;\n- *e)* por militar em atividade contra o patrimônio sob administração militar ou a ordem administrativa militar.\n\n## 4. Crime Doloso contra a Vida de Civil (Art. 9º, § 1º)\n\nPara **Policiais Militares estaduais**, crime **doloso contra a vida** praticado por militar contra **civil** é da competência do **Tribunal do Júri** (Justiça Comum estadual — CF/88, art. 125, § 4º). As hipóteses do § 2º (transferência à Justiça Militar da União) aplicam-se **apenas às Forças Armadas** em contextos específicos (operação militar, defesa do território etc.).\n\n## 5. Hierarquia e Disciplina nos Crimes em Espécie\n\nMemorize distinções rápidas: **motim** (reunião de militares agindo sem violência/armas contra ordem/superior ou ocupando quartel) × **revolta** (motim **armado**!).",
+    "concepts": [
+      {
+        "term": "Critério ratione legis",
+        "definition": "É crime militar em tempo de paz aquele que se enquadra expressamente nas hipóteses do art. 9º do CPM."
+      },
+      {
+        "term": "Crime propriamente militar",
+        "definition": "Delito tipificado exclusivamente no CPM que pressupõe condição especial de militar (ex.: deserção, insubordinação)."
+      },
+      {
+        "term": "Crime militar por extensão (Lei 13.491/2017)",
+        "definition": "Crime previsto na legislação penal comum ou especial que passa a ser crime militar quando cometido nas circunstâncias do art. 9º, II."
+      }
+    ],
+    "rulesAndExceptions": [
+      {
+        "rule": "Crime doloso contra a vida de civil praticado por policial militar estadual é julgado pelo Tribunal do Júri.",
+        "exception": "As exceções do art. 9º, § 2º do CPM restringem-se aos militares das Forças Armadas (competência da Justiça Militar da União).",
+        "legalRef": "CF/88, art. 125, § 4º e CPM, art. 9º, §§ 1º e 2º"
+      },
+      {
+        "rule": "Desde a Lei 13.491/2017, crimes da legislação extravagante (ex.: Tortura/Drogas) podem ser crimes militares.",
+        "exception": "Exige-se enquadramento cumulativo em uma das alíneas 'a' a 'e' do art. 9º, II do CPM."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Policial militar em serviço cometendo crime comum contra civil",
+        "scenario": "Soldado da PMBA em serviço pratica crime de abuso de autoridade contra civil durante abordagem.",
+        "analysis": "Com a Lei 13.491/2017, enquadra-se no art. 9º, II, 'c' (militar em serviço / em razão da função) — crime militar por extensão."
+      },
+      {
+        "title": "Diferença entre Motim e Revolta",
+        "scenario": "Grupo de militares recusa obediência reunindo-se no pátio: 1) desarmados; 2) armados.",
+        "analysis": "Desarmados = MOTIM (art. 149). Armados = REVOLTA (art. 149, parágrafo único)."
+      }
+    ],
+    "commonTraps": [
+      {
+        "trap": "Afirmar que crime doloso contra a vida de civil cometido por PM vai para a Justiça Militar Estadual.",
+        "howToAvoid": "PM estadual contra civil em crime doloso contra a vida = TRIBUNAL DO JÚRI (CF/88, art. 125, § 4º)."
+      },
+      {
+        "trap": "Esquecer a alteração da Lei 13.491/2017 e dizer que apenas crimes do próprio CPM são crimes militares.",
+        "howToAvoid": "Hoje o art. 9º, II inclui crimes do CPM + legislação penal comum/especial."
+      }
+    ],
+    "summarySchema": "ART. 9º CPM (ratione legis) • PROPRIAMENTE (só CPM + só militar: deserção) × IMPROPRIAMENTE (CP/especial + art. 9º II) • LEI 13.491/17 = incluiu legislação penal comum • DOLOSO CONTRA VIDA DE CIVIL por PM = JÚRI • MOTIM (sem arma) × REVOLTA (armado).",
+    "activeRecallPrompts": [
+      {
+        "id": "dpm-ar-1",
+        "question": "O que mudou no art. 9º, II do CPM com a Lei nº 13.491/2017?",
+        "expectedKeyPoints": "Passou a abranger crimes previstos na legislação penal comum e especial (não apenas no CPM) quando presentes as alíneas 'a' a 'e'."
+      },
+      {
+        "id": "dpm-ar-2",
+        "question": "Quem julga policial militar estadual que comete homicídio doloso contra civil?",
+        "expectedKeyPoints": "O Tribunal do Júri (Justiça Comum estadual, CF/88 art. 125, § 4º). As exceções do art. 9º, § 2º só valem para as Forças Armadas."
+      },
+      {
+        "id": "dpm-ar-3",
+        "question": "Qual a diferença objetiva entre os crimes de motim e revolta no CPM?",
+        "expectedKeyPoints": "A revolta é a forma qualificada do motim em que os agentes estão armados."
+      }
+    ],
+    "progressiveExercises": [
+      {
+        "level": "basico",
+        "prompt": "A deserção é um crime propriamente militar ou impropriamente militar?",
+        "expectedAnswer": "Propriamente militar — só existe no CPM e só pode ser praticado por militar."
+      },
+      {
+        "level": "prova",
+        "prompt": "Explique por que um civil jamais pode ser julgado pela Justiça Militar ESTADUAL.",
+        "expectedAnswer": "Nos termos do art. 125, § 4º da CF/88, compete à Justiça Militar estadual processar e julgar apenas os MILITARES dos Estados nos crimes militares (não civis).",
+        "boardStyle": "FCC"
+      }
+    ],
+    "masteryCriteria": {
+      "minUnseenQuestions": 5,
+      "minReliableAccuracy": 0.75,
+      "requiresNote": true,
+      "targetDescription": "Salvar esquema do art. 9º do CPM e acertar ≥75% em 5+ inéditas de Direito Penal Militar."
+    },
+    "examDivergences": [
+      {
+        "exam": "PMBA (FCC)",
+        "difference": "Disciplina própria nos Conhecimentos Específicos com cobrança direta de art. 9º, deserção e autoridade/disciplina.",
+        "prevalentRule": "Estudar com prioridade máxima junto ao Estatuto PMBA."
+      }
+    ],
+    "licenseNote": "Aula autoral PMBA 90 baseada no Decreto-Lei nº 1.001/1969 e Lei nº 13.491/2017 (domínio público).",
+    "batchTag": "lote-01",
+    "status": "published",
+    "displayOrder": 12
+  }
+]

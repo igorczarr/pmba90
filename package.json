@@ -13,7 +13,8 @@
     "db:generate": "drizzle-kit generate",
     "db:push": "drizzle-kit push",
     "db:seed": "tsx src/db/seed.ts",
-    "questions:import": "tsx scripts/import-questions.ts"
+    "questions:import": "tsx scripts/import-questions.ts",
+    "library:import": "tsx scripts/import-library.ts"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.3.2",

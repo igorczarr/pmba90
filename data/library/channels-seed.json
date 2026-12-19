@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "eu-na-policia",
+    "name": "Eu na Polícia",
+    "channelUrl": "https://www.youtube.com/@eunapoliciacursos",
+    "specialty": "Concursos policiais, resolução da prova PMBA, Constituição da Bahia e Direitos Humanos.",
+    "priority": "high",
+    "displayOrder": 1
+  },
+  {
+    "slug": "alfacon",
+    "name": "AlfaCon",
+    "channelUrl": "https://www.youtube.com/@AlfaConConcursosPublicos",
+    "specialty": "Carreiras policiais, Direito Penal, Informática e História da Bahia para Soldado.",
+    "priority": "high",
+    "displayOrder": 2
+  },
+  {
+    "slug": "ies-concursos",
+    "name": "IES Concursos",
+    "channelUrl": "https://www.youtube.com/results?search_query=IES+Concursos+PMBA+2026",
+    "specialty": "Aulas específicas da PMBA (Direito Administrativo e Direitos Humanos).",
+    "priority": "high",
+    "displayOrder": 3
+  },
+  {
+    "slug": "lac-concursos",
+    "name": "Lac Concursos",
+    "channelUrl": "https://www.youtube.com/results?search_query=Lac+Concursos+PMBA",
+    "specialty": "Direito, Direitos Humanos e História da Bahia para carreiras policiais.",
+    "priority": "high",
+    "displayOrder": 4
+  },
+  {
+    "slug": "escola-de-concursados",
+    "name": "Escola de Concursados",
+    "channelUrl": "https://www.youtube.com/results?search_query=Escola+de+Concursados+Portugu%C3%AAs+Matem%C3%A1tica+Direito",
+    "specialty": "Língua Portuguesa, Redação, Matemática e Direito Administrativo.",
+    "priority": "high",
+    "displayOrder": 5
+  },
+  {
+    "slug": "prof-alvaro-ferreira",
+    "name": "Prof. Álvaro Ferreira",
+    "channelUrl": "https://www.youtube.com/results?search_query=Professor+%C3%81lvaro+Ferreira+Portugu%C3%AAs+concursos",
+    "specialty": "Língua Portuguesa (gramática aplicada e questões comentadas).",
+    "priority": "medium",
+    "displayOrder": 6
+  },
+  {
+    "slug": "portugues-com-leticia",
+    "name": "Português com Letícia",
+    "channelUrl": "https://www.youtube.com/results?search_query=Portugu%C3%AAs+com+Let%C3%ADcia+gram%C3%A1tica",
+    "specialty": "Gramática objetiva para concursos públicos.",
+    "priority": "medium",
+    "displayOrder": 7
+  },
+  {
+    "slug": "felippe-loureiro",
+    "name": "Felippe Loureiro",
+    "channelUrl": "https://www.youtube.com/results?search_query=Felippe+Loureiro+Matem%C3%A1tica+concursos",
+    "specialty": "Matemática e Raciocínio Lógico do zero para concursos.",
+    "priority": "high",
+    "displayOrder": 8
+  },
+  {
+    "slug": "supremo",
+    "name": "Supremo",
+    "channelUrl": "https://www.youtube.com/results?search_query=Supremo+concursos+Direito+Penal+Processo+Penal",
+    "specialty": "Direito Penal, Processo Penal e Segurança Pública.",
+    "priority": "medium",
+    "displayOrder": 9
+  },
+  {
+    "slug": "degrau-cultural",
+    "name": "Degrau Cultural",
+    "channelUrl": "https://www.youtube.com/results?search_query=Degrau+Cultural+concursos+Direito+Constitucional",
+    "specialty": "Direito Constitucional e Art. 144 da CF/88.",
+    "priority": "medium",
+    "displayOrder": 10
+  }
+]
