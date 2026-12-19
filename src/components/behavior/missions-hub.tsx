@@ -12,7 +12,10 @@ import {
   WEEKDAY_LABELS,
   type StudyProfileTier,
 } from '@/modules/behavior/profile-schema';
-import { PEDAGOGICAL_LEVELS } from '@/modules/behavior/gamification';
+import {
+  PEDAGOGICAL_LEVELS,
+  XP_SOURCE_LABELS,
+} from '@/modules/behavior/gamification';
 import { cn } from '@/lib/utils';
 
 export interface MissionsHubData {
@@ -52,8 +55,22 @@ export interface MissionsHubData {
   }>;
   totalXp: number;
   levelProgress: {
-    current: { level: number; name: string; minXp: number; milestoneLabel: string };
-    next: { level: number; name: string; minXp: number; milestoneLabel: string } | null;
+    current: {
+      level: number;
+      code: string;
+      name: string;
+      corps: string;
+      minXp: number;
+      milestoneLabel: string;
+    };
+    next: {
+      level: number;
+      code: string;
+      name: string;
+      corps: string;
+      minXp: number;
+      milestoneLabel: string;
+    } | null;
     xpProgressPct: number;
     xpToNext: number;
     missingMilestones: string[];
@@ -161,16 +178,16 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
   }
 
   return (
-    <div className="space-y-8">
-      <header className="space-y-1 border-b border-[var(--border)] pb-4">
-        <p className="font-mono text-xs text-[var(--tactical)]">
-          Rotina, metas & progressão · BIPL v1.0
+    <div className="space-y-9 animate-enter">
+      <header className="space-y-1.5 border-b border-[var(--border)] pb-5">
+        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--tactical)]">
+          Carreira e rotina
         </p>
-        <h1 className="text-xl font-semibold tracking-tight">
+        <h1 className="text-2xl font-semibold tracking-tight">
           Missões, Metas & Conquistas
         </h1>
         <p className="text-sm text-[var(--fg-muted)]">
-          XP mede participação qualificada. Domínio real depende exclusivamente de desempenho em questões inéditas e retenção FSRS.
+          Sua patente evolui com constância, questões inéditas e simulados. Sem atalhos.
         </p>
       </header>
 
@@ -184,7 +201,7 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
           [
             ['missoes', 'Missões & Metas'],
             ['plano', 'Plano por Contexto'],
-            ['niveis', 'Nível, XP & Conquistas'],
+            ['niveis', 'Patentes & Condecorações'],
           ] as const
         ).map(([id, label]) => (
           <button
@@ -214,54 +231,15 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
 
       {/* TAB 1: MISSÕES & METAS */}
       {activeTab === 'missoes' && (
-        <div className="space-y-8">
-          <section className="space-y-3">
-            <h2 className="text-sm font-semibold border-b border-[var(--border)] pb-2">
-              Perfil de meta diária
-            </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-y border-[var(--border)] divide-y sm:divide-y-0 sm:divide-x divide-[var(--border)] bg-[var(--surface)]">
-              {STUDY_PROFILE_TIERS.map((tier) => {
-                const preset = PROFILE_PRESETS[tier];
-                const active = profile.profileTier === tier;
-                return (
-                  <button
-                    key={tier}
-                    type="button"
-                    disabled={saving}
-                    onClick={() => handleSelectPreset(tier)}
-                    className={cn(
-                      'p-4 text-left space-y-1.5 cursor-pointer transition-colors',
-                      active
-                        ? 'bg-[var(--accent)]/12 border-t-2 border-t-[var(--accent)]'
-                        : 'hover:bg-[var(--surface-elevated)]/60 border-t-2 border-t-transparent'
-                    )}
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-sm font-semibold">{preset.label}</span>
-                      <span className="font-mono text-xs text-[var(--accent)]">
-                        {preset.dailyMinutesTarget}m
-                      </span>
-                    </div>
-                    <p className="text-xs text-[var(--fg-muted)] leading-relaxed">
-                      {preset.description}
-                    </p>
-                    <p className="font-mono text-[11px] text-[var(--fg-muted)]">
-                      {preset.dailyQuestionsTarget}q/dia · {preset.weeklyDaysTarget}d/sem
-                    </p>
-                  </button>
-                );
-              })}
-            </div>
-          </section>
-
-          <section className="space-y-3">
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+          <section className="xl:col-span-7 space-y-3">
             <div className="flex items-center justify-between border-b border-[var(--border)] pb-2">
               <h2 className="text-sm font-semibold">Central de missões</h2>
               <span className="font-mono text-xs text-[var(--fg-muted)]">
-                Sequência: {initialData.streak.currentStreak}d (recorde {initialData.streak.longestStreak}d)
+                Sequência: {initialData.streak.currentStreak}d · recorde {initialData.streak.longestStreak}d
               </span>
             </div>
-            <ul className="divide-y divide-[var(--border)] border-y border-[var(--border)] bg-[var(--surface)]">
+            <ul className="divide-y divide-[var(--border)] border border-[var(--border)] bg-[var(--surface)] surface-panel">
               {initialData.missions.map((m) => {
                 const pct = Math.min(
                   100,
@@ -304,15 +282,54 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
               })}
             </ul>
           </section>
+
+          <section className="xl:col-span-5 space-y-3">
+            <h2 className="text-sm font-semibold border-b border-[var(--border)] pb-2">
+              Perfil de meta diária
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-[var(--border)] border border-[var(--border)] surface-panel">
+              {STUDY_PROFILE_TIERS.map((tier) => {
+                const preset = PROFILE_PRESETS[tier];
+                const active = profile.profileTier === tier;
+                return (
+                  <button
+                    key={tier}
+                    type="button"
+                    disabled={saving}
+                    onClick={() => handleSelectPreset(tier)}
+                    className={cn(
+                      'bg-[var(--surface)] p-4 text-left space-y-1.5 cursor-pointer transition-colors',
+                      active
+                        ? 'bg-[var(--accent)]/12 border-t-2 border-t-[var(--accent)]'
+                        : 'hover:bg-[var(--surface-elevated)]/60 border-t-2 border-t-transparent'
+                    )}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-sm font-semibold">{preset.label}</span>
+                      <span className="font-mono text-xs text-[var(--accent)]">
+                        {preset.dailyMinutesTarget}m
+                      </span>
+                    </div>
+                    <p className="text-xs text-[var(--fg-muted)] leading-relaxed">
+                      {preset.description}
+                    </p>
+                    <p className="font-mono text-[11px] text-[var(--fg-muted)]">
+                      {preset.dailyQuestionsTarget}q/dia · {preset.weeklyDaysTarget}d/sem
+                    </p>
+                  </button>
+                );
+              })}
+            </div>
+          </section>
         </div>
       )}
 
       {/* TAB 2: PLANO POR CONTEXTO */}
       {activeTab === 'plano' && (
-        <div className="space-y-8 max-w-3xl">
-          <section className="space-y-3 border-b border-[var(--border)] pb-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <section className="lg:col-span-5 border border-[var(--border)] bg-[var(--surface)] surface-panel p-5 space-y-3">
             <h2 className="text-sm font-semibold">
-              Dia de descanso programado (preserva sequência)
+              Dia de descanso programado
             </h2>
             <p className="text-xs text-[var(--fg-muted)]">
               Escolha 1 dia fixo por semana para recuperação sem quebrar sua sequência de preparação.
@@ -324,7 +341,7 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
                 const val = e.target.value === '' ? null : Number(e.target.value);
                 void persistProfile({ ...profile, scheduledRestWeekday: val });
               }}
-              className="h-9 rounded-[2px] border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-sm"
+              className="h-9 w-full rounded-[2px] border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-sm"
             >
               <option value="">Sem descanso fixo</option>
               {[0, 1, 2, 3, 4, 5, 6].map((d) => (
@@ -335,7 +352,7 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
             </select>
           </section>
 
-          <section className="space-y-4">
+          <section className="lg:col-span-7 border border-[var(--border)] bg-[var(--surface)] surface-panel p-5 space-y-4">
             <div className="space-y-1">
               <h2 className="text-sm font-semibold">
                 Intenções de implementação (“Quando X → farei Y”)
@@ -427,134 +444,149 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
         </div>
       )}
 
-      {/* TAB 3: NÍVEL, XP & CONQUISTAS */}
+      {/* TAB 3: PATENTES & CONDECORAÇÕES */}
       {activeTab === 'niveis' && (
-        <div className="space-y-8">
-          <section className="border-y border-[var(--border)] bg-[var(--surface)] p-5 space-y-3">
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <div>
-                <p className="font-mono text-xs text-[var(--tactical)]">
-                  Nível pedagógico atual
-                </p>
-                <h2 className="text-lg font-semibold">
-                  {initialData.levelProgress.current.level}.{' '}
-                  {initialData.levelProgress.current.name}
-                </h2>
-              </div>
-              <p className="font-mono text-xl font-semibold text-[var(--accent)]">
-                {initialData.totalXp} XP
-              </p>
-            </div>
-            <Progress value={initialData.levelProgress.xpProgressPct} />
-            {initialData.levelProgress.next && (
-              <p className="text-xs text-[var(--fg-muted)]">
-                Próximo nível ({initialData.levelProgress.next.name}):{' '}
-                {initialData.levelProgress.missingMilestones.join(' · ')}
-              </p>
-            )}
-          </section>
-
-          <section className="space-y-3">
-            <h2 className="text-sm font-semibold border-b border-[var(--border)] pb-2">
-              Trilha de níveis (independente de domínio militar)
-            </h2>
-            <div className="overflow-x-auto border-y border-[var(--border)] bg-[var(--surface)]">
-              <table className="w-full text-left text-xs">
-                <thead>
-                  <tr className="border-b border-[var(--border)] text-[var(--fg-muted)]">
-                    <th className="py-2 px-3 font-medium">Nível</th>
-                    <th className="py-2 px-3 font-medium">Designação</th>
-                    <th className="py-2 px-3 font-medium text-right">XP mín.</th>
-                    <th className="py-2 px-3 font-medium">Marco obrigatório</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[var(--border)]">
-                  {PEDAGOGICAL_LEVELS.map((lvl) => {
-                    const isCurrent =
-                      lvl.level === initialData.levelProgress.current.level;
-                    return (
-                      <tr
-                        key={lvl.level}
-                        className={isCurrent ? 'bg-[var(--accent)]/10' : ''}
-                      >
-                        <td className="py-2 px-3 font-mono font-semibold">
-                          {lvl.level}
-                        </td>
-                        <td className="py-2 px-3 font-medium">
-                          {lvl.name}
-                          {isCurrent && (
-                            <span className="ml-2 font-mono text-[11px] text-[var(--accent)]">
-                              atual
-                            </span>
-                          )}
-                        </td>
-                        <td className="py-2 px-3 font-mono text-right">
-                          {lvl.minXp}
-                        </td>
-                        <td className="py-2 px-3 text-[var(--fg-muted)]">
-                          {lvl.milestoneLabel}
-                        </td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
-            </div>
-          </section>
-
-          <section className="space-y-3">
-            <h2 className="text-sm font-semibold border-b border-[var(--border)] pb-2">
-              Conquistas verificáveis (
-              {initialData.achievements.filter((a) => a.unlocked).length}/
-              {initialData.achievements.length})
-            </h2>
-            <ul className="divide-y divide-[var(--border)] border-y border-[var(--border)] bg-[var(--surface)]">
-              {initialData.achievements.map((a) => (
-                <li
-                  key={a.code}
-                  className="p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs"
-                >
-                  <div className="space-y-0.5">
-                    <p className="font-semibold text-sm text-[var(--fg)]">
-                      {a.title}
-                    </p>
-                    <p className="text-[var(--fg-muted)]">{a.description}</p>
-                  </div>
-                  <div className="flex items-center gap-3 shrink-0 font-mono">
-                    <span>
-                      {a.current}/{a.target}
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+          <div className="xl:col-span-7 space-y-6">
+            <section className="border border-[var(--border)] border-l-[3px] border-l-[var(--accent)] bg-[var(--surface)] surface-elevated p-6 space-y-3">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <div className="space-y-1">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--tactical)]">
+                    {initialData.levelProgress.current.corps}
+                  </p>
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <h2 className="text-xl font-semibold tracking-tight">
+                      {initialData.levelProgress.current.name}
+                    </h2>
+                    <span className="rounded-[2px] border border-[var(--border-strong)] bg-[var(--surface-elevated)] px-2 py-0.5 font-mono text-[11px] text-[var(--fg-muted)]">
+                      {initialData.levelProgress.current.code}
                     </span>
-                    <Badge variant={a.unlocked ? 'success' : 'neutral'}>
-                      {a.unlocked ? 'Conquistada' : 'Em progresso'}
-                    </Badge>
                   </div>
-                </li>
-              ))}
-            </ul>
-          </section>
+                </div>
+                <p className="font-mono text-2xl font-semibold text-[var(--accent)]">
+                  {initialData.totalXp} XP
+                </p>
+              </div>
+              <Progress value={initialData.levelProgress.xpProgressPct} />
+              {initialData.levelProgress.next && (
+                <p className="text-xs text-[var(--fg-muted)]">
+                  Próxima patente · {initialData.levelProgress.next.name} —{' '}
+                  {initialData.levelProgress.missingMilestones.join(' · ')}
+                </p>
+              )}
+            </section>
 
-          {initialData.recentXp.length > 0 && (
             <section className="space-y-3">
               <h2 className="text-sm font-semibold border-b border-[var(--border)] pb-2">
-                Extrato recente de XP (antifarming)
+                Hierarquia PMBA
               </h2>
-              <ul className="divide-y divide-[var(--border)] border-y border-[var(--border)] bg-[var(--surface)]">
-                {initialData.recentXp.slice(0, 10).map((x) => (
+              <div className="overflow-x-auto border border-[var(--border)] bg-[var(--surface)] surface-panel">
+                <table className="w-full text-left text-xs">
+                  <thead>
+                    <tr className="border-b border-[var(--border)] text-[var(--fg-muted)]">
+                      <th className="py-2.5 px-3 font-medium">Sigla</th>
+                      <th className="py-2.5 px-3 font-medium">Patente</th>
+                      <th className="py-2.5 px-3 font-medium">Quadro</th>
+                      <th className="py-2.5 px-3 font-medium text-right">XP mínimo</th>
+                      <th className="py-2.5 px-3 font-medium">Requisito</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[var(--border)]">
+                    {PEDAGOGICAL_LEVELS.map((lvl) => {
+                      const isCurrent =
+                        lvl.level === initialData.levelProgress.current.level;
+                      return (
+                        <tr
+                          key={lvl.level}
+                          className={isCurrent ? 'bg-[var(--accent)]/10' : ''}
+                        >
+                          <td className="py-2.5 px-3 font-mono font-semibold whitespace-nowrap">
+                            {lvl.code}
+                          </td>
+                          <td className="py-2.5 px-3 font-medium whitespace-nowrap">
+                            {lvl.name}
+                            {isCurrent && (
+                              <span className="ml-2 font-mono text-[11px] text-[var(--accent)]">
+                                atual
+                              </span>
+                            )}
+                          </td>
+                          <td className="py-2.5 px-3 text-[var(--fg-muted)] whitespace-nowrap">
+                            {lvl.corps}
+                          </td>
+                          <td className="py-2.5 px-3 font-mono text-right">
+                            {lvl.minXp}
+                          </td>
+                          <td className="py-2.5 px-3 text-[var(--fg-muted)]">
+                            {lvl.milestoneLabel}
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <div className="xl:col-span-5 space-y-6">
+            <section className="space-y-3">
+              <h2 className="text-sm font-semibold border-b border-[var(--border)] pb-2">
+                Condecorações ·{' '}
+                {initialData.achievements.filter((a) => a.unlocked).length}/
+                {initialData.achievements.length}
+              </h2>
+              <ul className="divide-y divide-[var(--border)] border border-[var(--border)] bg-[var(--surface)] surface-panel">
+                {initialData.achievements.map((a) => (
                   <li
-                    key={x.id}
-                    className="px-3.5 py-2 flex items-center justify-between text-xs font-mono"
+                    key={a.code}
+                    className="p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs"
                   >
-                    <span className="text-[var(--fg-muted)]">
-                      {x.sourceType} · {new Date(x.createdAt).toLocaleString('pt-BR')}
-                    </span>
-                    <span className="font-semibold text-[var(--accent)]">
-                      +{x.xpAmount} XP
-                    </span>
+                    <div className="space-y-0.5">
+                      <p className="font-semibold text-sm text-[var(--fg)]">
+                        {a.title}
+                      </p>
+                      <p className="text-[var(--fg-muted)]">{a.description}</p>
+                    </div>
+                    <div className="flex items-center gap-3 shrink-0 font-mono">
+                      <span>
+                        {a.current}/{a.target}
+                      </span>
+                      <Badge variant={a.unlocked ? 'success' : 'neutral'}>
+                        {a.unlocked ? 'Conquistada' : 'Em progresso'}
+                      </Badge>
+                    </div>
                   </li>
                 ))}
               </ul>
             </section>
-          )}
+
+            {initialData.recentXp.length > 0 && (
+              <section className="space-y-3">
+                <h2 className="text-sm font-semibold border-b border-[var(--border)] pb-2">
+                  Histórico recente de XP
+                </h2>
+                <ul className="divide-y divide-[var(--border)] border border-[var(--border)] bg-[var(--surface)] surface-panel">
+                  {initialData.recentXp.slice(0, 10).map((x) => (
+                    <li
+                      key={x.id}
+                      className="px-3.5 py-2.5 flex items-center justify-between gap-3 text-xs"
+                    >
+                      <span className="text-[var(--fg-muted)]">
+                        {XP_SOURCE_LABELS[x.sourceType] ?? x.sourceType}{' '}
+                        <span className="font-mono text-[11px]">
+                          · {new Date(x.createdAt).toLocaleString('pt-BR')}
+                        </span>
+                      </span>
+                      <span className="font-mono font-semibold text-[var(--accent)] shrink-0">
+                        +{x.xpAmount} XP
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+          </div>
         </div>
       )}
     </div>

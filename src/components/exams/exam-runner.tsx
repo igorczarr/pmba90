@@ -342,36 +342,9 @@ export function ExamRunner({ initialAttemptId }: { initialAttemptId: string }) {
         </div>
       </header>
 
-      {/* Navigator Grid */}
-      <nav aria-label="Navegação de questões" className="border-b border-[var(--border)] pb-3 flex flex-wrap gap-1">
-        {exam.items.map((it, idx) => {
-          const answered = Boolean(it.savedResponse?.selectedLetter);
-          const flagged = Boolean(it.savedResponse?.flaggedForReview);
-          const active = idx === currentIdx;
-          return (
-            <button
-              key={it.questionVersionId}
-              type="button"
-              onClick={() => setCurrentIdx(idx)}
-              className={cn(
-                'h-7 w-7 rounded-[2px] border text-[11px] font-mono font-semibold cursor-pointer',
-                active
-                  ? 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-fg)]'
-                  : flagged
-                    ? 'border-[var(--warning)] bg-[var(--warning)]/20 text-[var(--warning)]'
-                    : answered
-                      ? 'border-[var(--success)]/50 bg-[var(--success)]/15 text-[var(--success)]'
-                      : 'border-[var(--border)] bg-[var(--surface)] text-[var(--fg-muted)] hover:border-[var(--border-strong)]'
-              )}
-            >
-              {it.position}
-            </button>
-          );
-        })}
-      </nav>
-
       {currentItem && (
-        <article className="max-w-3xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 space-y-5">
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+          <article className="xl:col-span-8 border border-[var(--border)] bg-[var(--surface)] surface-panel p-5 sm:p-6 space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-3">
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-mono text-[var(--fg-muted)]">
               <span className="font-semibold text-[var(--fg)]">
@@ -509,7 +482,62 @@ export function ExamRunner({ initialAttemptId }: { initialAttemptId: string }) {
               </Button>
             </div>
           </div>
-        </article>
+          </article>
+
+          <aside className="xl:col-span-4 xl:sticky xl:top-20 border border-[var(--border)] bg-[var(--surface)] surface-panel p-4 space-y-3">
+            <div className="flex items-baseline justify-between border-b border-[var(--border)] pb-2">
+              <h2 className="text-xs font-semibold uppercase tracking-[0.06em] font-mono text-[var(--fg)]">
+                Cartão da prova
+              </h2>
+              <span className="font-mono text-[11px] text-[var(--fg-muted)]">
+                {exam.items.filter((i) => i.savedResponse?.selectedLetter).length}/
+                {exam.items.length}
+              </span>
+            </div>
+
+            <div className="flex flex-wrap gap-3 text-[11px] text-[var(--fg-muted)]">
+              <span className="inline-flex items-center gap-1.5">
+                <span className="h-2.5 w-2.5 rounded-[1px] bg-[var(--accent)]" /> Atual
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="h-2.5 w-2.5 rounded-[1px] border border-[var(--success)]/50 bg-[var(--success)]/20" /> Respondida
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="h-2.5 w-2.5 rounded-[1px] border border-[var(--warning)] bg-[var(--warning)]/25" /> Revisão
+              </span>
+            </div>
+
+            <nav
+              aria-label="Navegação de questões"
+              className="grid grid-cols-8 sm:grid-cols-10 xl:grid-cols-8 gap-1.5"
+            >
+              {exam.items.map((it, idx) => {
+                const answered = Boolean(it.savedResponse?.selectedLetter);
+                const flagged = Boolean(it.savedResponse?.flaggedForReview);
+                const active = idx === currentIdx;
+                return (
+                  <button
+                    key={it.questionVersionId}
+                    type="button"
+                    onClick={() => setCurrentIdx(idx)}
+                    className={cn(
+                      'h-7 w-full rounded-[2px] border text-[11px] font-mono font-semibold cursor-pointer transition-colors',
+                      active
+                        ? 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-fg)]'
+                        : flagged
+                          ? 'border-[var(--warning)] bg-[var(--warning)]/20 text-[var(--warning)]'
+                          : answered
+                            ? 'border-[var(--success)]/50 bg-[var(--success)]/15 text-[var(--success)]'
+                            : 'border-[var(--border)] bg-[var(--surface)] text-[var(--fg-muted)] hover:border-[var(--border-strong)]'
+                    )}
+                  >
+                    {it.position}
+                  </button>
+                );
+              })}
+            </nav>
+          </aside>
+        </div>
       )}
     </div>
   );

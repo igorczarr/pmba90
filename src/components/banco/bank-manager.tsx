@@ -38,13 +38,17 @@ export function BankManager({
   subjects,
   isAdmin,
   summary,
+  initialQuery = '',
 }: {
   subjects: Array<{ id: string; name: string }>;
   isAdmin: boolean;
   summary: BankSummary;
+  initialQuery?: string;
 }) {
   const [items, setItems] = useState<BankQuestionItem[]>([]);
   const [subjectFilter, setSubjectFilter] = useState('');
+  const [searchText, setSearchText] = useState(initialQuery);
+  const [appliedQuery, setAppliedQuery] = useState(initialQuery);
   const [loading, setLoading] = useState(false);
   const [activeTab, setActiveTab] = useState<'catalogo' | 'reportes' | 'importar'>('catalogo');
   const [openReportsCount, setOpenReportsCount] = useState<number>(0);
@@ -68,13 +72,14 @@ export function BankManager({
         includeAllStatuses: 'true',
       });
       if (subjectFilter) qs.set('subjectId', subjectFilter);
+      if (appliedQuery.trim()) qs.set('q', appliedQuery.trim());
       const res = await fetch(`/api/v1/questions?${qs.toString()}`);
       const data = await res.json();
       if (Array.isArray(data.items)) setItems(data.items);
     } finally {
       setLoading(false);
     }
-  }, [subjectFilter]);
+  }, [subjectFilter, appliedQuery]);
 
   useEffect(() => {
     let cancelled = false;
@@ -421,18 +426,53 @@ export function BankManager({
             Questões catalogadas
             <span className="font-mono text-xs text-[var(--fg-muted)]">({items.length})</span>
           </h2>
-          <select
-            value={subjectFilter}
-            onChange={(e) => setSubjectFilter(e.target.value)}
-            className="h-8 rounded-[2px] border border-[var(--border-strong)] bg-[var(--surface)] px-2.5 text-xs"
-          >
-            <option value="">Todas as disciplinas</option>
-            {subjects.map((s) => (
-              <option key={s.id} value={s.id}>
-                {s.name}
-              </option>
-            ))}
-          </select>
+          <div className="flex flex-wrap items-center gap-2">
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                setAppliedQuery(searchText.trim());
+              }}
+              className="flex items-center gap-1.5"
+            >
+              <Input
+                type="search"
+                value={searchText}
+                onChange={(e) => setSearchText(e.target.value)}
+                placeholder="Buscar enunciado ou código..."
+                aria-label="Buscar questões no banco"
+                className="h-8 w-48 sm:w-56 text-xs"
+              />
+              <Button type="submit" size="sm" variant="secondary" className="h-8">
+                Filtrar
+              </Button>
+              {appliedQuery && (
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="ghost"
+                  className="h-8 px-2 text-xs"
+                  onClick={() => {
+                    setSearchText('');
+                    setAppliedQuery('');
+                  }}
+                >
+                  Limpar
+                </Button>
+              )}
+            </form>
+            <select
+              value={subjectFilter}
+              onChange={(e) => setSubjectFilter(e.target.value)}
+              className="h-8 rounded-[2px] border border-[var(--border-strong)] bg-[var(--surface)] px-2.5 text-xs"
+            >
+              <option value="">Todas as disciplinas</option>
+              {subjects.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.name}
+                </option>
+              ))}
+            </select>
+          </div>
         </div>
 
         {loading ? (

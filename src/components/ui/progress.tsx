@@ -23,7 +23,7 @@ export function Progress({
     >
       <div
         className={cn(
-          'h-full rounded-none bg-[var(--accent)] transition-all duration-200',
+          'h-full rounded-none bg-[var(--accent)] transition-[width] duration-300 ease-out',
           barClassName
         )}
         style={{ width: `${clamped}%` }}

@@ -1,5 +1,6 @@
 import { AlertTriangle, Play, RotateCcw } from 'lucide-react';
 import Link from 'next/link';
+import { SectionSubnav } from '@/components/shell/section-subnav';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { getDb } from '@/db';
@@ -17,10 +18,17 @@ export default async function RevisoesPage() {
 
   return (
     <div className="space-y-8">
+      <SectionSubnav
+        activeHref="/revisoes"
+        items={[
+          { href: '/resolver', label: 'Questões' },
+          { href: '/revisoes', label: 'Revisões' },
+        ]}
+      />
       <header className="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--border)] pb-4">
         <div className="space-y-1">
           <p className="font-mono text-xs text-[var(--tactical)]">
-            Agenda de retenção · FSRS-6
+            Agenda de revisões
           </p>
           <h1 className="text-xl font-semibold tracking-tight">
             Central de Revisão Inteligente
@@ -45,7 +53,7 @@ export default async function RevisoesPage() {
           <p className="text-xs text-[var(--fg-muted)]">Itens na fila de hoje</p>
           <p className="text-2xl font-semibold font-mono">{reviewData.dueCount}</p>
           <p className="text-xs text-[var(--fg-muted)]">
-            Habilidades vencidas no FSRS ou com chutes E9 recentes
+            Habilidades no ponto de revisão ou com acertos no chute recentes
           </p>
         </div>
 
@@ -70,7 +78,7 @@ export default async function RevisoesPage() {
           <div className="border-l-2 border-[var(--border-strong)] bg-[var(--surface)] px-5 py-4 space-y-3 text-sm text-[var(--fg-muted)]">
             <p>
               Nenhuma habilidade vencida para revisão agora. Resolva questões
-              inéditas ou um diagnóstico para alimentar o scheduler FSRS.
+              inéditas ou um diagnóstico para montar sua fila de revisões.
             </p>
             <Button asChild variant="secondary" size="sm">
               <Link href="/resolver">Ir para Resolução</Link>

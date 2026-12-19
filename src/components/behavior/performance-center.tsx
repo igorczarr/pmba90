@@ -82,67 +82,67 @@ export function PerformanceCenter({ data }: PerformanceCenterProps) {
   );
 
   return (
-    <div className="space-y-8">
-      <header className="space-y-1 border-b border-[var(--border)] pb-4">
-        <p className="font-mono text-xs text-[var(--tactical)]">
-          Performance Center · Learning Analytics
+    <div className="space-y-9 animate-enter">
+      <header className="space-y-1.5 border-b border-[var(--border)] pb-5">
+        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--tactical)]">
+          Análise de desempenho
         </p>
-        <h1 className="text-xl font-semibold tracking-tight">
+        <h1 className="text-2xl font-semibold tracking-tight">
           Desempenho, Retenção & Prontidão
         </h1>
         <p className="text-sm text-[var(--fg-muted)]">
-          North Star Metric: competências adquiridas em questões inéditas e confirmadas após intervalo (Retained Mastery Gains).
+          Habilidades realmente dominadas em questões inéditas e confirmadas após revisão.
         </p>
       </header>
 
-      {/* North Star + Readiness Index */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 border-y border-[var(--border)] divide-y lg:divide-y-0 lg:divide-x divide-[var(--border)] bg-[var(--surface)]">
-        <div className="lg:col-span-5 p-5 space-y-3">
-          <p className="font-mono text-xs text-[var(--tactical)]">
-            North Star · Retained Mastery Gains
+      {/* Main Summary + Readiness Index */}
+      <section className="grid grid-cols-1 lg:grid-cols-12 border border-[var(--border)] divide-y lg:divide-y-0 lg:divide-x divide-[var(--border)] bg-[var(--surface)] surface-elevated">
+        <div className="lg:col-span-5 p-6 space-y-3">
+          <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--tactical)]">
+            Habilidades dominadas
           </p>
-          <div className="flex items-baseline gap-2">
-            <span className="font-mono text-3xl font-semibold text-[var(--fg)]">
+          <div className="flex items-baseline gap-2.5">
+            <span className="font-mono text-4xl font-semibold tracking-tight text-[var(--fg)]">
               {data.northStar.retainedMasteryGains}
             </span>
             <span className="text-xs text-[var(--fg-muted)]">
-              dominadas (+{data.northStar.consolidatedSkills} consolidadas de {data.northStar.totalSkills})
+              dominadas · {data.northStar.consolidatedSkills} consolidadas de {data.northStar.totalSkills}
             </span>
           </div>
           <p className="text-xs text-[var(--fg-muted)] leading-relaxed">
-            Habilidade só é dominada com ≥ 20 inéditas confiáveis, ≥ 80% em ≥ 3 sessões e retenção FSRS confirmada (reps ≥ 2, estabilidade ≥ 7d).
+            Exige 20 questões inéditas com 80% de acerto em 3 sessões e retenção confirmada em revisão.
           </p>
         </div>
 
-        <div className="lg:col-span-7 p-5 space-y-4">
+        <div className="lg:col-span-7 p-6 space-y-4">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
-              <p className="font-mono text-xs text-[var(--accent)]">
+              <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--accent)]">
                 Índice de prontidão PMBA
               </p>
               <p className="text-xs text-[var(--fg-muted)]">
                 {data.readiness.disclaimer}
               </p>
             </div>
-            <span className="font-mono text-2xl font-semibold text-[var(--accent)]">
+            <span className="font-mono text-3xl font-semibold tracking-tight text-[var(--accent)]">
               {data.readiness.score}/100
             </span>
           </div>
 
-          <div className="space-y-2">
+          <div className="space-y-2.5">
             {data.readiness.components.map((c) => (
               <div key={c.key} className="space-y-1">
                 <div className="flex items-center justify-between text-xs">
                   <span>
                     {c.label}{' '}
                     <span className="font-mono text-[11px] text-[var(--fg-muted)]">
-                      ({c.weightPct}%)
+                      · peso {c.weightPct}%
                     </span>
                   </span>
                   <span className="font-mono">
                     {c.valuePct !== null ? `${c.valuePct}%` : '—'}{' '}
                     <span className="text-[var(--fg-muted)]">
-                      (+{c.contribution})
+                      · +{c.contribution} pts
                     </span>
                   </span>
                 </div>
@@ -174,11 +174,11 @@ export function PerformanceCenter({ data }: PerformanceCenterProps) {
             {data.dimensions.precisionPct !== null ? `${data.dimensions.precisionPct}%` : '—'}
           </p>
           <p className="text-[11px] text-[var(--fg-muted)]">
-            Exclui {data.overview.unseenChutesCount} chutes (E9)
+            Sem {data.overview.unseenChutesCount} chutes
           </p>
         </div>
         <div className="p-4 space-y-1">
-          <p className="text-xs text-[var(--fg-muted)]">Retenção FSRS</p>
+          <p className="text-xs text-[var(--fg-muted)]">Retenção em revisão</p>
           <p className="font-mono text-xl font-semibold">
             {data.dimensions.retentionPct !== null ? `${data.dimensions.retentionPct}%` : '—'}
           </p>
@@ -192,12 +192,12 @@ export function PerformanceCenter({ data }: PerformanceCenterProps) {
           <p className="text-[11px] text-[var(--fg-muted)]">Tempo médio/questão</p>
         </div>
         <div className="p-4 space-y-1 col-span-2 lg:col-span-1">
-          <p className="text-xs text-[var(--fg-muted)]">Consistência (30d)</p>
+          <p className="text-xs text-[var(--fg-muted)]">Constância em 30d</p>
           <p className="font-mono text-xl font-semibold">
             {data.dimensions.consistencyDays30d}d
           </p>
           <p className="text-[11px] text-[var(--fg-muted)]">
-            Streak atual: {data.streak.currentStreak}d
+            Sequência atual: {data.streak.currentStreak}d
           </p>
         </div>
       </section>
@@ -207,7 +207,7 @@ export function PerformanceCenter({ data }: PerformanceCenterProps) {
         <section className="lg:col-span-7 space-y-3">
           <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[var(--border)] pb-2">
             <h2 className="text-sm font-semibold">
-              Heatmap de consistência (90 dias)
+              Frequência nos últimos 90 dias
             </h2>
             <span className="font-mono text-[11px] text-[var(--fg-muted)]">
               Recorde: {data.streak.longestStreak}d
@@ -249,7 +249,7 @@ export function PerformanceCenter({ data }: PerformanceCenterProps) {
 
         <section className="lg:col-span-5 space-y-3">
           <div className="border-b border-[var(--border)] pb-2">
-            <h2 className="text-sm font-semibold">Retenção por janela (FSRS)</h2>
+            <h2 className="text-sm font-semibold">Retenção ao longo do tempo</h2>
           </div>
           <div className="border-y border-[var(--border)] bg-[var(--surface)] overflow-x-auto">
             <table className="w-full text-left text-xs">
@@ -417,7 +417,7 @@ export function PerformanceCenter({ data }: PerformanceCenterProps) {
       {/* Error Intelligence */}
       <section className="space-y-3">
         <div className="border-b border-[var(--border)] pb-2">
-          <h2 className="text-sm font-semibold">Error Intelligence (E1–E9)</h2>
+          <h2 className="text-sm font-semibold">Mapa de causas de erro</h2>
         </div>
 
         <p className="border-l-2 border-[var(--accent)] bg-[var(--surface)] px-4 py-3 text-xs leading-relaxed text-[var(--fg)]">

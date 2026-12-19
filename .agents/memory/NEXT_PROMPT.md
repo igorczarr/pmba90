@@ -1,18 +1,16 @@
 /plan /grill-me
 
-Retomando o projeto **PMBA 90** com memória atualizada em `.agents/memory/{LONG,MEDIUM,SHORT,INTELLIGENCE}.md`.
+Retomando o projeto PMBA 90 com memória atualizada em .agents/memory/{LONG,MEDIUM,SHORT,INTELLIGENCE}.md.
 
-### Estado Verificado da Sessão Anterior
-- **Stack & Banco (Neon PostgreSQL):** Next.js 16.5.2 + Drizzle ORM (24 tabelas Onda 1 aplicadas) + Better Auth + `ts-fsrs` (`FSRS-6` por `skill_id`) + taxonomia `E1`–`E9`.
-- **Acervo real no Neon (`1.550` questões, `4` Provas Oficiais, `30` Simulados, `2.308` itens congelados):**
-  - Provas Oficiais: FCC 2023 (78q), IBFC 2020 (76q), IBFC 2017 (78q) publicadas + FCC 2009 (59q draft).
-  - Simulados Acervo (`storage/`): 2017 (78q), 2019 (79q) publicados + Pós-Edital 2023 (78q draft).
-  - **Banco Comentado Dia a Dia:** `1.000/1.000` questões inéditas comentadas (`data/commented-bank/`, 26 lotes, 12 disciplinas, gabaritos A–E equilibrados).
-  - **30 Simulados congelados:** 01–02 acervo, 03–16 completos 80q, 17–26 por eixo, 27–30 Reta Final 80q.
-- **API/UI dos 3 Bancos:** `/api/v1/exams/catalog`, `/api/v1/exams/[id]/start`, `bankMode` em `/api/v1/practice/sessions`, abas em `/simulados`, seletor em `/resolver` e resumo em `/banco`.
-- **Qualidade & Git:** `python unittest` (2/2), `typecheck`, `lint`, `vitest` (17/17), `next build` e `verify-fast` 100% verdes. Repositório ainda sem commit do Milestone 1 (`HEAD` em `585da28`).
+Estado Verificado da Sessão Anterior (HEAD: 816e78d + Onda C no working tree pronta para commit)
+- **Integridade de Dados (Neon):** corrigidos `KNOWN_RANGES` (`fcc-2023`, `fcc-2009`, `simulado-2017`, `simulado-2019`), `35` `contextText` preservados (`pua_left=0`), backfill idempotente de **48 questões** mantendo UUIDs e reconstrução de **28 simulados (03–30)** com `0` tentativas (`Simulado 21` com `0` intrusas).
+- **BIPL & Briefing Diário:** missão semanal `weekly_precision_50` migrada para semana ISO `America/Bahia` (`YYYY-Www`) com expiração automática de períodos vencidos; criado `daily-briefing.ts` (28 frases diárias, análise de acertos sem chutes e 3 sugestões acionáveis); escala expandida para **18 patentes PMBA** (`Cadete I → Coronel`) e 10 condecorações com léxico natural.
+- **Layout Widescreen & Navegação:** removida sidebar fixa e funis `max-w-3xl`/`max-w-6xl`; canvas `1440px` em grids de 12 colunas (`/`, `/missoes`, `/resolver`, `/simulados/[attemptId]`, `/configuracoes`), header minimalista sem borda inferior (notificações reais do Neon à esquerda, busca funcional `/banco?q=` com atalho `/` no centro, tema e avatar à direita), dock pill único de **5 abas** (`Início`, `Prática`, `Simulados`, `Carreira`, `Configurações` — nome visível apenas na aba ativa) e nova página `/configuracoes` com `PATCH /api/v1/user/profile` (upload `256×256` seguro).
+- **Verificação:** Python unittest **5/5**, Vitest **14/14 arquivos (40/40 testes)**, `lint` e `typecheck` **0 erros / 0 warnings**, `verify-fast` **VERDE** (Secret Scan, TS 5,6s, Build 11,8s).
 
-### Ponto Cego Crítico & Próximo Objetivo
-Antes de avançar para Fase 4 (IA/RAG), há 3 frentes prioritárias: (1) validar runtime real em `localhost:3000` (Better Auth + transação `Pool` em `practice/responses`) e commitar o Milestone 1 com `.gitignore` adequado para `storage/`; (2) corrigir a ausência de `contextText` (textos-base compartilhados de Português) nas provas oficiais extraídas de `storage/` e adicionar botão "Reportar erro" nas questões; (3) decidir se tratamos agora FCC 2012 (OCR) + gabaritos FCC 2009 ou partimos direto para o ciclo de uso diário / Fase 4.
+Pontos Cegos Críticos & Próximo Objetivo
+1. Fazer commits semânticos do working tree da Onda C (hoje ~45 arquivos modificados/novos não commitados sobre `816e78d`) após inspeção visual final em `http://localhost:3000`.
+2. Re-executar `smoke-test-runtime.ts --with-reports --with-behavior` contra `localhost:3000` (e validar `PATCH /api/v1/user/profile` + `GET /api/v1/questions?q=`).
+3. Escolher a próxima frente após consolidar o commit e os 7 dias de uso real: recortes visuais das 4 questões IBFC, enriquecimento das 232 oficiais, gabaritos draft / OCR FCC 2012 ou Fase 4 (Tutor IA + RAG `pgvector`).
 
-Leia `.agents/memory/` na ordem padrão e comece pelo `/grill-me` para alinharmos qual dessas frentes executamos neste ciclo.
+Leia .agents/memory/ na ordem padrão e comece pelo /grill-me para alinharmos o escopo deste próximo ciclo.

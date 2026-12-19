@@ -6,9 +6,16 @@ import { getSessionUser } from '@/lib/auth-guards';
 
 export const dynamic = 'force-dynamic';
 
-export default async function BancoPage() {
+export default async function BancoPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ q?: string }>;
+}) {
   const user = await getSessionUser();
   if (!user) return null;
+
+  const params = await searchParams;
+  const initialQuery = params.q?.trim() ?? '';
 
   const db = getDb();
   const [subjectRows, statsRows] = await Promise.all([
@@ -48,6 +55,8 @@ export default async function BancoPage() {
 
   return (
     <BankManager
+      key={initialQuery}
+      initialQuery={initialQuery}
       subjects={subjectRows}
       isAdmin={user.role === 'admin' || user.role === 'reviewer'}
       summary={{

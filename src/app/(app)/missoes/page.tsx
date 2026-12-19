@@ -1,4 +1,5 @@
 import { MissionsHub } from '@/components/behavior/missions-hub';
+import { SectionSubnav } from '@/components/shell/section-subnav';
 import { getDb } from '@/db';
 import { getSessionUser } from '@/lib/auth-guards';
 import { getMissionsHubData } from '@/modules/behavior/behavior-queries';
@@ -12,5 +13,16 @@ export default async function MissoesPage() {
   const db = getDb();
   const data = await getMissionsHubData(db, user.id);
 
-  return <MissionsHub initialData={data} />;
+  return (
+    <>
+      <SectionSubnav
+        activeHref="/missoes"
+        items={[
+          { href: '/desempenho', label: 'Desempenho' },
+          { href: '/missoes', label: 'Missões & Patentes' },
+        ]}
+      />
+      <MissionsHub initialData={data} />
+    </>
+  );
 }

@@ -1,6 +1,8 @@
+import { and, eq, lte, sql } from 'drizzle-orm';
 import { redirect } from 'next/navigation';
 import type { ReactNode } from 'react';
 import { AppShell } from '@/components/shell/app-shell';
+import type { ShellNotification } from '@/components/shell/nav-items';
 import {
   Card,
   CardContent,
@@ -8,6 +10,8 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
+import { getDb } from '@/db';
+import { questionReports, reviewStates } from '@/db/schema';
 import { getSessionUser } from '@/lib/auth-guards';
 
 export const dynamic = 'force-dynamic';
@@ -39,5 +43,49 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
     redirect('/login');
   }
 
-  return <AppShell user={user}>{children}</AppShell>;
+  const db = getDb();
+  const now = new Date();
+  const isStaff = user.role === 'admin' || user.role === 'reviewer';
+
+  const [reviewCountRows, reportCountRows] = await Promise.all([
+    db
+      .select({ count: sql<number>`count(*)::int` })
+      .from(reviewStates)
+      .where(and(eq(reviewStates.userId, user.id), lte(reviewStates.dueAt, now))),
+    isStaff
+      ? db
+          .select({ count: sql<number>`count(*)::int` })
+          .from(questionReports)
+          .where(eq(questionReports.status, 'open'))
+      : Promise.resolve([{ count: 0 }]),
+  ]);
+
+  const pendingReviewsToday = reviewCountRows[0]?.count ?? 0;
+  const openReportsCount = reportCountRows[0]?.count ?? 0;
+
+  const notifications: ShellNotification[] = [];
+  if (pendingReviewsToday > 0) {
+    notifications.push({
+      id: 'reviews-due',
+      title: `${pendingReviewsToday} ${pendingReviewsToday === 1 ? 'revisão pendente' : 'revisões pendentes'}`,
+      detail: 'Habilidades no ponto ideal de revisão hoje.',
+      href: '/revisoes',
+      tone: 'accent',
+    });
+  }
+  if (openReportsCount > 0) {
+    notifications.push({
+      id: 'open-reports',
+      title: `${openReportsCount} ${openReportsCount === 1 ? 'reporte aberto' : 'reportes abertos'}`,
+      detail: 'Questões aguardando triagem no banco.',
+      href: '/banco',
+      tone: 'warning',
+    });
+  }
+
+  return (
+    <AppShell user={user} notifications={notifications}>
+      {children}
+    </AppShell>
+  );
 }

@@ -371,7 +371,7 @@ export function QuestionRunner({
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div className="space-y-1">
             <p className="font-mono text-xs text-[var(--tactical)]">
-              {initialMode === 'review' ? 'Revisão · FSRS-6' : 'Prática dirigida'}
+              {initialMode === 'review' ? 'Revisão agendada' : 'Prática dirigida'}
             </p>
             <h1 className="text-xl font-semibold tracking-tight">
               {initialMode === 'review'
@@ -490,16 +490,17 @@ export function QuestionRunner({
       )}
 
       {currentItem && (
-        <div className="max-w-3xl space-y-6">
-          {currentItem.reviewNotice && (
-            <div className="flex items-center gap-2 border-l-2 border-[var(--warning)] bg-[var(--warning)]/10 px-4 py-2.5 text-xs text-[var(--warning)]">
-              <AlertTriangle className="h-4 w-4 shrink-0" />
-              <span>{currentItem.reviewNotice}</span>
-            </div>
-          )}
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+          {/* Left column (7/12): Question sheet */}
+          <div className="xl:col-span-7 space-y-4">
+            {currentItem.reviewNotice && (
+              <div className="flex items-center gap-2 border-l-2 border-[var(--warning)] bg-[var(--warning)]/10 px-4 py-2.5 text-xs text-[var(--warning)]">
+                <AlertTriangle className="h-4 w-4 shrink-0" />
+                <span>{currentItem.reviewNotice}</span>
+              </div>
+            )}
 
-          {/* Question Sheet */}
-          <article className="border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 space-y-5">
+            <article className="border border-[var(--border)] bg-[var(--surface)] surface-panel p-5 sm:p-6 space-y-5">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-3">
               <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-mono text-[var(--fg-muted)]">
                 <span
@@ -610,15 +611,27 @@ export function QuestionRunner({
                 );
               })}
             </div>
+            </article>
+          </div>
 
-            {/* Mandatory Confidence Bar */}
-            {!feedback && (
-              <div className="pt-4 border-t border-[var(--border)] space-y-3">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-xs font-medium text-[var(--fg-muted)]">
-                    Confiança antes de confirmar (obrigatório):
+          {/* Right column (5/12): Response panel or feedback side-by-side */}
+          <aside className="xl:col-span-5 xl:sticky xl:top-20 space-y-4">
+            {!feedback ? (
+              <section className="border border-[var(--border)] bg-[var(--surface)] surface-panel p-5 space-y-5">
+                <div className="flex items-baseline justify-between gap-2 border-b border-[var(--border)] pb-3">
+                  <h2 className="text-sm font-semibold tracking-tight">
+                    Registro de resposta
+                  </h2>
+                  <span className="font-mono text-xs text-[var(--fg-muted)]">
+                    Questão {currentIdx + 1} de {items.length}
                   </span>
-                  <div className="grid grid-cols-2 sm:flex gap-1.5">
+                </div>
+
+                <div className="space-y-2.5">
+                  <span className="block text-xs font-medium text-[var(--fg-muted)]">
+                    Confiança antes de confirmar
+                  </span>
+                  <div className="grid grid-cols-2 gap-2">
                     {CONFIDENCE_LEVELS.map((c) => (
                       <Button
                         key={c.level}
@@ -635,31 +648,28 @@ export function QuestionRunner({
                   </div>
                 </div>
 
-                <div className="flex justify-end">
-                  <Button
-                    type="button"
-                    disabled={
-                      !selectedLetter || !confidenceLevel || submitting
-                    }
-                    onClick={() => void handleConfirmResponse()}
-                  >
-                    {submitting ? 'Registrando...' : 'Confirmar resposta'}
-                  </Button>
-                </div>
-              </div>
-            )}
-          </article>
+                <Button
+                  type="button"
+                  className="w-full"
+                  disabled={!selectedLetter || !confidenceLevel || submitting}
+                  onClick={() => void handleConfirmResponse()}
+                >
+                  {submitting ? 'Registrando...' : 'Confirmar resposta'}
+                </Button>
 
-          {/* Pedagogical Feedback Layer */}
-          {feedback && (
-            <section
-              className={cn(
-                'border border-[var(--border)] border-t-2 bg-[var(--surface)] p-5 sm:p-6 space-y-5 text-sm',
-                feedback.isCorrect
-                  ? 'border-t-[var(--success)]'
-                  : 'border-t-[var(--danger)]'
-              )}
-            >
+                <p className="border-t border-[var(--border)] pt-3 font-mono text-[11px] text-[var(--fg-muted)]">
+                  Atalhos: A–E alternativa · 1–4 confiança · Enter confirma
+                </p>
+              </section>
+            ) : (
+              <section
+                className={cn(
+                  'border border-[var(--border)] border-t-2 bg-[var(--surface)] surface-panel p-5 sm:p-6 space-y-5 text-sm',
+                  feedback.isCorrect
+                    ? 'border-t-[var(--success)]'
+                    : 'border-t-[var(--danger)]'
+                )}
+              >
               <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border)]">
                 <div className="flex items-center gap-2">
                   {feedback.isCorrect ? (
@@ -683,7 +693,7 @@ export function QuestionRunner({
                     <>
                       <span>·</span>
                       <span>
-                        FSRS {feedback.fsrs.skillCode}: próximo em {feedback.fsrs.scheduledDays}d
+                        Próxima revisão de {feedback.fsrs.skillCode} em {feedback.fsrs.scheduledDays}d
                       </span>
                     </>
                   )}
@@ -760,7 +770,7 @@ export function QuestionRunner({
                   <div className="flex items-center gap-2">
                     <AlertCircle className="h-4 w-4 text-[var(--warning)]" />
                     <span className="text-xs font-semibold">
-                      Classificação pedagógica do erro (E1–E9)
+                      Causa do erro
                     </span>
                   </div>
                   {diagnosisSaved && (
@@ -835,8 +845,9 @@ export function QuestionRunner({
                   </Button>
                 )}
               </div>
-            </section>
-          )}
+              </section>
+            )}
+          </aside>
         </div>
       )}
     </div>

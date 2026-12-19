@@ -2,6 +2,7 @@ import { asc, eq, sql } from 'drizzle-orm';
 import { getDb } from '@/db';
 import { questions, subjects } from '@/db/schema';
 import { QuestionRunner } from '@/components/practice/question-runner';
+import { SectionSubnav } from '@/components/shell/section-subnav';
 
 export const dynamic = 'force-dynamic';
 
@@ -44,16 +45,25 @@ export default async function ResolverPage({
         : 'practice';
 
   return (
-    <QuestionRunner
-      subjects={subjectRows.map((s) => ({
-        id: s.id,
-        name: s.name,
-        publishedQuestionsCount: countMap.get(s.id) ?? 0,
-      }))}
-      initialMode={initialMode}
-      autoStart={params.autostart === '1' || initialMode === 'mission'}
-      initialSubjectId={params.subjectId ?? ''}
-      recommendationId={params.recommendationId}
-    />
+    <>
+      <SectionSubnav
+        activeHref="/resolver"
+        items={[
+          { href: '/resolver', label: 'Questões' },
+          { href: '/revisoes', label: 'Revisões' },
+        ]}
+      />
+      <QuestionRunner
+        subjects={subjectRows.map((s) => ({
+          id: s.id,
+          name: s.name,
+          publishedQuestionsCount: countMap.get(s.id) ?? 0,
+        }))}
+        initialMode={initialMode}
+        autoStart={params.autostart === '1' || initialMode === 'mission'}
+        initialSubjectId={params.subjectId ?? ''}
+        recommendationId={params.recommendationId}
+      />
+    </>
   );
 }
