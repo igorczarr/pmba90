@@ -22,7 +22,7 @@ export default async function MissoesPage() {
           { href: '/missoes', label: 'Missões & Patentes' },
         ]}
       />
-      <MissionsHub initialData={data} />
+      <MissionsHub initialData={data} userName={user.name} />
     </>
   );
 }

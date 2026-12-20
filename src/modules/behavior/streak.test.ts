@@ -4,6 +4,7 @@ import {
   countWeeklyNovelReliable,
   toBahiaIsoWeekKey,
   type StreakResponseInput,
+  type StreakStudyInput,
 } from './streak';
 
 function makeQualified(isoDate: string, count: number): StreakResponseInput[] {
@@ -99,6 +100,100 @@ describe('computeStreakAndHeatmap', () => {
 
     expect(res.currentStreak).toBe(0);
     expect(res.longestStreak).toBe(2);
+  });
+
+  it('valida dia apenas estudado (leitura ou resumo) e diferencia activityKind', () => {
+    const now = new Date('2026-12-19T15:00:00Z');
+    const studyActivities: StreakStudyInput[] = [
+      { studiedAt: new Date('2026-12-19T13:00:00Z'), kind: 'lesson_read' },
+    ];
+
+    const res = computeStreakAndHeatmap({
+      responses: [],
+      submittedExams: [],
+      studyActivities,
+      scheduledRestWeekday: null,
+      now,
+    });
+
+    expect(res.todayValid).toBe(true);
+    expect(res.todayStudied).toBe(true);
+    expect(res.todayPracticed).toBe(false);
+    expect(res.todayStudyCount).toBe(1);
+    expect(res.currentStreak).toBe(1);
+    expect(res.dailyHeatmap90d.at(-1)?.activityKind).toBe('studied');
+    expect(res.totalStudiedDays90d).toBe(1);
+    expect(res.totalPracticedDays90d).toBe(0);
+    expect(res.totalBothDays90d).toBe(0);
+    expect(res.totalActiveDays90d).toBe(1);
+  });
+
+  it('conta dia estudado + praticado como both e calcula totais de 90d', () => {
+    const now = new Date('2026-12-19T15:00:00Z'); // sábado
+    const res = computeStreakAndHeatmap({
+      responses: [
+        ...makeQualified('2026-12-19T14:00:00Z', 5), // sábado: both
+        ...makeQualified('2026-12-18T14:00:00Z', 5), // sexta: practiced
+      ],
+      submittedExams: [],
+      studyActivities: [
+        { studiedAt: new Date('2026-12-19T12:00:00Z'), kind: 'note_saved' },
+        { studiedAt: new Date('2026-12-17T12:00:00Z'), kind: 'lesson_read' }, // quinta: studied
+      ],
+      scheduledRestWeekday: null,
+      now,
+    });
+
+    expect(res.todayStudied).toBe(true);
+    expect(res.todayPracticed).toBe(true);
+    expect(res.dailyHeatmap90d.at(-1)?.activityKind).toBe('both');
+    expect(res.dailyHeatmap90d.at(-2)?.activityKind).toBe('practiced');
+    expect(res.dailyHeatmap90d.at(-3)?.activityKind).toBe('studied');
+    expect(res.totalStudiedDays90d).toBe(2);
+    expect(res.totalPracticedDays90d).toBe(2);
+    expect(res.totalBothDays90d).toBe(1);
+    expect(res.totalActiveDays90d).toBe(3);
+    expect(res.currentStreak).toBe(3);
+  });
+
+  it('preserva sequência mista (estudo -> descanso -> prática -> ambos)', () => {
+    // 2026-12-15 terça, 14 segunda, 13 domingo (descanso = 0), 12 sábado
+    const now = new Date('2026-12-15T15:00:00Z');
+    const res = computeStreakAndHeatmap({
+      responses: [
+        ...makeQualified('2026-12-15T14:00:00Z', 5), // terça: both
+        ...makeQualified('2026-12-14T14:00:00Z', 5), // segunda: practiced
+      ],
+      submittedExams: [],
+      studyActivities: [
+        { studiedAt: new Date('2026-12-15T12:00:00Z'), kind: 'lesson_read' }, // terça
+        { studiedAt: new Date('2026-12-12T12:00:00Z'), kind: 'note_saved' }, // sábado: studied
+      ],
+      scheduledRestWeekday: 0,
+      now,
+    });
+
+    expect(res.currentStreak).toBe(3);
+    expect(res.longestStreak).toBe(3);
+    const sunday = res.dailyHeatmap90d.find((d) => d.date === '2026-12-13');
+    expect(sunday?.activityKind).toBe('rest');
+  });
+
+  it('deduplica eventos idênticos de estudo no mesmo minuto', () => {
+    const now = new Date('2026-12-19T15:00:00Z');
+    const res = computeStreakAndHeatmap({
+      responses: [],
+      submittedExams: [],
+      studyActivities: [
+        { studiedAt: new Date('2026-12-19T12:00:10Z'), kind: 'lesson_read' },
+        { studiedAt: new Date('2026-12-19T12:00:45Z'), kind: 'lesson_read' },
+      ],
+      scheduledRestWeekday: null,
+      now,
+    });
+
+    expect(res.todayStudyCount).toBe(1);
+    expect(res.dailyHeatmap90d.at(-1)?.studyCount).toBe(1);
   });
 });
 

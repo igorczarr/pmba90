@@ -1,10 +1,11 @@
-import { and, desc, eq, lte, ne, or, sql } from 'drizzle-orm';
+import { and, desc, eq, inArray, lte, ne, or, sql } from 'drizzle-orm';
 import type { Database } from '@/db';
 import {
   achievementAwards,
   attemptResponses,
   attempts,
   errorDiagnoses,
+  learningEvents,
   missionRecords,
   questionSkillMap,
   questions,
@@ -15,6 +16,7 @@ import {
   subtopics,
   topics,
   userStudyProfiles,
+  userStudyProgress,
   xpLedger,
 } from '@/db/schema';
 import {
@@ -43,6 +45,7 @@ import {
 } from './performance-intelligence';
 import { PROFILE_PRESETS, type StudyProfileTier } from './profile-schema';
 import {
+  type StreakStudyInput,
   type StreakSummary,
   computeStreakAndHeatmap,
   countWeeklyNovelReliable,
@@ -174,6 +177,8 @@ export async function loadCoreBehaviorState(
     subjectRows,
     skillQuestionCounts,
     seenQuestionRows,
+    studyProgressRows,
+    studyEventRows,
   ] = await Promise.all([
     getOrCreateStudyProfile(db, userId),
     getUserAnalyticsOverview(db, userId),
@@ -273,6 +278,29 @@ export async function loadCoreBehaviorState(
       .select({ questionId: attemptResponses.questionId })
       .from(attemptResponses)
       .where(eq(attemptResponses.userId, userId)),
+    db
+      .select({
+        lessonReadAt: userStudyProgress.lessonReadAt,
+        noteCompletedAt: userStudyProgress.noteCompletedAt,
+      })
+      .from(userStudyProgress)
+      .where(eq(userStudyProgress.userId, userId)),
+    db
+      .select({
+        eventType: learningEvents.eventType,
+        occurredAt: learningEvents.occurredAt,
+        result: learningEvents.result,
+      })
+      .from(learningEvents)
+      .where(
+        and(
+          eq(learningEvents.userId, userId),
+          inArray(learningEvents.eventType, [
+            'study_lesson_read',
+            'study_note_saved',
+          ])
+        )
+      ),
   ]);
 
   const seenSet = new Set(seenQuestionRows.map((s) => s.questionId));
@@ -326,6 +354,31 @@ export async function loadCoreBehaviorState(
     .filter((e) => e.submittedAt !== null)
     .map((e) => ({ submittedAt: e.submittedAt! }));
 
+  const studyActivities: StreakStudyInput[] = [];
+  for (const row of studyProgressRows) {
+    if (row.lessonReadAt) {
+      studyActivities.push({ studiedAt: row.lessonReadAt, kind: 'lesson_read' });
+    }
+    if (row.noteCompletedAt) {
+      studyActivities.push({
+        studiedAt: row.noteCompletedAt,
+        kind: 'note_saved',
+      });
+    }
+  }
+  for (const ev of studyEventRows) {
+    if (ev.eventType === 'study_lesson_read') {
+      studyActivities.push({ studiedAt: ev.occurredAt, kind: 'lesson_read' });
+    } else if (ev.eventType === 'study_note_saved') {
+      const resultObj = ev.result;
+      const wordCount = Number(resultObj?.wordCount ?? 0);
+      const recallCount = Number(resultObj?.recallCount ?? 0);
+      if (wordCount >= 30 || recallCount >= 1) {
+        studyActivities.push({ studiedAt: ev.occurredAt, kind: 'note_saved' });
+      }
+    }
+  }
+
   const streak = computeStreakAndHeatmap({
     responses: respRows.map((r) => ({
       answeredAt: r.answeredAt,
@@ -335,6 +388,7 @@ export async function loadCoreBehaviorState(
       attemptMode: r.attemptMode,
     })),
     submittedExams: validSubmittedExams,
+    studyActivities,
     scheduledRestWeekday: profile.scheduledRestWeekday,
     now,
   });

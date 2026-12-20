@@ -10,31 +10,55 @@ export interface StreakExamInput {
   submittedAt: Date;
 }
 
+export interface StreakStudyInput {
+  studiedAt: Date;
+  kind: 'lesson_read' | 'note_saved';
+}
+
 export type HeatmapDayStatus = 'empty' | 'partial' | 'valid' | 'rest';
+
+export type HeatmapActivityKind =
+  | 'both'
+  | 'practiced'
+  | 'studied'
+  | 'partial'
+  | 'rest'
+  | 'empty';
 
 export interface HeatmapDay {
   date: string; // YYYY-MM-DD in America/Bahia
   count: number;
   qualifiedCount: number;
+  studyCount: number;
+  studied: boolean;
+  practiced: boolean;
   reliableAccuracy: number | null;
   status: HeatmapDayStatus;
+  activityKind: HeatmapActivityKind;
 }
 
 export interface StreakSummary {
   currentStreak: number;
   longestStreak: number;
   todayValid: boolean;
+  todayStudied: boolean;
+  todayPracticed: boolean;
+  todayStudyCount: number;
   todayQualifiedCount: number;
   todayTargetForStreak: number;
   todayIsScheduledRest: boolean;
   nextMilestone: number | null;
   achievedMilestones: number[];
   activeLearningDays30d: number;
+  totalStudiedDays90d: number;
+  totalPracticedDays90d: number;
+  totalBothDays90d: number;
+  totalActiveDays90d: number;
   dailyHeatmap90d: HeatmapDay[];
 }
 
 export const STREAK_MIN_QUALIFIED_PER_DAY = 5;
-export const STREAK_MILESTONES = [3, 7, 14, 30, 60, 100, 180] as const;
+export const STREAK_MILESTONES = [3, 7, 14, 30, 60, 90, 100, 180] as const;
 
 const BAHIA_OFFSET_MS = -3 * 60 * 60 * 1000; // UTC-3 (sem horário de verão)
 
@@ -97,6 +121,7 @@ export function countWeeklyNovelReliable(
 interface DayAgg {
   count: number;
   qualifiedCount: number;
+  studyCount: number;
   reliableTotal: number;
   reliableCorrect: number;
   hasSubmittedExam: boolean;
@@ -105,6 +130,7 @@ interface DayAgg {
 export function computeStreakAndHeatmap(input: {
   responses: StreakResponseInput[];
   submittedExams: StreakExamInput[];
+  studyActivities?: StreakStudyInput[];
   scheduledRestWeekday: number | null;
   now?: Date;
 }): StreakSummary {
@@ -119,6 +145,7 @@ export function computeStreakAndHeatmap(input: {
     const created: DayAgg = {
       count: 0,
       qualifiedCount: 0,
+      studyCount: 0,
       reliableTotal: 0,
       reliableCorrect: 0,
       hasSubmittedExam: false,
@@ -152,15 +179,37 @@ export function computeStreakAndHeatmap(input: {
     agg.hasSubmittedExam = true;
   }
 
-  const isDayValid = (agg: DayAgg | undefined): boolean => {
+  const seenStudyKeys = new Set<string>();
+  for (const st of input.studyActivities ?? []) {
+    const key = toBahiaDateKey(st.studiedAt);
+    const minuteBucket = Math.floor(st.studiedAt.getTime() / 60000);
+    const dedupeKey = `${key}|${st.kind}|${minuteBucket}`;
+    if (seenStudyKeys.has(dedupeKey)) continue;
+    seenStudyKeys.add(dedupeKey);
+    const agg = ensureDay(key);
+    agg.studyCount += 1;
+  }
+
+  const isDayPracticed = (agg: DayAgg | undefined): boolean => {
     if (!agg) return false;
     return (
       agg.qualifiedCount >= STREAK_MIN_QUALIFIED_PER_DAY || agg.hasSubmittedExam
     );
   };
 
+  const isDayStudied = (agg: DayAgg | undefined): boolean => {
+    if (!agg) return false;
+    return agg.studyCount >= 1;
+  };
+
+  const isDayValid = (agg: DayAgg | undefined): boolean =>
+    isDayPracticed(agg) || isDayStudied(agg);
+
   const todayAgg = byDay.get(todayKey);
-  const todayValid = isDayValid(todayAgg);
+  const todayStudied = isDayStudied(todayAgg);
+  const todayPracticed = isDayPracticed(todayAgg);
+  const todayValid = todayStudied || todayPracticed;
+  const todayStudyCount = todayAgg?.studyCount ?? 0;
   const todayQualifiedCount = todayAgg?.qualifiedCount ?? 0;
   const todayIsScheduledRest =
     input.scheduledRestWeekday !== null &&
@@ -171,7 +220,9 @@ export function computeStreakAndHeatmap(input: {
   for (let offset = -89; offset <= 0; offset += 1) {
     const dateKey = addDaysToKey(todayKey, offset);
     const agg = byDay.get(dateKey);
-    const valid = isDayValid(agg);
+    const studied = isDayStudied(agg);
+    const practiced = isDayPracticed(agg);
+    const valid = studied || practiced;
     const isRest =
       !valid &&
       input.scheduledRestWeekday !== null &&
@@ -182,15 +233,26 @@ export function computeStreakAndHeatmap(input: {
     else if (isRest) status = 'rest';
     else if ((agg?.count ?? 0) > 0) status = 'partial';
 
+    let activityKind: HeatmapActivityKind = 'empty';
+    if (studied && practiced) activityKind = 'both';
+    else if (practiced) activityKind = 'practiced';
+    else if (studied) activityKind = 'studied';
+    else if (isRest) activityKind = 'rest';
+    else if ((agg?.count ?? 0) > 0) activityKind = 'partial';
+
     dailyHeatmap90d.push({
       date: dateKey,
       count: agg?.count ?? 0,
       qualifiedCount: agg?.qualifiedCount ?? 0,
+      studyCount: agg?.studyCount ?? 0,
+      studied,
+      practiced,
       reliableAccuracy:
         agg && agg.reliableTotal > 0
           ? Number((agg.reliableCorrect / agg.reliableTotal).toFixed(4))
           : null,
       status,
+      activityKind,
     });
   }
 
@@ -263,6 +325,14 @@ export function computeStreakAndHeatmap(input: {
   const activeLearningDays30d = dailyHeatmap90d
     .slice(-30)
     .filter((d) => d.status === 'valid').length;
+  const totalStudiedDays90d = dailyHeatmap90d.filter((d) => d.studied).length;
+  const totalPracticedDays90d = dailyHeatmap90d.filter((d) => d.practiced).length;
+  const totalBothDays90d = dailyHeatmap90d.filter(
+    (d) => d.studied && d.practiced
+  ).length;
+  const totalActiveDays90d = dailyHeatmap90d.filter(
+    (d) => d.status === 'valid'
+  ).length;
 
   const achievedMilestones = STREAK_MILESTONES.filter(
     (m) => longestStreak >= m
@@ -274,12 +344,19 @@ export function computeStreakAndHeatmap(input: {
     currentStreak,
     longestStreak,
     todayValid,
+    todayStudied,
+    todayPracticed,
+    todayStudyCount,
     todayQualifiedCount,
     todayTargetForStreak: STREAK_MIN_QUALIFIED_PER_DAY,
     todayIsScheduledRest,
     nextMilestone,
     achievedMilestones: [...achievedMilestones],
     activeLearningDays30d,
+    totalStudiedDays90d,
+    totalPracticedDays90d,
+    totalBothDays90d,
+    totalActiveDays90d,
     dailyHeatmap90d,
   };
 }

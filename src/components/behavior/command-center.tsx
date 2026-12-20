@@ -1,7 +1,14 @@
 'use client';
 
 import { useState } from 'react';
-import { ArrowRight, CalendarCheck2, Play, Repeat2, RotateCcw } from 'lucide-react';
+import {
+  ArrowRight,
+  CalendarCheck2,
+  Play,
+  Repeat2,
+  RotateCcw,
+  Share2,
+} from 'lucide-react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Badge } from '@/components/ui/badge';
@@ -13,6 +20,9 @@ import {
   StudySuggestionsPanel,
 } from '@/components/behavior/daily-briefing-panel';
 import { RankInsignia } from '@/components/behavior/rank-insignia';
+import { ShareCardModal } from '@/components/behavior/share-card-modal';
+import type { ShareCardPayload } from '@/lib/share-card-text';
+import type { HeatmapActivityKind } from '@/modules/behavior/streak';
 import type { DailyBriefingDTO } from '@/modules/behavior/daily-briefing';
 import type { MissionBlockSpec } from '@/db/schema';
 import { cn } from '@/lib/utils';
@@ -40,10 +50,18 @@ export interface CommandCenterProps {
       currentStreak: number;
       longestStreak: number;
       todayValid: boolean;
+      todayStudied: boolean;
+      todayPracticed: boolean;
+      todayStudyCount: number;
       todayQualifiedCount: number;
       todayTargetForStreak: number;
       todayIsScheduledRest: boolean;
       nextMilestone: number | null;
+      activeLearningDays30d: number;
+      totalStudiedDays90d: number;
+      totalPracticedDays90d: number;
+      totalBothDays90d: number;
+      recentDays14d: Array<{ date: string; activityKind: HeatmapActivityKind }>;
     };
     gamification: {
       totalXp: number;
@@ -106,6 +124,7 @@ export function CommandCenter({
   );
   const [useAlternative, setUseAlternative] = useState(false);
   const [loadingWindow, setLoadingWindow] = useState(false);
+  const [sharePayload, setSharePayload] = useState<ShareCardPayload | null>(null);
 
   async function handleSelectWindow(minutes: number) {
     setSelectedMinutes(minutes);
@@ -197,18 +216,70 @@ export function CommandCenter({
         aria-label="Indicadores principais"
         className="grid grid-cols-2 lg:grid-cols-4 border border-[var(--border)] bg-[var(--surface)] surface-panel divide-y lg:divide-y-0 lg:divide-x divide-[var(--border)]"
       >
-        <div className="p-4 sm:p-5 space-y-1">
-          <p className="text-[11px] font-medium text-[var(--fg-muted)]">Sequência</p>
-          <p className="font-mono text-2xl font-semibold tracking-tight">
+        <div className="p-4 sm:p-5 space-y-1.5">
+          <div className="flex items-center justify-between gap-2">
+            <p className="text-[11px] font-medium text-[var(--fg-muted)]">Sequência</p>
+            <button
+              type="button"
+              aria-label="Compartilhar sequência"
+              title="Compartilhar sequência"
+              onClick={() =>
+                setSharePayload({
+                  kind: 'streak',
+                  userName,
+                  currentStreak: data.streak.currentStreak,
+                  longestStreak: data.streak.longestStreak,
+                  totalStudiedDays90d: data.streak.totalStudiedDays90d,
+                  totalPracticedDays90d: data.streak.totalPracticedDays90d,
+                  totalBothDays90d: data.streak.totalBothDays90d,
+                  activeLearningDays30d: data.streak.activeLearningDays30d,
+                  todayStudied: data.streak.todayStudied,
+                  todayPracticed: data.streak.todayPracticed,
+                  rankName: data.gamification.level.name,
+                  rankCode: data.gamification.level.code,
+                  recentDays: data.streak.recentDays14d,
+                })
+              }
+              className="p-1 -m-1 rounded-[2px] text-[var(--fg-muted)] hover:text-[var(--accent)] hover:bg-[var(--surface-elevated)] cursor-pointer transition-colors"
+            >
+              <Share2 className="h-3.5 w-3.5" />
+            </button>
+          </div>
+          <p className="font-mono text-2xl font-semibold tracking-tight tabular-nums">
             {data.streak.currentStreak}d
             {data.streak.todayIsScheduledRest && !data.streak.todayValid && (
               <span className="ml-2 font-sans text-[11px] font-normal text-[var(--tactical)]">
-                descanso programado
+                descanso
               </span>
             )}
           </p>
-          <p className="text-[11px] text-[var(--fg-muted)]">
-            Hoje: {data.streak.todayQualifiedCount}/{data.streak.todayTargetForStreak} questões válidas
+          <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+            <span
+              className={cn(
+                'rounded-[2px] border px-1.5 py-0.5 font-mono text-[10px] leading-none',
+                data.streak.todayStudied
+                  ? 'border-[var(--tactical)] bg-[var(--tactical)]/15 text-[var(--tactical)]'
+                  : 'border-[var(--border)] text-[var(--fg-muted)]'
+              )}
+            >
+              Estudo {data.streak.todayStudied ? '✓' : '·'}
+            </span>
+            <span
+              className={cn(
+                'rounded-[2px] border px-1.5 py-0.5 font-mono text-[10px] leading-none',
+                data.streak.todayPracticed
+                  ? 'border-[var(--success)] bg-[var(--success)]/15 text-[var(--success)]'
+                  : 'border-[var(--border)] text-[var(--fg-muted)]'
+              )}
+            >
+              Prática{' '}
+              {data.streak.todayPracticed
+                ? '✓'
+                : `${data.streak.todayQualifiedCount}/${data.streak.todayTargetForStreak}`}
+            </span>
+          </div>
+          <p className="font-mono text-[10px] text-[var(--fg-muted)] tabular-nums">
+            90d: {data.streak.totalStudiedDays90d}d estud. · {data.streak.totalPracticedDays90d}d prat.
           </p>
         </div>
         <div className="p-4 sm:p-5 space-y-1">
@@ -233,8 +304,31 @@ export function CommandCenter({
             size="md"
             active
           />
-          <div className="min-w-0 space-y-1">
-            <p className="text-[11px] font-medium text-[var(--fg-muted)]">Patente</p>
+          <div className="min-w-0 flex-1 space-y-1">
+            <div className="flex items-center justify-between gap-2">
+              <p className="text-[11px] font-medium text-[var(--fg-muted)]">Patente</p>
+              <button
+                type="button"
+                aria-label="Compartilhar patente"
+                title="Compartilhar patente"
+                onClick={() =>
+                  setSharePayload({
+                    kind: 'rank',
+                    userName,
+                    level: data.gamification.level.level,
+                    code: data.gamification.level.code,
+                    name: data.gamification.level.name,
+                    corps: data.gamification.level.corps,
+                    totalXp: data.gamification.totalXp,
+                    currentStreak: data.streak.currentStreak,
+                    nextRankName: data.gamification.nextLevel?.name ?? null,
+                  })
+                }
+                className="p-1 -m-1 rounded-[2px] text-[var(--fg-muted)] hover:text-[var(--accent)] hover:bg-[var(--surface-elevated)] cursor-pointer transition-colors"
+              >
+                <Share2 className="h-3.5 w-3.5" />
+              </button>
+            </div>
             <div className="flex flex-wrap items-center gap-2 leading-tight">
               <p className="font-display text-lg sm:text-xl font-semibold tracking-tight text-[var(--fg)]">
                 {data.gamification.level.name}
@@ -479,9 +573,38 @@ export function CommandCenter({
                   <li key={m.id} className="py-3 first:pt-1 last:pb-0 space-y-1.5">
                     <div className="flex items-center justify-between gap-2 text-xs">
                       <span className="font-medium">{m.title}</span>
-                      <span className="font-mono text-[var(--fg-muted)]">
-                        {m.currentCount}/{m.targetCount} · +{m.xpReward} XP
-                      </span>
+                      <div className="flex items-center gap-2 shrink-0">
+                        <span className="font-mono text-[var(--fg-muted)]">
+                          {m.currentCount}/{m.targetCount} · +{m.xpReward} XP
+                        </span>
+                        <button
+                          type="button"
+                          aria-label={`Compartilhar meta ${m.title}`}
+                          title="Compartilhar meta"
+                          onClick={() =>
+                            setSharePayload({
+                              kind: 'goal',
+                              userName,
+                              scopeLabel:
+                                m.scope === 'daily'
+                                  ? 'Diária'
+                                  : m.scope === 'weekly'
+                                    ? 'Semanal'
+                                    : 'Domínio',
+                              title: m.title,
+                              description: m.description,
+                              currentCount: m.currentCount,
+                              targetCount: m.targetCount,
+                              xpReward: m.xpReward,
+                              completed: m.status === 'completed',
+                              currentStreak: data.streak.currentStreak,
+                            })
+                          }
+                          className="p-1 rounded-[2px] text-[var(--fg-muted)] hover:text-[var(--accent)] hover:bg-[var(--surface-elevated)] cursor-pointer transition-colors"
+                        >
+                          <Share2 className="h-3.5 w-3.5" />
+                        </button>
+                      </div>
                     </div>
                     <p className="text-xs text-[var(--fg-muted)]">{m.description}</p>
                     <Progress
@@ -499,6 +622,11 @@ export function CommandCenter({
           </section>
         </div>
       </div>
+
+      <ShareCardModal
+        payload={sharePayload}
+        onClose={() => setSharePayload(null)}
+      />
     </div>
   );
 }

@@ -1,11 +1,17 @@
 'use client';
 
 import { useState } from 'react';
-import { CheckCircle2, Plus, Trash2 } from 'lucide-react';
+import { CheckCircle2, Plus, Share2, Trash2 } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Progress } from '@/components/ui/progress';
+import { ShareCardModal } from '@/components/behavior/share-card-modal';
+import {
+  StreakTrackerPanel,
+  type StreakTrackerData,
+} from '@/components/behavior/streak-tracker-panel';
+import type { ShareCardPayload } from '@/lib/share-card-text';
 import {
   PROFILE_PRESETS,
   STUDY_PROFILE_TIERS,
@@ -34,15 +40,7 @@ export interface MissionsHubData {
       durationMinutes: number;
     }>;
   };
-  streak: {
-    currentStreak: number;
-    longestStreak: number;
-    todayValid: boolean;
-    todayQualifiedCount: number;
-    todayTargetForStreak: number;
-    achievedMilestones: number[];
-    nextMilestone: number | null;
-  };
+  streak: StreakTrackerData;
   missions: Array<{
     id: string;
     scope: string;
@@ -101,11 +99,18 @@ const SCOPE_LABELS: Record<string, string> = {
   mastery: 'Domínio',
 };
 
-export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
+export function MissionsHub({
+  initialData,
+  userName,
+}: {
+  initialData: MissionsHubData;
+  userName?: string;
+}) {
   const [activeTab, setActiveTab] = useState<'missoes' | 'plano' | 'niveis'>('missoes');
   const [profile, setProfile] = useState(initialData.profile);
   const [saving, setSaving] = useState(false);
   const [saveMsg, setSaveMsg] = useState<string | null>(null);
+  const [sharePayload, setSharePayload] = useState<ShareCardPayload | null>(null);
 
   const [newTrigger, setNewTrigger] = useState('');
   const [newAction, setNewAction] = useState('Iniciar sessão de questões inéditas');
@@ -232,7 +237,29 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
 
       {/* TAB 1: MISSÕES & METAS */}
       {activeTab === 'missoes' && (
-        <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+        <div className="space-y-6">
+          <StreakTrackerPanel
+            streak={initialData.streak}
+            onShare={() =>
+              setSharePayload({
+                kind: 'streak',
+                userName,
+                currentStreak: initialData.streak.currentStreak,
+                longestStreak: initialData.streak.longestStreak,
+                totalStudiedDays90d: initialData.streak.totalStudiedDays90d,
+                totalPracticedDays90d: initialData.streak.totalPracticedDays90d,
+                totalBothDays90d: initialData.streak.totalBothDays90d,
+                activeLearningDays30d: initialData.streak.activeLearningDays30d,
+                todayStudied: initialData.streak.todayStudied,
+                todayPracticed: initialData.streak.todayPracticed,
+                rankName: initialData.levelProgress.current.name,
+                rankCode: initialData.levelProgress.current.code,
+                recentDays: initialData.streak.dailyHeatmap90d.slice(-14),
+              })
+            }
+          />
+
+          <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
           <section className="xl:col-span-7 space-y-3">
             <div className="flex items-center justify-between border-b border-[var(--border)] pb-2">
               <h2 className="text-sm font-semibold">Central de missões</h2>
@@ -246,6 +273,7 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
                   100,
                   Math.round((m.currentCount / Math.max(1, m.targetCount)) * 100)
                 );
+                const scopeLabel = SCOPE_LABELS[m.scope] ?? m.scope;
                 return (
                   <li key={m.id} className="p-4 space-y-2">
                     <div className="flex flex-wrap items-center justify-between gap-2">
@@ -253,7 +281,7 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
                         <Badge
                           variant={m.scope === 'mastery' ? 'tactical' : 'neutral'}
                         >
-                          {SCOPE_LABELS[m.scope] ?? m.scope}
+                          {scopeLabel}
                         </Badge>
                         <span className="text-sm font-semibold">{m.title}</span>
                       </div>
@@ -267,6 +295,30 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
                         >
                           {m.status === 'completed' ? 'Concluída' : 'Em andamento'}
                         </Badge>
+                        <Button
+                          type="button"
+                          variant="ghost"
+                          size="icon"
+                          className="h-7 w-7"
+                          aria-label={`Compartilhar meta ${m.title}`}
+                          title="Compartilhar meta"
+                          onClick={() =>
+                            setSharePayload({
+                              kind: 'goal',
+                              userName,
+                              scopeLabel,
+                              title: m.title,
+                              description: m.description,
+                              currentCount: m.currentCount,
+                              targetCount: m.targetCount,
+                              xpReward: m.xpReward,
+                              completed: m.status === 'completed',
+                              currentStreak: initialData.streak.currentStreak,
+                            })
+                          }
+                        >
+                          <Share2 className="h-3.5 w-3.5 text-[var(--fg-muted)]" />
+                        </Button>
                       </div>
                     </div>
                     <p className="text-xs text-[var(--fg-muted)]">{m.description}</p>
@@ -322,6 +374,7 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
               })}
             </div>
           </section>
+          </div>
         </div>
       )}
 
@@ -471,9 +524,32 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
                     </div>
                   </div>
                 </div>
-                <p className="font-mono text-2xl font-semibold text-[var(--accent)]">
-                  {initialData.totalXp} XP
-                </p>
+                <div className="flex flex-col sm:items-end gap-2">
+                  <p className="font-mono text-2xl font-semibold text-[var(--accent)]">
+                    {initialData.totalXp} XP
+                  </p>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    onClick={() =>
+                      setSharePayload({
+                        kind: 'rank',
+                        userName,
+                        level: initialData.levelProgress.current.level,
+                        code: initialData.levelProgress.current.code,
+                        name: initialData.levelProgress.current.name,
+                        corps: initialData.levelProgress.current.corps,
+                        totalXp: initialData.totalXp,
+                        currentStreak: initialData.streak.currentStreak,
+                        nextRankName: initialData.levelProgress.next?.name ?? null,
+                      })
+                    }
+                  >
+                    <Share2 className="h-3.5 w-3.5" />
+                    Compartilhar patente
+                  </Button>
+                </div>
               </div>
               <Progress value={initialData.levelProgress.xpProgressPct} />
               {initialData.levelProgress.next && (
@@ -574,13 +650,38 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
                       </p>
                       <p className="text-[var(--fg-muted)]">{a.description}</p>
                     </div>
-                    <div className="flex items-center gap-3 shrink-0 font-mono">
+                    <div className="flex items-center gap-2 shrink-0 font-mono">
                       <span>
                         {a.current}/{a.target}
                       </span>
                       <Badge variant={a.unlocked ? 'success' : 'neutral'}>
                         {a.unlocked ? 'Conquistada' : 'Em progresso'}
                       </Badge>
+                      <Button
+                        type="button"
+                        variant="ghost"
+                        size="icon"
+                        className="h-7 w-7"
+                        aria-label={`Compartilhar conquista ${a.title}`}
+                        title="Compartilhar conquista"
+                        onClick={() =>
+                          setSharePayload({
+                            kind: 'achievement',
+                            userName,
+                            title: a.title,
+                            description: a.description,
+                            category: a.category,
+                            current: a.current,
+                            target: a.target,
+                            unlocked: a.unlocked,
+                            awardedAt: a.awardedAt,
+                            rankName: initialData.levelProgress.current.name,
+                            rankCode: initialData.levelProgress.current.code,
+                          })
+                        }
+                      >
+                        <Share2 className="h-3.5 w-3.5 text-[var(--fg-muted)]" />
+                      </Button>
                     </div>
                   </li>
                 ))}
@@ -615,6 +716,11 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
           </div>
         </div>
       )}
+
+      <ShareCardModal
+        payload={sharePayload}
+        onClose={() => setSharePayload(null)}
+      />
     </div>
   );
 }

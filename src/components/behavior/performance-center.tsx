@@ -210,36 +210,60 @@ export function PerformanceCenter({ data }: PerformanceCenterProps) {
               Frequência nos últimos 90 dias
             </h2>
             <span className="font-mono text-[11px] text-[var(--fg-muted)]">
-              Recorde: {data.streak.longestStreak}d
+              Estud.: {data.streak.totalStudiedDays90d}d · Prat.: {data.streak.totalPracticedDays90d}d · Completos: {data.streak.totalBothDays90d}d · Recorde: {data.streak.longestStreak}d
             </span>
           </div>
           <div
             className="grid grid-cols-[repeat(15,minmax(0,1fr))] sm:grid-cols-[repeat(18,minmax(0,1fr))] gap-1 p-3 border border-[var(--border)] bg-[var(--surface)]"
             aria-label="Grade de consistência dos últimos 90 dias"
           >
-            {data.streak.dailyHeatmap90d.map((d) => (
-              <div
-                key={d.date}
-                title={`${d.date}: ${d.qualifiedCount} qualificadas (${d.count} total) — ${d.status}`}
-                className={cn(
-                  'h-3.5 w-full rounded-[1px] border',
-                  d.status === 'valid'
-                    ? 'bg-[var(--tactical)] border-[var(--tactical)]'
-                    : d.status === 'partial'
-                      ? 'bg-[var(--accent)]/40 border-[var(--accent)]/50'
-                      : d.status === 'rest'
-                        ? 'bg-[var(--surface-elevated)] border-dashed border-[var(--border-strong)]'
-                        : 'bg-[var(--bg)] border-[var(--border)]'
-                )}
-              />
-            ))}
+            {data.streak.dailyHeatmap90d.map((d) => {
+              const kindLabel =
+                d.activityKind === 'both'
+                  ? 'Estudado + Praticado'
+                  : d.activityKind === 'practiced'
+                    ? 'Praticado'
+                    : d.activityKind === 'studied'
+                      ? 'Estudado'
+                      : d.activityKind === 'rest'
+                        ? 'Descanso programado'
+                        : d.activityKind === 'partial'
+                          ? 'Parcial'
+                          : 'Sem registro';
+              return (
+                <div
+                  key={d.date}
+                  title={`${d.date}: ${kindLabel} · ${d.studyCount} estudo(s), ${d.qualifiedCount} qualificadas (${d.count} total)`}
+                  className={cn(
+                    'h-3.5 w-full rounded-[1px] border',
+                    d.activityKind === 'both'
+                      ? 'bg-[var(--accent)] border-[var(--accent)]'
+                      : d.activityKind === 'practiced'
+                        ? 'bg-[var(--success)] border-[var(--success)]'
+                        : d.activityKind === 'studied'
+                          ? 'bg-[var(--tactical)] border-[var(--tactical)]'
+                          : d.activityKind === 'partial'
+                            ? 'bg-[var(--sand)]/55 border-[var(--sand)]'
+                            : d.activityKind === 'rest'
+                              ? 'bg-[var(--surface-elevated)] border-dashed border-[var(--border-strong)]'
+                              : 'bg-[var(--bg)] border-[var(--border)]'
+                  )}
+                />
+              );
+            })}
           </div>
           <div className="flex flex-wrap gap-4 text-[11px] text-[var(--fg-muted)]">
             <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 bg-[var(--tactical)] inline-block" /> Dia válido
+              <span className="h-2.5 w-2.5 bg-[var(--accent)] inline-block" /> Estudado + Praticado
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 bg-[var(--accent)]/40 inline-block" /> Parcial
+              <span className="h-2.5 w-2.5 bg-[var(--success)] inline-block" /> Praticado
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="h-2.5 w-2.5 bg-[var(--tactical)] inline-block" /> Estudado
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="h-2.5 w-2.5 bg-[var(--sand)]/55 border border-[var(--sand)] inline-block" /> Parcial
             </span>
             <span className="inline-flex items-center gap-1.5">
               <span className="h-2.5 w-2.5 bg-[var(--surface-elevated)] border border-dashed border-[var(--border-strong)] inline-block" /> Descanso programado
