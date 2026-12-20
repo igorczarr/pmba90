@@ -16,7 +16,6 @@ import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
 import {
   AccuracyAnalysisPanel,
-  DailyQuoteBanner,
   StudySuggestionsPanel,
 } from '@/components/behavior/daily-briefing-panel';
 import { RankInsignia } from '@/components/behavior/rank-insignia';
@@ -183,8 +182,14 @@ export function CommandCenter({
           <h1 className="text-2xl font-semibold tracking-tight">
             Plano de hoje, {userName.split(' ')[0]}
           </h1>
-          <p className="text-sm text-[var(--fg-muted)]">
-            Seu ritmo atual, a próxima missão e onde ganhar mais pontos.
+          <p
+            aria-label="Frase do dia"
+            className="text-sm text-[var(--fg-muted)] leading-snug max-w-2xl"
+          >
+            “{data.dailyBriefing.quote.text}”{' '}
+            <span className="font-mono text-[11px] text-[var(--tactical)] whitespace-nowrap">
+              — {data.dailyBriefing.quote.reference}
+            </span>
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -208,8 +213,6 @@ export function CommandCenter({
           </Button>
         </div>
       </header>
-
-      <DailyQuoteBanner quote={data.dailyBriefing.quote} />
 
       {/* 4 KPI strip */}
       <section
