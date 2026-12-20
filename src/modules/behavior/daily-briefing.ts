@@ -3,6 +3,10 @@ import type {
   CompetencyHeatmapItem,
   ErrorIntelligenceSummary,
 } from './performance-intelligence';
+import {
+  DAILY_QUOTES_BANK,
+  type DailyQuoteEntry,
+} from './daily-quotes-bank';
 
 export interface DailyQuote {
   text: string;
@@ -55,38 +59,7 @@ export interface DailyBriefingDTO {
   studySuggestions: AssertivenessSuggestion[];
 }
 
-export const DAILY_QUOTES: ReadonlyArray<{ text: string; reference: string }> = [
-  { text: 'Treinamento duro, combate fácil. Cada hora de estudo hoje forja a firmeza no dia da prova.', reference: 'Doutrina de Prontidão' },
-  { text: 'A farda não é um privilégio dado ao acaso; é a recompensa de quem sustenta a disciplina em silêncio.', reference: 'Formação de Soldado' },
-  { text: 'Missão dada é missão cumprida. Feche o plano de hoje antes de encerrar o turno.', reference: 'Ordem do Dia' },
-  { text: 'Não espere vontade para avançar. O soldado cumpre a escala faça chuva, faça sol.', reference: 'Disciplina Operacional' },
-  { text: 'Onde muitos recuam diante do cansaço, quem honra o objetivo mantém a posição e segue.', reference: 'Firmeza de Propósito' },
-  { text: 'A preparação silenciosa de cada madrugada define quem veste a farda na solenidade.', reference: 'Vocação PMBA' },
-  { text: 'Errou na instrução? Corrija a postura, ajuste a mira e avance mais forte na próxima rodada.', reference: 'Treinamento Duro' },
-  { text: 'Prontidão se constrói no tempo de paz. Estude hoje como quem já responde pela própria missão.', reference: 'Doutrina de Prontidão' },
-  { text: 'Nenhuma conquista honrada nasce da pressa. Constância e rigor vencem qualquer obstáculo.', reference: 'Código de Honra' },
-  { text: 'Mantenha a cabeça fria sob pressão. Na prova, como no serviço, vence quem controla o próprio ritmo.', reference: 'Controle Operacional' },
-  { text: 'Um dia sem desistir vale mais que mil planos perfeitos deixados no papel.', reference: 'Ordem do Dia' },
-  { text: 'Coragem não é ausência de dúvida; é entrar em forma mesmo cansado e cumprir a missão.', reference: 'Espírito de Corpo' },
-  { text: 'Quem respeita o próprio preparo não negocia com o atalho nem com a desculpa.', reference: 'Código de Honra' },
-  { text: 'A Bahia exige preparo, equilíbrio e honra. Comece provando esses valores na sua mesa de estudo.', reference: 'Guarda da Bahia' },
-  { text: 'Cada revisão concluída é uma trincheira reforçada contra o esquecimento.', reference: 'Doutrina de Prontidão' },
-  { text: 'Resiliência é cair de uma questão difícil, analisar a causa e voltar ainda mais afiado.', reference: 'Formação de Soldado' },
-  { text: 'Grandes campanhas são vencidas passo a passo, dia após dia, sem abandonar a fileira.', reference: 'Firmeza de Propósito' },
-  { text: 'A disciplina é o elo entre o sonho de servir e a aprovação no Diário Oficial.', reference: 'Vocação PMBA' },
-  { text: 'Não meça seu esforço pela facilidade da tarefa, mas pela firmeza de quem não abandona o posto.', reference: 'Disciplina Operacional' },
-  { text: 'Quem sua na instrução economiza hesitação no campo de prova.', reference: 'Treinamento Duro' },
-  { text: 'Foco absoluto no objetivo: proteja sua rotina de estudo como se protege uma missão prioritária.', reference: 'Ordem do Dia' },
-  { text: 'O cansaço passa depois da linha de chegada; a honra da conquista permanece para sempre.', reference: 'Código de Honra' },
-  { text: 'Honre o compromisso que você assumiu consigo mesmo. Um passo firme hoje aproxima a nomeação.', reference: 'Firmeza de Propósito' },
-  { text: 'Soldado preparado não improvisa no momento decisivo; executa o que repetiu com excelência.', reference: 'Disciplina Operacional' },
-  { text: 'Mantenha o moral elevado e os pés no chão. A evolução real nasce do trabalho constante.', reference: 'Espírito de Corpo' },
-  { text: 'Toda matéria dominada é um terreno conquistado que ninguém pode tirar de você.', reference: 'Doutrina de Prontidão' },
-  { text: 'Descanse com honra no dia previsto e retorne à forma pronto para mais uma jornada.', reference: 'Gestão da Tropa' },
-  { text: 'Não recue diante do volume do edital. Quebre o terreno em metas diárias e avance com ordem.', reference: 'Ordem do Dia' },
-  { text: 'A vitória não sorri para quem promete mais, mas para quem permanece em combate até o fim.', reference: 'Espírito de Corpo' },
-  { text: 'Servir e proteger começa no compromisso de se tornar, a cada dia, mais capaz do que ontem.', reference: 'Guarda da Bahia' },
-];
+export const DAILY_QUOTES: ReadonlyArray<DailyQuoteEntry> = DAILY_QUOTES_BANK;
 
 export function selectDailyQuote(dateKey: string): DailyQuote {
   const parts = dateKey.split('-').map(Number);

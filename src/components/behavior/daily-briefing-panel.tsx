@@ -22,7 +22,7 @@ export function DailyQuoteBanner({ quote }: { quote: DailyQuote }) {
         </p>
       </div>
       <span className="font-mono text-[10px] text-[var(--fg-muted)] shrink-0">
-        {quote.reference}
+        — {quote.reference}
       </span>
     </div>
   );

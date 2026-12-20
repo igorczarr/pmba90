@@ -39,8 +39,8 @@ describe('selectDailyQuote', () => {
     expect(q2.dateKey).toBe('2026-12-20');
   });
 
-  it('mantém catálogo com >= 30 frases militares únicas e sem repetição em dias consecutivos', () => {
-    expect(DAILY_QUOTES.length).toBeGreaterThanOrEqual(30);
+  it('mantém banco com >= 60 citações únicas de pensadores e sem repetição em 60 dias consecutivos', () => {
+    expect(DAILY_QUOTES.length).toBeGreaterThanOrEqual(60);
     const uniqueTexts = new Set(DAILY_QUOTES.map((q) => q.text.trim()));
     expect(uniqueTexts.size).toBe(DAILY_QUOTES.length);
     for (const q of DAILY_QUOTES) {
