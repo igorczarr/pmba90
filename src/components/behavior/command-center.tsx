@@ -12,6 +12,7 @@ import {
   DailyQuoteBanner,
   StudySuggestionsPanel,
 } from '@/components/behavior/daily-briefing-panel';
+import { RankInsignia } from '@/components/behavior/rank-insignia';
 import type { DailyBriefingDTO } from '@/modules/behavior/daily-briefing';
 import type { MissionBlockSpec } from '@/db/schema';
 import { cn } from '@/lib/utils';
@@ -226,22 +227,29 @@ export function CommandCenter({
           </p>
           <p className="text-[11px] text-[var(--fg-muted)]">Meta: 82 pontos</p>
         </div>
-        <div className="p-4 sm:p-5 space-y-1">
-          <p className="text-[11px] font-medium text-[var(--fg-muted)]">Patente</p>
-          <div className="flex flex-wrap items-center gap-2 leading-8">
-            <p className="text-xl font-semibold tracking-tight text-[var(--fg)]">
-              {data.gamification.level.name}
+        <div className="p-4 sm:p-5 flex items-center gap-3.5">
+          <RankInsignia
+            level={data.gamification.level.level}
+            size="md"
+            active
+          />
+          <div className="min-w-0 space-y-1">
+            <p className="text-[11px] font-medium text-[var(--fg-muted)]">Patente</p>
+            <div className="flex flex-wrap items-center gap-2 leading-tight">
+              <p className="font-display text-lg sm:text-xl font-semibold tracking-tight text-[var(--fg)]">
+                {data.gamification.level.name}
+              </p>
+              <span className="rounded-[2px] border border-[var(--border-strong)] bg-[var(--surface-elevated)] px-1.5 py-0.5 font-mono text-[10px] leading-none text-[var(--fg-muted)]">
+                {data.gamification.level.code}
+              </span>
+            </div>
+            <p className="font-mono text-[11px] text-[var(--fg-muted)]">
+              {data.gamification.totalXp} XP
+              {data.gamification.nextLevel
+                ? ` · Próxima: ${data.gamification.nextLevel.name}`
+                : ''}
             </p>
-            <span className="rounded-[2px] border border-[var(--border-strong)] bg-[var(--surface-elevated)] px-1.5 py-0.5 font-mono text-[10px] leading-none text-[var(--fg-muted)]">
-              {data.gamification.level.code}
-            </span>
           </div>
-          <p className="font-mono text-[11px] text-[var(--fg-muted)]">
-            {data.gamification.totalXp} XP
-            {data.gamification.nextLevel
-              ? ` · Próxima: ${data.gamification.nextLevel.name}`
-              : ''}
-          </p>
         </div>
       </section>
 

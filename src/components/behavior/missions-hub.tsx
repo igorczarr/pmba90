@@ -16,6 +16,7 @@ import {
   PEDAGOGICAL_LEVELS,
   XP_SOURCE_LABELS,
 } from '@/modules/behavior/gamification';
+import { RankInsignia } from '@/components/behavior/rank-insignia';
 import { cn } from '@/lib/utils';
 
 export interface MissionsHubData {
@@ -448,19 +449,26 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
       {activeTab === 'niveis' && (
         <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
           <div className="xl:col-span-7 space-y-6">
-            <section className="border border-[var(--border)] border-l-[3px] border-l-[var(--accent)] bg-[var(--surface)] surface-elevated p-6 space-y-3">
-              <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <div className="space-y-1">
-                  <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--tactical)]">
-                    {initialData.levelProgress.current.corps}
-                  </p>
-                  <div className="flex flex-wrap items-center gap-2.5">
-                    <h2 className="text-xl font-semibold tracking-tight">
-                      {initialData.levelProgress.current.name}
-                    </h2>
-                    <span className="rounded-[2px] border border-[var(--border-strong)] bg-[var(--surface-elevated)] px-2 py-0.5 font-mono text-[11px] text-[var(--fg-muted)]">
-                      {initialData.levelProgress.current.code}
-                    </span>
+            <section className="border border-[var(--border)] border-l-[3px] border-l-[var(--accent)] bg-[var(--surface)] surface-elevated p-6 space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-4">
+                <div className="flex items-center gap-4">
+                  <RankInsignia
+                    level={initialData.levelProgress.current.level}
+                    size="lg"
+                    active
+                  />
+                  <div className="space-y-1">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--tactical)]">
+                      {initialData.levelProgress.current.corps}
+                    </p>
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      <h2 className="text-xl font-semibold tracking-tight">
+                        {initialData.levelProgress.current.name}
+                      </h2>
+                      <span className="rounded-[2px] border border-[var(--border-strong)] bg-[var(--surface-elevated)] px-2 py-0.5 font-mono text-[11px] text-[var(--fg-muted)]">
+                        {initialData.levelProgress.current.code}
+                      </span>
+                    </div>
                   </div>
                 </div>
                 <p className="font-mono text-2xl font-semibold text-[var(--accent)]">
@@ -469,10 +477,17 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
               </div>
               <Progress value={initialData.levelProgress.xpProgressPct} />
               {initialData.levelProgress.next && (
-                <p className="text-xs text-[var(--fg-muted)]">
-                  Próxima patente · {initialData.levelProgress.next.name} —{' '}
-                  {initialData.levelProgress.missingMilestones.join(' · ')}
-                </p>
+                <div className="flex items-center gap-2.5 text-xs text-[var(--fg-muted)]">
+                  <RankInsignia
+                    level={initialData.levelProgress.next.level}
+                    size="xs"
+                    locked
+                  />
+                  <p>
+                    Próxima patente · {initialData.levelProgress.next.name} —{' '}
+                    {initialData.levelProgress.missingMilestones.join(' · ')}
+                  </p>
+                </div>
               )}
             </section>
 
@@ -484,6 +499,7 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
                 <table className="w-full text-left text-xs">
                   <thead>
                     <tr className="border-b border-[var(--border)] text-[var(--fg-muted)]">
+                      <th className="py-2.5 px-3 font-medium">Insígnia</th>
                       <th className="py-2.5 px-3 font-medium">Sigla</th>
                       <th className="py-2.5 px-3 font-medium">Patente</th>
                       <th className="py-2.5 px-3 font-medium">Quadro</th>
@@ -495,15 +511,25 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
                     {PEDAGOGICAL_LEVELS.map((lvl) => {
                       const isCurrent =
                         lvl.level === initialData.levelProgress.current.level;
+                      const isLocked =
+                        lvl.level > initialData.levelProgress.current.level;
                       return (
                         <tr
                           key={lvl.level}
                           className={isCurrent ? 'bg-[var(--accent)]/10' : ''}
                         >
-                          <td className="py-2.5 px-3 font-mono font-semibold whitespace-nowrap">
+                          <td className="py-2 px-3 align-middle">
+                            <RankInsignia
+                              level={lvl.level}
+                              size="sm"
+                              active={isCurrent}
+                              locked={isLocked}
+                            />
+                          </td>
+                          <td className="py-2.5 px-3 align-middle font-mono font-semibold whitespace-nowrap">
                             {lvl.code}
                           </td>
-                          <td className="py-2.5 px-3 font-medium whitespace-nowrap">
+                          <td className="py-2.5 px-3 align-middle font-medium whitespace-nowrap">
                             {lvl.name}
                             {isCurrent && (
                               <span className="ml-2 font-mono text-[11px] text-[var(--accent)]">
@@ -511,13 +537,13 @@ export function MissionsHub({ initialData }: { initialData: MissionsHubData }) {
                               </span>
                             )}
                           </td>
-                          <td className="py-2.5 px-3 text-[var(--fg-muted)] whitespace-nowrap">
+                          <td className="py-2.5 px-3 align-middle text-[var(--fg-muted)] whitespace-nowrap">
                             {lvl.corps}
                           </td>
-                          <td className="py-2.5 px-3 font-mono text-right">
+                          <td className="py-2.5 px-3 align-middle font-mono text-right">
                             {lvl.minXp}
                           </td>
-                          <td className="py-2.5 px-3 text-[var(--fg-muted)]">
+                          <td className="py-2.5 px-3 align-middle text-[var(--fg-muted)]">
                             {lvl.milestoneLabel}
                           </td>
                         </tr>
