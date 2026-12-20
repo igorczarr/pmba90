@@ -1,7 +1,7 @@
-import { SignUp } from '@clerk/nextjs';
 import { auth } from '@clerk/nextjs/server';
 import { redirect } from 'next/navigation';
 import { AuthShell } from '@/components/auth/auth-shell';
+import { ClerkAuthBox } from '@/components/auth/clerk-auth-box';
 import {
   Card,
   CardContent,
@@ -9,7 +9,6 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { CLERK_AUTH_APPEARANCE } from '@/lib/clerk-appearance';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,14 +19,14 @@ export default async function CadastroPage() {
   if (!publishableKey || !secretKey) {
     return (
       <AuthShell>
-        <Card>
+        <Card className="border-[#D8C9AB] bg-[#FAF9F5] text-[#182D3B]">
           <CardHeader>
             <CardTitle>Configuração do Clerk pendente</CardTitle>
-            <CardDescription>
+            <CardDescription className="text-[#4B5B66]">
               Defina as variáveis de ambiente do Clerk para habilitar o cadastro.
             </CardDescription>
           </CardHeader>
-          <CardContent className="space-y-2 text-xs text-[var(--fg-muted)] font-mono">
+          <CardContent className="space-y-2 text-xs text-[#4B5B66] font-mono">
             <p>NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY</p>
             <p>CLERK_SECRET_KEY</p>
             <p>CLERK_WEBHOOK_SIGNING_SECRET</p>
@@ -44,13 +43,7 @@ export default async function CadastroPage() {
 
   return (
     <AuthShell>
-      <SignUp
-        path="/cadastro"
-        routing="path"
-        signInUrl="/login"
-        fallbackRedirectUrl="/"
-        appearance={CLERK_AUTH_APPEARANCE}
-      />
+      <ClerkAuthBox mode="sign-up" />
     </AuthShell>
   );
 }

@@ -132,8 +132,95 @@ h3,
   animation: pmba-fade-up 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+@keyframes pmba-signal-flow {
+  from {
+    stroke-dashoffset: 1600;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes pmba-node-pulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes pmba-bar-pulse {
+  0%, 100% {
+    opacity: 0.28;
+    transform: skewX(-24deg) translateY(1px);
+  }
+  40% {
+    opacity: 1;
+    transform: skewX(-24deg) translateY(-1px);
+  }
+}
+
+@keyframes pmba-scan {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(310%);
+  }
+}
+
+.pmba-signal-1 {
+  animation: pmba-signal-flow 13s linear infinite;
+}
+
+.pmba-signal-2 {
+  animation: pmba-signal-flow 17s linear infinite reverse;
+}
+
+.pmba-signal-3 {
+  animation: pmba-signal-flow 15s linear infinite;
+}
+
+.pmba-signal-4 {
+  animation: pmba-signal-flow 19s linear infinite reverse;
+}
+
+.pmba-node-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pmba-node-pulse 3.4s ease-in-out infinite;
+}
+
+.pmba-bar-1 {
+  animation: pmba-bar-pulse 1.15s ease-in-out infinite 0s;
+}
+
+.pmba-bar-2 {
+  animation: pmba-bar-pulse 1.15s ease-in-out infinite 0.16s;
+}
+
+.pmba-bar-3 {
+  animation: pmba-bar-pulse 1.15s ease-in-out infinite 0.32s;
+}
+
+.pmba-scan-bar {
+  animation: pmba-scan 1.45s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .animate-enter {
+  .animate-enter,
+  .pmba-signal-1,
+  .pmba-signal-2,
+  .pmba-signal-3,
+  .pmba-signal-4,
+  .pmba-node-pulse,
+  .pmba-bar-1,
+  .pmba-bar-2,
+  .pmba-bar-3,
+  .pmba-scan-bar {
     animation: none;
   }
 }
