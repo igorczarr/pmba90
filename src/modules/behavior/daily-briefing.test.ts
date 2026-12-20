@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import type { OverviewWithReviews } from '@/modules/analytics/analytics-service';
-import { buildDailyBriefing, selectDailyQuote } from './daily-briefing';
+import {
+  DAILY_QUOTES,
+  buildDailyBriefing,
+  selectDailyQuote,
+} from './daily-briefing';
 
 function makeBaseOverview(overrides?: Partial<OverviewWithReviews>): OverviewWithReviews {
   return {
@@ -33,6 +37,25 @@ describe('selectDailyQuote', () => {
     expect(q1a).toEqual(q1b);
     expect(q1a.text).not.toBe(q2.text);
     expect(q2.dateKey).toBe('2026-12-20');
+  });
+
+  it('mantém catálogo com >= 30 frases militares únicas e sem repetição em dias consecutivos', () => {
+    expect(DAILY_QUOTES.length).toBeGreaterThanOrEqual(30);
+    const uniqueTexts = new Set(DAILY_QUOTES.map((q) => q.text.trim()));
+    expect(uniqueTexts.size).toBe(DAILY_QUOTES.length);
+    for (const q of DAILY_QUOTES) {
+      expect(q.text.trim().length).toBeGreaterThan(15);
+      expect(q.reference.trim().length).toBeGreaterThan(3);
+    }
+
+    const base = Date.UTC(2026, 11, 1);
+    const seenTexts = new Set<string>();
+    for (let i = 0; i < DAILY_QUOTES.length; i += 1) {
+      const dt = new Date(base + i * 86400000);
+      const key = dt.toISOString().slice(0, 10);
+      seenTexts.add(selectDailyQuote(key).text);
+    }
+    expect(seenTexts.size).toBe(DAILY_QUOTES.length);
   });
 });
 
