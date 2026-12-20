@@ -13,6 +13,7 @@ import '@fontsource/ibm-plex-mono/500.css';
 import '@fontsource/ibm-plex-mono/600.css';
 import { ThemeProvider } from '@/components/theme-provider';
 import { CLERK_PROVIDER_APPEARANCE } from '@/lib/clerk-appearance';
+import { getClerkEnvStatus } from '@/lib/clerk-env';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -29,13 +30,13 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const publishableKey = process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY;
+  const { publishableKey, canInitializeClerk } = getClerkEnvStatus();
   const app = <ThemeProvider>{children}</ThemeProvider>;
 
   return (
     <html lang="pt-BR" suppressHydrationWarning className="h-full antialiased">
       <body className="min-h-full bg-[var(--bg)] text-[var(--fg)]">
-        {publishableKey ? (
+        {canInitializeClerk && publishableKey ? (
           <ClerkProvider
             publishableKey={publishableKey}
             localization={ptBR}

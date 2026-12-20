@@ -9,14 +9,50 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
+import { getClerkEnvStatus } from '@/lib/clerk-env';
 
 export const dynamic = 'force-dynamic';
 
 export default async function CadastroPage() {
-  const publishableKey = process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY;
-  const secretKey = process.env.CLERK_SECRET_KEY;
+  const { configured, isLocalDevWithProdKey } = getClerkEnvStatus();
 
-  if (!publishableKey || !secretKey) {
+  if (isLocalDevWithProdKey) {
+    return (
+      <AuthShell>
+        <Card className="border-[#D8C9AB] bg-[#FAF9F5] text-[#182D3B]">
+          <CardHeader>
+            <CardTitle className="font-display text-xl">
+              Chave de produção detectada em localhost
+            </CardTitle>
+            <CardDescription className="text-[#4B5B66]">
+              Seu arquivo <code className="font-mono">.env.local</code> está usando
+              chaves <code className="font-mono">pk_live_*</code> da Vercel, que não
+              funcionam em <code className="font-mono">http://localhost:3000</code>.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="space-y-3 text-xs text-[#4B5B66] leading-relaxed">
+            <p>
+              1. No Clerk Dashboard, alterne para a instância{' '}
+              <strong className="text-[#182D3B]">Development</strong>.
+            </p>
+            <p>
+              2. Em <strong className="text-[#182D3B]">API Keys</strong>, copie as
+              chaves <code className="font-mono">pk_test_*</code> e{' '}
+              <code className="font-mono">sk_test_*</code> para o seu{' '}
+              <code className="font-mono">.env.local</code>.
+            </p>
+            <p>
+              3. Mantenha as chaves <code className="font-mono">pk_live_*</code> /{' '}
+              <code className="font-mono">sk_live_*</code> apenas na Vercel
+              (Production) e reinicie <code className="font-mono">npm run dev</code>.
+            </p>
+          </CardContent>
+        </Card>
+      </AuthShell>
+    );
+  }
+
+  if (!configured) {
     return (
       <AuthShell>
         <Card className="border-[#D8C9AB] bg-[#FAF9F5] text-[#182D3B]">

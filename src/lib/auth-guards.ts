@@ -3,6 +3,7 @@ import { eq, or } from 'drizzle-orm';
 import { NextResponse } from 'next/server';
 import { getDb } from '@/db';
 import { users } from '@/db/schema';
+import { getClerkEnvStatus } from './clerk-env';
 import { upsertUserFromClerkProfile } from './clerk-user-sync';
 
 export type UserRole = 'candidate' | 'admin' | 'reviewer';
@@ -27,10 +28,7 @@ export class AuthError extends Error {
 }
 
 export async function getSessionUser(): Promise<AuthenticatedUser | null> {
-  if (
-    !process.env.CLERK_SECRET_KEY ||
-    !process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY
-  ) {
+  if (!getClerkEnvStatus().canInitializeClerk) {
     return null;
   }
 

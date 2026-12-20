@@ -4,14 +4,12 @@ import {
   clerkFrontendApiProxy,
   clerkMiddleware,
 } from '@clerk/nextjs/server';
+import { getClerkEnvStatus } from '@/lib/clerk-env';
 
 const clerkProxy = clerkMiddleware();
 
 export default function proxy(request: NextRequest, event: NextFetchEvent) {
-  if (
-    !process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ||
-    !process.env.CLERK_SECRET_KEY
-  ) {
+  if (!getClerkEnvStatus().canInitializeClerk) {
     return NextResponse.next();
   }
 
