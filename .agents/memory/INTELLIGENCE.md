@@ -5,18 +5,17 @@
 - A estética unificada (`#182D3B` / `#0E1B24` / `#F1EFE7` / `#C5A462` / `#7A5E1A`, `rounded-none`, chanfros 45°) agora governa simultaneamente o app Web, a impressão do navegador e as apostilas em PDF.
 
 ## Pontos Cegos & Riscos Silenciosos
-1. **Árvore não commitada com 54 arquivos (`HEAD: 9bec3ab`):** misturar Onda E (editorial/PDF) e Onda F (comércio/afiliados/analytics) em um único commit ou deixar sem commit em risco antes de mexer em env/deploy aumenta chance de regressão. Separar em commits semânticos antes do deploy.
-2. **Fluxo comercial ainda não testado contra APIs reais (Sandbox Asaas + Resend + Meta CAPI):** os testes unitários cobrem regras puras, CPF, webhook token e tracker, mas ainda falta validar na prática: (a) QR Code Pix real do Asaas Sandbox, (b) disparo do webhook `PAYMENT_RECEIVED` passando pelo túnel/Vercel sem bloqueio do Clerk/proxy, (c) entrega do e-mail Resend (SPF/DKIM/DMARC do domínio), (d) evento `Purchase` deduplicado no Meta Events Manager e (e) `POST /transfers` no Asaas Sandbox.
-3. **Ausência de `/termos`, `/privacidade` e política de reembolso CDC no `/comprar`:** obrigatório antes de rodar tráfego pago no Meta Ads (risco de reprovação de anúncio e fricção jurídica LGPD/CDC).
-4. **Risco de `smoke-test-runtime.ts` quebrar com o novo gate `requireSession()`:** contas `candidate` sem `access_grant` ativo agora recebem `402 ACCESS_REQUIRED` em `/api/v1/*` e redirect para `/comprar?sem-acesso=1` em `AppLayout`.
-5. **Dívidas pré-existentes:** `8` WARNs do `agy-audit` em `daily-study-studio.tsx`, `study-unit-reader.tsx` e `annotated-lesson-blocks.tsx` (`SLOP-002` >300L e `RES-001` `fetch()` sem timeout); `21` fontes `unavailable` + `3` `manual_required`; 4 imagens visuais IBFC; gabaritos `draft` (`FCC 2009`, `Pós-Edital 2023`); OCR `FCC 2012`; comentários das 232 oficiais.
-6. **Validação visual humana pendente em `localhost:3000`:** `/estudar`, `/estudar/[slug]` (Claro/Escuro/mobile + seleção por toque), `/comprar`, `/afiliados` e `/admin/saques`.
+1. **Fluxo comercial ainda não testado contra APIs reais (Sandbox Asaas + Resend + Meta CAPI):** código, `/termos`, `/privacidade`, `_fbp`/`_fbc`, script de cortesia e smoke Clerk/gate já estão prontos (`d52a365`). Falta apenas preencher chaves em `.env.local`/Vercel e validar na prática: (a) QR Code Pix real do Asaas Sandbox, (b) disparo do webhook `PAYMENT_RECEIVED`, (c) entrega Resend (SPF/DKIM/DMARC), (d) deduplicação `Purchase` no Meta Events Manager e (e) `POST /transfers` no Asaas Sandbox.
+2. **Cortes objetivos derivados da nota final homologada:** `regional_cutoffs` armazena `data_confidence = 'derived_from_homologated'` com aviso transparente na UI; se o edital oficial publicar tabelas isoladas de corte objetivo da cláusula de barreira por polo/cota, atualizar `data/seed/pmba-regional-cutoffs.json` e rodar `npm run db:seed:regions`.
+3. **Validação visual humana pendente em `localhost:3000`:** `/estudar`, `/estudar/[slug]`, `/comprar`, `/termos`, `/privacidade`, `/`, `/desempenho`, `/configuracoes`, `/simulados`, `/afiliados` e `/admin/saques`.
+4. **Dívidas pré-existentes:** `WARNs` do `agy-audit` (`SLOP-002` >300L e `RES-001` `fetch` sem timeout em arquivos maiores), `21` fontes `unavailable` + `3` `manual_required`, 4 imagens visuais IBFC, gabaritos `draft` (`FCC 2009`, `Pós-Edital 2023`), OCR `FCC 2012` e comentários das 232 oficiais.
 
 ## Trade-offs & Dissonâncias Assumidas
 - **Ledger próprio + Pix manual/Asaas Transfer em vez de Split nativo Asaas:** evita KYC bancário para o aluno-afiliado (preserva ativação) e protege contra estornos CDC de 7 dias; exige operação no `/admin/saques` nas primeiras dezenas de vendas.
 - **Promoção D+8 sob demanda (`promoteMaturedCommissions`):** elimina cron externo na leitura/saque; o único atraso possível é a data de envio de e-mail se houvesse aviso de "saldo liberado" (não implementado).
 - **Licença de 12 meses (`365d`):** protege margem futura caso Tutor IA/LLM seja ativado.
-- **Meta CAPI com hash de e-mail (`em`) apenas:** não envia `ip`/`ua`/`fbp`/`fbc` do comprador porque o webhook do Asaas é assíncrono server-to-server; para melhorar Match Quality no Meta Ads no futuro, salvar `fbp`/`fbc` na tabela `orders` no checkout.
+- **Meta CAPI com hash de e-mail (`em`) + `fbp`/`fbc` opcionais:** melhora Match Quality (EMQ) mesmo com webhook server-to-server assíncrono do Asaas.
+- **Corte regional híbrido (`N >= 15`):** evita inventar concorrentes/métricas no cold start; exibe sempre âncora histórica e pulso da turma (`P50`/`P75`/`P90`) lado a lado com teto de `30%`.
 - **Apostila `storage/apostilas/PMBA90_Apostila_Completa.pdf` fora do Git:** artefato local regenerável via `npm run apostila:build`.
 
 ## Alavancas 80/20

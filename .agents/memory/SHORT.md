@@ -1,22 +1,20 @@
 # PMBA 90 — Memória Curta (Foco Imediato)
 
 ## Foco Atual
-Ondas **E** (Motor de Apostilas PDF PMBA90 + Estética Editorial) e **F** (Asaas v3 + Afiliados + Admin Saques + GTM/Meta Pixel/Clarity/CAPI) implementadas e verificadas com build verde. **Árvore ainda não commitada** (`HEAD: 9bec3ab` + `54` arquivos modificados/novos).
+Ondas **E** (`e4cf725`), **F** (`4e3336a`), **Hardening Go-Live** (`d52a365`) e **Onda G** (Regiões PMBA + Corte Híbrido `N>=15` + Diagnóstico de Prontidão) concluídas, verificadas e commitadas. Schema Neon com **50 tabelas ativas** (`9` regiões × `4` recortes = `36` cortes semeados de forma idempotente).
 
 ## Feito Nesta Sessão
-- **Onda E:** ativos públicos em `public/editorial/`, `docs/editorial-design-system.md`, `globals.css` + primitivos `rounded-none`, `scripts/pdf_engine/` + `scripts/generate_apostila.py`, `30` diagramas SVG dual-target, `data/library/unit-visuals.json` (`27` unidades / `32` figuras), `unit-visual-plates.tsx`, upgrade visual de `/estudar`, `/estudar/[slug]` e `DailyStudyStudio`, e piloto `storage/apostilas/PMBA90_Apostila_Completa.pdf` (`125` págs, QA visual PNGs `1–5` aprovado).
-- **Onda F — Fase 1 (Caixa + Acesso):** `src/db/schema/commerce.ts` (`+7` tabelas, **48 ativas** no Neon), `pricing.ts`, `crypto-utils.ts`, `commerce-config.ts`, `asaas-client.ts`, `email-service.ts`, `entitlement-service.ts`, `order-service.ts`, `webhook-service.ts`, gate `requireSession()` + `AppLayout`, `/comprar`, `/ativar`, `/api/v1/checkout/**`, `/api/webhooks/asaas`, `/api/v1/access/claim`.
-- **Onda F — Fase 2 (Afiliados):** `affiliate-rules.ts`, `affiliate-service.ts` (35%, D+8, saque Pix mín. R$ 50 transacional), `/r/[code]` (`pmba90_ref` 30d), `/api/v1/affiliates/**` e `/afiliados` integrado na aba Carreira.
-- **Onda F — Fase 3 (Admin + Viral + Analytics):** `createAsaasPixTransfer`, `admin-commerce-service.ts`, `/admin/saques` + `/api/v1/admin/payouts/**`, link de afiliado no `ShareCardModal` (`use-affiliate-referral-url.ts`), **GTM + Meta Pixel + Clarity + Meta CAPI** (`tracker.ts`, `analytics-observer.tsx`, `analytics-scripts.tsx`, `meta-capi.ts`).
+- **Commits semânticos:** Onda E (`e4cf725`), Onda F (`4e3336a`), ops (`859ec2a`), Hardening Go-Live (`d52a365`) e Onda G.
+- **Fase 1 (Go-Live):** `/termos` e `/privacidade` (LGPD + CDC 7d) linkados no `/comprar`; `_fbp`/`_fbc` em `orders` → Meta CAPI (`meta-capi.test.ts`); `access_grants.grant_source` (`purchase | courtesy`) com `order_id` nullable; `scripts/grant-courtesy-access.ts`; `scripts/smoke-test-runtime.ts` atualizado para Clerk + gate `access_grants` + webhook `401` + `/r/[code]`; `docs/go-live-sandbox-checklist.md`.
+- **Fase 2 (Onda G):** `competition_regions` + `regional_cutoffs` + `user_study_profiles.target_*`; `data/seed/pmba-regional-cutoffs.json` + `scripts/seed-regional-cutoffs.ts`; motor puro `regional-readiness.ts` (+ testes); `regional-queries.ts` (`percentile_cont` anônimo); APIs `/api/v1/behavior/{regional-cutoffs,target-region}`; UI (`RegionTargetSelector`, `ReadinessVerdictPanel`) integrada em `/desempenho`, Home (`/`), `/configuracoes` e `/simulados` (`ExamRunner` + histórico).
 
 ## Status de Verificação
-- `python -m unittest discover -s scripts/pdf_engine -v`: **5/5 OK** (`4,96s`)
-- `PMBA90_Apostila_Completa.pdf`: **125 págs**, `3194.4 KB`, `79` exercícios, `33` figuras, Sumário 2-pass em 1 pág
-- `drizzle-kit push` (Neon): **`[✓] Changes applied`** (`48` tabelas ativas)
-- `npm test` (Vitest): **27/27 arquivos, 90/90 testes PASS**
-- `npm run typecheck` + `npm run lint` + `npm run build`: **0 erros, 0 warnings**
-- `agy-audit --changed --strict`: **ERRORS=0** (8 WARNs pré-existentes em `src/components/library/*`)
-- **Git:** `HEAD` em `9bec3ab` (`54` itens modificados/untracked pendentes de commit).
+- `drizzle-kit push --force` (Neon): **exit 0** (`50` tabelas ativas)
+- `npm run db:seed:regions` (2× idempotente): **`OK version=SAEB-02-2022 regions=9 cutoffs=36`**
+- `scripts/grant-courtesy-access.ts --dry-run` + `scripts/smoke-test-runtime.ts`: **OK**
+- `npm test` (Vitest): **29/29 arquivos, 99/99 testes PASS**
+- `npm run typecheck` + `npm run lint` + `npm run build`: **0 erros**
+- `agy-audit --changed --strict`: **ERRORS=0**
 
 ## Próximo Passo Atômico
-Configurar as chaves reais (Asaas Sandbox, Resend, GTM, Meta Pixel/CAPI, Clarity) em `.env.local`/Vercel, criar páginas mínimas `/termos` e `/privacidade` (CDC 7d), testar ponta a ponta uma venda no Sandbox do Asaas (incluindo `/r/[code]`, webhook, `/afiliados` e `/admin/saques`) e commitar as Ondas E e F em commits semânticos.
+Configurar as chaves reais em `.env.local`/Vercel seguindo `docs/go-live-sandbox-checklist.md`, validar visualmente em `localhost:3000` (Claro/Escuro/mobile) `/comprar`, `/termos`, `/privacidade`, `/`, `/desempenho`, `/configuracoes`, `/simulados`, `/afiliados` e `/admin/saques`, e executar a venda teste de R$ 95 via `/r/[code]` no Sandbox Asaas até o e-mail Resend.
