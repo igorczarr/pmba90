@@ -114,8 +114,10 @@ export function CheckoutPageClient({
               : prev
           );
         }
-      } catch {
-        // retry on next tick
+      } catch (pollErr) {
+        if (!cancelled) {
+          console.debug('[checkout-poll] transient error, retrying', pollErr);
+        }
       }
     }, 3_000);
 
@@ -399,6 +401,17 @@ export function CheckoutPageClient({
                 <p className="flex items-center justify-center gap-1.5 text-[11px] text-[var(--fg-muted)]">
                   <ShieldCheck className="h-3.5 w-3.5 text-[var(--success)]" />
                   Processamento seguro via Asaas · Garantia legal de 7 dias
+                </p>
+                <p className="text-center text-[11px] text-[var(--fg-muted)] leading-relaxed">
+                  Ao continuar, você concorda com os{' '}
+                  <Link href="/termos" target="_blank" className="underline text-[var(--accent-ink)] hover:text-[var(--fg)]">
+                    Termos de Uso e Reembolso (CDC)
+                  </Link>{' '}
+                  e a{' '}
+                  <Link href="/privacidade" target="_blank" className="underline text-[var(--accent-ink)] hover:text-[var(--fg)]">
+                    Política de Privacidade (LGPD)
+                  </Link>
+                  .
                 </p>
               </form>
             )}

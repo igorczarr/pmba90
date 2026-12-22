@@ -1,0 +1,8 @@
+$ npm run lint
+exit=0
+---
+
+> pmba90@0.1.0 lint
+> eslint .
+
+

@@ -84,9 +84,15 @@ function getTodayBahiaIso(): string {
   }).format(new Date());
 }
 
+export interface CheckoutTrackingContext {
+  metaFbp?: string | null;
+  metaFbc?: string | null;
+}
+
 export async function createCheckoutOrder(
   db: Database,
-  input: CheckoutRequestInput
+  input: CheckoutRequestInput,
+  tracking?: CheckoutTrackingContext
 ): Promise<CheckoutOrderResult> {
   const buyerEmail = normalizeEmail(input.email);
   const cpfDigits = normalizeDigits(input.cpf);
@@ -114,6 +120,8 @@ export async function createCheckoutOrder(
     status: 'pending',
     affiliateId: validAffiliate?.id ?? null,
     referralCode: validAffiliate?.code ?? null,
+    metaFbp: tracking?.metaFbp ?? null,
+    metaFbc: tracking?.metaFbc ?? null,
     createdAt: now,
     updatedAt: now,
   });

@@ -159,6 +159,8 @@ export async function processAsaasWebhookEvent(
         email: order.buyerEmail,
         amountCents: order.amountCents,
         eventSourceUrl: `${baseUrl}/comprar`,
+        fbp: order.metaFbp,
+        fbc: order.metaFbc,
       });
     }
 

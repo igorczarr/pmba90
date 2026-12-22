@@ -6,12 +6,55 @@ export interface MetaCapiResult {
   reason?: string;
 }
 
-export async function sendMetaCapiPurchase(input: {
+export interface MetaCapiPurchaseInput {
   orderId: string;
   email: string;
   amountCents: number;
   eventSourceUrl: string;
-}): Promise<MetaCapiResult> {
+  fbp?: string | null;
+  fbc?: string | null;
+  eventTime?: number;
+}
+
+export function buildMetaCapiPurchasePayload(input: MetaCapiPurchaseInput) {
+  const emailHash = createHash('sha256')
+    .update(normalizeEmail(input.email), 'utf8')
+    .digest('hex');
+
+  const userData: {
+    em: string[];
+    fbp?: string;
+    fbc?: string;
+  } = {
+    em: [emailHash],
+  };
+
+  const fbp = input.fbp?.trim();
+  const fbc = input.fbc?.trim();
+  if (fbp) userData.fbp = fbp;
+  if (fbc) userData.fbc = fbc;
+
+  return {
+    data: [
+      {
+        event_name: 'Purchase',
+        event_time: input.eventTime ?? Math.floor(Date.now() / 1000),
+        event_id: input.orderId,
+        action_source: 'website',
+        event_source_url: input.eventSourceUrl,
+        user_data: userData,
+        custom_data: {
+          currency: 'BRL',
+          value: Number((input.amountCents / 100).toFixed(2)),
+        },
+      },
+    ],
+  };
+}
+
+export async function sendMetaCapiPurchase(
+  input: MetaCapiPurchaseInput
+): Promise<MetaCapiResult> {
   const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID?.trim() ?? '';
   const accessToken = process.env.META_CAPI_ACCESS_TOKEN?.trim() ?? '';
 
@@ -19,9 +62,7 @@ export async function sendMetaCapiPurchase(input: {
     return { sent: false, reason: 'META_CAPI_NOT_CONFIGURED' };
   }
 
-  const emailHash = createHash('sha256')
-    .update(normalizeEmail(input.email), 'utf8')
-    .digest('hex');
+  const payload = buildMetaCapiPurchasePayload(input);
 
   try {
     const res = await fetch(
@@ -29,24 +70,7 @@ export async function sendMetaCapiPurchase(input: {
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          data: [
-            {
-              event_name: 'Purchase',
-              event_time: Math.floor(Date.now() / 1000),
-              event_id: input.orderId,
-              action_source: 'website',
-              event_source_url: input.eventSourceUrl,
-              user_data: {
-                em: [emailHash],
-              },
-              custom_data: {
-                currency: 'BRL',
-                value: Number((input.amountCents / 100).toFixed(2)),
-              },
-            },
-          ],
-        }),
+        body: JSON.stringify(payload),
         signal: AbortSignal.timeout(8_000),
       }
     );

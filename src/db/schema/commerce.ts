@@ -41,6 +41,11 @@ export const accessGrantStatusEnum = pgEnum('access_grant_status', [
   'expired',
 ]);
 
+export const accessGrantSourceEnum = pgEnum('access_grant_source', [
+  'purchase',
+  'courtesy',
+]);
+
 export const commissionStatusEnum = pgEnum('commission_status', [
   'pending',
   'available',
@@ -94,6 +99,8 @@ export const orders = pgTable(
       onDelete: 'set null',
     }),
     referralCode: text('referral_code'),
+    metaFbp: text('meta_fbp'),
+    metaFbc: text('meta_fbc'),
     paidAt: timestamp('paid_at', { withTimezone: true }),
     refundedAt: timestamp('refunded_at', { withTimezone: true }),
     createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
@@ -111,9 +118,10 @@ export const accessGrants = pgTable(
   {
     id: text('id').primaryKey(),
     orderId: text('order_id')
-      .notNull()
       .unique()
       .references(() => orders.id, { onDelete: 'cascade' }),
+    grantSource: accessGrantSourceEnum('grant_source').notNull().default('purchase'),
+    grantNote: text('grant_note'),
     userId: text('user_id').references(() => users.id, {
       onDelete: 'set null',
     }),
@@ -200,9 +208,10 @@ export const affiliateCommissions = pgTable(
       .notNull()
       .references(() => affiliates.id, { onDelete: 'cascade' }),
     orderId: text('order_id')
-      .notNull()
       .unique()
       .references(() => orders.id, { onDelete: 'cascade' }),
+    grantSource: accessGrantSourceEnum('grant_source').notNull().default('purchase'),
+    grantNote: text('grant_note'),
     grossCents: integer('gross_cents').notNull(),
     commissionBps: integer('commission_bps').notNull(),
     commissionCents: integer('commission_cents').notNull(),
