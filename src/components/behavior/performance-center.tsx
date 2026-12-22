@@ -10,6 +10,10 @@ import type {
   ReadinessIndexResult,
   RetentionWindowRow,
 } from '@/modules/behavior/performance-intelligence';
+import type { RegionOptionDTO } from '@/modules/behavior/regional-queries';
+import type { RegionalReadinessReport } from '@/modules/behavior/regional-readiness';
+import { ReadinessVerdictPanel } from '@/components/behavior/readiness-verdict-panel';
+import { RegionTargetSelector } from '@/components/behavior/region-target-selector';
 import type { OverviewMetrics } from '@/modules/analytics/metrics';
 import type { StreakSummary } from '@/modules/behavior/streak';
 import { cn } from '@/lib/utils';
@@ -53,6 +57,8 @@ export interface PerformanceCenterProps {
       totalSkills: number;
     };
     readiness: ReadinessIndexResult;
+    regionalReadiness: RegionalReadinessReport;
+    availableRegions: RegionOptionDTO[];
     overview: OverviewMetrics;
     streak: StreakSummary;
     retentionWindows: RetentionWindowRow[];
@@ -94,6 +100,28 @@ export function PerformanceCenter({ data }: PerformanceCenterProps) {
           Habilidades realmente dominadas em questões inéditas e confirmadas após revisão.
         </p>
       </header>
+
+      <RegionTargetSelector
+        regions={data.availableRegions}
+        initialRegionCode={
+          data.regionalReadiness.isConfigured
+            ? data.regionalReadiness.cutoff.regionCode
+            : null
+        }
+        initialGender={
+          data.regionalReadiness.isConfigured
+            ? data.regionalReadiness.cutoff.gender
+            : null
+        }
+        initialModality={
+          data.regionalReadiness.isConfigured
+            ? data.regionalReadiness.cutoff.modality
+            : null
+        }
+        variant="compact"
+      />
+
+      <ReadinessVerdictPanel report={data.regionalReadiness} />
 
       {/* Main Summary + Readiness Index */}
       <section className="grid grid-cols-1 lg:grid-cols-12 border border-[var(--border)] divide-y lg:divide-y-0 lg:divide-x divide-[var(--border)] bg-[var(--surface)] surface-elevated">

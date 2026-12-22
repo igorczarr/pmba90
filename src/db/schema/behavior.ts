@@ -12,6 +12,7 @@ import {
   uuid,
 } from 'drizzle-orm/pg-core';
 import { users } from './auth';
+import { candidateGenderEnum, competitionModalityEnum } from './competitions';
 import { attempts } from './practice';
 
 export const studyProfileTierEnum = pgEnum('study_profile_tier', [
@@ -84,23 +85,36 @@ export const learningEvents = pgTable(
   ]
 );
 
-export const userStudyProfiles = pgTable('user_study_profiles', {
-  userId: text('user_id')
-    .primaryKey()
-    .references(() => users.id, { onDelete: 'cascade' }),
-  profileTier: studyProfileTierEnum('profile_tier').notNull().default('regular'),
-  dailyMinutesTarget: integer('daily_minutes_target').notNull().default(30),
-  dailyQuestionsTarget: integer('daily_questions_target').notNull().default(15),
-  weeklyDaysTarget: integer('weekly_days_target').notNull().default(6),
-  scheduledRestWeekday: smallint('scheduled_rest_weekday'),
-  implementationIntentions: jsonb('implementation_intentions')
-    .$type<ImplementationIntention[]>()
-    .notNull()
-    .default([]),
-  updatedAt: timestamp('updated_at', { withTimezone: true })
-    .notNull()
-    .defaultNow(),
-});
+export const userStudyProfiles = pgTable(
+  'user_study_profiles',
+  {
+    userId: text('user_id')
+      .primaryKey()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    profileTier: studyProfileTierEnum('profile_tier').notNull().default('regular'),
+    dailyMinutesTarget: integer('daily_minutes_target').notNull().default(30),
+    dailyQuestionsTarget: integer('daily_questions_target').notNull().default(15),
+    weeklyDaysTarget: integer('weekly_days_target').notNull().default(6),
+    scheduledRestWeekday: smallint('scheduled_rest_weekday'),
+    targetRegionCode: text('target_region_code'),
+    targetGender: candidateGenderEnum('target_gender'),
+    targetModality: competitionModalityEnum('target_modality'),
+    implementationIntentions: jsonb('implementation_intentions')
+      .$type<ImplementationIntention[]>()
+      .notNull()
+      .default([]),
+    updatedAt: timestamp('updated_at', { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index('user_study_profiles_region_bracket_idx').on(
+      table.targetRegionCode,
+      table.targetGender,
+      table.targetModality
+    ),
+  ]
+);
 
 export const xpLedger = pgTable(
   'xp_ledger',

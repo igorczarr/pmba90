@@ -16,6 +16,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import type { AttemptResultSnapshot } from '@/db/schema';
+import type { ExamRegionalBenchmark } from '@/modules/behavior/regional-queries';
 import { cn } from '@/lib/utils';
 
 interface CatalogExamItem {
@@ -65,6 +66,8 @@ export default function SimuladosPage() {
   const [officialExams, setOfficialExams] = useState<CatalogExamItem[]>([]);
   const [simulados, setSimulados] = useState<CatalogExamItem[]>([]);
   const [attempts, setAttempts] = useState<PastAttempt[]>([]);
+  const [regionalBenchmark, setRegionalBenchmark] =
+    useState<ExamRegionalBenchmark | null>(null);
 
   const [customTitle, setCustomTitle] = useState('Simulado Personalizado PMBA');
   const [customLimit, setCustomLimit] = useState(24);
@@ -85,8 +88,11 @@ export default function SimuladosPage() {
       .then((r) => r.json())
       .then((d) => {
         if (Array.isArray(d.attempts)) setAttempts(d.attempts);
+        if (d.regionalBenchmark) setRegionalBenchmark(d.regionalBenchmark);
       })
-      .catch(() => {});
+      .catch((err) => {
+        console.debug('[simulados] failed to load attempts', err);
+      });
   }, []);
 
   async function startCatalogExam(examId: string) {
@@ -543,9 +549,33 @@ export default function SimuladosPage() {
                           {a.durationMinutes} min
                         </td>
                         <td className="py-2.5 px-3 font-mono text-right whitespace-nowrap">
-                          {a.resultSnapshot
-                            ? `${a.resultSnapshot.simulatedScore}/${a.resultSnapshot.maxPossibleScore} pts`
-                            : '—'}
+                          {a.resultSnapshot ? (
+                            <span className="inline-flex items-center gap-2 justify-end">
+                              <span>
+                                {a.resultSnapshot.simulatedScore}/
+                                {a.resultSnapshot.maxPossibleScore} pts
+                              </span>
+                              {regionalBenchmark &&
+                                a.resultSnapshot.maxPossibleScore > 0 && (() => {
+                                  const norm =
+                                    (a.resultSnapshot.simulatedScore /
+                                      a.resultSnapshot.maxPossibleScore) *
+                                    100;
+                                  const above =
+                                    norm >=
+                                    regionalBenchmark.calibratedObjectiveCutoff;
+                                  return (
+                                    <Badge
+                                      variant={above ? 'success' : 'warning'}
+                                    >
+                                      {above ? '≥ corte' : '< corte'}
+                                    </Badge>
+                                  );
+                                })()}
+                            </span>
+                          ) : (
+                            '—'
+                          )}
                         </td>
                         <td className="py-2.5 px-3 text-right whitespace-nowrap">
                           <Badge

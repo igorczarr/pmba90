@@ -19,7 +19,13 @@ import {
   StudySuggestionsPanel,
 } from '@/components/behavior/daily-briefing-panel';
 import { RankInsignia } from '@/components/behavior/rank-insignia';
+import { RegionTargetSelector } from '@/components/behavior/region-target-selector';
 import { ShareCardModal } from '@/components/behavior/share-card-modal';
+import type { RegionOptionDTO } from '@/modules/behavior/regional-queries';
+import type {
+  CandidateGender,
+  CompetitionModality,
+} from '@/modules/behavior/regional-readiness';
 import type { ShareCardPayload } from '@/lib/share-card-text';
 import type { HeatmapActivityKind } from '@/modules/behavior/streak';
 import type { DailyBriefingDTO } from '@/modules/behavior/daily-briefing';
@@ -72,6 +78,22 @@ export interface CommandCenterProps {
       score: number;
       projectedExamScore: number | null;
     };
+    regionalSummary: {
+      isConfigured: boolean;
+      regionCode: string;
+      regionName: string;
+      gender: CandidateGender;
+      modality: CompetitionModality;
+      verdictCode: string;
+      verdictLabel: string;
+      projectedObjectiveScore: number | null;
+      calibratedObjectiveCutoff: number;
+      tacticalTargetScore: number;
+      gapToCutoff: number | null;
+      cohortMode: 'historical_only' | 'hybrid_calibrated';
+      cohortSampleSize: number;
+    };
+    availableRegions: RegionOptionDTO[];
     recommendation: {
       id: string;
       durationMinutes: number;
@@ -213,6 +235,41 @@ export function CommandCenter({
           </Button>
         </div>
       </header>
+
+      {!data.regionalSummary.isConfigured && data.availableRegions.length > 0 ? (
+        <RegionTargetSelector
+          regions={data.availableRegions}
+          initialRegionCode={null}
+          initialGender={null}
+          initialModality={null}
+          variant="banner"
+        />
+      ) : (
+        <section className="flex flex-wrap items-center justify-between gap-3 border border-[var(--border)] border-l-4 border-l-[var(--accent)] bg-[var(--surface)] px-4 py-3 text-xs">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--accent-ink)]">
+              {data.regionalSummary.regionCode} · {data.regionalSummary.regionName}
+            </span>
+            <span className="font-semibold text-[var(--fg)]">
+              {data.regionalSummary.verdictLabel}
+            </span>
+            <span className="font-mono text-[var(--fg-muted)] tabular-nums">
+              Proj.:{' '}
+              {data.regionalSummary.projectedObjectiveScore !== null
+                ? `${data.regionalSummary.projectedObjectiveScore.toFixed(1)}`
+                : '—'}{' '}
+              vs corte {data.regionalSummary.calibratedObjectiveCutoff.toFixed(1)} pts
+            </span>
+          </div>
+          <Link
+            href="/desempenho"
+            className="inline-flex items-center gap-1 font-medium text-[var(--accent-ink)] hover:underline"
+          >
+            Ver plano de pontos
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
+        </section>
+      )}
 
       {/* 4 KPI strip */}
       <section

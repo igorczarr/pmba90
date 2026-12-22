@@ -1,0 +1,124 @@
+{
+  "competitionVersionCode": "SAEB-02-2022",
+  "referenceNotice": "Edital SAEB 05/2022 (provas FCC jan/2023). Notas finais homologadas em 200 pts (Obj 100 + Red 100). Cortes objetivos em 100 pts (múltiplos de 1,25) derivados da nota final homologada e da cláusula de barreira FCC (68–78 pts) enquanto não há divulgação oficial isolada por todos os recortes.",
+  "sourceUrl": "https://www.ba.gov.br",
+  "regions": [
+    {
+      "code": "REG-01",
+      "name": "Salvador e RMS",
+      "headquartersCity": "Salvador",
+      "cprLabel": "CPR-Atlântico / BTS / Central / RMS",
+      "displayOrder": 1,
+      "cutoffs": [
+        { "gender": "masculino", "modality": "ampla", "objectiveCutoffScore": 68.75, "tacticalTargetScore": 73.75, "finalCombinedCutoff": 151.25, "vacancies": 708, "applicants": null, "competitionRatio": 23.5, "dataConfidence": "derived_from_homologated" },
+        { "gender": "masculino", "modality": "negros", "objectiveCutoffScore": 65.00, "tacticalTargetScore": 70.00, "finalCombinedCutoff": 148.75, "vacancies": 304, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "ampla", "objectiveCutoffScore": 71.25, "tacticalTargetScore": 76.25, "finalCombinedCutoff": 153.75, "vacancies": 120, "applicants": null, "competitionRatio": 71.5, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "negros", "objectiveCutoffScore": 67.50, "tacticalTargetScore": 72.50, "finalCombinedCutoff": 151.25, "vacancies": 52, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" }
+      ]
+    },
+    {
+      "code": "REG-02",
+      "name": "Feira de Santana",
+      "headquartersCity": "Feira de Santana",
+      "cprLabel": "CPR-Leste",
+      "displayOrder": 2,
+      "cutoffs": [
+        { "gender": "masculino", "modality": "ampla", "objectiveCutoffScore": 73.75, "tacticalTargetScore": 78.75, "finalCombinedCutoff": 158.75, "vacancies": 60, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "masculino", "modality": "negros", "objectiveCutoffScore": 70.00, "tacticalTargetScore": 75.00, "finalCombinedCutoff": 156.25, "vacancies": 26, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "ampla", "objectiveCutoffScore": 78.75, "tacticalTargetScore": 83.75, "finalCombinedCutoff": 165.00, "vacancies": 11, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "negros", "objectiveCutoffScore": 75.00, "tacticalTargetScore": 80.00, "finalCombinedCutoff": 162.50, "vacancies": 5, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" }
+      ]
+    },
+    {
+      "code": "REG-03",
+      "name": "Alagoinhas",
+      "headquartersCity": "Alagoinhas",
+      "cprLabel": "CPR-Leste / Litoral Norte",
+      "displayOrder": 3,
+      "cutoffs": [
+        { "gender": "masculino", "modality": "ampla", "objectiveCutoffScore": 72.50, "tacticalTargetScore": 77.50, "finalCombinedCutoff": 157.50, "vacancies": 60, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "masculino", "modality": "negros", "objectiveCutoffScore": 68.75, "tacticalTargetScore": 73.75, "finalCombinedCutoff": 155.00, "vacancies": 26, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "ampla", "objectiveCutoffScore": 75.00, "tacticalTargetScore": 80.00, "finalCombinedCutoff": 160.00, "vacancies": 11, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "negros", "objectiveCutoffScore": 72.50, "tacticalTargetScore": 77.50, "finalCombinedCutoff": 157.50, "vacancies": 5, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" }
+      ]
+    },
+    {
+      "code": "REG-04",
+      "name": "Itaberaba",
+      "headquartersCity": "Itaberaba",
+      "cprLabel": "CPR-Chapada",
+      "displayOrder": 4,
+      "cutoffs": [
+        { "gender": "masculino", "modality": "ampla", "objectiveCutoffScore": 70.00, "tacticalTargetScore": 75.00, "finalCombinedCutoff": 153.75, "vacancies": 60, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "masculino", "modality": "negros", "objectiveCutoffScore": 66.25, "tacticalTargetScore": 71.25, "finalCombinedCutoff": 151.25, "vacancies": 26, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "ampla", "objectiveCutoffScore": 71.25, "tacticalTargetScore": 76.25, "finalCombinedCutoff": 153.75, "vacancies": 11, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "negros", "objectiveCutoffScore": 67.50, "tacticalTargetScore": 72.50, "finalCombinedCutoff": 151.25, "vacancies": 5, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" }
+      ]
+    },
+    {
+      "code": "REG-05",
+      "name": "Ilhéus",
+      "headquartersCity": "Ilhéus",
+      "cprLabel": "CPR-Sul",
+      "displayOrder": 5,
+      "cutoffs": [
+        { "gender": "masculino", "modality": "ampla", "objectiveCutoffScore": 71.25, "tacticalTargetScore": 76.25, "finalCombinedCutoff": 156.25, "vacancies": 60, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "masculino", "modality": "negros", "objectiveCutoffScore": 67.50, "tacticalTargetScore": 72.50, "finalCombinedCutoff": 153.75, "vacancies": 26, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "ampla", "objectiveCutoffScore": 75.00, "tacticalTargetScore": 80.00, "finalCombinedCutoff": 160.00, "vacancies": 11, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "negros", "objectiveCutoffScore": 72.50, "tacticalTargetScore": 77.50, "finalCombinedCutoff": 157.50, "vacancies": 5, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" }
+      ]
+    },
+    {
+      "code": "REG-06",
+      "name": "Juazeiro",
+      "headquartersCity": "Juazeiro",
+      "cprLabel": "CPR-Norte",
+      "displayOrder": 6,
+      "cutoffs": [
+        { "gender": "masculino", "modality": "ampla", "objectiveCutoffScore": 71.25, "tacticalTargetScore": 76.25, "finalCombinedCutoff": 156.25, "vacancies": 60, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "masculino", "modality": "negros", "objectiveCutoffScore": 67.50, "tacticalTargetScore": 72.50, "finalCombinedCutoff": 153.75, "vacancies": 26, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "ampla", "objectiveCutoffScore": 73.75, "tacticalTargetScore": 78.75, "finalCombinedCutoff": 157.50, "vacancies": 11, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "negros", "objectiveCutoffScore": 70.00, "tacticalTargetScore": 75.00, "finalCombinedCutoff": 155.00, "vacancies": 5, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" }
+      ]
+    },
+    {
+      "code": "REG-07",
+      "name": "Vitória da Conquista",
+      "headquartersCity": "Vitória da Conquista",
+      "cprLabel": "CPR-Sudoeste",
+      "displayOrder": 7,
+      "cutoffs": [
+        { "gender": "masculino", "modality": "ampla", "objectiveCutoffScore": 75.00, "tacticalTargetScore": 80.00, "finalCombinedCutoff": 161.25, "vacancies": 60, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "masculino", "modality": "negros", "objectiveCutoffScore": 71.25, "tacticalTargetScore": 76.25, "finalCombinedCutoff": 158.75, "vacancies": 26, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "ampla", "objectiveCutoffScore": 76.25, "tacticalTargetScore": 81.25, "finalCombinedCutoff": 162.50, "vacancies": 11, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "negros", "objectiveCutoffScore": 73.75, "tacticalTargetScore": 78.75, "finalCombinedCutoff": 160.00, "vacancies": 5, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" }
+      ]
+    },
+    {
+      "code": "REG-08",
+      "name": "Teixeira de Freitas",
+      "headquartersCity": "Teixeira de Freitas",
+      "cprLabel": "CPR-Extremo Sul",
+      "displayOrder": 8,
+      "cutoffs": [
+        { "gender": "masculino", "modality": "ampla", "objectiveCutoffScore": 66.25, "tacticalTargetScore": 71.25, "finalCombinedCutoff": 148.75, "vacancies": 60, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "masculino", "modality": "negros", "objectiveCutoffScore": 63.75, "tacticalTargetScore": 68.75, "finalCombinedCutoff": 146.25, "vacancies": 26, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "ampla", "objectiveCutoffScore": 71.25, "tacticalTargetScore": 76.25, "finalCombinedCutoff": 153.75, "vacancies": 11, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "negros", "objectiveCutoffScore": 67.50, "tacticalTargetScore": 72.50, "finalCombinedCutoff": 151.25, "vacancies": 5, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" }
+      ]
+    },
+    {
+      "code": "REG-09",
+      "name": "Barreiras",
+      "headquartersCity": "Barreiras",
+      "cprLabel": "CPR-Oeste",
+      "displayOrder": 9,
+      "cutoffs": [
+        { "gender": "masculino", "modality": "ampla", "objectiveCutoffScore": 68.75, "tacticalTargetScore": 73.75, "finalCombinedCutoff": 151.25, "vacancies": 60, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "masculino", "modality": "negros", "objectiveCutoffScore": 65.00, "tacticalTargetScore": 70.00, "finalCombinedCutoff": 148.75, "vacancies": 26, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "ampla", "objectiveCutoffScore": 73.75, "tacticalTargetScore": 78.75, "finalCombinedCutoff": 157.50, "vacancies": 11, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" },
+        { "gender": "feminino", "modality": "negros", "objectiveCutoffScore": 70.00, "tacticalTargetScore": 75.00, "finalCombinedCutoff": 155.00, "vacancies": 5, "applicants": null, "competitionRatio": null, "dataConfidence": "derived_from_homologated" }
+      ]
+    }
+  ]
+}

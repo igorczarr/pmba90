@@ -155,6 +155,26 @@ export async function getCommandCenterData(
       xpProgressPct: state.levelProgress.xpProgressPct,
     },
     readiness: state.readiness,
+    regionalSummary: {
+      isConfigured: state.regionalReadiness.isConfigured,
+      regionCode: state.regionalReadiness.cutoff.regionCode,
+      regionName: state.regionalReadiness.cutoff.regionName,
+      gender: state.regionalReadiness.cutoff.gender,
+      modality: state.regionalReadiness.cutoff.modality,
+      verdictCode: state.regionalReadiness.verdictCode,
+      verdictLabel: state.regionalReadiness.verdictLabel,
+      projectedObjectiveScore: state.regionalReadiness.projectedObjectiveScore,
+      calibratedObjectiveCutoff:
+        state.regionalReadiness.hybridCutoff.calibratedObjectiveCutoff,
+      tacticalTargetScore:
+        state.regionalReadiness.hybridCutoff.tacticalTargetScore,
+      gapToCutoff: state.regionalReadiness.gapToCutoff,
+      cohortMode: state.regionalReadiness.hybridCutoff.mode,
+      cohortSampleSize: state.regionalReadiness.hybridCutoff.cohortSampleSize,
+    },
+    availableRegions: state.regionalReadiness.isConfigured
+      ? []
+      : state.availableRegions,
     recommendation: {
       id: recommendationId ?? '',
       durationMinutes: nba.durationMinutes,
@@ -251,6 +271,8 @@ export async function getPerformanceCenterData(db: Database, userId: string) {
       totalSkills: state.heatmapSkills.length,
     },
     readiness: state.readiness,
+    regionalReadiness: state.regionalReadiness,
+    availableRegions: state.availableRegions,
     overview: state.overview,
     streak: state.streak,
     retentionWindows: state.retentionWindows,

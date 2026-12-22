@@ -23,6 +23,21 @@ export const annulledPolicyEnum = pgEnum('annulled_policy', [
   'exclude',
 ]);
 
+export const candidateGenderEnum = pgEnum('candidate_gender', [
+  'masculino',
+  'feminino',
+]);
+
+export const competitionModalityEnum = pgEnum('competition_modality', [
+  'ampla',
+  'negros',
+]);
+
+export const cutoffDataConfidenceEnum = pgEnum('cutoff_data_confidence', [
+  'official_homologated',
+  'derived_from_homologated',
+]);
+
 export const competitions = pgTable('competitions', {
   id: uuid('id').defaultRandom().primaryKey(),
   slug: text('slug').notNull().unique(),
@@ -89,3 +104,66 @@ export const scoringRulesets = pgTable('scoring_rulesets', {
   isActive: boolean('is_active').notNull().default(true),
   createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
 });
+
+export const competitionRegions = pgTable(
+  'competition_regions',
+  {
+    id: uuid('id').defaultRandom().primaryKey(),
+    competitionVersionId: uuid('competition_version_id')
+      .notNull()
+      .references(() => competitionVersions.id, { onDelete: 'cascade' }),
+    code: text('code').notNull(),
+    name: text('name').notNull(),
+    headquartersCity: text('headquarters_city').notNull(),
+    cprLabel: text('cpr_label').notNull(),
+    displayOrder: integer('display_order').notNull(),
+    isActive: boolean('is_active').notNull().default(true),
+    createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [
+    uniqueIndex('competition_regions_version_code_uidx').on(
+      table.competitionVersionId,
+      table.code
+    ),
+  ]
+);
+
+export const regionalCutoffs = pgTable(
+  'regional_cutoffs',
+  {
+    id: uuid('id').defaultRandom().primaryKey(),
+    regionId: uuid('region_id')
+      .notNull()
+      .references(() => competitionRegions.id, { onDelete: 'cascade' }),
+    gender: candidateGenderEnum('gender').notNull(),
+    modality: competitionModalityEnum('modality').notNull(),
+    objectiveCutoffScore: numeric('objective_cutoff_score', {
+      precision: 6,
+      scale: 2,
+    }).notNull(),
+    tacticalTargetScore: numeric('tactical_target_score', {
+      precision: 6,
+      scale: 2,
+    }).notNull(),
+    finalCombinedCutoff: numeric('final_combined_cutoff', {
+      precision: 6,
+      scale: 2,
+    }),
+    vacancies: integer('vacancies'),
+    applicants: integer('applicants'),
+    competitionRatio: numeric('competition_ratio', { precision: 8, scale: 2 }),
+    dataConfidence: cutoffDataConfidenceEnum('data_confidence')
+      .notNull()
+      .default('derived_from_homologated'),
+    sourceLabel: text('source_label').notNull(),
+    sourceUrl: text('source_url'),
+    updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [
+    uniqueIndex('regional_cutoffs_region_gender_mod_uidx').on(
+      table.regionId,
+      table.gender,
+      table.modality
+    ),
+  ]
+);

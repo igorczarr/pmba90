@@ -12,6 +12,7 @@ import {
   reviewEvents,
   reviewStates,
   skills,
+  studyUnits,
   subjects,
   subtopics,
   topics,
@@ -19,6 +20,7 @@ import {
   userStudyProgress,
   xpLedger,
 } from '@/db/schema';
+import type { ErrorCode } from '@/modules/learning-engine/error-classifier';
 import {
   getUserAnalyticsOverview,
   getUserSkillDiagnostics,
@@ -45,6 +47,16 @@ import {
 } from './performance-intelligence';
 import { PROFILE_PRESETS, type StudyProfileTier } from './profile-schema';
 import {
+  type RegionOptionDTO,
+  resolveRegionalCutoffContext,
+} from './regional-queries';
+import {
+  type CandidateGender,
+  type CompetitionModality,
+  type RegionalReadinessReport,
+  evaluateRegionalReadiness,
+} from './regional-readiness';
+import {
   type StreakStudyInput,
   type StreakSummary,
   computeStreakAndHeatmap,
@@ -60,6 +72,9 @@ export interface StudyProfileDTO {
   dailyQuestionsTarget: number;
   weeklyDaysTarget: number;
   scheduledRestWeekday: number | null;
+  targetRegionCode: string | null;
+  targetGender: CandidateGender | null;
+  targetModality: CompetitionModality | null;
   implementationIntentions: Array<{
     id: string;
     trigger: string;
@@ -86,6 +101,9 @@ export async function getOrCreateStudyProfile(
       dailyQuestionsTarget: existing.dailyQuestionsTarget,
       weeklyDaysTarget: existing.weeklyDaysTarget,
       scheduledRestWeekday: existing.scheduledRestWeekday,
+      targetRegionCode: existing.targetRegionCode ?? null,
+      targetGender: existing.targetGender ?? null,
+      targetModality: existing.targetModality ?? null,
       implementationIntentions: existing.implementationIntentions ?? [],
     };
   }
@@ -100,6 +118,9 @@ export async function getOrCreateStudyProfile(
       dailyQuestionsTarget: preset.dailyQuestionsTarget,
       weeklyDaysTarget: preset.weeklyDaysTarget,
       scheduledRestWeekday: 0, // Domingo padrão saudável (alterável pelo usuário)
+      targetRegionCode: null,
+      targetGender: null,
+      targetModality: null,
       implementationIntentions: [],
     })
     .onConflictDoNothing();
@@ -111,6 +132,9 @@ export async function getOrCreateStudyProfile(
     dailyQuestionsTarget: preset.dailyQuestionsTarget,
     weeklyDaysTarget: preset.weeklyDaysTarget,
     scheduledRestWeekday: 0,
+    targetRegionCode: null,
+    targetGender: null,
+    targetModality: null,
     implementationIntentions: [],
   };
 }
@@ -125,6 +149,8 @@ export interface CoreUserBehaviorState {
   overallRetentionRate: number | null;
   errorIntelligence: ErrorIntelligenceSummary;
   readiness: ReadinessIndexResult;
+  regionalReadiness: RegionalReadinessReport;
+  availableRegions: RegionOptionDTO[];
   totalXp: number;
   levelProgress: LevelProgressResult;
   achievements: EvaluatedAchievement[];
@@ -179,6 +205,8 @@ export async function loadCoreBehaviorState(
     seenQuestionRows,
     studyProgressRows,
     studyEventRows,
+    publishedUnitsRows,
+    subjectErrorRows,
   ] = await Promise.all([
     getOrCreateStudyProfile(db, userId),
     getUserAnalyticsOverview(db, userId),
@@ -299,6 +327,31 @@ export async function loadCoreBehaviorState(
             'study_lesson_read',
             'study_note_saved',
           ])
+        )
+      ),
+    db
+      .select({
+        slug: studyUnits.slug,
+        subjectId: studyUnits.subjectId,
+        skillId: studyUnits.skillId,
+      })
+      .from(studyUnits)
+      .where(eq(studyUnits.status, 'published')),
+    db
+      .select({
+        subjectId: questions.subjectId,
+        errorCode: errorDiagnoses.errorCode,
+      })
+      .from(errorDiagnoses)
+      .innerJoin(
+        attemptResponses,
+        eq(errorDiagnoses.responseId, attemptResponses.id)
+      )
+      .innerJoin(questions, eq(attemptResponses.questionId, questions.id))
+      .where(
+        and(
+          eq(errorDiagnoses.userId, userId),
+          eq(errorDiagnoses.confirmedByUser, true)
         )
       ),
   ]);
@@ -459,10 +512,90 @@ export async function loadCoreBehaviorState(
     consolidatedSkills.map((s) => s.subjectId)
   ).size;
 
+  const regionalContext = await resolveRegionalCutoffContext(db, profile);
+
+  const unitBySubjectMap = new Map<string, string>();
+  for (const u of publishedUnitsRows) {
+    if (!unitBySubjectMap.has(u.subjectId)) {
+      unitBySubjectMap.set(u.subjectId, u.slug);
+    }
+  }
+
+  const errorCountBySubject = new Map<string, Map<ErrorCode, number>>();
+  for (const row of subjectErrorRows) {
+    const code = row.errorCode as ErrorCode;
+    const subMap = errorCountBySubject.get(row.subjectId) ?? new Map<ErrorCode, number>();
+    subMap.set(code, (subMap.get(code) ?? 0) + 1);
+    errorCountBySubject.set(row.subjectId, subMap);
+  }
+
+  const recentFullExamScores = submittedExamRows
+    .filter((ex) => ex.submittedAt !== null && ex.resultSnapshot !== null)
+    .sort((a, b) => (b.submittedAt!.getTime() - a.submittedAt!.getTime()))
+    .filter(
+      (ex) =>
+        (ex.resultSnapshot?.totalQuestions ?? 0) >= 60 &&
+        (ex.resultSnapshot?.maxPossibleScore ?? 0) > 0
+    )
+    .map((ex) =>
+      Number(
+        (
+          (ex.resultSnapshot!.simulatedScore / ex.resultSnapshot!.maxPossibleScore) *
+          100
+        ).toFixed(2)
+      )
+    );
+
+  const subjectStatsForReadiness = overview.bySubject.map((s) => {
+    const errMap = errorCountBySubject.get(s.subjectId);
+    let dominantErrorCode: ErrorCode | null = null;
+    let maxErrCount = 0;
+    if (errMap) {
+      for (const [code, cnt] of errMap.entries()) {
+        if (cnt > maxErrCount) {
+          maxErrCount = cnt;
+          dominantErrorCode = code;
+        }
+      }
+    }
+    const weakSkills = heatmapSkills
+      .filter((sk) => sk.subjectId === s.subjectId && sk.state !== 'dominada' && sk.state !== 'consolidada')
+      .sort((a, b) => (a.reliableAccuracy ?? 0) - (b.reliableAccuracy ?? 0))
+      .slice(0, 2)
+      .map((sk) => ({ skillCode: sk.skillCode, skillName: sk.skillName }));
+
+    return {
+      subjectId: s.subjectId,
+      subjectName: s.subjectName,
+      area: s.area,
+      expectedQuestionsInExam: expectedBySubjectMap.get(s.subjectId) ?? 5,
+      reliableUnseenTotal: s.unseenReliableTotal,
+      reliableUnseenCorrect: s.unseenReliableCorrect,
+      chutesCount: s.chutesCount,
+      dominantErrorCode,
+      prioritySkills: weakSkills,
+      studyUnitSlug: unitBySubjectMap.get(s.subjectId) ?? null,
+    };
+  });
+
+  const diagnosedSkillsCount = heatmapSkills.filter(
+    (s) => s.state !== 'nao_diagnosticada'
+  ).length;
+
+  const regionalReadiness = evaluateRegionalReadiness({
+    isConfigured: regionalContext.isConfigured,
+    cutoff: regionalContext.cutoff,
+    cohort: regionalContext.cohort,
+    subjectStats: subjectStatsForReadiness,
+    recentFullExamScores,
+    totalSkills: heatmapSkills.length,
+    diagnosedSkills: diagnosedSkillsCount,
+    overallRetentionRate,
+  });
+
   const readiness = computeReadinessIndex({
     totalSkills: heatmapSkills.length,
-    diagnosedSkills: heatmapSkills.filter((s) => s.state !== 'nao_diagnosticada')
-      .length,
+    diagnosedSkills: diagnosedSkillsCount,
     consolidatedOrDominatedSkills: consolidatedSkills.length,
     weightedUnseenAccuracy,
     retentionRate: overallRetentionRate,
@@ -470,6 +603,26 @@ export async function loadCoreBehaviorState(
     bestExamPct,
     activeLearningDays30d: streak.activeLearningDays30d,
     weeklyDaysTarget: profile.weeklyDaysTarget,
+    benchmarksOverride: [
+      {
+        score: 60,
+        label: 'Mínimo edital',
+        detail: 'Eliminatório SAEB 02/2022',
+      },
+      {
+        score: regionalReadiness.hybridCutoff.calibratedObjectiveCutoff,
+        label: `Corte ${regionalReadiness.cutoff.regionName}`,
+        detail:
+          regionalReadiness.hybridCutoff.mode === 'hybrid_calibrated'
+            ? `Híbrido (peso turma ${regionalReadiness.hybridCutoff.platformWeightPct}%)`
+            : 'Histórico oficial FCC 2023',
+      },
+      {
+        score: regionalReadiness.hybridCutoff.tacticalTargetScore,
+        label: 'Meta tática PMBA90',
+        detail: 'Margem de segurança competitiva',
+      },
+    ],
   });
 
   // Detect simple resilience: had gap >= 2 empty days followed by valid streak today
@@ -520,6 +673,8 @@ export async function loadCoreBehaviorState(
     overallRetentionRate,
     errorIntelligence,
     readiness,
+    regionalReadiness,
+    availableRegions: regionalContext.availableRegions,
     totalXp,
     levelProgress,
     achievements,

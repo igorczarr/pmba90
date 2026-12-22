@@ -70,6 +70,18 @@ export const implementationIntentionSchema = z.object({
   durationMinutes: z.number().int().min(5).max(240),
 });
 
+export const CANDIDATE_GENDERS = ['masculino', 'feminino'] as const;
+export const COMPETITION_MODALITIES = ['ampla', 'negros'] as const;
+
+export const updateTargetRegionSchema = z.object({
+  targetRegionCode: z
+    .string()
+    .trim()
+    .regex(/^REG-0[1-9]$/, 'Código de região PMBA inválido.'),
+  targetGender: z.enum(CANDIDATE_GENDERS),
+  targetModality: z.enum(COMPETITION_MODALITIES),
+});
+
 export const updateStudyProfileSchema = z.object({
   profileTier: z.enum(STUDY_PROFILE_TIERS),
   dailyMinutesTarget: z.number().int().min(5).max(240),
@@ -77,6 +89,14 @@ export const updateStudyProfileSchema = z.object({
   weeklyDaysTarget: z.number().int().min(1).max(7),
   scheduledRestWeekday: z.number().int().min(0).max(6).nullable(),
   implementationIntentions: z.array(implementationIntentionSchema).max(5),
+  targetRegionCode: z
+    .string()
+    .trim()
+    .regex(/^REG-0[1-9]$/)
+    .nullable()
+    .optional(),
+  targetGender: z.enum(CANDIDATE_GENDERS).nullable().optional(),
+  targetModality: z.enum(COMPETITION_MODALITIES).nullable().optional(),
 });
 
 export const respondRecommendationSchema = z.object({

@@ -196,6 +196,7 @@ export function computeReadinessIndex(input: {
   bestExamPct: number | null;
   activeLearningDays30d: number;
   weeklyDaysTarget: number;
+  benchmarksOverride?: ReadinessIndexResult['benchmarks'];
 }): ReadinessIndexResult {
   const coveragePct =
     input.totalSkills > 0
@@ -276,7 +277,7 @@ export function computeReadinessIndex(input: {
     disclaimer:
       'Mede seu nível atual de preparo pelo histórico real — não representa probabilidade de aprovação.',
     components,
-    benchmarks: [
+    benchmarks: input.benchmarksOverride ?? [
       {
         score: 60,
         label: 'Mínimo edital',

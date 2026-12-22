@@ -15,6 +15,12 @@ import { useRouter } from 'next/navigation';
 import { type ChangeEvent, type FormEvent, useRef, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
+import { RegionTargetSelector } from '@/components/behavior/region-target-selector';
+import type { RegionOptionDTO } from '@/modules/behavior/regional-queries';
+import type {
+  CandidateGender,
+  CompetitionModality,
+} from '@/modules/behavior/regional-readiness';
 import { useClerk } from '@clerk/nextjs';
 import { cn } from '@/lib/utils';
 import {
@@ -38,6 +44,9 @@ interface StudyProfileState {
   dailyQuestionsTarget: number;
   weeklyDaysTarget: number;
   scheduledRestWeekday: number | null;
+  targetRegionCode: string | null;
+  targetGender: CandidateGender | null;
+  targetModality: CompetitionModality | null;
   implementationIntentions: Array<{
     id: string;
     trigger: string;
@@ -93,9 +102,11 @@ function resizeImageToDataUrl(file: File): Promise<string> {
 export function SettingsPanel({
   user,
   initialStudyProfile,
+  availableRegions = [],
 }: {
   user: SettingsUser;
   initialStudyProfile: StudyProfileState;
+  availableRegions?: RegionOptionDTO[];
 }) {
   const router = useRouter();
   const { signOut } = useClerk();
@@ -474,8 +485,26 @@ export function SettingsPanel({
           </form>
         </div>
 
-        {/* Right column (5/12): Appearance + Account */}
+        {/* Right column (5/12): Region + Appearance + Account */}
         <div className="xl:col-span-5 space-y-6">
+          {availableRegions.length > 0 && (
+            <RegionTargetSelector
+              regions={availableRegions}
+              initialRegionCode={study.targetRegionCode}
+              initialGender={study.targetGender}
+              initialModality={study.targetModality}
+              variant="settings"
+              onSaved={(next) =>
+                setStudy((prev) => ({
+                  ...prev,
+                  targetRegionCode: next.targetRegionCode,
+                  targetGender: next.targetGender,
+                  targetModality: next.targetModality,
+                }))
+              }
+            />
+          )}
+
           <section className="border border-[var(--border)] bg-[var(--surface)] surface-panel p-5 space-y-4">
             <div className="space-y-0.5 border-b border-[var(--border)] pb-3">
               <h2 className="text-base font-semibold tracking-tight">

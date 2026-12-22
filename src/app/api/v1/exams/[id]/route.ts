@@ -13,6 +13,11 @@ import {
   subjects,
 } from '@/db/schema';
 import { apiErrorResponse, requireSession } from '@/lib/auth-guards';
+import { getOrCreateStudyProfile } from '@/modules/behavior/behavior-service';
+import {
+  resolveRegionalCutoffContext,
+  toExamRegionalBenchmark,
+} from '@/modules/behavior/regional-queries';
 
 export async function GET(
   _req: NextRequest,
@@ -85,8 +90,13 @@ export async function GET(
     );
 
     const isSubmitted = attemptRow.attempt.status === 'submitted';
+    const profile = await getOrCreateStudyProfile(db, user.id);
+    const regionalBenchmark = toExamRegionalBenchmark(
+      await resolveRegionalCutoffContext(db, profile)
+    );
 
     return NextResponse.json({
+      regionalBenchmark,
       attemptId: attemptRow.attempt.id,
       examinationId: attemptRow.examination.id,
       title: attemptRow.examination.title,

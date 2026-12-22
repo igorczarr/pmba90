@@ -15,6 +15,11 @@ import {
   subjects,
 } from '@/db/schema';
 import { apiErrorResponse, requireSession } from '@/lib/auth-guards';
+import { getOrCreateStudyProfile } from '@/modules/behavior/behavior-service';
+import {
+  resolveRegionalCutoffContext,
+  toExamRegionalBenchmark,
+} from '@/modules/behavior/regional-queries';
 
 const createExamSchema = z.object({
   title: z.string().min(3).max(120),
@@ -41,18 +46,26 @@ export async function GET() {
     const user = await requireSession();
     const db = getDb();
 
-    const rows = await db
-      .select({
-        attempt: attempts,
-        examination: examinations,
-      })
-      .from(attempts)
-      .innerJoin(examinations, eq(attempts.examinationId, examinations.id))
-      .where(eq(attempts.userId, user.id))
-      .orderBy(desc(attempts.startedAt))
-      .limit(20);
+    const [rows, profile] = await Promise.all([
+      db
+        .select({
+          attempt: attempts,
+          examination: examinations,
+        })
+        .from(attempts)
+        .innerJoin(examinations, eq(attempts.examinationId, examinations.id))
+        .where(eq(attempts.userId, user.id))
+        .orderBy(desc(attempts.startedAt))
+        .limit(20),
+      getOrCreateStudyProfile(db, user.id),
+    ]);
+
+    const regionalBenchmark = toExamRegionalBenchmark(
+      await resolveRegionalCutoffContext(db, profile)
+    );
 
     return NextResponse.json({
+      regionalBenchmark,
       attempts: rows.map((r) => ({
         attemptId: r.attempt.id,
         examinationId: r.examination.id,

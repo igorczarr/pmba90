@@ -13,6 +13,7 @@
     "db:generate": "drizzle-kit generate",
     "db:push": "drizzle-kit push",
     "db:seed": "tsx src/db/seed.ts",
+    "db:seed:regions": "tsx scripts/seed-regional-cutoffs.ts",
     "questions:import": "tsx scripts/import-questions.ts",
     "library:import": "tsx scripts/import-library.ts",
     "editorial:sync-visuals": "python scripts/pdf_engine/export_web_visuals.py",

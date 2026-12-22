@@ -7,6 +7,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { ReportQuestionDialog } from '@/components/practice/report-question-dialog';
 import type { AttemptResultSnapshot } from '@/db/schema';
+import type { ExamRegionalBenchmark } from '@/modules/behavior/regional-queries';
 import { cn } from '@/lib/utils';
 
 interface ExamItemPayload {
@@ -40,6 +41,7 @@ export interface ExamAttemptPayload {
   durationMinutes: number;
   elapsedSeconds: number;
   resultSnapshot: AttemptResultSnapshot | null;
+  regionalBenchmark?: ExamRegionalBenchmark;
   items: ExamItemPayload[];
 }
 
@@ -200,6 +202,37 @@ export function ExamRunner({ initialAttemptId }: { initialAttemptId: string }) {
             {snap.passedMinimumScore ? 'Atingiu nota mínima' : 'Abaixo da nota mínima'}
           </Badge>
         </header>
+
+        {exam.regionalBenchmark && snap.maxPossibleScore > 0 && (() => {
+          const normScore = Number(
+            ((snap.simulatedScore / snap.maxPossibleScore) * 100).toFixed(2)
+          );
+          const bm = exam.regionalBenchmark;
+          const diff = Number((normScore - bm.calibratedObjectiveCutoff).toFixed(2));
+          const isAbove = diff >= 0;
+          return (
+            <section
+              className={cn(
+                'border border-[var(--border)] border-l-4 bg-[var(--surface)] p-4 flex flex-wrap items-center justify-between gap-3 text-xs',
+                isAbove ? 'border-l-[var(--success)]' : 'border-l-[var(--warning)]'
+              )}
+            >
+              <div className="space-y-0.5">
+                <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--accent-ink)]">
+                  Comparativo regional · {bm.regionCode} {bm.regionName} ({bm.gender === 'feminino' ? 'Fem.' : 'Masc.'} · {bm.modality === 'negros' ? 'Negros' : 'Ampla'})
+                </p>
+                <p className="text-[var(--fg)] font-medium">
+                  {isAbove
+                    ? `${diff.toFixed(2)} pts acima do corte estimado (${bm.calibratedObjectiveCutoff.toFixed(2)} pts)`
+                    : `Faltam ${Math.abs(diff).toFixed(2)} pts para o corte estimado (${bm.calibratedObjectiveCutoff.toFixed(2)} pts)`}
+                </p>
+              </div>
+              <span className="font-mono tabular-nums text-[var(--fg-muted)]">
+                Nota normalizada: <strong className="text-[var(--fg)]">{normScore.toFixed(1)}/100</strong> · Meta tática: {bm.tacticalTargetScore.toFixed(1)}
+              </span>
+            </section>
+          );
+        })()}
 
         <section className="grid grid-cols-2 sm:grid-cols-4 border-y border-[var(--border)] divide-y sm:divide-y-0 sm:divide-x divide-[var(--border)] bg-[var(--surface)]">
           <div className="p-4 space-y-1">
