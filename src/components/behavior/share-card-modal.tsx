@@ -3,12 +3,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Check, Copy, Download, MessageCircle, Share2, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { trackEvent } from '@/lib/analytics/tracker';
 import { renderShareCardPng } from '@/lib/share-card-canvas';
 import {
   buildShareCardText,
   type ShareCardPayload,
   type ShareCardTextResult,
 } from '@/lib/share-card-text';
+import { useAffiliateReferralUrl } from './use-affiliate-referral-url';
 
 export interface ShareCardModalProps {
   payload: ShareCardPayload | null;
@@ -47,8 +49,18 @@ function ShareCardDialog({
   const [renderError, setRenderError] = useState<string | null>(null);
   const [generating, setGenerating] = useState(true);
   const [copied, setCopied] = useState(false);
-  const [customText, setCustomText] = useState(meta.text);
+  const [customText, setCustomText] = useState<string | null>(null);
+  const [includeRef, setIncludeRef] = useState(true);
   const [shareNote, setShareNote] = useState<string | null>(null);
+  const referralUrl = useAffiliateReferralUrl(true);
+
+  const effectiveMeta = useMemo(
+    () =>
+      buildShareCardText(payload, {
+        referralUrl: includeRef ? referralUrl : null,
+      }),
+    [payload, includeRef, referralUrl]
+  );
 
   useEffect(() => {
     let cancelled = false;
@@ -79,7 +91,7 @@ function ShareCardDialog({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [onClose]);
 
-  const currentText = customText.trim() || meta.text;
+  const currentText = (customText ?? effectiveMeta.text).trim() || effectiveMeta.text;
   const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(currentText)}`;
 
   function handleDownload() {
@@ -95,6 +107,11 @@ function ShareCardDialog({
     try {
       await navigator.clipboard.writeText(currentText);
       setCopied(true);
+      trackEvent('share_card_shared', {
+        kind: payload.kind,
+        channel: 'copy',
+        with_referral: Boolean(includeRef && referralUrl),
+      });
       setShareNote('Texto copiado para a área de transferência.');
       window.setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -121,8 +138,10 @@ function ShareCardDialog({
         }
       }
       await navigator.share({ title: meta.title, text: currentText });
-    } catch {
-      // Usuário cancelou ou navegador recusou compartilhamento
+    } catch (err) {
+      if (!(err instanceof Error) || err.name !== 'AbortError') {
+        setShareNote('Não foi possível abrir o compartilhamento nativo.');
+      }
     }
   }
 
@@ -192,11 +211,25 @@ function ShareCardDialog({
               </label>
               <textarea
                 id="share-card-text"
-                value={customText}
+                value={customText ?? effectiveMeta.text}
                 onChange={(e) => setCustomText(e.target.value)}
                 rows={7}
-                className="w-full rounded-[2px] border border-[var(--border-strong)] bg-[var(--bg)] p-3 text-xs leading-relaxed text-[var(--fg)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)]"
+                className="w-full rounded-none border border-[var(--border-strong)] bg-[var(--bg)] p-3 text-xs leading-relaxed text-[var(--fg)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)]"
               />
+              {referralUrl && (
+                <label className="flex items-center gap-2 text-[11px] text-[var(--fg-muted)] cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={includeRef}
+                    onChange={(e) => {
+                      setIncludeRef(e.target.checked);
+                      setCustomText(null);
+                    }}
+                    className="accent-[var(--accent)]"
+                  />
+                  <span>Incluir meu link de indicação (-R$ 20 / 35% comissão)</span>
+                </label>
+              )}
             </div>
 
             <div className="space-y-2.5">

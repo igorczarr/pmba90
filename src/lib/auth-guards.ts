@@ -3,6 +3,7 @@ import { eq, or } from 'drizzle-orm';
 import { NextResponse } from 'next/server';
 import { getDb } from '@/db';
 import { users } from '@/db/schema';
+import { resolveUserAccessGrant } from '@/modules/commerce/entitlement-service';
 import { getClerkEnvStatus } from './clerk-env';
 import { upsertUserFromClerkProfile } from './clerk-user-sync';
 
@@ -94,10 +95,23 @@ export async function getSessionUser(): Promise<AuthenticatedUser | null> {
   }
 }
 
-export async function requireSession(): Promise<AuthenticatedUser> {
+export async function requireAuthenticatedSession(): Promise<AuthenticatedUser> {
   const user = await getSessionUser();
   if (!user) {
     throw new AuthError(401, 'UNAUTHORIZED', 'Autenticação obrigatória.');
+  }
+  return user;
+}
+
+export async function requireSession(): Promise<AuthenticatedUser> {
+  const user = await requireAuthenticatedSession();
+  const access = await resolveUserAccessGrant(getDb(), user);
+  if (!access.allowed) {
+    throw new AuthError(
+      402,
+      'ACCESS_REQUIRED',
+      'Licença PMBA90 ativa necessária para acessar este recurso.'
+    );
   }
   return user;
 }

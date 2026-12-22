@@ -13,6 +13,7 @@ import {
 import { getDb } from '@/db';
 import { questionReports, reviewStates } from '@/db/schema';
 import { getSessionUser } from '@/lib/auth-guards';
+import { resolveUserAccessGrant } from '@/modules/commerce/entitlement-service';
 
 export const dynamic = 'force-dynamic';
 
@@ -44,6 +45,11 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
   }
 
   const db = getDb();
+  const access = await resolveUserAccessGrant(db, user);
+  if (!access.allowed) {
+    redirect('/comprar?sem-acesso=1');
+  }
+
   const now = new Date();
   const isStaff = user.role === 'admin' || user.role === 'reviewer';
 

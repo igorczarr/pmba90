@@ -47,7 +47,7 @@ export const NAV_ITEMS: NavItem[] = [
     href: '/desempenho',
     label: 'Carreira',
     icon: BarChart3,
-    matches: ['/desempenho', '/missoes', '/configuracoes', '/banco'],
+    matches: ['/desempenho', '/missoes', '/afiliados', '/admin/saques', '/configuracoes', '/banco'],
   },
 ];
 

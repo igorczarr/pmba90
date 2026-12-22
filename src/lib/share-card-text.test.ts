@@ -88,4 +88,25 @@ describe('buildShareCardText', () => {
     expect(out.text).toContain('4200 XP');
     expect(out.text).toContain('Próxima: Subtenente');
   });
+
+  it('anexa link de afiliado no texto e no whatsappUrl quando informado', () => {
+    const out = buildShareCardText(
+      {
+        kind: 'rank',
+        level: 3,
+        code: 'SD',
+        name: 'Soldado',
+        corps: 'Praças',
+        totalXp: 500,
+        currentStreak: 4,
+      },
+      { referralUrl: 'https://pmba90.com.br/r/igor-90' }
+    );
+
+    expect(out.text).toContain('https://pmba90.com.br/r/igor-90');
+    expect(out.text).toContain('R$ 20 de desconto');
+    expect(decodeURIComponent(out.whatsappUrl.split('?text=')[1] ?? '')).toBe(
+      out.text
+    );
+  });
 });

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { auth } from '@clerk/nextjs/server';
 import { redirect } from 'next/navigation';
 import { AuthShell } from '@/components/auth/auth-shell';
@@ -79,7 +80,18 @@ export default async function LoginPage() {
 
   return (
     <AuthShell>
-      <ClerkAuthBox mode="sign-in" />
+      <div className="space-y-4">
+        <ClerkAuthBox mode="sign-in" />
+        <p className="text-center text-xs text-[#4B5B66]">
+          Ainda não possui licença ativa?{' '}
+          <Link
+            href="/comprar"
+            className="font-semibold text-[#7A5E1A] underline underline-offset-4 hover:text-[#182D3B]"
+          >
+            Adquirir acesso de 12 meses
+          </Link>
+        </p>
+      </div>
     </AuthShell>
   );
 }

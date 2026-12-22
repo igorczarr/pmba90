@@ -7,3 +7,4 @@ export * from './learning';
 export * from './reports';
 export * from './behavior';
 export * from './library';
+export * from './commerce';

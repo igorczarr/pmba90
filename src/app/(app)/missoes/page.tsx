@@ -20,6 +20,7 @@ export default async function MissoesPage() {
         items={[
           { href: '/desempenho', label: 'Desempenho' },
           { href: '/missoes', label: 'Missões & Patentes' },
+          { href: '/afiliados', label: 'Afiliados & Saldo' },
         ]}
       />
       <MissionsHub initialData={data} userName={user.name} />

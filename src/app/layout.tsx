@@ -12,6 +12,7 @@ import '@fontsource/ibm-plex-mono/400.css';
 import '@fontsource/ibm-plex-mono/500.css';
 import '@fontsource/ibm-plex-mono/600.css';
 import { ThemeProvider } from '@/components/theme-provider';
+import { AnalyticsScripts } from '@/components/analytics/analytics-scripts';
 import { CLERK_PROVIDER_APPEARANCE } from '@/lib/clerk-appearance';
 import { getClerkEnvStatus } from '@/lib/clerk-env';
 import './globals.css';
@@ -31,7 +32,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const { publishableKey, canInitializeClerk } = getClerkEnvStatus();
-  const app = <ThemeProvider>{children}</ThemeProvider>;
+  const app = (
+    <ThemeProvider>
+      {children}
+      <AnalyticsScripts />
+    </ThemeProvider>
+  );
 
   return (
     <html lang="pt-BR" suppressHydrationWarning className="h-full antialiased">

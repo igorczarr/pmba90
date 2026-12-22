@@ -95,7 +95,10 @@ export function formatBahiaDateShort(isoOrDate?: string | Date | null): string {
   }).format(date);
 }
 
-export function buildShareCardText(payload: ShareCardPayload): ShareCardTextResult {
+export function buildShareCardText(
+  payload: ShareCardPayload,
+  options?: { referralUrl?: string | null }
+): ShareCardTextResult {
   const candidate = firstName(payload.userName);
   const authorSuffix = candidate ? ` — ${candidate}` : '';
 
@@ -180,10 +183,15 @@ export function buildShareCardText(payload: ShareCardPayload): ShareCardTextResu
     }
   }
 
+  const referralUrl = options?.referralUrl?.trim();
+  const finalText = referralUrl
+    ? `${text}\n\nTreine com R$ 20 de desconto pelo meu link: ${referralUrl}`
+    : text;
+
   return {
     title,
-    text,
+    text: finalText,
     filename,
-    whatsappUrl: `https://wa.me/?text=${encodeURIComponent(text)}`,
+    whatsappUrl: `https://wa.me/?text=${encodeURIComponent(finalText)}`,
   };
 }

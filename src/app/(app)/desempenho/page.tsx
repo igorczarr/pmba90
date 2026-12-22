@@ -20,6 +20,7 @@ export default async function DesempenhoPage() {
         items={[
           { href: '/desempenho', label: 'Desempenho' },
           { href: '/missoes', label: 'Missões & Patentes' },
+          { href: '/afiliados', label: 'Afiliados & Saldo' },
         ]}
       />
       <PerformanceCenter data={data} />
