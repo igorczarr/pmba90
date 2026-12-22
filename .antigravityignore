@@ -119,3 +119,19 @@ assets/media/
 *.pem
 *.key
 *.cert
+
+# >>> CLAUDE-FLASH-INGEST-SHIELD >>>
+.agents/ingest/*.db
+.agents/ingest/*.db-wal
+.agents/ingest/*.db-shm
+.agents/logs/
+materials/
+materiais/
+pdfs/
+raw/
+ingest/
+*.pdf
+*.docx
+*.xlsx
+*.csv
+# <<< CLAUDE-FLASH-INGEST-SHIELD <<<

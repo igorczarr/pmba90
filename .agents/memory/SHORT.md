@@ -1,29 +1,22 @@
 # PMBA 90 — Memória Curta (Foco Imediato)
 
 ## Foco Atual
-Onda C (`13fbc7a`, `dcdc9d8`, `4ff9046`) e Onda D (`ebd0412`, `c174bb2`, `37faeac`, `83628fa`) concluídas, validadas e commitadas (`HEAD: 83628fa`, árvore limpa).
+Ondas **E** (Motor de Apostilas PDF PMBA90 + Estética Editorial) e **F** (Asaas v3 + Afiliados + Admin Saques + GTM/Meta Pixel/Clarity/CAPI) implementadas e verificadas com build verde. **Árvore ainda não commitada** (`HEAD: 9bec3ab` + `54` arquivos modificados/novos).
 
 ## Feito Nesta Sessão
-- **Onda C consolidada:** 3 commits semânticos sobre `816e78d` + smoke test E2E (`--with-reports --with-behavior`) verde.
-- **Aquisição de Fontes (`scripts/library_ingest/`):** `66` fontes catalogadas em `data/library/sources-manifest.json` (`42` baixadas e extraídas em `/storage/library/`, `3` `manual_required`, `21` `unavailable` — `planalto.gov.br` reseta HTTP não-navegador).
-- **Schema & Importador (`src/db/schema/library.ts`):** `+10` tabelas aditivas (**41 tabelas ativas** no Neon), `npm run db:push` aplicado sem perdas e `npm run library:import` idempotente (`2×`).
-- **Lote 1 Didático & Cronograma Adaptativo:** `12` unidades âncora (1 por disciplina), `41` entradas de vídeos/pesquisas, `10` canais, `6` fichas de repertório, matriz comparativa `PMBA × PMAL × PMSE × PMPE`, `DailyStudyStudio` na Home (`/`), hub `/estudar` (4 sub-abas), filtro `skillId` em `/resolver` e dock de 5 abas atualizado (`Início`, `Estudar`, `Prática`, `Simulados`, `Carreira`).
-- **Anotações de Leitura (`83628fa`):** tabela `user_study_annotations`, motor puro `text-annotations.ts`, APIs `/api/v1/library/annotations` (`GET/POST/PATCH/DELETE`), barra contextual de grifo/sublinhado/marcação/comentário (`Ouro`, `Oliva`, `Carmim`), painel filtrável no leitor e listagem em `/estudar/caderno`.
-
-## Arquivos em Jogo
-- `scripts/library_ingest/{source_registry,acquire_sources,test_acquire_sources}.py`, `scripts/import-library.ts`, `scripts/smoke-test-runtime.ts`
-- `data/library/{sources-manifest,study-unit.schema,videos-seed,channels-seed,repertoire-seed,editais-comparativo}.json`, `data/library/units/lote-01-{gerais,especificas}.json`
-- `src/db/schema/library.ts`, `src/modules/library/{study-unit-schema,adaptive-schedule,text-annotations,library-queries,library-service}.ts`
-- `src/app/api/v1/library/**`, `src/app/(app)/estudar/**`, `src/components/library/**`, `src/components/shell/nav-items.ts`
+- **Onda E:** ativos públicos em `public/editorial/`, `docs/editorial-design-system.md`, `globals.css` + primitivos `rounded-none`, `scripts/pdf_engine/` + `scripts/generate_apostila.py`, `30` diagramas SVG dual-target, `data/library/unit-visuals.json` (`27` unidades / `32` figuras), `unit-visual-plates.tsx`, upgrade visual de `/estudar`, `/estudar/[slug]` e `DailyStudyStudio`, e piloto `storage/apostilas/PMBA90_Apostila_Completa.pdf` (`125` págs, QA visual PNGs `1–5` aprovado).
+- **Onda F — Fase 1 (Caixa + Acesso):** `src/db/schema/commerce.ts` (`+7` tabelas, **48 ativas** no Neon), `pricing.ts`, `crypto-utils.ts`, `commerce-config.ts`, `asaas-client.ts`, `email-service.ts`, `entitlement-service.ts`, `order-service.ts`, `webhook-service.ts`, gate `requireSession()` + `AppLayout`, `/comprar`, `/ativar`, `/api/v1/checkout/**`, `/api/webhooks/asaas`, `/api/v1/access/claim`.
+- **Onda F — Fase 2 (Afiliados):** `affiliate-rules.ts`, `affiliate-service.ts` (35%, D+8, saque Pix mín. R$ 50 transacional), `/r/[code]` (`pmba90_ref` 30d), `/api/v1/affiliates/**` e `/afiliados` integrado na aba Carreira.
+- **Onda F — Fase 3 (Admin + Viral + Analytics):** `createAsaasPixTransfer`, `admin-commerce-service.ts`, `/admin/saques` + `/api/v1/admin/payouts/**`, link de afiliado no `ShareCardModal` (`use-affiliate-referral-url.ts`), **GTM + Meta Pixel + Clarity + Meta CAPI** (`tracker.ts`, `analytics-observer.tsx`, `analytics-scripts.tsx`, `meta-capi.ts`).
 
 ## Status de Verificação
-- `python -m unittest discover -s scripts/library_ingest -v`: **6/6 OK**
-- `npm run library:import` (2×): **idempotente** (`66` fontes, `12` unidades, `41` vídeos, `10` canais, `6` repertórios)
-- `npm test` (Vitest): **17/17 arquivos, 51/51 testes PASS**
-- `npm run lint` + `npm run typecheck`: **0 erros, 0 warnings**
-- `verify-fast`: **VERDE** (Secret Scan PASS, TypeScript `11,2s`, Build Next.js `17,7s`)
-- `smoke-test-runtime.ts --with-reports --with-behavior --with-library`: **SUCESSO TOTAL** (`10/10` com CRUD de anotações e cleanup OK)
-- **Git:** `HEAD` em `83628fa` (limpo).
+- `python -m unittest discover -s scripts/pdf_engine -v`: **5/5 OK** (`4,96s`)
+- `PMBA90_Apostila_Completa.pdf`: **125 págs**, `3194.4 KB`, `79` exercícios, `33` figuras, Sumário 2-pass em 1 pág
+- `drizzle-kit push` (Neon): **`[✓] Changes applied`** (`48` tabelas ativas)
+- `npm test` (Vitest): **27/27 arquivos, 90/90 testes PASS**
+- `npm run typecheck` + `npm run lint` + `npm run build`: **0 erros, 0 warnings**
+- `agy-audit --changed --strict`: **ERRORS=0** (8 WARNs pré-existentes em `src/components/library/*`)
+- **Git:** `HEAD` em `9bec3ab` (`54` itens modificados/untracked pendentes de commit).
 
 ## Próximo Passo Atômico
-Validar visualmente `/`, `/estudar`, `/estudar/[slug]` (grifo/sublinhado/comentário em Claro/Escuro e mobile) e `/estudar/caderno`, decidir coleta manual das leis do Planalto/OHCHR/IBGE e iniciar os **Lotes 2 e 3** das 18 habilidades (`skills`) restantes.
+Configurar as chaves reais (Asaas Sandbox, Resend, GTM, Meta Pixel/CAPI, Clarity) em `.env.local`/Vercel, criar páginas mínimas `/termos` e `/privacidade` (CDC 7d), testar ponta a ponta uma venda no Sandbox do Asaas (incluindo `/r/[code]`, webhook, `/afiliados` e `/admin/saques`) e commitar as Ondas E e F em commits semânticos.

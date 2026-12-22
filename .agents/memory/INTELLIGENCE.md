@@ -1,21 +1,25 @@
 # PMBA 90 — Inteligência Crítica do Projeto
 
 ## Coerência Produto × Código
-- Onda C (`13fbc7a`, `dcdc9d8`, `4ff9046`) e Onda D (`ebd0412`, `c174bb2`, `37faeac`, `83628fa`) fecharam o ciclo completo de estudo diário: Home (`/`) entrega Material Escrito anotável (grifo/sublinhado/marcação/comentário) + Videoaula com timer honesto (zero XP/domínio isolado) + Meu Resumo/Recuperação Ativa + Questões inéditas filtradas por `skillId`, tudo recalculado em tempo real.
-- Pureza curricular preservada: editais regionais (PMAL/PMSE/PMPE) alimentam apenas a matriz comparativa; prova PMSE 2024 está catalogada em `/storage/library/` sem contaminar banco/simulados PMBA.
+- O PMBA90 fechou a transição de protótipo de estudo para **produto comercializável completo**: motor editorial próprio (PDF 125 págs + 30 diagramas SVG dual-target), checkout Asaas v3 (Pix/Cartão), gate real de acesso (`access_grants` 12 meses), afiliados sem atrito de KYC (`35%`, D+8, meta "3 vendas = app grátis", desconto bilateral `R$ 115 → R$ 95`), admin de saques e rastreamento GTM/Meta Pixel/Clarity/CAPI com deduplicação `event_id`.
+- A estética unificada (`#182D3B` / `#0E1B24` / `#F1EFE7` / `#C5A462` / `#7A5E1A`, `rounded-none`, chanfros 45°) agora governa simultaneamente o app Web, a impressão do navegador e as apostilas em PDF.
 
 ## Pontos Cegos & Riscos Silenciosos
-1. **21 fontes `unavailable` + 3 `manual_required`:** `17` links de `planalto.gov.br` e `legislabahia.ba.gov.br` encerraram conexão (`ConnectionResetError 10054`) para cliente HTTP não-navegador; `OHCHR`/`IBGE` retornaram `403`; `manual-redacao-presidencia-republica` e `obmep-contagem-probabilidade-pdf` retornaram `404`; `edital-pmse-2024-consolidado-pdf` veio vazio (`EmptyFileError`). As URLs oficiais seguem rastreáveis em `/estudar/fontes`; sem bypass.
-2. **Lote 1 cobre apenas 12 de 30 `skills`:** as 18 habilidades restantes já possuem questões no Neon, mas ainda não têm unidade didática vinculada no cronograma adaptativo.
-3. **Inspeção visual humana pendente pós-Onda D:** testar em `localhost:3000` (Claro, Escuro e mobile `< 390px`) o `DailyStudyStudio` em `/`, seleção de texto por toque no mobile em `AnnotatedLessonBlocks` e o dock de 5 abas (`Início`, `Estudar`, `Prática`, `Simulados`, `Carreira`).
-4. **Dívidas do acervo oficial:** recortar imagens das 4 questões visuais IBFC (`2020 Q10`, `2017 Q7–Q9`); conferir gabaritos `draft` (`FCC 2009` 59q, `Pós-Edital 2023` 78q); OCR para `FCC 2012`; enriquecer explicações placeholder das 232 oficiais; confirmar rotação da senha do Neon.
+1. **Árvore não commitada com 54 arquivos (`HEAD: 9bec3ab`):** misturar Onda E (editorial/PDF) e Onda F (comércio/afiliados/analytics) em um único commit ou deixar sem commit em risco antes de mexer em env/deploy aumenta chance de regressão. Separar em commits semânticos antes do deploy.
+2. **Fluxo comercial ainda não testado contra APIs reais (Sandbox Asaas + Resend + Meta CAPI):** os testes unitários cobrem regras puras, CPF, webhook token e tracker, mas ainda falta validar na prática: (a) QR Code Pix real do Asaas Sandbox, (b) disparo do webhook `PAYMENT_RECEIVED` passando pelo túnel/Vercel sem bloqueio do Clerk/proxy, (c) entrega do e-mail Resend (SPF/DKIM/DMARC do domínio), (d) evento `Purchase` deduplicado no Meta Events Manager e (e) `POST /transfers` no Asaas Sandbox.
+3. **Ausência de `/termos`, `/privacidade` e política de reembolso CDC no `/comprar`:** obrigatório antes de rodar tráfego pago no Meta Ads (risco de reprovação de anúncio e fricção jurídica LGPD/CDC).
+4. **Risco de `smoke-test-runtime.ts` quebrar com o novo gate `requireSession()`:** contas `candidate` sem `access_grant` ativo agora recebem `402 ACCESS_REQUIRED` em `/api/v1/*` e redirect para `/comprar?sem-acesso=1` em `AppLayout`.
+5. **Dívidas pré-existentes:** `8` WARNs do `agy-audit` em `daily-study-studio.tsx`, `study-unit-reader.tsx` e `annotated-lesson-blocks.tsx` (`SLOP-002` >300L e `RES-001` `fetch()` sem timeout); `21` fontes `unavailable` + `3` `manual_required`; 4 imagens visuais IBFC; gabaritos `draft` (`FCC 2009`, `Pós-Edital 2023`); OCR `FCC 2012`; comentários das 232 oficiais.
+6. **Validação visual humana pendente em `localhost:3000`:** `/estudar`, `/estudar/[slug]` (Claro/Escuro/mobile + seleção por toque), `/comprar`, `/afiliados` e `/admin/saques`.
 
 ## Trade-offs & Dissonâncias Assumidas
-- **Anotações ancoradas por `blockId` + offsets + fallback `selectedText`:** evita acoplar IDs de DOM ou HTML sanitizado (`dangerouslySetInnerHTML`), mas edições profundas em `lessonMarkdown` podem deslocar marcações se o trecho exato mudar.
-- **Avatar em data URL (`users.image`, máx. `256×256` WebP/JPEG até `450 KB`):** evita Vercel Blob/S3 antes da escala multiusuário.
-- **9+1 tabelas aditivas em `library.ts` (total 41 no Neon):** aplicadas via `db:push` sem migrations incrementais; manter snapshots sincronizados antes de ir para produção com múltiplos usuários.
-- **Tipagem Drizzle em `awardXpIfNew`:** mantido cast `(db as Database)` em `src/modules/behavior/gamification.ts` por divergência HKT entre `NeonHttpDatabase` e `NeonDatabase`.
+- **Ledger próprio + Pix manual/Asaas Transfer em vez de Split nativo Asaas:** evita KYC bancário para o aluno-afiliado (preserva ativação) e protege contra estornos CDC de 7 dias; exige operação no `/admin/saques` nas primeiras dezenas de vendas.
+- **Promoção D+8 sob demanda (`promoteMaturedCommissions`):** elimina cron externo na leitura/saque; o único atraso possível é a data de envio de e-mail se houvesse aviso de "saldo liberado" (não implementado).
+- **Licença de 12 meses (`365d`):** protege margem futura caso Tutor IA/LLM seja ativado.
+- **Meta CAPI com hash de e-mail (`em`) apenas:** não envia `ip`/`ua`/`fbp`/`fbc` do comprador porque o webhook do Asaas é assíncrono server-to-server; para melhorar Match Quality no Meta Ads no futuro, salvar `fbp`/`fbc` na tabela `orders` no checkout.
+- **Apostila `storage/apostilas/PMBA90_Apostila_Completa.pdf` fora do Git:** artefato local regenerável via `npm run apostila:build`.
 
 ## Alavancas 80/20
-1. **7 dias de uso real na Home + `/estudar` antes da Fase 4 (RAG/IA):** acumular `user_study_notes`, `user_study_annotations`, `learning_events` e `review_events` reais valida o fluxo pedagógico e revela atritos reais de UX antes de acoplar IA.
-2. **Lotes 2 e 3 (18 `skills` restantes) + recorte das 4 questões IBFC + comentários das 232 oficiais:** fecha 100% da cobertura didática e editorial do edital PMBA sobre a infraestrutura já pronta (`npm run library:import`).
+1. **Smoke E2E no Asaas Sandbox + Meta Test Events + commit semântico + deploy Vercel:** libera o caixa real para os primeiros 10 compradores quentes com botão "Indique 3 e estude de graça" ligado no Dia 1.
+2. **Páginas `/termos` + `/privacidade` + salvar `fbp`/`fbc` em `orders`:** blinda LGPD/CDC e sobe a qualidade de correspondência (EMQ) do Meta Ads antes de escalar verba.
+3. **Caderno PDF gratuito (Unidade 01 Português + Raio-X) via `scripts/generate_apostila.py --unit UNIT-PORT-01`:** isca de alto valor para os afiliados distribuírem em grupos de WhatsApp com o link `/r/[code]`.

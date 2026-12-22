@@ -1,0 +1,112 @@
+# Code Skeleton - pmba90
+<!-- Arquivos de codigo analisados: 188 | Com simbolos: 108 | Gerado localmente (0 tokens) -->
+Leia linhas exatas usando os numeros `L<ini>-L<fim>` abaixo em vez de abrir arquivos inteiros.
+
+- `scripts/library_ingest/acquire_sources.py` (431L [!>300L]): def detect_html_encoding(raw_bytes, header_encoding, url) L47-L65 | def is_anti_bot_html(html_text) L68-L73 | def find_dspace_bitstream_url(html_text, base_url) L76-L100 | def extract_pdf_data(pdf_path) L103-L119 | def extract_html_data(html_text, source_url) L122-L150 | def sha256_file(path) L153-L158 | def fetch_with_retries(session, url, timeout, max_retries) L161-L180 | def read_limited_bytes(res, limit) L183-L193 | def save_and_extract(entry, session, force, timeout) L196-L367 | def load_existing_manifest() L370-L377
+- `scripts/library_ingest/source_registry.py` (1116L [!>300L]): def sanitize_url(url) L17-L27
+- `scripts/library_ingest/test_acquire_sources.py` (77L): class TestSourceRegistryAndIngest (L16-L73) [test_sanitize_url_removes_utm_params:L17, test_all_slugs_unique_and_urls_clean:L29, test_acquisition_order_starts_with_editais:L37, test_detect_html_encoding_planalto_windows1252:L42, test_find_dspace_bitstream_url:L50, test_403_returns_manual_required_honestly:L64]
+- `scripts/pdf_extractor/extract_exam.py` (193L): def normalize_whitespace(text) L22-L24 | def split_stem_and_options(body) L27-L46 | def parse_exam_pages(pages) L49-L133 | def extract_pdf_pages(pdf_path) L136-L159 | def main() L162-L189
+- `scripts/pdf_extractor/extract_storage_corpus.py` (729L [!>300L]): def detect_subject(slug, q_num, detected) L127-L131 | def infer_skill_code(subject_slug, stem) L134-L196 | def infer_command_type(stem) L199-L215 | def match_subject_heading(line) L218-L227 | def extract_page_ordered(page, two_columns) L230-L259 | def split_options_from_block(block_text, option_style) L262-L316 | def extract_questions(pages_ordered) L319-L414 | def parse_simulado_2017_keys(doc) L417-L419 | def parse_simulado_2019_keys(doc) L422-L424 | def sanitize_context_text(text) L430-L455
+- `scripts/pdf_extractor/test_extract_exam.py` (174L): class ExtractExamTests (L12-L170) [test_split_options_handles_two_subcolumn_ibfc_order:L13, test_parses_multiple_questions_across_pages_and_preserves_page:L24, test_sanitize_context_text_replaces_pua_blanks_and_hyphenation:L72, test_build_bundle_attaches_shared_context_text:L79, test_known_ranges_are_contiguous_and_match_verified_boundaries:L113]
+- `src/proxy.ts` (33L): proxy(request: NextRequest, event: NextFetchEvent) L11
+- `src/app/loading.tsx` (10L): RootLoading L3
+- `src/app/(app)/layout.tsx` (91L): AppLayout({ children }: { children: ReactNode }) L19
+- `src/app/(app)/loading.tsx` (10L): AppSectionLoading L3
+- `src/app/(app)/page.tsx` (16L): DashboardPage L8
+- `src/app/(app)/configuracoes/page.tsx` (16L): ConfiguracoesPage L8
+- `src/app/(app)/desempenho/page.tsx` (28L): DesempenhoPage L9
+- `src/app/(app)/estudar/page.tsx` (196L): EstudarPage L47
+- `src/app/(app)/estudar/caderno/page.tsx` (141L): EstudarCadernoPage L19
+- `src/app/(app)/estudar/fontes/page.tsx` (169L): EstudarFontesPage L14
+- `src/app/(app)/estudar/videos/page.tsx` (44L): EstudarVideosPage L9
+- `src/app/(app)/hoje/page.tsx` (58L): EstudoDoDiaPage L11
+- `src/app/(app)/missoes/page.tsx` (28L): MissoesPage L9
+- `src/app/(app)/revisoes/page.tsx` (139L): RevisoesPage L12
+- `src/app/(app)/simulados/page.tsx` (568L [!>300L]): SimuladosPage L60
+- `src/app/(auth)/loading.tsx` (11L): AuthLoading L3
+- `src/app/(auth)/cadastro/[[...sign-up]]/page.tsx` (85L): CadastroPage L16
+- `src/app/(auth)/login/[[...sign-in]]/page.tsx` (85L): LoginPage L16
+- `src/app/(auth)/sign-in/[[...sign-in]]/page.tsx` (5L): SignInRedirectPage L3
+- `src/app/(auth)/sign-up/[[...sign-up]]/page.tsx` (5L): SignUpRedirectPage L3
+- `src/app/api/v1/analytics/overview/route.ts` (23L): GET(req: NextRequest) L6
+- `src/app/api/v1/analytics/skills/route.ts` (17L): GET(req: NextRequest) L6
+- `src/app/api/v1/behavior/command-center/route.ts` (20L): GET(req: NextRequest) L6
+- `src/app/api/v1/behavior/missions/route.ts` (15L): GET L6
+- `src/app/api/v1/behavior/profile/route.ts` (83L): GET L9 | PUT(req: NextRequest) L20
+- `src/app/api/v1/exams/route.ts` (273L): GET L39 | POST(req: NextRequest) L73
+- `src/app/api/v1/exams/catalog/route.ts` (97L): GET L11
+- `src/app/api/v1/library/annotations/route.ts` (101L): GET(req: NextRequest) L20 | POST(req: NextRequest) L60
+- `src/app/api/v1/library/progress/route.ts` (44L): POST(req: NextRequest) L13
+- `src/app/api/v1/library/today/route.ts` (22L): GET(req: NextRequest) L6
+- `src/app/api/v1/library/units/route.ts` (28L): GET(req: NextRequest) L6
+- `src/app/api/v1/practice/responses/route.ts` (472L [!>300L]): POST(req: NextRequest) L39
+- `src/app/api/v1/practice/sessions/route.ts` (396L [!>300L]): POST(req: NextRequest) L41
+- `src/app/api/v1/questions/route.ts` (205L): GET(req: NextRequest) L17
+- `src/app/api/v1/questions/import/route.ts` (29L): POST(req: NextRequest) L7
+- `src/app/api/v1/reports/route.ts` (94L): GET(req: NextRequest) L21
+- `src/app/api/v1/reviews/today/route.ts` (22L): GET(req: NextRequest) L6
+- `src/app/api/v1/syllabus/route.ts` (99L): GET(req: NextRequest) L15
+- `src/app/api/v1/user/profile/route.ts` (60L): PATCH(req: NextRequest) L8
+- `src/app/api/webhooks/clerk/route.ts` (87L): POST(request: Request) L15
+- `src/components/theme-provider.tsx` (17L): ThemeProvider({ children }: { children: ReactNode }) L6
+- `src/components/auth/auth-shell.tsx` (25L): AuthShell({ children }: { children: ReactNode }) L4
+- `src/components/auth/clerk-auth-box.tsx` (34L): ClerkAuthBox({ mode }: { mode: 'sign-in' | 'sign-up' }) L7
+- `src/components/banco/bank-manager.tsx` (537L [!>300L]): BankSummary L29
+- `src/components/behavior/command-center.tsx` (635L [!>300L]): CommandCenterProps L29
+- `src/components/behavior/daily-briefing-panel.tsx` (190L): DailyQuoteBanner({ quote }: { quote: DailyQuote }) L10
+- `src/components/behavior/missions-hub.tsx` (726L [!>300L]): MissionsHubData L28
+- `src/components/behavior/performance-center.tsx` (483L [!>300L]): PerformanceCenterProps L48 | PerformanceCenter({ data }: PerformanceCenterProps) L72
+- `src/components/behavior/rank-insignia-spec.ts` (235L): RankInsigniaKind L1 | RankInsigniaSpec L9 | getRankInsigniaSpec(level: number) L233
+- `src/components/behavior/share-card-modal.tsx` (253L): ShareCardModalProps L13 | ShareCardModal({ payload, onClose }: ShareCardModalProps) L18
+- `src/components/behavior/streak-tracker-panel.tsx` (271L): StreakTrackerData L14 | StreakTrackerPanelProps L34
+- `src/components/brand/animated-tactical-backdrop.tsx` (163L): AnimatedTacticalBackdrop L1
+- `src/components/exams/exam-runner.tsx` (544L [!>300L]): ExamAttemptPayload L34 | ExamRunner({ initialAttemptId }: { initialAttemptId: str) L46
+- `src/components/library/library-labels.ts` (51L): AppBadgeVariant L1 | formatMinutesLabel(seconds: number) L46
+- `src/components/library/study-unit-room.tsx` (175L): StudyUnitRoom({ initialUnit }: { initialUnit: StudyUnitFull) L15
+- `src/components/library/study-units-catalog-client.tsx` (219L): StudyUnitCatalogItem L9
+- `src/components/practice/question-runner.tsx` (879L [!>300L]): SessionQuestionItem L20 | SubjectFilterOption L100
+- `src/components/shell/floating-dock.tsx` (87L): FloatingDock L12
+- `src/components/shell/nav-items.ts` (67L): NavItem L10 | ShellNotification L18 | isNavItemActive(item: NavItem, pathname: string) L62
+- `src/components/ui/badge.tsx` (38L): BadgeProps L30 | Badge({ className, variant, ...props }: BadgeProps) L34
+- `src/components/ui/button.tsx` (56L): ButtonProps L36
+- `src/components/ui/card.tsx` (57L): Card({ className, ...props }: HTMLAttributes<HTMLD) L4
+- `src/db/index.ts` (34L): Database L6 | TransactionDatabase L7 | getDb L22 | getTransactionalDb L29
+- `src/db/migrations/0000_supreme_mephistopheles.sql` (370L [!>300L]): TABLE "accounts" L16 | TABLE "sessions" L32 | TABLE "users" L44 | TABLE "verifications" L57 | TABLE "competition_versions" L66 | TABLE "competitions" L85 | TABLE "scoring_rulesets" L95 | TABLE "skills" L109 | TABLE "subjects" L120 | TABLE "subtopics" L130
+- `src/db/schema/auth.ts` (74L): StudyProfile L16
+- `src/db/schema/behavior.ts` (205L): ImplementationIntention L43 | MissionBlockSpec L50
+- `src/db/schema/library.ts` (450L [!>300L]): StudySourceRef L59 | StudyConcept L67 | StudyRuleException L72 | StudyExample L78 | StudyTrap L84 | ActiveRecallPrompt L89 | ProgressiveExercise L95 | MasteryCriteria L102 | ExamDivergence L109 | DailyPlanQueueItem L115
+- `src/db/schema/practice.ts` (164L): AttemptResultSnapshot L44
+- `src/lib/auth-guards.ts` (130L): UserRole L9 | AuthenticatedUser L11 | AuthError L19 | getSessionUser L30 | requireSession L97 | requireAdmin L105 | apiErrorResponse(err: unknown) L117
+- `src/lib/clerk-env.ts` (28L): ClerkEnvStatus L1
+- `src/lib/clerk-user-sync.ts` (138L): SyncedUserRecord L6
+- `src/lib/clerk-webhook.ts` (148L): ClerkWebhookUser L35 | ClerkUserProfile L37 | SvixHeaders L45 | ParsedClerkWebhookEvent L51 | extractClerkUserProfile(data: ClerkWebhookUser) L56 | ClerkWebhookVerificationError L86
+- `src/lib/share-card-text.ts` (189L): ShareCardStreakPayload L3 | ShareCardGoalPayload L19 | ShareCardAchievementPayload L32 | ShareCardRankPayload L46 | ShareCardPayload L58 | ShareCardTextResult L64 | formatBahiaDateShort(isoOrDate?: string | Date | null) L87 | buildShareCardText(payload: ShareCardPayload) L98
+- `src/lib/utils.ts` (6L): cn(...inputs: ClassValue[]) L4
+- `src/modules/ai/provider.ts` (50L): AIValidationLevel L1 | QuestionExplanationInput L3 | QuestionExplanationOutput L11 | QuestionGenerationInput L19 | AIProvider L28 | DisabledAIProvider L35
+- `src/modules/analytics/analytics-service.ts` (252L): OverviewWithReviews L25 | SkillDiagnosticItem L29
+- `src/modules/analytics/metrics.ts` (186L): ResponseMetricRow L3 | OverviewMetrics L16 | computeOverviewMetrics(rows: ResponseMetricRow[]) L56
+- `src/modules/behavior/behavior-queries.ts` (281L): getMissionsHubData(db: Database, userId: string) L193 | getPerformanceCenterData(db: Database, userId: string) L237
+- `src/modules/behavior/behavior-service.ts` (768L [!>300L]): StudyProfileDTO L56 | CoreUserBehaviorState L118
+- `src/modules/behavior/daily-briefing.ts` (312L [!>300L]): DailyQuote L11 | AccuracyAnalysis L17 | AssertivenessSuggestion L47 | DailyBriefingDTO L56 | selectDailyQuote(dateKey: string) L64 | DailyBriefingInput L79 | buildDailyBriefing(input: DailyBriefingInput) L91
+- `src/modules/behavior/daily-quotes-bank.ts` (256L): DailyQuoteEntry L1
+- `src/modules/behavior/events.ts` (46L): LearningEventType L4 | RecordLearningEventInput L17
+- `src/modules/behavior/gamification.ts` (592L [!>300L]): PedagogicalLevelSpec L25 | LearnerProgressSnapshot L276 | LevelProgressResult L293 | AchievementDefinition L390 | EvaluatedAchievement L516
+- `src/modules/behavior/next-best-action.ts` (326L [!>300L]): SkillCandidateInput L3 | ScoredSkillCandidate L25 | NextBestActionPlan L39
+- `src/modules/behavior/performance-intelligence.ts` (297L): CompetencyState L7 | CompetencyHeatmapInput L14 | CompetencyHeatmapItem L29 | RetentionWindowRow L67 | ReviewRetentionEventInput L75 | ErrorIntelligenceSummary L121 | ReadinessIndexResult L171
+- `src/modules/behavior/profile-schema.ts` (84L): StudyProfileTier L10 | ProfilePreset L12
+- `src/modules/behavior/streak.ts` (362L [!>300L]): StreakResponseInput L1 | StreakExamInput L9 | StreakStudyInput L13 | HeatmapDayStatus L18 | HeatmapActivityKind L20 | HeatmapDay L28 | StreakSummary L40 | toBahiaDateKey(date: Date) L65 | isoWeekKey(dateKey: string) L88 | toBahiaIsoWeekKey(date: Date) L98
+- `src/modules/learning-engine/error-classifier.ts` (144L): ErrorCode L1 | ErrorTaxonomyItem L12 | DiagnosisSuggestionInput L76 | SuggestedDiagnosis L84
+- `src/modules/learning-engine/mastery-evaluator.ts` (121L): MasteryStatus L1 | SkillMasteryInput L7 | SkillMasteryEvaluation L17
+- `src/modules/library/adaptive-schedule.ts` (250L): UnitProgressStatus L4 | UnitValidationInput L10 | StudyUnitScheduleInput L28 | AdaptiveDailyScheduleResult L54
+- `src/modules/library/library-queries.ts` (742L [!>300L]): VideoLessonDTO L44 | StudyAnnotationDTO L68 | StudyNoteDTO L82 | StudyUnitFullDTO L92 | TodayStudyPlanDTO L148 | countWords(text: string) L173 | getStudyHubData(db: Database, userId: string) L560 | getVideoLibraryData(db: Database, userId: string) L608 | getNotebookData(db: Database, userId: string) L662 | getNotebookAnnotations(db: Database, userId: string) L694
+- `src/modules/library/study-unit-schema.ts` (244L): StudyUnitSeed L203 | VideoLessonSeed L204 | MonitoredChannelSeed L205 | RepertoireCardSeed L206 | extractYouTubeVideoId(rawUrl: string) L208 | sanitizeExternalUrl(rawUrl: string) L232
+- `src/modules/library/text-annotations.ts` (230L): AnnotationKind L1 | AnnotationColor L2 | TextAnnotationSpan L4 | StyleRun L15 | AnnotatedSegment L22 | ParsedMarkdownBlock L35 | parseInlineMarkdown(raw: string) L45 | parseMarkdownBlocks(markdown: string) L76
+- `src/modules/questions/import-schema.ts` (134L): QuestionImportBundle L133 | ImportQuestionItem L134
+- `src/modules/questions/import-service.ts` (264L): ImportReport L20
+- `src/modules/questions/report-schema.ts` (42L): ReportCategory L12 | ReportStatus L16
+- `src/modules/revision-engine/fsrs-scheduler.ts` (163L): FsrsStateName L10 | StoredSkillReviewState L12 | MapOutcomeInput L26 | ScheduleReviewResult L33 | mapOutcomeToFsrsRating(input: MapOutcomeInput) L84
+- `src/modules/revision-engine/queue-selector.ts` (69L): CandidateQuestion L1 | UserQuestionHistory L10 | SelectedReviewQuestion L17
+- `src/modules/revision-engine/review-service.ts` (260L): ReviewQueueItem L22 | TodayReviewQueue L37
+- `src/modules/scoring/answer-key-service.ts` (224L): UpdateAnswerKeyInput L22 | UpdateAnswerKeyResult L29
+- `src/modules/scoring/scoring-engine.ts` (218L): OptionLetter L3 | AnswerKeyStatus L5 | AnswerKeyInput L12 | GradeOutcome L18 | ScoringRulesetInput L25 | ScoreableExamItem L34 | ScoreableResponse L43
+- `src/modules/user/profile-schema.ts` (43L): UpdateUserAccountInput L43
