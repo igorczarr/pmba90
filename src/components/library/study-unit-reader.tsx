@@ -14,6 +14,7 @@ import type {
 } from '@/modules/library/text-annotations';
 import { AnnotatedLessonBlocks } from './annotated-lesson-blocks';
 import { UnitAnnotationsPanel } from './unit-annotations-panel';
+import { UnitVisualPlates } from './unit-visual-plates';
 
 export function StudyUnitReader({
   unit,
@@ -150,17 +151,21 @@ export function StudyUnitReader({
         onDeleteAnnotation={handleDeleteAnnotation}
       />
 
+      {/* Diagrams, maps and archival plates (PMBA90 editorial engine) */}
+      <UnitVisualPlates unitCode={unit.code} />
+
       {/* Concepts & Rules */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <section className="space-y-2.5 border-t border-[var(--border)] pt-3">
-          <h4 className="font-mono text-[11px] uppercase tracking-[0.06em] text-[var(--fg-muted)]">
-            Conceitos-chave
-          </h4>
-          <dl className="space-y-2">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <section className="space-y-2.5 pt-2">
+          <div className="tac-hud text-[var(--accent-ink)]">
+            <span>[ Conceitos-chave ]</span>
+            <span className="tac-hud-line" />
+          </div>
+          <dl className="tac-def-list">
             {unit.concepts.map((c, idx) => (
               <div key={idx}>
-                <dt className="text-xs font-semibold text-[var(--fg)]">{c.term}</dt>
-                <dd className="text-xs text-[var(--fg-muted)] leading-relaxed">
+                <dt className="text-xs font-bold text-[var(--fg)]">{c.term}</dt>
+                <dd className="text-xs text-[var(--fg-muted)] leading-relaxed mt-0.5">
                   {c.definition}
                 </dd>
               </div>
@@ -168,21 +173,21 @@ export function StudyUnitReader({
           </dl>
         </section>
 
-        <section className="space-y-2.5 border-t border-[var(--border)] pt-3">
-          <h4 className="font-mono text-[11px] uppercase tracking-[0.06em] text-[var(--fg-muted)]">
-            Regras e exceções
+        <section className="tac-callout-gold space-y-2.5">
+          <h4 className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--accent-ink)]">
+            {'//'} Regra &amp; base normativa
           </h4>
           <ul className="space-y-2.5">
             {unit.rulesAndExceptions.map((r, idx) => (
               <li key={idx} className="text-xs leading-relaxed">
-                <p className="font-medium text-[var(--fg)]">{r.rule}</p>
+                <p className="font-semibold text-[var(--fg)]">{r.rule}</p>
                 {r.exception && (
                   <p className="text-[var(--fg-muted)] mt-0.5">
                     Exceção: {r.exception}
                   </p>
                 )}
                 {r.legalRef && (
-                  <p className="font-mono text-[10px] text-[var(--tactical)] mt-0.5">
+                  <p className="font-mono text-[10px] font-semibold text-[var(--accent-ink)] mt-0.5">
                     Base: {r.legalRef}
                   </p>
                 )}
@@ -193,30 +198,39 @@ export function StudyUnitReader({
       </div>
 
       {/* Examples & Traps */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <section className="space-y-2.5 border-t border-[var(--border)] pt-3">
-          <h4 className="font-mono text-[11px] uppercase tracking-[0.06em] text-[var(--fg-muted)]">
-            Exemplos comentados
-          </h4>
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <section className="space-y-2.5 pt-2">
+          <div className="tac-hud text-[var(--accent-ink)]">
+            <span>[ Exemplos comentados ]</span>
+            <span className="tac-hud-line" />
+          </div>
           <div className="space-y-2.5">
             {unit.examples.map((ex, idx) => (
-              <div key={idx} className="text-xs space-y-1">
-                <p className="font-semibold text-[var(--fg)]">{ex.title}</p>
-                <p className="text-[var(--fg-muted)]">{ex.scenario}</p>
-                <p className="text-[var(--fg)]">{ex.analysis}</p>
+              <div
+                key={idx}
+                className="bg-[var(--surface-elevated)]/60 border-l-2 border-[var(--accent)] px-3 py-2.5 text-xs space-y-1"
+              >
+                <div className="flex items-baseline gap-2">
+                  <span className="font-mono text-[10px] font-bold text-[var(--accent-ink)] shrink-0">
+                    EX {String(idx + 1).padStart(2, '0')}
+                  </span>
+                  <p className="font-semibold text-[var(--fg)]">{ex.title}</p>
+                </div>
+                <p className="text-[var(--fg-muted)] leading-relaxed">{ex.scenario}</p>
+                <p className="text-[var(--fg)] leading-relaxed">{ex.analysis}</p>
               </div>
             ))}
           </div>
         </section>
 
-        <section className="space-y-2.5 border-t border-[var(--border)] pt-3">
-          <h4 className="font-mono text-[11px] uppercase tracking-[0.06em] text-[var(--warning)]">
-            Pegadinhas recorrentes
+        <section className="tac-callout-alert space-y-2.5">
+          <h4 className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--danger)]">
+            {'//'} Ponto de prova
           </h4>
           <ul className="space-y-2.5">
             {unit.commonTraps.map((t, idx) => (
               <li key={idx} className="text-xs leading-relaxed">
-                <p className="font-medium text-[var(--fg)]">{t.trap}</p>
+                <p className="font-semibold text-[var(--fg)]">{t.trap}</p>
                 <p className="text-[var(--fg-muted)] mt-0.5">
                   Como evitar: {t.howToAvoid}
                 </p>
@@ -227,38 +241,57 @@ export function StudyUnitReader({
       </div>
 
       {/* Progressive Exercises */}
-      <section className="space-y-2.5 border-t border-[var(--border)] pt-3">
-        <h4 className="font-mono text-[11px] uppercase tracking-[0.06em] text-[var(--fg-muted)]">
-          Exercícios progressivos de fixação
-        </h4>
-        <div className="space-y-2.5">
+      <section className="space-y-3 border-t border-[var(--border)] pt-4">
+        <div className="flex items-center justify-between gap-2 bg-[var(--surface-elevated)] border-l-[3.5px] border-[var(--brand)] px-3.5 py-2.5 tac-chamfer-sm">
+          <h4 className="font-display text-sm font-bold uppercase tracking-wide text-[var(--fg)]">
+            Exercícios progressivos de fixação
+          </h4>
+          <span className="font-mono text-[10px] font-bold uppercase tracking-[0.1em] text-[var(--accent-ink)]">
+            {'//'} Fixação comentada
+          </span>
+        </div>
+        <div className="divide-y divide-[var(--border)]">
           {unit.progressiveExercises.map((ex, idx) => (
-            <div key={idx} className="border-l-2 border-[var(--border-strong)] pl-3 py-1 space-y-1.5">
-              <div className="flex items-center gap-2">
-                <Badge variant="neutral" className="text-[10px]">
-                  {ex.level}
-                </Badge>
-                {ex.boardStyle && (
-                  <span className="font-mono text-[10px] text-[var(--fg-muted)]">
-                    Estilo {ex.boardStyle}
-                  </span>
+            <div key={idx} className="py-3.5 space-y-2">
+              <div className="flex items-start gap-2.5">
+                <span className="shrink-0 bg-[var(--brand)] text-[#C5A462] font-mono text-[10px] font-bold px-2 py-0.5 tac-chamfer-sm">
+                  Q{String(idx + 1).padStart(2, '0')}
+                </span>
+                <div className="space-y-1 flex-1 min-w-0">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <Badge variant="neutral" className="text-[10px] uppercase">
+                      {ex.level}
+                    </Badge>
+                    {ex.boardStyle && (
+                      <span className="font-mono text-[10px] text-[var(--fg-muted)]">
+                        Estilo {ex.boardStyle}
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-xs font-medium text-[var(--fg)] leading-relaxed">
+                    {ex.prompt}
+                  </p>
+                </div>
+              </div>
+              <div className="pl-9 space-y-2">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setShowAnswers((prev) => ({ ...prev, [idx]: !prev[idx] }))
+                  }
+                  className="text-[11px] font-semibold text-[var(--accent-ink)] hover:underline cursor-pointer"
+                >
+                  {showAnswers[idx] ? 'Ocultar resposta' : 'Conferir resposta esperada'}
+                </button>
+                {showAnswers[idx] && (
+                  <div className="tac-objective-strip text-xs text-[var(--fg)] leading-relaxed">
+                    <span className="inline-block bg-[var(--brand)] text-[#C5A462] font-mono text-[9px] font-bold tracking-[0.08em] px-1.5 py-0.5 mr-2 uppercase">
+                      Gabarito esperado
+                    </span>
+                    <span>{ex.expectedAnswer}</span>
+                  </div>
                 )}
               </div>
-              <p className="text-xs text-[var(--fg)]">{ex.prompt}</p>
-              <button
-                type="button"
-                onClick={() =>
-                  setShowAnswers((prev) => ({ ...prev, [idx]: !prev[idx] }))
-                }
-                className="text-[11px] font-medium text-[var(--accent)] hover:underline cursor-pointer"
-              >
-                {showAnswers[idx] ? 'Ocultar resposta' : 'Conferir resposta esperada'}
-              </button>
-              {showAnswers[idx] && (
-                <p className="text-xs text-[var(--fg-muted)] bg-[var(--surface-elevated)] p-2 rounded-[4px]">
-                  {ex.expectedAnswer}
-                </p>
-              )}
             </div>
           ))}
         </div>

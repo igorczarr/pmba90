@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ doc.cover.title }} — PMBA90</title>
+  <style>{{ fonts_css | safe }}</style>
+  <style>{{ apostila_css | safe }}</style>
+</head>
+<body>
+
+  <!-- =================== CAPA COMANDO TÁTICO (OPACA RGB — ZERO ROSA) =================== -->
+  <section class="cover-page">
+    {% if cover_assets.hero_baked %}
+    <img class="cover-bg-photo" src="{{ cover_assets.hero_baked }}" alt="">
+    {% endif %}
+    <div class="cover-rail">PMBA90 // 90 DIAS DE PREPARAÇÃO // MANUAL DE CAMPO</div>
+
+    <header class="cover-top-hud">
+      <span class="cover-brand-tag">PMBA90 // MANUAL DE CAMPO OPERACIONAL</span>
+      <span class="cover-edition-tag">{{ doc.cover.edition or 'EDIÇÃO PMBA90' }}</span>
+    </header>
+
+    <main class="cover-center">
+      <div class="cover-marks">
+        {% if cover_assets.brand_mark_opaque %}
+        <img class="cover-mark-brand" src="{{ cover_assets.brand_mark_opaque }}" alt="PMBA90">
+        {% endif %}
+        {% if cover_assets.brasao_opaque %}
+        <span class="cover-mark-sep"></span>
+        <img class="cover-mark-pmba" src="{{ cover_assets.brasao_opaque }}" alt="PMBA">
+        {% endif %}
+      </div>
+
+      <span class="cover-doc-type">{{ doc.cover.doc_type }} · {{ doc.cover.institution }}</span>
+
+      {% set title_parts = doc.cover.title.split('•') %}
+      <h1 class="cover-title">
+        {{ title_parts[0].strip() }}
+        {% if title_parts|length > 1 %}
+        <span class="accent">{{ title_parts[1].strip() }}</span>
+        {% endif %}
+      </h1>
+
+      <div class="cover-bar"></div>
+
+      {% if doc.cover.subtitle %}
+      <p class="cover-lead">{{ doc.cover.subtitle }}</p>
+      {% endif %}
+    </main>
+
+    <footer class="cover-footer">
+      <div class="cover-colophon-row">
+        <div>
+          <small>Referência Programática</small>
+          <span>{{ doc.cover.programmatic_base or 'Edital versionado PMBA90' }}</span>
+        </div>
+        <div class="right">
+          <small>Sistema Oficial</small>
+          <span>PMBA90</span>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+  <!-- =================== MIOLO MANUAL DE CAMPO =================== -->
+  {% for sec in sections %}
+  <section id="{{ sec.sec_id }}" class="sec-block {% if sec.kind == 'intro' %}sec-intro{% endif %} {% if sec.kind in ['toc', 'discipline', 'simulado', 'gabarito', 'legislacao'] %}page-break{% endif %}">
+
+    <div class="discipline-banner">
+      <div class="banner-hud">
+        <span class="code">[ {{ sec.hud_code }} ]</span>
+        <span>{{ sec.category }}</span>
+        <span class="line"></span>
+        {% if sec.meta_summary %}
+        <span class="banner-meta">{{ sec.meta_summary }}</span>
+        {% endif %}
+      </div>
+      <h1 class="banner-title">{{ sec.title }}</h1>
+    </div>
+
+    {% if sec.kind == 'toc' %}
+      <div class="toc-spec-strip">
+        <span>{{ toc_sections|length }} SEÇÕES ESTRUTURADAS</span>
+        <span>·</span>
+        <span>{{ doc.total_questions }} EXERCÍCIOS / QUESTÕES</span>
+        <span>·</span>
+        <span>{{ total_figures }} DIAGRAMAS &amp; PRANCHAS VISUAIS</span>
+      </div>
+
+      <nav class="toc-list">
+        {% for item in toc_sections %}
+        <a class="toc-row" href="#{{ item.sec_id }}">
+          <span class="toc-code">[ {{ item.hud_code }} ]</span>
+          <span class="toc-title">{{ item.title }}</span>
+          <span class="toc-dots"></span>
+          <span class="toc-pg">{{ page_map.get(item.sec_id, '00') }}</span>
+        </a>
+        {% endfor %}
+      </nav>
+    {% else %}
+
+      {% for blk in sec.blocks %}
+        {% if blk.type == 'objective' %}
+          <div class="objective-strip">
+            <div class="tag-mini">[ SÍNTESE OPERACIONAL ]</div>
+            <p>{{ blk.body_html | safe }}</p>
+          </div>
+
+        {% elif blk.type == 'h2' %}
+          {% if blk.is_drill %}
+          <div id="{{ blk.sub_id }}" class="topic-drill">
+            <span class="drill-title">{{ blk.title }}</span>
+            <span class="drill-tag">// FIXAÇÃO COMENTADA</span>
+          </div>
+          {% else %}
+          <h2 id="{{ blk.sub_id }}" class="topic-h2">
+            {% if blk.code %}<span class="h2-code">{{ blk.code }}</span>{% endif %}
+            <span>{{ blk.title }}</span>
+          </h2>
+          {% endif %}
+
+        {% elif blk.type == 'paragraph' %}
+          <p class="prose">{{ blk.html | safe }}</p>
+
+        {% elif blk.type == 'bullet_list' %}
+          <ul class="tac-list">
+            {% for it in blk['items'] %}
+            <li>{{ it | safe }}</li>
+            {% endfor %}
+          </ul>
+
+        {% elif blk.type == 'def_list' %}
+          <ul class="def-list">
+            {% for it in blk['items'] %}
+            <li>{{ it | safe }}</li>
+            {% endfor %}
+          </ul>
+
+        {% elif blk.type == 'exam_tip' %}
+          <div class="exam-tip">
+            <span class="exam-tip-tag">// PONTO DE PROVA</span>
+            <span>{{ blk.html | safe }}</span>
+          </div>
+
+        {% elif blk.type == 'numbered_list' %}
+          <ol class="tac-num-list">
+            {% for it in blk['items'] %}
+            <li>{{ it | safe }}</li>
+            {% endfor %}
+          </ol>
+
+        {% elif blk.type == 'tema_list' %}
+          {% set badge_prefix = blk.badge_prefix or 'EX' %}
+          <div class="tema-grid">
+            {% for it in blk['items'] %}
+            <div class="tema-card">
+              <span class="tema-badge">{{ badge_prefix }} {{ '%02d' % loop.index }}</span>
+              <span>{{ it.replace('Tema:', '').replace('<strong>Tema:</strong>', '').strip() | safe }}</span>
+            </div>
+            {% endfor %}
+          </div>
+
+        {% elif blk.type == 'checklist' %}
+          <div class="checklist-box">
+            {% for it in blk['items'] %}
+            <div class="check-item">
+              <span class="check-sq"></span>
+              <span>{{ it | safe }}</span>
+            </div>
+            {% endfor %}
+          </div>
+
+        {% elif blk.type == 'callout' %}
+          <div class="callout {% if blk.variant == 'alert' %}callout-alert{% else %}callout-gold{% endif %}">
+            <div class="callout-head">// {{ blk.label }}</div>
+            <div class="callout-body">{{ blk.body_html | safe }}</div>
+          </div>
+
+        {% elif blk.type == 'table' %}
+          <table class="tac-table">
+            {% if blk.headers %}
+            <thead>
+              <tr>
+                {% for h in blk.headers %}
+                <th>{{ h | safe }}</th>
+                {% endfor %}
+              </tr>
+            </thead>
+            {% endif %}
+            <tbody>
+              {% for row in blk.rows %}
+              <tr>
+                {% for cell in row %}
+                <td>{{ cell | safe }}</td>
+                {% endfor %}
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+
+        {% elif blk.type == 'question' %}
+          {% set q = blk.q %}
+          <article class="q-item">
+            <div class="q-stem-row">
+              <span class="q-num">Q{{ q.number }}</span>
+              <div>
+                {% if q.badge_label %}<div class="q-badge-meta">{{ q.badge_label }}</div>{% endif %}
+                <div class="q-stem">{{ q.stem_html | safe }}</div>
+              </div>
+            </div>
+            {% if q.options %}
+            <ul class="q-options">
+              {% for letter, opt_html in q.options %}
+              <li><span class="q-opt-letter">{{ letter }})</span><span>{{ opt_html | safe }}</span></li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+            {% if q.answer_letter %}
+            <div class="q-gabarito">
+              <span class="q-gab-pill">GABARITO {{ q.answer_letter }}</span>
+              <span>{{ q.explanation_html | safe }}</span>
+            </div>
+            {% endif %}
+          </article>
+
+        {% elif blk.type == 'visual_figure' %}
+          {% set fig = blk.fig %}
+          {% if fig.kind == 'svg' %}
+          <figure class="svg-figure">
+            <figcaption class="fig-cap">
+              <span class="fig-num">{{ fig.fig_num }}</span>
+              <span>{{ fig.caption }}</span>
+              <span class="fig-src">{{ fig.source }}</span>
+            </figcaption>
+            <div class="svg-stage">{{ fig.svg_html | safe }}</div>
+          </figure>
+
+          {% elif fig.kind == 'map_single' and fig.img_uri %}
+          <figure class="photo-plate">
+            <div class="map-single-frame">
+              <img src="{{ fig.img_uri }}" alt="{{ fig.caption }}">
+            </div>
+            <figcaption class="fig-cap">
+              <span class="fig-num">{{ fig.fig_num }}</span>
+              <span>{{ fig.caption }}</span>
+              <span class="fig-src">{{ fig.source }}</span>
+            </figcaption>
+          </figure>
+
+          {% elif fig.kind == 'photo' and fig.img_uri %}
+          <figure class="photo-plate">
+            <div class="photo-frame {% if fig.photo_filter == 'archival' %}archival{% endif %}">
+              <img src="{{ fig.img_uri }}" alt="{{ fig.caption }}">
+            </div>
+            <figcaption class="fig-cap">
+              <span class="fig-num">{{ fig.fig_num }}</span>
+              <span>{{ fig.caption }}</span>
+              <span class="fig-src">{{ fig.source }}</span>
+            </figcaption>
+          </figure>
+
+          {% elif fig.kind == 'map_pair' and fig.img_uri %}
+          <figure class="map-plate">
+            <figcaption class="fig-cap">
+              <span class="fig-num">{{ fig.fig_num }}</span>
+              <span>{{ fig.caption }}</span>
+              <span class="fig-src">{{ fig.source }}</span>
+            </figcaption>
+            <div class="map-grid">
+              <div class="map-img-wrap">
+                <img src="{{ fig.img_uri }}" alt="{{ fig.caption }}">
+              </div>
+              {% if fig.notes %}
+              <div class="map-notes">
+                <div class="map-notes-head">// EIXOS ESTRATÉGICOS (BAHIA)</div>
+                <ul>
+                  {% for n in fig.notes %}
+                  <li>{{ n }}</li>
+                  {% endfor %}
+                </ul>
+              </div>
+              {% endif %}
+            </div>
+          </figure>
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+
+      {% if sec.kind == 'gabarito' and doc.question_groups %}
+      <div class="gab-matrix">
+        {% for grp in doc.question_groups %}
+        <div class="gab-group">
+          <div class="gab-group-head">
+            <span>[ {{ grp.section_code }} ] {{ grp.section_title }}</span>
+            <span>{{ grp.questions|length }} itens</span>
+          </div>
+          <div class="gab-chips">
+            {% for q in grp.questions %}
+            <span class="gab-chip">{{ q.number }}·<b>{{ q.answer_letter[:1] }}</b></span>
+            {% endfor %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+    {% endif %}
+  </section>
+  {% endfor %}
+
+  <!-- =================== CONTRACAPA INSTITUCIONAL (OPACA RGB — ZERO ROSA) =================== -->
+  <section class="back-cover">
+    {% if cover_assets.back_baked %}
+    <img class="back-bg-photo" src="{{ cover_assets.back_baked }}" alt="">
+    {% endif %}
+    <div class="back-center">
+      {% if cover_assets.brand_mark_opaque %}
+      <img class="back-emblem" src="{{ cover_assets.brand_mark_opaque }}" alt="PMBA90">
+      {% endif %}
+      <div class="back-kicker">PMBA90 // 90 DIAS DE PREPARAÇÃO PARA A PMBA</div>
+      <h2 class="back-quote">Constância, método e domínio comprovado em questões inéditas.</h2>
+      <div class="back-line"></div>
+      <p class="back-meta">Diagnóstico de erros E1–E9, repetição espaçada FSRS por habilidade e acompanhamento diário no sistema <strong>PMBA90</strong>.</p>
+    </div>
+  </section>
+
+</body>
+</html>

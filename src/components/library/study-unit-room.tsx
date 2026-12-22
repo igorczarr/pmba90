@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, BookOpen, Video } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, Printer, Video } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import type { StudyUnitFullDTO } from '@/modules/library/library-queries';
@@ -26,45 +26,70 @@ export function StudyUnitRoom({ initialUnit }: { initialUnit: StudyUnitFullDTO }
 
   return (
     <div className="space-y-6 animate-enter">
-      {/* Header */}
-      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--border)] pb-4">
-        <div className="space-y-1.5">
-          <Link
-            href="/estudar"
-            className="inline-flex items-center gap-1 text-xs text-[var(--fg-muted)] hover:text-[var(--fg)]"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" />
-            Voltar para Cronograma & Aulas
-          </Link>
-          <div className="flex flex-wrap items-center gap-2 pt-1">
-            <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--accent)]">
-              {unit.code} · {unit.subjectName}
-            </span>
-            <Badge variant="neutral" className="text-[10px]">
-              {SCOPE_LABELS[unit.curriculumScope] ?? unit.curriculumScope}
-            </Badge>
-            <Badge variant={statusMeta.variant} className="text-[10px]">
-              {statusMeta.label}
-            </Badge>
-          </div>
-          <h1 className="text-2xl font-semibold tracking-tight">{unit.title}</h1>
-          <p className="text-sm text-[var(--fg-muted)]">
-            {unit.contentArea} — {unit.subcontent}
-          </p>
-        </div>
+      {/* Banner Operacional da Unidade */}
+      <header className="space-y-3">
+        <Link
+          href="/estudar"
+          className="no-print inline-flex items-center gap-1 text-xs text-[var(--fg-muted)] hover:text-[var(--fg)]"
+        >
+          <ArrowLeft className="h-3.5 w-3.5" />
+          Voltar para Cronograma &amp; Aulas
+        </Link>
 
-        <Button asChild size="sm">
-          <Link href={questionsHref}>
-            Resolver 10 questões desta unidade
-            <ArrowRight className="h-3.5 w-3.5" />
-          </Link>
-        </Button>
+        <div className="tac-discipline-banner p-5 sm:p-6 space-y-3">
+          <div className="tac-hud text-[#B6C2CA]">
+            <span className="text-[#C5A462] font-bold">[ {unit.code} ]</span>
+            <span>{unit.subjectName}</span>
+            <span className="flex-1 h-px bg-[#3B596C]" />
+            <span className="hidden sm:inline text-[#DCE4E9]">
+              {unit.estimatedMinutes} min · {unit.skillStats.unseenAvailable} inéditas
+            </span>
+          </div>
+
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="space-y-1.5 min-w-0 flex-1">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="inline-block border border-[#C5A462]/50 bg-[#0E1B24] px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.06em] text-[#C5A462] tac-tag">
+                  {SCOPE_LABELS[unit.curriculumScope] ?? unit.curriculumScope}
+                </span>
+                <Badge variant={statusMeta.variant} className="text-[10px]">
+                  {statusMeta.label}
+                </Badge>
+              </div>
+              <h1 className="font-display text-2xl sm:text-3xl font-bold uppercase tracking-tight text-[#F1EFE7] leading-tight">
+                {unit.title}
+              </h1>
+              <p className="text-sm text-[#DCE4E9]">
+                {unit.contentArea} — {unit.subcontent}
+              </p>
+            </div>
+
+            <div className="no-print flex flex-wrap items-center gap-2 shrink-0">
+              <Button
+                type="button"
+                size="sm"
+                variant="outline"
+                className="border-[#C5A462]/60 text-[#F1EFE7] hover:bg-[#0E1B24]"
+                onClick={() => window.print()}
+              >
+                <Printer className="h-3.5 w-3.5" />
+                Imprimir / PDF
+              </Button>
+              <Button asChild size="sm">
+                <Link href={questionsHref}>
+                  Resolver 10 questões desta unidade
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+              </Button>
+            </div>
+          </div>
+        </div>
       </header>
 
       {/* Widescreen 12-column split */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
-        <section className="xl:col-span-7 rounded-[6px] border border-[var(--border)] bg-[var(--surface)] surface-panel">
-          <div className="flex border-b border-[var(--border)]">
+        <section className="xl:col-span-7 rounded-none border border-[var(--border)] bg-[var(--surface)] surface-panel">
+          <div className="no-print flex border-b border-[var(--border)]">
             <button
               type="button"
               onClick={() => setLeftTab('lesson')}
@@ -114,7 +139,7 @@ export function StudyUnitRoom({ initialUnit }: { initialUnit: StudyUnitFullDTO }
           </div>
         </section>
 
-        <aside className="xl:col-span-5 xl:sticky xl:top-20 rounded-[6px] border border-[var(--border)] bg-[var(--surface)] surface-panel p-5 space-y-5">
+        <aside className="no-print xl:col-span-5 xl:sticky xl:top-20 rounded-none border border-[var(--border)] bg-[var(--surface)] surface-panel p-5 space-y-5">
           <div>
             <p className="font-mono text-[10px] uppercase tracking-[0.08em] text-[var(--accent)]">
               Caderno & Fixação

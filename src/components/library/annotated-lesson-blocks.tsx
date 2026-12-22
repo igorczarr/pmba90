@@ -217,7 +217,7 @@ export function AnnotatedLessonBlocks({
   return (
     <div ref={containerRef} className="space-y-4">
       {/* Compact sticky annotation toolbar */}
-      <div className="flex flex-wrap items-center justify-between gap-2 rounded-[4px] border border-[var(--border)] bg-[var(--surface-elevated)] px-3 py-2">
+      <div className="no-print flex flex-wrap items-center justify-between gap-2 rounded-none border border-[var(--border)] bg-[var(--surface-elevated)] px-3 py-2">
         <div className="flex flex-wrap items-center gap-2 text-[11px] text-[var(--fg-muted)]">
           <span className="font-mono uppercase tracking-[0.06em] text-[var(--fg)]">
             Ferramentas de leitura
@@ -247,7 +247,7 @@ export function AnnotatedLessonBlocks({
 
       {/* Contextual action bar when text is selected */}
       {selection && (
-        <div className="rounded-[4px] border border-[var(--border-strong)] bg-[var(--surface)] surface-dock p-3 space-y-2.5">
+        <div className="no-print rounded-none border border-[var(--border-strong)] bg-[var(--surface)] surface-dock p-3 space-y-2.5">
           <div className="flex items-center justify-between gap-2">
             <p className="text-xs text-[var(--fg-muted)] truncate">
               Trecho:{' '}
@@ -361,8 +361,8 @@ export function AnnotatedLessonBlocks({
                 data-block-id={block.blockId}
                 id={`annot-${block.blockId}`}
                 className={cn(
-                  'pt-2 text-base font-semibold tracking-tight text-[var(--fg)] border-b border-[var(--border)] pb-1',
-                  focusedBlockId === block.blockId && 'bg-[var(--accent)]/12 px-2 rounded-[2px]'
+                  'tac-topic-h2 mt-3 text-base font-bold text-[var(--fg)]',
+                  focusedBlockId === block.blockId && 'bg-[var(--accent)]/12 px-2'
                 )}
               >
                 <AnnotatedTextRun
@@ -393,7 +393,7 @@ export function AnnotatedLessonBlocks({
           }
           if (block.type === 'list') {
             return (
-              <ul key={block.blockId} className="space-y-1.5 pl-4 list-disc text-[var(--fg)]">
+              <ul key={block.blockId} className="tac-list space-y-2 text-[var(--fg)]">
                 {block.items.map((item) => {
                   const pColor = blockPinColor(item.blockId);
                   return (
@@ -466,13 +466,13 @@ export function AnnotatedLessonBlocks({
         <div
           id="annot-summary"
           className={cn(
-            'group relative rounded-[4px] border border-[var(--border-strong)] bg-[var(--surface-elevated)] p-3.5 pr-9',
+            'tac-objective-strip group relative pr-9',
             blockPinColor('summary') && PIN_LEFT_BORDER_CLASS[blockPinColor('summary')!],
             focusedBlockId === 'summary' && 'ring-1 ring-[var(--accent)]'
           )}
         >
-          <p className="font-mono text-[10px] uppercase tracking-[0.08em] text-[var(--accent)] mb-1">
-            Síntese de bolso
+          <p className="font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--accent-ink)] mb-1">
+            [ Síntese operacional // bolso ]
           </p>
           <p
             data-block-id="summary"

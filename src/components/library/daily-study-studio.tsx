@@ -35,7 +35,7 @@ export function DailyStudyStudio({
   const unit = plan.primaryUnit;
   if (!unit) {
     return (
-      <section className="rounded-[6px] border border-[var(--border)] bg-[var(--surface)] surface-panel p-5">
+      <section className="rounded-none border border-[var(--border)] bg-[var(--surface)] surface-panel p-5">
         <p className="text-sm font-medium">Nenhuma unidade publicada disponível.</p>
         <p className="text-xs text-[var(--fg-muted)] mt-1">
           Execute a importação da biblioteca para carregar o cronograma diário.
@@ -112,15 +112,20 @@ export function DailyStudyStudio({
   return (
     <section
       aria-label="Estudo de hoje"
-      className="rounded-[6px] border border-[var(--border-strong)] bg-[var(--surface)] surface-panel"
+      className="rounded-none border border-[var(--border-strong)] bg-[var(--surface)] surface-panel"
     >
+      {/* Faixa HUD de abertura */}
+      <div className="px-4 sm:px-5 py-2 border-b border-[var(--border)] bg-[var(--brand)] text-[#F1EFE7] flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[0.12em]">
+        <span className="text-[#C5A462] font-bold">[ ESTUDO DO DIA // BRIEFING ]</span>
+        <span className="hidden sm:inline text-[#B6C2CA]">{unit.code}</span>
+        <span className="flex-1 h-px bg-[#3B596C]" />
+        <span className="text-[#DCE4E9]">{unit.subjectName}</span>
+      </div>
+
       {/* Header */}
       <div className="p-4 sm:p-5 border-b border-[var(--border)] flex flex-wrap items-start justify-between gap-4">
         <div className="space-y-1.5 min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="font-mono text-[10px] uppercase tracking-[0.08em] text-[var(--accent)]">
-              Estudo de hoje · {unit.subjectName}
-            </span>
             <Badge variant="neutral" className="text-[10px]">
               {SCOPE_LABELS[unit.curriculumScope] ?? unit.curriculumScope}
             </Badge>
@@ -128,7 +133,7 @@ export function DailyStudyStudio({
               {statusMeta.label}
             </Badge>
           </div>
-          <h2 className="text-lg sm:text-xl font-semibold tracking-tight text-[var(--fg)]">
+          <h2 className="font-display text-xl sm:text-2xl font-bold uppercase tracking-tight text-[var(--fg)]">
             {unit.title}
           </h2>
           <p className="text-xs text-[var(--fg-muted)] leading-relaxed">

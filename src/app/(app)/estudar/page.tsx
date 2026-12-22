@@ -101,11 +101,10 @@ export default async function EstudarPage() {
 
       {/* Adaptive upcoming queue */}
       {hub.upcomingQueue.length > 0 && (
-        <section className="rounded-[6px] border border-[var(--border)] bg-[var(--surface)] surface-panel p-5 space-y-3">
-          <div className="flex items-center justify-between gap-2">
-            <h2 className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--accent)]">
-              Próxima sequência recomendada (recalculada em tempo real)
-            </h2>
+        <section className="rounded-none border border-[var(--border)] bg-[var(--surface)] surface-panel p-5 space-y-3">
+          <div className="tac-hud text-[var(--accent-ink)]">
+            <span>[ Próxima sequência recomendada ]</span>
+            <span className="tac-hud-line" />
           </div>
           <ul className="divide-y divide-[var(--border)]">
             {hub.upcomingQueue.map((item, idx) => (
@@ -154,25 +153,25 @@ export default async function EstudarPage() {
             <p className="text-xs text-[var(--fg-muted)]">{comparativo.note}</p>
           </div>
 
-          <div className="overflow-x-auto rounded-[6px] border border-[var(--border)] bg-[var(--surface)] surface-panel">
-            <table className="w-full text-left text-xs border-collapse">
+          <div className="overflow-x-auto border border-[var(--border)] bg-[var(--surface)] surface-panel">
+            <table className="tac-table">
               <thead>
-                <tr className="border-b border-[var(--border)] bg-[var(--surface-elevated)] font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--fg-muted)]">
-                  <th className="p-3">Disciplina</th>
-                  <th className="p-3">Classificação</th>
-                  <th className="p-3">PMBA 2022</th>
-                  <th className="p-3">PMAL 2026</th>
-                  <th className="p-3">PMSE 2024</th>
-                  <th className="p-3">PMPE 2026</th>
+                <tr>
+                  <th>Disciplina</th>
+                  <th>Classificação</th>
+                  <th>PMBA 2022</th>
+                  <th>PMAL 2026</th>
+                  <th>PMSE 2024</th>
+                  <th>PMPE 2026</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[var(--border)]">
+              <tbody>
                 {comparativo.matrix.map((row) => (
                   <tr key={row.discipline} className="align-top">
-                    <td className="p-3 font-medium text-[var(--fg)]">
+                    <td className="font-semibold text-[var(--fg)]">
                       {row.discipline}
                     </td>
-                    <td className="p-3">
+                    <td>
                       <Badge
                         variant={row.scope === 'especifico_pmba' ? 'accent' : 'neutral'}
                         className="text-[10px] whitespace-nowrap"
@@ -180,10 +179,10 @@ export default async function EstudarPage() {
                         {SCOPE_LABELS[row.scope] ?? row.scope}
                       </Badge>
                     </td>
-                    <td className="p-3 text-[var(--fg)]">{row.pmba}</td>
-                    <td className="p-3 text-[var(--fg-muted)]">{row.pmal}</td>
-                    <td className="p-3 text-[var(--fg-muted)]">{row.pmse}</td>
-                    <td className="p-3 text-[var(--fg-muted)]">{row.pmpe}</td>
+                    <td className="text-[var(--fg)]">{row.pmba}</td>
+                    <td className="text-[var(--fg-muted)]">{row.pmal}</td>
+                    <td className="text-[var(--fg-muted)]">{row.pmse}</td>
+                    <td className="text-[var(--fg-muted)]">{row.pmpe}</td>
                   </tr>
                 ))}
               </tbody>
